@@ -1,7 +1,76 @@
 {
-  "generated_at": "2026-11-28T23:02:04.467819+00:00",
+  "generated_at": "2026-11-28T23:57:03.973333+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
+    {
+      "id": "f381af59dc09",
+      "title": "Ebola outbreak in Congo reaches 12,000 cases as violence forces some responders to evacuate",
+      "summary": "Ebola outbreak in Congo reaches 12,000 cases as violence forces some responders to evacuate AP News",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 81.8,
+      "published_at": "2026-11-27T13:16:53+00:00",
+      "source_count": 3,
+      "reasons": [
+        "high-impact event",
+        "reported fatalities",
+        "record institutional or health trend",
+        "3 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOODk5TW1rbDA5Ml84Vzh3OWVzdW12UkFLbXJzQlZSbG9rNTQxZGl1bjBPQ1FsNURnQ21MU3FFX1RqZFVDdzJrSXR5YkRTTndHcERGWUpyaklFeWxlQ2l4aXhKT1ctM1cwMDdtOHg5RHQ3ZmhqVTIyWFVHUWdHSG40WExZWkJSM1lZNndDSFBlbEdNNnM?oc=5",
+          "published_at": "2026-11-26T13:48:05+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUkt4SEJRQUV2dDAxRi1DbDRsOXlhVWhfNVZvRTRzbDhTYzN0R1JiN0tUbFVpMGF1LTlweUtaRTVySVphaDVRdTBJNmZhdzRMVUt0cTc0c0FPOTJuc3RMYTEyOTJZM3B0bnBJdm9PRGtIMk9LUHk4dXhrRnV0OE1zSDRtRTNlWXFOanJlQnNYbHBERUNfdDhMc2c0SGFFX1JnSnNIWWNvTjQwSUpRWVdlTE1DOElDVXhKRTROUUhOM0lxbVozZ01PN1F3eDZldXQ3dUtNVXhlMA?oc=5",
+          "published_at": "2026-11-26T05:29:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVzFQakZZX0tuY3NBTmY5c2ZxUVMtalhoRWEzMkx1YjFFb0luaHJYSzRpSFF5RExpX3ZqTmd6TjZOb0UyaWt0UVcwLXhZYm42ZUZrZkV1MTZvM0hweGZHX1NvN0RyeE0tdm5DdFhDUHZKQWxyN3MzYUowUnJpNXNobEVfdnN1OFZKMW5Hd1VTMEVsMnROb0ZZVEkyRWx0VF9ac25pQjg0Sl9OdnFBSHBBY2JNbnjSAboBQVVfeXFMTnNqSlM3NkdSazIteU1tVDJBNDkwYTVEV3NsYU1ScEJHWWgyS25WWGdGcWk1YTdxaGp1QVJDeGJJS09ZNlpaemJXVnZRckM1Y3pmRlI3bUFoVjJWODdIT0h0cHVpcHVUcno5UnRPc1N3OTFGWlVKaFVpQ3lYZkpOWEgyZmNYeW5xM3lINkhaVXRRaExjWlBWWGFLRkVRUzUxWTQ0YTdkb1FNcXBGdl9KWTJQdF8yb1pOQ25R?oc=5",
+          "published_at": "2026-11-26T08:07:42+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOODk5TW1rbDA5Ml84Vzh3OWVzdW12UkFLbXJzQlZSbG9rNTQxZGl1bjBPQ1FsNURnQ21MU3FFX1RqZFVDdzJrSXR5YkRTTndHcERGWUpyaklFeWxlQ2l4aXhKT1ctM1cwMDdtOHg5RHQ3ZmhqVTIyWFVHUWdHSG40WExZWkJSM1lZNndDSFBlbEdNNnM?oc=5",
+      "first_reported_at": "2026-11-27T13:16:53+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-11-28T23:57:03.973333+00:00",
+          "source_count": 3
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Ebola cases in DR Congo pass 11,000, with 5,387 deaths",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOHFneWtwQkdxVkhPdnVreTRPcEIwRG5aVDVfMDZuenQtZlZOREQ5NVNLSS1iNVRRbnlwd3FveXdRdzV5cUc1YUs1eHdRVEFKZFp2dlExeW5zeXl3cDlQcExZTWJUeElDSnlOcExUVlo5SEZGZjhWamMzeTZNVGdCR3paOUVaN0xJaEJGVjNBTTVZRlhLS3g2SNIBngFBVV95cUxPZjlOOGhLR2FhdFdMYk9oNWJEN0V3Q2NaMGJKcXJ4SGZRTHA5bWg3UEl3R2pVbFZIc04tSjFxX3otdFFDX2pySzhvN0NCWTJQZWxtTXhwVDU5RnZkd2hVNVUxT2NycksyNXNOMEMzWW8wNExESGJ4TURySHN5cEswMVBlNzhjZGpTLXhKVWppUS05Q3VhT1NsYTlBZjZjdw?oc=5",
+            "published_at": "2026-11-11T08:00:00+00:00"
+          },
+          {
+            "title": "Fighting in eastern Congo forces Ebola workers to evacuate, threatening outbreak response",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRDFtT0M3ampBX21sZVc4a0VHSDhwMjcwdm16S2ltOE1SUnBEN29UbmhFQVg2d0U0cmVLTVdrU3k5TS15eWNsUGZKekFqYWFUdGlkTlpWTG93ZHlEUE5CRkJYV2ZfU3lQcUpYcEpiT2g2MXN1OHJWSzhPNWdsX2hwbHJPQVlvQm41UFBNZE5ES1N1d1FMZEkybDJ0ZVp0cHRpSWVibA?oc=5",
+            "published_at": "2026-11-25T19:29:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-11-11T08:00:00+00:00",
+        "search_query": "ebola congo outbreak",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
+      }
+    },
     {
       "id": "6ee34a0c2a65",
       "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
@@ -47,6 +116,10 @@
         {
           "at": "2026-11-28T23:02:04.467819+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-11-28T23:57:03.973333+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -54,7 +127,7 @@
         "coverage_from": null,
         "search_query": "afghanistan explosion school",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -95,6 +168,10 @@
       "coverage_history": [
         {
           "at": "2026-11-28T23:02:04.467819+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-11-28T23:57:03.973333+00:00",
           "source_count": 2
         }
       ],
@@ -151,6 +228,10 @@
         {
           "at": "2026-11-28T23:02:04.467819+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-11-28T23:57:03.973333+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -170,33 +251,70 @@
       }
     },
     {
-      "id": "02e1790be689",
-      "title": "Shock and anger in Egypt after tanker explosion kills 31 people",
-      "summary": "Shock and anger in Egypt after tanker explosion kills 31 people The New Arab",
+      "id": "64e810ac5c13",
+      "title": "At least 13 dead in Indonesia gold mine flood as rescue efforts intensify",
+      "summary": "At least 13 dead in Indonesia gold mine flood as rescue efforts intensify Al Jazeera",
       "image": "",
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 52.1,
-      "published_at": "2026-11-26T18:17:58+00:00",
-      "source_count": 3,
+      "score": 52.2,
+      "published_at": "2026-11-26T08:07:42+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "reported fatalities",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaQkl0UXBneHNlcGtoQlJLdjM4T3VYQUxxbFJXWERXeWJHZHgzNWc2VXkzQzFwb3JxQ1JvN0pjVlB0MUlJNEtTc2xMX2dzd2J5SVlrOHhPemlGXzA?oc=5",
+          "published_at": "2026-11-26T07:31:24+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWkJ4Z1dXNWRXTmQ5emI0VEF4b2FsMkcxNUNpRjB6N2tFNmNKUzZzbmhORHhTQ1hsNS1BT2JFTzJrQ01aQjk3dS1vVWZaQ3pMV3A2WUFRODJsNFBBN1c4a25VbHZkY2dqVzJMTWp2ZVRxbmZNQnNodWlnTjMxWG1jQWJjMWlZd2h4Tm14QTNJQ3VSNkJPbTF2aUNvdmlENzExR1kwSnFHRHdfOUoxakZTOERmRGl6d9IBuwFBVV95cUxPV051MjYwaUJXZ2pzLW90aTJ0enhCSDdWbTd4eGZaWU4xWTBhMTFsZGxnbUZveHF3b3JIbDZPU284ZXNKZXJWek5vVVlidlQyQlBVOEJ6NDcyRlNPSkF4cG02dE9Vbm1Bb0Z3MGxaUmp0MlJNVVhmZm9iaE1vM3UyQzhUYkUydzFuSWVLNk81WXhKdlpudnJLakNIc29uQWNHS0diUTQ4czJZZF9FTDFTdG5LdkxGeEJtVUJF?oc=5",
+          "published_at": "2026-11-26T08:07:42+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWkJ4Z1dXNWRXTmQ5emI0VEF4b2FsMkcxNUNpRjB6N2tFNmNKUzZzbmhORHhTQ1hsNS1BT2JFTzJrQ01aQjk3dS1vVWZaQ3pMV3A2WUFRODJsNFBBN1c4a25VbHZkY2dqVzJMTWp2ZVRxbmZNQnNodWlnTjMxWG1jQWJjMWlZd2h4Tm14QTNJQ3VSNkJPbTF2aUNvdmlENzExR1kwSnFHRHdfOUoxakZTOERmRGl6d9IBuwFBVV95cUxPV051MjYwaUJXZ2pzLW90aTJ0enhCSDdWbTd4eGZaWU4xWTBhMTFsZGxnbUZveHF3b3JIbDZPU284ZXNKZXJWek5vVVlidlQyQlBVOEJ6NDcyRlNPSkF4cG02dE9Vbm1Bb0Z3MGxaUmp0MlJNVVhmZm9iaE1vM3UyQzhUYkUydzFuSWVLNk81WXhKdlpudnJLakNIc29uQWNHS0diUTQ4czJZZF9FTDFTdG5LdkxGeEJtVUJF?oc=5",
+      "first_reported_at": "2026-11-26T08:07:42+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-11-28T23:57:03.973333+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "indonesia flood dead",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "8af617be3645",
+      "title": "Egyptians mourn, demand accountability after deadly tanker explosion kills 31",
+      "summary": "Egyptians mourn, demand accountability after deadly tanker explosion kills 31 Reuters",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 51.4,
+      "published_at": "2026-11-26T15:55:43+00:00",
+      "source_count": 1,
       "reasons": [
         "reported fatalities",
         "significant accident with human impact"
       ],
       "sources": [
-        {
-          "name": "The National",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ1pLMjJUWDRUUmlmWmk4ZzVNeWxzVUVWSXZKQm1STWdUdWxSRVJjLXJ0c2Nvd3VfNlhjQnhyXy1hYVJGb2h3T0g3cGZmR1YzTnJMdkxZTnF1OXk5ZnpxaDFfMlFtb195bV9HMVVubkhLdW9LZmI1ZDREaE5ib0NNNk5nWnVwYnRhcjRSV2V2R3EydXJBQTRaeTE0Nkd1Zjc5ZldDcmhfekRGaV9SWUE?oc=5",
-          "published_at": "2026-11-26T18:17:58+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "The New Arab",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMW5MWWFBVnJOQVFVSGZ5R18xN1J5dHl6WTRjbmlIUzVpbGFtTlFTTDVSbEsyVDVkVEpPUmlKaVVuYW9xbzhrRVh1TlQwMUhnWjFGSkRCMFJzOUtRYUVpVll2dDZIZU5aNzV3dVRXRkJNU2VvMndnRGpUYVU1SmwtcFdhU3hJWXFneWlDdlhxa3NOekJWbV9sRtIBmAFBVV95cUxOMW5MWWFBVnJOQVFVSGZ5R18xN1J5dHl6WTRjbmlIUzVpbGFtTlFTTDVSbEsyVDVkVEpPUmlKaVVuYW9xbzhrRVh1TlQwMUhnWjFGSkRCMFJzOUtRYUVpVll2dDZIZU5aNzV3dVRXRkJNU2VvMndnRGpUYVU1SmwtcFdhU3hJWXFneWlDdlhxa3NOekJWbV9sRg?oc=5",
-          "published_at": "2026-11-26T14:35:19+00:00",
-          "paywalled": false
-        },
         {
           "name": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRTl5WjBUX0txaW41ckZVaWczbF8wYjRPTXlTX19BNFpYai1lOU5PbHNKY0RxODBydy0tVjBtWFZ1T0RYVHB1RDI0YmhELVFpSDNoMk1KYWZua2RyU0VmWENQVV9NZG11MzFJSmhlX3ZUMk4yNmV2SG1GRnUtMlowbS1IYmFnb2FSb2pZdFlwN3hTSUd3aVM2VEhtZDVDYXZsMGRQN2NiNjFYNGxKV2RFZG5yem1Mcks1V3VsUDc0Y2tnRzQ?oc=5",
@@ -204,20 +322,20 @@
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMW5MWWFBVnJOQVFVSGZ5R18xN1J5dHl6WTRjbmlIUzVpbGFtTlFTTDVSbEsyVDVkVEpPUmlKaVVuYW9xbzhrRVh1TlQwMUhnWjFGSkRCMFJzOUtRYUVpVll2dDZIZU5aNzV3dVRXRkJNU2VvMndnRGpUYVU1SmwtcFdhU3hJWXFneWlDdlhxa3NOekJWbV9sRtIBmAFBVV95cUxOMW5MWWFBVnJOQVFVSGZ5R18xN1J5dHl6WTRjbmlIUzVpbGFtTlFTTDVSbEsyVDVkVEpPUmlKaVVuYW9xbzhrRVh1TlQwMUhnWjFGSkRCMFJzOUtRYUVpVll2dDZIZU5aNzV3dVRXRkJNU2VvMndnRGpUYVU1SmwtcFdhU3hJWXFneWlDdlhxa3NOekJWbV9sRg?oc=5",
-      "first_reported_at": "2026-11-26T18:17:58+00:00",
+      "lead_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRTl5WjBUX0txaW41ckZVaWczbF8wYjRPTXlTX19BNFpYai1lOU5PbHNKY0RxODBydy0tVjBtWFZ1T0RYVHB1RDI0YmhELVFpSDNoMk1KYWZua2RyU0VmWENQVV9NZG11MzFJSmhlX3ZUMk4yNmV2SG1GRnUtMlowbS1IYmFnb2FSb2pZdFlwN3hTSUd3aVM2VEhtZDVDYXZsMGRQN2NiNjFYNGxKV2RFZG5yem1Mcks1V3VsUDc0Y2tnRzQ?oc=5",
+      "first_reported_at": "2026-11-26T15:55:43+00:00",
       "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-11-28T23:02:04.467819+00:00",
-          "source_count": 3
+          "at": "2026-11-28T23:57:03.973333+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "shock egypt explosion",
+        "search_query": "egyptians explosion mourn",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -253,6 +371,10 @@
       "coverage_history": [
         {
           "at": "2026-11-28T23:02:04.467819+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-11-28T23:57:03.973333+00:00",
           "source_count": 1
         }
       ],
@@ -296,6 +418,10 @@
         {
           "at": "2026-11-28T23:02:04.467819+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-11-28T23:57:03.973333+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -338,6 +464,10 @@
         {
           "at": "2026-11-28T23:02:04.467819+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-11-28T23:57:03.973333+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -377,10 +507,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-11-28T13:02:18.794325+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-11-28T13:57:07.941025+00:00",
           "source_count": 1
@@ -424,6 +550,10 @@
         {
           "at": "2026-11-28T23:02:04.467819+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-11-28T23:57:03.973333+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -444,7 +574,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 44.1,
-      "published_at": "2026-11-28T11:03:00+00:00",
+      "published_at": "2026-11-28T17:01:05+00:00",
       "source_count": 1,
       "reasons": [
         "high-impact event",
@@ -454,17 +584,21 @@
         {
           "name": "AP News",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObVFvS2xpcXJWVGpPVXF6Ti1QTXkzWVhqNjF0Zy1NZVJ4bUhaRDVPbnB2NjBEcFF0WkwzQmhQMFZDaGtkNmJDandFYkFOUG56al9MQUhoaHdybXNvZ1dHZXhVeDVGaDdPdjlWd0N2OGNQaFhNU2ZoZmlfU1llVVRwY0FtTkhaMTlTUmhnMENnbWJYTGFsYmV6ZmNHNA?oc=5",
-          "published_at": "2026-11-28T11:03:00+00:00",
+          "published_at": "2026-11-28T17:01:05+00:00",
           "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObVFvS2xpcXJWVGpPVXF6Ti1QTXkzWVhqNjF0Zy1NZVJ4bUhaRDVPbnB2NjBEcFF0WkwzQmhQMFZDaGtkNmJDandFYkFOUG56al9MQUhoaHdybXNvZ1dHZXhVeDVGaDdPdjlWd0N2OGNQaFhNU2ZoZmlfU1llVVRwY0FtTkhaMTlTUmhnMENnbWJYTGFsYmV6ZmNHNA?oc=5",
       "first_reported_at": "2026-11-28T11:03:00+00:00",
-      "update_count": 0,
-      "updated": false,
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-11-28T23:02:04.467819+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-11-28T23:57:03.973333+00:00",
           "source_count": 1
         }
       ],
@@ -472,6 +606,64 @@
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "uk wwii pandemic",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "447845e246ab",
+      "title": "South Korea’s central bank raises key interest rate to fight inflation",
+      "summary": "South Korea’s central bank raises key interest rate to fight inflation AP News",
+      "image": "",
+      "category": "World",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 42.4,
+      "published_at": "2026-11-26T06:06:13+00:00",
+      "source_count": 3,
+      "reasons": [
+        "significant public impact",
+        "3 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVGdNcTZ3YU1jUlFzdHFWalJWYzlUSzRuRkFsc3dBbXV1QmRoaW05cGdRYndKWi1vWkQzUVFockJQWjhOZFJKcEp4akY2OEVHdldkbWtoUGk4Wm52TnkxUXRqZ2FPc3JpVEdQV3lXREdSNTlaV0d2Yl9pYVQ3TG5mdzRvemF3MWkxRmdsb25DRGxWSWxTTXltNzM1TGVUNFEtUmt1S1ZhR01RdVJ0?oc=5",
+          "published_at": "2026-11-26T04:09:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSTJjdUdXNzZ0QVUtZS1QMGowZkw1ellJM1ZkZUMzYVQ1OVp5ME5vQnRTMHgyYm9YVFRxcm11TkdSUmJ6RV9nYlY0YnkzZnhuNkNWa0g0MmNQVDhNMTRiYVN0M1lUbERad1Rqb1h0U3BCa2RJam5DVXBXUk8zNy1CNDlVaXQwRE56Ykl6NjhXTy1Bc21Lbm1sc214UlNVLUdOajVQWlprbG1mRnlIQVNyaWpNSDFBa0Fo?oc=5",
+          "published_at": "2026-11-26T01:05:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTW9UQ1JfVnlQTzVzV1lDUEhkZ1VzaVVuNnlGclhleUZPNmJjUEl6aUpiQTB4bDhmdFRxakQ4N0s3NGRWOE1vbjhvTDMwY1dqb0w2NzZTQXBRRDJ1V1ZmaVhiaWM5UGtjQ2hIMjBJWVM1a0d1ZTFlWWdfRlFTRTJaZDA4Yl9sZmVvS213OFdpOWxuMnBKajl5RzF1OHI0NlF4c0s3QnAzMmFLeEEtN3Z2Q0xhWV9ESWFFWUHSAb8BQVVfeXFMTzcxaWxLMDRRY1A3aWNxZFFIdGNtNHEzcGR0aFJjME9Xb2NvTWp4NTd6SlZHOUFreldKQUg2R3hJWmxvS0Rsck1WancydVVSTFpMV0hhUk9xaHplUkd6Q01pRkJlMWlWcWFHYVI0QW9LNll3cUVNMjlIM1RVTzRNdkc5ZlJ0OHA2dTZtSmtEdFhkRkRtdmQxZlBldDRxVWtCRzZPMXIwR2FYeVFoMmp2N1FFMlo0VUxKT0VKUG94TFk?oc=5",
+          "published_at": "2026-11-26T06:06:13+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVGdNcTZ3YU1jUlFzdHFWalJWYzlUSzRuRkFsc3dBbXV1QmRoaW05cGdRYndKWi1vWkQzUVFockJQWjhOZFJKcEp4akY2OEVHdldkbWtoUGk4Wm52TnkxUXRqZ2FPc3JpVEdQV3lXREdSNTlaV0d2Yl9pYVQ3TG5mdzRvemF3MWkxRmdsb25DRGxWSWxTTXltNzM1TGVUNFEtUmt1S1ZhR01RdVJ0?oc=5",
+      "first_reported_at": "2026-11-26T04:09:00+00:00",
+      "update_count": 1,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-11-28T23:02:04.467819+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-11-28T23:57:03.973333+00:00",
+          "source_count": 3
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "south korea central",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -502,7 +694,7 @@
         {
           "name": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaTNrOUM2bGxPN1JCeFAyRWhrUlJoQWN3TThQTERfMGp5ZGRXNTRWR3paSlp0NHludEZZN3ZrV0hSeFYtcUNCQlFTSlFPbWVZYTNSdUpDbzYtUXQ4OXFEdFhxeG80THotOF80X0lPNmlyRGhzVnhBMWMwZkU1WXNKa2VJOV9SZUlHUTh0WEJTdUdWNVl3czFab2h0UWV6dGVyMjNYLVdjOWZDNzZuYlJ6YjE3VF9sODRyQk5ndlJNem5xeW5SM3loRV9pcmFDYm9OUFg4R29MS0pIcTZRcURZajE5UVVQdmpP?oc=5",
-          "published_at": "2026-11-28T04:01:13+00:00",
+          "published_at": "2026-11-28T04:01:00+00:00",
           "paywalled": false
         },
         {
@@ -519,6 +711,10 @@
       "coverage_history": [
         {
           "at": "2026-11-28T23:02:04.467819+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-11-28T23:57:03.973333+00:00",
           "source_count": 3
         }
       ],
@@ -539,7 +735,7 @@
       "category": "World",
       "importance": "Notable",
       "background_only": false,
-      "score": 41.5,
+      "score": 41.7,
       "published_at": "2026-11-28T16:08:00+00:00",
       "source_count": 1,
       "reasons": [
@@ -560,6 +756,10 @@
       "coverage_history": [
         {
           "at": "2026-11-28T23:02:04.467819+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-11-28T23:57:03.973333+00:00",
           "source_count": 1
         }
       ],
@@ -616,6 +816,10 @@
         {
           "at": "2026-11-28T23:02:04.467819+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-11-28T23:57:03.973333+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -656,6 +860,10 @@
       "coverage_history": [
         {
           "at": "2026-11-28T23:02:04.467819+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-11-28T23:57:03.973333+00:00",
           "source_count": 1
         }
       ],
@@ -702,6 +910,10 @@
         {
           "at": "2026-11-28T23:02:04.467819+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-11-28T23:57:03.973333+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -709,7 +921,7 @@
         "coverage_from": null,
         "search_query": "afghan explosion school",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -750,6 +962,10 @@
         {
           "at": "2026-11-28T23:02:04.467819+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-11-28T23:57:03.973333+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -760,106 +976,22 @@
         "searched_days": 730,
         "search_status": "searched"
       }
-    },
-    {
-      "id": "34825cff9963",
-      "title": "France Outlook Cut to Negative by S&P in Pre-Election Warning",
-      "summary": "France Outlook Cut to Negative by S&P in Pre-Election Warning Bloomberg",
-      "image": "",
-      "category": "Europe/UK",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 39.1,
-      "published_at": "2026-11-27T21:55:05+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQWZXMlNNYkZqRTNXdU8yamZKc2JjQVZWMWQ1TGJueHVOZml3ckVIMXVPdlNsakdFTWY3SThWT05IZ051RWQ1amd0cF95dVdrM196UVRLdHZrVjJWNlk1V2ZrS1NRbndaLWJtUFdOXzVTTzlNSDhuNllyVnB3aUlCQUFqRmYxXzVXWnIycFBjWUpPWVVjeW9oRmFlRWwzTVhlVmY0VElWT2JPdmlad2RDMGpB?oc=5",
-          "published_at": "2026-11-27T21:55:05+00:00",
-          "paywalled": true
-        },
-        {
-          "name": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZjhJZEpaWkF6R1Rza205U2NPQ3d1MDlBT19oWHNQQlpRVnFBSUxIbU1Jc1habzBUUC1FSmp5WktnZ0tHbkY1M1VfVTRJOGpobzExRWpHTGs0TjRzTm95Wnh0OXdhRlE4SlhUX1JoSTRXR1RWbUczdFpVMjdUdkNwNDNocEw?oc=5",
-          "published_at": "2026-11-27T21:34:13+00:00",
-          "paywalled": true
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQWZXMlNNYkZqRTNXdU8yamZKc2JjQVZWMWQ1TGJueHVOZml3ckVIMXVPdlNsakdFTWY3SThWT05IZ051RWQ1amd0cF95dVdrM196UVRLdHZrVjJWNlk1V2ZrS1NRbndaLWJtUFdOXzVTTzlNSDhuNllyVnB3aUlCQUFqRmYxXzVXWnIycFBjWUpPWVVjeW9oRmFlRWwzTVhlVmY0VElWT2JPdmlad2RDMGpB?oc=5",
-      "first_reported_at": "2026-11-27T21:55:05+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-11-28T23:02:04.467819+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "france outlook cut election",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "447845e246ab",
-      "title": "South Korea’s central bank raises key interest rate to fight inflation",
-      "summary": "South Korea’s central bank raises key interest rate to fight inflation AP News",
-      "image": "",
-      "category": "World",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 38.4,
-      "published_at": "2026-11-26T04:09:00+00:00",
-      "source_count": 2,
-      "reasons": [
-        "significant public impact",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVGdNcTZ3YU1jUlFzdHFWalJWYzlUSzRuRkFsc3dBbXV1QmRoaW05cGdRYndKWi1vWkQzUVFockJQWjhOZFJKcEp4akY2OEVHdldkbWtoUGk4Wm52TnkxUXRqZ2FPc3JpVEdQV3lXREdSNTlaV0d2Yl9pYVQ3TG5mdzRvemF3MWkxRmdsb25DRGxWSWxTTXltNzM1TGVUNFEtUmt1S1ZhR01RdVJ0?oc=5",
-          "published_at": "2026-11-26T04:09:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSTJjdUdXNzZ0QVUtZS1QMGowZkw1ellJM1ZkZUMzYVQ1OVp5ME5vQnRTMHgyYm9YVFRxcm11TkdSUmJ6RV9nYlY0YnkzZnhuNkNWa0g0MmNQVDhNMTRiYVN0M1lUbERad1Rqb1h0U3BCa2RJam5DVXBXUk8zNy1CNDlVaXQwRE56Ykl6NjhXTy1Bc21Lbm1sc214UlNVLUdOajVQWlprbG1mRnlIQVNyaWpNSDFBa0Fo?oc=5",
-          "published_at": "2026-11-26T01:05:00+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVGdNcTZ3YU1jUlFzdHFWalJWYzlUSzRuRkFsc3dBbXV1QmRoaW05cGdRYndKWi1vWkQzUVFockJQWjhOZFJKcEp4akY2OEVHdldkbWtoUGk4Wm52TnkxUXRqZ2FPc3JpVEdQV3lXREdSNTlaV0d2Yl9pYVQ3TG5mdzRvemF3MWkxRmdsb25DRGxWSWxTTXltNzM1TGVUNFEtUmt1S1ZhR01RdVJ0?oc=5",
-      "first_reported_at": "2026-11-26T04:09:00+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-11-28T23:02:04.467819+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "south korea central",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
     }
   ],
   "watchlist": [],
   "context_archive": [
+    {
+      "title": "Ebola cases in DR Congo pass 11,000, with 5,387 deaths",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOHFneWtwQkdxVkhPdnVreTRPcEIwRG5aVDVfMDZuenQtZlZOREQ5NVNLSS1iNVRRbnlwd3FveXdRdzV5cUc1YUs1eHdRVEFKZFp2dlExeW5zeXl3cDlQcExZTWJUeElDSnlOcExUVlo5SEZGZjhWamMzeTZNVGdCR3paOUVaN0xJaEJGVjNBTTVZRlhLS3g2SNIBngFBVV95cUxPZjlOOGhLR2FhdFdMYk9oNWJEN0V3Q2NaMGJKcXJ4SGZRTHA5bWg3UEl3R2pVbFZIc04tSjFxX3otdFFDX2pySzhvN0NCWTJQZWxtTXhwVDU5RnZkd2hVNVUxT2NycksyNXNOMEMzWW8wNExESGJ4TURySHN5cEswMVBlNzhjZGpTLXhKVWppUS05Q3VhT1NsYTlBZjZjdw?oc=5",
+      "published_at": "2026-11-11T08:00:00+00:00"
+    },
+    {
+      "title": "Fighting in eastern Congo forces Ebola workers to evacuate, threatening outbreak response",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRDFtT0M3ampBX21sZVc4a0VHSDhwMjcwdm16S2ltOE1SUnBEN29UbmhFQVg2d0U0cmVLTVdrU3k5TS15eWNsUGZKekFqYWFUdGlkTlpWTG93ZHlEUE5CRkJYV2ZfU3lQcUpYcEpiT2g2MXN1OHJWSzhPNWdsX2hwbHJPQVlvQm41UFBNZE5ES1N1d1FMZEkybDJ0ZVp0cHRpSWVibA?oc=5",
+      "published_at": "2026-11-25T19:29:00+00:00"
+    },
     {
       "title": "Thirty-one killed in massive fire as fuel tanker crashes on Cairo highway",
       "source": "BBC",
@@ -903,6 +1035,12 @@
       "published_at": "2026-11-28T17:30:00+00:00"
     },
     {
+      "title": "UK charity honoring WWII veteran who raised millions during pandemic to be disbanded",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObVFvS2xpcXJWVGpPVXF6Ti1QTXkzWVhqNjF0Zy1NZVJ4bUhaRDVPbnB2NjBEcFF0WkwzQmhQMFZDaGtkNmJDandFYkFOUG56al9MQUhoaHdybXNvZ1dHZXhVeDVGaDdPdjlWd0N2OGNQaFhNU2ZoZmlfU1llVVRwY0FtTkhaMTlTUmhnMENnbWJYTGFsYmV6ZmNHNA?oc=5",
+      "published_at": "2026-11-28T17:01:05+00:00"
+    },
+    {
       "title": "Student-led protest against government turns violent in Albania",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbWR1RkhnZFQ4bkwtc0RrcGR1aE9Vbjd4LW1DMFNYN2RDbk81a3lkZ3lLWnl3d05BV2RLQjAtc1JwOTBoS09iVTA2RG1RR1RFczZVOFcyOFdHaTZsTkhCSW94SnNuQkFpcC1TbEhJMzFma2k0X2dad3FQZ1NaT3BRNkF3Q296Tm96SVU0?oc=5",
@@ -931,12 +1069,6 @@
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation?traffic_source=rss",
       "published_at": "2026-11-28T12:56:53+00:00"
-    },
-    {
-      "title": "UK charity honoring WWII veteran who raised millions during pandemic to be disbanded",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObVFvS2xpcXJWVGpPVXF6Ti1QTXkzWVhqNjF0Zy1NZVJ4bUhaRDVPbnB2NjBEcFF0WkwzQmhQMFZDaGtkNmJDandFYkFOUG56al9MQUhoaHdybXNvZ1dHZXhVeDVGaDdPdjlWd0N2OGNQaFhNU2ZoZmlfU1llVVRwY0FtTkhaMTlTUmhnMENnbWJYTGFsYmV6ZmNHNA?oc=5",
-      "published_at": "2026-11-28T11:03:00+00:00"
     },
     {
       "title": "Taiwan awaits local election results as China watches",
@@ -1381,12 +1513,6 @@
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONEtNTlFzQUotcXU1N1VCaXBGY0pYWnlqLWVfQ0F3WVl4YkdGMXBIZzdOczlFaFNnUUdZclhRVVlxNE5yVjhzektQSDh0YmRtaGVGQWk3UmNMbUljUjNmZ3NDMTh2dUhlNDdKMzBydnRGZ09EelN2anNjNTcyWkN5OTZkR25TUllOWjZ5SVhoVDJwZ245Q01lSVozd2dfdjRoRFhYTXo3LWtaaTgwanR2eURrMnY2ZEt5?oc=5",
       "published_at": "2026-11-25T20:40:00+00:00"
-    },
-    {
-      "title": "Fighting in eastern Congo forces Ebola workers to evacuate, threatening outbreak response",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRDFtT0M3ampBX21sZVc4a0VHSDhwMjcwdm16S2ltOE1SUnBEN29UbmhFQVg2d0U0cmVLTVdrU3k5TS15eWNsUGZKekFqYWFUdGlkTlpWTG93ZHlEUE5CRkJYV2ZfU3lQcUpYcEpiT2g2MXN1OHJWSzhPNWdsX2hwbHJPQVlvQm41UFBNZE5ES1N1d1FMZEkybDJ0ZVp0cHRpSWVibA?oc=5",
-      "published_at": "2026-11-25T19:29:00+00:00"
     },
     {
       "title": "Could renewed strikes on Hodeidah port worsen Yemen’s humanitarian crisis?",
@@ -1893,12 +2019,6 @@
       "published_at": "2026-11-12T08:00:00+00:00"
     },
     {
-      "title": "Ebola cases in DR Congo pass 11,000, with 5,387 deaths",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOHFneWtwQkdxVkhPdnVreTRPcEIwRG5aVDVfMDZuenQtZlZOREQ5NVNLSS1iNVRRbnlwd3FveXdRdzV5cUc1YUs1eHdRVEFKZFp2dlExeW5zeXl3cDlQcExZTWJUeElDSnlOcExUVlo5SEZGZjhWamMzeTZNVGdCR3paOUVaN0xJaEJGVjNBTTVZRlhLS3g2SNIBngFBVV95cUxPZjlOOGhLR2FhdFdMYk9oNWJEN0V3Q2NaMGJKcXJ4SGZRTHA5bWg3UEl3R2pVbFZIc04tSjFxX3otdFFDX2pySzhvN0NCWTJQZWxtTXhwVDU5RnZkd2hVNVUxT2NycksyNXNOMEMzWW8wNExESGJ4TURySHN5cEswMVBlNzhjZGpTLXhKVWppUS05Q3VhT1NsYTlBZjZjdw?oc=5",
-      "published_at": "2026-11-11T08:00:00+00:00"
-    },
-    {
       "title": "Can Tehran survive a ‘zero oil’ budget, if US blockade on Iran persists?",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZk10RTdpWlBNQTRoZ0dtdDJXcng3SDYtODIzYlNab0VKRFhGRVJVUHZueUE4UXpiQXNhd2RkYlgtYzFzUUVtTEZ0YV9tTlBkdHhsdzBvTi1mbHNqa2JCT200ekM1b3VyaEZocE5KU0Y1TUhpQ0lZN2hSek5YOUJJSHhIZDJzWk85VThuYmlDQnZwRXJQa1pjOFRSenFJbkRBMURuY0ZKRTJ6VW1QMXRzZ2hDVdIBuAFBVV95cUxQZDF3Rm1YU09HcC1FWEpPU0VfQTZON3hXZ21TZVJfRUIxT2ZFV1VxREJ5cXZfN3oyTnR1ZFFQckZlRkFualZodDFvLVd0alNZd2RaSXhMMlR6WVRoUzg1UWxNdFhZUlFZS2xWTFB1ZG9sYjZzWjVMU2oyaHRiQ0Z6V0U1R3N1NDZ2SU9GMFB5SVNTX1dXU0ktWC1iTjlDYXJ6V3dHUTNJWTNlMmt1RndlS3BVTUNaRUFk?oc=5",
@@ -2023,18 +2143,54 @@
     "c8da81415fb5": {
       "version": 4,
       "query": "afghan explosion school",
-      "at": "2026-11-28T23:02:04.467819+00:00",
+      "at": "2026-11-28T23:57:03.973333+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "6ee34a0c2a65": {
+      "version": 4,
+      "query": "afghanistan explosion school",
+      "at": "2026-11-28T23:57:03.973333+00:00",
       "stage": 2,
       "matched": false,
       "exhausted": false,
       "searched_days": 180
     },
-    "6ee34a0c2a65": {
+    "447845e246ab": {
       "version": 4,
-      "query": "afghanistan explosion school",
-      "at": "2026-11-28T23:02:04.467819+00:00",
-      "stage": 1,
+      "query": "south korea central",
+      "at": "2026-11-28T23:57:03.973333+00:00",
+      "stage": 3,
       "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "8af617be3645": {
+      "version": 4,
+      "query": "egyptians explosion mourn",
+      "at": "2026-11-28T23:57:03.973333+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "64e810ac5c13": {
+      "version": 4,
+      "query": "indonesia flood dead",
+      "at": "2026-11-28T23:57:03.973333+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "f381af59dc09": {
+      "version": 4,
+      "query": "ebola congo outbreak",
+      "at": "2026-11-28T23:57:03.973333+00:00",
+      "stage": 0,
+      "matched": true,
       "exhausted": false,
       "searched_days": 30
     },
@@ -2479,15 +2635,6 @@
       "exhausted": false,
       "searched_days": 30
     },
-    "447845e246ab": {
-      "version": 4,
-      "query": "south korea central",
-      "at": "2026-11-27T23:27:25.081588+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
     "ac91e1ec76d8": {
       "version": 4,
       "query": "indonesia flood hit",
@@ -2509,15 +2656,6 @@
     "1f963f04c690": {
       "version": 4,
       "query": "humanity not see safety",
-      "at": "2026-11-27T21:37:02.626027+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "8af617be3645": {
-      "version": 4,
-      "query": "egyptians explosion mourn",
       "at": "2026-11-27T21:37:02.626027+00:00",
       "stage": 3,
       "matched": false,
@@ -2587,15 +2725,6 @@
       "exhausted": true,
       "searched_days": 730
     },
-    "64e810ac5c13": {
-      "version": 4,
-      "query": "indonesia flood dead",
-      "at": "2026-11-27T18:12:14.860436+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
     "985734dc47d8": {
       "version": 4,
       "query": "cia ap cyberattack",
@@ -2649,15 +2778,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "f381af59dc09": {
-      "version": 4,
-      "query": "ebola congo outbreak",
-      "at": "2026-11-27T09:57:19.510067+00:00",
-      "stage": 0,
-      "matched": true,
-      "exhausted": false,
-      "searched_days": 30
     },
     "44a7c714cfd2": {
       "version": 4,
