@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T09:57:05.322758+00:00",
+  "generated_at": "2026-11-29T10:52:12.416173+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -86,6 +86,10 @@
         {
           "at": "2026-11-29T09:57:05.322758+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-11-29T10:52:12.416173+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -105,35 +109,38 @@
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 58.6,
-      "published_at": "2026-11-26T21:10:50+00:00",
+      "score": 53.6,
+      "published_at": "2026-11-27T00:42:52+00:00",
       "source_count": 2,
       "reasons": [
         "reported fatalities",
-        "significant accident with human impact",
-        "2 trusted sources"
+        "significant accident with human impact"
       ],
       "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVmpYcEp0ZkU2WWJBLVpYRW9wQnlvTFpLYjgtMkdnc3B4anhJZVFWSlI5Z2hocm5OSFRPLXFWQ3dnc3E2NWtjaVJzSV9HSUt4NllkWU9oWVVhZld2WGtWR1RzSU5aMXU4a3NqdUVmb2FJSl91RnBLeEdWNzR3WERDVjd4ZlVtTi05LXAwOWNWak9fUFVOSkwwWkdfdXN2eGNjR3VNRUl0aFRjLTgzUExMRW1WT1p0MUhqbTcxMGZFUDVDSUpyZVFiQnhDQ3c?oc=5",
+          "published_at": "2026-11-26T13:49:00+00:00",
+          "paywalled": false
+        },
         {
           "name": "Al Jazeera",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSVlnZUw4RDlTOHozeE16S3Y2ZkZtSmx1MURPMHhHNTNSUmZ5UnhzR0RtbXBzM1NiTDlXejI2YjBiYm5fQzBsNkNkOGxQSllwQ3JJUWsxdUNRMTFjRnBiVzR4YlVaM0FoTDRGRkJJYVl5dnB1Wmw3NmM3bnJnTDlIZ0RiandFckZOTzluRjB0VGIwdEFEejd3WEgyeWY2dmRuY0JiaVRyZ2LSAa4BQVVfeXFMT2JzRFExbl8xU0JKX0VBT2dRNDU1LVlXalk0YndDc0F6OFdOSW02RmVsc3JZNmNXMnB6aHA2R1RYTzFsbk9UeS1ob0ZpYXdlWEJvMnR2OXhLeS1nTDJwRXU3VEp2cmRFUUF4dFMzdGVtZThDRXFtRGhuU21rdGhmMzF3R0RLbTNvM1plSmcwSngyTFRtZTBRemNndklEY1k5b05qbGdGeVl4RTdyQ3p3?oc=5",
           "published_at": "2026-11-26T21:10:50+00:00",
           "paywalled": false
-        },
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU2w0bC1tN2k4SU92bG9kc3U2U053dGZvZEh5WEs4U2IzRnVkRk9RdDlYSGZkekNQNy1WYmtKaHhWblI0U1F6SmxmVHJuWmhkRFJQV0xTaXRQRGFxUnd2b0tNMlNNZkszZy00cDNzazdNR1k4WElZTk5lSWNmR1dnQ1l1N2tCa1dtYmNoZmdZS21nd3NDVENDQ01XcDRCQXpocEpIeVhiMA?oc=5",
-          "published_at": "2026-11-26T18:29:00+00:00",
-          "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVmpYcEp0ZkU2WWJBLVpYRW9wQnlvTFpLYjgtMkdnc3B4anhJZVFWSlI5Z2hocm5OSFRPLXFWQ3dnc3E2NWtjaVJzSV9HSUt4NllkWU9oWVVhZld2WGtWR1RzSU5aMXU4a3NqdUVmb2FJSl91RnBLeEdWNzR3WERDVjd4ZlVtTi05LXAwOWNWak9fUFVOSkwwWkdfdXN2eGNjR3VNRUl0aFRjLTgzUExMRW1WT1p0MUhqbTcxMGZFUDVDSUpyZVFiQnhDQ3c?oc=5",
       "first_reported_at": "2026-11-26T21:10:50+00:00",
-      "update_count": 0,
-      "updated": false,
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-11-29T09:57:05.322758+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-11-29T10:52:12.416173+00:00",
           "source_count": 2
         }
       ],
@@ -154,165 +161,6 @@
         ],
         "coverage_from": "2026-11-25T21:25:14+00:00",
         "search_query": "giza cairo crash fire",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "matched"
-      }
-    },
-    {
-      "id": "2fdfb28059ab",
-      "title": "AI safety debate intensifies as researchers warn of risks, UN seeks rules",
-      "summary": "AI safety debate intensifies as researchers warn of risks, UN seeks rules Business Standard",
-      "image": "",
-      "category": "Tech",
-      "importance": "Major",
-      "background_only": false,
-      "score": 56.0,
-      "published_at": "2026-11-26T10:50:42+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event",
-        "frontier AI safety development"
-      ],
-      "sources": [
-        {
-          "name": "Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNdkxiVXoxN0tLaDd3MmRCbEJOUDg2Y3ByWExrSTREMjVFWWVmSW5faGtmVDJ1ZHZaZ3gwVHhRUHRiV1BKVU5CNGVCeEQ4Z01aVDdkampTbU92M2JlQlNHUHJ2NlhEaUhzMGZXb0E1MVdNR2xyQjJxVWl3VFUtY0thUjVuR0gtVzRRYjg2NFZSOWRSVHd6ajdJaTg4WDIxXzhyTktJdGNmNzNKZW44ekJPWTdmWnJOUW5RSXhCTE9kWENKZ18yMW9CZzkwRDRESlpqVHEyclJYU3R4blFXaklWakRtaHBTTjBERWMyY3c1QzBXOUHSAfgBQVVfeXFMT1FYYmQ5Q1l4LTYta1djTXBzcGdMM2R3V0diemxfZ2hNNHNVb0c2YWQ3S1JMR1VrMWlWV2JtaVF0LXhrRURTMmRLWXdlSHY3RW12X2swWEFiODhFU3R5bGdVSGtfLWFjLVQ0XzloMGhFbXpfRWxQM01JUTdyOTN0aUtMYl9tby14aFJsWUFiN0JscDk5QnBSVVcwY0RId1NVQ200Y2V2Nk8tWThJeHltVHZmX2VXT3BlR0ZVUExmQnkyb3dqN0xSamFNb1plYkpTOGFlOU9YSjdLelp3OHlaQzMyeGRxVjNNUUJHZW9TVDBrQXNrT2JMMU0?oc=5",
-          "published_at": "2026-11-26T10:50:42+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNdkxiVXoxN0tLaDd3MmRCbEJOUDg2Y3ByWExrSTREMjVFWWVmSW5faGtmVDJ1ZHZaZ3gwVHhRUHRiV1BKVU5CNGVCeEQ4Z01aVDdkampTbU92M2JlQlNHUHJ2NlhEaUhzMGZXb0E1MVdNR2xyQjJxVWl3VFUtY0thUjVuR0gtVzRRYjg2NFZSOWRSVHd6ajdJaTg4WDIxXzhyTktJdGNmNzNKZW44ekJPWTdmWnJOUW5RSXhCTE9kWENKZ18yMW9CZzkwRDRESlpqVHEyclJYU3R4blFXaklWakRtaHBTTjBERWMyY3c1QzBXOUHSAfgBQVVfeXFMT1FYYmQ5Q1l4LTYta1djTXBzcGdMM2R3V0diemxfZ2hNNHNVb0c2YWQ3S1JMR1VrMWlWV2JtaVF0LXhrRURTMmRLWXdlSHY3RW12X2swWEFiODhFU3R5bGdVSGtfLWFjLVQ0XzloMGhFbXpfRWxQM01JUTdyOTN0aUtMYl9tby14aFJsWUFiN0JscDk5QnBSVVcwY0RId1NVQ200Y2V2Nk8tWThJeHltVHZmX2VXT3BlR0ZVUExmQnkyb3dqN0xSamFNb1plYkpTOGFlOU9YSjdLelp3OHlaQzMyeGRxVjNNUUJHZW9TVDBrQXNrT2JMMU0?oc=5",
-      "first_reported_at": "2026-11-26T10:50:42+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-11-29T06:22:00.574524+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-11-29T07:12:38.754247+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-11-29T08:07:10.467764+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-11-29T09:02:28.867890+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-11-29T09:57:05.322758+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "ai un safety",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "f381af59dc09",
-      "title": "Ebola outbreak in Congo reaches 12,000 cases as violence forces some responders to evacuate",
-      "summary": "Ebola outbreak in Congo reaches 12,000 cases as violence forces some responders to evacuate myMotherLode.com",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 55.0,
-      "published_at": "2026-11-26T15:22:26+00:00",
-      "source_count": 3,
-      "reasons": [
-        "high-impact event",
-        "record institutional or health trend"
-      ],
-      "sources": [
-        {
-          "name": "CBC",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Cdk1qbkU5dEpLRVNybXVHcU1LNGdGQngxRGwwUzk1WG9KWVUzRWROM04yUXhaZjViazBISWptSkg2SFNubG56TEFQYUZBY3A0NjFxWFowNUNDemMyNktFQmRWU0RRTmdyTkxfLUY1ZV83b2FTQ0NKdlVKQmM?oc=5",
-          "published_at": "2026-11-26T15:22:26+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "myMotherLode.com",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZnJiUDZYRXlfejBQWXhEQmJaOXVaOER1a1dCQUdzUFZ6N3NlYk9FM2VqM0c0WC1IX3hkWXdSNnFrMkhQeTBmTlIzQUVxSTJIYmRteFpKdGpLdnRNOC0zekRrazcxcWZERmNzaU80d3lrMWNQRnQyNWxyWDRYYk1jaGhUQURrM1BTVDl1SmNCa3AtQkgzMURYUHJfcllCSjAzSm5BaHNUZUxrSkUyOTg4SE44UHNLTTNMS0RvbkZDRTNHeGY4SENoVElNX2Q4U2djZWFTMWl6ZlnSAd4BQVVfeXFMT2lNUENQXzFhc3dpVTZXc0FqRW5PWjAxQjUxRktFNXRaeUpiR2hzTGNaZHc4ZGN3Uy1DemMyVEw0LVpxZ2Y3TW1HUzk4RDJQSmdYeXhZX0dWbDdoZkJoeU5Ta1VOcGJOSlJDNnJ0aGE3TEJpY1U2N01GNkJYeFVSbGZyQV8tWVJ0RjRuSUc2ekFPQ21fLVdnS1dFU0V5SGg2aTZGNURiVHhReWtwUzE1d216M3Nzc0tHNXFNYy01cWNUcnVEc3RYOW9ROTNzT2VodnpuLUVWbmJrdnRiQ3N3?oc=5",
-          "published_at": "2026-11-26T13:42:56+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYWdwNlBqY19VYm5aNUJmMk1vUHRSbHhJeDRYeDA2M2htUDhGTU9rOGlrbGhkelJUV1hDbGo4eVMyY2pPdWpvNWlZSTZEaDV2TlJkRjFkTkhzWG9XVkp5Y3JOTjJEYXI0OFpVUlhPek5aZFVUY29EN1FsNVMxTkVGWkxnWTNOMlZxSG9RU1ZzNVVBaGUxa1MzMno4bmNQNVF5ZDZzYmRBVEZXZTZEWVQwWWtrVmJpX3l6ZzgtQ19GYW1CZlJDMmJ3SVExbzBKLUlQZm5SU3NXVXNxTEdkWWc?oc=5",
-          "published_at": "2026-11-26T10:33:40+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZnJiUDZYRXlfejBQWXhEQmJaOXVaOER1a1dCQUdzUFZ6N3NlYk9FM2VqM0c0WC1IX3hkWXdSNnFrMkhQeTBmTlIzQUVxSTJIYmRteFpKdGpLdnRNOC0zekRrazcxcWZERmNzaU80d3lrMWNQRnQyNWxyWDRYYk1jaGhUQURrM1BTVDl1SmNCa3AtQkgzMURYUHJfcllCSjAzSm5BaHNUZUxrSkUyOTg4SE44UHNLTTNMS0RvbkZDRTNHeGY4SENoVElNX2Q4U2djZWFTMWl6ZlnSAd4BQVVfeXFMT2lNUENQXzFhc3dpVTZXc0FqRW5PWjAxQjUxRktFNXRaeUpiR2hzTGNaZHc4ZGN3Uy1DemMyVEw0LVpxZ2Y3TW1HUzk4RDJQSmdYeXhZX0dWbDdoZkJoeU5Ta1VOcGJOSlJDNnJ0aGE3TEJpY1U2N01GNkJYeFVSbGZyQV8tWVJ0RjRuSUc2ekFPQ21fLVdnS1dFU0V5SGg2aTZGNURiVHhReWtwUzE1d216M3Nzc0tHNXFNYy01cWNUcnVEc3RYOW9ROTNzT2VodnpuLUVWbmJrdnRiQ3N3?oc=5",
-      "first_reported_at": "2026-11-27T11:09:10+00:00",
-      "update_count": 2,
-      "updated": true,
-      "coverage_history": [
-        {
-          "at": "2026-11-29T03:37:24.095383+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T04:32:13.953500+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T05:27:11.801655+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T06:22:00.574524+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T07:12:38.754247+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T08:07:10.467764+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T09:02:28.867890+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-11-29T09:57:05.322758+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Ebola cases in DR Congo pass 11,000, with 5,387 deaths",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOHFneWtwQkdxVkhPdnVreTRPcEIwRG5aVDVfMDZuenQtZlZOREQ5NVNLSS1iNVRRbnlwd3FveXdRdzV5cUc1YUs1eHdRVEFKZFp2dlExeW5zeXl3cDlQcExZTWJUeElDSnlOcExUVlo5SEZGZjhWamMzeTZNVGdCR3paOUVaN0xJaEJGVjNBTTVZRlhLS3g2SNIBngFBVV95cUxPZjlOOGhLR2FhdFdMYk9oNWJEN0V3Q2NaMGJKcXJ4SGZRTHA5bWg3UEl3R2pVbFZIc04tSjFxX3otdFFDX2pySzhvN0NCWTJQZWxtTXhwVDU5RnZkd2hVNVUxT2NycksyNXNOMEMzWW8wNExESGJ4TURySHN5cEswMVBlNzhjZGpTLXhKVWppUS05Q3VhT1NsYTlBZjZjdw?oc=5",
-            "published_at": "2026-11-11T08:00:00+00:00"
-          },
-          {
-            "title": "Fighting in eastern Congo forces Ebola workers to evacuate, threatening outbreak response",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRDFtT0M3ampBX21sZVc4a0VHSDhwMjcwdm16S2ltOE1SUnBEN29UbmhFQVg2d0U0cmVLTVdrU3k5TS15eWNsUGZKekFqYWFUdGlkTlpWTG93ZHlEUE5CRkJYV2ZfU3lQcUpYcEpiT2g2MXN1OHJWSzhPNWdsX2hwbHJPQVlvQm41UFBNZE5ES1N1d1FMZEkybDJ0ZVp0cHRpSWVibA?oc=5",
-            "published_at": "2026-11-25T19:29:00+00:00"
-          },
-          {
-            "title": "Congo's Ebola cases exceed 12,000 as responders struggle to contain outbreak",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUkt4SEJRQUV2dDAxRi1DbDRsOXlhVWhfNVZvRTRzbDhTYzN0R1JiN0tUbFVpMGF1LTlweUtaRTVySVphaDVRdTBJNmZhdzRMVUt0cTc0c0FPOTJuc3RMYTEyOTJZM3B0bnBJdm9PRGtIMk9LUHk4dXhrRnV0OE1zSDRtRTNlWXFOanJlQnNYbHBERUNfdDhMc2c0SGFFX1JnSnNIWWNvTjQwSUpRWVdlTE1DOElDVXhKRTROUUhOM0lxbVozZ01PN1F3eDZldXQ3dUtNVXhlMA?oc=5",
-            "published_at": "2026-11-26T05:29:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-11-11T08:00:00+00:00",
-        "search_query": "ebola congo outbreak",
         "search_days": 730,
         "searched_days": 30,
         "search_status": "matched"
@@ -389,6 +237,10 @@
         {
           "at": "2026-11-29T09:57:05.322758+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-11-29T10:52:12.416173+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -408,33 +260,21 @@
       }
     },
     {
-      "id": "30cef053c152",
-      "title": "Shock and anger in Egypt after tanker explosion kills 31 people",
-      "summary": "Shock and anger in Egypt after tanker explosion kills 31 people The New Arab",
+      "id": "8af617be3645",
+      "title": "Egyptians mourn, demand accountability after deadly tanker explosion kills 31",
+      "summary": "Egyptians mourn, demand accountability after deadly tanker explosion kills 31 Reuters",
       "image": "",
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 52.1,
-      "published_at": "2026-11-26T18:17:58+00:00",
-      "source_count": 3,
+      "score": 51.4,
+      "published_at": "2026-11-26T15:55:43+00:00",
+      "source_count": 1,
       "reasons": [
         "reported fatalities",
         "significant accident with human impact"
       ],
       "sources": [
-        {
-          "name": "The National",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ1pLMjJUWDRUUmlmWmk4ZzVNeWxzVUVWSXZKQm1STWdUdWxSRVJjLXJ0c2Nvd3VfNlhjQnhyXy1hYVJGb2h3T0g3cGZmR1YzTnJMdkxZTnF1OXk5ZnpxaDFfMlFtb195bV9HMVVubkhLdW9LZmI1ZDREaE5ib0NNNk5nWnVwYnRhcjRSV2V2R3EydXJBQTRaeTE0Nkd1Zjc5ZldDcmhfekRGaV9SWUE?oc=5",
-          "published_at": "2026-11-26T18:17:58+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "The New Arab",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZzhIVVdTbE0tTndLYXBvRXhqN2RINF9HYzRFSGZwVGJPN3VCZlY3ajViSFR2eHZ2eHlOX3htUE8xUmp1Tkw2aTBXaEZnaURWemNWdjdsZW03andPb0EySVl1dHZ0U3NfUkRFckh0a0FqVFY3OVhCSG9LOHEzazZmcWdlZ054WTB3WnRxRVVZY3YtQ0nSAZgBQVVfeXFMTjFuTFlhQVZyTkFRVUhmeUdfMTdSeXR5elk0Y25pSFM1aWxhbU5RU0w1UmxLMlQ1ZFRKT1JpSmlVbmFvcW84a0VYdU5UMDFIZ1oxRkpEQjBSczlLUWFFaVZZdnQ2SGVOWjc1d3VUV0ZCTVNlbzJ3Z0RqVGFVNUpsLXBXYVN4SVlxZ3lpQ3ZYcWtzTnpCVm1fbEY?oc=5",
-          "published_at": "2026-11-26T14:37:01+00:00",
-          "paywalled": false
-        },
         {
           "name": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRTl5WjBUX0txaW41ckZVaWczbF8wYjRPTXlTX19BNFpYai1lOU5PbHNKY0RxODBydy0tVjBtWFZ1T0RYVHB1RDI0YmhELVFpSDNoMk1KYWZua2RyU0VmWENQVV9NZG11MzFJSmhlX3ZUMk4yNmV2SG1GRnUtMlowbS1IYmFnb2FSb2pZdFlwN3hTSUd3aVM2VEhtZDVDYXZsMGRQN2NiNjFYNGxKV2RFZG5yem1Mcks1V3VsUDc0Y2tnRzQ?oc=5",
@@ -442,43 +282,151 @@
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZzhIVVdTbE0tTndLYXBvRXhqN2RINF9HYzRFSGZwVGJPN3VCZlY3ajViSFR2eHZ2eHlOX3htUE8xUmp1Tkw2aTBXaEZnaURWemNWdjdsZW03andPb0EySVl1dHZ0U3NfUkRFckh0a0FqVFY3OVhCSG9LOHEzazZmcWdlZ054WTB3WnRxRVVZY3YtQ0nSAZgBQVVfeXFMTjFuTFlhQVZyTkFRVUhmeUdfMTdSeXR5elk0Y25pSFM1aWxhbU5RU0w1UmxLMlQ1ZFRKT1JpSmlVbmFvcW84a0VYdU5UMDFIZ1oxRkpEQjBSczlLUWFFaVZZdnQ2SGVOWjc1d3VUV0ZCTVNlbzJ3Z0RqVGFVNUpsLXBXYVN4SVlxZ3lpQ3ZYcWtzTnpCVm1fbEY?oc=5",
-      "first_reported_at": "2026-11-26T21:10:50+00:00",
-      "update_count": 1,
-      "updated": true,
+      "lead_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRTl5WjBUX0txaW41ckZVaWczbF8wYjRPTXlTX19BNFpYai1lOU5PbHNKY0RxODBydy0tVjBtWFZ1T0RYVHB1RDI0YmhELVFpSDNoMk1KYWZua2RyU0VmWENQVV9NZG11MzFJSmhlX3ZUMk4yNmV2SG1GRnUtMlowbS1IYmFnb2FSb2pZdFlwN3hTSUd3aVM2VEhtZDVDYXZsMGRQN2NiNjFYNGxKV2RFZG5yem1Mcks1V3VsUDc0Y2tnRzQ?oc=5",
+      "first_reported_at": "2026-11-26T15:55:43+00:00",
+      "update_count": 0,
+      "updated": false,
       "coverage_history": [
         {
-          "at": "2026-11-29T05:27:11.801655+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-11-29T06:22:00.574524+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-11-29T07:12:38.754247+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-11-29T08:07:10.467764+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-11-29T09:02:28.867890+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-11-29T09:57:05.322758+00:00",
-          "source_count": 3
+          "at": "2026-11-29T10:52:12.416173+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "shock egypt explosion",
+        "search_query": "egyptians explosion mourn",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 730,
         "search_status": "searched"
+      }
+    },
+    {
+      "id": "cf7748e353eb",
+      "title": "Egyptian authorities arrest motorist over tanker crash that killed 31",
+      "summary": "Egyptian authorities arrest motorist over tanker crash that killed 31 BBC",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 50.2,
+      "published_at": "2026-11-26T12:16:06+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwUGVkZU5HZHFBb1lzaTdPaUlqOUtqSWNXYWJkaG1iOGU4RmotelctbXNteENGR21ZTTdtOF81SkpwNEttRURTSHNHT0pEb1VGbWt5Q281djNpcmc?oc=5",
+          "published_at": "2026-11-26T12:16:06+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwUGVkZU5HZHFBb1lzaTdPaUlqOUtqSWNXYWJkaG1iOGU4RmotelctbXNteENGR21ZTTdtOF81SkpwNEttRURTSHNHT0pEb1VGbWt5Q281djNpcmc?oc=5",
+      "first_reported_at": "2026-11-26T12:16:06+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-11-29T08:07:10.467764+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-11-29T09:02:28.867890+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-11-29T09:57:05.322758+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-11-29T10:52:12.416173+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "egyptian crash authorities",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "0939226fa2db",
+      "title": "Bondi Beach attack hero receives Australia's highest bravery award",
+      "summary": "Bondi Beach attack hero receives Australia's highest bravery award Reuters",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 48.7,
+      "published_at": "2026-11-29T10:38:29+00:00",
+      "source_count": 3,
+      "reasons": [
+        "high-impact event",
+        "3 trusted sources",
+        "broad recent coverage"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa1hJRFd3OHFRdXN1VlluNVQ3MEFpbElTbl9hQzIxdjltcFIwU1JKdTY0S1EtVXItb1JVc2x4ZHRvcDAzQU94OWZFZjc3cUVhd29vMTF6UjUtcUdEem5uVHlJRjVmTzBsWEpWMHZqQXJmMEcxTjlxbkNyWFhraXhFejgwTmZzM2ltRFdaOFNwWWtYRVVNOWpxTTlhWk1DWFp5UVlHYXR0MWRoYWFzM2t6RjF3Y0hTWGttTE5uVg?oc=5",
+          "published_at": "2026-11-28T23:34:13+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41STVlZW9KSVpkeWt2TWxnYmd1NmxtOTRwb0dqTVppamxRYWg2d051QWhxa2J6SlppTGREOWloOUlMUDlfOXNMTlUyV1ZDdXVtWFdzMlVoSzNBSDQ?oc=5",
+          "published_at": "2026-11-29T05:44:25+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award?traffic_source=rss",
+          "published_at": "2026-11-29T10:38:29+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa1hJRFd3OHFRdXN1VlluNVQ3MEFpbElTbl9hQzIxdjltcFIwU1JKdTY0S1EtVXItb1JVc2x4ZHRvcDAzQU94OWZFZjc3cUVhd29vMTF6UjUtcUdEem5uVHlJRjVmTzBsWEpWMHZqQXJmMEcxTjlxbkNyWFhraXhFejgwTmZzM2ltRFdaOFNwWWtYRVVNOWpxTTlhWk1DWFp5UVlHYXR0MWRoYWFzM2t6RjF3Y0hTWGttTE5uVg?oc=5",
+      "first_reported_at": "2026-11-29T05:44:25+00:00",
+      "update_count": 1,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-11-29T08:07:10.467764+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-11-29T09:02:28.867890+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-11-29T09:57:05.322758+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-11-29T10:52:12.416173+00:00",
+          "source_count": 3
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Australia's capital to join gun buyback in response to Bondi Beach attack, Albanese says",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPenRaNnd1U3ozM1hRTE9jTG9vcGlvc2xHUjBVRTVaVTBaOUx3MHgtX0NBZGVnX2dDOXRROTRIOG43dm9tNjhySG84a2ZYVjNEZmh6VnQ3cXZ6bXBzbTJFSGdKOUIzSTBOWlhLeEZWMXBvT3M0Mk5YMWZ6Y01pSE5hbDNNMnNVZ01MS2YyQ1F5WVVyU3FNcnlkQkVLVG1NbGw1Q3BDQWEwcWVDendMcDgxY1dSdzZKUHRlREJRQzA1ZFRtNzByejFLenBOUDg?oc=5",
+            "published_at": "2026-08-21T07:00:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-08-21T07:00:00+00:00",
+        "search_query": "bondi beach australia",
+        "search_days": 730,
+        "searched_days": 180,
+        "search_status": "matched"
       }
     },
     {
@@ -489,13 +437,13 @@
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 50.7,
+      "score": 47.7,
       "published_at": "2026-11-29T04:19:26+00:00",
       "source_count": 3,
       "reasons": [
         "high-impact event",
         "3 trusted sources",
-        "rapid cross-source coverage"
+        "broad recent coverage"
       ],
       "sources": [
         {
@@ -505,7 +453,7 @@
           "paywalled": false
         },
         {
-          "name": "Bloomberg",
+          "name": "Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMGo2aFkxSF9NMEJXV01UdldqU2MwSHRWWm44dzJ5NldkMllBRlJGeHFrc3VfMW9kQkphTGUxdFFjQ1NVQzM5QWIycjRmTUdIbk54SkFpamlVMG5xalN2SDZ0SjhsRUREeWpTTktSUEVHYXBDVTd0Yzh0Y3RDUE5wd1VCUUVzUUc5YS1ta2tYWkhCQ080OThzN3Q2dVdIcXVOY2lDeTkwZ1FieW5SZXZUQTBLdw?oc=5",
           "published_at": "2026-11-29T03:34:00+00:00",
           "paywalled": true
@@ -549,6 +497,10 @@
         {
           "at": "2026-11-29T09:57:05.322758+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-11-29T10:52:12.416173+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -566,13 +518,13 @@
             "published_at": "2026-11-26T05:02:00+00:00"
           },
           {
-            "title": "Taiwan votes in local elections as China sends warplanes, lambastes Taipei candidate",
+            "title": "Ruling party makes gains in Taiwan local elections watched by China",
             "source": "Reuters",
             "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0hYazFSNFdJenpCQmdWUUh0cUZOTHhJWm5hYnB4ampiMXJRamNxVGtST2NuTV9rS2hjUHFUWElIUjhtX3VlZFlWTkpBOWh5SmJkNGdJd1VFVFFWSmR4LURfQUx0ZDVmWnk3MEpuc3hMN0QwaXFwYnZMc3kteEJpWUduWWNITVkwNTJGaGVRSWdHNVNyNjhn?oc=5",
             "published_at": "2026-11-28T00:01:00+00:00"
           },
           {
-            "title": "Ruling party makes gains in Taiwan local elections watched by China",
+            "title": "Taiwan votes in local elections as China sends warplanes, lambastes Taipei candidate",
             "source": "Reuters",
             "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0hYazFSNFdJenpCQmdWUUh0cUZOTHhJWm5hYnB4ampiMXJRamNxVGtST2NuTV9rS2hjUHFUWElIUjhtX3VlZFlWTkpBOWh5SmJkNGdJd1VFVFFWSmR4LURfQUx0ZDVmWnk3MEpuc3hMN0QwaXFwYnZMc3kteEJpWUduWWNITVkwNTJGaGVRSWdHNVNyNjhn?oc=5",
             "published_at": "2026-11-28T00:01:00+00:00"
@@ -595,56 +547,6 @@
         "search_days": 730,
         "searched_days": null,
         "search_status": "matched"
-      }
-    },
-    {
-      "id": "cf7748e353eb",
-      "title": "Egyptian authorities arrest motorist over tanker crash that killed 31",
-      "summary": "Egyptian authorities arrest motorist over tanker crash that killed 31 BBC",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 50.2,
-      "published_at": "2026-11-26T12:16:06+00:00",
-      "source_count": 1,
-      "reasons": [
-        "reported fatalities",
-        "significant accident with human impact"
-      ],
-      "sources": [
-        {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwUGVkZU5HZHFBb1lzaTdPaUlqOUtqSWNXYWJkaG1iOGU4RmotelctbXNteENGR21ZTTdtOF81SkpwNEttRURTSHNHT0pEb1VGbWt5Q281djNpcmc?oc=5",
-          "published_at": "2026-11-26T12:16:06+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwUGVkZU5HZHFBb1lzaTdPaUlqOUtqSWNXYWJkaG1iOGU4RmotelctbXNteENGR21ZTTdtOF81SkpwNEttRURTSHNHT0pEb1VGbWt5Q281djNpcmc?oc=5",
-      "first_reported_at": "2026-11-26T12:16:06+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-11-29T08:07:10.467764+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-11-29T09:02:28.867890+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-11-29T09:57:05.322758+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "egyptian crash authorities",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
       }
     },
     {
@@ -675,10 +577,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-11-29T00:00:01.860860+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-11-29T00:52:08.661990+00:00",
           "source_count": 1
@@ -721,6 +619,10 @@
         },
         {
           "at": "2026-11-29T09:57:05.322758+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-11-29T10:52:12.416173+00:00",
           "source_count": 1
         }
       ],
@@ -804,6 +706,10 @@
         {
           "at": "2026-11-29T09:57:05.322758+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-11-29T10:52:12.416173+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -873,6 +779,10 @@
         {
           "at": "2026-11-29T09:57:05.322758+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-11-29T10:52:12.416173+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -881,6 +791,48 @@
         "search_query": "honduras crash bus",
         "search_days": 730,
         "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "6a833977938e",
+      "title": "Why Spain's election is so important",
+      "summary": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/502e/live/8af2aa00-ebd0-11f1-99b6-a35a62fa4264.jpg",
+      "category": "Europe/UK",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 41.8,
+      "published_at": "2026-11-29T09:13:10+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "large scale"
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-29T08:41:47+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+      "first_reported_at": "2026-11-29T09:13:10+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-11-29T10:52:12.416173+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "spain election so",
+        "search_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -913,7 +865,7 @@
           "paywalled": false
         },
         {
-          "name": "Bloomberg",
+          "name": "Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM25wZVJvWGxOdGd3a0hjTUs1d1g1SFhsSThpUlptWlpDektzQklqUk4yWU9JbTVlTjJVbUJIMmthWkFOWlFWUWhoOW95X2VpOFhTeHh6cUtvclNDVTdGM0pyd0kwbHlQZHAyVkI5aEs4aEJXUHhpY0dBaGlGM3VmRGlOaVNza0xZNXZNamxCWmFvbHExMVF0SEtWX1NQVkdSb0liZ19raHN5ZkVvLVdXUWxHNUhQdw?oc=5",
           "published_at": "2026-11-28T18:56:52+00:00",
           "paywalled": true
@@ -967,6 +919,10 @@
         {
           "at": "2026-11-29T09:57:05.322758+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-11-29T10:52:12.416173+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -976,157 +932,6 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
-      }
-    },
-    {
-      "id": "6c4c04a39634",
-      "title": "Guinea-Bissau’s military junta postpones elections until 2028, extending its rule by two years",
-      "summary": "Guinea-Bissau’s military junta postpones elections until 2028, extending its rule by two years AP News",
-      "image": "",
-      "category": "World",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 40.1,
-      "published_at": "2026-11-26T18:29:00+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMjdRTWo2ZjRYWDRUUjVNOTZvN0lhc3dmSmRGYzdtX2JkbThOU0JReVV3d3BJVGZVLUlVWWhZSDRDeXkwaS1TZkgyWmp3UHQ1aXgzdTFlOWdxOUxLWHlEUnN4aFRKb1JWblhxX2hIWGtMc1FPZjlJeVFsUHhDRndEdm1aUDJzUkhEWk9SUU9RYlJETmc?oc=5",
-          "published_at": "2026-11-26T18:29:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMk9HNVZiMnRlNVhzeXJPVm9kQmM5U1o5WGhtSF9LZ0psa2U0Vm53RVY0eEFsR3RzZDF2V0VsLU9RUGtnSTlpbVRjZHpSeFFZaXFQSlNTeDVxM24wTWV3ZVl0RGhvMVdGb05IY3U3blV3dC1aRWpiRGo2NWdNN1FEdklKa1lqR1AtVHgwaldpTHI0ZXhzRmNmNUhrck0zV2fSAaQBQVVfeXFMT21zZEJQZHU0TjFER3NJc2djV09BaE9MaS1wU1FiWkdjYUF4RUM3ekFRdEZMSGRNbDI5NDl2cjVZM2MzNDUzdjRUMm5HY1N3bEdWU1Q0ODFfZzdGYWdlYV9NWXB0alJqaXhCZXV6N3I5cWh4Q2N0MzhJbG55dE9pTzVYdjZfVU1KTG5XcnR3NlZfeDRtV2RyMWZjQnh4RDU3Vk1IWXg?oc=5",
-          "published_at": "2026-11-26T18:11:32+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMjdRTWo2ZjRYWDRUUjVNOTZvN0lhc3dmSmRGYzdtX2JkbThOU0JReVV3d3BJVGZVLUlVWWhZSDRDeXkwaS1TZkgyWmp3UHQ1aXgzdTFlOWdxOUxLWHlEUnN4aFRKb1JWblhxX2hIWGtMc1FPZjlJeVFsUHhDRndEdm1aUDJzUkhEWk9SUU9RYlJETmc?oc=5",
-      "first_reported_at": "2026-11-26T18:29:00+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-11-29T00:52:08.661990+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T01:47:30.718574+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T02:42:10.472259+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T03:37:24.095383+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T04:32:13.953500+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T05:27:11.801655+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T06:22:00.574524+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T07:12:38.754247+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T08:07:10.467764+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T09:02:28.867890+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T09:57:05.322758+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "military election guinea",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "0939226fa2db",
-      "title": "Bondi Beach attack hero receives Australia's highest bravery award",
-      "summary": "Bondi Beach attack hero receives Australia's highest bravery award Reuters",
-      "image": "",
-      "category": "World",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 39.7,
-      "published_at": "2026-11-29T05:44:25+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa1hJRFd3OHFRdXN1VlluNVQ3MEFpbElTbl9hQzIxdjltcFIwU1JKdTY0S1EtVXItb1JVc2x4ZHRvcDAzQU94OWZFZjc3cUVhd29vMTF6UjUtcUdEem5uVHlJRjVmTzBsWEpWMHZqQXJmMEcxTjlxbkNyWFhraXhFejgwTmZzM2ltRFdaOFNwWWtYRVVNOWpxTTlhWk1DWFp5UVlHYXR0MWRoYWFzM2t6RjF3Y0hTWGttTE5uVg?oc=5",
-          "published_at": "2026-11-28T23:34:13+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41STVlZW9KSVpkeWt2TWxnYmd1NmxtOTRwb0dqTVppamxRYWg2d051QWhxa2J6SlppTGREOWloOUlMUDlfOXNMTlUyV1ZDdXVtWFdzMlVoSzNBSDQ?oc=5",
-          "published_at": "2026-11-29T05:44:25+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa1hJRFd3OHFRdXN1VlluNVQ3MEFpbElTbl9hQzIxdjltcFIwU1JKdTY0S1EtVXItb1JVc2x4ZHRvcDAzQU94OWZFZjc3cUVhd29vMTF6UjUtcUdEem5uVHlJRjVmTzBsWEpWMHZqQXJmMEcxTjlxbkNyWFhraXhFejgwTmZzM2ltRFdaOFNwWWtYRVVNOWpxTTlhWk1DWFp5UVlHYXR0MWRoYWFzM2t6RjF3Y0hTWGttTE5uVg?oc=5",
-      "first_reported_at": "2026-11-29T05:44:25+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-11-29T08:07:10.467764+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T09:02:28.867890+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T09:57:05.322758+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Australia's capital to join gun buyback in response to Bondi Beach attack, Albanese says",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPenRaNnd1U3ozM1hRTE9jTG9vcGlvc2xHUjBVRTVaVTBaOUx3MHgtX0NBZGVnX2dDOXRROTRIOG43dm9tNjhySG84a2ZYVjNEZmh6VnQ3cXZ6bXBzbTJFSGdKOUIzSTBOWlhLeEZWMXBvT3M0Mk5YMWZ6Y01pSE5hbDNNMnNVZ01MS2YyQ1F5WVVyU3FNcnlkQkVLVG1NbGw1Q3BDQWEwcWVDendMcDgxY1dSdzZKUHRlREJRQzA1ZFRtNzByejFLenBOUDg?oc=5",
-            "published_at": "2026-08-21T07:00:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-08-21T07:00:00+00:00",
-        "search_query": "bondi beach australia",
-        "search_days": 730,
-        "searched_days": 180,
-        "search_status": "matched"
       }
     },
     {
@@ -1186,6 +991,10 @@
         {
           "at": "2026-11-29T09:57:05.322758+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-11-29T10:52:12.416173+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1213,28 +1022,16 @@
       "published_at": "2026-11-25T23:14:00+00:00"
     },
     {
-      "title": "Ebola cases in DR Congo pass 11,000, with 5,387 deaths",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOHFneWtwQkdxVkhPdnVreTRPcEIwRG5aVDVfMDZuenQtZlZOREQ5NVNLSS1iNVRRbnlwd3FveXdRdzV5cUc1YUs1eHdRVEFKZFp2dlExeW5zeXl3cDlQcExZTWJUeElDSnlOcExUVlo5SEZGZjhWamMzeTZNVGdCR3paOUVaN0xJaEJGVjNBTTVZRlhLS3g2SNIBngFBVV95cUxPZjlOOGhLR2FhdFdMYk9oNWJEN0V3Q2NaMGJKcXJ4SGZRTHA5bWg3UEl3R2pVbFZIc04tSjFxX3otdFFDX2pySzhvN0NCWTJQZWxtTXhwVDU5RnZkd2hVNVUxT2NycksyNXNOMEMzWW8wNExESGJ4TURySHN5cEswMVBlNzhjZGpTLXhKVWppUS05Q3VhT1NsYTlBZjZjdw?oc=5",
-      "published_at": "2026-11-11T08:00:00+00:00"
-    },
-    {
-      "title": "Fighting in eastern Congo forces Ebola workers to evacuate, threatening outbreak response",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRDFtT0M3ampBX21sZVc4a0VHSDhwMjcwdm16S2ltOE1SUnBEN29UbmhFQVg2d0U0cmVLTVdrU3k5TS15eWNsUGZKekFqYWFUdGlkTlpWTG93ZHlEUE5CRkJYV2ZfU3lQcUpYcEpiT2g2MXN1OHJWSzhPNWdsX2hwbHJPQVlvQm41UFBNZE5ES1N1d1FMZEkybDJ0ZVp0cHRpSWVibA?oc=5",
-      "published_at": "2026-11-25T19:29:00+00:00"
-    },
-    {
-      "title": "Congo's Ebola cases exceed 12,000 as responders struggle to contain outbreak",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUkt4SEJRQUV2dDAxRi1DbDRsOXlhVWhfNVZvRTRzbDhTYzN0R1JiN0tUbFVpMGF1LTlweUtaRTVySVphaDVRdTBJNmZhdzRMVUt0cTc0c0FPOTJuc3RMYTEyOTJZM3B0bnBJdm9PRGtIMk9LUHk4dXhrRnV0OE1zSDRtRTNlWXFOanJlQnNYbHBERUNfdDhMc2c0SGFFX1JnSnNIWWNvTjQwSUpRWVdlTE1DOElDVXhKRTROUUhOM0lxbVozZ01PN1F3eDZldXQ3dUtNVXhlMA?oc=5",
-      "published_at": "2026-11-26T05:29:00+00:00"
-    },
-    {
       "title": "Pakistan congratulates China on flight that carried a Pakistani astronaut to space station",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWktkYnY5NmlFTHBBcUxmbmFKdlg3ajdxSmVTQnJlWHd6Qm1wUUJ2VGtGN29zOFM0RlNZeWlJV1kybjVFVS1RNU5TQkY3cUEycURLaXEwTUExRjJMUkpKTXNUZVpvQXo1TGNpSVEwR3daQ0QyU2RTbzJ6N1hUS09PcGhmNlhkYlNXcUM5VDdTVXlNaThHaEtuaHVSVGxYeTg?oc=5",
       "published_at": "2026-11-26T10:58:00+00:00"
+    },
+    {
+      "title": "Australia's capital to join gun buyback in response to Bondi Beach attack, Albanese says",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPenRaNnd1U3ozM1hRTE9jTG9vcGlvc2xHUjBVRTVaVTBaOUx3MHgtX0NBZGVnX2dDOXRROTRIOG43dm9tNjhySG84a2ZYVjNEZmh6VnQ3cXZ6bXBzbTJFSGdKOUIzSTBOWlhLeEZWMXBvT3M0Mk5YMWZ6Y01pSE5hbDNNMnNVZ01MS2YyQ1F5WVVyU3FNcnlkQkVLVG1NbGw1Q3BDQWEwcWVDendMcDgxY1dSdzZKUHRlREJRQzA1ZFRtNzByejFLenBOUDg?oc=5",
+      "published_at": "2026-08-21T07:00:00+00:00"
     },
     {
       "title": "What to Know About Taiwan’s Local Elections and Why China Is Watching",
@@ -1249,7 +1046,7 @@
       "published_at": "2026-11-26T05:02:00+00:00"
     },
     {
-      "title": "Ruling party makes gains in Taiwan local elections watched by China",
+      "title": "Taiwan votes in local elections as China sends warplanes, lambastes Taipei candidate",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0hYazFSNFdJenpCQmdWUUh0cUZOTHhJWm5hYnB4ampiMXJRamNxVGtST2NuTV9rS2hjUHFUWElIUjhtX3VlZFlWTkpBOWh5SmJkNGdJd1VFVFFWSmR4LURfQUx0ZDVmWnk3MEpuc3hMN0QwaXFwYnZMc3kteEJpWUduWWNITVkwNTJGaGVRSWdHNVNyNjhn?oc=5",
       "published_at": "2026-11-28T00:01:00+00:00"
@@ -1261,10 +1058,10 @@
       "published_at": "2026-11-28T16:30:00+00:00"
     },
     {
-      "title": "Australia's capital to join gun buyback in response to Bondi Beach attack, Albanese says",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPenRaNnd1U3ozM1hRTE9jTG9vcGlvc2xHUjBVRTVaVTBaOUx3MHgtX0NBZGVnX2dDOXRROTRIOG43dm9tNjhySG84a2ZYVjNEZmh6VnQ3cXZ6bXBzbTJFSGdKOUIzSTBOWlhLeEZWMXBvT3M0Mk5YMWZ6Y01pSE5hbDNNMnNVZ01MS2YyQ1F5WVVyU3FNcnlkQkVLVG1NbGw1Q3BDQWEwcWVDendMcDgxY1dSdzZKUHRlREJRQzA1ZFRtNzByejFLenBOUDg?oc=5",
-      "published_at": "2026-08-21T07:00:00+00:00"
+      "title": "Why Spain's election is so important",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-29T08:41:47+00:00"
     },
     {
       "title": "China responds to Taiwan local elections with new call for 'reunification'",
@@ -1711,6 +1508,12 @@
       "published_at": "2026-11-26T05:41:31+00:00"
     },
     {
+      "title": "Congo's Ebola cases exceed 12,000 as responders struggle to contain outbreak",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUkt4SEJRQUV2dDAxRi1DbDRsOXlhVWhfNVZvRTRzbDhTYzN0R1JiN0tUbFVpMGF1LTlweUtaRTVySVphaDVRdTBJNmZhdzRMVUt0cTc0c0FPOTJuc3RMYTEyOTJZM3B0bnBJdm9PRGtIMk9LUHk4dXhrRnV0OE1zSDRtRTNlWXFOanJlQnNYbHBERUNfdDhMc2c0SGFFX1JnSnNIWWNvTjQwSUpRWVdlTE1DOElDVXhKRTROUUhOM0lxbVozZ01PN1F3eDZldXQ3dUtNVXhlMA?oc=5",
+      "published_at": "2026-11-26T05:29:00+00:00"
+    },
+    {
       "title": "Apple pulls MiniMax AI chatbot from App Store over child safety concerns",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNU9tZmh6STA3Ui1FY1FQaE9LMDgzQjJjV2xoZ3Q1Znlvbk5wdll2OXoyOUdxUHp2WEYteFpvTFBhVDZYbFozTXp5T0RpaE4zUUhBaDhiVDAxUkY2RURGQWFFaE1BRTVmdmdXTDh3UEdReDM5N0pjSjBzUXB3UEpPa05ma2ZoWDZhTzhJbTNFeDBfQllEWS02eHhST1FPRWI0VlRMOEhHanpvUjZpWkNPWEJLS1BlSllaZ25XeTRGUXF3bUZEcE5n?oc=5",
@@ -1781,6 +1584,12 @@
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONEtNTlFzQUotcXU1N1VCaXBGY0pYWnlqLWVfQ0F3WVl4YkdGMXBIZzdOczlFaFNnUUdZclhRVVlxNE5yVjhzektQSDh0YmRtaGVGQWk3UmNMbUljUjNmZ3NDMTh2dUhlNDdKMzBydnRGZ09EelN2anNjNTcyWkN5OTZkR25TUllOWjZ5SVhoVDJwZ245Q01lSVozd2dfdjRoRFhYTXo3LWtaaTgwanR2eURrMnY2ZEt5?oc=5",
       "published_at": "2026-11-25T20:40:00+00:00"
+    },
+    {
+      "title": "Fighting in eastern Congo forces Ebola workers to evacuate, threatening outbreak response",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRDFtT0M3ampBX21sZVc4a0VHSDhwMjcwdm16S2ltOE1SUnBEN29UbmhFQVg2d0U0cmVLTVdrU3k5TS15eWNsUGZKekFqYWFUdGlkTlpWTG93ZHlEUE5CRkJYV2ZfU3lQcUpYcEpiT2g2MXN1OHJWSzhPNWdsX2hwbHJPQVlvQm41UFBNZE5ES1N1d1FMZEkybDJ0ZVp0cHRpSWVibA?oc=5",
+      "published_at": "2026-11-25T19:29:00+00:00"
     },
     {
       "title": "Could renewed strikes on Hodeidah port worsen Yemen’s humanitarian crisis?",
@@ -2287,6 +2096,12 @@
       "published_at": "2026-11-12T08:00:00+00:00"
     },
     {
+      "title": "Ebola cases in DR Congo pass 11,000, with 5,387 deaths",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOHFneWtwQkdxVkhPdnVreTRPcEIwRG5aVDVfMDZuenQtZlZOREQ5NVNLSS1iNVRRbnlwd3FveXdRdzV5cUc1YUs1eHdRVEFKZFp2dlExeW5zeXl3cDlQcExZTWJUeElDSnlOcExUVlo5SEZGZjhWamMzeTZNVGdCR3paOUVaN0xJaEJGVjNBTTVZRlhLS3g2SNIBngFBVV95cUxPZjlOOGhLR2FhdFdMYk9oNWJEN0V3Q2NaMGJKcXJ4SGZRTHA5bWg3UEl3R2pVbFZIc04tSjFxX3otdFFDX2pySzhvN0NCWTJQZWxtTXhwVDU5RnZkd2hVNVUxT2NycksyNXNOMEMzWW8wNExESGJ4TURySHN5cEswMVBlNzhjZGpTLXhKVWppUS05Q3VhT1NsYTlBZjZjdw?oc=5",
+      "published_at": "2026-11-11T08:00:00+00:00"
+    },
+    {
       "title": "Can Tehran survive a ‘zero oil’ budget, if US blockade on Iran persists?",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZk10RTdpWlBNQTRoZ0dtdDJXcng3SDYtODIzYlNab0VKRFhGRVJVUHZueUE4UXpiQXNhd2RkYlgtYzFzUUVtTEZ0YV9tTlBkdHhsdzBvTi1mbHNqa2JCT200ekM1b3VyaEZocE5KU0Y1TUhpQ0lZN2hSek5YOUJJSHhIZDJzWk85VThuYmlDQnZwRXJQa1pjOFRSenFJbkRBMURuY0ZKRTJ6VW1QMXRzZ2hDVdIBuAFBVV95cUxQZDF3Rm1YU09HcC1FWEpPU0VfQTZON3hXZ21TZVJfRUIxT2ZFV1VxREJ5cXZfN3oyTnR1ZFFQckZlRkFualZodDFvLVd0alNZd2RaSXhMMlR6WVRoUzg1UWxNdFhZUlFZS2xWTFB1ZG9sYjZzWjVMU2oyaHRiQ0Z6V0U1R3N1NDZ2SU9GMFB5SVNTX1dXU0ktWC1iTjlDYXJ6V3dHUTNJWTNlMmt1RndlS3BVTUNaRUFk?oc=5",
@@ -2414,6 +2229,15 @@
     }
   ],
   "context_checks": {
+    "6a833977938e": {
+      "version": 4,
+      "query": "spain election so",
+      "at": "2026-11-29T10:52:12.416173+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
     "30cef053c152": {
       "version": 4,
       "query": "shock egypt explosion",
