@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T12:42:16.112454+00:00",
+  "generated_at": "2026-11-29T13:37:03.797574+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -34,6 +34,10 @@
         {
           "at": "2026-11-29T12:42:16.112454+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-11-29T13:37:03.797574+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -41,7 +45,7 @@
         "coverage_from": null,
         "search_query": "myanmar military opposition",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -87,10 +91,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-11-29T02:42:10.472259+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-11-29T03:37:24.095383+00:00",
           "source_count": 3
         },
@@ -132,6 +132,10 @@
         },
         {
           "at": "2026-11-29T12:42:16.112454+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-11-29T13:37:03.797574+00:00",
           "source_count": 3
         }
       ],
@@ -173,10 +177,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-11-29T02:42:10.472259+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-11-29T03:37:24.095383+00:00",
           "source_count": 1
         },
@@ -219,6 +219,10 @@
         {
           "at": "2026-11-29T12:42:16.112454+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-11-29T13:37:03.797574+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -238,76 +242,45 @@
       }
     },
     {
-      "id": "0a08470f8e23",
-      "title": "At least 31 killed after fuel tanker crashes in Giza, Cairo, causing massive fire",
-      "summary": "At least 31 killed after fuel tanker crashes in Giza, Cairo, causing massive fire AP News",
+      "id": "7d988fdfc04a",
+      "title": "Cairo fuel tanker inferno: Driver suspect held after explosion left 31 dead",
+      "summary": "Cairo fuel tanker inferno: Driver suspect held after explosion left 31 dead The Times of India",
       "image": "",
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 53.0,
-      "published_at": "2026-11-27T10:25:23+00:00",
-      "source_count": 2,
+      "score": 52.6,
+      "published_at": "2026-11-27T01:10:00+00:00",
+      "source_count": 1,
       "reasons": [
         "reported fatalities",
         "significant accident with human impact"
       ],
       "sources": [
         {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVmpYcEp0ZkU2WWJBLVpYRW9wQnlvTFpLYjgtMkdnc3B4anhJZVFWSlI5Z2hocm5OSFRPLXFWQ3dnc3E2NWtjaVJzSV9HSUt4NllkWU9oWVVhZld2WGtWR1RzSU5aMXU4a3NqdUVmb2FJSl91RnBLeEdWNzR3WERDVjd4ZlVtTi05LXAwOWNWak9fUFVOSkwwWkdfdXN2eGNjR3VNRUl0aFRjLTgzUExMRW1WT1p0MUhqbTcxMGZFUDVDSUpyZVFiQnhDQ3c?oc=5",
-          "published_at": "2026-11-26T13:49:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSVlnZUw4RDlTOHozeE16S3Y2ZkZtSmx1MURPMHhHNTNSUmZ5UnhzR0RtbXBzM1NiTDlXejI2YjBiYm5fQzBsNkNkOGxQSllwQ3JJUWsxdUNRMTFjRnBiVzR4YlVaM0FoTDRGRkJJYVl5dnB1Wmw3NmM3bnJnTDlIZ0RiandFckZOTzluRjB0VGIwdEFEejd3WEgyeWY2dmRuY0JiaVRyZ2LSAa4BQVVfeXFMT2JzRFExbl8xU0JKX0VBT2dRNDU1LVlXalk0YndDc0F6OFdOSW02RmVsc3JZNmNXMnB6aHA2R1RYTzFsbk9UeS1ob0ZpYXdlWEJvMnR2OXhLeS1nTDJwRXU3VEp2cmRFUUF4dFMzdGVtZThDRXFtRGhuU21rdGhmMzF3R0RLbTNvM1plSmcwSngyTFRtZTBRemNndklEY1k5b05qbGdGeVl4RTdyQ3p3?oc=5",
-          "published_at": "2026-11-26T21:10:50+00:00",
+          "name": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNRUtReERfWVoxVnVrbUxDS2lISmppN3RNWC1IZ19UWUFsYXJnV3JnRTQ1UTNWbVRRWVJCMGxzQ3VNMGROY0NJaUlPWVhsZDRtTkRyblk4UnlkdnloZDNaUWxHSXNrTkdSWUZSUlVKTjl5UGxuVk5LaER1UzNFaHp3UFYyN24zUHB4QnJiN2ZmRlNZMFRodTR4RzhmVXBvWDJwWHlNZGxXajAteDVMTl9LN0hWQk9rMHFEXzRUX0pWZ3BZaFVNSGFsMWZaYnhGN2h5T1NEOTUwYU9RZWNPU2NxcFltQlEwWVk2NFd0R0dSa9IB7wFBVV95cUxNRUtReERfWVoxVnVrbUxDS2lISmppN3RNWC1IZ19UWUFsYXJnV3JnRTQ1UTNWbVRRWVJCMGxzQ3VNMGROY0NJaUlPWVhsZDRtTkRyblk4UnlkdnloZDNaUWxHSXNrTkdSWUZSUlVKTjl5UGxuVk5LaER1UzNFaHp3UFYyN24zUHB4QnJiN2ZmRlNZMFRodTR4RzhmVXBvWDJwWHlNZGxXajAteDVMTl9LN0hWQk9rMHFEXzRUX0pWZ3BZaFVNSGFsMWZaYnhGN2h5T1NEOTUwYU9RZWNPU2NxcFltQlEwWVk2NFd0R0dSaw?oc=5",
+          "published_at": "2026-11-27T01:10:00+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVmpYcEp0ZkU2WWJBLVpYRW9wQnlvTFpLYjgtMkdnc3B4anhJZVFWSlI5Z2hocm5OSFRPLXFWQ3dnc3E2NWtjaVJzSV9HSUt4NllkWU9oWVVhZld2WGtWR1RzSU5aMXU4a3NqdUVmb2FJSl91RnBLeEdWNzR3WERDVjd4ZlVtTi05LXAwOWNWak9fUFVOSkwwWkdfdXN2eGNjR3VNRUl0aFRjLTgzUExMRW1WT1p0MUhqbTcxMGZFUDVDSUpyZVFiQnhDQ3c?oc=5",
-      "first_reported_at": "2026-11-26T21:10:50+00:00",
-      "update_count": 2,
-      "updated": true,
+      "lead_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNRUtReERfWVoxVnVrbUxDS2lISmppN3RNWC1IZ19UWUFsYXJnV3JnRTQ1UTNWbVRRWVJCMGxzQ3VNMGROY0NJaUlPWVhsZDRtTkRyblk4UnlkdnloZDNaUWxHSXNrTkdSWUZSUlVKTjl5UGxuVk5LaER1UzNFaHp3UFYyN24zUHB4QnJiN2ZmRlNZMFRodTR4RzhmVXBvWDJwWHlNZGxXajAteDVMTl9LN0hWQk9rMHFEXzRUX0pWZ3BZaFVNSGFsMWZaYnhGN2h5T1NEOTUwYU9RZWNPU2NxcFltQlEwWVk2NFd0R0dSa9IB7wFBVV95cUxNRUtReERfWVoxVnVrbUxDS2lISmppN3RNWC1IZ19UWUFsYXJnV3JnRTQ1UTNWbVRRWVJCMGxzQ3VNMGROY0NJaUlPWVhsZDRtTkRyblk4UnlkdnloZDNaUWxHSXNrTkdSWUZSUlVKTjl5UGxuVk5LaER1UzNFaHp3UFYyN24zUHB4QnJiN2ZmRlNZMFRodTR4RzhmVXBvWDJwWHlNZGxXajAteDVMTl9LN0hWQk9rMHFEXzRUX0pWZ3BZaFVNSGFsMWZaYnhGN2h5T1NEOTUwYU9RZWNPU2NxcFltQlEwWVk2NFd0R0dSaw?oc=5",
+      "first_reported_at": "2026-11-27T01:10:00+00:00",
+      "update_count": 0,
+      "updated": false,
       "coverage_history": [
         {
-          "at": "2026-11-29T09:57:05.322758+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T10:52:12.416173+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T11:47:04.307643+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T12:42:16.112454+00:00",
-          "source_count": 2
+          "at": "2026-11-29T13:37:03.797574+00:00",
+          "source_count": 1
         }
       ],
       "context": {
-        "earlier_reporting": [
-          {
-            "title": "Thirty-one killed in massive fire as fuel tanker crashes on Cairo highway",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBncUJvN1dpQTlCdVpyUU9WVEt5dXNrUE1GeFlib3h1ZFM0bHlZYTVCd01FWFZmNFI3aUxGTmdRZEZaTDNhb3FQYU9UbzhRUXBFaWt1SVRNRzlUR2k2Vmc?oc=5",
-            "published_at": "2026-11-25T21:25:14+00:00"
-          },
-          {
-            "title": "Fuel tanker crash ignites a massive fire on a highway surrounding Cairo, killing at least 31 people",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaEhpcnZZbkFLdDdZb1VrR2laRkJMMUxDYi1FZHZPOUo0LVpBdl9wUUlXMG1Ealh0eHJOU0o3Q0JSOFU4LXVlcWgyUDd6bDVLa2ZNWGY2aWVId0pnYlNNaHkzSkw2YzdEN3dMN0hGUzNZRktJekRLQWZIbmk5d2lrTElCeXZSV1IxUi0yamFWZzJsUQ?oc=5",
-            "published_at": "2026-11-25T23:14:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-11-25T21:25:14+00:00",
-        "search_query": "giza cairo crash fire",
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "cairo driver explosion",
         "search_days": 730,
-        "searched_days": 30,
-        "search_status": "matched"
+        "searched_days": 730,
+        "search_status": "searched"
       }
     },
     {
@@ -319,33 +292,21 @@
       "importance": "Major",
       "background_only": false,
       "score": 52.1,
-      "published_at": "2026-11-26T18:17:58+00:00",
-      "source_count": 3,
+      "published_at": "2026-11-26T14:35:19+00:00",
+      "source_count": 1,
       "reasons": [
         "reported fatalities",
         "significant accident with human impact"
       ],
       "sources": [
         {
-          "name": "The National",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ1pLMjJUWDRUUmlmWmk4ZzVNeWxzVUVWSXZKQm1STWdUdWxSRVJjLXJ0c2Nvd3VfNlhjQnhyXy1hYVJGb2h3T0g3cGZmR1YzTnJMdkxZTnF1OXk5ZnpxaDFfMlFtb195bV9HMVVubkhLdW9LZmI1ZDREaE5ib0NNNk5nWnVwYnRhcjRSV2V2R3EydXJBQTRaeTE0Nkd1Zjc5ZldDcmhfekRGaV9SWUE?oc=5",
-          "published_at": "2026-11-26T18:17:58+00:00",
-          "paywalled": false
-        },
-        {
           "name": "The New Arab",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZzhIVVdTbE0tTndLYXBvRXhqN2RINF9HYzRFSGZwVGJPN3VCZlY3ajViSFR2eHZ2eHlOX3htUE8xUmp1Tkw2aTBXaEZnaURWemNWdjdsZW03andPb0EySVl1dHZ0U3NfUkRFckh0a0FqVFY3OVhCSG9LOHEzazZmcWdlZ054WTB3WnRxRVVZY3YtQ0nSAZgBQVVfeXFMTjFuTFlhQVZyTkFRVUhmeUdfMTdSeXR5elk0Y25pSFM1aWxhbU5RU0w1UmxLMlQ1ZFRKT1JpSmlVbmFvcW84a0VYdU5UMDFIZ1oxRkpEQjBSczlLUWFFaVZZdnQ2SGVOWjc1d3VUV0ZCTVNlbzJ3Z0RqVGFVNUpsLXBXYVN4SVlxZ3lpQ3ZYcWtzTnpCVm1fbEY?oc=5",
-          "published_at": "2026-11-26T14:37:01+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRTl5WjBUX0txaW41ckZVaWczbF8wYjRPTXlTX19BNFpYai1lOU5PbHNKY0RxODBydy0tVjBtWFZ1T0RYVHB1RDI0YmhELVFpSDNoMk1KYWZua2RyU0VmWENQVV9NZG11MzFJSmhlX3ZUMk4yNmV2SG1GRnUtMlowbS1IYmFnb2FSb2pZdFlwN3hTSUd3aVM2VEhtZDVDYXZsMGRQN2NiNjFYNGxKV2RFZG5yem1Mcks1V3VsUDc0Y2tnRzQ?oc=5",
-          "published_at": "2026-11-26T15:55:43+00:00",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMW5MWWFBVnJOQVFVSGZ5R18xN1J5dHl6WTRjbmlIUzVpbGFtTlFTTDVSbEsyVDVkVEpPUmlKaVVuYW9xbzhrRVh1TlQwMUhnWjFGSkRCMFJzOUtRYUVpVll2dDZIZU5aNzV3dVRXRkJNU2VvMndnRGpUYVU1SmwtcFdhU3hJWXFneWlDdlhxa3NOekJWbV9sRtIBmAFBVV95cUxOMW5MWWFBVnJOQVFVSGZ5R18xN1J5dHl6WTRjbmlIUzVpbGFtTlFTTDVSbEsyVDVkVEpPUmlKaVVuYW9xbzhrRVh1TlQwMUhnWjFGSkRCMFJzOUtRYUVpVll2dDZIZU5aNzV3dVRXRkJNU2VvMndnRGpUYVU1SmwtcFdhU3hJWXFneWlDdlhxa3NOekJWbV9sRg?oc=5",
+          "published_at": "2026-11-26T14:35:19+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZzhIVVdTbE0tTndLYXBvRXhqN2RINF9HYzRFSGZwVGJPN3VCZlY3ajViSFR2eHZ2eHlOX3htUE8xUmp1Tkw2aTBXaEZnaURWemNWdjdsZW03andPb0EySVl1dHZ0U3NfUkRFckh0a0FqVFY3OVhCSG9LOHEzazZmcWdlZ054WTB3WnRxRVVZY3YtQ0nSAZgBQVVfeXFMTjFuTFlhQVZyTkFRVUhmeUdfMTdSeXR5elk0Y25pSFM1aWxhbU5RU0w1UmxLMlQ1ZFRKT1JpSmlVbmFvcW84a0VYdU5UMDFIZ1oxRkpEQjBSczlLUWFFaVZZdnQ2SGVOWjc1d3VUV0ZCTVNlbzJ3Z0RqVGFVNUpsLXBXYVN4SVlxZ3lpQ3ZYcWtzTnpCVm1fbEY?oc=5",
+      "lead_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMW5MWWFBVnJOQVFVSGZ5R18xN1J5dHl6WTRjbmlIUzVpbGFtTlFTTDVSbEsyVDVkVEpPUmlKaVVuYW9xbzhrRVh1TlQwMUhnWjFGSkRCMFJzOUtRYUVpVll2dDZIZU5aNzV3dVRXRkJNU2VvMndnRGpUYVU1SmwtcFdhU3hJWXFneWlDdlhxa3NOekJWbV9sRtIBmAFBVV95cUxOMW5MWWFBVnJOQVFVSGZ5R18xN1J5dHl6WTRjbmlIUzVpbGFtTlFTTDVSbEsyVDVkVEpPUmlKaVVuYW9xbzhrRVh1TlQwMUhnWjFGSkRCMFJzOUtRYUVpVll2dDZIZU5aNzV3dVRXRkJNU2VvMndnRGpUYVU1SmwtcFdhU3hJWXFneWlDdlhxa3NOekJWbV9sRg?oc=5",
       "first_reported_at": "2026-11-26T18:17:58+00:00",
       "update_count": 0,
       "updated": false,
@@ -357,6 +318,10 @@
         {
           "at": "2026-11-29T12:42:16.112454+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-11-29T13:37:03.797574+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -366,6 +331,194 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
+      }
+    },
+    {
+      "id": "7fdc94861d8b",
+      "title": "Egypt detains driver over Cairo fuel tanker fire that killed 31",
+      "summary": "Egypt detains driver over Cairo fuel tanker fire that killed 31 Al Jazeera",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 51.0,
+      "published_at": "2026-11-27T10:25:23+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSVlnZUw4RDlTOHozeE16S3Y2ZkZtSmx1MURPMHhHNTNSUmZ5UnhzR0RtbXBzM1NiTDlXejI2YjBiYm5fQzBsNkNkOGxQSllwQ3JJUWsxdUNRMTFjRnBiVzR4YlVaM0FoTDRGRkJJYVl5dnB1Wmw3NmM3bnJnTDlIZ0RiandFckZOTzluRjB0VGIwdEFEejd3WEgyeWY2dmRuY0JiaVRyZ2LSAa4BQVVfeXFMT2JzRFExbl8xU0JKX0VBT2dRNDU1LVlXalk0YndDc0F6OFdOSW02RmVsc3JZNmNXMnB6aHA2R1RYTzFsbk9UeS1ob0ZpYXdlWEJvMnR2OXhLeS1nTDJwRXU3VEp2cmRFUUF4dFMzdGVtZThDRXFtRGhuU21rdGhmMzF3R0RLbTNvM1plSmcwSngyTFRtZTBRemNndklEY1k5b05qbGdGeVl4RTdyQ3p3?oc=5",
+          "published_at": "2026-11-26T21:10:50+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSVlnZUw4RDlTOHozeE16S3Y2ZkZtSmx1MURPMHhHNTNSUmZ5UnhzR0RtbXBzM1NiTDlXejI2YjBiYm5fQzBsNkNkOGxQSllwQ3JJUWsxdUNRMTFjRnBiVzR4YlVaM0FoTDRGRkJJYVl5dnB1Wmw3NmM3bnJnTDlIZ0RiandFckZOTzluRjB0VGIwdEFEejd3WEgyeWY2dmRuY0JiaVRyZ2LSAa4BQVVfeXFMT2JzRFExbl8xU0JKX0VBT2dRNDU1LVlXalk0YndDc0F6OFdOSW02RmVsc3JZNmNXMnB6aHA2R1RYTzFsbk9UeS1ob0ZpYXdlWEJvMnR2OXhLeS1nTDJwRXU3VEp2cmRFUUF4dFMzdGVtZThDRXFtRGhuU21rdGhmMzF3R0RLbTNvM1plSmcwSngyTFRtZTBRemNndklEY1k5b05qbGdGeVl4RTdyQ3p3?oc=5",
+      "first_reported_at": "2026-11-27T10:25:23+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-11-29T13:37:03.797574+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "egypt cairo fire",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "a845793e0376",
+      "title": "31 killed in blast in Egypt",
+      "summary": "31 killed in blast in Egypt The Rising Nepal",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 50.8,
+      "published_at": "2026-11-27T01:17:31+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "The Rising Nepal",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LOW5BdUhTNlJUVUtjR3BEVHQ1MHF0MWJyTUl6VTBxZm1fVWVpSzBDUm1weGFPRUF4VUZyejd6YU9IbGhpN2FKeGJCVTVlWWV2?oc=5",
+          "published_at": "2026-11-27T01:17:31+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LOW5BdUhTNlJUVUtjR3BEVHQ1MHF0MWJyTUl6VTBxZm1fVWVpSzBDUm1weGFPRUF4VUZyejd6YU9IbGhpN2FKeGJCVTVlWWV2?oc=5",
+      "first_reported_at": "2026-11-27T01:17:31+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-11-29T13:37:03.797574+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "egypt explosion",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "8ba5bdebf149",
+      "title": "Driver Arrested Over Crash, Inferno That Killed 31 In Egypt",
+      "summary": "Driver Arrested Over Crash, Inferno That Killed 31 In Egypt Channels Television",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 50.1,
+      "published_at": "2026-11-26T18:46:42+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "Channels Television",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS1N1ZVNRRGZqUkpROWxHNTdxQ2l5aVRLckp0Vjh4TkhhU0Y3OXpkbjlSQWdoZjB6LWJYeGRFcE9FcG1uNlZaZzhyWVVIRHFZajFXTFYtTDlycFY5N2k3cklSemJLT3JLWXFqbkJBVE5JT21oM01Rdzdrb0NZT2JKelNfM1Iza2tOZElvczJfU2s0YXdZWlFzR3lsY0VyVWowTXAtUExJTy16UQ?oc=5",
+          "published_at": "2026-11-26T18:46:42+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS1N1ZVNRRGZqUkpROWxHNTdxQ2l5aVRLckp0Vjh4TkhhU0Y3OXpkbjlSQWdoZjB6LWJYeGRFcE9FcG1uNlZaZzhyWVVIRHFZajFXTFYtTDlycFY5N2k3cklSemJLT3JLWXFqbkJBVE5JT21oM01Rdzdrb0NZT2JKelNfM1Iza2tOZElvczJfU2s0YXdZWlFzR3lsY0VyVWowTXAtUExJTy16UQ?oc=5",
+      "first_reported_at": "2026-11-26T18:46:42+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-11-29T13:37:03.797574+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "driver arrested inferno crash",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "0939226fa2db",
+      "title": "Bondi Beach attack hero receives Australia's highest bravery award",
+      "summary": "Bondi Beach attack hero receives Australia's highest bravery award Reuters",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 48.7,
+      "published_at": "2026-11-29T10:38:29+00:00",
+      "source_count": 3,
+      "reasons": [
+        "high-impact event",
+        "3 trusted sources",
+        "broad recent coverage"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa1hJRFd3OHFRdXN1VlluNVQ3MEFpbElTbl9hQzIxdjltcFIwU1JKdTY0S1EtVXItb1JVc2x4ZHRvcDAzQU94OWZFZjc3cUVhd29vMTF6UjUtcUdEem5uVHlJRjVmTzBsWEpWMHZqQXJmMEcxTjlxbkNyWFhraXhFejgwTmZzM2ltRFdaOFNwWWtYRVVNOWpxTTlhWk1DWFp5UVlHYXR0MWRoYWFzM2t6RjF3Y0hTWGttTE5uVg?oc=5",
+          "published_at": "2026-11-28T23:34:13+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41STVlZW9KSVpkeWt2TWxnYmd1NmxtOTRwb0dqTVppamxRYWg2d051QWhxa2J6SlppTGREOWloOUlMUDlfOXNMTlUyV1ZDdXVtWFdzMlVoSzNBSDQ?oc=5",
+          "published_at": "2026-11-29T05:44:25+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award?traffic_source=rss",
+          "published_at": "2026-11-29T10:38:29+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa1hJRFd3OHFRdXN1VlluNVQ3MEFpbElTbl9hQzIxdjltcFIwU1JKdTY0S1EtVXItb1JVc2x4ZHRvcDAzQU94OWZFZjc3cUVhd29vMTF6UjUtcUdEem5uVHlJRjVmTzBsWEpWMHZqQXJmMEcxTjlxbkNyWFhraXhFejgwTmZzM2ltRFdaOFNwWWtYRVVNOWpxTTlhWk1DWFp5UVlHYXR0MWRoYWFzM2t6RjF3Y0hTWGttTE5uVg?oc=5",
+      "first_reported_at": "2026-11-29T10:38:29+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-11-29T13:37:03.797574+00:00",
+          "source_count": 3
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Australia's capital to join gun buyback in response to Bondi Beach attack, Albanese says",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPenRaNnd1U3ozM1hRTE9jTG9vcGlvc2xHUjBVRTVaVTBaOUx3MHgtX0NBZGVnX2dDOXRROTRIOG43dm9tNjhySG84a2ZYVjNEZmh6VnQ3cXZ6bXBzbTJFSGdKOUIzSTBOWlhLeEZWMXBvT3M0Mk5YMWZ6Y01pSE5hbDNNMnNVZ01MS2YyQ1F5WVVyU3FNcnlkQkVLVG1NbGw1Q3BDQWEwcWVDendMcDgxY1dSdzZKUHRlREJRQzA1ZFRtNzByejFLenBOUDg?oc=5",
+            "published_at": "2026-08-21T07:00:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-08-21T07:00:00+00:00",
+        "search_query": "bondi beach australia",
+        "search_days": 730,
+        "searched_days": 180,
+        "search_status": "matched"
       }
     },
     {
@@ -397,10 +550,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-11-29T02:42:10.472259+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-11-29T03:37:24.095383+00:00",
           "source_count": 1
         },
@@ -442,6 +591,10 @@
         },
         {
           "at": "2026-11-29T12:42:16.112454+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-11-29T13:37:03.797574+00:00",
           "source_count": 1
         }
       ],
@@ -483,10 +636,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-11-29T02:42:10.472259+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-11-29T03:37:24.095383+00:00",
           "source_count": 1
         },
@@ -529,6 +678,10 @@
         {
           "at": "2026-11-29T12:42:16.112454+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-11-29T13:37:03.797574+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -549,7 +702,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 41.8,
-      "published_at": "2026-11-29T09:24:57+00:00",
+      "published_at": "2026-11-29T08:41:47+00:00",
       "source_count": 1,
       "reasons": [
         "high-impact event",
@@ -566,7 +719,7 @@
       "lead_url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
       "first_reported_at": "2026-11-29T09:13:10+00:00",
       "update_count": 1,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-11-29T10:52:12.416173+00:00",
@@ -579,6 +732,10 @@
         {
           "at": "2026-11-29T12:42:16.112454+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-11-29T13:37:03.797574+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -586,7 +743,7 @@
         "coverage_from": null,
         "search_query": "spain election so",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -631,10 +788,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-11-29T02:42:10.472259+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-11-29T03:37:24.095383+00:00",
           "source_count": 3
         },
@@ -677,12 +830,64 @@
         {
           "at": "2026-11-29T12:42:16.112454+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-11-29T13:37:03.797574+00:00",
+          "source_count": 3
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "united fidelity bank",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "6c4c04a39634",
+      "title": "Guinea-Bissau’s military junta postpones elections until 2028, extending its rule by two years",
+      "summary": "Guinea-Bissau’s military junta postpones elections until 2028, extending its rule by two years AP News",
+      "image": "",
+      "category": "World",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 40.1,
+      "published_at": "2026-11-26T18:29:00+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMjdRTWo2ZjRYWDRUUjVNOTZvN0lhc3dmSmRGYzdtX2JkbThOU0JReVV3d3BJVGZVLUlVWWhZSDRDeXkwaS1TZkgyWmp3UHQ1aXgzdTFlOWdxOUxLWHlEUnN4aFRKb1JWblhxX2hIWGtMc1FPZjlJeVFsUHhDRndEdm1aUDJzUkhEWk9SUU9RYlJETmc?oc=5",
+          "published_at": "2026-11-26T18:29:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMk9HNVZiMnRlNVhzeXJPVm9kQmM5U1o5WGhtSF9LZ0psa2U0Vm53RVY0eEFsR3RzZDF2V0VsLU9RUGtnSTlpbVRjZHpSeFFZaXFQSlNTeDVxM24wTWV3ZVl0RGhvMVdGb05IY3U3blV3dC1aRWpiRGo2NWdNN1FEdklKa1lqR1AtVHgwaldpTHI0ZXhzRmNmNUhrck0zV2fSAaQBQVVfeXFMT21zZEJQZHU0TjFER3NJc2djV09BaE9MaS1wU1FiWkdjYUF4RUM3ekFRdEZMSGRNbDI5NDl2cjVZM2MzNDUzdjRUMm5HY1N3bEdWU1Q0ODFfZzdGYWdlYV9NWXB0alJqaXhCZXV6N3I5cWh4Q2N0MzhJbG55dE9pTzVYdjZfVU1KTG5XcnR3NlZfeDRtV2RyMWZjQnh4RDU3Vk1IWXg?oc=5",
+          "published_at": "2026-11-26T18:11:32+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMjdRTWo2ZjRYWDRUUjVNOTZvN0lhc3dmSmRGYzdtX2JkbThOU0JReVV3d3BJVGZVLUlVWWhZSDRDeXkwaS1TZkgyWmp3UHQ1aXgzdTFlOWdxOUxLWHlEUnN4aFRKb1JWblhxX2hIWGtMc1FPZjlJeVFsUHhDRndEdm1aUDJzUkhEWk9SUU9RYlJETmc?oc=5",
+      "first_reported_at": "2026-11-26T18:29:00+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-11-29T13:37:03.797574+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "military election guinea",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -761,6 +966,10 @@
         {
           "at": "2026-11-29T12:42:16.112454+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-11-29T13:37:03.797574+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -772,13 +981,13 @@
             "published_at": "2026-11-23T05:30:00+00:00"
           },
           {
-            "title": "Ruling party makes gains in Taiwan local elections watched by China",
+            "title": "Taiwan votes in local elections as China sends warplanes, lambastes Taipei candidate",
             "source": "Reuters",
             "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0hYazFSNFdJenpCQmdWUUh0cUZOTHhJWm5hYnB4ampiMXJRamNxVGtST2NuTV9rS2hjUHFUWElIUjhtX3VlZFlWTkpBOWh5SmJkNGdJd1VFVFFWSmR4LURfQUx0ZDVmWnk3MEpuc3hMN0QwaXFwYnZMc3kteEJpWUduWWNITVkwNTJGaGVRSWdHNVNyNjhn?oc=5",
             "published_at": "2026-11-28T00:01:00+00:00"
           },
           {
-            "title": "Taiwan votes in local elections as China sends warplanes, lambastes Taipei candidate",
+            "title": "Ruling party makes gains in Taiwan local elections watched by China",
             "source": "Reuters",
             "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0hYazFSNFdJenpCQmdWUUh0cUZOTHhJWm5hYnB4ampiMXJRamNxVGtST2NuTV9rS2hjUHFUWElIUjhtX3VlZFlWTkpBOWh5SmJkNGdJd1VFVFFWSmR4LURfQUx0ZDVmWnk3MEpuc3hMN0QwaXFwYnZMc3kteEJpWUduWWNITVkwNTJGaGVRSWdHNVNyNjhn?oc=5",
             "published_at": "2026-11-28T00:01:00+00:00"
@@ -808,6 +1017,54 @@
         "searched_days": null,
         "search_status": "matched"
       }
+    },
+    {
+      "id": "56fd8ca2329c",
+      "title": "Eight countries urge Palestinian Authority to hold elections by early 2027",
+      "summary": "Eight countries urge Palestinian Authority to hold elections by early 2027 Reuters",
+      "image": "",
+      "category": "Middle East",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 38.4,
+      "published_at": "2026-11-29T04:50:27+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdW5WWDBYMTVYNE5hYUdseDZ5U09jbmFVd2JUMFhHbXdKeGpnR0RwMWNidG83MEg2dkpWc1p1T25nVzdDQnNCNUc2TGFsUlh3STB0dDJfdU1KU1M2MnhfQlpKMUhPVXZKQUVsWEoxRnJRUkVNRnRhSUJFTEU4Z01ET0ljWGFvb3JVVlFUcjJGVURaNW5TWkRhc2ZLTS1RNFY1OGMxXzVyWEI5NkJYaWQ5TnRlZUtYWUtXMUxlaWRFZ1lDUjlL?oc=5",
+          "published_at": "2026-11-28T19:30:30+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT05Jei01WDNUNDdDRlBBa1BoVF9YYnptVDNfNWt0YTBCVnBoUWlsTUtrS2V6MVFNYnNITDZ2NlBVeUt5a1IyXzJ5SjBoNlg3UGE1Vmhkd1NwQ1A3aE85LU51ZnNjYURzMVRPMmxZTFpRSEZhaklVZ181azBIMHh6cUlqZjFaUzdYQXhfNFlrdFd4VU9fcFp1aHZxMTM4YkIwdWkwR2d5OU9mZTJhSktqVUpKQ2PSAboBQVVfeXFMUHNsNTVxZEhmSDZuc0FIaGhaNlBtTW1FdEVub3NrTm5fRUdicTREYnBmWGdLVWNVbWVDbWlWU0tpdEdJckd4YklZR1RDSWtFQnhaNm4ySGVpNzR3V1hxdGxBZlU5UDJXVmwtaHBabmwzVXFJMHg2ck5OdkVVRllPV3FxNzYtZHJlUkFhdFEtbC0wc0xkdnhFeEtSay1pVWJqZVBMWjdCdU5XY3F3SjltcklWYnlHQ0JwWVFB?oc=5",
+          "published_at": "2026-11-29T04:50:27+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdW5WWDBYMTVYNE5hYUdseDZ5U09jbmFVd2JUMFhHbXdKeGpnR0RwMWNidG83MEg2dkpWc1p1T25nVzdDQnNCNUc2TGFsUlh3STB0dDJfdU1KU1M2MnhfQlpKMUhPVXZKQUVsWEoxRnJRUkVNRnRhSUJFTEU4Z01ET0ljWGFvb3JVVlFUcjJGVURaNW5TWkRhc2ZLTS1RNFY1OGMxXzVyWEI5NkJYaWQ5TnRlZUtYWUtXMUxlaWRFZ1lDUjlL?oc=5",
+      "first_reported_at": "2026-11-29T04:50:27+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-11-29T13:37:03.797574+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "palestinian authority election",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
     }
   ],
   "watchlist": [],
@@ -819,16 +1076,10 @@
       "published_at": "2026-11-26T10:58:00+00:00"
     },
     {
-      "title": "Thirty-one killed in massive fire as fuel tanker crashes on Cairo highway",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBncUJvN1dpQTlCdVpyUU9WVEt5dXNrUE1GeFlib3h1ZFM0bHlZYTVCd01FWFZmNFI3aUxGTmdRZEZaTDNhb3FQYU9UbzhRUXBFaWt1SVRNRzlUR2k2Vmc?oc=5",
-      "published_at": "2026-11-25T21:25:14+00:00"
-    },
-    {
-      "title": "Fuel tanker crash ignites a massive fire on a highway surrounding Cairo, killing at least 31 people",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaEhpcnZZbkFLdDdZb1VrR2laRkJMMUxDYi1FZHZPOUo0LVpBdl9wUUlXMG1Ealh0eHJOU0o3Q0JSOFU4LXVlcWgyUDd6bDVLa2ZNWGY2aWVId0pnYlNNaHkzSkw2YzdEN3dMN0hGUzNZRktJekRLQWZIbmk5d2lrTElCeXZSV1IxUi0yamFWZzJsUQ?oc=5",
-      "published_at": "2026-11-25T23:14:00+00:00"
+      "title": "Australia's capital to join gun buyback in response to Bondi Beach attack, Albanese says",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPenRaNnd1U3ozM1hRTE9jTG9vcGlvc2xHUjBVRTVaVTBaOUx3MHgtX0NBZGVnX2dDOXRROTRIOG43dm9tNjhySG84a2ZYVjNEZmh6VnQ3cXZ6bXBzbTJFSGdKOUIzSTBOWlhLeEZWMXBvT3M0Mk5YMWZ6Y01pSE5hbDNNMnNVZ01MS2YyQ1F5WVVyU3FNcnlkQkVLVG1NbGw1Q3BDQWEwcWVDendMcDgxY1dSdzZKUHRlREJRQzA1ZFRtNzByejFLenBOUDg?oc=5",
+      "published_at": "2026-08-21T07:00:00+00:00"
     },
     {
       "title": "What to Know About Taiwan’s Local Elections and Why China Is Watching",
@@ -837,7 +1088,7 @@
       "published_at": "2026-11-23T05:30:00+00:00"
     },
     {
-      "title": "Taiwan votes in local elections as China sends warplanes, lambastes Taipei candidate",
+      "title": "Ruling party makes gains in Taiwan local elections watched by China",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0hYazFSNFdJenpCQmdWUUh0cUZOTHhJWm5hYnB4ampiMXJRamNxVGtST2NuTV9rS2hjUHFUWElIUjhtX3VlZFlWTkpBOWh5SmJkNGdJd1VFVFFWSmR4LURfQUx0ZDVmWnk3MEpuc3hMN0QwaXFwYnZMc3kteEJpWUduWWNITVkwNTJGaGVRSWdHNVNyNjhn?oc=5",
       "published_at": "2026-11-28T00:01:00+00:00"
@@ -1365,6 +1616,12 @@
       "published_at": "2026-11-25T23:33:39+00:00"
     },
     {
+      "title": "Fuel tanker crash ignites a massive fire on a highway surrounding Cairo, killing at least 31 people",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaEhpcnZZbkFLdDdZb1VrR2laRkJMMUxDYi1FZHZPOUo0LVpBdl9wUUlXMG1Ealh0eHJOU0o3Q0JSOFU4LXVlcWgyUDd6bDVLa2ZNWGY2aWVId0pnYlNNaHkzSkw2YzdEN3dMN0hGUzNZRktJekRLQWZIbmk5d2lrTElCeXZSV1IxUi0yamFWZzJsUQ?oc=5",
+      "published_at": "2026-11-25T23:14:00+00:00"
+    },
+    {
       "title": "Thirty-one killed in massive fire as fuel tanker crashes on Cairo highway",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cqy7rn30v314o?at_medium=RSS&at_campaign=rss",
@@ -1375,6 +1632,12 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUnBxTTlMWW9sR2p0cHd4OXk3enppYzRYOTFkOENpamtod1VHTExCQjRqZ1cxRWRjZ04wZlp4NzR1SVdQaGpPeWNTLVpmN09fc3R0WGxUMUFUQ0tOekxYV3ZSY2w2WTQtUDR6N2pETVotWWRlV1VrRVhXYTFYY19SRXRfZ3Z5bmFnb2xVVjNjRkJPdG9qRE4yRGxMMVNyMjlEdXBvSEw1SjMxYVFvNjVEckszYw?oc=5",
       "published_at": "2026-11-25T21:29:22+00:00"
+    },
+    {
+      "title": "Thirty-one killed in massive fire as fuel tanker crashes on Cairo highway",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBncUJvN1dpQTlCdVpyUU9WVEt5dXNrUE1GeFlib3h1ZFM0bHlZYTVCd01FWFZmNFI3aUxGTmdRZEZaTDNhb3FQYU9UbzhRUXBFaWt1SVRNRzlUR2k2Vmc?oc=5",
+      "published_at": "2026-11-25T21:25:14+00:00"
     },
     {
       "title": "North Korea's Kim urges wider tactical nuclear weapons deployment on facility tour, KCNA says",
@@ -1959,12 +2222,6 @@
       "published_at": "2026-09-16T07:00:00+00:00"
     },
     {
-      "title": "Australia's capital to join gun buyback in response to Bondi Beach attack, Albanese says",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPenRaNnd1U3ozM1hRTE9jTG9vcGlvc2xHUjBVRTVaVTBaOUx3MHgtX0NBZGVnX2dDOXRROTRIOG43dm9tNjhySG84a2ZYVjNEZmh6VnQ3cXZ6bXBzbTJFSGdKOUIzSTBOWlhLeEZWMXBvT3M0Mk5YMWZ6Y01pSE5hbDNNMnNVZ01MS2YyQ1F5WVVyU3FNcnlkQkVLVG1NbGw1Q3BDQWEwcWVDendMcDgxY1dSdzZKUHRlREJRQzA1ZFRtNzByejFLenBOUDg?oc=5",
-      "published_at": "2026-08-21T07:00:00+00:00"
-    },
-    {
       "title": "Moment Chinese rocket explodes after lift-off",
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YeFM1dXhTWU4wLTVRdDMxLUJwZExBdzVRX0RhOFF1elVWcGJyRXNiSE5ncGMtSGJzbk1EYV9aUmtWaTZXMGxweXliUTNweHNCVWtQT3FETVpUdw?oc=5",
@@ -2041,16 +2298,52 @@
     "6a833977938e": {
       "version": 4,
       "query": "spain election so",
-      "at": "2026-11-29T12:42:16.112454+00:00",
+      "at": "2026-11-29T13:37:03.797574+00:00",
       "stage": 3,
       "matched": false,
-      "exhausted": false,
-      "searched_days": 365
+      "exhausted": true,
+      "searched_days": 730
     },
     "da8192e870f1": {
       "version": 4,
       "query": "myanmar military opposition",
-      "at": "2026-11-29T12:42:16.112454+00:00",
+      "at": "2026-11-29T13:37:03.797574+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "7d988fdfc04a": {
+      "version": 4,
+      "query": "cairo driver explosion",
+      "at": "2026-11-29T13:37:03.797574+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "6c4c04a39634": {
+      "version": 4,
+      "query": "military election guinea",
+      "at": "2026-11-29T13:37:03.797574+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "7fdc94861d8b": {
+      "version": 4,
+      "query": "egypt cairo fire",
+      "at": "2026-11-29T13:37:03.797574+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "8ba5bdebf149": {
+      "version": 4,
+      "query": "driver arrested inferno crash",
+      "at": "2026-11-29T13:37:03.797574+00:00",
       "stage": 1,
       "matched": false,
       "exhausted": false,
@@ -2064,15 +2357,6 @@
       "matched": false,
       "exhausted": false,
       "searched_days": 30
-    },
-    "7d988fdfc04a": {
-      "version": 4,
-      "query": "cairo driver explosion",
-      "at": "2026-11-29T09:02:28.867890+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 365
     },
     "0939226fa2db": {
       "version": 4,
@@ -2470,15 +2754,6 @@
       "exhausted": true,
       "searched_days": 730
     },
-    "6c4c04a39634": {
-      "version": 4,
-      "query": "military election guinea",
-      "at": "2026-11-28T10:07:23.364455+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
     "e8fc703426d0": {
       "version": 4,
       "query": "taiwan china election",
@@ -2514,15 +2789,6 @@
       "matched": false,
       "exhausted": false,
       "searched_days": 180
-    },
-    "7fdc94861d8b": {
-      "version": 4,
-      "query": "egypt cairo crash",
-      "at": "2026-11-28T06:27:16.460813+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
     },
     "8ebe7b96eac0": {
       "version": 4,
