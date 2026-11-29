@@ -1,7 +1,70 @@
 {
-  "generated_at": "2026-11-29T02:42:10.472259+00:00",
+  "generated_at": "2026-11-29T03:37:24.095383+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
+    {
+      "id": "f381af59dc09",
+      "title": "Ebola outbreak in Congo reaches 12,000 cases as violence forces some responders to evacuate",
+      "summary": "Ebola outbreak in Congo reaches 12,000 cases as violence forces some responders to evacuate AP News",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 77.8,
+      "published_at": "2026-11-27T11:09:10+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "reported fatalities",
+        "record institutional or health trend",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOODk5TW1rbDA5Ml84Vzh3OWVzdW12UkFLbXJzQlZSbG9rNTQxZGl1bjBPQ1FsNURnQ21MU3FFX1RqZFVDdzJrSXR5YkRTTndHcERGWUpyaklFeWxlQ2l4aXhKT1ctM1cwMDdtOHg5RHQ3ZmhqVTIyWFVHUWdHSG40WExZWkJSM1lZNndDSFBlbEdNNnM?oc=5",
+          "published_at": "2026-11-26T09:22:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVzFQakZZX0tuY3NBTmY5c2ZxUVMtalhoRWEzMkx1YjFFb0luaHJYSzRpSFF5RExpX3ZqTmd6TjZOb0UyaWt0UVcwLXhZYm42ZUZrZkV1MTZvM0hweGZHX1NvN0RyeE0tdm5DdFhDUHZKQWxyN3MzYUowUnJpNXNobEVfdnN1OFZKMW5Hd1VTMEVsMnROb0ZZVEkyRWx0VF9ac25pQjg0Sl9OdnFBSHBBY2JNbnjSAboBQVVfeXFMTnNqSlM3NkdSazIteU1tVDJBNDkwYTVEV3NsYU1ScEJHWWgyS25WWGdGcWk1YTdxaGp1QVJDeGJJS09ZNlpaemJXVnZRckM1Y3pmRlI3bUFoVjJWODdIT0h0cHVpcHVUcno5UnRPc1N3OTFGWlVKaFVpQ3lYZkpOWEgyZmNYeW5xM3lINkhaVXRRaExjWlBWWGFLRkVRUzUxWTQ0YTdkb1FNcXBGdl9KWTJQdF8yb1pOQ25R?oc=5",
+          "published_at": "2026-11-26T08:07:42+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOODk5TW1rbDA5Ml84Vzh3OWVzdW12UkFLbXJzQlZSbG9rNTQxZGl1bjBPQ1FsNURnQ21MU3FFX1RqZFVDdzJrSXR5YkRTTndHcERGWUpyaklFeWxlQ2l4aXhKT1ctM1cwMDdtOHg5RHQ3ZmhqVTIyWFVHUWdHSG40WExZWkJSM1lZNndDSFBlbEdNNnM?oc=5",
+      "first_reported_at": "2026-11-27T11:09:10+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-11-29T03:37:24.095383+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Ebola cases in DR Congo pass 11,000, with 5,387 deaths",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOHFneWtwQkdxVkhPdnVreTRPcEIwRG5aVDVfMDZuenQtZlZOREQ5NVNLSS1iNVRRbnlwd3FveXdRdzV5cUc1YUs1eHdRVEFKZFp2dlExeW5zeXl3cDlQcExZTWJUeElDSnlOcExUVlo5SEZGZjhWamMzeTZNVGdCR3paOUVaN0xJaEJGVjNBTTVZRlhLS3g2SNIBngFBVV95cUxPZjlOOGhLR2FhdFdMYk9oNWJEN0V3Q2NaMGJKcXJ4SGZRTHA5bWg3UEl3R2pVbFZIc04tSjFxX3otdFFDX2pySzhvN0NCWTJQZWxtTXhwVDU5RnZkd2hVNVUxT2NycksyNXNOMEMzWW8wNExESGJ4TURySHN5cEswMVBlNzhjZGpTLXhKVWppUS05Q3VhT1NsYTlBZjZjdw?oc=5",
+            "published_at": "2026-11-11T08:00:00+00:00"
+          },
+          {
+            "title": "Fighting in eastern Congo forces Ebola workers to evacuate, threatening outbreak response",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRDFtT0M3ampBX21sZVc4a0VHSDhwMjcwdm16S2ltOE1SUnBEN29UbmhFQVg2d0U0cmVLTVdrU3k5TS15eWNsUGZKekFqYWFUdGlkTlpWTG93ZHlEUE5CRkJYV2ZfU3lQcUpYcEpiT2g2MXN1OHJWSzhPNWdsX2hwbHJPQVlvQm41UFBNZE5ES1N1d1FMZEkybDJ0ZVp0cHRpSWVibA?oc=5",
+            "published_at": "2026-11-25T19:29:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-11-11T08:00:00+00:00",
+        "search_query": "ebola congo outbreak",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
+      }
+    },
     {
       "id": "6ee34a0c2a65",
       "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
@@ -55,6 +118,10 @@
         {
           "at": "2026-11-29T02:42:10.472259+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-11-29T03:37:24.095383+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -103,6 +170,10 @@
       "coverage_history": [
         {
           "at": "2026-11-29T02:42:10.472259+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-11-29T03:37:24.095383+00:00",
           "source_count": 2
         }
       ],
@@ -159,6 +230,10 @@
         {
           "at": "2026-11-29T02:42:10.472259+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-11-29T03:37:24.095383+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -209,6 +284,10 @@
         {
           "at": "2026-11-29T02:42:10.472259+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-11-29T03:37:24.095383+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -225,6 +304,48 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "matched"
+      }
+    },
+    {
+      "id": "7d988fdfc04a",
+      "title": "Cairo fuel tanker inferno: Driver suspect held after explosion left 31 dead",
+      "summary": "Cairo fuel tanker inferno: Driver suspect held after explosion left 31 dead The Times of India",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 52.6,
+      "published_at": "2026-11-27T01:10:00+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObG90X19acEE5bXhPU0ZOeVhYS0trdUxQbWg0NlhWckZvVEZNZHhpNGMzS2tXQkszWDZwYXpxWTRGdW15RXg5czZ4RzhobDVSOWJnSmFYMGlHWGNZU2daWS1LRWxiSkJjcVNTNU9pRkwyQ2ZaaDBmR1NBWmZHLW5wc1ZEckdZdUd0cHFVdkJ2Rlp5cTJCcEI0allFRXRFYTk4bEFHRWwxcVN1R2J3Q0tZMDY3Y3AyenlyR0hWTkNyeGlyNjZCSGliVXR2WlRobU5qajM3aGVZMnpDOEtxZmJUblhkMXMwN3FKcXfSAe8BQVVfeXFMTUVLUXhEX1laMVZ1a21MQ0tpSEpqaTd0TVgtSGdfVFlBbGFyZ1dyZ0U0NVEzVm1UUVlSQjBsc0N1TTBkTmNDSWlJT1lYbGQ0bU5Ecm5ZOFJ5ZHZ5aGQzWlFsR0lza05HUllGUlJVSk45eVBsblZOS2hEdVMzRWh6d1BWMjduM1BweEJyYjdmZkZTWTBUaHU0eEc4ZlVwb1gycFh5TWRsV2owLXg1TE5fSzdIVkJPazBxRF80VF9KVmdwWWhVTUhhbDFmWmJ4RjdoeU9TRDk1MGFPUWVjT1NjcXBZbUJRMFlZNjRXdEdHUms?oc=5",
+          "published_at": "2026-11-27T01:10:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObG90X19acEE5bXhPU0ZOeVhYS0trdUxQbWg0NlhWckZvVEZNZHhpNGMzS2tXQkszWDZwYXpxWTRGdW15RXg5czZ4RzhobDVSOWJnSmFYMGlHWGNZU2daWS1LRWxiSkJjcVNTNU9pRkwyQ2ZaaDBmR1NBWmZHLW5wc1ZEckdZdUd0cHFVdkJ2Rlp5cTJCcEI0allFRXRFYTk4bEFHRWwxcVN1R2J3Q0tZMDY3Y3AyenlyR0hWTkNyeGlyNjZCSGliVXR2WlRobU5qajM3aGVZMnpDOEtxZmJUblhkMXMwN3FKcXfSAe8BQVVfeXFMTUVLUXhEX1laMVZ1a21MQ0tpSEpqaTd0TVgtSGdfVFlBbGFyZ1dyZ0U0NVEzVm1UUVlSQjBsc0N1TTBkTmNDSWlJT1lYbGQ0bU5Ecm5ZOFJ5ZHZ5aGQzWlFsR0lza05HUllGUlJVSk45eVBsblZOS2hEdVMzRWh6d1BWMjduM1BweEJyYjdmZkZTWTBUaHU0eEc4ZlVwb1gycFh5TWRsV2owLXg1TE5fSzdIVkJPazBxRF80VF9KVmdwWWhVTUhhbDFmWmJ4RjdoeU9TRDk1MGFPUWVjT1NjcXBZbUJRMFlZNjRXdEdHUms?oc=5",
+      "first_reported_at": "2026-11-27T01:10:00+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-11-29T03:37:24.095383+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "cairo driver explosion",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
       }
     },
     {
@@ -264,6 +385,10 @@
         {
           "at": "2026-11-29T02:42:10.472259+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-11-29T03:37:24.095383+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -271,7 +396,7 @@
         "coverage_from": null,
         "search_query": "hochul ai safety",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -321,6 +446,10 @@
         {
           "at": "2026-11-29T02:42:10.472259+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-11-29T03:37:24.095383+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -363,6 +492,10 @@
         {
           "at": "2026-11-29T02:42:10.472259+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-11-29T03:37:24.095383+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -404,6 +537,10 @@
       "coverage_history": [
         {
           "at": "2026-11-29T02:42:10.472259+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-11-29T03:37:24.095383+00:00",
           "source_count": 1
         }
       ],
@@ -455,6 +592,10 @@
         {
           "at": "2026-11-29T02:42:10.472259+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-11-29T03:37:24.095383+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -494,10 +635,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-11-28T17:37:02.209741+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-11-28T18:26:21.650714+00:00",
           "source_count": 1
@@ -540,6 +677,10 @@
         },
         {
           "at": "2026-11-29T02:42:10.472259+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-11-29T03:37:24.095383+00:00",
           "source_count": 1
         }
       ],
@@ -591,6 +732,10 @@
         {
           "at": "2026-11-29T02:42:10.472259+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-11-29T03:37:24.095383+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -599,6 +744,47 @@
         "search_query": "uk wwii pandemic",
         "search_days": 730,
         "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "d2a0a1ef220d",
+      "title": "Honduras bus crash kills at least 9 and injures 28 more",
+      "summary": "Honduras bus crash kills at least 9 and injures 28 more Reuters",
+      "image": "",
+      "category": "World",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 43.1,
+      "published_at": "2026-11-29T00:05:00+00:00",
+      "source_count": 1,
+      "reasons": [
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX21KaU1QYjhndnpqX2E0c3lDVW5pTjJCQ2JxVVJ6UnhkU0xuRDI0T3NxcU8tUUJ6SXpRWElUdGJhYWxaMEFKRW9HcGpPcXdEY3FXelk3SlVKeTZkOTJLYVpKeUNBZ3I4cHIwRTFDc19tTi1sZVFLWWlxWUI4RG43Z3dTWFRBeVc4OHJKWnUzaUV1Rm96Q3VsRW5ac3R4a2tV?oc=5",
+          "published_at": "2026-11-29T00:05:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX21KaU1QYjhndnpqX2E0c3lDVW5pTjJCQ2JxVVJ6UnhkU0xuRDI0T3NxcU8tUUJ6SXpRWElUdGJhYWxaMEFKRW9HcGpPcXdEY3FXelk3SlVKeTZkOTJLYVpKeUNBZ3I4cHIwRTFDc19tTi1sZVFLWWlxWUI4RG43Z3dTWFRBeVc4OHJKWnUzaUV1Rm96Q3VsRW5ac3R4a2tV?oc=5",
+      "first_reported_at": "2026-11-29T00:05:00+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-11-29T03:37:24.095383+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "honduras crash bus",
+        "search_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -652,6 +838,10 @@
         },
         {
           "at": "2026-11-29T02:42:10.472259+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-11-29T03:37:24.095383+00:00",
           "source_count": 3
         }
       ],
@@ -709,6 +899,10 @@
         {
           "at": "2026-11-29T02:42:10.472259+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-11-29T03:37:24.095383+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -758,6 +952,10 @@
         {
           "at": "2026-11-29T02:42:10.472259+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-11-29T03:37:24.095383+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -772,13 +970,13 @@
     {
       "id": "6c19ce2d9b83",
       "title": "Watch: Flight aborts landing at LAX due to earthquake",
-      "summary": "Watch: Flight aborts landing at LAX due to earthquake BBC",
-      "image": "",
+      "summary": "Video captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b80/live/6ecbe860-eb89-11f1-a059-171d3f7979fd.jpg",
       "category": "World",
       "importance": "Notable",
       "background_only": false,
       "score": 39.9,
-      "published_at": "2026-11-29T00:32:25+00:00",
+      "published_at": "2026-11-29T00:46:33+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -786,22 +984,22 @@
       ],
       "sources": [
         {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1LcmhNQk5EZE1vZndSQUxBc3J1RE1YblBRYkpuNy1GUFJtNjFtU2FMeE9TTG1UdWUxUUZVMS1tVVFDM1M0YmRTSkJxVm1uRFZmWkpNVDRwUGM?oc=5",
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-11-29T00:15:37+00:00",
           "paywalled": false
         },
         {
           "name": "Al Jazeera",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMVJWX1BvTVdiMTUyTU91OGFGckp2d1plQUUyM0k4czBpYnpJQldGNFlVT1JKTklIUWRVX1I2aUVRaFJMaXEwRVc2a2xKRmlEdDM1VmtfR0R5anhDSWFsWlpGS3NMX2RjNEt2MFAwdzFlUXljc3oza2RBUkN5SmZxMTdkZXhEVlRuWDMwNS1PcVJIZk11UzJBeU9POUJ6ZWNHOW4wazEteVFoRVHSAbABQVVfeXFMT3lNZU8wSHZPSll5QWh4V1pKaWxHOWpPMFlGdjgwcmdqU3kyaS1rNy1EQ3E2NDY0eFRSZlNla1JiQmJfYzEyTDQ0TE9EeHg5Qy11NTQzSHhTdEFfbVBZcFlFVTIwT3VXRHN3VGhBLVYwRmdGYlJ1OUd2eldCLUZVRnNzcFFiWlotVzRVRW45TERKay14UFA1ak42ek1oUzBqQ2xlVkJ2dDlJQmFDbWZ6WXU?oc=5",
-          "published_at": "2026-11-29T00:32:25+00:00",
+          "published_at": "2026-11-29T00:46:33+00:00",
           "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1LcmhNQk5EZE1vZndSQUxBc3J1RE1YblBRYkpuNy1GUFJtNjFtU2FMeE9TTG1UdWUxUUZVMS1tVVFDM1M0YmRTSkJxVm1uRFZmWkpNVDRwUGM?oc=5",
       "first_reported_at": "2026-11-29T00:25:48+00:00",
-      "update_count": 0,
-      "updated": false,
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-11-29T01:47:30.718574+00:00",
@@ -810,6 +1008,10 @@
         {
           "at": "2026-11-29T02:42:10.472259+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-11-29T03:37:24.095383+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -817,7 +1019,7 @@
         "coverage_from": null,
         "search_query": "watch flight lax earthquake",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -875,6 +1077,10 @@
         {
           "at": "2026-11-29T02:42:10.472259+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-11-29T03:37:24.095383+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -889,6 +1095,18 @@
   ],
   "watchlist": [],
   "context_archive": [
+    {
+      "title": "Ebola cases in DR Congo pass 11,000, with 5,387 deaths",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOHFneWtwQkdxVkhPdnVreTRPcEIwRG5aVDVfMDZuenQtZlZOREQ5NVNLSS1iNVRRbnlwd3FveXdRdzV5cUc1YUs1eHdRVEFKZFp2dlExeW5zeXl3cDlQcExZTWJUeElDSnlOcExUVlo5SEZGZjhWamMzeTZNVGdCR3paOUVaN0xJaEJGVjNBTTVZRlhLS3g2SNIBngFBVV95cUxPZjlOOGhLR2FhdFdMYk9oNWJEN0V3Q2NaMGJKcXJ4SGZRTHA5bWg3UEl3R2pVbFZIc04tSjFxX3otdFFDX2pySzhvN0NCWTJQZWxtTXhwVDU5RnZkd2hVNVUxT2NycksyNXNOMEMzWW8wNExESGJ4TURySHN5cEswMVBlNzhjZGpTLXhKVWppUS05Q3VhT1NsYTlBZjZjdw?oc=5",
+      "published_at": "2026-11-11T08:00:00+00:00"
+    },
+    {
+      "title": "Fighting in eastern Congo forces Ebola workers to evacuate, threatening outbreak response",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRDFtT0M3ampBX21sZVc4a0VHSDhwMjcwdm16S2ltOE1SUnBEN29UbmhFQVg2d0U0cmVLTVdrU3k5TS15eWNsUGZKekFqYWFUdGlkTlpWTG93ZHlEUE5CRkJYV2ZfU3lQcUpYcEpiT2g2MXN1OHJWSzhPNWdsX2hwbHJPQVlvQm41UFBNZE5ES1N1d1FMZEkybDJ0ZVp0cHRpSWVibA?oc=5",
+      "published_at": "2026-11-25T19:29:00+00:00"
+    },
     {
       "title": "Thirty-one killed in massive fire as fuel tanker crashes on Cairo highway",
       "source": "BBC",
@@ -912,6 +1130,12 @@
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1LcmhNQk5EZE1vZndSQUxBc3J1RE1YblBRYkpuNy1GUFJtNjFtU2FMeE9TTG1UdWUxUUZVMS1tVVFDM1M0YmRTSkJxVm1uRFZmWkpNVDRwUGM?oc=5",
       "published_at": "2026-11-29T00:15:37+00:00"
+    },
+    {
+      "title": "Honduras bus crash kills at least 9 and injures 28 more",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX21KaU1QYjhndnpqX2E0c3lDVW5pTjJCQ2JxVVJ6UnhkU0xuRDI0T3NxcU8tUUJ6SXpRWElUdGJhYWxaMEFKRW9HcGpPcXdEY3FXelk3SlVKeTZkOTJLYVpKeUNBZ3I4cHIwRTFDc19tTi1sZVFLWWlxWUI4RG43Z3dTWFRBeVc4OHJKWnUzaUV1Rm96Q3VsRW5ac3R4a2tV?oc=5",
+      "published_at": "2026-11-29T00:05:00+00:00"
     },
     {
       "title": "Afghan school rocked by deadly blast",
@@ -1416,12 +1640,6 @@
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONEtNTlFzQUotcXU1N1VCaXBGY0pYWnlqLWVfQ0F3WVl4YkdGMXBIZzdOczlFaFNnUUdZclhRVVlxNE5yVjhzektQSDh0YmRtaGVGQWk3UmNMbUljUjNmZ3NDMTh2dUhlNDdKMzBydnRGZ09EelN2anNjNTcyWkN5OTZkR25TUllOWjZ5SVhoVDJwZ245Q01lSVozd2dfdjRoRFhYTXo3LWtaaTgwanR2eURrMnY2ZEt5?oc=5",
       "published_at": "2026-11-25T20:40:00+00:00"
-    },
-    {
-      "title": "Fighting in eastern Congo forces Ebola workers to evacuate, threatening outbreak response",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRDFtT0M3ampBX21sZVc4a0VHSDhwMjcwdm16S2ltOE1SUnBEN29UbmhFQVg2d0U0cmVLTVdrU3k5TS15eWNsUGZKekFqYWFUdGlkTlpWTG93ZHlEUE5CRkJYV2ZfU3lQcUpYcEpiT2g2MXN1OHJWSzhPNWdsX2hwbHJPQVlvQm41UFBNZE5ES1N1d1FMZEkybDJ0ZVp0cHRpSWVibA?oc=5",
-      "published_at": "2026-11-25T19:29:00+00:00"
     },
     {
       "title": "Could renewed strikes on Hodeidah port worsen Yemen’s humanitarian crisis?",
@@ -1934,12 +2152,6 @@
       "published_at": "2026-11-12T08:00:00+00:00"
     },
     {
-      "title": "Ebola cases in DR Congo pass 11,000, with 5,387 deaths",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOHFneWtwQkdxVkhPdnVreTRPcEIwRG5aVDVfMDZuenQtZlZOREQ5NVNLSS1iNVRRbnlwd3FveXdRdzV5cUc1YUs1eHdRVEFKZFp2dlExeW5zeXl3cDlQcExZTWJUeElDSnlOcExUVlo5SEZGZjhWamMzeTZNVGdCR3paOUVaN0xJaEJGVjNBTTVZRlhLS3g2SNIBngFBVV95cUxPZjlOOGhLR2FhdFdMYk9oNWJEN0V3Q2NaMGJKcXJ4SGZRTHA5bWg3UEl3R2pVbFZIc04tSjFxX3otdFFDX2pySzhvN0NCWTJQZWxtTXhwVDU5RnZkd2hVNVUxT2NycksyNXNOMEMzWW8wNExESGJ4TURySHN5cEswMVBlNzhjZGpTLXhKVWppUS05Q3VhT1NsYTlBZjZjdw?oc=5",
-      "published_at": "2026-11-11T08:00:00+00:00"
-    },
-    {
       "title": "Can Tehran survive a ‘zero oil’ budget, if US blockade on Iran persists?",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZk10RTdpWlBNQTRoZ0dtdDJXcng3SDYtODIzYlNab0VKRFhGRVJVUHZueUE4UXpiQXNhd2RkYlgtYzFzUUVtTEZ0YV9tTlBkdHhsdzBvTi1mbHNqa2JCT200ekM1b3VyaEZocE5KU0Y1TUhpQ0lZN2hSek5YOUJJSHhIZDJzWk85VThuYmlDQnZwRXJQa1pjOFRSenFJbkRBMURuY0ZKRTJ6VW1QMXRzZ2hDVdIBuAFBVV95cUxQZDF3Rm1YU09HcC1FWEpPU0VfQTZON3hXZ21TZVJfRUIxT2ZFV1VxREJ5cXZfN3oyTnR1ZFFQckZlRkFualZodDFvLVd0alNZd2RaSXhMMlR6WVRoUzg1UWxNdFhZUlFZS2xWTFB1ZG9sYjZzWjVMU2oyaHRiQ0Z6V0U1R3N1NDZ2SU9GMFB5SVNTX1dXU0ktWC1iTjlDYXJ6V3dHUTNJWTNlMmt1RndlS3BVTUNaRUFk?oc=5",
@@ -2064,20 +2276,38 @@
     "6c19ce2d9b83": {
       "version": 4,
       "query": "watch flight lax earthquake",
-      "at": "2026-11-29T02:42:10.472259+00:00",
-      "stage": 2,
+      "at": "2026-11-29T03:37:24.095383+00:00",
+      "stage": 3,
       "matched": false,
       "exhausted": false,
-      "searched_days": 180
+      "searched_days": 365
     },
     "b64f14d14e89": {
       "version": 4,
       "query": "hochul ai safety",
-      "at": "2026-11-29T02:42:10.472259+00:00",
-      "stage": 2,
+      "at": "2026-11-29T03:37:24.095383+00:00",
+      "stage": 3,
       "matched": false,
       "exhausted": false,
-      "searched_days": 180
+      "searched_days": 365
+    },
+    "7d988fdfc04a": {
+      "version": 4,
+      "query": "cairo driver explosion",
+      "at": "2026-11-29T03:37:24.095383+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "d2a0a1ef220d": {
+      "version": 4,
+      "query": "honduras crash bus",
+      "at": "2026-11-29T03:37:24.095383+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
     },
     "6ee34a0c2a65": {
       "version": 4,
