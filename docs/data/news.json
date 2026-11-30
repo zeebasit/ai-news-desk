@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T11:27:25.411197+00:00",
+  "generated_at": "2026-11-30T12:22:22.175694+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -45,6 +45,10 @@
         },
         {
           "at": "2026-11-30T11:27:25.411197+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-11-30T12:22:22.175694+00:00",
           "source_count": 1
         }
       ],
@@ -106,10 +110,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-11-30T01:37:10.460324+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-11-30T02:32:16.839311+00:00",
           "source_count": 2
         },
@@ -152,6 +152,10 @@
         {
           "at": "2026-11-30T11:27:25.411197+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-11-30T12:22:22.175694+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -166,21 +170,92 @@
         "coverage_from": "2026-11-25T19:29:00+00:00",
         "search_query": "congo ebola outbreak",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "2ca4af36d086",
+      "title": "Ex-Philippine leader Duterte pleads not guilty at ICC trial",
+      "summary": "The former president is accused of orchestrating years-long 'war on drugs' that rights groups say killed 30,000 people.",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 63.2,
+      "published_at": "2026-11-30T11:08:00+00:00",
+      "source_count": 3,
+      "reasons": [
+        "high-impact event",
+        "reported fatalities",
+        "3 trusted sources",
+        "broad recent coverage"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT3lfR1V1UERoZVc5dWJrSmpwZmdwSjlDcXlYR2pTYnBLdG1HN1NVX0NraDVuczdZTW9XLTF5MFB6VFZYaE5ZVGxjRlR5eWF4c2NmU0J6Yl96Q1ZvZl9TUW40M0l4YnhqUWs3cTl2Ry15Qi1OQW1ZSWQ0YWN5Z2Z4ZjlSM05NZ05jT2lET1JTWlJSWFRCbWgzVnIyZ2xESkRTTXRBV0JKeVhMYzdfQ2xz?oc=5",
+          "published_at": "2026-11-30T11:08:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ0ZwNl9DOTkxOS01RmZQbGVYaURGYkJpeXFoOUo1bzU0T2RfWWhlZ1VDSW01akpvcnY4R0VRbHE1eXF6ZF93RE1WWHUtSW9WeldrVnJkMW1PNXhpekFNQnUzLUNXNG5mRnNxRmlHMmNoRWo5MnU2bDZNeDhXaWRHWXV3T2Y3c21CZUY0anZxQk05VWJGLW5oZmtmaHlTN0VXQm9SdWtWVTI1Zw?oc=5",
+          "published_at": "2026-11-30T00:02:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial?traffic_source=rss",
+          "published_at": "2026-11-30T09:54:06+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial?traffic_source=rss",
+      "first_reported_at": "2026-11-30T09:54:06+00:00",
+      "update_count": 2,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-11-30T10:32:30.752494+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-11-30T11:27:25.411197+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-11-30T12:22:22.175694+00:00",
+          "source_count": 3
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Ex-Philippine President Duterte faces ICC trial over drug war killings as families seek justice",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeHJTVjN5UTQ5UUVtVVB6Uml5aUVWeDNwQktGY2Niem5wRlpkbVE3RWhGbnNoa2I2VUlTTldsM0tldjdYNXpTOU10dHp5ZEYzb0RkYkhsWHVrREY4R2wwb2NYaFRiYS02S1d1bkZBdzJ5YnNBWGlpYkVIUkJ4eGpqQkxJOXU2VXhDUG55eDJPS1o2RlpDRDNYRFQzV2FvX0JLbnFxUHR1TnJSYXc?oc=5",
+            "published_at": "2026-11-29T06:32:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-11-29T06:32:00+00:00",
+        "search_query": "duterte icc trial",
+        "search_days": 730,
+        "searched_days": 730,
         "search_status": "matched"
       }
     },
     {
       "id": "d0a0b207a550",
-      "title": "Pakistan’s first astronaut returns to Earth after historic space mission",
-      "summary": "Pakistan’s first astronaut returns to Earth after historic space mission Al Jazeera",
+      "title": "Pakistani Astronaut Returns From Historic Five-Day China Space Mission",
+      "summary": "Pakistani Astronaut Returns From Historic Five-Day China Space Mission Arise News",
       "image": "",
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 68.3,
-      "published_at": "2026-11-30T10:23:00+00:00",
-      "source_count": 2,
+      "score": 60.9,
+      "published_at": "2026-11-30T11:45:03+00:00",
+      "source_count": 8,
       "reasons": [
         "significant public impact",
         "historic space milestone",
@@ -189,27 +264,64 @@
       ],
       "sources": [
         {
+          "name": "KeepTrack",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPbVBfWDBiZ201VkJwWXZ3cExqWEVHUjF3eGp1MENUVEVKT2JBcDVZcjBkbDVWaTJZYlc2WVhfaFVPTmhSU2xLT3NmYzFUaXc2ZF9SbUVPazZvNHpCTnVHYUdKYWlnRzBKU0E?oc=5",
+          "published_at": "2026-11-30T09:03:17+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Arise News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdHFWWmRTa1U4YU43SHg1cGJFU1pHcGIyY0k5SG0yYXNidmd6cFlNUV9BMFRFbmFtb1hUT2YxY211X2Z5MURLTjYtV3NteUdBYm8teHhsbHMxTGRTS2JjQ0FZT2xEOG9oOW51eHFaRmZfMHhNVGxxbVlxRkk0bi1neHhoX1RWSjFuQ1JzYm5tbV9JTzhabnNV?oc=5",
+          "published_at": "2026-11-30T06:31:02+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "U.S. News & World Report",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTnJudWhGYVUxNkV2SHdQeXdqWGFPZm9LNDl6N0J2ZmRHc2VPUE9jMGxKVUtPQzM3T3dwTGlINUxoV1R5aGs0RGg1bklObGNXLUF2RVdkNFhuZEk0ZE5YN3RySE1NMk5iX1EycHpCZ0dLcWxxaUxkRU1lZlV6MzRtSklwTGNPR0UtSkJ1NWw1RndsVlVxRlZZQlpla25xMXo3TVNhVFdoOWh5LVM3cWZDdHdoNzQ4eDdzSmlzQTJ3MldUNk5FMzJ1dU5mOUJyOUtZSnZfNDVKbGs?oc=5",
+          "published_at": "2026-11-30T04:19:27+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "DW.com",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS1FUdEs5QndrOTFDVUVySThXMF9xNVpJNTY0M0Y2TTBRZjdwbml0SWhqbnRRQ01DOE9PWUZSVWtoaHgzdEx4SkxJeUNyMW55SjBieVpRSVh5NDRJcEh3M1VnbTkwSGdjWlhiM0p1aHowaGg3aEhfVmxIU3djcTg2bUp3WlFuS2tleUxaT3pQZ9IBjwFBVV95cUxQTEkwa1daVlpCRjM3RkREVTJvMXhLZk02Z3NYQW5pRkdTemtjamhTME1oSVkyR1pGZm8zT1BEN2lGRjVZbWRkeFQ5M3dPaFJGU2V1THZvQTktclcwdkg2dGF4b3RTZkxVbG1KYTNkWWFEQVhhYTZMcXItNWw3YjVpQjlCWDFObHVOSGxReFlwZw?oc=5",
+          "published_at": "2026-11-30T04:13:29+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Space",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRTVrdTJEVGJLT2RWcXBOMk9qdnVfMTBoNHpPX3Y5THhEX2VPdDdnRjdPdE5EUmYxaWFGSmU0N042Zk40YUE4OHFRWThtdnRWcDl0LUJpdGs4MW51NXpzSElvRE9IaEJ1YUE0SVR3VEhBekJsclgwWGU0eXRqUkQ5WVFUcDJwZ3hiMUYtT2V4NEVYNUp3TGJMSXN0Zi1tR3pXZTBHb3FGTHVnX3NsTDhzbzhPNkNHM2hvNENDNFRrRk9oalYtTUhhNHZFampOQUliMExVZ1E5WmdybGlK?oc=5",
+          "published_at": "2026-11-29T22:40:57+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcEdDY3VPQUVQdGN5Vy1FWFJjem91VndRSzFVRzhPa3gyT3MxSjFTdXBlYjhXTk1rOVZmSnhnckp1Q0VCZE8xVC1uY0MyZ09hNUloZGxudVFEQkVIMVp0amRRcVVyZW5ldTFkTWVzOXhIalQwNDFLa3VkRmlGYzJKTkZQWjJrc2tIUUFBTDA2em1LaE9NdmUwMTJVMHB2cVFjNkxoTjRB0gGrAUFVX3lxTFBUcHBnc2dxdFY0R0JqbTdvR2Qzak9kTVVmR3JuNkIzdkFXZ1BCMEIzeU90enFKMnJ2ZHJNY3FVdWp4c3RiajY4RVdOV1paMHlVdFgxN2s3bzNLOUFsUHBuOGkxRTc3UGNEaHkxUUJPUFVPaTlFYnNLVG1IczZBbURoUHFwYlJfUnU3ekNtYU5QMm5KcDA2cXdCamxyWXBmcHl0a2JoeVZ3RlhVSQ?oc=5",
+          "published_at": "2026-11-30T11:45:03+00:00",
+          "paywalled": false
+        },
+        {
           "name": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2azZ5QXJkdDdUVnN2ZHZtQXFqOWRWWXhrRGNaLWJiTGdPcEdIMTR3TXVmaEtzNTJDMnJ3V3lZZnVJdllRYkRkQ3VJUXpPei1Sa2tJY1JJTHFyXzVuZ0k0SmZKY29xazA?oc=5",
           "published_at": "2026-11-30T08:16:44+00:00",
           "paywalled": false
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZmd6TVl5amRoTU5XSmIya08wUnB4SWRieUNNWTlfQWstbGF1YTBvU0hiMDRUMnd1czJIY1BJbGVMemRPYWhkemdJVHJwa1EzS3M1R1dWSWFHQjF2amRTd3VZZTEyNHFyLVBJUlBXQU80d3ByMlZqNnI1RmN0a0VDYVd4VEw5UU5oNXQxRkV6R0JwWTV5MU11V2tVcVF6RTFjdEk2Sjg4eDNaOG9CNWhiS0FRWdIBuAFBVV95cUxOczQ4YzVoQUQyYzJXMkdTRVNKNktXbHQ3M3pYUDg5WS1tTTE1RXRnclp1T2h2LW14UXB1VjNJWHY0YjJsNUR2TVRGUlo0d0djWlJ1anNsdjJTc3k4NkZYbUJzZl9xM1IwYnE2RFE3Qmp4MDNNNDBONWhWSFFvTUV3N1cyR3ljUGIxbUZuMWFGQXQ2UGtnX1JsVWVxOGRwd2ZjcTFTbDI2bko0QmhtdUQ2TW5pWW4yWmEt?oc=5",
-          "published_at": "2026-11-30T08:14:13+00:00",
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81SG9VZTI4STg0Yl96ZVRiRlAxeElHdjJvSWFWcUs5akxiWWpBNEktZndCOW9od2NXWDNjN29IQjc3UzVMWFozRlhBOVFFUkRBb002THlYZS0?oc=5",
+          "published_at": "2026-11-30T10:40:54+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZmd6TVl5amRoTU5XSmIya08wUnB4SWRieUNNWTlfQWstbGF1YTBvU0hiMDRUMnd1czJIY1BJbGVMemRPYWhkemdJVHJwa1EzS3M1R1dWSWFHQjF2amRTd3VZZTEyNHFyLVBJUlBXQU80d3ByMlZqNnI1RmN0a0VDYVd4VEw5UU5oNXQxRkV6R0JwWTV5MU11V2tVcVF6RTFjdEk2Sjg4eDNaOG9CNWhiS0FRWdIBuAFBVV95cUxOczQ4YzVoQUQyYzJXMkdTRVNKNktXbHQ3M3pYUDg5WS1tTTE1RXRnclp1T2h2LW14UXB1VjNJWHY0YjJsNUR2TVRGUlo0d0djWlJ1anNsdjJTc3k4NkZYbUJzZl9xM1IwYnE2RFE3Qmp4MDNNNDBONWhWSFFvTUV3N1cyR3ljUGIxbUZuMWFGQXQ2UGtnX1JsVWVxOGRwd2ZjcTFTbDI2bko0QmhtdUQ2TW5pWW4yWmEt?oc=5",
+      "lead_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdHFWWmRTa1U4YU43SHg1cGJFU1pHcGIyY0k5SG0yYXNidmd6cFlNUV9BMFRFbmFtb1hUT2YxY211X2Z5MURLTjYtV3NteUdBYm8teHhsbHMxTGRTS2JjQ0FZT2xEOG9oOW51eHFaRmZfMHhNVGxxbVlxRkk0bi1neHhoX1RWSjFuQ1JzYm5tbV9JTzhabnNV?oc=5",
       "first_reported_at": "2026-11-29T19:29:43+00:00",
-      "update_count": 13,
+      "update_count": 14,
       "updated": true,
+      "coverage_momentum": {
+        "new_sources": 6,
+        "hours": 2.75,
+        "bonus": 8.0
+      },
       "coverage_history": [
-        {
-          "at": "2026-11-30T01:37:10.460324+00:00",
-          "source_count": 9
-        },
         {
           "at": "2026-11-30T02:32:16.839311+00:00",
           "source_count": 10
@@ -253,21 +365,25 @@
         {
           "at": "2026-11-30T11:27:25.411197+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-11-30T12:22:22.175694+00:00",
+          "source_count": 8
         }
       ],
       "context": {
         "earlier_reporting": [
           {
-            "title": "Pakistani astronaut to board Shenzhou 24 and become the first foreigner on China's space station",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQenFsUWZUMFNoeXpOUXdEX0xad010OWlJemJJQl93YjBrcFhySkxxWVpackkxamQ3Q08yampBaXRtOFNhWVd1VHNjSklUSy1JWC1taUszYTdVbnJ2U2N5aWhmcVlpLVFLSjRQWGhNZS1ieTBpdjVuWG9MRkROWXNBV0YzSkdobnl2T1hwU0hUNThiREQtQWFsZXZHdWFVN2hp?oc=5",
-            "published_at": "2026-11-06T08:00:00+00:00"
+            "title": "Hong Kong’s First Astronaut Joins Mission to China Space Station",
+            "source": "Bloomberg.com",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd3V6NkFWVWRXUVhhdmd1RHlBRGhUREpOUWlpNU5LRTh4cVphMGZVaDdDanJtdjhBZVFXRV93Y1NvenlWczhwTFFoeFVTTC1lRUcyajZLNWdQN0pCMFpTYkk3UXo2ZElycmJNbjBCdGlfejhpdGgydDB4T21QU1pPTURlalhvak84VEh6aV9pS2F0U29Cb0E0RGxna1lHQVVKaGZiaklBbVlQc3padmcxRHFZLXBOUQ?oc=5",
+            "published_at": "2026-05-22T07:00:00+00:00"
           },
           {
-            "title": "China's Shenzhou-24 carries Pakistan's first astronaut into space",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0eDZwOGtQQnBoOXlyLWhIME9fanAwcGZVWjlNMWhGcmRBeWs2czVPNHRyM2NtQk1sekhQNmFLcjU2VFJLT2Nzb3hTM2xuelVqWmZDU1oxY0xhSXM?oc=5",
-            "published_at": "2026-11-25T04:46:23+00:00"
+            "title": "China launches first space mission with foreign astronaut",
+            "source": "Financial Times",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRC1pbmw0S04yVGtzUkRuLUhnWGl1ejJHWW9DZXRoZW5ueC1pNFRVMTZOaXlGaDNkQUNjeFh6d1hUbm9hcVhGUEhfRVBIX3BHS1JtdUQ1REQ0YlRzZVVBRHJYVFBxT19WeEdGQXZKdFdpeTNDR2FHel93ZC1iZ1RPX3NmSlU?oc=5",
+            "published_at": "2026-11-25T03:29:39+00:00"
           },
           {
             "title": "Pakistani astronaut becomes first foreigner to board China's Tiangong space station",
@@ -294,77 +410,10 @@
             "published_at": "2026-11-29T16:25:00+00:00"
           }
         ],
-        "coverage_from": "2026-11-06T08:00:00+00:00",
-        "search_query": "pakistan earth astronaut returns",
+        "coverage_from": "2026-05-22T07:00:00+00:00",
+        "search_query": "pakistani historic china astronaut returns",
         "search_days": 730,
         "searched_days": null,
-        "search_status": "matched"
-      }
-    },
-    {
-      "id": "2ca4af36d086",
-      "title": "Ex-Philippine leader Duterte pleads not guilty at ICC trial",
-      "summary": "The former president is accused of orchestrating years-long 'war on drugs' that rights groups say killed 30,000 people.",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 63.2,
-      "published_at": "2026-11-30T09:54:06+00:00",
-      "source_count": 3,
-      "reasons": [
-        "high-impact event",
-        "reported fatalities",
-        "3 trusted sources",
-        "broad recent coverage"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT3lfR1V1UERoZVc5dWJrSmpwZmdwSjlDcXlYR2pTYnBLdG1HN1NVX0NraDVuczdZTW9XLTF5MFB6VFZYaE5ZVGxjRlR5eWF4c2NmU0J6Yl96Q1ZvZl9TUW40M0l4YnhqUWs3cTl2Ry15Qi1OQW1ZSWQ0YWN5Z2Z4ZjlSM05NZ05jT2lET1JTWlJSWFRCbWgzVnIyZ2xESkRTTXRBV0JKeVhMYzdfQ2xz?oc=5",
-          "published_at": "2026-11-30T09:49:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ0ZwNl9DOTkxOS01RmZQbGVYaURGYkJpeXFoOUo1bzU0T2RfWWhlZ1VDSW01akpvcnY4R0VRbHE1eXF6ZF93RE1WWHUtSW9WeldrVnJkMW1PNXhpekFNQnUzLUNXNG5mRnNxRmlHMmNoRWo5MnU2bDZNeDhXaWRHWXV3T2Y3c21CZUY0anZxQk05VWJGLW5oZmtmaHlTN0VXQm9SdWtWVTI1Zw?oc=5",
-          "published_at": "2026-11-30T00:02:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial?traffic_source=rss",
-          "published_at": "2026-11-30T09:54:06+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial?traffic_source=rss",
-      "first_reported_at": "2026-11-30T09:54:06+00:00",
-      "update_count": 1,
-      "updated": true,
-      "coverage_history": [
-        {
-          "at": "2026-11-30T10:32:30.752494+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-11-30T11:27:25.411197+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Ex-Philippine President Duterte faces ICC trial over drug war killings as families seek justice",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeHJTVjN5UTQ5UUVtVVB6Uml5aUVWeDNwQktGY2Niem5wRlpkbVE3RWhGbnNoa2I2VUlTTldsM0tldjdYNXpTOU10dHp5ZEYzb0RkYkhsWHVrREY4R2wwb2NYaFRiYS02S1d1bkZBdzJ5YnNBWGlpYkVIUkJ4eGpqQkxJOXU2VXhDUG55eDJPS1o2RlpDRDNYRFQzV2FvX0JLbnFxUHR1TnJSYXc?oc=5",
-            "published_at": "2026-11-29T06:32:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-11-29T06:32:00+00:00",
-        "search_query": "duterte icc trial",
-        "search_days": 730,
-        "searched_days": 365,
         "search_status": "matched"
       }
     },
@@ -396,10 +445,6 @@
       "update_count": 2,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-11-30T01:37:10.460324+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-11-30T02:32:16.839311+00:00",
           "source_count": 3
@@ -443,6 +488,10 @@
         {
           "at": "2026-11-30T11:27:25.411197+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-11-30T12:22:22.175694+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -474,7 +523,7 @@
         {
           "name": "AP News",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMmRBS21CVGtoZWI5S1F2WVNFX09kM0tWVlVTQk1LY01CLW5ZdnV5aGc5c0RQQ29ZUW5TdXhnVWhVVTJ5SUk3NEZJMjhhc2k5ZVZQdXNIcDFLNGNfTlkxbk4xWnFGaE9JeXZtWVpjSmFfejNUQnpNOS1namNJZ2l3QzAycVFVUkdRLThTRWtVMnh3b3ZzSWVidFIxTWxQdVhYUHduQTNYdzRKVHQyb3FxYjRwOExiNmZUX1dr?oc=5",
-          "published_at": "2026-11-30T05:22:00+00:00",
+          "published_at": "2026-11-30T04:47:09+00:00",
           "paywalled": false
         },
         {
@@ -520,6 +569,10 @@
         {
           "at": "2026-11-30T11:27:25.411197+00:00",
           "source_count": 4
+        },
+        {
+          "at": "2026-11-30T12:22:22.175694+00:00",
+          "source_count": 4
         }
       ],
       "context": {
@@ -528,92 +581,6 @@
         "search_query": "indonesia prabowo claims",
         "search_days": 730,
         "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "13d19b4d3ed0",
-      "title": "Karachi building collapse: Death toll rises to 16",
-      "summary": "Karachi building collapse: Death toll rises to 16 Gulf News",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 49.3,
-      "published_at": "2026-11-29T11:21:15+00:00",
-      "source_count": 1,
-      "reasons": [
-        "reported fatalities",
-        "significant accident with human impact"
-      ],
-      "sources": [
-        {
-          "name": "Gulf News",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVWNJYmNZbEI0Y3VuMmQ5cmZFM2ZuU3VBcjhUSzQyYjdQSlJvRFN1cERFQ2tGNF9COHdjVjV3ZHVRRFdxYzFnVnQxdHRuQUhoWWRaWGppdWE5YzczZkJiaXV6NlpweF9yRVVsREpTalpSTEp1VEhxMmxSSFpxX3cxTHUxMHptWmFoekdHWG5IYjBYcnhlbDMyUnFoaDZ1cEhId0tZ0gG4AUFVX3lxTE5jdXBJcnJkQWcwLVJJWTQyMDZOcms1eTlVbEpzcEJKczdfS3JFRnVSMWFYQU1SZVhWczV0czN1enlhdE9yWlpFRWNJSEhxOU04WV8tLTVYblFPSlFIZl9MbjNvdEFydXJpUTBuYmdKN1B1d2htNzJvQXFqTHg0dmxjT3dabHhLeGJBWG0zRUMwVWZ2aVliTnpGczgzeFdMeGhjT2ZmSlJzYXRxQVpFTDYwNERZNWVvZXg?oc=5",
-          "published_at": "2026-11-29T11:21:15+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVWNJYmNZbEI0Y3VuMmQ5cmZFM2ZuU3VBcjhUSzQyYjdQSlJvRFN1cERFQ2tGNF9COHdjVjV3ZHVRRFdxYzFnVnQxdHRuQUhoWWRaWGppdWE5YzczZkJiaXV6NlpweF9yRVVsREpTalpSTEp1VEhxMmxSSFpxX3cxTHUxMHptWmFoekdHWG5IYjBYcnhlbDMyUnFoaDZ1cEhId0tZ0gG4AUFVX3lxTE5jdXBJcnJkQWcwLVJJWTQyMDZOcms1eTlVbEpzcEJKczdfS3JFRnVSMWFYQU1SZVhWczV0czN1enlhdE9yWlpFRWNJSEhxOU04WV8tLTVYblFPSlFIZl9MbjNvdEFydXJpUTBuYmdKN1B1d2htNzJvQXFqTHg0dmxjT3dabHhLeGJBWG0zRUMwVWZ2aVliTnpGczgzeFdMeGhjT2ZmSlJzYXRxQVpFTDYwNERZNWVvZXg?oc=5",
-      "first_reported_at": "2026-11-29T11:21:15+00:00",
-      "update_count": 2,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-11-30T01:37:10.460324+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-11-30T02:32:16.839311+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-11-30T03:27:10.039872+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-11-30T04:09:21.578574+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-11-30T05:02:23.879253+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-11-30T05:57:01.482175+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-11-30T06:52:18.784498+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-11-30T07:47:15.249650+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-11-30T08:42:06.419672+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-11-30T09:37:11.490951+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-11-30T10:32:30.752494+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-11-30T11:27:25.411197+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "karachi collapse building",
-        "search_days": 730,
-        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -664,6 +631,10 @@
         {
           "at": "2026-11-30T11:27:25.411197+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-11-30T12:22:22.175694+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -676,15 +647,15 @@
       }
     },
     {
-      "id": "05360740a205",
-      "title": "17 killed in Nagpur factory blast; PM Modi announces ex gratia",
-      "summary": "17 killed in Nagpur factory blast; PM Modi announces ex gratia DD News",
+      "id": "7e6881115dd3",
+      "title": "At Least 9 Dead, 28 Injured After Bus Crashes on Highway and Plummets into a Ravine",
+      "summary": "At Least 9 Dead, 28 Injured After Bus Crashes on Highway and Plummets into a Ravine People.com",
       "image": "",
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 48.4,
-      "published_at": "2026-11-30T05:36:17+00:00",
+      "score": 48.1,
+      "published_at": "2026-11-29T15:56:51+00:00",
       "source_count": 1,
       "reasons": [
         "reported fatalities",
@@ -692,36 +663,28 @@
       ],
       "sources": [
         {
-          "name": "DD News",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOEFZS0xJTW9tUDhMLV9veksxWGxKeUQyVk9sQWFvR2VaVnpRcmJJeFR3RnhXTERCYjhlRnpQamsyaWFmT1hyX1h6Y1VFWGJzWVhISUJKZzQ1aE1xQkJPQ2RQNHNzR0Z2Wm5WSU9zQTZmX1BCYXNRTHhYUk1keFZqTXo2SnpsTFBvQkp5dnlMQjc?oc=5",
-          "published_at": "2026-11-30T05:36:17+00:00",
+          "name": "People.com",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNVJUM3A3UlpOWFZwQ2ZUVGZCcVBObWxiOE9QcEZrb1BsNTU1UUpVRk1wVkJfZ1I3ZWdSX3BSOFQ0anZIeDVnT3p4YVNiZkxZUzBwQ0Z0QlpQMkdxbFlOQWNIQnR5RTBqVnVWelNoTkppY1Q4QV9MQzFtSEZCTTB1a2duTlBRMldZbVh1ZWhqSlRDV2xnbDBHall1UlZ5TFJDT25aTDNUc1ppX3lrWTVn?oc=5",
+          "published_at": "2026-11-29T15:56:51+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOEFZS0xJTW9tUDhMLV9veksxWGxKeUQyVk9sQWFvR2VaVnpRcmJJeFR3RnhXTERCYjhlRnpQamsyaWFmT1hyX1h6Y1VFWGJzWVhISUJKZzQ1aE1xQkJPQ2RQNHNzR0Z2Wm5WSU9zQTZmX1BCYXNRTHhYUk1keFZqTXo2SnpsTFBvQkp5dnlMQjc?oc=5",
-      "first_reported_at": "2026-11-30T05:36:17+00:00",
+      "lead_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNVJUM3A3UlpOWFZwQ2ZUVGZCcVBObWxiOE9QcEZrb1BsNTU1UUpVRk1wVkJfZ1I3ZWdSX3BSOFQ0anZIeDVnT3p4YVNiZkxZUzBwQ0Z0QlpQMkdxbFlOQWNIQnR5RTBqVnVWelNoTkppY1Q4QV9MQzFtSEZCTTB1a2duTlBRMldZbVh1ZWhqSlRDV2xnbDBHall1UlZ5TFJDT25aTDNUc1ppX3lrWTVn?oc=5",
+      "first_reported_at": "2026-11-29T15:56:51+00:00",
       "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-11-30T09:37:11.490951+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-11-30T10:32:30.752494+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-11-30T11:27:25.411197+00:00",
+          "at": "2026-11-30T12:22:22.175694+00:00",
           "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "nagpur pm modi explosion",
+        "search_query": "dead injured bus crash",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -760,6 +723,10 @@
         {
           "at": "2026-11-30T11:27:25.411197+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-11-30T12:22:22.175694+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -767,119 +734,7 @@
         "coverage_from": null,
         "search_query": "deepseek commissions ai safety",
         "search_days": 730,
-        "searched_days": 180,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "2e0489242cc5",
-      "title": "Conservative and far-right parties win Spain’s national election, defeating Sánchez",
-      "summary": "Conservative and far-right parties win Spain’s national election, defeating Sánchez AP News",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/502e/live/8af2aa00-ebd0-11f1-99b6-a35a62fa4264.jpg",
-      "category": "Europe/UK",
-      "importance": "Major",
-      "background_only": false,
-      "score": 47.3,
-      "published_at": "2026-11-30T07:53:00+00:00",
-      "source_count": 5,
-      "reasons": [
-        "high-impact event",
-        "3 trusted sources",
-        "broad recent coverage",
-        "large scale"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFBjanZhMmg5aS1PUmdub0NFWWNCSTh5MlRzMjdNTUYwMW5uRTVONUVwVDFXbE9tZUtBNWE1cHVIajlzdlI0Sy1aN0plQWM3TnBSRThBeHNpMjMyNEJqSGROV3pxc3JOSllhaTRKcUczM2dFRGdHX3g5UXlUNHRkWndFd3NtTjRna3lRaGJYN1Z3OS1mSE5kZ0otb2FqVU1kMS1zamNnNA?oc=5",
-          "published_at": "2026-11-30T06:39:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdkFFVmN6WDhZczRERmlRNHdLRWFmXy1IMjUzUFhOWWRBSXUwTmNmUUxZdUpRNjIzZGVMWmpoamdIMWdXSzRuTDRhT0NQNXdHSUxwejBQa3BSdFQwRjc2M2kxQU9YaWdtTGkyc0VaZTdHVWJxWWtzS2pqRW81TmxGMFNyTlc?oc=5",
-          "published_at": "2026-11-29T20:53:43+00:00",
-          "paywalled": true
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLTFUNm1PWTZkZEl0MV9PR185eHdXN1NCUVh4Z29vT2dEN09vTHBlWnE3ay0wYlYzVUxnWlZIS0RuTDVzaTRPendwU0NuajZPRENiNmo5dVMwNGg2YmV1WElQR0FnTF9ISkhuajZGdVhEbDlTMVdFdjFybTgwblNXUWsybHNsY2ZHeG1HakREdy1TWnBwYkp3VlBvSXFUR29LZ3lrSzVvLUVFMHV4aEFkVlQtSdIBuAFBVV95cUxNSUQwQnM1QVVYVG1PM1pKdDBTODhZQ01BdkY3TG85S3ZDZWlneU1kQkFIM3dsRGhmWDZoMDV1UFBsVVJlMnAwZEV3Nzhkd2lFa1p4WjRvalZ2TVBSQUNJejhFLVZlTk83dEQtMFdvUXpGTnZxdjV2RnFYLVFENllsbjhWbEZPNjdhSXhmOFYxNDRHdWVMNFlYbUNHbGxPRzM2Ti1KVm9FTHlFZTNvazJmaXN3Slp0Mm1j?oc=5",
-          "published_at": "2026-11-29T23:49:35+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zbFpDQVVlUXlzTVh4T3lnYmcxS3dmSnl6LS1QRGxuOHRmYVltWFZSU0FKTlladjR1bWxjR0tlNmp1QUtscUY5eUprNUdJOGN5NjhnOTU5TF8?oc=5",
-          "published_at": "2026-11-29T18:18:22+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTWpvRVViWFd6WC13N3Vfazg4U1pUV0pqYnREb25TZE5lRmdkdHlRX2R0cXVGREtLNFE1ZFBNUUEwVmtJZkFseHUyU0FzS3kzVmZyTURuRUpKV3l0Q3BLUFZrZi1SakVDMDNzSXRzN2ZaV0FVdWV5QTk1TzZDRThMc3FfbElBd3dCODZjTkktZXNjQlBxV2tMMHNMaFBNcW5ReXBfVmNYV2FuVGtUNHRzZQ?oc=5",
-          "published_at": "2026-11-30T07:53:00+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFBjanZhMmg5aS1PUmdub0NFWWNCSTh5MlRzMjdNTUYwMW5uRTVONUVwVDFXbE9tZUtBNWE1cHVIajlzdlI0Sy1aN0plQWM3TnBSRThBeHNpMjMyNEJqSGROV3pxc3JOSllhaTRKcUczM2dFRGdHX3g5UXlUNHRkWndFd3NtTjRna3lRaGJYN1Z3OS1mSE5kZ0otb2FqVU1kMS1zamNnNA?oc=5",
-      "first_reported_at": "2026-11-30T00:45:00+00:00",
-      "update_count": 6,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-11-30T01:37:10.460324+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-11-30T02:32:16.839311+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-11-30T03:27:10.039872+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-11-30T04:09:21.578574+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-11-30T05:02:23.879253+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-11-30T05:57:01.482175+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-11-30T06:52:18.784498+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-11-30T07:47:15.249650+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-11-30T08:42:06.419672+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-11-30T09:37:11.490951+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-11-30T10:32:30.752494+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-11-30T11:27:25.411197+00:00",
-          "source_count": 5
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "conservative spain election",
-        "search_days": 730,
-        "searched_days": 730,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -912,10 +767,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-11-30T01:37:10.460324+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-11-30T02:32:16.839311+00:00",
           "source_count": 1
         },
@@ -957,6 +808,10 @@
         },
         {
           "at": "2026-11-30T11:27:25.411197+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-11-30T12:22:22.175694+00:00",
           "source_count": 1
         }
       ],
@@ -1000,6 +855,10 @@
         {
           "at": "2026-11-30T11:27:25.411197+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-11-30T12:22:22.175694+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1025,92 +884,55 @@
       }
     },
     {
-      "id": "eab0e2ce4cae",
-      "title": "Switzerland votes to ease strict arms export rules",
-      "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5727/live/c53470b0-ebf1-11f1-99b6-a35a62fa4264.jpg",
+      "id": "6a833977938e",
+      "title": "Why Spain's election is so important",
+      "summary": "Millions of Spaniards have voted in an election that could see the far-right return to power.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/502e/live/8af2aa00-ebd0-11f1-99b6-a35a62fa4264.jpg",
       "category": "Europe/UK",
       "importance": "Notable",
       "background_only": false,
-      "score": 41.3,
-      "published_at": "2026-11-29T14:09:46+00:00",
-      "source_count": 2,
+      "score": 41.8,
+      "published_at": "2026-11-30T11:45:44+00:00",
+      "source_count": 3,
       "reasons": [
         "high-impact event",
+        "large scale",
         "2 trusted sources"
       ],
       "sources": [
         {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLXNxQktlQzBCUFNEMDUtamdtWmtQZTRxYk9ERWVoeWlqTHlaM0RmQkx0TmtpdGVXOXptZm9GUnRkSEpMOEp1Z3EtN2dyeGVqeFVtYTF3SDBoYUh3bmY0X08tUFo2N01LTk5PRFV4WXV3VHZEbWRZMHZkZ21IbmM2N1diZHBTUDhyUmVQV1V0S19WNk94SFB5ekxlRlNqem8?oc=5",
-          "published_at": "2026-11-29T12:15:23+00:00",
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zbFpDQVVlUXlzTVh4T3lnYmcxS3dmSnl6LS1QRGxuOHRmYVltWFZSU0FKTlladjR1bWxjR0tlNmp1QUtscUY5eUprNUdJOGN5NjhnOTU5TF8?oc=5",
+          "published_at": "2026-11-29T18:18:22+00:00",
           "paywalled": false
         },
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-11-29T14:09:46+00:00",
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRUR5UG82TVFNeDBBejQ5b19FMnFVWFhkcF9jbnpjTC1teGxVMk9wX01LdUU2TVpjTkkzTGtuVHZfc19LcTRPZHRyTEo1cjNWQ0RHOVozYWM4LTUzNmk1Z3ZUanlJOU5reHNsa1dRYWJwWHB1MXc3X2RMQWZHV2oyT2xHbkRzWWx1NUhSaFBCUi1hc1Q3Y2tYMzB2SzVKbGlZMlJidjEzQmFXbnFHSWp4U2hkNDREaHVyVkdMSW9uSS1jZw?oc=5",
+          "published_at": "2026-11-30T11:45:44+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSFRSempXeV9KVENsMDl0NUR0WkxYVktXbjVOaWk1RGthWVhrM0RHT0lrM2RNdWgtcFpUR29FZ0R3ZnNZUHRwMWs3SnBOYV9lNGJVQTVJa0dtay1NQ2VSOXN4UjFmWTBTd3pLRjBtandoX0FaUVFxYzR5YlN2bnphcF9uWXBWZWF2d3JnVGRjd1o1ODVuWUFrcFQzenlfem5DQ2c?oc=5",
+          "published_at": "2026-11-30T11:04:00+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-      "first_reported_at": "2026-11-29T14:57:07+00:00",
-      "update_count": 7,
+      "lead_url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+      "first_reported_at": "2026-11-30T11:45:44+00:00",
+      "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-11-30T01:37:10.460324+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-11-30T02:32:16.839311+00:00",
+          "at": "2026-11-30T12:22:22.175694+00:00",
           "source_count": 3
-        },
-        {
-          "at": "2026-11-30T03:27:10.039872+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-11-30T04:09:21.578574+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-11-30T05:02:23.879253+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-11-30T05:57:01.482175+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-30T06:52:18.784498+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-11-30T07:47:15.249650+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-11-30T08:42:06.419672+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-11-30T09:37:11.490951+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-11-30T10:32:30.752494+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-30T11:27:25.411197+00:00",
-          "source_count": 2
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "switzerland votes ease",
+        "search_query": "spain election so",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -1145,6 +967,10 @@
       "coverage_history": [
         {
           "at": "2026-11-30T11:27:25.411197+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-11-30T12:22:22.175694+00:00",
           "source_count": 1
         }
       ],
@@ -1205,6 +1031,10 @@
         {
           "at": "2026-11-30T11:27:25.411197+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-11-30T12:22:22.175694+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1212,103 +1042,7 @@
         "coverage_from": null,
         "search_query": "uganda africa bundibugyo trial",
         "search_days": 730,
-        "searched_days": 365,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "d27a187fdc3f",
-      "title": "Victory for Spain’s conservatives, as socialist Pedro Sanchez is ousted after eight years",
-      "summary": "Victory for Spain’s conservatives, as socialist Pedro Sanchez is ousted after eight years AP News",
-      "image": "",
-      "category": "Europe/UK",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 38.8,
-      "published_at": "2026-11-30T10:15:00+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNc1pCcmNqa2pZUUhmUFdXOEstbDk0c25NSFkxVzNVWENodFZPUHUtOExiWEd3Y2xCamRzN19zb0dpdDlXM2lxb2xuR3hkZTZUUE93dWF3VzIzaFU1MnFmbGNnS0dIUnhDU056OEQzRjJSVzNoYWllQmVyWUdmUFZHTWQyWU1Ec2tTY2tMQlNlbzBXeTZ2cnBSVGhWNWljM29Za2NKcWNKZEZ1UEtPTE01YzRaZnVvSGxfblExaVFFVVlhR3I1OU1iOWhxc09qTEJQYzZjckRNNmZmWmJxS3c?oc=5",
-          "published_at": "2026-11-30T06:40:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uM3NWRExzc01XM3FrOGw3aTlOX0MzbVRmR2ktYjZRYnNpQ3ZPanhpRzdVUngzdDJkZllhOGFEZFQ4UGlpb3UtNjE5cGtYNmIyYTBiX1VDd0Q1bWc?oc=5",
-          "published_at": "2026-11-30T02:51:15+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNc1pCcmNqa2pZUUhmUFdXOEstbDk0c25NSFkxVzNVWENodFZPUHUtOExiWEd3Y2xCamRzN19zb0dpdDlXM2lxb2xuR3hkZTZUUE93dWF3VzIzaFU1MnFmbGNnS0dIUnhDU056OEQzRjJSVzNoYWllQmVyWUdmUFZHTWQyWU1Ec2tTY2tMQlNlbzBXeTZ2cnBSVGhWNWljM29Za2NKcWNKZEZ1UEtPTE01YzRaZnVvSGxfblExaVFFVVlhR3I1OU1iOWhxc09qTEJQYzZjckRNNmZmWmJxS3c?oc=5",
-      "first_reported_at": "2026-11-30T10:15:00+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-11-30T11:27:25.411197+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "victory spain pedro",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "35d59f7d2fbb",
-      "title": "Spanish Prime Minister Sánchez resigns as leader of the Socialist Party after election loss",
-      "summary": "Spanish Prime Minister Sánchez resigns as leader of the Socialist Party after election loss AP News",
-      "image": "",
-      "category": "World",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 38.7,
-      "published_at": "2026-11-30T11:04:00+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSFRSempXeV9KVENsMDl0NUR0WkxYVktXbjVOaWk1RGthWVhrM0RHT0lrM2RNdWgtcFpUR29FZ0R3ZnNZUHRwMWs3SnBOYV9lNGJVQTVJa0dtay1NQ2VSOXN4UjFmWTBTd3pLRjBtandoX0FaUVFxYzR5YlN2bnphcF9uWXBWZWF2d3JnVGRjd1o1ODVuWUFrcFQzenlfem5DQ2c?oc=5",
-          "published_at": "2026-11-30T11:04:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRUR5UG82TVFNeDBBejQ5b19FMnFVWFhkcF9jbnpjTC1teGxVMk9wX01LdUU2TVpjTkkzTGtuVHZfc19LcTRPZHRyTEo1cjNWQ0RHOVozYWM4LTUzNmk1Z3ZUanlJOU5reHNsa1dRYWJwWHB1MXc3X2RMQWZHV2oyT2xHbkRzWWx1NUhSaFBCUi1hc1Q3Y2tYMzB2SzVKbGlZMlJidjEzQmFXbnFHSWp4U2hkNDREaHVyVkdMSW9uSS1jZw?oc=5",
-          "published_at": "2026-11-30T10:39:24+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSFRSempXeV9KVENsMDl0NUR0WkxYVktXbjVOaWk1RGthWVhrM0RHT0lrM2RNdWgtcFpUR29FZ0R3ZnNZUHRwMWs3SnBOYV9lNGJVQTVJa0dtay1NQ2VSOXN4UjFmWTBTd3pLRjBtandoX0FaUVFxYzR5YlN2bnphcF9uWXBWZWF2d3JnVGRjd1o1ODVuWUFrcFQzenlfem5DQ2c?oc=5",
-      "first_reported_at": "2026-11-30T11:04:00+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-11-30T11:27:25.411197+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "spanish prime socialist resignation election",
-        "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 730,
         "search_status": "searched"
       }
     }
@@ -1328,16 +1062,22 @@
       "published_at": "2026-11-25T19:29:00+00:00"
     },
     {
-      "title": "Pakistani astronaut to board Shenzhou 24 and become the first foreigner on China's space station",
+      "title": "Ex-Philippine President Duterte faces ICC trial over drug war killings as families seek justice",
       "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQenFsUWZUMFNoeXpOUXdEX0xad010OWlJemJJQl93YjBrcFhySkxxWVpackkxamQ3Q08yampBaXRtOFNhWVd1VHNjSklUSy1JWC1taUszYTdVbnJ2U2N5aWhmcVlpLVFLSjRQWGhNZS1ieTBpdjVuWG9MRkROWXNBV0YzSkdobnl2T1hwU0hUNThiREQtQWFsZXZHdWFVN2hp?oc=5",
-      "published_at": "2026-11-06T08:00:00+00:00"
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeHJTVjN5UTQ5UUVtVVB6Uml5aUVWeDNwQktGY2Niem5wRlpkbVE3RWhGbnNoa2I2VUlTTldsM0tldjdYNXpTOU10dHp5ZEYzb0RkYkhsWHVrREY4R2wwb2NYaFRiYS02S1d1bkZBdzJ5YnNBWGlpYkVIUkJ4eGpqQkxJOXU2VXhDUG55eDJPS1o2RlpDRDNYRFQzV2FvX0JLbnFxUHR1TnJSYXc?oc=5",
+      "published_at": "2026-11-29T06:32:00+00:00"
     },
     {
-      "title": "China's Shenzhou-24 carries Pakistan's first astronaut into space",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0eDZwOGtQQnBoOXlyLWhIME9fanAwcGZVWjlNMWhGcmRBeWs2czVPNHRyM2NtQk1sekhQNmFLcjU2VFJLT2Nzb3hTM2xuelVqWmZDU1oxY0xhSXM?oc=5",
-      "published_at": "2026-11-25T04:46:23+00:00"
+      "title": "Hong Kong’s First Astronaut Joins Mission to China Space Station",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd3V6NkFWVWRXUVhhdmd1RHlBRGhUREpOUWlpNU5LRTh4cVphMGZVaDdDanJtdjhBZVFXRV93Y1NvenlWczhwTFFoeFVTTC1lRUcyajZLNWdQN0pCMFpTYkk3UXo2ZElycmJNbjBCdGlfejhpdGgydDB4T21QU1pPTURlalhvak84VEh6aV9pS2F0U29Cb0E0RGxna1lHQVVKaGZiaklBbVlQc3padmcxRHFZLXBOUQ?oc=5",
+      "published_at": "2026-05-22T07:00:00+00:00"
+    },
+    {
+      "title": "China launches first space mission with foreign astronaut",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRC1pbmw0S04yVGtzUkRuLUhnWGl1ejJHWW9DZXRoZW5ueC1pNFRVMTZOaXlGaDNkQUNjeFh6d1hUbm9hcVhGUEhfRVBIX3BHS1JtdUQ1REQ0YlRzZVVBRHJYVFBxT19WeEdGQXZKdFdpeTNDR2FHel93ZC1iZ1RPX3NmSlU?oc=5",
+      "published_at": "2026-11-25T03:29:39+00:00"
     },
     {
       "title": "Pakistani astronaut becomes first foreigner to board China's Tiangong space station",
@@ -1362,12 +1102,6 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazdOTy1xdWJWZ0hZVkUtc21uZG1YOFhQMVVNZ3c1VVgyRDJrWXNEWXR3R3gzYS1fOGk1RDNfeDZoMng5ODNuWG9fM1FPLUZuYmV4TVdlNkhpci16R2JwREdEMmhDcy1ZSWk5aEpkWGZYWVNMaTUxMmVza0JTU01ZN3JQT0RxTXotZVlSZmNKbUYwMzgybVJYQjI1V0U3YWd1eGdTQnFxOTh3YnlzbWlzZE5oZUFGQ3hNNzhGYjRTYw?oc=5",
       "published_at": "2026-11-29T16:25:00+00:00"
-    },
-    {
-      "title": "Ex-Philippine President Duterte faces ICC trial over drug war killings as families seek justice",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeHJTVjN5UTQ5UUVtVVB6Uml5aUVWeDNwQktGY2Niem5wRlpkbVE3RWhGbnNoa2I2VUlTTldsM0tldjdYNXpTOU10dHp5ZEYzb0RkYkhsWHVrREY4R2wwb2NYaFRiYS02S1d1bkZBdzJ5YnNBWGlpYkVIUkJ4eGpqQkxJOXU2VXhDUG55eDJPS1o2RlpDRDNYRFQzV2FvX0JLbnFxUHR1TnJSYXc?oc=5",
-      "published_at": "2026-11-29T06:32:00+00:00"
     },
     {
       "title": "What to Know About Taiwan’s Local Elections and Why China Is Watching",
@@ -2132,16 +1866,16 @@
       "published_at": "2026-11-25T06:15:20+00:00"
     },
     {
+      "title": "China's Shenzhou-24 carries Pakistan's first astronaut into space",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0eDZwOGtQQnBoOXlyLWhIME9fanAwcGZVWjlNMWhGcmRBeWs2czVPNHRyM2NtQk1sekhQNmFLcjU2VFJLT2Nzb3hTM2xuelVqWmZDU1oxY0xhSXM?oc=5",
+      "published_at": "2026-11-25T04:46:23+00:00"
+    },
+    {
       "title": "Israeli strike kills four people in Gaza",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/25/israeli-strike-kills-four-people-in-gaza?traffic_source=rss",
       "published_at": "2026-11-25T04:13:58+00:00"
-    },
-    {
-      "title": "China launches first space mission with foreign astronaut",
-      "source": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRC1pbmw0S04yVGtzUkRuLUhnWGl1ejJHWW9DZXRoZW5ueC1pNFRVMTZOaXlGaDNkQUNjeFh6d1hUbm9hcVhGUEhfRVBIX3BHS1JtdUQ1REQ0YlRzZVVBRHJYVFBxT19WeEdGQXZKdFdpeTNDR2FHel93ZC1iZ1RPX3NmSlU?oc=5",
-      "published_at": "2026-11-25T03:29:39+00:00"
     },
     {
       "title": "Moment Chinese space mission lifts off with first Pakistan astronaut aboard",
@@ -2576,6 +2310,12 @@
       "published_at": "2026-11-07T08:00:00+00:00"
     },
     {
+      "title": "Pakistani astronaut to board Shenzhou 24 and become the first foreigner on China's space station",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQenFsUWZUMFNoeXpOUXdEX0xad010OWlJemJJQl93YjBrcFhySkxxWVpackkxamQ3Q08yampBaXRtOFNhWVd1VHNjSklUSy1JWC1taUszYTdVbnJ2U2N5aWhmcVlpLVFLSjRQWGhNZS1ieTBpdjVuWG9MRkROWXNBV0YzSkdobnl2T1hwU0hUNThiREQtQWFsZXZHdWFVN2hp?oc=5",
+      "published_at": "2026-11-06T08:00:00+00:00"
+    },
+    {
       "title": "Paul Mackenzie: Kenya doomsday cult leader sentenced to 200 years in prison for Shakahola deaths",
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SMWN0VDFUWEppMnUzNmFNUjlGdHpWM2c5REYyMG85V3RtT29KQlhaN3lTenRHT0pMSjI3V2pkSTQ4Z1hxeUZEMS1McnNETnhzTldVY2gxRVBRS054aGc?oc=5",
@@ -2636,12 +2376,6 @@
       "published_at": "2026-05-25T07:00:00+00:00"
     },
     {
-      "title": "Hong Kong’s First Astronaut Joins Mission to China Space Station",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd3V6NkFWVWRXUVhhdmd1RHlBRGhUREpOUWlpNU5LRTh4cVphMGZVaDdDanJtdjhBZVFXRV93Y1NvenlWczhwTFFoeFVTTC1lRUcyajZLNWdQN0pCMFpTYkk3UXo2ZElycmJNbjBCdGlfejhpdGgydDB4T21QU1pPTURlalhvak84VEh6aV9pS2F0U29Cb0E0RGxna1lHQVVKaGZiaklBbVlQc3padmcxRHFZLXBOUQ?oc=5",
-      "published_at": "2026-05-22T07:00:00+00:00"
-    },
-    {
       "title": "NY Gov. Kathy Hochul signs sweeping AI safety bill, RAISE Act",
       "source": "Axios",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDM0FBQkh2dTczMUZYVGpiY2VkWmlyN2RsMGNWZnEyNWhnSlV0cmxwbjdhNGloejVRLTFOaDFER00yanlOMFNwcFM0NmNIUlZ5NklpRlRyRHI2a2tFOHgwa3hQSV9wY0V4eDB6ZzYxdW0?oc=5",
@@ -2685,6 +2419,51 @@
     }
   ],
   "context_checks": {
+    "0337589d8863": {
+      "version": 4,
+      "query": "congo ebola outbreak",
+      "at": "2026-11-30T12:22:22.175694+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "99db83c60943": {
+      "version": 4,
+      "query": "deepseek commissions ai safety",
+      "at": "2026-11-30T12:22:22.175694+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "886d4893deff": {
+      "version": 4,
+      "query": "uganda africa bundibugyo trial",
+      "at": "2026-11-30T12:22:22.175694+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "2ca4af36d086": {
+      "version": 4,
+      "query": "duterte icc trial",
+      "at": "2026-11-30T12:22:22.175694+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "7e6881115dd3": {
+      "version": 4,
+      "query": "dead injured bus crash",
+      "at": "2026-11-30T12:22:22.175694+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
     "acf507a05bda": {
       "version": 4,
       "query": "hong kong fire",
@@ -2703,47 +2482,11 @@
       "exhausted": false,
       "searched_days": 365
     },
-    "0337589d8863": {
-      "version": 4,
-      "query": "congo ebola outbreak",
-      "at": "2026-11-30T11:27:25.411197+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 365
-    },
     "05360740a205": {
       "version": 4,
       "query": "nagpur pm modi explosion",
       "at": "2026-11-30T11:27:25.411197+00:00",
       "stage": 3,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 365
-    },
-    "99db83c60943": {
-      "version": 4,
-      "query": "deepseek commissions ai safety",
-      "at": "2026-11-30T11:27:25.411197+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
-    },
-    "886d4893deff": {
-      "version": 4,
-      "query": "uganda africa bundibugyo trial",
-      "at": "2026-11-30T11:27:25.411197+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 365
-    },
-    "2ca4af36d086": {
-      "version": 4,
-      "query": "duterte icc trial",
-      "at": "2026-11-30T11:27:25.411197+00:00",
-      "stage": 2,
       "matched": false,
       "exhausted": false,
       "searched_days": 365
@@ -2792,15 +2535,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "7e6881115dd3": {
-      "version": 4,
-      "query": "dead injured bus crash",
-      "at": "2026-11-30T10:32:30.752494+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 365
     },
     "808f4b6ba541": {
       "version": 4,
