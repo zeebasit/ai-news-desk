@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T01:37:10.460324+00:00",
+  "generated_at": "2026-11-30T02:32:16.839311+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -10,19 +10,25 @@
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 60.7,
+      "score": 64.7,
       "published_at": "2026-11-28T19:09:00+00:00",
-      "source_count": 2,
+      "source_count": 3,
       "reasons": [
         "reported fatalities",
         "significant accident with human impact",
-        "2 trusted sources"
+        "3 trusted sources"
       ],
       "sources": [
         {
           "name": "AP News",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYzQwcm1zRUVmQVB2b3E5X1Q4RHZxbWRGY1ctOFQwZ1otcC11UUJHM2wyZVBhUGhlTTgxYmt1SFc0N0k1aGlnQmxwVUI4S0dXX3NpdzhXYVg2UTdQc3R2bGNrZFJMempoZ3FTZzFhamFPWGt6TDc4NG5BTElMS3JqSmM4OUVlcFBod09hZnIzcVBwdw?oc=5",
           "published_at": "2026-11-28T19:09:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcVRKa09nUTkyZHR6Tnp6aTFwNzFYOHd0WGRtWjFEU2Z4RmFvRzVETWJwbEF4WHROdnpCVU9NMVBYYUJtbVU5NzVqNEVkaEVhNUtmMHFrbFE0cW5OQmdXYkpiV0JvbGoteXRYamR6Mjl0clR1cmp2elB5LU9IOUFjZzcwSXFjTXVxcy1XbmJHdGQwbjZMREhfNzRwS29Jck8zbURsQkdoTXMtZw?oc=5",
+          "published_at": "2026-11-28T14:25:38+00:00",
           "paywalled": false
         },
         {
@@ -34,13 +40,9 @@
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYzQwcm1zRUVmQVB2b3E5X1Q4RHZxbWRGY1ctOFQwZ1otcC11UUJHM2wyZVBhUGhlTTgxYmt1SFc0N0k1aGlnQmxwVUI4S0dXX3NpdzhXYVg2UTdQc3R2bGNrZFJMempoZ3FTZzFhamFPWGt6TDc4NG5BTElMS3JqSmM4OUVlcFBod09hZnIzcVBwdw?oc=5",
       "first_reported_at": "2026-11-28T19:09:00+00:00",
-      "update_count": 1,
-      "updated": false,
+      "update_count": 2,
+      "updated": true,
       "coverage_history": [
-        {
-          "at": "2026-11-29T16:30:01.456560+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-11-29T17:22:18.264420+00:00",
           "source_count": 2
@@ -84,6 +86,10 @@
         {
           "at": "2026-11-30T01:37:10.460324+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-11-30T02:32:16.839311+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -103,9 +109,9 @@
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 60.0,
-      "published_at": "2026-11-30T00:38:08+00:00",
-      "source_count": 9,
+      "score": 62.0,
+      "published_at": "2026-11-30T01:49:00+00:00",
+      "source_count": 10,
       "reasons": [
         "significant public impact",
         "historic space milestone",
@@ -113,6 +119,18 @@
         "rapid coverage growth"
       ],
       "sources": [
+        {
+          "name": "SpacePolicyOnline.com",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLUZBRUxIM0oxNUlmdTA0QTN2VlcyR2ZMTDBIeG02cWpoYkFHU0hqX01HM3FNZWJDRi1EeTllVVp6dFVQeXZXOWxCOERQY3VHNDV0RVpWWU5OcVVRSGRqR0tvdW95ZFVSU1pybGNPN3lyT2s1Q05DZjJJNHhRVFAtMUQ5QTczYXpPX3Bka3c4akYyY2c3U3h5dA?oc=5",
+          "published_at": "2026-11-30T01:49:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "France 24",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWTlVWTdubTZ4cmxwVk5CNVJNUFR0ZEZhTFN6Z2tXNlRlMGdubnRLYkxxcUQ0bXA0Ul9DeG5ZU2NFYWg5VGRZLXlmcDlmU2EtQ2szV09WQk1VRW5nbmE1d1FwWlVjbzM5RC1hQktUM1VpWEVEV1kxZldFSHBIYzF5UkpWMmxSN2YyUEUybzhFNDVBSldVR1E3bFlzd2s3ZlpnUFhobg?oc=5",
+          "published_at": "2026-11-30T00:46:32+00:00",
+          "paywalled": false
+        },
         {
           "name": "Space",
           "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRTVrdTJEVGJLT2RWcXBOMk9qdnVfMTBoNHpPX3Y5THhEX2VPdDdnRjdPdE5EUmYxaWFGSmU0N042Zk40YUE4OHFRWThtdnRWcDl0LUJpdGs4MW51NXpzSElvRE9IaEJ1YUE0SVR3VEhBekJsclgwWGU0eXRqUkQ5WVFUcDJwZ3hiMUYtT2V4NEVYNUp3TGJMSXN0Zi1tR3pXZTBHb3FGTHVnX3NsTDhzbzhPNkNHM2hvNENDNFRrRk9oalYtTUhhNHZFampOQUliMExVZ1E5WmdybGlK?oc=5",
@@ -126,20 +144,20 @@
           "paywalled": false
         },
         {
+          "name": "Agenzia Nova",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZ09PQlF3WGtoTnRKbTJ6dzQtQjN6dkdfM0V6LUlpeGs4bmxBUF93YUFjQlRhMlYzWF9nLXFVdjRwMjRuYjBpTENhanluU1llc3BxbTFqUEZ4VVNZQ200YXc5LWdzWV8wWnIxQ2lNR3RLd2pZM3VmVDVBMGFNVGduaW1TbzZINHpjaDlXdUNaZUUtSlg4T01GU3d2TGhkeGFXd1h3RlZMODdaMFdLZ1JZdS1NM3NmUTVCMEIybk1mbnYwN1R5RmJQckstMkJwRnlzOVNfWmMxQ3hUOTJ3ajZV?oc=5",
+          "published_at": "2026-11-29T17:45:52+00:00",
+          "paywalled": false
+        },
+        {
           "name": "Butler Eagle",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSGRDQTZTV0luSWJ0dTd0UkVEbFhKWng5Yjl4YldUOWhjaFVCQ3l6VGRMcGtCS1VESDZSV01id19ydVZ1WnJZOHhtWjlZTUdVdEJRaVdLblpLR2owSVl5MWFUa3NXdHdyekJURHlQN01JX2g2Tk9xTGpJQl91d21kZXRDLVZyaTFPQTU1STIzNV9rYkFKVi1oSW5XNEJJeUZzR0t6NFNRckktV3F4Rl96OEN2OVg5a1E4ejl4cV80dktZODRnYWhjX1U5WTZQMzhjTXc?oc=5",
           "published_at": "2026-11-30T00:38:08+00:00",
           "paywalled": false
         },
         {
-          "name": "The Killeen Daily Herald",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOU09EQXBQZ3pyX0w5elVRUTJEZVhodHVZSmc0OWhxMFp2Qm9oOG1lSlZvTWRZbVhFQjRBc3ZBUEJMbWdKakw3Y1lOYjFWZU4tekVDRF9wRmFYYnNHU0ZDdkNLS2wtaFpCd2UzbVVYVVRWSlRsX3huTTZvTzd6clg2em1sX0E0WFhrdF9hQjNMZEtJaGdLcnBOZUZlaEVhWTlfdExSTnAzUmpENUFlQXNaSlZublhEeDhFSHY4bDMtRXFYeTZJRjBBcmFFT3lYTjkxdXkxcUlEeU16VENib1VsQ2tOU21Ha3ZrXzlhRUlNRllwYUQ0TnJReFVMUUtjekE?oc=5",
-          "published_at": "2026-11-30T00:23:10+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Traverse City Record-Eagle",
-          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPTW9zUTd0U29ocURtZHdFb1NIYUlaNDM3bXBVcWJhOHB4MHFRQXM3WUl4V3dyWnNXMEgxeVU0Z1ktNzNlOHNJUjY4YlE0M0JmUE56S3BhcDAyX01Cajh3OTBiV2g3UmJoM0NxS2tSbF9ZRE9RS1N2cGpRWG9xMnJOWmFNc3ZsRmpWZ29EVjZIakYzVU16b2xuRWVCSW10NTVlMWxnNDRTY211UHR1Y1MtTkV0X2ZaaTRpcUVWVXZfRXFOcUc4YVZFTHA1Q1FYY3ZwZEZfcTNqMFN6N2tGanFxUEJvY0xTYWRpSFAwZF9WeVkyV0dWU3FaOFFRVE1VbzNRV0xwcUwwVVhZWjJOVEZSU3lsdw?oc=5",
+          "name": "Herald Bulletin",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNNFNsaDlHeEtidWd0RkVrYjd6aHNyRlZGalEtWHlnS0Z1TS05R0FKeWdQOXY0Q2RGdEcwcFd0RDJLNXYyRWdtb083SEVtQms2Q1Q1T2pORmdOckhLNHhHOEhZTGFHeFVtUDl2dkQyb3NhQUJFeUZLdElZcU1jU3lUNHA1V0cyb1V2enhROXhWZTdDSXFwQUViLW5pMUJjUEJlRGljYl90b1VlY3N0eXhfcnJtQkw5QXpHQmtFUlRpTVkzNjUxb0l0Y2NFSmxCalh2dmt0OHQwakVYWF9Mb19wSjdOQXBuQk5aWTBOUFktMl9TRy1TQkpjVy1JRFp6NmdjeGQwbTdvdDgwRWdCTFQ2UXhZRVd0SDg?oc=5",
           "published_at": "2026-11-30T00:23:10+00:00",
           "paywalled": false
         },
@@ -148,26 +166,14 @@
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYWRlSTJJcHQwYlJjZXduV0ctU3ZCM2hrNlpva2dJSDFoUGdDQ0w3TXpXWi0teGhIeHJCUy1DU1FlUzkybV9rdVpDd0FhcWlCS1dndU9jaDZBU1NCTml1N1F3djBZc2V6Y1o3akJCS3RWQlR4Si1iNmpWbjRsS1V3dWRrRzEtSW1lOUFUS0FnQ2JXMmMwckE?oc=5",
           "published_at": "2026-11-30T00:23:10+00:00",
           "paywalled": false
-        },
-        {
-          "name": "Eagle-Tribune",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQd0dyYk9lc3RVYXgtV1VjdWowTVc0c3hLalZabFRZQWVQcXQ5VHNmckhGeXNPemtCRkY0eGx4dzZyazVIODdWRkpObnFyWlFEdmdWb3M1enl2SndyNzYyUWRXVjYyR2R2ZDJZYVVSRDNjTEg2OE9vZkFlVzV4b3lncmMxVXByekJUS09Lbm01NmxjeHdQRFhwQWxzNlJYdGVob2JDblhiX1lMeC15NUpVcnZVRWMzbEFqSzY2NHpWLWhIZW9sMjBndDBKdlBMSDVwbGxuMTBubkFFZHRZYUl0cDRxeHVZZF9tVzNwVHJuMVh3Y3JHMDNHUUIwb1l2YWtlaHdqd0tB?oc=5",
-          "published_at": "2026-11-30T00:23:10+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "The Independent",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSlBJZmdBQU9DWHBCc0lNallaMDcxVExTRXZwWF8wQ0lpdkQxdjFKZXJLUGUtTGxUT1l5YmJqQy00QlM5eHh2bmlmMk1rY3BzeHpiOFEyN2RnSXBlRFE3UlRMN2kzVGQyRHF3YTZ5V2FxZ05KcFFqcXIxN1Y1alY5X1lqb3BsR19oeG9pM0xpNA?oc=5",
-          "published_at": "2026-11-30T00:23:00+00:00",
-          "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPclRDdE4tdWQzRTU5NnVXZFNwS0hOek4zcU9vSnowUG8yVklUUlYtcmVvam9rQWNXMFlLWXBrSklNb2xhSGJIRkRTUHo5ZzdZS2dGZ2Z0dnB0SlotMy0wNnpwUE1KdHl1OU9mSVN5U3dRdGZHNU13bFZsZllFVFRtdlY4WWFzMXNvNFljaHU5dHpzc1BoclMxS2ZTcjdtUHFycVB0Rl9GVXVJbURwWjJycF94ek4waknSAbYBQVVfeXFMUHZURWo3NUpVdEZMSnBVTkxSTkM1Nktrbnl4SmprRlhtUm5qYWFxZHhFQ2xyTkxLa2NlTkRLTlVRRVdCX2ozRFhEeFRQdUw0dVpxeHlvcFVLTEd1MDlMVzd3eEhlNDdaNjFsQjR4Z1dBMzVHZDd3X0RDWEZTb2xXa3FXX1UxWmF1Tkp2TWtYMEFtVFdOTk1hWmtyam5jSDc2WEZKeU05SDV2d2NLc2Y2MUJReW5fSnc?oc=5",
       "first_reported_at": "2026-11-29T19:29:43+00:00",
-      "update_count": 3,
+      "update_count": 4,
       "updated": true,
       "coverage_momentum": {
-        "new_sources": 6,
+        "new_sources": 7,
         "hours": 2.75,
         "bonus": 8.0
       },
@@ -199,6 +205,10 @@
         {
           "at": "2026-11-30T01:37:10.460324+00:00",
           "source_count": 9
+        },
+        {
+          "at": "2026-11-30T02:32:16.839311+00:00",
+          "source_count": 10
         }
       ],
       "context": {
@@ -267,7 +277,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVzQwM2lJQzZOaEd1VDc1bjFaRmxIM2FaYWtWMGpvMTVJdHNmTDZ3Q3V6TDBJNlowanpBZFNWclhPZnBfM3U2Mlc2UUZGQzN4eUcxMlVfUFI0MTRCSUFOYmI5LUg0WC1BSUtsRzJiRDYzUUZtdWUyOERFb0xDUzc2T2hMQ2NObHYyRG5tNFlRaUswWTMwZjJ3dUIwczMtSlV1eGNCMjJnUkxkcWlxRWtXTw?oc=5",
       "first_reported_at": "2026-11-29T11:21:15+00:00",
       "update_count": 1,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-11-29T23:47:07.995442+00:00",
@@ -279,6 +289,10 @@
         },
         {
           "at": "2026-11-30T01:37:10.460324+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-11-30T02:32:16.839311+00:00",
           "source_count": 1
         }
       ],
@@ -296,107 +310,6 @@
         "search_days": 730,
         "searched_days": 30,
         "search_status": "matched"
-      }
-    },
-    {
-      "id": "eab0e2ce4cae",
-      "title": "Switzerland votes to ease strict arms export rules",
-      "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5727/live/c53470b0-ebf1-11f1-99b6-a35a62fa4264.jpg",
-      "category": "Europe/UK",
-      "importance": "Major",
-      "background_only": false,
-      "score": 53.3,
-      "published_at": "2026-11-29T21:06:22+00:00",
-      "source_count": 4,
-      "reasons": [
-        "high-impact event",
-        "4 trusted sources",
-        "broad recent coverage"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLXNxQktlQzBCUFNEMDUtamdtWmtQZTRxYk9ERWVoeWlqTHlaM0RmQkx0TmtpdGVXOXptZm9GUnRkSEpMOEp1Z3EtN2dyeGVqeFVtYTF3SDBoYUh3bmY0X08tUFo2N01LTk5PRFV4WXV3VHZEbWRZMHZkZ21IbmM2N1diZHBTUDhyUmVQV1V0S19WNk94SFB5ekxlRlNqem8?oc=5",
-          "published_at": "2026-11-29T12:15:23+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOFdxYjNkbGhvMC1zcS1zSEZIVHlQWGxaOVdnQ3lZTUVFa0NvTnJOMXRmcGF0WVpRRGpEdzdtVy1vZ3NhX3QxVkJpdnU3aHJKMW5jUjVjS0p1d2hBWUgzeXBpWG1mRjR3WUU1dlBMMmNBOF90eVc4QkZfMGtZQ24yVEFzcEgzeWpNekdtdFNCVWc2YnZtRFpuMkF3?oc=5",
-          "published_at": "2026-11-29T12:06:09+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-11-29T14:09:46+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLTVXTFc3UHBMeTZYNXRNUkJRbXhmc2gwT3dPSHVkLXZFVkdwdG1XeG5QOXB0YUpuaElkTEpBMllhYWJzU3hVR2VXSllFNkRvelRIYWlxOFRfdzFTZWh4WTRjcXpPOGw2WEJjMFFjOW5mcU1oZUx4M201NXQteGduV0N6UDlJYlYtRExWM3VmQnp2Z3RCNlhsSGxRcXFqaHhrVHItWnFSZU9TbF9J0gGyAUFVX3lxTE9obzVWSnA2VzVSS3I1Y3U3OTlXaDdzLWpGQW9RMFpBWV9ZXzQ1cVB0djIxSmdvRzh1V2JDTXhYWG4ySGFCaUs5cjBxanV6TVZOWXoxd3BDZHh5VFZlS3M1UTNsb1l5di1IRHg3a19sdVhjY0h5d2RoZkIyTmR1TFZYcGdVQTVuZmhIaC1aU1pxMEx0eFdSWmJmaXZfR0ZUOTI5X1JDY2ZtYzA2dDl3TXA1Tmc?oc=5",
-          "published_at": "2026-11-29T21:06:22+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-      "first_reported_at": "2026-11-29T14:57:07+00:00",
-      "update_count": 5,
-      "updated": true,
-      "coverage_history": [
-        {
-          "at": "2026-11-29T17:22:18.264420+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T18:17:23.791848+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-11-29T19:12:03.798446+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-11-29T20:07:02.288012+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-11-29T21:02:21.893814+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-11-29T21:57:04.168707+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-11-29T22:51:57.370160+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-11-29T22:54:15.661318+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T23:47:07.995442+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-30T00:42:11.254771+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-11-30T01:37:10.460324+00:00",
-          "source_count": 4
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "switzerland votes ease",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
       }
     },
     {
@@ -430,6 +343,10 @@
         {
           "at": "2026-11-30T01:37:10.460324+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-11-30T02:32:16.839311+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -451,98 +368,6 @@
         "search_query": "egypt cairo fire",
         "search_days": 730,
         "searched_days": null,
-        "search_status": "matched"
-      }
-    },
-    {
-      "id": "7eebd6a91626",
-      "title": "Mirziyoyev sends condolences to Egyptian president over Cairo fire that killed 31",
-      "summary": "Mirziyoyev sends condolences to Egyptian president over Cairo fire that killed 31 Daryo",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 50.3,
-      "published_at": "2026-11-27T06:00:45+00:00",
-      "source_count": 1,
-      "reasons": [
-        "reported fatalities",
-        "significant accident with human impact"
-      ],
-      "sources": [
-        {
-          "name": "Daryo",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORFRHX2dzYWk4S3RRUHFOLUhMdEo3M29zN0kzVThDS2NueUlydmN3REVQaDkxc2FUZll4cmd4RTF5NFBqOHFfc0dpT01qV0Q0alE1VFBiQjRoU3VYaDlUd3g2MjlLRTVVb0R5dFNfeVVGWlpGWWVVcDFGZzFZT0YtU3k3RUp5dzlRSEZFclVCVVNVOGtsbW5weEQ2NWRvN1lKN1VSSGNfTGVZTW9ULUNPQzBfRQ?oc=5",
-          "published_at": "2026-11-27T06:00:45+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORFRHX2dzYWk4S3RRUHFOLUhMdEo3M29zN0kzVThDS2NueUlydmN3REVQaDkxc2FUZll4cmd4RTF5NFBqOHFfc0dpT01qV0Q0alE1VFBiQjRoU3VYaDlUd3g2MjlLRTVVb0R5dFNfeVVGWlpGWWVVcDFGZzFZT0YtU3k3RUp5dzlRSEZFclVCVVNVOGtsbW5weEQ2NWRvN1lKN1VSSGNfTGVZTW9ULUNPQzBfRQ?oc=5",
-      "first_reported_at": "2026-11-27T06:00:45+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-11-30T01:37:10.460324+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "mirziyoyev egyptian cairo fire",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "80b4b22166a6",
-      "title": "At least 1 dead, more than 300,000 evacuated amid wildfires in Spain, France - ABC News",
-      "summary": "At least 1 dead, more than 300,000 evacuated amid wildfires in Spain, France ABC News - Breaking News, Latest News and Videos",
-      "image": "",
-      "category": "Europe/UK",
-      "importance": "Major",
-      "background_only": false,
-      "score": 47.8,
-      "published_at": "2026-11-29T15:06:00+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event",
-        "reported fatalities",
-        "large human impact"
-      ],
-      "sources": [
-        {
-          "name": "ABC News - Breaking News, Latest News and Videos",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYXZidUtvc1c0RHJ1RDJtQ3RMaFFibTRIVHhzRF9Vbzh0MGdhZXBycnJ4OEZNYk9mdElMVGtPbkFOWU84X1E3Yi1nSHltM1hIN2stV0R4R21FeTBJaHk4czVaRk9ZM0NQTEVvVlRPSGh1aXBCRGRFR3VfRTJiSGNWWE1LUzNEVGhRUEZscTc1Y9IBlAFBVV95cUxQQXpCeGdVNFEyc2NnQV94RHFGcW1sc2o5Znl4S0VZZkxrMzhFOWdYaG05Z3NoUnR0TWlvRE9iMklxbkFxd0cwejM3R3pDRnpCR1NTbDEwVEFERko1MkEwR2ZZSjFyV21VNXRMdk9ON09aVTlSR1FoQkl0QWQ2QXp2SmZVaGdYWlB0WjNuRFNtM2o2a1JD?oc=5",
-          "published_at": "2026-11-29T15:06:00+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYXZidUtvc1c0RHJ1RDJtQ3RMaFFibTRIVHhzRF9Vbzh0MGdhZXBycnJ4OEZNYk9mdElMVGtPbkFOWU84X1E3Yi1nSHltM1hIN2stV0R4R21FeTBJaHk4czVaRk9ZM0NQTEVvVlRPSGh1aXBCRGRFR3VfRTJiSGNWWE1LUzNEVGhRUEZscTc1Y9IBlAFBVV95cUxQQXpCeGdVNFEyc2NnQV94RHFGcW1sc2o5Znl4S0VZZkxrMzhFOWdYaG05Z3NoUnR0TWlvRE9iMklxbkFxd0cwejM3R3pDRnpCR1NTbDEwVEFERko1MkEwR2ZZSjFyV21VNXRMdk9ON09aVTlSR1FoQkl0QWQ2QXp2SmZVaGdYWlB0WjNuRFNtM2o2a1JD?oc=5",
-      "first_reported_at": "2026-11-29T15:06:00+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-11-30T01:37:10.460324+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "More than 300,000 evacuated as wildfires rage in France and Spain",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9URTZ5ZVNDbU1pb3gyakZvemtCRk5hRG16Vl9veS1XWDRMVmpPd1R1UEJza0hqX1JYdVhIaDZfZ3Y3YnU2OXQ0Rk1oYU1nbFU2eHphQ255dkFlQQ?oc=5",
-            "published_at": "2026-07-26T07:00:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-07-26T07:00:00+00:00",
-        "search_query": "spain france dead",
-        "search_days": 730,
-        "searched_days": 180,
         "search_status": "matched"
       }
     },
@@ -603,6 +428,10 @@
         {
           "at": "2026-11-30T01:37:10.460324+00:00",
           "source_count": 5
+        },
+        {
+          "at": "2026-11-30T02:32:16.839311+00:00",
+          "source_count": 5
         }
       ],
       "context": {
@@ -610,7 +439,147 @@
         "coverage_from": null,
         "search_query": "conservative spain election",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "8f41de57c0c6",
+      "title": "At Least 8 Dead, 10 Others Remain Missing After Building Under Construction Collapses",
+      "summary": "At Least 8 Dead, 10 Others Remain Missing After Building Under Construction Collapses People.com",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 46.1,
+      "published_at": "2026-11-27T16:41:18+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "People.com",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNEtYYXF5Tk15NmF1U0lUWlRwYWlUZHNGSHdlRmNjNndFSmZpTFl3STR4M2tXclh2R1kzcDYxeWgzeDdSV1FvNGx2azZfaGlqdm9kc29wZzYzYUQ2dndwYUJDdmF2ekFtZ251ZmJBRlB0RFc4bTlMSkprMno4eGI4d09MS21LTXpiaGc?oc=5",
+          "published_at": "2026-11-27T16:41:18+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNEtYYXF5Tk15NmF1U0lUWlRwYWlUZHNGSHdlRmNjNndFSmZpTFl3STR4M2tXclh2R1kzcDYxeWgzeDdSV1FvNGx2azZfaGlqdm9kc29wZzYzYUQ2dndwYUJDdmF2ekFtZ251ZmJBRlB0RFc4bTlMSkprMno4eGI4d09MS21LTXpiaGc?oc=5",
+      "first_reported_at": "2026-11-27T16:41:18+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-11-30T02:32:16.839311+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "dead others remain",
+        "search_days": 730,
+        "searched_days": 180,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "eab0e2ce4cae",
+      "title": "Switzerland votes to ease strict arms export rules",
+      "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5727/live/c53470b0-ebf1-11f1-99b6-a35a62fa4264.jpg",
+      "category": "Europe/UK",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 45.3,
+      "published_at": "2026-11-29T14:09:46+00:00",
+      "source_count": 3,
+      "reasons": [
+        "high-impact event",
+        "3 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLXNxQktlQzBCUFNEMDUtamdtWmtQZTRxYk9ERWVoeWlqTHlaM0RmQkx0TmtpdGVXOXptZm9GUnRkSEpMOEp1Z3EtN2dyeGVqeFVtYTF3SDBoYUh3bmY0X08tUFo2N01LTk5PRFV4WXV3VHZEbWRZMHZkZ21IbmM2N1diZHBTUDhyUmVQV1V0S19WNk94SFB5ekxlRlNqem8?oc=5",
+          "published_at": "2026-11-29T12:15:23+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOFdxYjNkbGhvMC1zcS1zSEZIVHlQWGxaOVdnQ3lZTUVFa0NvTnJOMXRmcGF0WVpRRGpEdzdtVy1vZ3NhX3QxVkJpdnU3aHJKMW5jUjVjS0p1d2hBWUgzeXBpWG1mRjR3WUU1dlBMMmNBOF90eVc4QkZfMGtZQ24yVEFzcEgzeWpNekdtdFNCVWc2YnZtRFpuMkF3?oc=5",
+          "published_at": "2026-11-29T12:06:09+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-29T14:09:46+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+      "first_reported_at": "2026-11-29T14:57:07+00:00",
+      "update_count": 5,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-11-29T17:22:18.264420+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-11-29T18:17:23.791848+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-11-29T19:12:03.798446+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-11-29T20:07:02.288012+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-11-29T21:02:21.893814+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-11-29T21:57:04.168707+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-11-29T22:51:57.370160+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-11-29T22:54:15.661318+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-11-29T23:47:07.995442+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-11-30T00:42:11.254771+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-11-30T01:37:10.460324+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-11-30T02:32:16.839311+00:00",
+          "source_count": 3
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "switzerland votes ease",
+        "search_days": 730,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -642,10 +611,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-11-29T16:30:01.456560+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-11-29T17:22:18.264420+00:00",
           "source_count": 1
@@ -688,6 +653,10 @@
         },
         {
           "at": "2026-11-30T01:37:10.460324+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-11-30T02:32:16.839311+00:00",
           "source_count": 1
         }
       ],
@@ -729,10 +698,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-11-29T16:30:01.456560+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-11-29T17:22:18.264420+00:00",
           "source_count": 1
         },
@@ -775,88 +740,16 @@
         {
           "at": "2026-11-30T01:37:10.460324+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-11-30T02:32:16.839311+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "uk wwii pandemic",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "e371595fc637",
-      "title": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says",
-      "summary": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says Reuters",
-      "image": "",
-      "category": "Middle East",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 40.7,
-      "published_at": "2026-11-29T19:14:13+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV21PbzhmclNPajRGeHd3Rk9BekIwOHMzREY2RERTT3V5d0JOZmdsM0NXVzM5YWljUXJvaHFLbG5Eck1hc1RjUUtrVGpWb3Fqei1RTmJ3RlgtR21zZFhaZUJhR01oRVBSVUNCXzZwQkd6MFhnWTRkbXdqNUlWS3ppVjdLQmZTZHFRcF90bDBNaXlHMU5SeTZnUkU4M25aT3RKWE9Wc3RrdlE1anVNUU9fMEFaaElnRWR5NFRLYWJNcG9QeFNRWUR1dDNMMA?oc=5",
-          "published_at": "2026-11-29T19:00:29+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations?traffic_source=rss",
-          "published_at": "2026-11-29T19:14:13+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV21PbzhmclNPajRGeHd3Rk9BekIwOHMzREY2RERTT3V5d0JOZmdsM0NXVzM5YWljUXJvaHFLbG5Eck1hc1RjUUtrVGpWb3Fqei1RTmJ3RlgtR21zZFhaZUJhR01oRVBSVUNCXzZwQkd6MFhnWTRkbXdqNUlWS3ppVjdLQmZTZHFRcF90bDBNaXlHMU5SeTZnUkU4M25aT3RKWE9Wc3RrdlE1anVNUU9fMEFaaElnRWR5NFRLYWJNcG9QeFNRWUR1dDNMMA?oc=5",
-      "first_reported_at": "2026-11-29T19:14:13+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-11-29T20:07:02.288012+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T21:02:21.893814+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T21:57:04.168707+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T22:51:57.370160+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T22:54:15.661318+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T23:47:07.995442+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-30T00:42:11.254771+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-30T01:37:10.460324+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "yemen houthis war",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -870,8 +763,8 @@
       "category": "World",
       "importance": "Notable",
       "background_only": false,
-      "score": 40.1,
-      "published_at": "2026-11-29T22:05:09+00:00",
+      "score": 41.1,
+      "published_at": "2026-11-29T15:25:00+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -897,10 +790,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-11-29T16:30:01.456560+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-11-29T17:22:18.264420+00:00",
           "source_count": 2
         },
@@ -942,6 +831,10 @@
         },
         {
           "at": "2026-11-30T01:37:10.460324+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-11-30T02:32:16.839311+00:00",
           "source_count": 2
         }
       ],
@@ -999,12 +892,8 @@
       "lead_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY1B3al9sOUk4b18tX1BEcVM0T1VQVndkOFBhdU1YZ2hRQWU2SHJ2SllOaVpDd2YyMm9MTXN5ZzZKemtuV0JFUEZwb3Z2NXdlQ2tXMTJpRTVjaHpOUjlQYnV1ZTluenAycXZSRFBJMDFLN09tb242MXBzSUJ4WFE1MFhKWDhtbzZGREdMVV90SGI3cXJKcEljTVlEYjdyc1BWcXdUTV9ZbDBZTHNXVnhpMkhn?oc=5",
       "first_reported_at": "2026-11-29T02:37:51+00:00",
       "update_count": 6,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-11-29T16:30:01.456560+00:00",
-          "source_count": 3
-        },
         {
           "at": "2026-11-29T17:22:18.264420+00:00",
           "source_count": 2
@@ -1047,6 +936,10 @@
         },
         {
           "at": "2026-11-30T01:37:10.460324+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-11-30T02:32:16.839311+00:00",
           "source_count": 2
         }
       ],
@@ -1146,12 +1039,6 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSVlnZUw4RDlTOHozeE16S3Y2ZkZtSmx1MURPMHhHNTNSUmZ5UnhzR0RtbXBzM1NiTDlXejI2YjBiYm5fQzBsNkNkOGxQSllwQ3JJUWsxdUNRMTFjRnBiVzR4YlVaM0FoTDRGRkJJYVl5dnB1Wmw3NmM3bnJnTDlIZ0RiandFckZOTzluRjB0VGIwdEFEejd3WEgyeWY2dmRuY0JiaVRyZ2LSAa4BQVVfeXFMT2JzRFExbl8xU0JKX0VBT2dRNDU1LVlXalk0YndDc0F6OFdOSW02RmVsc3JZNmNXMnB6aHA2R1RYTzFsbk9UeS1ob0ZpYXdlWEJvMnR2OXhLeS1nTDJwRXU3VEp2cmRFUUF4dFMzdGVtZThDRXFtRGhuU21rdGhmMzF3R0RLbTNvM1plSmcwSngyTFRtZTBRemNndklEY1k5b05qbGdGeVl4RTdyQ3p3?oc=5",
       "published_at": "2026-11-26T21:10:50+00:00"
-    },
-    {
-      "title": "More than 300,000 evacuated as wildfires rage in France and Spain",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9URTZ5ZVNDbU1pb3gyakZvemtCRk5hRG16Vl9veS1XWDRMVmpPd1R1UEJza0hqX1JYdVhIaDZfZ3Y3YnU2OXQ0Rk1oYU1nbFU2eHphQ255dkFlQQ?oc=5",
-      "published_at": "2026-07-26T07:00:00+00:00"
     },
     {
       "title": "Congo’s confirmed Ebola cases exceed 9,000 as containment efforts falter",
@@ -2342,6 +2229,12 @@
       "published_at": "2026-08-10T07:00:00+00:00"
     },
     {
+      "title": "More than 300,000 evacuated as wildfires rage in France and Spain",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9URTZ5ZVNDbU1pb3gyakZvemtCRk5hRG16Vl9veS1XWDRMVmpPd1R1UEJza0hqX1JYdVhIaDZfZ3Y3YnU2OXQ0Rk1oYU1nbFU2eHphQ255dkFlQQ?oc=5",
+      "published_at": "2026-07-26T07:00:00+00:00"
+    },
+    {
       "title": "Armed attack on airport in Niger’s capital kills 11 soldiers, 2 civilians",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZUZxRm9Ua1htYTVXSGJoRkg3aGx4d0lVQkE3SVE4M2NhVlB0dmlRb2xfTHBLLXBHbG43eXZrRDB2Tmp0ZkpjaWh2NFZodzBpWlZlVllLOEZNVXFSTkFSdjhIbHU4dGswaExueDJlbFU3UWtvZVNwVHBnQm1ueDdNVkFqNE11ai1ZN3hpd2lWNW9XcG5JMWFHOTh2VEdHQzZKc3BlVHQ1bWFrYXN3Z1NKMtIBtgFBVV95cUxPUVR3Zm11XzM0LUJVZXIzNlVobnphWFN1d3FXaW9maTVxNmlxMEU3M3QzX193ZDZYNjd4dnZmN0JWYzVRTm9lVng5dmtRRHdTQUhWRHRkbW5sc0IwZ1JtR0ZURnd6MmtzRzkyUkVnMUU2ZW9TZjNMeW1qTEpYNGZJVW1xUG5xT1NkdU9mMWd1UzBJOWptQi1WSW5kRk1OSWlmNEhxVlh6ZVUydXNNT05ZeUt3dUdKdw?oc=5",
@@ -2409,6 +2302,42 @@
     }
   ],
   "context_checks": {
+    "2e0489242cc5": {
+      "version": 4,
+      "query": "conservative spain election",
+      "at": "2026-11-30T02:32:16.839311+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "8f41de57c0c6": {
+      "version": 4,
+      "query": "dead others remain",
+      "at": "2026-11-30T02:32:16.839311+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "6ee34a0c2a65": {
+      "version": 4,
+      "query": "afghanistan explosion school",
+      "at": "2026-11-30T02:32:16.839311+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "4e329fa4ac09": {
+      "version": 4,
+      "query": "severe thanksgiving storms",
+      "at": "2026-11-30T02:32:16.839311+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
     "13d19b4d3ed0": {
       "version": 4,
       "query": "pakistan collapse toll",
@@ -2421,15 +2350,6 @@
     "7eebd6a91626": {
       "version": 4,
       "query": "mirziyoyev egyptian cairo fire",
-      "at": "2026-11-30T01:37:10.460324+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "2e0489242cc5": {
-      "version": 4,
-      "query": "conservative spain election",
       "at": "2026-11-30T01:37:10.460324+00:00",
       "stage": 1,
       "matched": false,
@@ -2580,15 +2500,6 @@
       "exhausted": false,
       "searched_days": 180
     },
-    "8f41de57c0c6": {
-      "version": 4,
-      "query": "dead others remain",
-      "at": "2026-11-29T17:22:18.264420+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
     "cd75326a0784": {
       "version": 4,
       "query": "los angeles area earthquake",
@@ -2713,24 +2624,6 @@
       "stage": 3,
       "matched": true,
       "exhausted": false,
-      "searched_days": 730
-    },
-    "6ee34a0c2a65": {
-      "version": 4,
-      "query": "afghanistan explosion school",
-      "at": "2026-11-29T01:47:30.718574+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "4e329fa4ac09": {
-      "version": 4,
-      "query": "severe thanksgiving storms",
-      "at": "2026-11-29T01:47:30.718574+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
       "searched_days": 730
     },
     "c8da81415fb5": {
