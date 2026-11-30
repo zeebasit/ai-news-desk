@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T00:42:11.254771+00:00",
+  "generated_at": "2026-11-30T01:37:10.460324+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -10,25 +10,19 @@
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 64.7,
+      "score": 60.7,
       "published_at": "2026-11-28T19:09:00+00:00",
-      "source_count": 3,
+      "source_count": 2,
       "reasons": [
         "reported fatalities",
         "significant accident with human impact",
-        "3 trusted sources"
+        "2 trusted sources"
       ],
       "sources": [
         {
           "name": "AP News",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYzQwcm1zRUVmQVB2b3E5X1Q4RHZxbWRGY1ctOFQwZ1otcC11UUJHM2wyZVBhUGhlTTgxYmt1SFc0N0k1aGlnQmxwVUI4S0dXX3NpdzhXYVg2UTdQc3R2bGNrZFJMempoZ3FTZzFhamFPWGt6TDc4NG5BTElMS3JqSmM4OUVlcFBod09hZnIzcVBwdw?oc=5",
           "published_at": "2026-11-28T19:09:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcVRKa09nUTkyZHR6Tnp6aTFwNzFYOHd0WGRtWjFEU2Z4RmFvRzVETWJwbEF4WHROdnpCVU9NMVBYYUJtbVU5NzVqNEVkaEVhNUtmMHFrbFE0cW5OQmdXYkpiV0JvbGoteXRYamR6Mjl0clR1cmp2elB5LU9IOUFjZzcwSXFjTXVxcy1XbmJHdGQwbjZMREhfNzRwS29Jck8zbURsQkdoTXMtZw?oc=5",
-          "published_at": "2026-11-28T14:25:38+00:00",
           "paywalled": false
         },
         {
@@ -41,12 +35,8 @@
       "lead_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYzQwcm1zRUVmQVB2b3E5X1Q4RHZxbWRGY1ctOFQwZ1otcC11UUJHM2wyZVBhUGhlTTgxYmt1SFc0N0k1aGlnQmxwVUI4S0dXX3NpdzhXYVg2UTdQc3R2bGNrZFJMempoZ3FTZzFhamFPWGt6TDc4NG5BTElMS3JqSmM4OUVlcFBod09hZnIzcVBwdw?oc=5",
       "first_reported_at": "2026-11-28T19:09:00+00:00",
       "update_count": 1,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-11-29T16:22:05.262921+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-11-29T16:30:01.456560+00:00",
           "source_count": 2
@@ -90,6 +80,10 @@
         {
           "at": "2026-11-30T00:42:11.254771+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-11-30T01:37:10.460324+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -111,7 +105,7 @@
       "background_only": false,
       "score": 60.0,
       "published_at": "2026-11-30T00:38:08+00:00",
-      "source_count": 5,
+      "source_count": 9,
       "reasons": [
         "significant public impact",
         "historic space milestone",
@@ -138,24 +132,42 @@
           "paywalled": false
         },
         {
-          "name": "Corsicana Daily Sun",
-          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNWVpBNmZNTDRzSm9BTEVEZW5vRlBWYXZwOEdMdzV0eldjVDhXWWEwdm5kdm05U291N2U1RkJpRGlHSEdVYzRNS3pZT0hrWmp3MklPc195UXJEbDFRTG1rdDIxdTMtLXRuNVc3OTd5Ui1mTzZmWjJfQ1ZLZkN4Y1FvQjktZXVQN2JHMVBXbWZLRFlJaEpHdmI2MVo3bEZHZ1J6bzBDT1VHWFQzM3RqeWplY2Jqc1MyeE9zaHJNU0ZfY0lWcEhlVV9tb2ZqY3prb0NNRzVhWkJEWmN0bklLbW40VjEtVDk5ZDlGdGxiU3RUNFp3NTI4N2tWall6OGxYbTRlT2toblZRc0F1dnBMdUNR?oc=5",
+          "name": "The Killeen Daily Herald",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOU09EQXBQZ3pyX0w5elVRUTJEZVhodHVZSmc0OWhxMFp2Qm9oOG1lSlZvTWRZbVhFQjRBc3ZBUEJMbWdKakw3Y1lOYjFWZU4tekVDRF9wRmFYYnNHU0ZDdkNLS2wtaFpCd2UzbVVYVVRWSlRsX3huTTZvTzd6clg2em1sX0E0WFhrdF9hQjNMZEtJaGdLcnBOZUZlaEVhWTlfdExSTnAzUmpENUFlQXNaSlZublhEeDhFSHY4bDMtRXFYeTZJRjBBcmFFT3lYTjkxdXkxcUlEeU16VENib1VsQ2tOU21Ha3ZrXzlhRUlNRllwYUQ0TnJReFVMUUtjekE?oc=5",
           "published_at": "2026-11-30T00:23:10+00:00",
           "paywalled": false
         },
         {
-          "name": "US Muslims",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMnFqTFZSWDk4N3lHRXdxVHJtOEVIY1VCRVRIUVBIZlVmT2M0cjRBRlZNZ3BHVUpoeUR3NGlkR0xpQ3NELVFzVGJYVUJrdnNCeXRxYmFodUpFMVZIb0psTGxoUmd5V2lFYlg3T1MyYldobU0yWDBxM1VIZGRyVkhtUEROLUQ5eXEyRTFma0t5YlRMbXA4SEpKaDZ1OVN5bVFBMXV2LWVOYmh3alYzdGlpUVdOMU1CeHBT0gG4AUFVX3lxTE4ycWpMVlJYOTg3eUdFd3FUcm04RUhjVUJFVEhRUEhmVWZPYzRyNEFGVk1ncEdVSmh5RHc0aWRHTGlDc0QtUXNUYlhVQmt2c0J5dHFiYWh1SkUxVkhvSmxMbGhSZ3lXaUViWDdPUzJiV2htTTJYMHEzVUhkZHJWSG1QRE4tRDl5cTJFMWZrS3liVExtcDhISkpoNnU5U3ltUUExdXYtZU5iaHdqVjN0aWlRV04xTUJ4cFM?oc=5",
-          "published_at": "2026-11-29T21:56:33+00:00",
+          "name": "Traverse City Record-Eagle",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPTW9zUTd0U29ocURtZHdFb1NIYUlaNDM3bXBVcWJhOHB4MHFRQXM3WUl4V3dyWnNXMEgxeVU0Z1ktNzNlOHNJUjY4YlE0M0JmUE56S3BhcDAyX01Cajh3OTBiV2g3UmJoM0NxS2tSbF9ZRE9RS1N2cGpRWG9xMnJOWmFNc3ZsRmpWZ29EVjZIakYzVU16b2xuRWVCSW10NTVlMWxnNDRTY211UHR1Y1MtTkV0X2ZaaTRpcUVWVXZfRXFOcUc4YVZFTHA1Q1FYY3ZwZEZfcTNqMFN6N2tGanFxUEJvY0xTYWRpSFAwZF9WeVkyV0dWU3FaOFFRVE1VbzNRV0xwcUwwVVhZWjJOVEZSU3lsdw?oc=5",
+          "published_at": "2026-11-30T00:23:10+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Temple Daily Telegram",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYWRlSTJJcHQwYlJjZXduV0ctU3ZCM2hrNlpva2dJSDFoUGdDQ0w3TXpXWi0teGhIeHJCUy1DU1FlUzkybV9rdVpDd0FhcWlCS1dndU9jaDZBU1NCTml1N1F3djBZc2V6Y1o3akJCS3RWQlR4Si1iNmpWbjRsS1V3dWRrRzEtSW1lOUFUS0FnQ2JXMmMwckE?oc=5",
+          "published_at": "2026-11-30T00:23:10+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Eagle-Tribune",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQd0dyYk9lc3RVYXgtV1VjdWowTVc0c3hLalZabFRZQWVQcXQ5VHNmckhGeXNPemtCRkY0eGx4dzZyazVIODdWRkpObnFyWlFEdmdWb3M1enl2SndyNzYyUWRXVjYyR2R2ZDJZYVVSRDNjTEg2OE9vZkFlVzV4b3lncmMxVXByekJUS09Lbm01NmxjeHdQRFhwQWxzNlJYdGVob2JDblhiX1lMeC15NUpVcnZVRWMzbEFqSzY2NHpWLWhIZW9sMjBndDBKdlBMSDVwbGxuMTBubkFFZHRZYUl0cDRxeHVZZF9tVzNwVHJuMVh3Y3JHMDNHUUIwb1l2YWtlaHdqd0tB?oc=5",
+          "published_at": "2026-11-30T00:23:10+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "The Independent",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSlBJZmdBQU9DWHBCc0lNallaMDcxVExTRXZwWF8wQ0lpdkQxdjFKZXJLUGUtTGxUT1l5YmJqQy00QlM5eHh2bmlmMk1rY3BzeHpiOFEyN2RnSXBlRFE3UlRMN2kzVGQyRHF3YTZ5V2FxZ05KcFFqcXIxN1Y1alY5X1lqb3BsR19oeG9pM0xpNA?oc=5",
+          "published_at": "2026-11-30T00:23:00+00:00",
           "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPclRDdE4tdWQzRTU5NnVXZFNwS0hOek4zcU9vSnowUG8yVklUUlYtcmVvam9rQWNXMFlLWXBrSklNb2xhSGJIRkRTUHo5ZzdZS2dGZ2Z0dnB0SlotMy0wNnpwUE1KdHl1OU9mSVN5U3dRdGZHNU13bFZsZllFVFRtdlY4WWFzMXNvNFljaHU5dHpzc1BoclMxS2ZTcjdtUHFycVB0Rl9GVXVJbURwWjJycF94ek4waknSAbYBQVVfeXFMUHZURWo3NUpVdEZMSnBVTkxSTkM1Nktrbnl4SmprRlhtUm5qYWFxZHhFQ2xyTkxLa2NlTkRLTlVRRVdCX2ozRFhEeFRQdUw0dVpxeHlvcFVLTEd1MDlMVzd3eEhlNDdaNjFsQjR4Z1dBMzVHZDd3X0RDWEZTb2xXa3FXX1UxWmF1Tkp2TWtYMEFtVFdOTk1hWmtyam5jSDc2WEZKeU05SDV2d2NLc2Y2MUJReW5fSnc?oc=5",
       "first_reported_at": "2026-11-29T19:29:43+00:00",
-      "update_count": 2,
+      "update_count": 3,
       "updated": true,
       "coverage_momentum": {
-        "new_sources": 3,
+        "new_sources": 6,
         "hours": 2.75,
         "bonus": 8.0
       },
@@ -183,6 +195,10 @@
         {
           "at": "2026-11-30T00:42:11.254771+00:00",
           "source_count": 5
+        },
+        {
+          "at": "2026-11-30T01:37:10.460324+00:00",
+          "source_count": 9
         }
       ],
       "context": {
@@ -226,15 +242,15 @@
       }
     },
     {
-      "id": "29e904936f68",
-      "title": "Fuel Tanker Crash Ignites Fire on Highway in Egypt; at Least 31 Dead",
-      "summary": "Fuel Tanker Crash Ignites Fire on Highway in Egypt; at Least 31 Dead Fire Engineering",
+      "id": "13d19b4d3ed0",
+      "title": "Death toll from building collapse in southern Pakistan rises to 16 as search enters fifth day",
+      "summary": "Death toll from building collapse in southern Pakistan rises to 16 as search enters fifth day AP News",
       "image": "",
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 53.0,
-      "published_at": "2026-11-27T00:42:52+00:00",
+      "score": 56.3,
+      "published_at": "2026-11-29T11:21:15+00:00",
       "source_count": 1,
       "reasons": [
         "reported fatalities",
@@ -242,194 +258,44 @@
       ],
       "sources": [
         {
-          "name": "Fire Engineering",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbkplTE9jV0YydlR6OVBlQkpOUVp3MmV6X1RrUENQWjRIVWtfM0tRYW9MZkJiaTRLYXRzc2ZweHBnN0EtV3BBanJkTEUtRk0xZVE5SUJsaTdUMm9tdmdIWGFpTXI5dkpJZWNhQXF6V2E4eFlUcm53NDdOTDkwcEdFb3BlbnpCaEllZlR3N1UtOW1nOHRkdENsSGhldDdicGJUNGMwMS1PZzNOVmc4MFZ5Q2kxcw?oc=5",
-          "published_at": "2026-11-27T00:42:52+00:00",
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVzQwM2lJQzZOaEd1VDc1bjFaRmxIM2FaYWtWMGpvMTVJdHNmTDZ3Q3V6TDBJNlowanpBZFNWclhPZnBfM3U2Mlc2UUZGQzN4eUcxMlVfUFI0MTRCSUFOYmI5LUg0WC1BSUtsRzJiRDYzUUZtdWUyOERFb0xDUzc2T2hMQ2NObHYyRG5tNFlRaUswWTMwZjJ3dUIwczMtSlV1eGNCMjJnUkxkcWlxRWtXTw?oc=5",
+          "published_at": "2026-11-29T10:48:00+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbkplTE9jV0YydlR6OVBlQkpOUVp3MmV6X1RrUENQWjRIVWtfM0tRYW9MZkJiaTRLYXRzc2ZweHBnN0EtV3BBanJkTEUtRk0xZVE5SUJsaTdUMm9tdmdIWGFpTXI5dkpJZWNhQXF6V2E4eFlUcm53NDdOTDkwcEdFb3BlbnpCaEllZlR3N1UtOW1nOHRkdENsSGhldDdicGJUNGMwMS1PZzNOVmc4MFZ5Q2kxcw?oc=5",
-      "first_reported_at": "2026-11-27T00:42:52+00:00",
-      "update_count": 0,
-      "updated": false,
+      "lead_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVzQwM2lJQzZOaEd1VDc1bjFaRmxIM2FaYWtWMGpvMTVJdHNmTDZ3Q3V6TDBJNlowanpBZFNWclhPZnBfM3U2Mlc2UUZGQzN4eUcxMlVfUFI0MTRCSUFOYmI5LUg0WC1BSUtsRzJiRDYzUUZtdWUyOERFb0xDUzc2T2hMQ2NObHYyRG5tNFlRaUswWTMwZjJ3dUIwczMtSlV1eGNCMjJnUkxkcWlxRWtXTw?oc=5",
+      "first_reported_at": "2026-11-29T11:21:15+00:00",
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
+          "at": "2026-11-29T23:47:07.995442+00:00",
+          "source_count": 1
+        },
+        {
           "at": "2026-11-30T00:42:11.254771+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-11-30T01:37:10.460324+00:00",
           "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [
           {
-            "title": "Fuel tanker crash ignites a massive fire on a highway surrounding Cairo, killing at least 31 people",
+            "title": "Death toll in Pakistan building collapse rises to 8 with about 10 missing",
             "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaEhpcnZZbkFLdDdZb1VrR2laRkJMMUxDYi1FZHZPOUo0LVpBdl9wUUlXMG1Ealh0eHJOU0o3Q0JSOFU4LXVlcWgyUDd6bDVLa2ZNWGY2aWVId0pnYlNNaHkzSkw2YzdEN3dMN0hGUzNZRktJekRLQWZIbmk5d2lrTElCeXZSV1IxUi0yamFWZzJsUQ?oc=5",
-            "published_at": "2026-11-25T23:14:00+00:00"
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQVdFOTRHX1VCZDE1Qkl5RVAxT2pFNS1ZcHI1blh2dzJVdUt6M3lBZWdxWFJYYkNjWDgweTQ5T2VCa0hQa2plLWE5R0lDMm5rZXB5TEJrVklrWU05U3ZweGVjTXgxQTF5VW5ybmx2ZVZVZHNVZm92RzBxcHkyVDRwNHphU25WZHhPNndScEpyc3duX1lvUEdaNTB3?oc=5",
+            "published_at": "2026-11-27T16:23:00+00:00"
           }
         ],
-        "coverage_from": "2026-11-25T23:14:00+00:00",
-        "search_query": "fuel tanker ignites crash fire",
+        "coverage_from": "2026-11-27T16:23:00+00:00",
+        "search_query": "pakistan collapse toll",
         "search_days": 730,
         "searched_days": 30,
         "search_status": "matched"
-      }
-    },
-    {
-      "id": "7d988fdfc04a",
-      "title": "Cairo fuel tanker inferno: Driver suspect held after explosion left 31 dead",
-      "summary": "Cairo fuel tanker inferno: Driver suspect held after explosion left 31 dead The Times of India",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 52.6,
-      "published_at": "2026-11-27T01:10:00+00:00",
-      "source_count": 1,
-      "reasons": [
-        "reported fatalities",
-        "significant accident with human impact"
-      ],
-      "sources": [
-        {
-          "name": "The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObG90X19acEE5bXhPU0ZOeVhYS0trdUxQbWg0NlhWckZvVEZNZHhpNGMzS2tXQkszWDZwYXpxWTRGdW15RXg5czZ4RzhobDVSOWJnSmFYMGlHWGNZU2daWS1LRWxiSkJjcVNTNU9pRkwyQ2ZaaDBmR1NBWmZHLW5wc1ZEckdZdUd0cHFVdkJ2Rlp5cTJCcEI0allFRXRFYTk4bEFHRWwxcVN1R2J3Q0tZMDY3Y3AyenlyR0hWTkNyeGlyNjZCSGliVXR2WlRobU5qajM3aGVZMnpDOEtxZmJUblhkMXMwN3FKcXfSAe8BQVVfeXFMTUVLUXhEX1laMVZ1a21MQ0tpSEpqaTd0TVgtSGdfVFlBbGFyZ1dyZ0U0NVEzVm1UUVlSQjBsc0N1TTBkTmNDSWlJT1lYbGQ0bU5Ecm5ZOFJ5ZHZ5aGQzWlFsR0lza05HUllGUlJVSk45eVBsblZOS2hEdVMzRWh6d1BWMjduM1BweEJyYjdmZkZTWTBUaHU0eEc4ZlVwb1gycFh5TWRsV2owLXg1TE5fSzdIVkJPazBxRF80VF9KVmdwWWhVTUhhbDFmWmJ4RjdoeU9TRDk1MGFPUWVjT1NjcXBZbUJRMFlZNjRXdEdHUms?oc=5",
-          "published_at": "2026-11-27T01:10:00+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObG90X19acEE5bXhPU0ZOeVhYS0trdUxQbWg0NlhWckZvVEZNZHhpNGMzS2tXQkszWDZwYXpxWTRGdW15RXg5czZ4RzhobDVSOWJnSmFYMGlHWGNZU2daWS1LRWxiSkJjcVNTNU9pRkwyQ2ZaaDBmR1NBWmZHLW5wc1ZEckdZdUd0cHFVdkJ2Rlp5cTJCcEI0allFRXRFYTk4bEFHRWwxcVN1R2J3Q0tZMDY3Y3AyenlyR0hWTkNyeGlyNjZCSGliVXR2WlRobU5qajM3aGVZMnpDOEtxZmJUblhkMXMwN3FKcXfSAe8BQVVfeXFMTUVLUXhEX1laMVZ1a21MQ0tpSEpqaTd0TVgtSGdfVFlBbGFyZ1dyZ0U0NVEzVm1UUVlSQjBsc0N1TTBkTmNDSWlJT1lYbGQ0bU5Ecm5ZOFJ5ZHZ5aGQzWlFsR0lza05HUllGUlJVSk45eVBsblZOS2hEdVMzRWh6d1BWMjduM1BweEJyYjdmZkZTWTBUaHU0eEc4ZlVwb1gycFh5TWRsV2owLXg1TE5fSzdIVkJPazBxRF80VF9KVmdwWWhVTUhhbDFmWmJ4RjdoeU9TRDk1MGFPUWVjT1NjcXBZbUJRMFlZNjRXdEdHUms?oc=5",
-      "first_reported_at": "2026-11-27T01:10:00+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-11-29T23:47:07.995442+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-11-30T00:42:11.254771+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "cairo driver explosion",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "83db77b1076f",
-      "title": "China's Shenzhou-23 spacecraft carrying Pakistani astronaut lands",
-      "summary": "China's Shenzhou-23 spacecraft carrying Pakistani astronaut lands Reuters",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 50.9,
-      "published_at": "2026-11-29T21:47:27+00:00",
-      "source_count": 1,
-      "reasons": [
-        "significant public impact",
-        "historic space milestone",
-        "leadership/governance change"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazdOTy1xdWJWZ0hZVkUtc21uZG1YOFhQMVVNZ3c1VVgyRDJrWXNEWXR3R3gzYS1fOGk1RDNfeDZoMng5ODNuWG9fM1FPLUZuYmV4TVdlNkhpci16R2JwREdEMmhDcy1ZSWk5aEpkWGZYWVNMaTUxMmVza0JTU01ZN3JQT0RxTXotZVlSZmNKbUYwMzgybVJYQjI1V0U3YWd1eGdTQnFxOTh3YnlzbWlzZE5oZUFGQ3hNNzhGYjRTYw?oc=5",
-          "published_at": "2026-11-29T21:47:27+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazdOTy1xdWJWZ0hZVkUtc21uZG1YOFhQMVVNZ3c1VVgyRDJrWXNEWXR3R3gzYS1fOGk1RDNfeDZoMng5ODNuWG9fM1FPLUZuYmV4TVdlNkhpci16R2JwREdEMmhDcy1ZSWk5aEpkWGZYWVNMaTUxMmVza0JTU01ZN3JQT0RxTXotZVlSZmNKbUYwMzgybVJYQjI1V0U3YWd1eGdTQnFxOTh3YnlzbWlzZE5oZUFGQ3hNNzhGYjRTYw?oc=5",
-      "first_reported_at": "2026-11-29T21:47:27+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-11-29T23:47:07.995442+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-11-30T00:42:11.254771+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Pakistani astronaut to board Shenzhou 24 and become the first foreigner on China's space station",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQenFsUWZUMFNoeXpOUXdEX0xad010OWlJemJJQl93YjBrcFhySkxxWVpackkxamQ3Q08yampBaXRtOFNhWVd1VHNjSklUSy1JWC1taUszYTdVbnJ2U2N5aWhmcVlpLVFLSjRQWGhNZS1ieTBpdjVuWG9MRkROWXNBV0YzSkdobnl2T1hwU0hUNThiREQtQWFsZXZHdWFVN2hp?oc=5",
-            "published_at": "2026-11-06T08:00:00+00:00"
-          },
-          {
-            "title": "China launches Shenzhou-24 with Pakistani as first foreign astronaut",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yMlVqQWJYTUozUzd4SkJZcFhHOWx5TEN4RnJKLVFXbG9UN3N1TVJVVkZUVEJoUXUxTmxyR3B2dXNtWWhwT20tUDJtWHV4YVlrOElPYldiOER0NDNRYkVCYjRYeVRhcFU?oc=5",
-            "published_at": "2026-11-25T06:15:20+00:00"
-          },
-          {
-            "title": "China launches Shenzhou 24 spacecraft carrying 2 Chinese and 1 Pakistani astronaut",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR3M0QnJvdnFlSmxYai1OZWNwd0pYOFVKa2t3UDZhLXZkcXVkcmNOZHU2ZEVCQk1HX0liM2ZVb3piZDFiaE5SSkY2MWdZeFNmOVhTWkM3RDdqSHYySDNkSTNwcExoemNqTWtoLWNQV1VDNXota0w3Ym1FLUZxOXFPZnB3UlllbEJySmhJ?oc=5",
-            "published_at": "2026-11-25T17:33:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-11-06T08:00:00+00:00",
-        "search_query": "china pakistani astronaut",
-        "search_days": 730,
-        "searched_days": null,
-        "search_status": "matched"
-      }
-    },
-    {
-      "id": "a845793e0376",
-      "title": "31 killed in blast in Egypt",
-      "summary": "31 killed in blast in Egypt The Rising Nepal",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 50.8,
-      "published_at": "2026-11-27T01:17:31+00:00",
-      "source_count": 1,
-      "reasons": [
-        "reported fatalities",
-        "significant accident with human impact"
-      ],
-      "sources": [
-        {
-          "name": "The Rising Nepal",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LOW5BdUhTNlJUVUtjR3BEVHQ1MHF0MWJyTUl6VTBxZm1fVWVpSzBDUm1weGFPRUF4VUZyejd6YU9IbGhpN2FKeGJCVTVlWWV2?oc=5",
-          "published_at": "2026-11-27T01:17:31+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LOW5BdUhTNlJUVUtjR3BEVHQ1MHF0MWJyTUl6VTBxZm1fVWVpSzBDUm1weGFPRUF4VUZyejd6YU9IbGhpN2FKeGJCVTVlWWV2?oc=5",
-      "first_reported_at": "2026-11-27T01:17:31+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-11-29T23:47:07.995442+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-11-30T00:42:11.254771+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "egypt explosion",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
       }
     },
     {
@@ -440,12 +306,12 @@
       "category": "Europe/UK",
       "importance": "Major",
       "background_only": false,
-      "score": 50.3,
+      "score": 53.3,
       "published_at": "2026-11-29T21:06:22+00:00",
-      "source_count": 3,
+      "source_count": 4,
       "reasons": [
         "high-impact event",
-        "3 trusted sources",
+        "4 trusted sources",
         "broad recent coverage"
       ],
       "sources": [
@@ -453,6 +319,12 @@
           "name": "AP News",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLXNxQktlQzBCUFNEMDUtamdtWmtQZTRxYk9ERWVoeWlqTHlaM0RmQkx0TmtpdGVXOXptZm9GUnRkSEpMOEp1Z3EtN2dyeGVqeFVtYTF3SDBoYUh3bmY0X08tUFo2N01LTk5PRFV4WXV3VHZEbWRZMHZkZ21IbmM2N1diZHBTUDhyUmVQV1V0S19WNk94SFB5ekxlRlNqem8?oc=5",
           "published_at": "2026-11-29T12:15:23+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOFdxYjNkbGhvMC1zcS1zSEZIVHlQWGxaOVdnQ3lZTUVFa0NvTnJOMXRmcGF0WVpRRGpEdzdtVy1vZ3NhX3QxVkJpdnU3aHJKMW5jUjVjS0p1d2hBWUgzeXBpWG1mRjR3WUU1dlBMMmNBOF90eVc4QkZfMGtZQ24yVEFzcEgzeWpNekdtdFNCVWc2YnZtRFpuMkF3?oc=5",
+          "published_at": "2026-11-29T12:06:09+00:00",
           "paywalled": false
         },
         {
@@ -470,7 +342,7 @@
       ],
       "lead_url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
       "first_reported_at": "2026-11-29T14:57:07+00:00",
-      "update_count": 4,
+      "update_count": 5,
       "updated": true,
       "coverage_history": [
         {
@@ -512,6 +384,10 @@
         {
           "at": "2026-11-30T00:42:11.254771+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-11-30T01:37:10.460324+00:00",
+          "source_count": 4
         }
       ],
       "context": {
@@ -524,15 +400,15 @@
       }
     },
     {
-      "id": "13d19b4d3ed0",
-      "title": "Karachi building collapse: Death toll rises to 16",
-      "summary": "Karachi building collapse: Death toll rises to 16 Gulf News",
+      "id": "fa5b3017704a",
+      "title": "Egypt detains 21-year-old driver over Cairo tanker fire that killed 31",
+      "summary": "Egypt detains 21-year-old driver over Cairo tanker fire that killed 31 Free Press Kashmir",
       "image": "",
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 49.3,
-      "published_at": "2026-11-29T11:21:15+00:00",
+      "score": 51.0,
+      "published_at": "2026-11-27T10:25:23+00:00",
       "source_count": 1,
       "reasons": [
         "reported fatalities",
@@ -540,32 +416,201 @@
       ],
       "sources": [
         {
-          "name": "Gulf News",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVWNJYmNZbEI0Y3VuMmQ5cmZFM2ZuU3VBcjhUSzQyYjdQSlJvRFN1cERFQ2tGNF9COHdjVjV3ZHVRRFdxYzFnVnQxdHRuQUhoWWRaWGppdWE5YzczZkJiaXV6NlpweF9yRVVsREpTalpSTEp1VEhxMmxSSFpxX3cxTHUxMHptWmFoekdHWG5IYjBYcnhlbDMyUnFoaDZ1cEhId0tZ0gG4AUFVX3lxTE5jdXBJcnJkQWcwLVJJWTQyMDZOcms1eTlVbEpzcEJKczdfS3JFRnVSMWFYQU1SZVhWczV0czN1enlhdE9yWlpFRWNJSEhxOU04WV8tLTVYblFPSlFIZl9MbjNvdEFydXJpUTBuYmdKN1B1d2htNzJvQXFqTHg0dmxjT3dabHhLeGJBWG0zRUMwVWZ2aVliTnpGczgzeFdMeGhjT2ZmSlJzYXRxQVpFTDYwNERZNWVvZXg?oc=5",
-          "published_at": "2026-11-29T11:21:15+00:00",
+          "name": "Free Press Kashmir",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSk5HMjdraHNxemVWSkNpSEVydTlKZHhLYzZLLTZCSEdBWmFJMHIzQlI0OXdwVEJmZW1kU19yemI4Q2Faa2V5X2tIM19DWnhZcDFoOEVXODNCSjZ2X1hpWmllWTl3WlE5VDNhQklCa3BwUVRYZHV3b1RWZXU4M1M2QnF5U3k2Y19lUG1SMEZhbHVRRnQ2VngxNkl4dmxUUmN6UmlOeV9MRm93U2t6d1lVVmxR0gG3AUFVX3lxTFBOYTF2QlprbHllOUV0V1BwOXVSYXYtb2h3MVBDeDFCRWdNY1VIT2laM0psYzBoN1FnaVk0eWg2QUE5OGNoMFV1RHdaam5lRzNrVWZFSEdQZ2ZxSjZyNWRrYV9HNnBrcVRRVXVhV3lqbjNVaUtsOTRlT2VLMFpJT3FmRExtWk9ZTDZhQ2VRaEdGTzAxaHhaQ080MS1EeXNzTTV3QmswSS1CMlgxU283R3F6dWQ4LWFHNA?oc=5",
+          "published_at": "2026-11-27T10:25:23+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVWNJYmNZbEI0Y3VuMmQ5cmZFM2ZuU3VBcjhUSzQyYjdQSlJvRFN1cERFQ2tGNF9COHdjVjV3ZHVRRFdxYzFnVnQxdHRuQUhoWWRaWGppdWE5YzczZkJiaXV6NlpweF9yRVVsREpTalpSTEp1VEhxMmxSSFpxX3cxTHUxMHptWmFoekdHWG5IYjBYcnhlbDMyUnFoaDZ1cEhId0tZ0gG4AUFVX3lxTE5jdXBJcnJkQWcwLVJJWTQyMDZOcms1eTlVbEpzcEJKczdfS3JFRnVSMWFYQU1SZVhWczV0czN1enlhdE9yWlpFRWNJSEhxOU04WV8tLTVYblFPSlFIZl9MbjNvdEFydXJpUTBuYmdKN1B1d2htNzJvQXFqTHg0dmxjT3dabHhLeGJBWG0zRUMwVWZ2aVliTnpGczgzeFdMeGhjT2ZmSlJzYXRxQVpFTDYwNERZNWVvZXg?oc=5",
-      "first_reported_at": "2026-11-29T11:21:15+00:00",
+      "lead_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSk5HMjdraHNxemVWSkNpSEVydTlKZHhLYzZLLTZCSEdBWmFJMHIzQlI0OXdwVEJmZW1kU19yemI4Q2Faa2V5X2tIM19DWnhZcDFoOEVXODNCSjZ2X1hpWmllWTl3WlE5VDNhQklCa3BwUVRYZHV3b1RWZXU4M1M2QnF5U3k2Y19lUG1SMEZhbHVRRnQ2VngxNkl4dmxUUmN6UmlOeV9MRm93U2t6d1lVVmxR0gG3AUFVX3lxTFBOYTF2QlprbHllOUV0V1BwOXVSYXYtb2h3MVBDeDFCRWdNY1VIT2laM0psYzBoN1FnaVk0eWg2QUE5OGNoMFV1RHdaam5lRzNrVWZFSEdQZ2ZxSjZyNWRrYV9HNnBrcVRRVXVhV3lqbjNVaUtsOTRlT2VLMFpJT3FmRExtWk9ZTDZhQ2VRaEdGTzAxaHhaQ080MS1EeXNzTTV3QmswSS1CMlgxU283R3F6dWQ4LWFHNA?oc=5",
+      "first_reported_at": "2026-11-27T10:25:23+00:00",
       "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-11-29T23:47:07.995442+00:00",
+          "at": "2026-11-30T01:37:10.460324+00:00",
           "source_count": 1
-        },
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Egypt detains a driver suspected of causing Cairo tanker crash that killed 31",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU2w0bC1tN2k4SU92bG9kc3U2U053dGZvZEh5WEs4U2IzRnVkRk9RdDlYSGZkekNQNy1WYmtKaHhWblI0U1F6SmxmVHJuWmhkRFJQV0xTaXRQRGFxUnd2b0tNMlNNZkszZy00cDNzazdNR1k4WElZTk5lSWNmR1dnQ1l1N2tCa1dtYmNoZmdZS21nd3NDVENDQ01XcDRCQXpocEpIeVhiMA?oc=5",
+            "published_at": "2026-11-26T18:29:00+00:00"
+          },
+          {
+            "title": "Egypt detains driver over Cairo fuel tanker fire that killed 31",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSVlnZUw4RDlTOHozeE16S3Y2ZkZtSmx1MURPMHhHNTNSUmZ5UnhzR0RtbXBzM1NiTDlXejI2YjBiYm5fQzBsNkNkOGxQSllwQ3JJUWsxdUNRMTFjRnBiVzR4YlVaM0FoTDRGRkJJYVl5dnB1Wmw3NmM3bnJnTDlIZ0RiandFckZOTzluRjB0VGIwdEFEejd3WEgyeWY2dmRuY0JiaVRyZ2LSAa4BQVVfeXFMT2JzRFExbl8xU0JKX0VBT2dRNDU1LVlXalk0YndDc0F6OFdOSW02RmVsc3JZNmNXMnB6aHA2R1RYTzFsbk9UeS1ob0ZpYXdlWEJvMnR2OXhLeS1nTDJwRXU3VEp2cmRFUUF4dFMzdGVtZThDRXFtRGhuU21rdGhmMzF3R0RLbTNvM1plSmcwSngyTFRtZTBRemNndklEY1k5b05qbGdGeVl4RTdyQ3p3?oc=5",
+            "published_at": "2026-11-26T21:10:50+00:00"
+          }
+        ],
+        "coverage_from": "2026-11-26T18:29:00+00:00",
+        "search_query": "egypt cairo fire",
+        "search_days": 730,
+        "searched_days": null,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "7eebd6a91626",
+      "title": "Mirziyoyev sends condolences to Egyptian president over Cairo fire that killed 31",
+      "summary": "Mirziyoyev sends condolences to Egyptian president over Cairo fire that killed 31 Daryo",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 50.3,
+      "published_at": "2026-11-27T06:00:45+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
         {
-          "at": "2026-11-30T00:42:11.254771+00:00",
+          "name": "Daryo",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORFRHX2dzYWk4S3RRUHFOLUhMdEo3M29zN0kzVThDS2NueUlydmN3REVQaDkxc2FUZll4cmd4RTF5NFBqOHFfc0dpT01qV0Q0alE1VFBiQjRoU3VYaDlUd3g2MjlLRTVVb0R5dFNfeVVGWlpGWWVVcDFGZzFZT0YtU3k3RUp5dzlRSEZFclVCVVNVOGtsbW5weEQ2NWRvN1lKN1VSSGNfTGVZTW9ULUNPQzBfRQ?oc=5",
+          "published_at": "2026-11-27T06:00:45+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORFRHX2dzYWk4S3RRUHFOLUhMdEo3M29zN0kzVThDS2NueUlydmN3REVQaDkxc2FUZll4cmd4RTF5NFBqOHFfc0dpT01qV0Q0alE1VFBiQjRoU3VYaDlUd3g2MjlLRTVVb0R5dFNfeVVGWlpGWWVVcDFGZzFZT0YtU3k3RUp5dzlRSEZFclVCVVNVOGtsbW5weEQ2NWRvN1lKN1VSSGNfTGVZTW9ULUNPQzBfRQ?oc=5",
+      "first_reported_at": "2026-11-27T06:00:45+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-11-30T01:37:10.460324+00:00",
           "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "karachi collapse building",
+        "search_query": "mirziyoyev egyptian cairo fire",
         "search_days": 730,
-        "searched_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "80b4b22166a6",
+      "title": "At least 1 dead, more than 300,000 evacuated amid wildfires in Spain, France - ABC News",
+      "summary": "At least 1 dead, more than 300,000 evacuated amid wildfires in Spain, France ABC News - Breaking News, Latest News and Videos",
+      "image": "",
+      "category": "Europe/UK",
+      "importance": "Major",
+      "background_only": false,
+      "score": 47.8,
+      "published_at": "2026-11-29T15:06:00+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "reported fatalities",
+        "large human impact"
+      ],
+      "sources": [
+        {
+          "name": "ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYXZidUtvc1c0RHJ1RDJtQ3RMaFFibTRIVHhzRF9Vbzh0MGdhZXBycnJ4OEZNYk9mdElMVGtPbkFOWU84X1E3Yi1nSHltM1hIN2stV0R4R21FeTBJaHk4czVaRk9ZM0NQTEVvVlRPSGh1aXBCRGRFR3VfRTJiSGNWWE1LUzNEVGhRUEZscTc1Y9IBlAFBVV95cUxQQXpCeGdVNFEyc2NnQV94RHFGcW1sc2o5Znl4S0VZZkxrMzhFOWdYaG05Z3NoUnR0TWlvRE9iMklxbkFxd0cwejM3R3pDRnpCR1NTbDEwVEFERko1MkEwR2ZZSjFyV21VNXRMdk9ON09aVTlSR1FoQkl0QWQ2QXp2SmZVaGdYWlB0WjNuRFNtM2o2a1JD?oc=5",
+          "published_at": "2026-11-29T15:06:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYXZidUtvc1c0RHJ1RDJtQ3RMaFFibTRIVHhzRF9Vbzh0MGdhZXBycnJ4OEZNYk9mdElMVGtPbkFOWU84X1E3Yi1nSHltM1hIN2stV0R4R21FeTBJaHk4czVaRk9ZM0NQTEVvVlRPSGh1aXBCRGRFR3VfRTJiSGNWWE1LUzNEVGhRUEZscTc1Y9IBlAFBVV95cUxQQXpCeGdVNFEyc2NnQV94RHFGcW1sc2o5Znl4S0VZZkxrMzhFOWdYaG05Z3NoUnR0TWlvRE9iMklxbkFxd0cwejM3R3pDRnpCR1NTbDEwVEFERko1MkEwR2ZZSjFyV21VNXRMdk9ON09aVTlSR1FoQkl0QWQ2QXp2SmZVaGdYWlB0WjNuRFNtM2o2a1JD?oc=5",
+      "first_reported_at": "2026-11-29T15:06:00+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-11-30T01:37:10.460324+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "More than 300,000 evacuated as wildfires rage in France and Spain",
+            "source": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9URTZ5ZVNDbU1pb3gyakZvemtCRk5hRG16Vl9veS1XWDRMVmpPd1R1UEJza0hqX1JYdVhIaDZfZ3Y3YnU2OXQ0Rk1oYU1nbFU2eHphQ255dkFlQQ?oc=5",
+            "published_at": "2026-07-26T07:00:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-07-26T07:00:00+00:00",
+        "search_query": "spain france dead",
+        "search_days": 730,
+        "searched_days": 180,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "2e0489242cc5",
+      "title": "Conservative and far-right parties win Spain’s national election, defeating Sánchez",
+      "summary": "Conservative and far-right parties win Spain’s national election, defeating Sánchez AP News",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/502e/live/8af2aa00-ebd0-11f1-99b6-a35a62fa4264.jpg",
+      "category": "Europe/UK",
+      "importance": "Major",
+      "background_only": false,
+      "score": 46.3,
+      "published_at": "2026-11-30T00:45:00+00:00",
+      "source_count": 5,
+      "reasons": [
+        "high-impact event",
+        "4 trusted sources",
+        "large scale",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFBjanZhMmg5aS1PUmdub0NFWWNCSTh5MlRzMjdNTUYwMW5uRTVONUVwVDFXbE9tZUtBNWE1cHVIajlzdlI0Sy1aN0plQWM3TnBSRThBeHNpMjMyNEJqSGROV3pxc3JOSllhaTRKcUczM2dFRGdHX3g5UXlUNHRkWndFd3NtTjRna3lRaGJYN1Z3OS1mSE5kZ0otb2FqVU1kMS1zamNnNA?oc=5",
+          "published_at": "2026-11-30T00:45:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMVpsWG5idjFMRmpndnFtbENyZFZHOFAwUGxtVU9RTG9nbjZJNXhnY2t5X1hVZV8wRDJ0cnlqMXJCZmxhM2NvMlVCRDQwc2JwWUxkZTl4TjJvYmNsd204NEQ5RmtpUDhZemZsSzVUcjdKRVd2Y3kxQ1g2LXF1V0N1emU3aGxNQnZWcHE4MXkxeEUxc1FqNXJJbg?oc=5",
+          "published_at": "2026-11-29T00:05:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdkFFVmN6WDhZczRERmlRNHdLRWFmXy1IMjUzUFhOWWRBSXUwTmNmUUxZdUpRNjIzZGVMWmpoamdIMWdXSzRuTDRhT0NQNXdHSUxwejBQa3BSdFQwRjc2M2kxQU9YaWdtTGkyc0VaZTdHVWJxWWtzS2pqRW81TmxGMFNyTlc?oc=5",
+          "published_at": "2026-11-29T20:53:43+00:00",
+          "paywalled": true
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb29jM2Z1WUZKZXpFcHpibk5Zd3pQUEZVZVUzZmcwNEcxWTY5Q1VlTFIzNTBLTUdLT0tGRGx5VGVJWFZkS1NoWWtGR3NOeEVUcWRhY2dmWFZJVkphN0RGZ2FzWWxieE1ZT1E5V3Vvc0tnbnFQWHRITGYwM2xKLWFmb0tlRE5PMnBKREdRbmI1NG1DdFNQQ2o3RVhBRWl3el9DdVp0bVN2amxVM1R6SkpQaHRxMHVET1HSAbwBQVVfeXFMT3JnaVFPVXhkZ3E1QUpLVUFaeVJaY1NUcWVxWlR0cEtlbjc4eWFiSDUwUDQzTS1OMkFhdVFOOWx1dzhoWWIzSFBuYWtVSmdhc2ZCb0c1cUYwTmxmTlJLUnpVOXFxRlpDTGVzR2theWJtX0hKNUlCeFlycDd4T2FVWFVpc1pQZmY0NFFDWkd4eXBjc2NVUUl0TUV5dldfOGF0aWxzMVRISlpXNXVnaUJCdzExTFRpUW80NTFPVDE?oc=5",
+          "published_at": "2026-11-29T23:27:02+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zbFpDQVVlUXlzTVh4T3lnYmcxS3dmSnl6LS1QRGxuOHRmYVltWFZSU0FKTlladjR1bWxjR0tlNmp1QUtscUY5eUprNUdJOGN5NjhnOTU5TF8?oc=5",
+          "published_at": "2026-11-29T18:18:22+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFBjanZhMmg5aS1PUmdub0NFWWNCSTh5MlRzMjdNTUYwMW5uRTVONUVwVDFXbE9tZUtBNWE1cHVIajlzdlI0Sy1aN0plQWM3TnBSRThBeHNpMjMyNEJqSGROV3pxc3JOSllhaTRKcUczM2dFRGdHX3g5UXlUNHRkWndFd3NtTjRna3lRaGJYN1Z3OS1mSE5kZ0otb2FqVU1kMS1zamNnNA?oc=5",
+      "first_reported_at": "2026-11-30T00:45:00+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-11-30T01:37:10.460324+00:00",
+          "source_count": 5
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "conservative spain election",
+        "search_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -597,10 +642,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-11-29T16:22:05.262921+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-11-29T16:30:01.456560+00:00",
           "source_count": 1
@@ -643,6 +684,10 @@
         },
         {
           "at": "2026-11-30T00:42:11.254771+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-11-30T01:37:10.460324+00:00",
           "source_count": 1
         }
       ],
@@ -684,10 +729,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-11-29T16:22:05.262921+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-11-29T16:30:01.456560+00:00",
           "source_count": 1
         },
@@ -729,6 +770,10 @@
         },
         {
           "at": "2026-11-30T00:42:11.254771+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-11-30T01:37:10.460324+00:00",
           "source_count": 1
         }
       ],
@@ -736,283 +781,6 @@
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "uk wwii pandemic",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "20d66bb15e1b",
-      "title": "Ruling party makes gains in Taiwan local elections watched by China",
-      "summary": "Ruling party makes gains in Taiwan local elections watched by China Reuters",
-      "image": "",
-      "category": "World",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 43.2,
-      "published_at": "2026-11-29T04:19:26+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "large scale",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOckowbjJxVFk5SUUtcTcxVUR1ZkNmZ0N1Vi1odUpHYVg5QjRMM3Vpb3VNc2FVc1M2SzBEWGp5aTBRakVHc0lxenpaU2NRbk12cDVEQ2NsRDRxT2hvTGIyR0NnUVdTR0RNWTdSUjJRMUphUzZCYy1DUklWakFxVEhkdWxFOUJLSE5nSUl5ZmM1VnR5Wi1lNnM0?oc=5",
-          "published_at": "2026-11-28T19:54:48+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNGpaZkl5enl3ZUpWS2FpbVB2ZXVSVmIyYXduY3ZiUXhuTXVUUUV3SEJNUndreXByTUhMYkkwbnpNT05rS1BOVEJQbTNfdjZlNm1WajhnLU5VOVhBVHhMa1JzN0J5dzVOVVNCNDRTTHhHOE9VZTRfaDJFd1dZU1ZlTkw1OV85TG9sOVFrTVRaa1dvajRSekF1SmNnODJQNjZIUVJuYkhNQUVlQVJsdmVMdW85c9IBuAFBVV95cUxQdmlrWGczazR4UHZSaEkySllTTUs4c2tDN2xlbFBmODFlRFo1N0VUUHVWSktySVNjbXM3dVRiaDlsY1VYOHhyd1h3TGd2ZFNnclhoLU9EV2pxdFlYOVc1aDQ1MmE4RnRzVXJBa3UzNHd2YjhBa3VvWWNiODQ4OVZ0QnRlazdkNUIyT1ZMNkxhdmdUT0w4aU1VWGc0Wk5LNkhpalRad0o4SlpwdnE1cTVqOVQzQTg2cWVo?oc=5",
-          "published_at": "2026-11-29T04:19:26+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0hYazFSNFdJenpCQmdWUUh0cUZOTHhJWm5hYnB4ampiMXJRamNxVGtST2NuTV9rS2hjUHFUWElIUjhtX3VlZFlWTkpBOWh5SmJkNGdJd1VFVFFWSmR4LURfQUx0ZDVmWnk3MEpuc3hMN0QwaXFwYnZMc3kteEJpWUduWWNITVkwNTJGaGVRSWdHNVNyNjhn?oc=5",
-      "first_reported_at": "2026-11-29T02:37:51+00:00",
-      "update_count": 5,
-      "updated": true,
-      "coverage_history": [
-        {
-          "at": "2026-11-29T16:22:05.262921+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T16:30:01.456560+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-11-29T17:22:18.264420+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T18:17:23.791848+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T19:12:03.798446+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-11-29T20:07:02.288012+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T21:02:21.893814+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T21:57:04.168707+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T22:51:57.370160+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T22:54:15.661318+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T23:47:07.995442+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-30T00:42:11.254771+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "What to Know About Taiwan’s Local Elections and Why China Is Watching",
-            "source": "Bloomberg.com",
-            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQalgwbUp2N2RYa29nSEQ1aF9QVlE2eXlOVC1ydklpR3R3NVR3ZkZXQ1RiMVB3ckhpQlJ0N044M3ZvUEhReTQxelREcEtET1gyenozYURIVDZzRXo0X3llOUVSYU9pRzJ0OUdCTDFlLV9xT0NRa0NTY0k3VFVqSGdjUFRvNkJHMVdXWmxQTXVkQmRfdzdNRExNdG42X0Roa01LZXpBeG9mQWdUZ1Q5a281djB6dXFqLUdsS1Y0d2pScTdieEVMdThJ?oc=5",
-            "published_at": "2026-11-23T05:30:00+00:00"
-          },
-          {
-            "title": "What to know about Taiwan’s local elections and why they matter to China",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQkJtZkJkd3k1QWVRN1AyYU9YZUtNWG4wRndpSThLaHVoUUYyLWYySUVRbXlVTFdNVHZZdkFxNkoyOEhJVWJudHI4Y2FzUVA4b1kwclljQi1CVkFuSUxfaDVCSXoxeXF4YklYTXUtckpSWEFkOTdwM18xdjJNWHFHM0dhRHVBXzRsZElucnRjdWRONkJjcGYyeFFsSGE?oc=5",
-            "published_at": "2026-11-26T05:02:00+00:00"
-          },
-          {
-            "title": "Taiwan awaits local election results as China watches",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSEJHN0tUWVBOd3BrNkpaTm1EaHlTeXp1aDZBZnJ1aUdEbkNVUUJJTXdJbFNXVHhLUWJwNUpRV3lUdEZTUl9Kbi1LWkhlWjBmRUdVRlNQQTVOb3JhWW5sb0pVUklXNXlndFJ2VXRNZnF1WENxMXJjTGN3RHJ4d0FreGRZdzN0ZWQ4WVE?oc=5",
-            "published_at": "2026-11-28T10:15:00+00:00"
-          },
-          {
-            "title": "Taiwan Votes in Close Local Elections With China Watching",
-            "source": "Bloomberg.com",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMGo2aFkxSF9NMEJXV01UdldqU2MwSHRWWm44dzJ5NldkMllBRlJGeHFrc3VfMW9kQkphTGUxdFFjQ1NVQzM5QWIycjRmTUdIbk54SkFpamlVMG5xalN2SDZ0SjhsRUREeWpTTktSUEVHYXBDVTd0Yzh0Y3RDUE5wd1VCUUVzUUc5YS1ta2tYWkhCQ080OThzN3Q2dVdIcXVOY2lDeTkwZ1FieW5SZXZUQTBLdw?oc=5",
-            "published_at": "2026-11-28T15:13:20+00:00"
-          },
-          {
-            "title": "Taiwan’s opposition keeps control of Taipei in local elections closely watched by China",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSEJHN0tUWVBOd3BrNkpaTm1EaHlTeXp1aDZBZnJ1aUdEbkNVUUJJTXdJbFNXVHhLUWJwNUpRV3lUdEZTUl9Kbi1LWkhlWjBmRUdVRlNQQTVOb3JhWW5sb0pVUklXNXlndFJ2VXRNZnF1WENxMXJjTGN3RHJ4d0FreGRZdzN0ZWQ4WVE?oc=5",
-            "published_at": "2026-11-28T16:30:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-11-23T05:30:00+00:00",
-        "search_query": "ruling taiwan china election",
-        "search_days": 730,
-        "searched_days": null,
-        "search_status": "matched"
-      }
-    },
-    {
-      "id": "6a833977938e",
-      "title": "Why Spain's election is so important",
-      "summary": "Millions of Spaniards have voted in an election that could see the far-right return to power.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/502e/live/8af2aa00-ebd0-11f1-99b6-a35a62fa4264.jpg",
-      "category": "Europe/UK",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 41.8,
-      "published_at": "2026-11-29T23:57:36+00:00",
-      "source_count": 3,
-      "reasons": [
-        "high-impact event",
-        "large scale",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zbFpDQVVlUXlzTVh4T3lnYmcxS3dmSnl6LS1QRGxuOHRmYVltWFZSU0FKTlladjR1bWxjR0tlNmp1QUtscUY5eUprNUdJOGN5NjhnOTU5TF8?oc=5",
-          "published_at": "2026-11-29T18:18:22+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-election-results-live-exit-polls-soon-as-sanchez-feijoo-in-pm-race?traffic_source=rss",
-          "published_at": "2026-11-29T18:27:24+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMVlKampCb0wxclQ1VkZNX0pQNHJpbmVmc0NoaXNNUFNVYVIyajIzS05BSENZVUFHTkNNWi1ZWXlTYnU4c0lEa1kteGtxcEhhRC11RnhpbXNROTltYi1RemFIcGItTUxUUEY1OTZIQjNKbUpCX3RvdFpScF9GWjdqem9CWnpFaC1nUVVzVlEwcWlSNU92REhxRTFBbWlGSEtqSjRfSWp3?oc=5",
-          "published_at": "2026-11-29T21:59:43+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
-      "first_reported_at": "2026-11-29T09:13:10+00:00",
-      "update_count": 5,
-      "updated": true,
-      "coverage_history": [
-        {
-          "at": "2026-11-29T16:22:05.262921+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-11-29T16:30:01.456560+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-11-29T17:22:18.264420+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-11-29T18:17:23.791848+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-11-29T19:12:03.798446+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-11-29T20:07:02.288012+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-11-29T21:02:21.893814+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-11-29T21:57:04.168707+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T22:51:57.370160+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T22:54:15.661318+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-29T23:47:07.995442+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-11-30T00:42:11.254771+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "spain election so",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "1363161ea3db",
-      "title": "United Fidelity Bank seized in biggest US bank failure since 2024",
-      "summary": "United Fidelity Bank seized in biggest US bank failure since 2024 AP News",
-      "image": "",
-      "category": "World",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 41.7,
-      "published_at": "2026-11-28T18:56:52+00:00",
-      "source_count": 3,
-      "reasons": [
-        "significant public impact",
-        "3 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX2pZYW5SNHFKVlA5a2d4Zk43aUlWZjQ3OXN3YTV3bUxLRy1iT3NfYlRVN3dKZkM2aC0yR1lqRVZCTGdsbXpSQ1lvRk92LWRRWTFqM1JkSy0zSmJtZ0dPNGFuQzBYNFdZc3hKeWdISlhCcXdoNDRfbDZaOGxQLXdRUUdSQ2pLdEE?oc=5",
-          "published_at": "2026-11-28T17:30:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaTNrOUM2bGxPN1JCeFAyRWhrUlJoQWN3TThQTERfMGp5ZGRXNTRWR3paSlp0NHludEZZN3ZrV0hSeFYtcUNCQlFTSlFPbWVZYTNSdUpDbzYtUXQ4OXFEdFhxeG80THotOF80X0lPNmlyRGhzVnhBMWMwZkU1WXNKa2VJOV9SZUlHUTh0WEJTdUdWNVl3czFab2h0UWV6dGVyMjNYLVdjOWZDNzZuYlJ6YjE3VF9sODRyQk5ndlJNem5xeW5SM3loRV9pcmFDYm9OUFg4R29MS0pIcTZRcURZajE5UVVQdmpP?oc=5",
-          "published_at": "2026-11-28T04:01:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM25wZVJvWGxOdGd3a0hjTUs1d1g1SFhsSThpUlptWlpDektzQklqUk4yWU9JbTVlTjJVbUJIMmthWkFOWlFWUWhoOW95X2VpOFhTeHh6cUtvclNDVTdGM0pyd0kwbHlQZHAyVkI5aEs4aEJXUHhpY0dBaGlGM3VmRGlOaVNza0xZNXZNamxCWmFvbHExMVF0SEtWX1NQVkdSb0liZ19raHN5ZkVvLVdXUWxHNUhQdw?oc=5",
-          "published_at": "2026-11-28T18:56:52+00:00",
-          "paywalled": true
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX2pZYW5SNHFKVlA5a2d4Zk43aUlWZjQ3OXN3YTV3bUxLRy1iT3NfYlRVN3dKZkM2aC0yR1lqRVZCTGdsbXpSQ1lvRk92LWRRWTFqM1JkSy0zSmJtZ0dPNGFuQzBYNFdZc3hKeWdISlhCcXdoNDRfbDZaOGxQLXdRUUdSQ2pLdEE?oc=5",
-      "first_reported_at": "2026-11-28T18:56:52+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-11-30T00:42:11.254771+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "united fidelity bank",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -1079,6 +847,10 @@
         {
           "at": "2026-11-30T00:42:11.254771+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-11-30T01:37:10.460324+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1125,10 +897,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-11-29T16:22:05.262921+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-11-29T16:30:01.456560+00:00",
           "source_count": 2
         },
@@ -1171,6 +939,10 @@
         {
           "at": "2026-11-30T00:42:11.254771+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-11-30T01:37:10.460324+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1192,6 +964,135 @@
         "search_query": "ebola congo exceed",
         "search_days": 730,
         "searched_days": 180,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "20d66bb15e1b",
+      "title": "China responds to Taiwan local elections with new call for 'reunification'",
+      "summary": "China responds to Taiwan local elections with new call for 'reunification' Reuters",
+      "image": "",
+      "category": "World",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 38.7,
+      "published_at": "2026-11-29T04:19:26+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY1B3al9sOUk4b18tX1BEcVM0T1VQVndkOFBhdU1YZ2hRQWU2SHJ2SllOaVpDd2YyMm9MTXN5ZzZKemtuV0JFUEZwb3Z2NXdlQ2tXMTJpRTVjaHpOUjlQYnV1ZTluenAycXZSRFBJMDFLN09tb242MXBzSUJ4WFE1MFhKWDhtbzZGREdMVV90SGI3cXJKcEljTVlEYjdyc1BWcXdUTV9ZbDBZTHNXVnhpMkhn?oc=5",
+          "published_at": "2026-11-29T01:15:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNGpaZkl5enl3ZUpWS2FpbVB2ZXVSVmIyYXduY3ZiUXhuTXVUUUV3SEJNUndreXByTUhMYkkwbnpNT05rS1BOVEJQbTNfdjZlNm1WajhnLU5VOVhBVHhMa1JzN0J5dzVOVVNCNDRTTHhHOE9VZTRfaDJFd1dZU1ZlTkw1OV85TG9sOVFrTVRaa1dvajRSekF1SmNnODJQNjZIUVJuYkhNQUVlQVJsdmVMdW85c9IBuAFBVV95cUxQdmlrWGczazR4UHZSaEkySllTTUs4c2tDN2xlbFBmODFlRFo1N0VUUHVWSktySVNjbXM3dVRiaDlsY1VYOHhyd1h3TGd2ZFNnclhoLU9EV2pxdFlYOVc1aDQ1MmE4RnRzVXJBa3UzNHd2YjhBa3VvWWNiODQ4OVZ0QnRlazdkNUIyT1ZMNkxhdmdUT0w4aU1VWGc0Wk5LNkhpalRad0o4SlpwdnE1cTVqOVQzQTg2cWVo?oc=5",
+          "published_at": "2026-11-29T04:19:26+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY1B3al9sOUk4b18tX1BEcVM0T1VQVndkOFBhdU1YZ2hRQWU2SHJ2SllOaVpDd2YyMm9MTXN5ZzZKemtuV0JFUEZwb3Z2NXdlQ2tXMTJpRTVjaHpOUjlQYnV1ZTluenAycXZSRFBJMDFLN09tb242MXBzSUJ4WFE1MFhKWDhtbzZGREdMVV90SGI3cXJKcEljTVlEYjdyc1BWcXdUTV9ZbDBZTHNXVnhpMkhn?oc=5",
+      "first_reported_at": "2026-11-29T02:37:51+00:00",
+      "update_count": 6,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-11-29T16:30:01.456560+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-11-29T17:22:18.264420+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-11-29T18:17:23.791848+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-11-29T19:12:03.798446+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-11-29T20:07:02.288012+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-11-29T21:02:21.893814+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-11-29T21:57:04.168707+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-11-29T22:51:57.370160+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-11-29T22:54:15.661318+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-11-29T23:47:07.995442+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-11-30T00:42:11.254771+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-11-30T01:37:10.460324+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "What to Know About Taiwan’s Local Elections and Why China Is Watching",
+            "source": "Bloomberg.com",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQalgwbUp2N2RYa29nSEQ1aF9QVlE2eXlOVC1ydklpR3R3NVR3ZkZXQ1RiMVB3ckhpQlJ0N044M3ZvUEhReTQxelREcEtET1gyenozYURIVDZzRXo0X3llOUVSYU9pRzJ0OUdCTDFlLV9xT0NRa0NTY0k3VFVqSGdjUFRvNkJHMVdXWmxQTXVkQmRfdzdNRExNdG42X0Roa01LZXpBeG9mQWdUZ1Q5a281djB6dXFqLUdsS1Y0d2pScTdieEVMdThJ?oc=5",
+            "published_at": "2026-11-23T05:30:00+00:00"
+          },
+          {
+            "title": "What to know about Taiwan’s local elections and why they matter to China",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQkJtZkJkd3k1QWVRN1AyYU9YZUtNWG4wRndpSThLaHVoUUYyLWYySUVRbXlVTFdNVHZZdkFxNkoyOEhJVWJudHI4Y2FzUVA4b1kwclljQi1CVkFuSUxfaDVCSXoxeXF4YklYTXUtckpSWEFkOTdwM18xdjJNWHFHM0dhRHVBXzRsZElucnRjdWRONkJjcGYyeFFsSGE?oc=5",
+            "published_at": "2026-11-26T05:02:00+00:00"
+          },
+          {
+            "title": "Taiwan votes in local elections as China sends warplanes, lambastes Taipei candidate",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0hYazFSNFdJenpCQmdWUUh0cUZOTHhJWm5hYnB4ampiMXJRamNxVGtST2NuTV9rS2hjUHFUWElIUjhtX3VlZFlWTkpBOWh5SmJkNGdJd1VFVFFWSmR4LURfQUx0ZDVmWnk3MEpuc3hMN0QwaXFwYnZMc3kteEJpWUduWWNITVkwNTJGaGVRSWdHNVNyNjhn?oc=5",
+            "published_at": "2026-11-28T00:01:00+00:00"
+          },
+          {
+            "title": "Taiwan awaits local election results as China watches",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSEJHN0tUWVBOd3BrNkpaTm1EaHlTeXp1aDZBZnJ1aUdEbkNVUUJJTXdJbFNXVHhLUWJwNUpRV3lUdEZTUl9Kbi1LWkhlWjBmRUdVRlNQQTVOb3JhWW5sb0pVUklXNXlndFJ2VXRNZnF1WENxMXJjTGN3RHJ4d0FreGRZdzN0ZWQ4WVE?oc=5",
+            "published_at": "2026-11-28T10:15:00+00:00"
+          },
+          {
+            "title": "Taiwan Votes in Close Local Elections With China Watching",
+            "source": "Bloomberg.com",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMGo2aFkxSF9NMEJXV01UdldqU2MwSHRWWm44dzJ5NldkMllBRlJGeHFrc3VfMW9kQkphTGUxdFFjQ1NVQzM5QWIycjRmTUdIbk54SkFpamlVMG5xalN2SDZ0SjhsRUREeWpTTktSUEVHYXBDVTd0Yzh0Y3RDUE5wd1VCUUVzUUc5YS1ta2tYWkhCQ080OThzN3Q2dVdIcXVOY2lDeTkwZ1FieW5SZXZUQTBLdw?oc=5",
+            "published_at": "2026-11-28T15:13:20+00:00"
+          },
+          {
+            "title": "Taiwan’s opposition keeps control of Taipei in local elections closely watched by China",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSEJHN0tUWVBOd3BrNkpaTm1EaHlTeXp1aDZBZnJ1aUdEbkNVUUJJTXdJbFNXVHhLUWJwNUpRV3lUdEZTUl9Kbi1LWkhlWjBmRUdVRlNQQTVOb3JhWW5sb0pVUklXNXlndFJ2VXRNZnF1WENxMXJjTGN3RHJ4d0FreGRZdzN0ZWQ4WVE?oc=5",
+            "published_at": "2026-11-28T16:30:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-11-23T05:30:00+00:00",
+        "search_query": "china taiwan election",
+        "search_days": 730,
+        "searched_days": null,
         "search_status": "matched"
       }
     }
@@ -1229,28 +1130,40 @@
       "published_at": "2026-11-26T10:58:00+00:00"
     },
     {
-      "title": "Fuel tanker crash ignites a massive fire on a highway surrounding Cairo, killing at least 31 people",
+      "title": "Death toll in Pakistan building collapse rises to 8 with about 10 missing",
       "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaEhpcnZZbkFLdDdZb1VrR2laRkJMMUxDYi1FZHZPOUo0LVpBdl9wUUlXMG1Ealh0eHJOU0o3Q0JSOFU4LXVlcWgyUDd6bDVLa2ZNWGY2aWVId0pnYlNNaHkzSkw2YzdEN3dMN0hGUzNZRktJekRLQWZIbmk5d2lrTElCeXZSV1IxUi0yamFWZzJsUQ?oc=5",
-      "published_at": "2026-11-25T23:14:00+00:00"
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQVdFOTRHX1VCZDE1Qkl5RVAxT2pFNS1ZcHI1blh2dzJVdUt6M3lBZWdxWFJYYkNjWDgweTQ5T2VCa0hQa2plLWE5R0lDMm5rZXB5TEJrVklrWU05U3ZweGVjTXgxQTF5VW5ybmx2ZVZVZHNVZm92RzBxcHkyVDRwNHphU25WZHhPNndScEpyc3duX1lvUEdaNTB3?oc=5",
+      "published_at": "2026-11-27T16:23:00+00:00"
     },
     {
-      "title": "Pakistani astronaut to board Shenzhou 24 and become the first foreigner on China's space station",
+      "title": "Egypt detains a driver suspected of causing Cairo tanker crash that killed 31",
       "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQenFsUWZUMFNoeXpOUXdEX0xad010OWlJemJJQl93YjBrcFhySkxxWVpackkxamQ3Q08yampBaXRtOFNhWVd1VHNjSklUSy1JWC1taUszYTdVbnJ2U2N5aWhmcVlpLVFLSjRQWGhNZS1ieTBpdjVuWG9MRkROWXNBV0YzSkdobnl2T1hwU0hUNThiREQtQWFsZXZHdWFVN2hp?oc=5",
-      "published_at": "2026-11-06T08:00:00+00:00"
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU2w0bC1tN2k4SU92bG9kc3U2U053dGZvZEh5WEs4U2IzRnVkRk9RdDlYSGZkekNQNy1WYmtKaHhWblI0U1F6SmxmVHJuWmhkRFJQV0xTaXRQRGFxUnd2b0tNMlNNZkszZy00cDNzazdNR1k4WElZTk5lSWNmR1dnQ1l1N2tCa1dtYmNoZmdZS21nd3NDVENDQ01XcDRCQXpocEpIeVhiMA?oc=5",
+      "published_at": "2026-11-26T18:29:00+00:00"
     },
     {
-      "title": "China launches Shenzhou-24 with Pakistani as first foreign astronaut",
+      "title": "Egypt detains driver over Cairo fuel tanker fire that killed 31",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSVlnZUw4RDlTOHozeE16S3Y2ZkZtSmx1MURPMHhHNTNSUmZ5UnhzR0RtbXBzM1NiTDlXejI2YjBiYm5fQzBsNkNkOGxQSllwQ3JJUWsxdUNRMTFjRnBiVzR4YlVaM0FoTDRGRkJJYVl5dnB1Wmw3NmM3bnJnTDlIZ0RiandFckZOTzluRjB0VGIwdEFEejd3WEgyeWY2dmRuY0JiaVRyZ2LSAa4BQVVfeXFMT2JzRFExbl8xU0JKX0VBT2dRNDU1LVlXalk0YndDc0F6OFdOSW02RmVsc3JZNmNXMnB6aHA2R1RYTzFsbk9UeS1ob0ZpYXdlWEJvMnR2OXhLeS1nTDJwRXU3VEp2cmRFUUF4dFMzdGVtZThDRXFtRGhuU21rdGhmMzF3R0RLbTNvM1plSmcwSngyTFRtZTBRemNndklEY1k5b05qbGdGeVl4RTdyQ3p3?oc=5",
+      "published_at": "2026-11-26T21:10:50+00:00"
+    },
+    {
+      "title": "More than 300,000 evacuated as wildfires rage in France and Spain",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9URTZ5ZVNDbU1pb3gyakZvemtCRk5hRG16Vl9veS1XWDRMVmpPd1R1UEJza0hqX1JYdVhIaDZfZ3Y3YnU2OXQ0Rk1oYU1nbFU2eHphQ255dkFlQQ?oc=5",
+      "published_at": "2026-07-26T07:00:00+00:00"
+    },
+    {
+      "title": "Congo’s confirmed Ebola cases exceed 9,000 as containment efforts falter",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOVpYMGI0Zl9uQTUyN2pSSG9ROXMtbl9fNnAtX3lQRDdXOTVRRE9VMmFqVGloNEJJY2RkNUZJSUtEUjgwT0tvLWZmVUx5ZkYzWnNnOVZ5QTZxZ2RROEV1U1VqdVptczdWUXhhX1RtOWNsZExFcFpSc0VlU3VEdllUbndQWGdNNTVxdFU3dF94UWlJcFk?oc=5",
+      "published_at": "2026-10-13T07:00:00+00:00"
+    },
+    {
+      "title": "Congo's Ebola cases exceed 12,000 as responders struggle to contain outbreak",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yMlVqQWJYTUozUzd4SkJZcFhHOWx5TEN4RnJKLVFXbG9UN3N1TVJVVkZUVEJoUXUxTmxyR3B2dXNtWWhwT20tUDJtWHV4YVlrOElPYldiOER0NDNRYkVCYjRYeVRhcFU?oc=5",
-      "published_at": "2026-11-25T06:15:20+00:00"
-    },
-    {
-      "title": "China launches Shenzhou 24 spacecraft carrying 2 Chinese and 1 Pakistani astronaut",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR3M0QnJvdnFlSmxYai1OZWNwd0pYOFVKa2t3UDZhLXZkcXVkcmNOZHU2ZEVCQk1HX0liM2ZVb3piZDFiaE5SSkY2MWdZeFNmOVhTWkM3RDdqSHYySDNkSTNwcExoemNqTWtoLWNQV1VDNXota0w3Ym1FLUZxOXFPZnB3UlllbEJySmhJ?oc=5",
-      "published_at": "2026-11-25T17:33:00+00:00"
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUkt4SEJRQUV2dDAxRi1DbDRsOXlhVWhfNVZvRTRzbDhTYzN0R1JiN0tUbFVpMGF1LTlweUtaRTVySVphaDVRdTBJNmZhdzRMVUt0cTc0c0FPOTJuc3RMYTEyOTJZM3B0bnBJdm9PRGtIMk9LUHk4dXhrRnV0OE1zSDRtRTNlWXFOanJlQnNYbHBERUNfdDhMc2c0SGFFX1JnSnNIWWNvTjQwSUpRWVdlTE1DOElDVXhKRTROUUhOM0lxbVozZ01PN1F3eDZldXQ3dUtNVXhlMA?oc=5",
+      "published_at": "2026-11-26T05:29:00+00:00"
     },
     {
       "title": "What to Know About Taiwan’s Local Elections and Why China Is Watching",
@@ -1265,6 +1178,12 @@
       "published_at": "2026-11-26T05:02:00+00:00"
     },
     {
+      "title": "Taiwan votes in local elections as China sends warplanes, lambastes Taipei candidate",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0hYazFSNFdJenpCQmdWUUh0cUZOTHhJWm5hYnB4ampiMXJRamNxVGtST2NuTV9rS2hjUHFUWElIUjhtX3VlZFlWTkpBOWh5SmJkNGdJd1VFVFFWSmR4LURfQUx0ZDVmWnk3MEpuc3hMN0QwaXFwYnZMc3kteEJpWUduWWNITVkwNTJGaGVRSWdHNVNyNjhn?oc=5",
+      "published_at": "2026-11-28T00:01:00+00:00"
+    },
+    {
       "title": "Taiwan’s opposition keeps control of Taipei in local elections closely watched by China",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSEJHN0tUWVBOd3BrNkpaTm1EaHlTeXp1aDZBZnJ1aUdEbkNVUUJJTXdJbFNXVHhLUWJwNUpRV3lUdEZTUl9Kbi1LWkhlWjBmRUdVRlNQQTVOb3JhWW5sb0pVUklXNXlndFJ2VXRNZnF1WENxMXJjTGN3RHJ4d0FreGRZdzN0ZWQ4WVE?oc=5",
@@ -1277,16 +1196,10 @@
       "published_at": "2026-11-28T15:13:20+00:00"
     },
     {
-      "title": "Congo’s confirmed Ebola cases exceed 9,000 as containment efforts falter",
+      "title": "Conservative and far-right parties win Spain’s national election, defeating Sánchez",
       "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOVpYMGI0Zl9uQTUyN2pSSG9ROXMtbl9fNnAtX3lQRDdXOTVRRE9VMmFqVGloNEJJY2RkNUZJSUtEUjgwT0tvLWZmVUx5ZkYzWnNnOVZ5QTZxZ2RROEV1U1VqdVptczdWUXhhX1RtOWNsZExFcFpSc0VlU3VEdllUbndQWGdNNTVxdFU3dF94UWlJcFk?oc=5",
-      "published_at": "2026-10-13T07:00:00+00:00"
-    },
-    {
-      "title": "Congo's Ebola cases exceed 12,000 as responders struggle to contain outbreak",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUkt4SEJRQUV2dDAxRi1DbDRsOXlhVWhfNVZvRTRzbDhTYzN0R1JiN0tUbFVpMGF1LTlweUtaRTVySVphaDVRdTBJNmZhdzRMVUt0cTc0c0FPOTJuc3RMYTEyOTJZM3B0bnBJdm9PRGtIMk9LUHk4dXhrRnV0OE1zSDRtRTNlWXFOanJlQnNYbHBERUNfdDhMc2c0SGFFX1JnSnNIWWNvTjQwSUpRWVdlTE1DOElDVXhKRTROUUhOM0lxbVozZ01PN1F3eDZldXQ3dUtNVXhlMA?oc=5",
-      "published_at": "2026-11-26T05:29:00+00:00"
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFBjanZhMmg5aS1PUmdub0NFWWNCSTh5MlRzMjdNTUYwMW5uRTVONUVwVDFXbE9tZUtBNWE1cHVIajlzdlI0Sy1aN0plQWM3TnBSRThBeHNpMjMyNEJqSGROV3pxc3JOSllhaTRKcUczM2dFRGdHX3g5UXlUNHRkWndFd3NtTjRna3lRaGJYN1Z3OS1mSE5kZ0otb2FqVU1kMS1zamNnNA?oc=5",
+      "published_at": "2026-11-30T00:45:00+00:00"
     },
     {
       "title": "China's Shenzhou-23 spacecraft carrying Pakistani astronaut lands",
@@ -1317,6 +1230,12 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaW9LWmRkbXU0N0xYX1JuWkVYVjhpTkliblIwSmZYa0pLWEU3S2w0ektOQlFqVW03bWgyTkxZV1JVeVFLQWhHZ0xTakt0aHRUV1VPY0FhNzFIMm1JLW1hVDhfUTlEOVdwMFIycUpLdEhPLVhoRTBIUEJROXFjWFNjY3pDYlFBbVNiVnV6OERzMTJadjlwR09Vd29pN0lwNWQ3dmF6eWdVcHR4LUxvM0Y1QkhCRHllMnFWSmRHbXZBR2UzQQ?oc=5",
       "published_at": "2026-11-29T12:25:57+00:00"
+    },
+    {
+      "title": "Death toll from building collapse in southern Pakistan rises to 16 as search enters fifth day",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVzQwM2lJQzZOaEd1VDc1bjFaRmxIM2FaYWtWMGpvMTVJdHNmTDZ3Q3V6TDBJNlowanpBZFNWclhPZnBfM3U2Mlc2UUZGQzN4eUcxMlVfUFI0MTRCSUFOYmI5LUg0WC1BSUtsRzJiRDYzUUZtdWUyOERFb0xDUzc2T2hMQ2NObHYyRG5tNFlRaUswWTMwZjJ3dUIwczMtSlV1eGNCMjJnUkxkcWlxRWtXTw?oc=5",
+      "published_at": "2026-11-29T10:48:00+00:00"
     },
     {
       "title": "Why Spain's election is so important",
@@ -1481,12 +1400,6 @@
       "published_at": "2026-11-28T01:55:33+00:00"
     },
     {
-      "title": "Taiwan votes in local elections as China sends warplanes, lambastes Taipei candidate",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0hYazFSNFdJenpCQmdWUUh0cUZOTHhJWm5hYnB4ampiMXJRamNxVGtST2NuTV9rS2hjUHFUWElIUjhtX3VlZFlWTkpBOWh5SmJkNGdJd1VFVFFWSmR4LURfQUx0ZDVmWnk3MEpuc3hMN0QwaXFwYnZMc3kteEJpWUduWWNITVkwNTJGaGVRSWdHNVNyNjhn?oc=5",
-      "published_at": "2026-11-28T00:01:00+00:00"
-    },
-    {
       "title": "US disables ship attempting to breach Iran blockade",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/us-disables-ship-attempting-to-breach-iran-blockade?traffic_source=rss",
@@ -1633,20 +1546,8 @@
     {
       "title": "Egypt detains driver over Cairo fuel tanker fire that killed 31",
       "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSVlnZUw4RDlTOHozeE16S3Y2ZkZtSmx1MURPMHhHNTNSUmZ5UnhzR0RtbXBzM1NiTDlXejI2YjBiYm5fQzBsNkNkOGxQSllwQ3JJUWsxdUNRMTFjRnBiVzR4YlVaM0FoTDRGRkJJYVl5dnB1Wmw3NmM3bnJnTDlIZ0RiandFckZOTzluRjB0VGIwdEFEejd3WEgyeWY2dmRuY0JiaVRyZ2LSAa4BQVVfeXFMT2JzRFExbl8xU0JKX0VBT2dRNDU1LVlXalk0YndDc0F6OFdOSW02RmVsc3JZNmNXMnB6aHA2R1RYTzFsbk9UeS1ob0ZpYXdlWEJvMnR2OXhLeS1nTDJwRXU3VEp2cmRFUUF4dFMzdGVtZThDRXFtRGhuU21rdGhmMzF3R0RLbTNvM1plSmcwSngyTFRtZTBRemNndklEY1k5b05qbGdGeVl4RTdyQ3p3?oc=5",
-      "published_at": "2026-11-26T21:10:50+00:00"
-    },
-    {
-      "title": "Egypt detains driver over Cairo fuel tanker fire that killed 31",
-      "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSVlnZUw4RDlTOHozeE16S3Y2ZkZtSmx1MURPMHhHNTNSUmZ5UnhzR0RtbXBzM1NiTDlXejI2YjBiYm5fQzBsNkNkOGxQSllwQ3JJUWsxdUNRMTFjRnBiVzR4YlVaM0FoTDRGRkJJYVl5dnB1Wmw3NmM3bnJnTDlIZ0RiandFckZOTzluRjB0VGIwdEFEejd3WEgyeWY2dmRuY0JiaVRyZ2I?oc=5",
       "published_at": "2026-11-26T21:10:50+00:00"
-    },
-    {
-      "title": "Egypt detains a driver suspected of causing Cairo tanker crash that killed 31",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU2w0bC1tN2k4SU92bG9kc3U2U053dGZvZEh5WEs4U2IzRnVkRk9RdDlYSGZkekNQNy1WYmtKaHhWblI0U1F6SmxmVHJuWmhkRFJQV0xTaXRQRGFxUnd2b0tNMlNNZkszZy00cDNzazdNR1k4WElZTk5lSWNmR1dnQ1l1N2tCa1dtYmNoZmdZS21nd3NDVENDQ01XcDRCQXpocEpIeVhiMA?oc=5",
-      "published_at": "2026-11-26T18:29:00+00:00"
     },
     {
       "title": "Guinea-Bissau’s military junta postpones elections until 2028, extending its rule by two years",
@@ -1847,6 +1748,12 @@
       "published_at": "2026-11-25T23:33:39+00:00"
     },
     {
+      "title": "Fuel tanker crash ignites a massive fire on a highway surrounding Cairo, killing at least 31 people",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaEhpcnZZbkFLdDdZb1VrR2laRkJMMUxDYi1FZHZPOUo0LVpBdl9wUUlXMG1Ealh0eHJOU0o3Q0JSOFU4LXVlcWgyUDd6bDVLa2ZNWGY2aWVId0pnYlNNaHkzSkw2YzdEN3dMN0hGUzNZRktJekRLQWZIbmk5d2lrTElCeXZSV1IxUi0yamFWZzJsUQ?oc=5",
+      "published_at": "2026-11-25T23:14:00+00:00"
+    },
+    {
       "title": "Thirty-one killed in massive fire as fuel tanker crashes on Cairo highway",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cqy7rn30v314o?at_medium=RSS&at_campaign=rss",
@@ -1887,6 +1794,12 @@
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/11/25/could-renewed-strikes-on-hodeidah-port-worsen-yemens-humanitarian-crisis?traffic_source=rss",
       "published_at": "2026-11-25T19:15:52+00:00"
+    },
+    {
+      "title": "China launches Shenzhou 24 spacecraft carrying 2 Chinese and 1 Pakistani astronaut",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR3M0QnJvdnFlSmxYai1OZWNwd0pYOFVKa2t3UDZhLXZkcXVkcmNOZHU2ZEVCQk1HX0liM2ZVb3piZDFiaE5SSkY2MWdZeFNmOVhTWkM3RDdqSHYySDNkSTNwcExoemNqTWtoLWNQV1VDNXota0w3Ym1FLUZxOXFPZnB3UlllbEJySmhJ?oc=5",
+      "published_at": "2026-11-25T17:33:00+00:00"
     },
     {
       "title": "A flood that hit an unauthorized gold mine in Indonesia left 9 dead, 17 believed trapped",
@@ -1947,6 +1860,12 @@
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8taE9WNHpNMzI0WXpWcWJQUi1MUmJNbThoLUdBQ3ZYWlZVcWo1TFBpTEd5TWZkczgxcXNPUEEwZ2xLNk5iTVZ2WTNoNWlZX0hJYkc5UENrTVJCM00?oc=5",
       "published_at": "2026-11-25T07:08:22+00:00"
+    },
+    {
+      "title": "China launches Shenzhou-24 with Pakistani as first foreign astronaut",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yMlVqQWJYTUozUzd4SkJZcFhHOWx5TEN4RnJKLVFXbG9UN3N1TVJVVkZUVEJoUXUxTmxyR3B2dXNtWWhwT20tUDJtWHV4YVlrOElPYldiOER0NDNRYkVCYjRYeVRhcFU?oc=5",
+      "published_at": "2026-11-25T06:15:20+00:00"
     },
     {
       "title": "Israeli strike kills four people in Gaza",
@@ -2381,6 +2300,12 @@
       "published_at": "2026-11-07T08:00:00+00:00"
     },
     {
+      "title": "Pakistani astronaut to board Shenzhou 24 and become the first foreigner on China's space station",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQenFsUWZUMFNoeXpOUXdEX0xad010OWlJemJJQl93YjBrcFhySkxxWVpackkxamQ3Q08yampBaXRtOFNhWVd1VHNjSklUSy1JWC1taUszYTdVbnJ2U2N5aWhmcVlpLVFLSjRQWGhNZS1ieTBpdjVuWG9MRkROWXNBV0YzSkdobnl2T1hwU0hUNThiREQtQWFsZXZHdWFVN2hp?oc=5",
+      "published_at": "2026-11-06T08:00:00+00:00"
+    },
+    {
       "title": "Paul Mackenzie: Kenya doomsday cult leader sentenced to 200 years in prison for Shakahola deaths",
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SMWN0VDFUWEppMnUzNmFNUjlGdHpWM2c5REYyMG85V3RtT29KQlhaN3lTenRHT0pMSjI3V2pkSTQ4Z1hxeUZEMS1McnNETnhzTldVY2gxRVBRS054aGc?oc=5",
@@ -2415,12 +2340,6 @@
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YeFM1dXhTWU4wLTVRdDMxLUJwZExBdzVRX0RhOFF1elVWcGJyRXNiSE5ncGMtSGJzbk1EYV9aUmtWaTZXMGxweXliUTNweHNCVWtQT3FETVpUdw?oc=5",
       "published_at": "2026-08-10T07:00:00+00:00"
-    },
-    {
-      "title": "More than 300,000 evacuated as wildfires rage in France and Spain",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9URTZ5ZVNDbU1pb3gyakZvemtCRk5hRG16Vl9veS1XWDRMVmpPd1R1UEJza0hqX1JYdVhIaDZfZ3Y3YnU2OXQ0Rk1oYU1nbFU2eHphQ255dkFlQQ?oc=5",
-      "published_at": "2026-07-26T07:00:00+00:00"
     },
     {
       "title": "Armed attack on airport in Niger’s capital kills 11 soldiers, 2 civilians",
@@ -2490,6 +2409,33 @@
     }
   ],
   "context_checks": {
+    "13d19b4d3ed0": {
+      "version": 4,
+      "query": "pakistan collapse toll",
+      "at": "2026-11-30T01:37:10.460324+00:00",
+      "stage": 0,
+      "matched": true,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "7eebd6a91626": {
+      "version": 4,
+      "query": "mirziyoyev egyptian cairo fire",
+      "at": "2026-11-30T01:37:10.460324+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "2e0489242cc5": {
+      "version": 4,
+      "query": "conservative spain election",
+      "at": "2026-11-30T01:37:10.460324+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
     "6a833977938e": {
       "version": 4,
       "query": "spain election so",
@@ -2503,15 +2449,6 @@
       "version": 4,
       "query": "united fidelity bank",
       "at": "2026-11-30T00:42:11.254771+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "13d19b4d3ed0": {
-      "version": 4,
-      "query": "karachi collapse building",
-      "at": "2026-11-29T23:47:07.995442+00:00",
       "stage": 3,
       "matched": false,
       "exhausted": true,
