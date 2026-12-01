@@ -1,93 +1,7 @@
 {
-  "generated_at": "2026-12-01T14:02:52.260611+00:00",
+  "generated_at": "2026-12-01T14:57:08.229362+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
-    {
-      "id": "6ee34a0c2a65",
-      "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
-      "summary": "An explosion at a school in eastern Afghanistan kills 10, wounds 110 AP News",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 55.6,
-      "published_at": "2026-11-28T19:09:00+00:00",
-      "source_count": 1,
-      "reasons": [
-        "reported fatalities",
-        "significant accident with human impact"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYzQwcm1zRUVmQVB2b3E5X1Q4RHZxbWRGY1ctOFQwZ1otcC11UUJHM2wyZVBhUGhlTTgxYmt1SFc0N0k1aGlnQmxwVUI4S0dXX3NpdzhXYVg2UTdQc3R2bGNrZFJMempoZ3FTZzFhamFPWGt6TDc4NG5BTElMS3JqSmM4OUVlcFBod09hZnIzcVBwdw?oc=5",
-          "published_at": "2026-11-28T19:09:00+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYzQwcm1zRUVmQVB2b3E5X1Q4RHZxbWRGY1ctOFQwZ1otcC11UUJHM2wyZVBhUGhlTTgxYmt1SFc0N0k1aGlnQmxwVUI4S0dXX3NpdzhXYVg2UTdQc3R2bGNrZFJMempoZ3FTZzFhamFPWGt6TDc4NG5BTElMS3JqSmM4OUVlcFBod09hZnIzcVBwdw?oc=5",
-      "first_reported_at": "2026-11-28T19:09:00+00:00",
-      "update_count": 5,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-01T04:57:08.431913+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-01T05:52:09.457076+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-01T06:47:06.144779+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-01T06:49:17.032014+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-01T07:42:27.072086+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-01T08:37:21.838475+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-01T09:32:25.846536+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-01T10:27:07.829778+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-01T11:22:07.853847+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-01T12:15:27.322689+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-01T13:07:13.179276+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-01T14:02:52.260611+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "afghanistan explosion school",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
     {
       "id": "8af2673ea3ff",
       "title": "EU ministers urge global AI safety agreement after Anthropic warning",
@@ -137,140 +51,16 @@
         {
           "at": "2026-12-01T14:02:52.260611+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-01T14:57:08.229362+00:00",
+          "source_count": 2
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "eu ai anthropic safety",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "dfba494fe032",
-      "title": "Estonia closes border with Russia, alleging sabotage amid Ukraine war",
-      "summary": "Estonia closes border with Russia, alleging sabotage amid Ukraine war Al Jazeera",
-      "image": "",
-      "category": "Europe/UK",
-      "importance": "Major",
-      "background_only": false,
-      "score": 49.8,
-      "published_at": "2026-12-01T06:59:45+00:00",
-      "source_count": 3,
-      "reasons": [
-        "high-impact event",
-        "3 trusted sources",
-        "broad recent coverage"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWmtlcjNaQk4yOFNpaVBOUlpnU09lMEY3aWJmN2c5MzFBU0tuMnV6ZU5QX09zUFU0UXAxUXNYV0JPMHJOSmxXdHhsZjJERndOelFtMVRlSWdoc2tENjBna25uLTltZ2pfbklxOHlaMVprTjEzR2tIalRMc1d4aFNmMEkwcHNqWm9tQXFuVE1tcmtRNEZnbUNaa2ljZEVkbFo0WFlFMnVlSW1mRGMxSG5pcnBSR2dDUQ?oc=5",
-          "published_at": "2026-12-01T05:32:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-11-30T22:03:24+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUmdqZU5fNEJDMXkwQjVuVUJCbTFrdkhHa052azZXUW00U1JSWDhlQVdmWmJFWTBhQUZobS1KdFNkSndBS0VpY1RBaWpmejVNTjRYN0RYelNLaGFSMERvQmlxYnRObTVmY252TDV6dm1sc2ViS0d0d29CSDMxQWR3QzcxYlNZLWJXcEp1OVFYQndJa3BFTjJpUjlVQzNfTTZlQjgwdm5BbVd4NTTSAbABQVVfeXFMT283MHZMVVlDLTFhTllSTXNwc2tsaFZHUVh0cWw5TFNMbUVNaDNLbXpiX1luaHJzVDlHQlRvUTdXbDN2YUZZaXE5QnNLaWtKQTFKcTVlWk1QQ01CTzhRYmN3Unl2NXY5MW02VU9YRC1pMDAwWGhndEV1cW0xTHVzN1A5LUdVaHdFU1pxb1VNaG1UQS0xMjUwdUI3eEl3bFFvUHhxdEotYjAyd2lQT2NXTTM?oc=5",
-          "published_at": "2026-12-01T06:59:45+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUmdqZU5fNEJDMXkwQjVuVUJCbTFrdkhHa052azZXUW00U1JSWDhlQVdmWmJFWTBhQUZobS1KdFNkSndBS0VpY1RBaWpmejVNTjRYN0RYelNLaGFSMERvQmlxYnRObTVmY252TDV6dm1sc2ViS0d0d29CSDMxQWR3QzcxYlNZLWJXcEp1OVFYQndJa3BFTjJpUjlVQzNfTTZlQjgwdm5BbVd4NTTSAbABQVVfeXFMT283MHZMVVlDLTFhTllSTXNwc2tsaFZHUVh0cWw5TFNMbUVNaDNLbXpiX1luaHJzVDlHQlRvUTdXbDN2YUZZaXE5QnNLaWtKQTFKcTVlWk1QQ01CTzhRYmN3Unl2NXY5MW02VU9YRC1pMDAwWGhndEV1cW0xTHVzN1A5LUdVaHdFU1pxb1VNaG1UQS0xMjUwdUI3eEl3bFFvUHhxdEotYjAyd2lQT2NXTTM?oc=5",
-      "first_reported_at": "2026-12-01T06:56:15+00:00",
-      "update_count": 1,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-01T08:37:21.838475+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-01T09:32:25.846536+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-01T10:27:07.829778+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-01T11:22:07.853847+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-01T12:15:27.322689+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-01T13:07:13.179276+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-01T14:02:52.260611+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Estonia shuts its border with Russia",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWTNUVEpuVUZOTUp0bkplLUxIMlFiUVUyWDVQeFBlci1JTjN0UW1RWFFDMzd0N2xYRzduTXQ4N0poOEplajRsZ1lYOHp1MktRQ2JacWxydDhtV2FNQUdqejlfRHNBeHREOE5IZDNUTGtqLXNSNnYxTWpnaTBaVG5Od0hPY3FsMWxKalJSWmQwTFliYVlB0gGaAUFVX3lxTFBUd1djRWN6TEtsd1c4ME1tbnpheHhWdnVYNHJMZVluTXBLdFVfMXFuT3BpU1lvcDdDSkp2RXF3T2RxNUpTQ0I1YVdpdUcyczVOTXhNYUlOTl9TNEIycElKN2ZpMHVaQUhxaDFKZjdfMHd0NXE3NmtNREZ4Wk1pdGdubDNLS2FTNllHSDVzYXR3RS15cElaRG5sMEE?oc=5",
-            "published_at": "2026-12-01T02:29:42+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-01T02:29:42+00:00",
-        "search_query": "estonia russia ukraine war",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "matched"
-      }
-    },
-    {
-      "id": "1b69f875c365",
-      "title": "12,000 Ebola Cases and 5,900 Deaths: WHO Intensifies Fight Against DRC Epidemic",
-      "summary": "12,000 Ebola Cases and 5,900 Deaths: WHO Intensifies Fight Against DRC Epidemic Devdiscourse",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 49.8,
-      "published_at": "2026-12-01T03:50:13+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event",
-        "reported fatalities"
-      ],
-      "sources": [
-        {
-          "name": "Devdiscourse",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSHZQV0h0ajUyRnJ3bXRTTWI5dlVKdzRWVjRaUDZiOUNTUzJUTFdPazJjQ1BLdkJKcEZjMkFGT0dWbjM4N1VGSlVpNTBOM2VETkZLSkZBMENfbVJKNnlBUEJhQjlxaGlvSW40cHE2di1YUExUZmNOMS1jUF9qZ0JmZ1RtTV8yVmZjUVFJcVNCaTRnTkxSMjdGYmtTaEgzeHBoa3BaVHpoZWVvOTBvRHlPVTlMdWdXVEs5OEtPTXBvQ0FiVmpiSlMxcWs3THFpaDZhQjM2OE1R0gHWAUFVX3lxTE5IdlBXSHRqNTJGcndtdFNNYjl2VUp3NFZWNFpQNmI5Q1NTMlRMV09rMmNDUEt2QkpwRmMyQUZPR1ZuMzg3VUZKVWk1ME4zZURORktKRkEwQ19tUko2eUFQQmFCOXFoaW9JbjRwcTZ2LVhQTFRmY04xLWNQX2pnQmZnVG1NXzJWZmNRUUlxU0JpNGdOTFIyN0Zia1NoSDN4cGhrcFpUemhlZW85MG9EeU9VOUx1Z1dUSzk4S09NcG9DQWJWamJKUzFxazdMcWloNmFCMzY4TVE?oc=5",
-          "published_at": "2026-12-01T03:50:13+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSHZQV0h0ajUyRnJ3bXRTTWI5dlVKdzRWVjRaUDZiOUNTUzJUTFdPazJjQ1BLdkJKcEZjMkFGT0dWbjM4N1VGSlVpNTBOM2VETkZLSkZBMENfbVJKNnlBUEJhQjlxaGlvSW40cHE2di1YUExUZmNOMS1jUF9qZ0JmZ1RtTV8yVmZjUVFJcVNCaTRnTkxSMjdGYmtTaEgzeHBoa3BaVHpoZWVvOTBvRHlPVTlMdWdXVEs5OEtPTXBvQ0FiVmpiSlMxcWs3THFpaDZhQjM2OE1R0gHWAUFVX3lxTE5IdlBXSHRqNTJGcndtdFNNYjl2VUp3NFZWNFpQNmI5Q1NTMlRMV09rMmNDUEt2QkpwRmMyQUZPR1ZuMzg3VUZKVWk1ME4zZURORktKRkEwQ19tUko2eUFQQmFCOXFoaW9JbjRwcTZ2LVhQTFRmY04xLWNQX2pnQmZnVG1NXzJWZmNRUUlxU0JpNGdOTFIyN0Zia1NoSDN4cGhrcFpUemhlZW85MG9EeU9VOUx1Z1dUSzk4S09NcG9DQWJWamJKUzFxazdMcWloNmFCMzY4TVE?oc=5",
-      "first_reported_at": "2026-12-01T03:50:13+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-01T14:02:52.260611+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "ebola cases intensifies epidemic",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -310,6 +100,10 @@
         },
         {
           "at": "2026-12-01T14:02:52.260611+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-01T14:57:08.229362+00:00",
           "source_count": 1
         }
       ],
@@ -357,6 +151,10 @@
         {
           "at": "2026-12-01T14:02:52.260611+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-01T14:57:08.229362+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -385,6 +183,48 @@
         "search_days": 730,
         "searched_days": 30,
         "search_status": "matched"
+      }
+    },
+    {
+      "id": "7e6881115dd3",
+      "title": "At Least 9 Dead, 28 Injured After Bus Crashes on Highway and Plummets into a Ravine",
+      "summary": "At Least 9 Dead, 28 Injured After Bus Crashes on Highway and Plummets into a Ravine People.com",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 48.1,
+      "published_at": "2026-11-29T15:56:51+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "People.com",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNVJUM3A3UlpOWFZwQ2ZUVGZCcVBObWxiOE9QcEZrb1BsNTU1UUpVRk1wVkJfZ1I3ZWdSX3BSOFQ0anZIeDVnT3p4YVNiZkxZUzBwQ0Z0QlpQMkdxbFlOQWNIQnR5RTBqVnVWelNoTkppY1Q4QV9MQzFtSEZCTTB1a2duTlBRMldZbVh1ZWhqSlRDV2xnbDBHall1UlZ5TFJDT25aTDNUc1ppX3lrWTVn?oc=5",
+          "published_at": "2026-11-29T15:56:51+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNVJUM3A3UlpOWFZwQ2ZUVGZCcVBObWxiOE9QcEZrb1BsNTU1UUpVRk1wVkJfZ1I3ZWdSX3BSOFQ0anZIeDVnT3p4YVNiZkxZUzBwQ0Z0QlpQMkdxbFlOQWNIQnR5RTBqVnVWelNoTkppY1Q4QV9MQzFtSEZCTTB1a2duTlBRMldZbVh1ZWhqSlRDV2xnbDBHall1UlZ5TFJDT25aTDNUc1ppX3lrWTVn?oc=5",
+      "first_reported_at": "2026-11-29T15:56:51+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-01T14:57:08.229362+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "dead injured bus crash",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
       }
     },
     {
@@ -460,6 +300,10 @@
         {
           "at": "2026-12-01T14:02:52.260611+00:00",
           "source_count": 8
+        },
+        {
+          "at": "2026-12-01T14:57:08.229362+00:00",
+          "source_count": 8
         }
       ],
       "context": {
@@ -474,7 +318,7 @@
         "coverage_from": "2026-11-25T02:45:57+00:00",
         "search_query": "chinese pakistani returns astronaut",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "matched"
       }
     },
@@ -516,12 +360,8 @@
       "lead_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWEFhaGRaYkU4S3NzRDVjWHh6MkpKMEh2aHV5NUJmRlJCT2VXWW1JSWRWaHR3ZkhXMlR1S3lEcmNuYWNNZGJBUlRoUzhVSDRPVVNYS3VTS21aWHVmdnV1cmcteTZVRmNYTzd1aUNreV9Qa0FuTTFGNjZFa3JpcEJZbHJZb0h5VURFZlpXNDRhbmhtVENiRXNjWlNvVHdCc2RyamxwRmpkNm1Dc1FpR2lvMW1ld1dmb056eDFF?oc=5",
       "first_reported_at": "2026-11-29T19:29:43+00:00",
       "update_count": 35,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-01T04:57:08.431913+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-01T05:52:09.457076+00:00",
           "source_count": 4
@@ -564,6 +404,10 @@
         },
         {
           "at": "2026-12-01T14:02:52.260611+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-01T14:57:08.229362+00:00",
           "source_count": 3
         }
       ],
@@ -650,6 +494,10 @@
         {
           "at": "2026-12-01T14:02:52.260611+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-01T14:57:08.229362+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -662,115 +510,15 @@
       }
     },
     {
-      "id": "792bf2be333a",
-      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
-      "summary": "Nidal Hasan was scheduled to be executed Thursday for the 2009 attack in which he killed 13 unarmed soldiers.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/925e/live/a14aee40-ed13-11f1-99a1-253766e7ad8b.jpg",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 46.8,
-      "published_at": "2026-12-01T09:58:55+00:00",
-      "source_count": 2,
-      "reasons": [
-        "reported fatalities",
-        "mass-casualty attack",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVVZtcHdSTkEtazkwZDVqTWJYaTJ0UXlXSjhveUQ0R3U1SFpOb1lBaERhWmRZUTlESVlqTVNSZmxwdTBmUG9XdkNpV0hydVN0MXJLZ1dudFFCSHRGRUt6ZjBWNXdNS2Y4WG9CZGwzV3ZuTEdlX3NtNk12THFWT25kbVdJSGR3TkhiUlpmTlpyNWE5MjFvSWdoVHNrZHdIeWk5T3BNR3Zzdw?oc=5",
-          "published_at": "2026-12-01T01:47:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-01T09:58:55+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
-      "first_reported_at": "2026-12-01T01:47:00+00:00",
-      "update_count": 1,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-01T04:57:08.431913+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-01T05:52:09.457076+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-01T06:47:06.144779+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-01T06:49:17.032014+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-01T07:42:27.072086+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-01T08:37:21.838475+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-01T09:32:25.846536+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-01T10:27:07.829778+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-01T11:22:07.853847+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-01T12:15:27.322689+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-01T13:07:13.179276+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-01T14:02:52.260611+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "US judge delays execution of Fort Hood shooter Nidal Hasan",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbS1tbGVBVjB4UFB4R01uVGs0WHRqSXpvdW53OHc3S0RFWlA0aThqN1VreFYwR21rdXNEYk1XN2VFdWowMWtVODhPSmtMaTRVeXowY3dhUXVMTEJOdE91cUJ3dzk5d1d5N1dkZ3hqY1RDUXktc1JPSnpocjZtUkN6ZGFpTC1xT3ptZHl3a3FyblZSMWVGb2ZDZE1nbTllU0hzcnBfbG1sMlNyRE0?oc=5",
-            "published_at": "2026-11-30T11:08:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-11-30T11:08:00+00:00",
-        "search_query": "us fort hood",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "matched"
-      }
-    },
-    {
-      "id": "0017aed478a7",
-      "title": "'Slopaganda' is Oxford's word of the year, reflecting concern about flood of AI-generated content",
-      "summary": "'Slopaganda' is Oxford's word of the year, reflecting concern about flood of AI-generated content AP News",
+      "id": "9f64ddac6838",
+      "title": "Conservative and far-right parties win Spain’s national election",
+      "summary": "Conservative and far-right parties win Spain’s national election AP News",
       "image": "",
-      "category": "World",
+      "category": "Europe/UK",
       "importance": "Notable",
       "background_only": false,
-      "score": 43.3,
-      "published_at": "2026-12-01T11:53:47+00:00",
+      "score": 43.1,
+      "published_at": "2026-11-30T12:10:00+00:00",
       "source_count": 3,
       "reasons": [
         "high-impact event",
@@ -779,47 +527,83 @@
       "sources": [
         {
           "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWk1ubHRRbHRuZlZCTVRWRXFZZVMyaXlZTlBibWRhaFpoTktHWDZtQThKTUZTSURSeW9qWGJRZVNtT2R2bnQxSDY1VDhWZW5XeTNwdERaM0FrcU5WUFVnSDRNZEdGenF4SWxlNWgwSzNyeGI1SjIyelJGS05KVlVOc1pwWTZ0bHlQd0ZRWHo4WnVhQmNZWU9GRXVHZC0?oc=5",
-          "published_at": "2026-12-01T11:28:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKM3VxLVFIcUJqdVVZald6czhmUzJield1VFVRbGVTcl8zLU13bzZTdjVwaFBVT1pPRmcyd3REMzd3aktUU0gzMDBVNFJScV9Qam1Dd0VsdmRwUElJSnpaUGZjdk5OelRUTVhR?oc=5",
+          "published_at": "2026-11-30T12:10:00+00:00",
           "paywalled": false
         },
         {
           "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KUzFZOTNmTkRKdHI3UWI3VXZDbmM5bHUzUUc3X3MzQnJzczcwdmZUenNXWVNzM1hJdkwwMUxoUTlZNjkxdXE4dnQwLXB4clk3VUZvTHNVbFVBZk0?oc=5",
-          "published_at": "2026-11-30T22:02:59+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PVGp0NWtlTFRrOUl5MGFpTHlONTBJY3F3QThQcF9rVXlqOVh6WW5zOXU0ZHVwRkxLb0UxNzhySDdfWElPN05wa3JBS0xPYXdYUGF1OGo1bFRZOGs?oc=5",
+          "published_at": "2026-11-30T05:19:34+00:00",
           "paywalled": false
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/1/slopaganda-wins-oxford-word-of-the-year-amid-rising-fears-of-ai-influence?traffic_source=rss",
-          "published_at": "2026-12-01T11:53:47+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLTFUNm1PWTZkZEl0MV9PR185eHdXN1NCUVh4Z29vT2dEN09vTHBlWnE3ay0wYlYzVUxnWlZIS0RuTDVzaTRPendwU0NuajZPRENiNmo5dVMwNGg2YmV1WElQR0FnTF9ISkhuajZGdVhEbDlTMVdFdjFybTgwblNXUWsybHNsY2ZHeG1HakREdy1TWnBwYkp3VlBvSXFUR29LZ3lrSzVvLUVFMHV4aEFkVlQtSdIBuAFBVV95cUxNSUQwQnM1QVVYVG1PM1pKdDBTODhZQ01BdkY3TG85S3ZDZWlneU1kQkFIM3dsRGhmWDZoMDV1UFBsVVJlMnAwZEV3Nzhkd2lFa1p4WjRvalZ2TVBSQUNJejhFLVZlTk83dEQtMFdvUXpGTnZxdjV2RnFYLVFENllsbjhWbEZPNjdhSXhmOFYxNDRHdWVMNFlYbUNHbGxPRzM2Ti1KVm9FTHlFZTNvazJmaXN3Slp0Mm1j?oc=5",
+          "published_at": "2026-11-29T23:49:35+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWk1ubHRRbHRuZlZCTVRWRXFZZVMyaXlZTlBibWRhaFpoTktHWDZtQThKTUZTSURSeW9qWGJRZVNtT2R2bnQxSDY1VDhWZW5XeTNwdERaM0FrcU5WUFVnSDRNZEdGenF4SWxlNWgwSzNyeGI1SjIyelJGS05KVlVOc1pwWTZ0bHlQd0ZRWHo4WnVhQmNZWU9GRXVHZC0?oc=5",
-      "first_reported_at": "2026-12-01T11:53:47+00:00",
-      "update_count": 0,
-      "updated": false,
+      "lead_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKM3VxLVFIcUJqdVVZald6czhmUzJield1VFVRbGVTcl8zLU13bzZTdjVwaFBVT1pPRmcyd3REMzd3aktUU0gzMDBVNFJScV9Qam1Dd0VsdmRwUElJSnpaUGZjdk5OelRUTVhR?oc=5",
+      "first_reported_at": "2026-11-30T12:10:00+00:00",
+      "update_count": 13,
+      "updated": true,
       "coverage_history": [
+        {
+          "at": "2026-12-01T05:52:09.457076+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-01T06:47:06.144779+00:00",
+          "source_count": 5
+        },
+        {
+          "at": "2026-12-01T06:49:17.032014+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-01T07:42:27.072086+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-01T08:37:21.838475+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-01T09:32:25.846536+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-01T10:27:07.829778+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-01T11:22:07.853847+00:00",
+          "source_count": 4
+        },
         {
           "at": "2026-12-01T12:15:27.322689+00:00",
           "source_count": 3
         },
         {
           "at": "2026-12-01T13:07:13.179276+00:00",
-          "source_count": 3
+          "source_count": 2
         },
         {
           "at": "2026-12-01T14:02:52.260611+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-01T14:57:08.229362+00:00",
           "source_count": 3
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "slopaganda oxford flood",
+        "search_query": "conservative spain election",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -872,6 +656,10 @@
         {
           "at": "2026-12-01T14:02:52.260611+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-01T14:57:08.229362+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -891,7 +679,7 @@
       "category": "World",
       "importance": "Notable",
       "background_only": false,
-      "score": 41.3,
+      "score": 40.5,
       "published_at": "2026-11-30T18:05:00+00:00",
       "source_count": 2,
       "reasons": [
@@ -917,10 +705,6 @@
       "update_count": 7,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-01T04:57:08.431913+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-12-01T05:52:09.457076+00:00",
           "source_count": 2
@@ -964,6 +748,10 @@
         {
           "at": "2026-12-01T14:02:52.260611+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-01T14:57:08.229362+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -992,118 +780,6 @@
         "search_days": 730,
         "searched_days": 180,
         "search_status": "matched"
-      }
-    },
-    {
-      "id": "993e0cef461d",
-      "title": "Pakistani leader and army chief speak to first astronaut aboard Chinese craft",
-      "summary": "Pakistani leader and army chief speak to first astronaut aboard Chinese craft AP News",
-      "image": "",
-      "category": "World",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 41.3,
-      "published_at": "2026-11-28T16:08:00+00:00",
-      "source_count": 1,
-      "reasons": [
-        "historic space milestone"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaUd2UkpuQ01rOVRTT2JlNHlvMzR0bjA0WkRMRFJrWW41NXZXX1ZvemlEdWZPSzVOU1VBZDhnWkF5OHlnalpER2lrQzloeTZLZFBmWWN0Rk84ODVEQ0dZeFg3aExUSTF3ZU00cjBfa05ORzJxdElSYWNwUC0ta1lLMTVLcnNHaVphdHFGVGdCRjU1OFlDNUJTekZESlJNZDVfOTd2dzVDQVdQWlhkOVE?oc=5",
-          "published_at": "2026-11-28T14:06:00+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaUd2UkpuQ01rOVRTT2JlNHlvMzR0bjA0WkRMRFJrWW41NXZXX1ZvemlEdWZPSzVOU1VBZDhnWkF5OHlnalpER2lrQzloeTZLZFBmWWN0Rk84ODVEQ0dZeFg3aExUSTF3ZU00cjBfa05ORzJxdElSYWNwUC0ta1lLMTVLcnNHaVphdHFGVGdCRjU1OFlDNUJTekZESlJNZDVfOTd2dzVDQVdQWlhkOVE?oc=5",
-      "first_reported_at": "2026-11-28T16:08:00+00:00",
-      "update_count": 1,
-      "updated": true,
-      "coverage_history": [
-        {
-          "at": "2026-12-01T11:22:07.853847+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-01T12:15:27.322689+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-01T13:07:13.179276+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-01T14:02:52.260611+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Pakistani astronaut launches into space aboard Chinese rocket",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWdUSGN0dUpVbVFWRXZwVUJ6akp5Sm5SNFVwbzRHYmJ5RkprMDRDVDFxdXFQTUdCc0VrUWo1QmV2QWFOVmZFVHQ4N1JWQWJRZnY5UUgwUkJjaHlzWEY2ZGt5dVd3R3RqMEh4TWZCTzNhUGx4bDZMeTNITHZfbFZBQWZ5enZoRU5aZEZJbWEyOU93YjZVcm94VE9PT1JqY19WY1daeXVMMkRheVlkUkJrSmkxNNIBuAFBVV95cUxQTVJFWXhCeC0tQ0U1ZDhyTFg0eDFDYzVOZVBtNUx4MnNIVkdtN1YxdDhWbGZtYkhNV0hHWU9vN2J5NEJ0aGdrekxVdy1Ba0FnakJPMEt0ZEtkS1BDRmQ0S2F2Z3dlRXVHWXNONkJRQnZELUdZREVjdXRWa3VZbFl3enVhSUtGY2dTckw2QV9GZUxsZ1RCWnNRNzhpNXYxd2dqVGFSZnpuZkdaNDY2VmhoaEFYVHhycWpF?oc=5",
-            "published_at": "2026-11-25T02:45:57+00:00"
-          }
-        ],
-        "coverage_from": "2026-11-25T02:45:57+00:00",
-        "search_query": "pakistani chinese astronaut",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "matched"
-      }
-    },
-    {
-      "id": "b2b8cdf706b0",
-      "title": "Canada warns some public websites may go offline after AI cyber threats",
-      "summary": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e21c/live/83c668c0-ed79-11f1-b51d-fbf7c298adc7.jpg",
-      "category": "Tech",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 41.0,
-      "published_at": "2026-12-01T12:44:26+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNG1WQTNUWVNFajFtRVV4XzY5R05IeDh3STJHSzVUV2ZDUWN1VUQyeC1xV0k3S0Y1MThsN2wxNVp4Y1JWa0xoa1l6dTJ2U2xidUpVV2RYS1ZYUHQweHNjQU9FU2tTTGZabDBtQUdFc1B1MnZBZUx2OW9YUmpCUUxHbUZ2dWQtcWE3R1MyWGNSNE1GSFRMU0dvMVJoR3lGVk5XVk80M2JpYkhmSlh4cTJqZg?oc=5",
-          "published_at": "2026-12-01T01:36:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC Technology",
-          "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-01T12:44:26+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
-      "first_reported_at": "2026-12-01T12:44:26+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-01T13:07:13.179276+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-01T14:02:52.260611+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "canada ai warns",
-        "search_days": 730,
-        "searched_days": 180,
-        "search_status": "searched"
       }
     },
     {
@@ -1159,6 +835,10 @@
         {
           "at": "2026-12-01T14:02:52.260611+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-01T14:57:08.229362+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1166,7 +846,7 @@
         "coverage_from": null,
         "search_query": "israel lebanon un war investigation",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -1233,6 +913,10 @@
         {
           "at": "2026-12-01T14:02:52.260611+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-01T14:57:08.229362+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1245,15 +929,111 @@
       }
     },
     {
-      "id": "9f64ddac6838",
-      "title": "Conservative and far-right parties win Spain’s national election",
-      "summary": "Conservative and far-right parties win Spain’s national election AP News",
+      "id": "af8c62a32ca5",
+      "title": "Russian attack damages UK ambassador's residence in Kyiv, no injuries",
+      "summary": "Russian attack damages UK ambassador's residence in Kyiv, no injuries Reuters",
       "image": "",
       "category": "Europe/UK",
       "importance": "Notable",
       "background_only": false,
-      "score": 39.1,
-      "published_at": "2026-11-30T12:10:00+00:00",
+      "score": 39.7,
+      "published_at": "2026-12-01T13:05:50+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSnZkd2VBZ0N6Z2wtVlludFNyTWIydndENDZRSFVoSGpkVFlCQ0FIVmp1U1Z6QUtiMUlqRkVraDUwbC0wNzlhMlBjRUJ0cmpFUGR2VlRSdzlwdHE5TVJuYzk4ZTB1RFp1Z1kwV3d5dzlpd0gyY2sxWmhNVkVFeDZHUXlTUHJyYS1TUUZVQk92Y200TFJYczFWbjdFdGZ4NWVYLXVsSmlDRUs0UQ?oc=5",
+          "published_at": "2026-12-01T13:05:50+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EOVd6bkl0d0xGT2xYVndUbjJSTDZlVG5lNXNRckVsZGRzclB6NF9WLUhkcFYyV2h6ZmthTjd1LXZLZ0Q5MlZoM2U2a2gwd19tZm1wb09LQ1dTdVk?oc=5",
+          "published_at": "2026-12-01T12:50:35+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSnZkd2VBZ0N6Z2wtVlludFNyTWIydndENDZRSFVoSGpkVFlCQ0FIVmp1U1Z6QUtiMUlqRkVraDUwbC0wNzlhMlBjRUJ0cmpFUGR2VlRSdzlwdHE5TVJuYzk4ZTB1RFp1Z1kwV3d5dzlpd0gyY2sxWmhNVkVFeDZHUXlTUHJyYS1TUUZVQk92Y200TFJYczFWbjdFdGZ4NWVYLXVsSmlDRUs0UQ?oc=5",
+      "first_reported_at": "2026-12-01T13:05:50+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-01T14:57:08.229362+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "russian uk kyiv",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "728ffce02ae3",
+      "title": "Over 100 dead in sinking of migrant boat off Mauritania's coast, sources say",
+      "summary": "Over 100 dead in sinking of migrant boat off Mauritania's coast, sources say Reuters",
+      "image": "",
+      "category": "World",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 39.6,
+      "published_at": "2026-12-01T14:21:24+00:00",
+      "source_count": 2,
+      "reasons": [
+        "reported fatalities",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONnRaNU5Selc5YjUwOEkwNXl2VFdQcW9kZlBhOGFNc3hlWVFyQndxYUcxdzZfeEpLZkNKd29fMDdKSElyNEpXaGU1a1I3WVV3eUR0eHFIaXMzbEdGR1hocU84UXllMDJULVFwMjJSbVozc2UxOVlvVjdxTGNPWWQwZElRRTZHS3I4dHA4a1pja19HNDVDaDdLSGRFMVZYRVhuV2U4aklVVmEtdDdfUWxEd2ZRSkl5SjZM?oc=5",
+          "published_at": "2026-12-01T14:21:24+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania?traffic_source=rss",
+          "published_at": "2026-12-01T13:41:44+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONnRaNU5Selc5YjUwOEkwNXl2VFdQcW9kZlBhOGFNc3hlWVFyQndxYUcxdzZfeEpLZkNKd29fMDdKSElyNEpXaGU1a1I3WVV3eUR0eHFIaXMzbEdGR1hocU84UXllMDJULVFwMjJSbVozc2UxOVlvVjdxTGNPWWQwZElRRTZHS3I4dHA4a1pja19HNDVDaDdLSGRFMVZYRVhuV2U4aklVVmEtdDdfUWxEd2ZRSkl5SjZM?oc=5",
+      "first_reported_at": "2026-12-01T14:21:24+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-01T14:57:08.229362+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "mauritania dead sinking",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "808f4b6ba541",
+      "title": "Ex-Philippine President Duterte faces ICC trial over drug war killings as families seek justice",
+      "summary": "Ex-Philippine President Duterte faces ICC trial over drug war killings as families seek justice AP News",
+      "image": "",
+      "category": "World",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 39.4,
+      "published_at": "2026-12-01T13:59:18+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -1262,41 +1042,146 @@
       "sources": [
         {
           "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKM3VxLVFIcUJqdVVZald6czhmUzJield1VFVRbGVTcl8zLU13bzZTdjVwaFBVT1pPRmcyd3REMzd3aktUU0gzMDBVNFJScV9Qam1Dd0VsdmRwUElJSnpaUGZjdk5OelRUTVhR?oc=5",
-          "published_at": "2026-11-30T12:10:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeHJTVjN5UTQ5UUVtVVB6Uml5aUVWeDNwQktGY2Niem5wRlpkbVE3RWhGbnNoa2I2VUlTTldsM0tldjdYNXpTOU10dHp5ZEYzb0RkYkhsWHVrREY4R2wwb2NYaFRiYS02S1d1bkZBdzJ5YnNBWGlpYkVIUkJ4eGpqQkxJOXU2VXhDUG55eDJPS1o2RlpDRDNYRFQzV2FvX0JLbnFxUHR1TnJSYXc?oc=5",
+          "published_at": "2026-11-29T06:32:00+00:00",
           "paywalled": false
         },
         {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PVGp0NWtlTFRrOUl5MGFpTHlONTBJY3F3QThQcF9rVXlqOVh6WW5zOXU0ZHVwRkxLb0UxNzhySDdfWElPN05wa3JBS0xPYXdYUGF1OGo1bFRZOGs?oc=5",
-          "published_at": "2026-11-30T05:19:34+00:00",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/victims-of-rodrigo-dutertes-drug-war-watch-his-icc-trial?traffic_source=rss",
+          "published_at": "2026-12-01T13:59:18+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKM3VxLVFIcUJqdVVZald6czhmUzJield1VFVRbGVTcl8zLU13bzZTdjVwaFBVT1pPRmcyd3REMzd3aktUU0gzMDBVNFJScV9Qam1Dd0VsdmRwUElJSnpaUGZjdk5OelRUTVhR?oc=5",
-      "first_reported_at": "2026-11-30T12:10:00+00:00",
-      "update_count": 12,
-      "updated": true,
+      "lead_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeHJTVjN5UTQ5UUVtVVB6Uml5aUVWeDNwQktGY2Niem5wRlpkbVE3RWhGbnNoa2I2VUlTTldsM0tldjdYNXpTOU10dHp5ZEYzb0RkYkhsWHVrREY4R2wwb2NYaFRiYS02S1d1bkZBdzJ5YnNBWGlpYkVIUkJ4eGpqQkxJOXU2VXhDUG55eDJPS1o2RlpDRDNYRFQzV2FvX0JLbnFxUHR1TnJSYXc?oc=5",
+      "first_reported_at": "2026-12-01T13:59:18+00:00",
+      "update_count": 0,
+      "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-01T04:57:08.431913+00:00",
-          "source_count": 4
+          "at": "2026-12-01T14:57:08.229362+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Families of slain Filipinos seek justice as Duterte's ICC trial set to start",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaGZNYmhWbXVQeV9PUk1VSzhINEtld1dWWkx3TGpvR09DMnR6RkVOdVBMUlpvM0pPejg2azBRZUFDcmRrQ2x1UVd4MDZTdHlxNEpORVZnTTBnQi1FdHhyNHlKSlhDdFduc3pxa2VsbVhhaDlqVUZINXhoNE1HM0x2MFJJcXk5SFd5WUZYNFk5QW9OMmJUNXhfVWxybXdaYmFEY0otMnpXSDVjTVBqMms4SFpITnBKYkxUMzMxVTF3?oc=5",
+            "published_at": "2026-11-27T00:01:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-11-27T00:01:00+00:00",
+        "search_query": "duterte icc trial war",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "0017aed478a7",
+      "title": "'Slopaganda' is Oxford's word of the year, reflecting concern about flood of AI-generated content",
+      "summary": "'Slopaganda' is Oxford's word of the year, reflecting concern about flood of AI-generated content AP News",
+      "image": "",
+      "category": "World",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 39.3,
+      "published_at": "2026-12-01T11:53:47+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWk1ubHRRbHRuZlZCTVRWRXFZZVMyaXlZTlBibWRhaFpoTktHWDZtQThKTUZTSURSeW9qWGJRZVNtT2R2bnQxSDY1VDhWZW5XeTNwdERaM0FrcU5WUFVnSDRNZEdGenF4SWxlNWgwSzNyeGI1SjIyelJGS05KVlVOc1pwWTZ0bHlQd0ZRWHo4WnVhQmNZWU9GRXVHZC0?oc=5",
+          "published_at": "2026-12-01T11:28:00+00:00",
+          "paywalled": false
         },
         {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/slopaganda-wins-oxford-word-of-the-year-amid-rising-fears-of-ai-influence?traffic_source=rss",
+          "published_at": "2026-12-01T11:53:47+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWk1ubHRRbHRuZlZCTVRWRXFZZVMyaXlZTlBibWRhaFpoTktHWDZtQThKTUZTSURSeW9qWGJRZVNtT2R2bnQxSDY1VDhWZW5XeTNwdERaM0FrcU5WUFVnSDRNZEdGenF4SWxlNWgwSzNyeGI1SjIyelJGS05KVlVOc1pwWTZ0bHlQd0ZRWHo4WnVhQmNZWU9GRXVHZC0?oc=5",
+      "first_reported_at": "2026-12-01T11:53:47+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-01T12:15:27.322689+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-01T13:07:13.179276+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-01T14:02:52.260611+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-01T14:57:08.229362+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "slopaganda oxford flood",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "792bf2be333a",
+      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+      "summary": "Nidal Hasan was scheduled to be executed Thursday for the 2009 attack in which he killed 13 unarmed soldiers.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/925e/live/a14aee40-ed13-11f1-99a1-253766e7ad8b.jpg",
+      "category": "World",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 38.9,
+      "published_at": "2026-12-01T09:58:55+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "mass-casualty attack"
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-01T09:58:55+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+      "first_reported_at": "2026-12-01T01:47:00+00:00",
+      "update_count": 1,
+      "updated": false,
+      "coverage_history": [
+        {
           "at": "2026-12-01T05:52:09.457076+00:00",
-          "source_count": 4
+          "source_count": 2
         },
         {
           "at": "2026-12-01T06:47:06.144779+00:00",
-          "source_count": 5
+          "source_count": 2
         },
         {
           "at": "2026-12-01T06:49:17.032014+00:00",
-          "source_count": 3
+          "source_count": 2
         },
         {
           "at": "2026-12-01T07:42:27.072086+00:00",
-          "source_count": 3
+          "source_count": 2
         },
         {
           "at": "2026-12-01T08:37:21.838475+00:00",
@@ -1304,19 +1189,19 @@
         },
         {
           "at": "2026-12-01T09:32:25.846536+00:00",
-          "source_count": 3
+          "source_count": 2
         },
         {
           "at": "2026-12-01T10:27:07.829778+00:00",
-          "source_count": 3
+          "source_count": 2
         },
         {
           "at": "2026-12-01T11:22:07.853847+00:00",
-          "source_count": 4
+          "source_count": 2
         },
         {
           "at": "2026-12-01T12:15:27.322689+00:00",
-          "source_count": 3
+          "source_count": 2
         },
         {
           "at": "2026-12-01T13:07:13.179276+00:00",
@@ -1325,15 +1210,26 @@
         {
           "at": "2026-12-01T14:02:52.260611+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-01T14:57:08.229362+00:00",
+          "source_count": 1
         }
       ],
       "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "conservative spain election",
+        "earlier_reporting": [
+          {
+            "title": "US judge delays execution of Fort Hood shooter Nidal Hasan",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbS1tbGVBVjB4UFB4R01uVGs0WHRqSXpvdW53OHc3S0RFWlA0aThqN1VreFYwR21rdXNEYk1XN2VFdWowMWtVODhPSmtMaTRVeXowY3dhUXVMTEJOdE91cUJ3dzk5d1d5N1dkZ3hqY1RDUXktc1JPSnpocjZtUkN6ZGFpTC1xT3ptZHl3a3FyblZSMWVGb2ZDZE1nbTllU0hzcnBfbG1sMlNyRE0?oc=5",
+            "published_at": "2026-11-30T11:08:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-11-30T11:08:00+00:00",
+        "search_query": "us fort hood",
         "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
+        "searched_days": 30,
+        "search_status": "matched"
       }
     },
     {
@@ -1368,7 +1264,7 @@
       "lead_url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
       "first_reported_at": "2026-12-01T12:00:20+00:00",
       "update_count": 1,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-01T12:15:27.322689+00:00",
@@ -1380,6 +1276,10 @@
         },
         {
           "at": "2026-12-01T14:02:52.260611+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-01T14:57:08.229362+00:00",
           "source_count": 2
         }
       ],
@@ -1439,6 +1339,10 @@
         {
           "at": "2026-12-01T14:02:52.260611+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-01T14:57:08.229362+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1453,19 +1357,13 @@
         "coverage_from": "2026-12-01T00:00:00+00:00",
         "search_query": "iran us guards blockade",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "matched"
       }
     }
   ],
   "watchlist": [],
   "context_archive": [
-    {
-      "title": "Estonia shuts its border with Russia",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWTNUVEpuVUZOTUp0bkplLUxIMlFiUVUyWDVQeFBlci1JTjN0UW1RWFFDMzd0N2xYRzduTXQ4N0poOEplajRsZ1lYOHp1MktRQ2JacWxydDhtV2FNQUdqejlfRHNBeHREOE5IZDNUTGtqLXNSNnYxTWpnaTBaVG5Od0hPY3FsMWxKalJSWmQwTFliYVlB0gGaAUFVX3lxTFBUd1djRWN6TEtsd1c4ME1tbnpheHhWdnVYNHJMZVluTXBLdFVfMXFuT3BpU1lvcDdDSkp2RXF3T2RxNUpTQ0I1YVdpdUcyczVOTXhNYUlOTl9TNEIycElKN2ZpMHVaQUhxaDFKZjdfMHd0NXE3NmtNREZ4Wk1pdGdubDNLS2FTNllHSDVzYXR3RS15cElaRG5sMEE?oc=5",
-      "published_at": "2026-12-01T02:29:42+00:00"
-    },
     {
       "title": "Nigeria's SEC approves Dangote refinery's IPO share distribution plan, sources say",
       "source": "Reuters",
@@ -1521,12 +1419,6 @@
       "published_at": "2026-11-30T08:16:44+00:00"
     },
     {
-      "title": "US judge delays execution of Fort Hood shooter Nidal Hasan",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbS1tbGVBVjB4UFB4R01uVGs0WHRqSXpvdW53OHc3S0RFWlA0aThqN1VreFYwR21rdXNEYk1XN2VFdWowMWtVODhPSmtMaTRVeXowY3dhUXVMTEJOdE91cUJ3dzk5d1d5N1dkZ3hqY1RDUXktc1JPSnpocjZtUkN6ZGFpTC1xT3ptZHl3a3FyblZSMWVGb2ZDZE1nbTllU0hzcnBfbG1sMlNyRE0?oc=5",
-      "published_at": "2026-11-30T11:08:00+00:00"
-    },
-    {
       "title": "DR Congo rolls out Ebola vaccine for health workers as death toll rises",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOVRWaEh3VUw5X3h4aU9PVG9XZVlYdU5ac1JkV2dCLXQ1dk1PN3BJZ2JGVU02c2RaaUk5ZGJ6NmVKaXZRLWo1Wl9waVZxSUQ3TWJqcFJEX1pYbV9fa2l0Q3I1ZnIxX3d2aHE4S3ZPVjBQMnhIVS1aWWJ3MWpENEpjWTJWQ1BVWUxGYnlhcGhzdy1IYXptSlNnQ3JFZVkwbjNkaDFmd1JhcUF6SjB4bHQwdWRn0gG3AUFVX3lxTE40RjZnMUtWcVV5aTN1dEVVY1RVMXFoZzBUSGxWdy1MSUJzbE5vTDRVcGhKcE50UXJPRVNTdW94QUM0Q2E3WkdENnppQWlOZ29KRUpHTjNLd1lJRzV1SDlvRU16QzhheVo3cXoxSEhPVk1ZY0pfbC12YzlrcUpCX2JJX0NickVjUUhScVV0dERFR2dlRTFKcC0xOGRwNGtFT3RGc1Y2dGJUSFZKcXp3R0RYV3RTb0VROA?oc=5",
@@ -1543,6 +1435,18 @@
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRDFtT0M3ampBX21sZVc4a0VHSDhwMjcwdm16S2ltOE1SUnBEN29UbmhFQVg2d0U0cmVLTVdrU3k5TS15eWNsUGZKekFqYWFUdGlkTlpWTG93ZHlEUE5CRkJYV2ZfU3lQcUpYcEpiT2g2MXN1OHJWSzhPNWdsX2hwbHJPQVlvQm41UFBNZE5ES1N1d1FMZEkybDJ0ZVp0cHRpSWVibA?oc=5",
       "published_at": "2026-11-25T19:29:00+00:00"
+    },
+    {
+      "title": "Families of slain Filipinos seek justice as Duterte's ICC trial set to start",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaGZNYmhWbXVQeV9PUk1VSzhINEtld1dWWkx3TGpvR09DMnR6RkVOdVBMUlpvM0pPejg2azBRZUFDcmRrQ2x1UVd4MDZTdHlxNEpORVZnTTBnQi1FdHhyNHlKSlhDdFduc3pxa2VsbVhhaDlqVUZINXhoNE1HM0x2MFJJcXk5SFd5WUZYNFk5QW9OMmJUNXhfVWxybXdaYmFEY0otMnpXSDVjTVBqMms4SFpITnBKYkxUMzMxVTF3?oc=5",
+      "published_at": "2026-11-27T00:01:00+00:00"
+    },
+    {
+      "title": "US judge delays execution of Fort Hood shooter Nidal Hasan",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbS1tbGVBVjB4UFB4R01uVGs0WHRqSXpvdW53OHc3S0RFWlA0aThqN1VreFYwR21rdXNEYk1XN2VFdWowMWtVODhPSmtMaTRVeXowY3dhUXVMTEJOdE91cUJ3dzk5d1d5N1dkZ3hqY1RDUXktc1JPSnpocjZtUkN6ZGFpTC1xT3ptZHl3a3FyblZSMWVGb2ZDZE1nbTllU0hzcnBfbG1sMlNyRE0?oc=5",
+      "published_at": "2026-11-30T11:08:00+00:00"
     },
     {
       "title": "Israeli settlers set fire to West Bank scrapyard, owner says",
@@ -1563,10 +1467,22 @@
       "published_at": "2026-12-01T00:00:00+00:00"
     },
     {
+      "title": "Over 100 dead in sinking of migrant boat off Mauritania's coast, sources say",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONnRaNU5Selc5YjUwOEkwNXl2VFdQcW9kZlBhOGFNc3hlWVFyQndxYUcxdzZfeEpLZkNKd29fMDdKSElyNEpXaGU1a1I3WVV3eUR0eHFIaXMzbEdGR1hocU84UXllMDJULVFwMjJSbVozc2UxOVlvVjdxTGNPWWQwZElRRTZHS3I4dHA4a1pja19HNDVDaDdLSGRFMVZYRVhuV2U4aklVVmEtdDdfUWxEd2ZRSkl5SjZM?oc=5",
+      "published_at": "2026-12-01T14:21:24+00:00"
+    },
+    {
       "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-01T13:46:27+00:00"
+    },
+    {
+      "title": "Russian attack damages UK ambassador's residence in Kyiv, no injuries",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSnZkd2VBZ0N6Z2wtVlludFNyTWIydndENDZRSFVoSGpkVFlCQ0FIVmp1U1Z6QUtiMUlqRkVraDUwbC0wNzlhMlBjRUJ0cmpFUGR2VlRSdzlwdHE5TVJuYzk4ZTB1RFp1Z1kwV3d5dzlpd0gyY2sxWmhNVkVFeDZHUXlTUHJyYS1TUUZVQk92Y200TFJYczFWbjdFdGZ4NWVYLXVsSmlDRUs0UQ?oc=5",
+      "published_at": "2026-12-01T13:05:50+00:00"
     },
     {
       "title": "Canada warns some public websites may go offline after AI cyber threats",
@@ -1627,6 +1543,12 @@
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOS1GRWl2NkZZbDJoUzNodTNoSnFXLUtSTkJueUJqbE4xdmFPdkFZa0FVYjJOd3NQSlJoZ3pYQzVVTm16c2V1RWxTMFd3VTlLTHB6cTRYdFJDTi14U19melAwQkp2ZFlqaUFaQ3psRnRPMEwwMmtvMVY4d1gzV2hyNnI2T25reUph?oc=5",
       "published_at": "2026-12-01T04:39:00+00:00"
+    },
+    {
+      "title": "Estonia shuts its border with Russia",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWTNUVEpuVUZOTUp0bkplLUxIMlFiUVUyWDVQeFBlci1JTjN0UW1RWFFDMzd0N2xYRzduTXQ4N0poOEplajRsZ1lYOHp1MktRQ2JacWxydDhtV2FNQUdqejlfRHNBeHREOE5IZDNUTGtqLXNSNnYxTWpnaTBaVG5Od0hPY3FsMWxKalJSWmQwTFliYVlB0gGaAUFVX3lxTFBUd1djRWN6TEtsd1c4ME1tbnpheHhWdnVYNHJMZVluTXBLdFVfMXFuT3BpU1lvcDdDSkp2RXF3T2RxNUpTQ0I1YVdpdUcyczVOTXhNYUlOTl9TNEIycElKN2ZpMHVaQUhxaDFKZjdfMHd0NXE3NmtNREZ4Wk1pdGdubDNLS2FTNllHSDVzYXR3RS15cElaRG5sMEE?oc=5",
+      "published_at": "2026-12-01T02:29:42+00:00"
     },
     {
       "title": "US Warns of Growing Risks for American Firms in China",
@@ -2185,12 +2107,6 @@
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/ckm2mz3prq77o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-11-27T00:29:48+00:00"
-    },
-    {
-      "title": "Families of slain Filipinos seek justice as Duterte's ICC trial set to start",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaGZNYmhWbXVQeV9PUk1VSzhINEtld1dWWkx3TGpvR09DMnR6RkVOdVBMUlpvM0pPejg2azBRZUFDcmRrQ2x1UVd4MDZTdHlxNEpORVZnTTBnQi1FdHhyNHlKSlhDdFduc3pxa2VsbVhhaDlqVUZINXhoNE1HM0x2MFJJcXk5SFd5WUZYNFk5QW9OMmJUNXhfVWxybXdaYmFEY0otMnpXSDVjTVBqMms4SFpITnBKYkxUMzMxVTF3?oc=5",
-      "published_at": "2026-11-27T00:06:15+00:00"
     },
     {
       "title": "Egypt detains driver over Cairo fuel tanker fire that killed 31",
@@ -3121,11 +3037,74 @@
     "ad105a30fb19": {
       "version": 4,
       "query": "israel lebanon un war investigation",
-      "at": "2026-12-01T14:02:52.260611+00:00",
+      "at": "2026-12-01T14:57:08.229362+00:00",
       "stage": 2,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "0017aed478a7": {
+      "version": 4,
+      "query": "slopaganda oxford flood",
+      "at": "2026-12-01T14:57:08.229362+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "01b95c786c15": {
+      "version": 4,
+      "query": "iran us guards blockade",
+      "at": "2026-12-01T14:57:08.229362+00:00",
+      "stage": 3,
       "matched": false,
       "exhausted": false,
       "searched_days": 365
+    },
+    "8038dfaddb22": {
+      "version": 4,
+      "query": "chinese pakistani returns astronaut",
+      "at": "2026-12-01T14:57:08.229362+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "7e6881115dd3": {
+      "version": 4,
+      "query": "dead injured bus crash",
+      "at": "2026-12-01T14:57:08.229362+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "808f4b6ba541": {
+      "version": 4,
+      "query": "duterte icc trial war",
+      "at": "2026-12-01T14:57:08.229362+00:00",
+      "stage": 2,
+      "matched": true,
+      "exhausted": false,
+      "searched_days": 730
+    },
+    "af8c62a32ca5": {
+      "version": 4,
+      "query": "russian uk kyiv",
+      "at": "2026-12-01T14:57:08.229362+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "728ffce02ae3": {
+      "version": 4,
+      "query": "mauritania dead sinking",
+      "at": "2026-12-01T14:57:08.229362+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
     },
     "8af2673ea3ff": {
       "version": 4,
@@ -3136,27 +3115,9 @@
       "exhausted": true,
       "searched_days": 730
     },
-    "0017aed478a7": {
-      "version": 4,
-      "query": "slopaganda oxford flood",
-      "at": "2026-12-01T14:02:52.260611+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 365
-    },
     "b2b8cdf706b0": {
       "version": 4,
       "query": "canada ai warns",
-      "at": "2026-12-01T14:02:52.260611+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
-    },
-    "01b95c786c15": {
-      "version": 4,
-      "query": "iran us guards blockade",
       "at": "2026-12-01T14:02:52.260611+00:00",
       "stage": 2,
       "matched": false,
@@ -3171,15 +3132,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "8038dfaddb22": {
-      "version": 4,
-      "query": "chinese pakistani returns astronaut",
-      "at": "2026-12-01T14:02:52.260611+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
     },
     "99db83c60943": {
       "version": 4,
@@ -3568,15 +3520,6 @@
       "exhausted": true,
       "searched_days": 730
     },
-    "7e6881115dd3": {
-      "version": 4,
-      "query": "dead injured bus crash",
-      "at": "2026-11-30T12:22:22.175694+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
     "acf507a05bda": {
       "version": 4,
       "query": "hong kong fire",
@@ -3629,15 +3572,6 @@
       "stage": 3,
       "matched": false,
       "exhausted": true,
-      "searched_days": 730
-    },
-    "808f4b6ba541": {
-      "version": 4,
-      "query": "duterte icc trial war",
-      "at": "2026-11-30T06:52:18.784498+00:00",
-      "stage": 2,
-      "matched": true,
-      "exhausted": false,
       "searched_days": 730
     },
     "5fad05194a8d": {
