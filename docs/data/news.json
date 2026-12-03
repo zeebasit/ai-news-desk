@@ -1,132 +1,35 @@
 {
-  "generated_at": "2026-12-03T07:02:06.593382+00:00",
+  "generated_at": "2026-12-03T07:57:06.008674+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
-      "id": "cae1f0b2d2fe",
-      "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
-      "summary": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg",
-      "category": "Europe/UK",
-      "importance": "Major",
-      "background_only": false,
-      "score": 61.8,
-      "published_at": "2026-12-03T00:15:42+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event",
-        "reported fatalities",
-        "mass-casualty attack"
-      ],
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-03T00:15:42+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-      "first_reported_at": "2026-12-02T21:41:44+00:00",
-      "update_count": 2,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-02T21:42:15.809617+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-02T22:37:12.157493+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-02T23:32:19.713636+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-03T00:27:05.047156+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-03T01:22:08.283090+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-03T02:17:25.020251+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-03T03:12:16.606990+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-03T04:07:12.705578+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-03T04:16:41.953348+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-03T05:12:27.826496+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-03T06:07:20.873685+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-03T07:02:06.593382+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "german kyiv russian",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
       "id": "cc861ac9fff8",
-      "title": "Carney Warns AI Security Risk Will Grow After Canada Cyberattack",
-      "summary": "Carney Warns AI Security Risk Will Grow After Canada Cyberattack Claims Journal",
+      "title": "Canada confirms government data stolen in cyberattack as Carney warns of AI threat",
+      "summary": "Canada confirms government data stolen in cyberattack as Carney warns of AI threat AP News",
       "image": "",
       "category": "Tech",
       "importance": "Major",
       "background_only": false,
-      "score": 54.9,
+      "score": 61.9,
       "published_at": "2026-12-02T11:33:56+00:00",
-      "source_count": 2,
+      "source_count": 1,
       "reasons": [
         "high-impact event",
         "frontier AI safety development"
       ],
       "sources": [
         {
-          "name": "SecurityWeek",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeWc3TXhzbjVSck5tV0draHNCUUN6RGVwQWVIRFhJODJydVc3eXVMN0x4MHN1aXQyRWtrS3N2RTU5My0zbWlFV054UnJ5NkxVcUhsa3FKTDhYTEFZajhHQTREN2VxYU0tYXBEMzRUdE9IVVFid3RsUDJuSEVSVjRPSlJxc0VsNXl4TG1KejNMQ0VsQVJYaThhbWowSzU2TEN5enpoaEtHZEk1Sl9CWTNkY3hn?oc=5",
-          "published_at": "2026-12-02T11:33:56+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Claims Journal",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UbXI3MnRobUpZNFhWNWhNUm1ZV013OEN4aF80cUtHdXFCX2hyR2pxNVRlZGhVbDBtT0pOd3pSbUFiYkxYVkZ0NGYySlBDV0lKelFJQTRMeElFT3Mwekl1WW1XRk9qa3c4WWF2UmhXckhkV28?oc=5",
-          "published_at": "2026-12-01T16:23:25+00:00",
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQnNLZTZxT0pKd3J2T0R1bVMybF9HYWt0RllmMmRsM0lFTi05ZUZqSF92TlhSWkt6dmZTTzFYQThTa2NmczhPRkNPNU14cVdhY0E0NHpCWXVwTDdTb3BJVjFaakhrRmV4YXBuWExYcGZ0ZFE4ck5URU0tRFZLdWZFRnFMczJsdTJJNEU0Y2llcWh5cU01RkRXNV9aRkdLRWJ0WXV0cXVpSEZ4Y21URTNfRWJXa01IYllISXExTzVqTXFzR1dVU0pFcA?oc=5",
+          "published_at": "2026-12-01T22:46:00+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UbXI3MnRobUpZNFhWNWhNUm1ZV013OEN4aF80cUtHdXFCX2hyR2pxNVRlZGhVbDBtT0pOd3pSbUFiYkxYVkZ0NGYySlBDV0lKelFJQTRMeElFT3Mwekl1WW1XRk9qa3c4WWF2UmhXckhkV28?oc=5",
+      "lead_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQnNLZTZxT0pKd3J2T0R1bVMybF9HYWt0RllmMmRsM0lFTi05ZUZqSF92TlhSWkt6dmZTTzFYQThTa2NmczhPRkNPNU14cVdhY0E0NHpCWXVwTDdTb3BJVjFaakhrRmV4YXBuWExYcGZ0ZFE4ck5URU0tRFZLdWZFRnFMczJsdTJJNEU0Y2llcWh5cU01RkRXNV9aRkdLRWJ0WXV0cXVpSEZ4Y21URTNfRWJXa01IYllISXExTzVqTXFzR1dVU0pFcA?oc=5",
       "first_reported_at": "2026-12-02T11:33:56+00:00",
-      "update_count": 1,
+      "update_count": 2,
       "updated": true,
       "coverage_history": [
-        {
-          "at": "2026-12-02T21:42:15.809617+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-02T22:37:12.157493+00:00",
           "source_count": 1
@@ -170,98 +73,50 @@
         {
           "at": "2026-12-03T07:02:06.593382+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-03T07:57:06.008674+00:00",
+          "source_count": 1
         }
       ],
       "context": {
-        "earlier_reporting": [
-          {
-            "title": "Canada confirms government data stolen in cyberattack as Carney warns of AI threat",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQnNLZTZxT0pKd3J2T0R1bVMybF9HYWt0RllmMmRsM0lFTi05ZUZqSF92TlhSWkt6dmZTTzFYQThTa2NmczhPRkNPNU14cVdhY0E0NHpCWXVwTDdTb3BJVjFaakhrRmV4YXBuWExYcGZ0ZFE4ck5URU0tRFZLdWZFRnFMczJsdTJJNEU0Y2llcWh5cU01RkRXNV9aRkdLRWJ0WXV0cXVpSEZ4Y21URTNfRWJXa01IYllISXExTzVqTXFzR1dVU0pFcA?oc=5",
-            "published_at": "2026-12-01T22:46:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-01T22:46:00+00:00",
-        "search_query": "carney warns ai cyberattack",
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "canada carney ai cyberattack",
         "search_days": 730,
         "searched_days": 30,
-        "search_status": "matched"
+        "search_status": "searched"
       }
     },
     {
-      "id": "7f8d3156a3f4",
-      "title": "China Launches Historic Space Mission Carrying Pakistan’s First Astronaut Into Orbit",
-      "summary": "China Launches Historic Space Mission Carrying Pakistan’s First Astronaut Into Orbit The Media Line",
-      "image": "",
-      "category": "World",
+      "id": "cae1f0b2d2fe",
+      "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+      "summary": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg",
+      "category": "Europe/UK",
       "importance": "Major",
       "background_only": false,
-      "score": 49.3,
-      "published_at": "2026-12-01T13:29:13+00:00",
-      "source_count": 8,
+      "score": 61.8,
+      "published_at": "2026-12-03T00:15:42+00:00",
+      "source_count": 1,
       "reasons": [
-        "significant public impact",
-        "historic space milestone"
+        "high-impact event",
+        "reported fatalities",
+        "mass-casualty attack"
       ],
       "sources": [
         {
-          "name": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONTl5R05lODlWLXFkVExoa0lvVXA1ZUdIOUFDWnhSZkNHcFFZS2JZcTBBWF9ib1Q1ZFVjWkpMa2hpMkJhamlKRExfNlRrYy1YWDg3Y25rc0dqRWp2OWxwTmhRY3B2NXdyLTZvbGhFb1k1Y0c1d1FSTlZXNFVDVnhTWk5mel9rbFQ0WDlSd1dFSHFuSnd6dmRGTTNzM0UxWERPTnFpSy1teWhVUk5uSjZ2Tm1FZWVoMXZEMUQ5LUE0aldYemZxNnhv?oc=5",
-          "published_at": "2026-12-01T00:07:06+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "The Media Line",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWEFhaGRaYkU4S3NzRDVjWHh6MkpKMEh2aHV5NUJmRlJCT2VXWW1JSWRWaHR3ZkhXMlR1S3lEcmNuYWNNZGJBUlRoUzhVSDRPVVNYS3VTS21aWHVmdnV1cmcteTZVRmNYTzd1aUNreV9Qa0FuTTFGNjZFa3JpcEJZbHJZb0h5VURFZlpXNDRhbmhtVENiRXNjWlNvVHdCc2RyamxwRmpkNm1Dc1FpR2lvMW1ld1dmb056eDFF?oc=5",
-          "published_at": "2026-11-30T21:58:27+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "The American Bazaar",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeEp0Y1pGb18xOFNabGtYUmtodDNBMFR6THROZjFnRThPQUNIRWZzb3FkVVctMHpveFBJOHBUbnB6dlJCVDJ5UFkxLWdocmUyNG9jNXZ4b0kyTWtMcUVPaHJLZEFlUmJRLWtGQVFWSXFpRUtGcWlBWjBjOXVUcXdMR0N6Y0ROUUkyZWptaFc4d2JWQnc1TEM3Z05IQnJKR0Y4a1dTQ3ZUeUQ?oc=5",
-          "published_at": "2026-11-30T18:49:09+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Military.com",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYmJlSDM3WmVIeEhoR0h2dEhMQzVzdTZFUEVvUVFtdFlUZzNlM1d4bm5ZcEk1Q1B1TDJiNDVTSHV6bUNTdU5paXhGMngxenJYTXNoTzczY25pN3pLcUQyalM3RDZYUEtvQThYcmoxSDlzVWxQZVUzcVA2WGV2WllJbkZlVXo5Smw4YW02WUVYbHJmd241eE8xWnZKdkh0bzQxc0NqckNWdU5yUlNXZGN3U0FyYnUwMHJmZ3QwSmUxT3JPY0tLakRCcnln?oc=5",
-          "published_at": "2026-11-30T14:50:58+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "1490 WMRN",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRktaVzhMcTFxSTBIa3hrVDdfYmd3Zm84SkRERzJiUFhYdWtUQnN4ZVZ4ajlGRGEtcnota1FLSmlNeTFOM0UzX1A1YVhoazJfVEgyLU14Y1BnRVRIcldGMlVSR2Y2NlQyejBHaTRIVTlWWXlPTHdRdHJrYlg5dXd3YThYb0ZHRnhwZDBnVnJQamxIdzVrTlJwZ1QtLXlQVUQyS3VabGtqT3Y?oc=5",
-          "published_at": "2026-11-30T10:23:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Phys.org",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVEl4VG1nb2NhVDR1aXRVRjlfd2YyNVN1WjNsUXpnczhJZ2hnMFpmMDB4aFNyZ3JlM3I1V1JwaGRtTHBqYjE4bDZscDdxUVFLUXN3MnRMLURaeTc3TTNDRGVKNUdjNi1pX1JZVkNGZnR2aGhCbmo3Y3h3Q0lFQnlMbg?oc=5",
-          "published_at": "2026-11-30T10:00:16+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcEdDY3VPQUVQdGN5Vy1FWFJjem91VndRSzFVRzhPa3gyT3MxSjFTdXBlYjhXTk1rOVZmSnhnckp1Q0VCZE8xVC1uY0MyZ09hNUloZGxudVFEQkVIMVp0amRRcVVyZW5ldTFkTWVzOXhIalQwNDFLa3VkRmlGYzJKTkZQWjJrc2tIUUFBTDA2em1LaE9NdmUwMTJVMHB2cVFjNkxoTjRB0gGrAUFVX3lxTFBUcHBnc2dxdFY0R0JqbTdvR2Qzak9kTVVmR3JuNkIzdkFXZ1BCMEIzeU90enFKMnJ2ZHJNY3FVdWp4c3RiajY4RVdOV1paMHlVdFgxN2s3bzNLOUFsUHBuOGkxRTc3UGNEaHkxUUJPUFVPaTlFYnNLVG1IczZBbURoUHFwYlJfUnU3ekNtYU5QMm5KcDA2cXdCamxyWXBmcHl0a2JoeVZ3RlhVSQ?oc=5",
-          "published_at": "2026-11-30T11:45:03+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Payload Space",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS01VWjIzdDZOeHNwX0dnTzNxTG1kRjZhRWljWHZXQklFVnN1cWRob2FIUkg4cXcyNmtxSVFCTmFNUEd2MU9nNS1KZ0JnbzE5SjNrZGpucnJWRFNRZ2p0Z2RpV1RyNmFBNWR6ZExiTUt4V00tMlMxcnNudWMxdnhxOXctMXNpZktITGVLaQ?oc=5",
-          "published_at": "2026-12-01T13:29:13+00:00",
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-03T00:15:42+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWEFhaGRaYkU4S3NzRDVjWHh6MkpKMEh2aHV5NUJmRlJCT2VXWW1JSWRWaHR3ZkhXMlR1S3lEcmNuYWNNZGJBUlRoUzhVSDRPVVNYS3VTS21aWHVmdnV1cmcteTZVRmNYTzd1aUNreV9Qa0FuTTFGNjZFa3JpcEJZbHJZb0h5VURFZlpXNDRhbmhtVENiRXNjWlNvVHdCc2RyamxwRmpkNm1Dc1FpR2lvMW1ld1dmb056eDFF?oc=5",
-      "first_reported_at": "2026-12-02T21:27:14+00:00",
-      "update_count": 3,
+      "lead_url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+      "first_reported_at": "2026-12-02T21:41:44+00:00",
+      "update_count": 2,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-02T21:42:15.809617+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-02T22:37:12.157493+00:00",
           "source_count": 1
@@ -288,63 +143,177 @@
         },
         {
           "at": "2026-12-03T04:07:12.705578+00:00",
-          "source_count": 7
+          "source_count": 1
         },
         {
           "at": "2026-12-03T04:16:41.953348+00:00",
-          "source_count": 5
+          "source_count": 1
         },
         {
           "at": "2026-12-03T05:12:27.826496+00:00",
-          "source_count": 8
+          "source_count": 1
         },
         {
           "at": "2026-12-03T06:07:20.873685+00:00",
-          "source_count": 8
+          "source_count": 1
         },
         {
           "at": "2026-12-03T07:02:06.593382+00:00",
-          "source_count": 8
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-03T07:57:06.008674+00:00",
+          "source_count": 1
         }
       ],
       "context": {
-        "earlier_reporting": [
-          {
-            "title": "Hong Kong’s First Astronaut Joins Mission to China Space Station",
-            "source": "Bloomberg.com",
-            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd3V6NkFWVWRXUVhhdmd1RHlBRGhUREpOUWlpNU5LRTh4cVphMGZVaDdDanJtdjhBZVFXRV93Y1NvenlWczhwTFFoeFVTTC1lRUcyajZLNWdQN0pCMFpTYkk3UXo2ZElycmJNbjBCdGlfejhpdGgydDB4T21QU1pPTURlalhvak84VEh6aV9pS2F0U29Cb0E0RGxna1lHQVVKaGZiaklBbVlQc3padmcxRHFZLXBOUQ?oc=5",
-            "published_at": "2026-05-22T07:00:00+00:00"
-          },
-          {
-            "title": "China launches first space mission with foreign astronaut",
-            "source": "Financial Times",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRC1pbmw0S04yVGtzUkRuLUhnWGl1ejJHWW9DZXRoZW5ueC1pNFRVMTZOaXlGaDNkQUNjeFh6d1hUbm9hcVhGUEhfRVBIX3BHS1JtdUQ1REQ0YlRzZVVBRHJYVFBxT19WeEdGQXZKdFdpeTNDR2FHel93ZC1iZ1RPX3NmSlU?oc=5",
-            "published_at": "2026-11-25T03:29:39+00:00"
-          },
-          {
-            "title": "China's Shenzhou-24 carries Pakistan's first astronaut into space",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0eDZwOGtQQnBoOXlyLWhIME9fanAwcGZVWjlNMWhGcmRBeWs2czVPNHRyM2NtQk1sekhQNmFLcjU2VFJLT2Nzb3hTM2xuelVqWmZDU1oxY0xhSXM?oc=5",
-            "published_at": "2026-11-25T04:46:23+00:00"
-          },
-          {
-            "title": "Pakistan’s first astronaut returns to Earth after historic space mission",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZmd6TVl5amRoTU5XSmIya08wUnB4SWRieUNNWTlfQWstbGF1YTBvU0hiMDRUMnd1czJIY1BJbGVMemRPYWhkemdJVHJwa1EzS3M1R1dWSWFHQjF2amRTd3VZZTEyNHFyLVBJUlBXQU80d3ByMlZqNnI1RmN0a0VDYVd4VEw5UU5oNXQxRkV6R0JwWTV5MU11V2tVcVF6RTFjdEk2Sjg4eDNaOG9CNWhiS0FRWdIBuAFBVV95cUxOczQ4YzVoQUQyYzJXMkdTRVNKNktXbHQ3M3pYUDg5WS1tTTE1RXRnclp1T2h2LW14UXB1VjNJWHY0YjJsNUR2TVRGUlo0d0djWlJ1anNsdjJTc3k4NkZYbUJzZl9xM1IwYnE2RFE3Qmp4MDNNNDBONWhWSFFvTUV3N1cyR3ljUGIxbUZuMWFGQXQ2UGtnX1JsVWVxOGRwd2ZjcTFTbDI2bko0QmhtdUQ2TW5pWW4yWmEt?oc=5",
-            "published_at": "2026-11-30T08:14:13+00:00"
-          },
-          {
-            "title": "Pakistan's first astronaut returns from China's space station",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2azZ5QXJkdDdUVnN2ZHZtQXFqOWRWWXhrRGNaLWJiTGdPcEdIMTR3TXVmaEtzNTJDMnJ3V3lZZnVJdllRYkRkQ3VJUXpPei1Sa2tJY1JJTHFyXzVuZ0k0SmZKY29xazA?oc=5",
-            "published_at": "2026-11-30T08:16:44+00:00"
-          }
-        ],
-        "coverage_from": "2026-05-22T07:00:00+00:00",
-        "search_query": "china launches historic astronaut",
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "german kyiv russian",
         "search_days": 730,
-        "searched_days": null,
-        "search_status": "matched"
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "023408d39b6e",
+      "title": "EU ministers call for global AI safety pact after new Anthropic warning",
+      "summary": "EU ministers call for global AI safety pact after new Anthropic warning POLITICO.eu",
+      "image": "",
+      "category": "Tech",
+      "importance": "Major",
+      "background_only": false,
+      "score": 54.6,
+      "published_at": "2026-12-01T10:46:54+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "frontier AI safety development"
+      ],
+      "sources": [
+        {
+          "name": "POLITICO.eu",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcmVCekdpRzNaQjdCUG5SeDNET0FBLUkxX19RV1V1N0ZKdmxTSEZkMUdfV1VmT0tQNFFmLVM3Vm9uX1pDUjhMRmFlS09fd1ZDUWJMelliT2tGUDVkNS1YWEpDaDY0R3R2XzRmVEstY1ZLUmVuTHNsVERWSnk5Z3lnd1QzYWRMaXVqUnlCekVFZlBjMzIwRzVkcWtyMTNnb3B4TktuQ2xkMA?oc=5",
+          "published_at": "2026-12-01T10:46:54+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVWszUVRSZWo0cFpKQ3J2a2JsQ2VydmRhSmoxd2J0WnRjcHpyRHR4TWJoYktWd01uNHNlOE4weGYxaEdwQjEzVlBndHNnd0ZyM2NhTnR3RjRkOWJpQ0JlelgwVGlZVmxxWWYyLVQtdXdUbDhIa1VZZ3haSGRYQlRoQmNZN1VkYWphVjNGdUR5VTZZUQ?oc=5",
+          "published_at": "2026-11-30T22:00:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcmVCekdpRzNaQjdCUG5SeDNET0FBLUkxX19RV1V1N0ZKdmxTSEZkMUdfV1VmT0tQNFFmLVM3Vm9uX1pDUjhMRmFlS09fd1ZDUWJMelliT2tGUDVkNS1YWEpDaDY0R3R2XzRmVEstY1ZLUmVuTHNsVERWSnk5Z3lnd1QzYWRMaXVqUnlCekVFZlBjMzIwRzVkcWtyMTNnb3B4TktuQ2xkMA?oc=5",
+      "first_reported_at": "2026-12-01T10:46:54+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-03T07:57:06.008674+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "eu ai anthropic safety",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "092e046215a1",
+      "title": "Violent clashes in Indonesia's Papua region after independence anniversary protests leave 17 dead",
+      "summary": "Violent clashes in Indonesia's Papua region after independence anniversary protests leave 17 dead AP News",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 51.0,
+      "published_at": "2026-12-03T02:48:00+00:00",
+      "source_count": 2,
+      "reasons": [
+        "significant public impact",
+        "reported fatalities",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObEVOWWJfMU1CbU0wdnZmU3NiTnBEeU9mQURLM0g0Q3NLLWNtWGZodS1aOFlHeXZydEc0S19FOTNpOUFzbXBydUtwYjM1aXpVMzNaYmkxMFhhbW9wTUlNalU4T2xtS0duNHJ3Z1N1WVFoM2tJUllPLWVqVkRvLXNUYmZMaExoVGtTYVVsaTMwd1JPTnNxeFhURWtzUVV0ZUJhaUZndDZGNXpFVnZNZTR3ZWk5SQ?oc=5",
+          "published_at": "2026-12-02T13:21:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNnV0YzhVUmg0ZFhQWjgzdmpkUjZIMEhuYnVRQnlpOVFxekdfX181Z19hVnV4M0ZmTlNNd1lSM2VKc0NuLUpjcktDVEQ2aTlxcmdDVzQ4Qm5DOVlTNmR1Mnp1MVYwTDlGTzd5RkVRclc0WndpVzhFX1FaeWo2SlJvSEp2MXlOZzR3c0RLcUJ5ZnkxRFcyLUVKNWloQkN5Q2VoVkR6WmFOdWk1TWxBeWctNnhR0gG3AUFVX3lxTE45bHFPV0otUGYxQ0tBc1FfOWt1cWMxZ0RxWVpGS2JNRW5JOEFLN1cyMFdiREVaN3JKZ2tId1BVblhLVkEwWE0xamdKbk50b0JQNzNteHNLYm9MMVJYV1NMZGo3ei02TG1ucW5PQmJmMVk1T2gyTmVSWDBFS3JpbWMyX0k1MzZGTkoxdU1takZLQXlqT0cwbGJ6dUpScEF6ckZTX2ZJY1VtS2tJSWc0aFNZSEtJTTljVQ?oc=5",
+          "published_at": "2026-12-02T16:18:16+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObEVOWWJfMU1CbU0wdnZmU3NiTnBEeU9mQURLM0g0Q3NLLWNtWGZodS1aOFlHeXZydEc0S19FOTNpOUFzbXBydUtwYjM1aXpVMzNaYmkxMFhhbW9wTUlNalU4T2xtS0duNHJ3Z1N1WVFoM2tJUllPLWVqVkRvLXNUYmZMaExoVGtTYVVsaTMwd1JPTnNxeFhURWtzUVV0ZUJhaUZndDZGNXpFVnZNZTR3ZWk5SQ?oc=5",
+      "first_reported_at": "2026-12-02T16:08:30+00:00",
+      "update_count": 5,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-12-02T22:37:12.157493+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-02T23:32:19.713636+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-03T00:27:05.047156+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-03T01:22:08.283090+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-03T02:17:25.020251+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-03T03:12:16.606990+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-03T04:07:12.705578+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-03T04:16:41.953348+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-03T05:12:27.826496+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-03T06:07:20.873685+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-03T07:02:06.593382+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-03T07:57:06.008674+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "violent indonesia papua protest",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
       }
     },
     {
@@ -386,6 +355,10 @@
         {
           "at": "2026-12-03T07:02:06.593382+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-03T07:57:06.008674+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -393,7 +366,7 @@
         "coverage_from": null,
         "search_query": "nevada state police crash",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -475,6 +448,10 @@
         {
           "at": "2026-12-03T07:02:06.593382+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-03T07:57:06.008674+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -491,6 +468,183 @@
         "search_days": 730,
         "searched_days": 30,
         "search_status": "matched"
+      }
+    },
+    {
+      "id": "7f8d3156a3f4",
+      "title": "China Launches Historic Space Mission Carrying Pakistan’s First Astronaut Into Orbit",
+      "summary": "China Launches Historic Space Mission Carrying Pakistan’s First Astronaut Into Orbit The Media Line",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 47.3,
+      "published_at": "2026-12-01T13:29:13+00:00",
+      "source_count": 4,
+      "reasons": [
+        "significant public impact",
+        "historic space milestone"
+      ],
+      "sources": [
+        {
+          "name": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONTl5R05lODlWLXFkVExoa0lvVXA1ZUdIOUFDWnhSZkNHcFFZS2JZcTBBWF9ib1Q1ZFVjWkpMa2hpMkJhamlKRExfNlRrYy1YWDg3Y25rc0dqRWp2OWxwTmhRY3B2NXdyLTZvbGhFb1k1Y0c1d1FSTlZXNFVDVnhTWk5mel9rbFQ0WDlSd1dFSHFuSnd6dmRGTTNzM0UxWERPTnFpSy1teWhVUk5uSjZ2Tm1FZWVoMXZEMUQ5LUE0aldYemZxNnhv?oc=5",
+          "published_at": "2026-12-01T00:07:06+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "The Media Line",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWEFhaGRaYkU4S3NzRDVjWHh6MkpKMEh2aHV5NUJmRlJCT2VXWW1JSWRWaHR3ZkhXMlR1S3lEcmNuYWNNZGJBUlRoUzhVSDRPVVNYS3VTS21aWHVmdnV1cmcteTZVRmNYTzd1aUNreV9Qa0FuTTFGNjZFa3JpcEJZbHJZb0h5VURFZlpXNDRhbmhtVENiRXNjWlNvVHdCc2RyamxwRmpkNm1Dc1FpR2lvMW1ld1dmb056eDFF?oc=5",
+          "published_at": "2026-11-30T21:58:27+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcEdDY3VPQUVQdGN5Vy1FWFJjem91VndRSzFVRzhPa3gyT3MxSjFTdXBlYjhXTk1rOVZmSnhnckp1Q0VCZE8xVC1uY0MyZ09hNUloZGxudVFEQkVIMVp0amRRcVVyZW5ldTFkTWVzOXhIalQwNDFLa3VkRmlGYzJKTkZQWjJrc2tIUUFBTDA2em1LaE9NdmUwMTJVMHB2cVFjNkxoTjRB0gGrAUFVX3lxTFBUcHBnc2dxdFY0R0JqbTdvR2Qzak9kTVVmR3JuNkIzdkFXZ1BCMEIzeU90enFKMnJ2ZHJNY3FVdWp4c3RiajY4RVdOV1paMHlVdFgxN2s3bzNLOUFsUHBuOGkxRTc3UGNEaHkxUUJPUFVPaTlFYnNLVG1IczZBbURoUHFwYlJfUnU3ekNtYU5QMm5KcDA2cXdCamxyWXBmcHl0a2JoeVZ3RlhVSQ?oc=5",
+          "published_at": "2026-11-30T11:45:03+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Payload Space",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS01VWjIzdDZOeHNwX0dnTzNxTG1kRjZhRWljWHZXQklFVnN1cWRob2FIUkg4cXcyNmtxSVFCTmFNUEd2MU9nNS1KZ0JnbzE5SjNrZGpucnJWRFNRZ2p0Z2RpV1RyNmFBNWR6ZExiTUt4V00tMlMxcnNudWMxdnhxOXctMXNpZktITGVLaQ?oc=5",
+          "published_at": "2026-12-01T13:29:13+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWEFhaGRaYkU4S3NzRDVjWHh6MkpKMEh2aHV5NUJmRlJCT2VXWW1JSWRWaHR3ZkhXMlR1S3lEcmNuYWNNZGJBUlRoUzhVSDRPVVNYS3VTS21aWHVmdnV1cmcteTZVRmNYTzd1aUNreV9Qa0FuTTFGNjZFa3JpcEJZbHJZb0h5VURFZlpXNDRhbmhtVENiRXNjWlNvVHdCc2RyamxwRmpkNm1Dc1FpR2lvMW1ld1dmb056eDFF?oc=5",
+      "first_reported_at": "2026-12-02T21:27:14+00:00",
+      "update_count": 3,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-02T22:37:12.157493+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-02T23:32:19.713636+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-03T00:27:05.047156+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-03T01:22:08.283090+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-03T02:17:25.020251+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-03T03:12:16.606990+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-03T04:07:12.705578+00:00",
+          "source_count": 7
+        },
+        {
+          "at": "2026-12-03T04:16:41.953348+00:00",
+          "source_count": 5
+        },
+        {
+          "at": "2026-12-03T05:12:27.826496+00:00",
+          "source_count": 8
+        },
+        {
+          "at": "2026-12-03T06:07:20.873685+00:00",
+          "source_count": 8
+        },
+        {
+          "at": "2026-12-03T07:02:06.593382+00:00",
+          "source_count": 8
+        },
+        {
+          "at": "2026-12-03T07:57:06.008674+00:00",
+          "source_count": 4
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Hong Kong’s First Astronaut Joins Mission to China Space Station",
+            "source": "Bloomberg.com",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd3V6NkFWVWRXUVhhdmd1RHlBRGhUREpOUWlpNU5LRTh4cVphMGZVaDdDanJtdjhBZVFXRV93Y1NvenlWczhwTFFoeFVTTC1lRUcyajZLNWdQN0pCMFpTYkk3UXo2ZElycmJNbjBCdGlfejhpdGgydDB4T21QU1pPTURlalhvak84VEh6aV9pS2F0U29Cb0E0RGxna1lHQVVKaGZiaklBbVlQc3padmcxRHFZLXBOUQ?oc=5",
+            "published_at": "2026-05-22T07:00:00+00:00"
+          },
+          {
+            "title": "China launches first space mission with foreign astronaut",
+            "source": "Financial Times",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRC1pbmw0S04yVGtzUkRuLUhnWGl1ejJHWW9DZXRoZW5ueC1pNFRVMTZOaXlGaDNkQUNjeFh6d1hUbm9hcVhGUEhfRVBIX3BHS1JtdUQ1REQ0YlRzZVVBRHJYVFBxT19WeEdGQXZKdFdpeTNDR2FHel93ZC1iZ1RPX3NmSlU?oc=5",
+            "published_at": "2026-11-25T03:29:39+00:00"
+          },
+          {
+            "title": "China's Shenzhou-24 carries Pakistan's first astronaut into space",
+            "source": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0eDZwOGtQQnBoOXlyLWhIME9fanAwcGZVWjlNMWhGcmRBeWs2czVPNHRyM2NtQk1sekhQNmFLcjU2VFJLT2Nzb3hTM2xuelVqWmZDU1oxY0xhSXM?oc=5",
+            "published_at": "2026-11-25T04:46:23+00:00"
+          },
+          {
+            "title": "Pakistan’s first astronaut returns to Earth after historic space mission",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZmd6TVl5amRoTU5XSmIya08wUnB4SWRieUNNWTlfQWstbGF1YTBvU0hiMDRUMnd1czJIY1BJbGVMemRPYWhkemdJVHJwa1EzS3M1R1dWSWFHQjF2amRTd3VZZTEyNHFyLVBJUlBXQU80d3ByMlZqNnI1RmN0a0VDYVd4VEw5UU5oNXQxRkV6R0JwWTV5MU11V2tVcVF6RTFjdEk2Sjg4eDNaOG9CNWhiS0FRWdIBuAFBVV95cUxOczQ4YzVoQUQyYzJXMkdTRVNKNktXbHQ3M3pYUDg5WS1tTTE1RXRnclp1T2h2LW14UXB1VjNJWHY0YjJsNUR2TVRGUlo0d0djWlJ1anNsdjJTc3k4NkZYbUJzZl9xM1IwYnE2RFE3Qmp4MDNNNDBONWhWSFFvTUV3N1cyR3ljUGIxbUZuMWFGQXQ2UGtnX1JsVWVxOGRwd2ZjcTFTbDI2bko0QmhtdUQ2TW5pWW4yWmEt?oc=5",
+            "published_at": "2026-11-30T08:14:13+00:00"
+          },
+          {
+            "title": "Pakistan's first astronaut returns from China's space station",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2azZ5QXJkdDdUVnN2ZHZtQXFqOWRWWXhrRGNaLWJiTGdPcEdIMTR3TXVmaEtzNTJDMnJ3V3lZZnVJdllRYkRkQ3VJUXpPei1Sa2tJY1JJTHFyXzVuZ0k0SmZKY29xazA?oc=5",
+            "published_at": "2026-11-30T08:16:44+00:00"
+          }
+        ],
+        "coverage_from": "2026-05-22T07:00:00+00:00",
+        "search_query": "china launches historic astronaut",
+        "search_days": 730,
+        "searched_days": null,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "99db83c60943",
+      "title": "DeepSeek Commissions AI Safety Assessment of Its Model",
+      "summary": "DeepSeek Commissions AI Safety Assessment of Its Model The Information",
+      "image": "",
+      "category": "Tech",
+      "importance": "Major",
+      "background_only": false,
+      "score": 47.3,
+      "published_at": "2026-11-30T10:06:00+00:00",
+      "source_count": 1,
+      "reasons": [
+        "significant public impact",
+        "frontier AI safety development"
+      ],
+      "sources": [
+        {
+          "name": "The Information",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObDdONkR3QnNtazlFd0dZV0JWWWx2VDRjNFJsVmI2aDc3MVg3NFdkSko0Y0l1S0pQamhRemt1eEpsV1NXTnZCTjViMU9yWXNNa1pGYzFPNVhNWG1CT1lnd2tvX0NJSmUyNDBGU2dyWTNtMmxvckVmOGJ1N1hXZExreFBpa0lEb3lrWjR2Q1VnUjZIZw?oc=5",
+          "published_at": "2026-11-30T10:06:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObDdONkR3QnNtazlFd0dZV0JWWWx2VDRjNFJsVmI2aDc3MVg3NFdkSko0Y0l1S0pQamhRemt1eEpsV1NXTnZCTjViMU9yWXNNa1pGYzFPNVhNWG1CT1lnd2tvX0NJSmUyNDBGU2dyWTNtMmxvckVmOGJ1N1hXZExreFBpa0lEb3lrWjR2Q1VnUjZIZw?oc=5",
+      "first_reported_at": "2026-11-30T10:06:00+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-03T07:57:06.008674+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "deepseek commissions ai safety",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
       }
     },
     {
@@ -522,10 +676,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-02T21:42:15.809617+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-02T22:37:12.157493+00:00",
           "source_count": 1
         },
@@ -567,6 +717,10 @@
         },
         {
           "at": "2026-12-03T07:02:06.593382+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-03T07:57:06.008674+00:00",
           "source_count": 1
         }
       ],
@@ -580,65 +734,15 @@
       }
     },
     {
-      "id": "ee09818186de",
-      "title": "Pakistan's PM congratulates astronauts on historic space mission",
-      "summary": "Pakistan's PM congratulates astronauts on historic space mission CGTN",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 46.8,
-      "published_at": "2026-11-30T12:41:41+00:00",
-      "source_count": 1,
-      "reasons": [
-        "significant public impact",
-        "historic space milestone"
-      ],
-      "sources": [
-        {
-          "name": "CGTN",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWGtJa2ItM0E4bEZrWW5remJFNl9LSFJ2dDQyZGxEck1zTG5HTlFuQmgxczFfclQ1Q1NVQnpPRGdDbWRzRE8wUUNxRVdneFBUSUFXUFl1RS1JT1dVS1BIX0RmeTNfdU1iWVdMYWpLaVZTaTR1TlRyX2hFNU9BZG0waVNYRXhLYzRRT3RqYmEyUmdzQlhXVm80TjMweGhwcm8wa3NRenBWY0xvRUpyZE1tdkQyMlF2QW5ub19mMGxn?oc=5",
-          "published_at": "2026-11-30T12:41:41+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWGtJa2ItM0E4bEZrWW5remJFNl9LSFJ2dDQyZGxEck1zTG5HTlFuQmgxczFfclQ1Q1NVQnpPRGdDbWRzRE8wUUNxRVdneFBUSUFXUFl1RS1JT1dVS1BIX0RmeTNfdU1iWVdMYWpLaVZTaTR1TlRyX2hFNU9BZG0waVNYRXhLYzRRT3RqYmEyUmdzQlhXVm80TjMweGhwcm8wa3NRenBWY0xvRUpyZE1tdkQyMlF2QW5ub19mMGxn?oc=5",
-      "first_reported_at": "2026-11-30T12:41:41+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-03T05:12:27.826496+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-03T06:07:20.873685+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-03T07:02:06.593382+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "pakistan pm congratulates",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
       "id": "7f8d3156a3f4",
-      "title": "Pakistani astronaut completes historic China space station mission after rigorous training",
-      "summary": "Pakistani astronaut completes historic China space station mission after rigorous training 巴士的報",
+      "title": "Pakistani astronaut returns to Earth after historic trip to China's space station",
+      "summary": "Pakistani astronaut returns to Earth after historic trip to China's space station Reuters",
       "image": "",
       "category": "World",
-      "importance": "Major",
+      "importance": "Notable",
       "background_only": false,
-      "score": 46.4,
-      "published_at": "2026-12-02T21:27:14+00:00",
+      "score": 45.6,
+      "published_at": "2026-12-01T08:00:00+00:00",
       "source_count": 1,
       "reasons": [
         "significant public impact",
@@ -646,21 +750,17 @@
       ],
       "sources": [
         {
-          "name": "巴士的報",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVDlNVVpYS0VnS2lKTXlMWG9hNkZvd3BIWXNkR0tzOUhfOFU5X2RQdEhxZWxiMHZnSG5UWE1CMlphNnNEUURqYzJPeENxRUpkV2tnYnVoN1JyUnJtTkFrQkdvMUZIb0VSazZGa2RNSjZrdFhJQ1NNcUZhV0dTQmN0b2g0N05Mbmx4bm44bDZyalh4VF9VNHRYOFJCRjlVU1lZRXoxVUIzMnkwNnVRakxVWmpldlVOb0hZMW1WT3BCd0RMX0tHWFdZQkJyQ2R2dngwYlFsZVkyZG1Vdw?oc=5",
-          "published_at": "2026-12-02T21:27:14+00:00",
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazdOTy1xdWJWZ0hZVkUtc21uZG1YOFhQMVVNZ3c1VVgyRDJrWXNEWXR3R3gzYS1fOGk1RDNfeDZoMng5ODNuWG9fM1FPLUZuYmV4TVdlNkhpci16R2JwREdEMmhDcy1ZSWk5aEpkWGZYWVNMaTUxMmVza0JTU01ZN3JQT0RxTXotZVlSZmNKbUYwMzgybVJYQjI1V0U3YWd1eGdTQnFxOTh3YnlzbWlzZE5oZUFGQ3hNNzhGYjRTYw?oc=5",
+          "published_at": "2026-11-30T08:34:12+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVDlNVVpYS0VnS2lKTXlMWG9hNkZvd3BIWXNkR0tzOUhfOFU5X2RQdEhxZWxiMHZnSG5UWE1CMlphNnNEUURqYzJPeENxRUpkV2tnYnVoN1JyUnJtTkFrQkdvMUZIb0VSazZGa2RNSjZrdFhJQ1NNcUZhV0dTQmN0b2g0N05Mbmx4bm44bDZyalh4VF9VNHRYOFJCRjlVU1lZRXoxVUIzMnkwNnVRakxVWmpldlVOb0hZMW1WT3BCd0RMX0tHWFdZQkJyQ2R2dngwYlFsZVkyZG1Vdw?oc=5",
+      "lead_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazdOTy1xdWJWZ0hZVkUtc21uZG1YOFhQMVVNZ3c1VVgyRDJrWXNEWXR3R3gzYS1fOGk1RDNfeDZoMng5ODNuWG9fM1FPLUZuYmV4TVdlNkhpci16R2JwREdEMmhDcy1ZSWk5aEpkWGZYWVNMaTUxMmVza0JTU01ZN3JQT0RxTXotZVlSZmNKbUYwMzgybVJYQjI1V0U3YWd1eGdTQnFxOTh3YnlzbWlzZE5oZUFGQ3hNNzhGYjRTYw?oc=5",
       "first_reported_at": "2026-12-02T21:27:14+00:00",
-      "update_count": 0,
-      "updated": false,
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
-        {
-          "at": "2026-12-02T21:42:15.809617+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-02T22:37:12.157493+00:00",
           "source_count": 1
@@ -704,6 +804,10 @@
         {
           "at": "2026-12-03T07:02:06.593382+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-03T07:57:06.008674+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -713,6 +817,12 @@
             "source": "AP News",
             "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQenFsUWZUMFNoeXpOUXdEX0xad010OWlJemJJQl93YjBrcFhySkxxWVpackkxamQ3Q08yampBaXRtOFNhWVd1VHNjSklUSy1JWC1taUszYTdVbnJ2U2N5aWhmcVlpLVFLSjRQWGhNZS1ieTBpdjVuWG9MRkROWXNBV0YzSkdobnl2T1hwU0hUNThiREQtQWFsZXZHdWFVN2hp?oc=5",
             "published_at": "2026-11-06T08:00:00+00:00"
+          },
+          {
+            "title": "Pakistani astronaut becomes first foreigner to board China's Tiangong space station",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbUNDa1I5NlZaa2hiOFJGSHJlOHkyU3QtMEl0S2lvbGNlTWhJdGd6TzA3TV9VV0p2azc3OUZWeU0zLWtZbjZ3dlc5SXAxSklBbmlOeU5GcFdhMzZWbnJPTExMWG9KcElUOUotS3BGMDJmS2xVVV95MjFiYzdFTEcwOE1DU0tRY1ZmTzFHQ2pvYmFQUVY4dmRCb2tERDZZZV9IMWpLUTA0NXFNYnlwMm1UaTJyaXE2bThCMDRza1JDZlg?oc=5",
+            "published_at": "2026-11-25T09:18:00+00:00"
           },
           {
             "title": "Why has China sent the first Pakistani astronaut to space?",
@@ -727,76 +837,136 @@
             "published_at": "2026-11-26T10:58:00+00:00"
           },
           {
-            "title": "Pakistani astronaut returns to Earth after historic trip to China's space station",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazdOTy1xdWJWZ0hZVkUtc21uZG1YOFhQMVVNZ3c1VVgyRDJrWXNEWXR3R3gzYS1fOGk1RDNfeDZoMng5ODNuWG9fM1FPLUZuYmV4TVdlNkhpci16R2JwREdEMmhDcy1ZSWk5aEpkWGZYWVNMaTUxMmVza0JTU01ZN3JQT0RxTXotZVlSZmNKbUYwMzgybVJYQjI1V0U3YWd1eGdTQnFxOTh3YnlzbWlzZE5oZUFGQ3hNNzhGYjRTYw?oc=5",
-            "published_at": "2026-11-29T16:25:00+00:00"
+            "title": "Pakistani and 2 Chinese astronauts return to Earth after China’s first space mission with foreigner",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ1BGZ1dwa2RrTmNzZ29LczdlY2V3RlhXemh4MVBvOWxDSDZvZVlzMTREOVZPUTBDMmdOeWJkV1FLMHNSZnd0RzF4c3hjSVVRVHZiNllnOGVBcUdRQkFGT0RMZWxpUXlLekV5ODVnUmVqZ2dJTHRXd3QwSWhqQ3JpdU9Hb053MV9kOFNHeDA4a2pWZnhnckdOTg?oc=5",
+            "published_at": "2026-11-30T00:23:00+00:00"
           },
           {
             "title": "Pakistan's first astronaut returns from China's space station",
             "source": "Reuters",
             "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2azZ5QXJkdDdUVnN2ZHZtQXFqOWRWWXhrRGNaLWJiTGdPcEdIMTR3TXVmaEtzNTJDMnJ3V3lZZnVJdllRYkRkQ3VJUXpPei1Sa2tJY1JJTHFyXzVuZ0k0SmZKY29xazA?oc=5",
             "published_at": "2026-11-30T08:16:44+00:00"
-          },
-          {
-            "title": "Pakistani astronaut thanks China in Mandarin after returning from space mission",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81SG9VZTI4STg0Yl96ZVRiRlAxeElHdjJvSWFWcUs5akxiWWpBNEktZndCOW9od2NXWDNjN29IQjc3UzVMWFozRlhBOVFFUkRBb002THlYZS0?oc=5",
-            "published_at": "2026-11-30T10:40:54+00:00"
           }
         ],
         "coverage_from": "2026-11-06T08:00:00+00:00",
-        "search_query": "pakistani china astronaut",
+        "search_query": "pakistani earth china astronaut returns",
         "search_days": 730,
         "searched_days": null,
         "search_status": "matched"
       }
     },
     {
-      "id": "db1c7bcaa121",
-      "title": "8 dead, including 2 children, after building collapses in Brooklyn, New York - ABC News",
-      "summary": "8 dead, including 2 children, after building collapses in Brooklyn, New York ABC News - Breaking News, Latest News and Videos",
+      "id": "dddbd1aeb5f3",
+      "title": "Warren Buffett, investing titan who appealed to the masses, dies at 96",
+      "summary": "Warren Buffett, investing titan who appealed to the masses, dies at 96 Reuters",
       "image": "",
-      "category": "US/Canada",
-      "importance": "Major",
+      "category": "World",
+      "importance": "Notable",
       "background_only": false,
-      "score": 46.4,
-      "published_at": "2026-12-02T02:37:21+00:00",
-      "source_count": 1,
+      "score": 44.5,
+      "published_at": "2026-12-03T02:44:18+00:00",
+      "source_count": 6,
       "reasons": [
-        "reported fatalities",
-        "significant accident with human impact"
+        "high-impact event",
+        "3 trusted sources"
       ],
       "sources": [
         {
-          "name": "ABC News - Breaking News, Latest News and Videos",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdEhCWmZSQ1V3UmRDMV8yRG40V2RuQXAzZThVS3Z5OTFTdjNzMEpISW40Z20yT3hqZ1M1c05OUTZNTVpkV1Ywd2d1eGo2aWlvM3lhRHotNk1SRnZvU0VlUGNjNmQwNTYzM1RPVnVaTDUtYk1NZUVISmVKSDhaMzBPYnFSSWo1UDZ1Y29wd3NUSlNQMWtMZGF2eGZIQWxqN3Awb2c5YlR3WEsxQdIBrwFBVV95cUxOSFhfOVd3aXI3WW1pSnRJdkI1WUtpNzljTFFIWlhOODByS3BXZGFJbHFHSHlpdDh6eVZlZFJsdkNuWUw2NHNOR2VRUVZwV21UQUd5ZnYybWRjWTREVUdqRkZNRk9Pc0xVLWp2dG5Tb21paUlSQUpHbTIzZ3QxaEQ5WGc5dkJlODFxaGNoem9OUzBrNzVIMzJYSmdHN0pBYlpPOXdvLWU5bkdmcnFfWlVz?oc=5",
-          "published_at": "2026-12-02T02:37:21+00:00",
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPazVtUmdVX21SUkZxUzBrb096M2hMMUFwNk5fV29maElLSENEakZPZ0RNUy16UG1jcVo4QlZqcXA2bDhnZVdBSDNvOUVzUkoyelRiRkpCUFJ4TzMtZTZrRGRMRVJYQ2V2U2swWXVwSDdxYWc5Zkk3MTNSX1lUaFJGZzUyYWFmSlU2c0U2dng0aXAwQW8wcW5WQTd4NXNZbGsxSmYwN1Q3WnczaFFEanpKMklacXI?oc=5",
+          "published_at": "2026-12-02T00:06:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQX1FKNEJibklMTkphMjE3aWo5VUFKa0QyOEVISFcydjFsM0JaRDViX3NjaWlRelJXaWRlamF2WUNLeHduWUJ2cFo2R0lXckRDeUxVOThoTE1QaDFQd2tFTkNLSkl4X0U4amNybW1ZQmI2Ty14UFJDVks3eE4tb2NpQTRabTQ?oc=5",
+          "published_at": "2026-12-02T11:11:38+00:00",
+          "paywalled": true
+        },
+        {
+          "name": "Axios",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUXNQWWZXM0VxWWM5WHIwdEVJMG5DbDI2VkVTbWg2RWVUM3ZVZWo5aVF1X1hEem9IRDhXcWlCZ2szcFVsaGZTc29CSXhxV3VackxNUzF3VzFIbm5YU2RjTGcxLTJzUnFVWUpMbW96Q091X08zZVFkWEw3ZW9GaHphRXB5cTBzVm04?oc=5",
+          "published_at": "2026-12-02T04:33:36+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQlhFV1ltakM5OWtsNW5SVVV1LXlaMXhmN25wczl2SlFtVU5oeDVtaFA1azlYYi11emk4SnB1MkhJTlBUem5ubkJveXYxVDlKd0lqZGwyNFVIQVgtbXhKOHpqTGFoQ3AtbGFobV9GMzlqeHZIZFhfT0ZPUlcyZDJ5TG9LVmxMMk4zR1ZmNWxDOHdrMTI4VDFZVnpQd09BRUFfMUFEYzNlWl81LWtYVHByUDFWLVhUZldU?oc=5",
+          "published_at": "2026-12-02T03:08:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zWVZ3RWVzcGJWY1pCbnhWMVV1b0lha3FLN0tNQUd6dnBfa2xlVC1rdmhnTDYxZFZoZktOQ3ZQSl9VYjRuUk9TYTJCaGxFRk9WcHVtbmhBWDdqZw?oc=5",
+          "published_at": "2026-12-03T02:44:18+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRUs5blVEWHp2Q2VtYzlfb0RjcTBGek5OeFBwNU1VOXl3ZnJpdGYxRzVGRW9sM1U0c2xhR1BZLWNZbVpCcDRXbHZIWllfcU9WRG5NdHl3Rkh3Mm10T1Q3Sl9YMHZSOHBqdkhid214ak1XLXg4Y3VzcGdLNjV6eV9lTUtKOG41U1I5WkpZNUZmRmVQS2lMOW5YQTF6c0N2YVZaR2taUNIBqgFBVV95cUxNVkw1ZWREa2FDb1FMa0NIOVF4MDFjTDM0dFBVT19nczJZU0hKODN6STRnb19KT0x3TDRqbmhsZEJjUmVNdkQzVXJkNmRYd01oR004aGMtUDdIZmxtRDMzdHVheG4tX1dpcWIwRlpPVnhWUWtEdW9VTGlHTWNaSEI4Z2xLU3kwTjRpUk15cG1uVFdiZ1RjbXlOWVo4Wmt6bHZZSnY3ZmZoUDVrZw?oc=5",
+          "published_at": "2026-12-01T23:23:35+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdEhCWmZSQ1V3UmRDMV8yRG40V2RuQXAzZThVS3Z5OTFTdjNzMEpISW40Z20yT3hqZ1M1c05OUTZNTVpkV1Ywd2d1eGo2aWlvM3lhRHotNk1SRnZvU0VlUGNjNmQwNTYzM1RPVnVaTDUtYk1NZUVISmVKSDhaMzBPYnFSSWo1UDZ1Y29wd3NUSlNQMWtMZGF2eGZIQWxqN3Awb2c5YlR3WEsxQdIBrwFBVV95cUxOSFhfOVd3aXI3WW1pSnRJdkI1WUtpNzljTFFIWlhOODByS3BXZGFJbHFHSHlpdDh6eVZlZFJsdkNuWUw2NHNOR2VRUVZwV21UQUd5ZnYybWRjWTREVUdqRkZNRk9Pc0xVLWp2dG5Tb21paUlSQUpHbTIzZ3QxaEQ5WGc5dkJlODFxaGNoem9OUzBrNzVIMzJYSmdHN0pBYlpPOXdvLWU5bkdmcnFfWlVz?oc=5",
-      "first_reported_at": "2026-12-02T02:37:21+00:00",
-      "update_count": 0,
-      "updated": false,
+      "lead_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPazVtUmdVX21SUkZxUzBrb096M2hMMUFwNk5fV29maElLSENEakZPZ0RNUy16UG1jcVo4QlZqcXA2bDhnZVdBSDNvOUVzUkoyelRiRkpCUFJ4TzMtZTZrRGRMRVJYQ2V2U2swWXVwSDdxYWc5Zkk3MTNSX1lUaFJGZzUyYWFmSlU2c0U2dng0aXAwQW8wcW5WQTd4NXNZbGsxSmYwN1Q3WnczaFFEanpKMklacXI?oc=5",
+      "first_reported_at": "2026-12-01T23:45:06+00:00",
+      "update_count": 14,
+      "updated": true,
       "coverage_history": [
         {
+          "at": "2026-12-02T22:37:12.157493+00:00",
+          "source_count": 5
+        },
+        {
+          "at": "2026-12-02T23:32:19.713636+00:00",
+          "source_count": 5
+        },
+        {
+          "at": "2026-12-03T00:27:05.047156+00:00",
+          "source_count": 5
+        },
+        {
+          "at": "2026-12-03T01:22:08.283090+00:00",
+          "source_count": 5
+        },
+        {
+          "at": "2026-12-03T02:17:25.020251+00:00",
+          "source_count": 5
+        },
+        {
+          "at": "2026-12-03T03:12:16.606990+00:00",
+          "source_count": 5
+        },
+        {
+          "at": "2026-12-03T04:07:12.705578+00:00",
+          "source_count": 5
+        },
+        {
+          "at": "2026-12-03T04:16:41.953348+00:00",
+          "source_count": 5
+        },
+        {
           "at": "2026-12-03T05:12:27.826496+00:00",
-          "source_count": 1
+          "source_count": 5
         },
         {
           "at": "2026-12-03T06:07:20.873685+00:00",
-          "source_count": 1
+          "source_count": 5
         },
         {
           "at": "2026-12-03T07:02:06.593382+00:00",
-          "source_count": 1
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-03T07:57:06.008674+00:00",
+          "source_count": 6
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "brooklyn york dead",
+        "search_query": "warren buffett investing",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -853,6 +1023,10 @@
         {
           "at": "2026-12-03T07:02:06.593382+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-03T07:57:06.008674+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -892,10 +1066,6 @@
       "update_count": 1,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-02T21:42:15.809617+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-02T22:37:12.157493+00:00",
           "source_count": 1
@@ -938,6 +1108,10 @@
         },
         {
           "at": "2026-12-03T07:02:06.593382+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-03T07:57:06.008674+00:00",
           "source_count": 1
         }
       ],
@@ -979,10 +1153,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-02T21:42:15.809617+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-02T22:37:12.157493+00:00",
           "source_count": 1
         },
@@ -1024,6 +1194,10 @@
         },
         {
           "at": "2026-12-03T07:02:06.593382+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-03T07:57:06.008674+00:00",
           "source_count": 1
         }
       ],
@@ -1031,92 +1205,6 @@
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "poverty france election",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "092e046215a1",
-      "title": "17 killed in Indonesia’s Papua region in independence anniversary unrest",
-      "summary": "17 killed in Indonesia’s Papua region in independence anniversary unrest Al Jazeera",
-      "image": "",
-      "category": "World",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 41.5,
-      "published_at": "2026-12-03T02:48:00+00:00",
-      "source_count": 1,
-      "reasons": [
-        "significant public impact",
-        "reported fatalities"
-      ],
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNnV0YzhVUmg0ZFhQWjgzdmpkUjZIMEhuYnVRQnlpOVFxekdfX181Z19hVnV4M0ZmTlNNd1lSM2VKc0NuLUpjcktDVEQ2aTlxcmdDVzQ4Qm5DOVlTNmR1Mnp1MVYwTDlGTzd5RkVRclc0WndpVzhFX1FaeWo2SlJvSEp2MXlOZzR3c0RLcUJ5ZnkxRFcyLUVKNWloQkN5Q2VoVkR6WmFOdWk1TWxBeWctNnhR0gG3AUFVX3lxTE45bHFPV0otUGYxQ0tBc1FfOWt1cWMxZ0RxWVpGS2JNRW5JOEFLN1cyMFdiREVaN3JKZ2tId1BVblhLVkEwWE0xamdKbk50b0JQNzNteHNLYm9MMVJYV1NMZGo3ei02TG1ucW5PQmJmMVk1T2gyTmVSWDBFS3JpbWMyX0k1MzZGTkoxdU1takZLQXlqT0cwbGJ6dUpScEF6ckZTX2ZJY1VtS2tJSWc0aFNZSEtJTTljVQ?oc=5",
-          "published_at": "2026-12-02T16:18:16+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNnV0YzhVUmg0ZFhQWjgzdmpkUjZIMEhuYnVRQnlpOVFxekdfX181Z19hVnV4M0ZmTlNNd1lSM2VKc0NuLUpjcktDVEQ2aTlxcmdDVzQ4Qm5DOVlTNmR1Mnp1MVYwTDlGTzd5RkVRclc0WndpVzhFX1FaeWo2SlJvSEp2MXlOZzR3c0RLcUJ5ZnkxRFcyLUVKNWloQkN5Q2VoVkR6WmFOdWk1TWxBeWctNnhR0gG3AUFVX3lxTE45bHFPV0otUGYxQ0tBc1FfOWt1cWMxZ0RxWVpGS2JNRW5JOEFLN1cyMFdiREVaN3JKZ2tId1BVblhLVkEwWE0xamdKbk50b0JQNzNteHNLYm9MMVJYV1NMZGo3ei02TG1ucW5PQmJmMVk1T2gyTmVSWDBFS3JpbWMyX0k1MzZGTkoxdU1takZLQXlqT0cwbGJ6dUpScEF6ckZTX2ZJY1VtS2tJSWc0aFNZSEtJTTljVQ?oc=5",
-      "first_reported_at": "2026-12-02T16:08:30+00:00",
-      "update_count": 4,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-02T21:42:15.809617+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-02T22:37:12.157493+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-02T23:32:19.713636+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-03T00:27:05.047156+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-03T01:22:08.283090+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-03T02:17:25.020251+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-03T03:12:16.606990+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-03T04:07:12.705578+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-03T04:16:41.953348+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-03T05:12:27.826496+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-03T06:07:20.873685+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-03T07:02:06.593382+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "indonesia papua region",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -1146,8 +1234,8 @@
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss",
-          "published_at": "2026-12-03T00:00:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORy1nUXVuY3FRenVkclFPampWUFdqY096dXNkTUtORGthR2EtV1lOZl90WWNRQnVKSS1ZYUNFVkhtTjRyYVdnbVl2LW9HVnI5cnZlVzJzZUM2MEN0WDlldTQ0SVhxZjVpXzNKRXg1clFTQWRDbEVGVlp6WXowQVBzV3lLYXoxZ1FpbjJYZVBLeFFMZnE0bDdreENFVjNodkdJNWZuc3A3M3E4TEx6MzJIV0x0Yk7SAboBQVVfeXFMTjNQTWlLY21iNkFjaVpLZk8zSnRYS2p2cXAyUUJ3QzVNaVhXejhmMzl6VllUWlhjNWxWVEEtUFdNSENqWXlVOFNqMnFmQ3lmQ2lRY2J3TDMwM0FlelBBdDhNU2x3Z1Y3X2dURzRKOXZacjNlVEd1SmJpQWtkcEpydWxNMGxtcHVwazJ6MVE5SzQ1bGU1WDRQcFhrQTNmb1N3TTdKTHVQalM5S25IcFBHamxldXdLSlFCLTdR?oc=5",
+          "published_at": "2026-12-03T04:43:35+00:00",
           "paywalled": false
         }
       ],
@@ -1179,6 +1267,10 @@
         {
           "at": "2026-12-03T07:02:06.593382+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-03T07:57:06.008674+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1204,92 +1296,42 @@
       }
     },
     {
-      "id": "dddbd1aeb5f3",
-      "title": "Warren Buffett, investing titan who appealed to the masses, dies at 96",
-      "summary": "Warren Buffett, investing titan who appealed to the masses, dies at 96 Reuters",
+      "id": "7862ec1e6dce",
+      "title": "Conservatives win Spanish election; Van Hollen gains on Schumer in Senate; Over 370,000 displaced in Yemen",
+      "summary": "Conservatives win Spanish election; Van Hollen gains on Schumer in Senate; Over 370,000 displaced in Yemen Drop Site News",
       "image": "",
-      "category": "World",
+      "category": "Middle East",
       "importance": "Notable",
       "background_only": false,
-      "score": 40.5,
-      "published_at": "2026-12-02T04:33:36+00:00",
-      "source_count": 2,
+      "score": 40.1,
+      "published_at": "2026-11-30T15:25:42+00:00",
+      "source_count": 1,
       "reasons": [
         "high-impact event",
-        "2 trusted sources"
+        "large human impact"
       ],
       "sources": [
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPazVtUmdVX21SUkZxUzBrb096M2hMMUFwNk5fV29maElLSENEakZPZ0RNUy16UG1jcVo4QlZqcXA2bDhnZVdBSDNvOUVzUkoyelRiRkpCUFJ4TzMtZTZrRGRMRVJYQ2V2U2swWXVwSDdxYWc5Zkk3MTNSX1lUaFJGZzUyYWFmSlU2c0U2dng0aXAwQW8wcW5WQTd4NXNZbGsxSmYwN1Q3WnczaFFEanpKMklacXI?oc=5",
-          "published_at": "2026-12-02T00:06:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Axios",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUXNQWWZXM0VxWWM5WHIwdEVJMG5DbDI2VkVTbWg2RWVUM3ZVZWo5aVF1X1hEem9IRDhXcWlCZ2szcFVsaGZTc29CSXhxV3VackxNUzF3VzFIbm5YU2RjTGcxLTJzUnFVWUpMbW96Q091X08zZVFkWEw3ZW9GaHphRXB5cTBzVm04?oc=5",
-          "published_at": "2026-12-02T04:33:36+00:00",
+          "name": "Drop Site News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWG5PTUQyM1M5UHQzM2pRcDViSXNGUnZoY1Q5YzU2ckdGb3lyNWhqTU42TmZVNlphV0I0b0dmYjJ0Q21IZ3JzTEduUDMyTWI5Y01NZ05hZEE2OEJIM3dFT1Q1UERwVDdwRWR4LUdUQTFDVGQ2MnhRZTFneU9pa00xUS1NOXVxU1NzcXNPRk5wb0pLX2pYcmx0RGh5Tmc2dVE0VFVYMmVwMUM?oc=5",
+          "published_at": "2026-11-30T15:25:42+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPazVtUmdVX21SUkZxUzBrb096M2hMMUFwNk5fV29maElLSENEakZPZ0RNUy16UG1jcVo4QlZqcXA2bDhnZVdBSDNvOUVzUkoyelRiRkpCUFJ4TzMtZTZrRGRMRVJYQ2V2U2swWXVwSDdxYWc5Zkk3MTNSX1lUaFJGZzUyYWFmSlU2c0U2dng0aXAwQW8wcW5WQTd4NXNZbGsxSmYwN1Q3WnczaFFEanpKMklacXI?oc=5",
-      "first_reported_at": "2026-12-01T23:45:06+00:00",
-      "update_count": 13,
+      "lead_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWG5PTUQyM1M5UHQzM2pRcDViSXNGUnZoY1Q5YzU2ckdGb3lyNWhqTU42TmZVNlphV0I0b0dmYjJ0Q21IZ3JzTEduUDMyTWI5Y01NZ05hZEE2OEJIM3dFT1Q1UERwVDdwRWR4LUdUQTFDVGQ2MnhRZTFneU9pa00xUS1NOXVxU1NzcXNPRk5wb0pLX2pYcmx0RGh5Tmc2dVE0VFVYMmVwMUM?oc=5",
+      "first_reported_at": "2026-11-30T15:25:42+00:00",
+      "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-02T21:42:15.809617+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-12-02T22:37:12.157493+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-12-02T23:32:19.713636+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-12-03T00:27:05.047156+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-12-03T01:22:08.283090+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-12-03T02:17:25.020251+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-12-03T03:12:16.606990+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-12-03T04:07:12.705578+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-12-03T04:16:41.953348+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-12-03T05:12:27.826496+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-12-03T06:07:20.873685+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-12-03T07:02:06.593382+00:00",
-          "source_count": 2
+          "at": "2026-12-03T07:57:06.008674+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "warren buffett investing",
+        "search_query": "conservatives spanish van election",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -1332,25 +1374,84 @@
         {
           "at": "2026-12-03T07:02:06.593382+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-03T07:57:06.008674+00:00",
+          "source_count": 2
         }
       ],
       "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
+        "earlier_reporting": [
+          {
+            "title": "Moment of drone strike near Wildberries warehouse",
+            "source": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xSVhlOUItSk4wcERPOWV5eFNsY1lfdE9maEstLUNLM25QczR1bjRPYlQtTkJPd0Z0cWtIWkxDZ21UWFdVLXkwMnNfclRobXkydmYyZURXaw?oc=5",
+            "published_at": "2026-08-03T07:00:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-08-03T07:00:00+00:00",
         "search_query": "watch moment kyiv strike",
         "search_days": 730,
+        "searched_days": 180,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "410834ebb050",
+      "title": "Massive Southern California storm unleashes mudslides and widespread flooding",
+      "summary": "Massive Southern California storm unleashes mudslides and widespread flooding AP News",
+      "image": "",
+      "category": "US/Canada",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 38.1,
+      "published_at": "2026-12-02T15:39:03+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZzdIQUpXdmxJTGRnYUNGRklHX0I4UHBROE5RRVlUa2RZQUMyZ0s0dklPNkZBYkRXdmRKOEJ1elNDRWhuZHJ6elBrVzdlMko2bktvR3NQWUpSdFVOZVlkMUhQa1ZNenFsN1NvMlRlSFpKcmNGdzhLUWV2Y1RuWjJEYXZrVjl4QjkwcEFrRUdnVDc0dDlnOEd3b01GeFB4eUxSMlFJMnlwVVNuTzQ?oc=5",
+          "published_at": "2026-12-02T06:53:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZzdIQUpXdmxJTGRnYUNGRklHX0I4UHBROE5RRVlUa2RZQUMyZ0s0dklPNkZBYkRXdmRKOEJ1elNDRWhuZHJ6elBrVzdlMko2bktvR3NQWUpSdFVOZVlkMUhQa1ZNenFsN1NvMlRlSFpKcmNGdzhLUWV2Y1RuWjJEYXZrVjl4QjkwcEFrRUdnVDc0dDlnOEd3b01GeFB4eUxSMlFJMnlwVVNuTzQ?oc=5",
+      "first_reported_at": "2026-12-02T15:39:03+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-03T07:57:06.008674+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Powerful storm hits Southern California, spawning widespread flash floods",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQT0tGTzV0ejVPeThYSkNOMFhhcTl1dUc3Ul9OMmR6cVNubnNDMGV6ZEVRbkotRldKajB1amZTVlJ1VDZQdEhBLVllMHA1WmNfQWhUN24tMjg1d2JKNHg2WG5qUWswX3hwQXZJWVJnMGhISWJYY0NBNXFNUVFsbmczOV93eU92cTJabnU2V2w1Z0tjS3Y3QXlsZ1JnOFZTVFZpek5OWXQ5WEZYS0Y0XzRaYV80ajZGN2xNYkU0ZXhONUlPVGdUNU5malJTN1A?oc=5",
+            "published_at": "2026-12-01T20:19:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-01T20:19:00+00:00",
+        "search_query": "massive southern california flood",
+        "search_days": 730,
         "searched_days": 30,
-        "search_status": "searched"
+        "search_status": "matched"
       }
     }
   ],
   "watchlist": [],
   "context_archive": [
     {
-      "title": "Canada confirms government data stolen in cyberattack as Carney warns of AI threat",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQnNLZTZxT0pKd3J2T0R1bVMybF9HYWt0RllmMmRsM0lFTi05ZUZqSF92TlhSWkt6dmZTTzFYQThTa2NmczhPRkNPNU14cVdhY0E0NHpCWXVwTDdTb3BJVjFaakhrRmV4YXBuWExYcGZ0ZFE4ck5URU0tRFZLdWZFRnFMczJsdTJJNEU0Y2llcWh5cU01RkRXNV9aRkdLRWJ0WXV0cXVpSEZ4Y21URTNfRWJXa01IYllISXExTzVqTXFzR1dVU0pFcA?oc=5",
-      "published_at": "2026-12-01T22:46:00+00:00"
+      "title": "Years after Sandy Hook massacre, US Supreme Court case targets assault weapons ban",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYjNwZEJJU0hWWVZXTE45RjRVSEtvdmJ4MEVfaDRxZUhhcGNaQjBvVUlqZkxwRUNZRU1DckwtaENfWDJscm5IQndmUlpINmdacGFRazc5a3pKMUFWaUE2cG5jbjFJRFJpcGFHVnZCR1FpYWxJcE5udXBDekRCX0k0eW9vcnRic2RuRnVGb0lzc1RWNWVqOWFhaUt5MGdPbWRpWGhTZnNzcEM1UFpMWk9JUGtsOENMOWxSR3NwdmU5Y1gyeGtDUjc4ZHRR?oc=5",
+      "published_at": "2026-11-30T08:00:00+00:00"
     },
     {
       "title": "Hong Kong’s First Astronaut Joins Mission to China Space Station",
@@ -1383,16 +1484,16 @@
       "published_at": "2026-11-30T08:16:44+00:00"
     },
     {
-      "title": "Years after Sandy Hook massacre, US Supreme Court case targets assault weapons ban",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYjNwZEJJU0hWWVZXTE45RjRVSEtvdmJ4MEVfaDRxZUhhcGNaQjBvVUlqZkxwRUNZRU1DckwtaENfWDJscm5IQndmUlpINmdacGFRazc5a3pKMUFWaUE2cG5jbjFJRFJpcGFHVnZCR1FpYWxJcE5udXBDekRCX0k0eW9vcnRic2RuRnVGb0lzc1RWNWVqOWFhaUt5MGdPbWRpWGhTZnNzcEM1UFpMWk9JUGtsOENMOWxSR3NwdmU5Y1gyeGtDUjc4ZHRR?oc=5",
-      "published_at": "2026-11-30T08:00:00+00:00"
-    },
-    {
       "title": "Pakistani astronaut to board Shenzhou 24 and become the first foreigner on China's space station",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQenFsUWZUMFNoeXpOUXdEX0xad010OWlJemJJQl93YjBrcFhySkxxWVpackkxamQ3Q08yampBaXRtOFNhWVd1VHNjSklUSy1JWC1taUszYTdVbnJ2U2N5aWhmcVlpLVFLSjRQWGhNZS1ieTBpdjVuWG9MRkROWXNBV0YzSkdobnl2T1hwU0hUNThiREQtQWFsZXZHdWFVN2hp?oc=5",
       "published_at": "2026-11-06T08:00:00+00:00"
+    },
+    {
+      "title": "Pakistani astronaut becomes first foreigner to board China's Tiangong space station",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbUNDa1I5NlZaa2hiOFJGSHJlOHkyU3QtMEl0S2lvbGNlTWhJdGd6TzA3TV9VV0p2azc3OUZWeU0zLWtZbjZ3dlc5SXAxSklBbmlOeU5GcFdhMzZWbnJPTExMWG9KcElUOUotS3BGMDJmS2xVVV95MjFiYzdFTEcwOE1DU0tRY1ZmTzFHQ2pvYmFQUVY4dmRCb2tERDZZZV9IMWpLUTA0NXFNYnlwMm1UaTJyaXE2bThCMDRza1JDZlg?oc=5",
+      "published_at": "2026-11-25T09:18:00+00:00"
     },
     {
       "title": "Why has China sent the first Pakistani astronaut to space?",
@@ -1407,16 +1508,10 @@
       "published_at": "2026-11-26T10:58:00+00:00"
     },
     {
-      "title": "Pakistani astronaut returns to Earth after historic trip to China's space station",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazdOTy1xdWJWZ0hZVkUtc21uZG1YOFhQMVVNZ3c1VVgyRDJrWXNEWXR3R3gzYS1fOGk1RDNfeDZoMng5ODNuWG9fM1FPLUZuYmV4TVdlNkhpci16R2JwREdEMmhDcy1ZSWk5aEpkWGZYWVNMaTUxMmVza0JTU01ZN3JQT0RxTXotZVlSZmNKbUYwMzgybVJYQjI1V0U3YWd1eGdTQnFxOTh3YnlzbWlzZE5oZUFGQ3hNNzhGYjRTYw?oc=5",
-      "published_at": "2026-11-29T16:25:00+00:00"
-    },
-    {
-      "title": "Pakistani astronaut thanks China in Mandarin after returning from space mission",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81SG9VZTI4STg0Yl96ZVRiRlAxeElHdjJvSWFWcUs5akxiWWpBNEktZndCOW9od2NXWDNjN29IQjc3UzVMWFozRlhBOVFFUkRBb002THlYZS0?oc=5",
-      "published_at": "2026-11-30T10:40:54+00:00"
+      "title": "Pakistani and 2 Chinese astronauts return to Earth after China’s first space mission with foreigner",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ1BGZ1dwa2RrTmNzZ29LczdlY2V3RlhXemh4MVBvOWxDSDZvZVlzMTREOVZPUTBDMmdOeWJkV1FLMHNSZnd0RzF4c3hjSVVRVHZiNllnOGVBcUdRQkFGT0RMZWxpUXlLekV5ODVnUmVqZ2dJTHRXd3QwSWhqQ3JpdU9Hb053MV9kOFNHeDA4a2pWZnhnckdOTg?oc=5",
+      "published_at": "2026-11-30T00:23:00+00:00"
     },
     {
       "title": "Three killed, 36 injured in Houthi attacks on Saudi airports, Riyadh says",
@@ -1429,6 +1524,18 @@
       "source": "Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRUoyYnRtNnd0OXpFV2M3VjdGZ0dqdnk0dFp0NmVFMkoxTnAxU28wWXdKZVRRREJEN1Zra1ZpaUE1NmR5eXVjT1hTMTR1SDhNbnpDU0lPMHg2a2c4SjZHUmVrQjRzcE9YTHFfYS0xZ3dwcVdQQno1UHNmb0FUWEs2UjdGQUw?oc=5",
       "published_at": "2026-11-24T08:00:00+00:00"
+    },
+    {
+      "title": "Moment of drone strike near Wildberries warehouse",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xSVhlOUItSk4wcERPOWV5eFNsY1lfdE9maEstLUNLM25QczR1bjRPYlQtTkJPd0Z0cWtIWkxDZ21UWFdVLXkwMnNfclRobXkydmYyZURXaw?oc=5",
+      "published_at": "2026-08-03T07:00:00+00:00"
+    },
+    {
+      "title": "Powerful storm hits Southern California, spawning widespread flash floods",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQT0tGTzV0ejVPeThYSkNOMFhhcTl1dUc3Ul9OMmR6cVNubnNDMGV6ZEVRbkotRldKajB1amZTVlJ1VDZQdEhBLVllMHA1WmNfQWhUN24tMjg1d2JKNHg2WG5qUWswX3hwQXZJWVJnMGhISWJYY0NBNXFNUVFsbmczOV93eU92cTJabnU2V2w1Z0tjS3Y3QXlsZ1JnOFZTVFZpek5OWXQ5WEZYS0Y0XzRaYV80ajZGN2xNYkU0ZXhONUlPVGdUNU5malJTN1A?oc=5",
+      "published_at": "2026-12-01T20:19:00+00:00"
     },
     {
       "title": "Watch: Moment drone strike hits near Kyiv Opera House",
@@ -1527,6 +1634,12 @@
       "published_at": "2026-12-02T13:50:57+00:00"
     },
     {
+      "title": "Violent clashes in Indonesia's Papua region after independence anniversary protests leave 17 dead",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObEVOWWJfMU1CbU0wdnZmU3NiTnBEeU9mQURLM0g0Q3NLLWNtWGZodS1aOFlHeXZydEc0S19FOTNpOUFzbXBydUtwYjM1aXpVMzNaYmkxMFhhbW9wTUlNalU4T2xtS0duNHJ3Z1N1WVFoM2tJUllPLWVqVkRvLXNUYmZMaExoVGtTYVVsaTMwd1JPTnNxeFhURWtzUVV0ZUJhaUZndDZGNXpFVnZNZTR3ZWk5SQ?oc=5",
+      "published_at": "2026-12-02T13:21:00+00:00"
+    },
+    {
       "title": "Universal Credit back online six days after cyber attack hit DWP",
       "source": "BBC Technology",
       "url": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
@@ -1569,6 +1682,12 @@
       "published_at": "2026-12-01T23:45:06+00:00"
     },
     {
+      "title": "Canada confirms government data stolen in cyberattack as Carney warns of AI threat",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQnNLZTZxT0pKd3J2T0R1bVMybF9HYWt0RllmMmRsM0lFTi05ZUZqSF92TlhSWkt6dmZTTzFYQThTa2NmczhPRkNPNU14cVdhY0E0NHpCWXVwTDdTb3BJVjFaakhrRmV4YXBuWExYcGZ0ZFE4ck5URU0tRFZLdWZFRnFMczJsdTJJNEU0Y2llcWh5cU01RkRXNV9aRkdLRWJ0WXV0cXVpSEZ4Y21URTNfRWJXa01IYllISXExTzVqTXFzR1dVU0pFcA?oc=5",
+      "published_at": "2026-12-01T22:46:00+00:00"
+    },
+    {
       "title": "Officials vote to strip John Wayne’s name from California airport over actor’s racist comments",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX3NNNkVBcUluU2Joa1h4X3FmYUc5VWZrcGRfZUc3SFJhcW5tMXMwUHBCQkRuWU0xNUVqemc5aWgyVFlzLVVXaGl0QkdjalhFRE1yN2FkOTV4SThweDVoYUt0aUd3b2pNczA4NThuWTVqOHFwd3ZoemJneEQzUFBzNDVYX2RlbG1Kc2V2SlBVaTlZdXNrb3VBU2ZCSHNvZkd2YXlxQlM2WQ?oc=5",
@@ -1585,12 +1704,6 @@
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/heavy-rain-pummels-california-in-us-as-millions-face-flood-risk?traffic_source=rss",
       "published_at": "2026-12-01T20:49:37+00:00"
-    },
-    {
-      "title": "Powerful storm hits Southern California, spawning widespread flash floods",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQT0tGTzV0ejVPeThYSkNOMFhhcTl1dUc3Ul9OMmR6cVNubnNDMGV6ZEVRbkotRldKajB1amZTVlJ1VDZQdEhBLVllMHA1WmNfQWhUN24tMjg1d2JKNHg2WG5qUWswX3hwQXZJWVJnMGhISWJYY0NBNXFNUVFsbmczOV93eU92cTJabnU2V2w1Z0tjS3Y3QXlsZ1JnOFZTVFZpek5OWXQ5WEZYS0Y0XzRaYV80ajZGN2xNYkU0ZXhONUlPVGdUNU5malJTN1A?oc=5",
-      "published_at": "2026-12-01T20:19:00+00:00"
     },
     {
       "title": "UK ambassador residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
@@ -1893,10 +2006,22 @@
       "published_at": "2026-11-30T11:08:00+00:00"
     },
     {
+      "title": "Pakistani astronaut thanks China in Mandarin after returning from space mission",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81SG9VZTI4STg0Yl96ZVRiRlAxeElHdjJvSWFWcUs5akxiWWpBNEktZndCOW9od2NXWDNjN29IQjc3UzVMWFozRlhBOVFFUkRBb002THlYZS0?oc=5",
+      "published_at": "2026-11-30T10:40:54+00:00"
+    },
+    {
       "title": "Ex-Philippine leader Duterte pleads not guilty at ICC trial",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial?traffic_source=rss",
       "published_at": "2026-11-30T09:54:06+00:00"
+    },
+    {
+      "title": "Pakistani astronaut returns to Earth after historic trip to China's space station",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazdOTy1xdWJWZ0hZVkUtc21uZG1YOFhQMVVNZ3c1VVgyRDJrWXNEWXR3R3gzYS1fOGk1RDNfeDZoMng5ODNuWG9fM1FPLUZuYmV4TVdlNkhpci16R2JwREdEMmhDcy1ZSWk5aEpkWGZYWVNMaTUxMmVza0JTU01ZN3JQT0RxTXotZVlSZmNKbUYwMzgybVJYQjI1V0U3YWd1eGdTQnFxOTh3YnlzbWlzZE5oZUFGQ3hNNzhGYjRTYw?oc=5",
+      "published_at": "2026-11-30T08:34:12+00:00"
     },
     {
       "title": "Indonesia’s Prabowo claims former police chief wanted to ‘kill’ him",
@@ -1963,12 +2088,6 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQWFRM1Joa3JqWTMzSXBxMjFLQ3Vad3gzMXZqQ2dyanlMX2toWGJLbGpNTXF1eVRmeDFGd0F2MUc1VUg2TlpKOXpnUnYzcHlLTzlfYWdpZG90ajY3cXhjcUtZQmpXcXVKWDZLeFBkb2prUDlkdG9YN2ZfUnRJSFpGbzBqeU02czNOTGpTMHVVWUV6a25lRHNVT09hMUxHMURPUHpoa1RlcnrSAa4BQVVfeXFMTmdXUGZRX19qR2ZoWXBaTU53MV9KRTlobElBdUxXZ0lsbFMzVjRhQWh5Sk15WEZFN1VoOWJIMDlyREJGWVdsbERrdmxtSzdlZnUyaXlFOXd0VmhtUUFRY20wNDBxaERZOTBLamw2UThiUWVPdnNXb1ZjSjNsQkdmZDJiVWpwc2Ytbm00V01PZmpyYUJpdHF4cUQwTHhSeXFaWE5tSjRVRFVJWDlxQUxB?oc=5",
       "published_at": "2026-11-30T00:25:34+00:00"
-    },
-    {
-      "title": "Pakistani and 2 Chinese astronauts return to Earth after China’s first space mission with foreigner",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ1BGZ1dwa2RrTmNzZ29LczdlY2V3RlhXemh4MVBvOWxDSDZvZVlzMTREOVZPUTBDMmdOeWJkV1FLMHNSZnd0RzF4c3hjSVVRVHZiNllnOGVBcUdRQkFGT0RMZWxpUXlLekV5ODVnUmVqZ2dJTHRXd3QwSWhqQ3JpdU9Hb053MV9kOFNHeDA4a2pWZnhnckdOTg?oc=5",
-      "published_at": "2026-11-30T00:23:00+00:00"
     },
     {
       "title": "Watch Spain's Sánchez Resigns as Socialist Party Leader",
@@ -2679,12 +2798,6 @@
       "published_at": "2026-11-25T10:40:40+00:00"
     },
     {
-      "title": "Pakistani astronaut becomes first foreigner to board China's Tiangong space station",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbUNDa1I5NlZaa2hiOFJGSHJlOHkyU3QtMEl0S2lvbGNlTWhJdGd6TzA3TV9VV0p2azc3OUZWeU0zLWtZbjZ3dlc5SXAxSklBbmlOeU5GcFdhMzZWbnJPTExMWG9KcElUOUotS3BGMDJmS2xVVV95MjFiYzdFTEcwOE1DU0tRY1ZmTzFHQ2pvYmFQUVY4dmRCb2tERDZZZV9IMWpLUTA0NXFNYnlwMm1UaTJyaXE2bThCMDRza1JDZlg?oc=5",
-      "published_at": "2026-11-25T09:18:00+00:00"
-    },
-    {
       "title": "From stargazing to space: Pakistan watches its first astronaut take flight",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTlpJSC1pNHl1UjQwXzUwV0dtUnl6dElWcENYSkVPVFFKeWo1QkFEU1BfRHFDa2psOGhCWk5uNmNmb1B1aC04TWh2dU15WkNKbHFSeWtqOHJMLWlQQXRVbkZpeGlzaXI1Z2RfNVJMYkxkVGpPQ1RRSVRzMWJhY2pJek1yNi1kb1FpNUxDNVhyNkY3WjNnZ3B5aXQ5aTdhaDlHMEN1b2FhbGlmcmpYZ1B6QzYyem9ibW9mNzQ00gHAAUFVX3lxTE9aWjVRYVc5TnlPYm45bm96UnVlS0hhd095aGw2S1BSS2Vjaml6Q3U4RHpMWWZzb1VlSEZiWjczMEhoeDNMYjdMb3RTU25ZOGhLQ1N3V0doenJXTDZtZjFzeVNrd1g3R0JnWEVVVlItbDcwWGVOTFZKczNESUFkTmdwNlhJRGV0QlV2ajJhVXBJTUJTTDlNUHc1TlBRbTNiYmtkOVFYVXhaZUNvMWNIakh1QnZ5OGRwVF9TWW9nNi1vMw?oc=5",
@@ -3319,25 +3432,52 @@
     "154a564c7dd5": {
       "version": 4,
       "query": "nevada state police crash",
-      "at": "2026-12-03T07:02:06.593382+00:00",
+      "at": "2026-12-03T07:57:06.008674+00:00",
       "stage": 3,
       "matched": false,
-      "exhausted": false,
-      "searched_days": 365
+      "exhausted": true,
+      "searched_days": 730
     },
     "cc861ac9fff8": {
       "version": 4,
-      "query": "carney warns ai cyberattack",
-      "at": "2026-12-03T07:02:06.593382+00:00",
-      "stage": 0,
-      "matched": true,
+      "query": "canada carney ai cyberattack",
+      "at": "2026-12-03T07:57:06.008674+00:00",
+      "stage": 1,
+      "matched": false,
       "exhausted": false,
       "searched_days": 30
     },
     "19f58adcbd6a": {
       "version": 4,
       "query": "watch moment kyiv strike",
-      "at": "2026-12-03T07:02:06.593382+00:00",
+      "at": "2026-12-03T07:57:06.008674+00:00",
+      "stage": 1,
+      "matched": true,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "092e046215a1": {
+      "version": 4,
+      "query": "violent indonesia papua protest",
+      "at": "2026-12-03T07:57:06.008674+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "023408d39b6e": {
+      "version": 4,
+      "query": "eu ai anthropic safety",
+      "at": "2026-12-03T07:57:06.008674+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "410834ebb050": {
+      "version": 4,
+      "query": "massive southern california flood",
+      "at": "2026-12-03T07:57:06.008674+00:00",
       "stage": 1,
       "matched": false,
       "exhausted": false,
@@ -3347,15 +3487,6 @@
       "version": 4,
       "query": "brooklyn york dead",
       "at": "2026-12-03T05:12:27.826496+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "092e046215a1": {
-      "version": 4,
-      "query": "indonesia papua region",
-      "at": "2026-12-03T04:07:12.705578+00:00",
       "stage": 3,
       "matched": false,
       "exhausted": true,
