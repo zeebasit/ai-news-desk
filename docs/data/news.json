@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T01:22:08.283090+00:00",
+  "generated_at": "2026-12-03T02:17:25.020251+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -30,10 +30,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-02T15:17:17.869003+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-02T16:12:19.976274+00:00",
           "source_count": 1
@@ -76,6 +72,10 @@
         },
         {
           "at": "2026-12-03T01:22:08.283090+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-03T02:17:25.020251+00:00",
           "source_count": 1
         }
       ],
@@ -136,110 +136,16 @@
         {
           "at": "2026-12-03T01:22:08.283090+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-03T02:17:25.020251+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "german kyiv russian",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "8af2673ea3ff",
-      "title": "EU ministers urge global AI safety agreement after Anthropic warning",
-      "summary": "EU ministers urge global AI safety agreement after Anthropic warning Mezha.net",
-      "image": "",
-      "category": "Tech",
-      "importance": "Major",
-      "background_only": false,
-      "score": 55.3,
-      "published_at": "2026-12-01T10:51:40+00:00",
-      "source_count": 3,
-      "reasons": [
-        "high-impact event",
-        "frontier AI safety development"
-      ],
-      "sources": [
-        {
-          "name": "Mezha.net",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRFdNNUFkV2VQVlVkWUkzaXMwTWhuSDhuQjhqMUU2Nkd2SnZxc3BTLUpyZzNLS3lraVhhSE9oNXg2TGdRQ1QtbkltQUc5LWZGZ1dxZEtMR2dmQlZIclY0YkNIalZPU2R6YXJlUjBFdFMwVTRTaWRUOGY4SHVhdktmM3h3?oc=5",
-          "published_at": "2026-12-01T10:51:40+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "POLITICO.eu",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcmVCekdpRzNaQjdCUG5SeDNET0FBLUkxX19RV1V1N0ZKdmxTSEZkMUdfV1VmT0tQNFFmLVM3Vm9uX1pDUjhMRmFlS09fd1ZDUWJMelliT2tGUDVkNS1YWEpDaDY0R3R2XzRmVEstY1ZLUmVuTHNsVERWSnk5Z3lnd1QzYWRMaXVqUnlCekVFZlBjMzIwRzVkcWtyMTNnb3B4TktuQ2xkMA?oc=5",
-          "published_at": "2026-12-01T10:46:54+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVWszUVRSZWo0cFpKQ3J2a2JsQ2VydmRhSmoxd2J0WnRjcHpyRHR4TWJoYktWd01uNHNlOE4weGYxaEdwQjEzVlBndHNnd0ZyM2NhTnR3RjRkOWJpQ0JlelgwVGlZVmxxWWYyLVQtdXdUbDhIa1VZZ3haSGRYQlRoQmNZN1VkYWphVjNGdUR5VTZZUQ?oc=5",
-          "published_at": "2026-11-30T22:00:00+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRFdNNUFkV2VQVlVkWUkzaXMwTWhuSDhuQjhqMUU2Nkd2SnZxc3BTLUpyZzNLS3lraVhhSE9oNXg2TGdRQ1QtbkltQUc5LWZGZ1dxZEtMR2dmQlZIclY0YkNIalZPU2R6YXJlUjBFdFMwVTRTaWRUOGY4SHVhdktmM3h3?oc=5",
-      "first_reported_at": "2026-12-01T10:51:40+00:00",
-      "update_count": 8,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-02T15:17:17.869003+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-02T16:12:19.976274+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-02T17:07:37.800166+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-02T18:02:29.785101+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-02T18:57:27.691250+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-02T19:52:43.669293+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-02T20:47:15.368555+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-02T21:42:15.809617+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-02T22:37:12.157493+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-02T23:32:19.713636+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-03T00:27:05.047156+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-03T01:22:08.283090+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "eu ai anthropic safety",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -253,13 +159,13 @@
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 54.3,
+      "score": 55.3,
       "published_at": "2026-12-01T13:29:13+00:00",
       "source_count": 9,
       "reasons": [
         "significant public impact",
         "historic space milestone",
-        "leadership/governance change"
+        "rapid coverage growth"
       ],
       "sources": [
         {
@@ -275,9 +181,9 @@
           "paywalled": false
         },
         {
-          "name": "Nature World News",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMXZSdFpZZ3pvVDJZUWZ2NjRBdm1JUVQ5SzIwdnVVNWR0LUF0cHVfYkVVMGpQS2N1MGhpaWdhUkJobmY5NmE0d24zR2ZCSDlzcnN6cEFyandvS2RNek9vTnppbWxpeGEtdmREXzFvOHFDYXVmMFlabVllNUhINlZTanRRVXRfWTgzbktMQTJRblliYVJPcjRnZFR6N19NTGh3RzVnTG5DLUtiMUZKOWFsVW1UbXh2YVpCR3BWejdmd25MZURGelcwRmQ1RXpBMy1CSjhyUW5WbDl1Q1BvM05j?oc=5",
-          "published_at": "2026-11-30T18:27:11+00:00",
+          "name": "The American Bazaar",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeEp0Y1pGb18xOFNabGtYUmtodDNBMFR6THROZjFnRThPQUNIRWZzb3FkVVctMHpveFBJOHBUbnB6dlJCVDJ5UFkxLWdocmUyNG9jNXZ4b0kyTWtMcUVPaHJLZEFlUmJRLWtGQVFWSXFpRUtGcWlBWjBjOXVUcXdMR0N6Y0ROUUkyZWptaFc4d2JWQnc1TEM3Z05IQnJKR0Y4a1dTQ3ZUeUQ?oc=5",
+          "published_at": "2026-11-30T18:49:09+00:00",
           "paywalled": false
         },
         {
@@ -287,8 +193,8 @@
           "paywalled": false
         },
         {
-          "name": "WBZ NewsRadio 1030",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPOHZoMGxtMTdTcm5fUjAwN3FfVGxlMV9QUG1TLXhPd0NQNlNhZTUzd3h5OG5ucWtSQmNqMzdHS0JqdG5QbG1kZDB3aVZ3Yk1zeDlSUnNtcU1uUkZwcGNHWGdpbkM3Z0x3al9oYmtoVVRDdGpLSkMyYmd4Sjg0UVRQZ3MyTkRCclZHVHpPZXRhcTN3SGJsTnotZTJWSjlOQjVyVGpWWG0yX2hReDFsNUstNktJdDFXczNUMjhFNFo5ejB0Sl9OSjVlNEZ6VXdvYlZmaWtKQXBHLWpFZlBxSGc?oc=5",
+          "name": "1490 WMRN",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRktaVzhMcTFxSTBIa3hrVDdfYmd3Zm84SkRERzJiUFhYdWtUQnN4ZVZ4ajlGRGEtcnota1FLSmlNeTFOM0UzX1A1YVhoazJfVEgyLU14Y1BnRVRIcldGMlVSR2Y2NlQyejBHaTRIVTlWWXlPTHdRdHJrYlg5dXd3YThYb0ZHRnhwZDBnVnJQamxIdzVrTlJwZ1QtLXlQVUQyS3VabGtqT3Y?oc=5",
           "published_at": "2026-11-30T10:23:00+00:00",
           "paywalled": false
         },
@@ -313,13 +219,14 @@
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWEFhaGRaYkU4S3NzRDVjWHh6MkpKMEh2aHV5NUJmRlJCT2VXWW1JSWRWaHR3ZkhXMlR1S3lEcmNuYWNNZGJBUlRoUzhVSDRPVVNYS3VTS21aWHVmdnV1cmcteTZVRmNYTzd1aUNreV9Qa0FuTTFGNjZFa3JpcEJZbHJZb0h5VURFZlpXNDRhbmhtVENiRXNjWlNvVHdCc2RyamxwRmpkNm1Dc1FpR2lvMW1ld1dmb056eDFF?oc=5",
       "first_reported_at": "2026-11-30T00:23:00+00:00",
-      "update_count": 26,
+      "update_count": 27,
       "updated": true,
+      "coverage_momentum": {
+        "new_sources": 2,
+        "hours": 2.75,
+        "bonus": 6.0
+      },
       "coverage_history": [
-        {
-          "at": "2026-12-02T15:17:17.869003+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-12-02T16:12:19.976274+00:00",
           "source_count": 2
@@ -362,6 +269,10 @@
         },
         {
           "at": "2026-12-03T01:22:08.283090+00:00",
+          "source_count": 9
+        },
+        {
+          "at": "2026-12-03T02:17:25.020251+00:00",
           "source_count": 9
         }
       ],
@@ -406,49 +317,76 @@
       }
     },
     {
-      "id": "82a49266cff4",
-      "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
-      "summary": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb6d/live/f2740e40-ee81-11f1-a647-5d854ff6b6ff.jpg",
-      "category": "US/Canada",
+      "id": "8af2673ea3ff",
+      "title": "EU ministers urge global AI safety agreement after Anthropic warning",
+      "summary": "EU ministers urge global AI safety agreement after Anthropic warning Mezha.net",
+      "image": "",
+      "category": "Tech",
       "importance": "Major",
       "background_only": false,
-      "score": 52.0,
-      "published_at": "2026-12-02T23:01:50+00:00",
+      "score": 55.3,
+      "published_at": "2026-12-01T10:51:40+00:00",
       "source_count": 3,
       "reasons": [
         "high-impact event",
-        "3 trusted sources",
-        "rapid cross-source coverage"
+        "frontier AI safety development"
       ],
       "sources": [
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZmVaejZwYVViZGlvN1hvNjZEMFNyLUh4Q3l4LU1ySE9taE9XT3FmeFRuMHhmVWd1NXF4cXNpTG5PcnhTeEhaQ2FmdlpSNG5tb0U3UG1wNE90cC1WOXcxT0VCaWpCR2dPOWZZWWdldFJPVk4tUUlzTTRTaUVZRlBqYndmcEdzZklvXzFvOGtyaTFGa1FOX2Zyc3gzODJNeXZ4eDNKYWZVZw?oc=5",
-          "published_at": "2026-12-02T21:43:50+00:00",
+          "name": "Mezha.net",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRFdNNUFkV2VQVlVkWUkzaXMwTWhuSDhuQjhqMUU2Nkd2SnZxc3BTLUpyZzNLS3lraVhhSE9oNXg2TGdRQ1QtbkltQUc5LWZGZ1dxZEtMR2dmQlZIclY0YkNIalZPU2R6YXJlUjBFdFMwVTRTaWRUOGY4SHVhdktmM3h3?oc=5",
+          "published_at": "2026-12-01T10:51:40+00:00",
           "paywalled": false
         },
         {
-          "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYkFYeVZuZ0hmRDNZTEZZeWZtNmJVdml5X19TaC1Mamo4UlZUdW16dkIwUVpyV0pJWnZQczRQSVl2c3JXMGhvbmdyVlBVRGJfQ1dBTjZwYURQLWZ3MWlhZ3d1MHdhTGhBbS1JSHNCNXFpU0IzcXQxd1RocWZZTGp6b2FLRE8xYVBBTnFJZ05FZGxrQzFWdF95czlaUDI4QWVCd1FFLWhWclNCS3NO?oc=5",
-          "published_at": "2026-12-02T20:31:44+00:00",
-          "paywalled": true
+          "name": "POLITICO.eu",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcmVCekdpRzNaQjdCUG5SeDNET0FBLUkxX19RV1V1N0ZKdmxTSEZkMUdfV1VmT0tQNFFmLVM3Vm9uX1pDUjhMRmFlS09fd1ZDUWJMelliT2tGUDVkNS1YWEpDaDY0R3R2XzRmVEstY1ZLUmVuTHNsVERWSnk5Z3lnd1QzYWRMaXVqUnlCekVFZlBjMzIwRzVkcWtyMTNnb3B4TktuQ2xkMA?oc=5",
+          "published_at": "2026-12-01T10:46:54+00:00",
+          "paywalled": false
         },
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-02T23:01:50+00:00",
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVWszUVRSZWo0cFpKQ3J2a2JsQ2VydmRhSmoxd2J0WnRjcHpyRHR4TWJoYktWd01uNHNlOE4weGYxaEdwQjEzVlBndHNnd0ZyM2NhTnR3RjRkOWJpQ0JlelgwVGlZVmxxWWYyLVQtdXdUbDhIa1VZZ3haSGRYQlRoQmNZN1VkYWphVjNGdUR5VTZZUQ?oc=5",
+          "published_at": "2026-11-30T22:00:00+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
-      "first_reported_at": "2026-12-02T22:20:42+00:00",
-      "update_count": 2,
-      "updated": true,
+      "lead_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRFdNNUFkV2VQVlVkWUkzaXMwTWhuSDhuQjhqMUU2Nkd2SnZxc3BTLUpyZzNLS3lraVhhSE9oNXg2TGdRQ1QtbkltQUc5LWZGZ1dxZEtMR2dmQlZIclY0YkNIalZPU2R6YXJlUjBFdFMwVTRTaWRUOGY4SHVhdktmM3h3?oc=5",
+      "first_reported_at": "2026-12-01T10:51:40+00:00",
+      "update_count": 8,
+      "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-02T22:37:12.157493+00:00",
+          "at": "2026-12-02T16:12:19.976274+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-02T17:07:37.800166+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-02T18:02:29.785101+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-02T18:57:27.691250+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-02T19:52:43.669293+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-02T20:47:15.368555+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-02T21:42:15.809617+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-02T22:37:12.157493+00:00",
+          "source_count": 3
         },
         {
           "at": "2026-12-02T23:32:19.713636+00:00",
@@ -456,27 +394,24 @@
         },
         {
           "at": "2026-12-03T00:27:05.047156+00:00",
-          "source_count": 2
+          "source_count": 3
         },
         {
           "at": "2026-12-03T01:22:08.283090+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-03T02:17:25.020251+00:00",
+          "source_count": 3
         }
       ],
       "context": {
-        "earlier_reporting": [
-          {
-            "title": "Years after Sandy Hook massacre, US Supreme Court case targets assault weapons ban",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYjNwZEJJU0hWWVZXTE45RjRVSEtvdmJ4MEVfaDRxZUhhcGNaQjBvVUlqZkxwRUNZRU1DckwtaENfWDJscm5IQndmUlpINmdacGFRazc5a3pKMUFWaUE2cG5jbjFJRFJpcGFHVnZCR1FpYWxJcE5udXBDekRCX0k0eW9vcnRic2RuRnVGb0lzc1RWNWVqOWFhaUt5MGdPbWRpWGhTZnNzcEM1UFpMWk9JUGtsOENMOWxSR3NwdmU5Y1gyeGtDUjc4ZHRR?oc=5",
-            "published_at": "2026-11-30T08:00:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-11-30T08:00:00+00:00",
-        "search_query": "us supreme court",
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "eu ai anthropic safety",
         "search_days": 730,
-        "searched_days": 30,
-        "search_status": "matched"
+        "searched_days": 730,
+        "search_status": "searched"
       }
     },
     {
@@ -522,6 +457,10 @@
         {
           "at": "2026-12-03T01:22:08.283090+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-03T02:17:25.020251+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -561,10 +500,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-02T15:17:17.869003+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-02T16:12:19.976274+00:00",
           "source_count": 1
@@ -607,6 +542,10 @@
         },
         {
           "at": "2026-12-03T01:22:08.283090+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-03T02:17:25.020251+00:00",
           "source_count": 1
         }
       ],
@@ -648,10 +587,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-02T15:17:17.869003+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-02T16:12:19.976274+00:00",
           "source_count": 1
         },
@@ -694,12 +629,58 @@
         {
           "at": "2026-12-03T01:22:08.283090+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-03T02:17:25.020251+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "bae systems us",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "ee09818186de",
+      "title": "Pakistan's PM congratulates astronauts on historic space mission",
+      "summary": "Pakistan's PM congratulates astronauts on historic space mission CGTN",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 46.8,
+      "published_at": "2026-11-30T12:41:41+00:00",
+      "source_count": 1,
+      "reasons": [
+        "significant public impact",
+        "historic space milestone"
+      ],
+      "sources": [
+        {
+          "name": "CGTN",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWGtJa2ItM0E4bEZrWW5remJFNl9LSFJ2dDQyZGxEck1zTG5HTlFuQmgxczFfclQ1Q1NVQnpPRGdDbWRzRE8wUUNxRVdneFBUSUFXUFl1RS1JT1dVS1BIX0RmeTNfdU1iWVdMYWpLaVZTaTR1TlRyX2hFNU9BZG0waVNYRXhLYzRRT3RqYmEyUmdzQlhXVm80TjMweGhwcm8wa3NRenBWY0xvRUpyZE1tdkQyMlF2QW5ub19mMGxn?oc=5",
+          "published_at": "2026-11-30T12:41:41+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWGtJa2ItM0E4bEZrWW5remJFNl9LSFJ2dDQyZGxEck1zTG5HTlFuQmgxczFfclQ1Q1NVQnpPRGdDbWRzRE8wUUNxRVdneFBUSUFXUFl1RS1JT1dVS1BIX0RmeTNfdU1iWVdMYWpLaVZTaTR1TlRyX2hFNU9BZG0waVNYRXhLYzRRT3RqYmEyUmdzQlhXVm80TjMweGhwcm8wa3NRenBWY0xvRUpyZE1tdkQyMlF2QW5ub19mMGxn?oc=5",
+      "first_reported_at": "2026-11-30T12:41:41+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-03T02:17:25.020251+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "pakistan pm congratulates",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -751,6 +732,10 @@
         },
         {
           "at": "2026-12-03T01:22:08.283090+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-03T02:17:25.020251+00:00",
           "source_count": 1
         }
       ],
@@ -854,10 +839,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-02T15:17:17.869003+00:00",
-          "source_count": 5
-        },
-        {
           "at": "2026-12-02T16:12:19.976274+00:00",
           "source_count": 6
         },
@@ -900,6 +881,10 @@
         {
           "at": "2026-12-03T01:22:08.283090+00:00",
           "source_count": 5
+        },
+        {
+          "at": "2026-12-03T02:17:25.020251+00:00",
+          "source_count": 5
         }
       ],
       "context": {
@@ -939,10 +924,6 @@
       "update_count": 1,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-02T15:17:17.869003+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-02T16:12:19.976274+00:00",
           "source_count": 1
@@ -985,6 +966,10 @@
         },
         {
           "at": "2026-12-03T01:22:08.283090+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-03T02:17:25.020251+00:00",
           "source_count": 1
         }
       ],
@@ -1064,6 +1049,10 @@
         {
           "at": "2026-12-03T01:22:08.283090+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-03T02:17:25.020251+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1072,54 +1061,6 @@
         "search_query": "poverty france election",
         "search_days": 730,
         "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "5a4dd3a42509",
-      "title": "Iran war live: Tehran threatens to hit regional energy hubs if attacked",
-      "summary": "A senior Iranian military official says Tehran will destroy regional energy hubs if its facilities face attacks.",
-      "image": "",
-      "category": "Middle East",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 42.2,
-      "published_at": "2026-12-03T00:00:00+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeUswaU10bzFLcVFiUXB4MEtidi1ZOWs0Wk03c0xvYVIzd3V1U1NLMEVvQVpDcUlXYzAwUmkweDQzSy1JX24xLWpBUG00LVE5OWZMWE5HaG5NVzZVQ3pYRDZWYlRFTWV1eEtkQThldGNEWnktOTRxYUZ6WE1iWDJXakVMZWpxaGFsRGthNWxNWjh6aXRPN1lxNHVxSy15MERJZVR6czZmSjRkZHVucmZORWJBaEJuLXhMUlNETjJyV281ZXh2YURmRC1uY1V6QQ?oc=5",
-          "published_at": "2026-12-02T19:03:44+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss",
-          "published_at": "2026-12-03T00:00:00+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss",
-      "first_reported_at": "2026-12-03T00:00:00+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-03T01:22:08.283090+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "iran tehran war",
-        "search_days": 730,
-        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -1155,7 +1096,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOenkxb3FYTU9Ddk1lVWdVWjhDVEpIRjhSb2drbmEwZEJOaUVUN2FSN09nbnhhYk13TGRBR0tzNl95bS0yS1JuZzVLYUh0NEFYZEZIUWZnS3JRNm1sN2JRb3BmbHFDSGc5WlFVZzhvSTFoV1dmMXFOR0xWM1A2aVFfZVUyTllqSzFWa01fbzRkeFF2UmxJdnd0VkJGS2hlekFEclNDdk9ucWVDbEcwTjdQbmlXZVFsa2phbXdRVy0tcG0?oc=5",
       "first_reported_at": "2026-12-02T20:22:40+00:00",
       "update_count": 2,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-02T20:47:15.368555+00:00",
@@ -1179,6 +1120,10 @@
         },
         {
           "at": "2026-12-03T01:22:08.283090+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-03T02:17:25.020251+00:00",
           "source_count": 2
         }
       ],
@@ -1217,7 +1162,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNnV0YzhVUmg0ZFhQWjgzdmpkUjZIMEhuYnVRQnlpOVFxekdfX181Z19hVnV4M0ZmTlNNd1lSM2VKc0NuLUpjcktDVEQ2aTlxcmdDVzQ4Qm5DOVlTNmR1Mnp1MVYwTDlGTzd5RkVRclc0WndpVzhFX1FaeWo2SlJvSEp2MXlOZzR3c0RLcUJ5ZnkxRFcyLUVKNWloQkN5Q2VoVkR6WmFOdWk1TWxBeWctNnhR0gG3AUFVX3lxTE45bHFPV0otUGYxQ0tBc1FfOWt1cWMxZ0RxWVpGS2JNRW5JOEFLN1cyMFdiREVaN3JKZ2tId1BVblhLVkEwWE0xamdKbk50b0JQNzNteHNLYm9MMVJYV1NMZGo3ei02TG1ucW5PQmJmMVk1T2gyTmVSWDBFS3JpbWMyX0k1MzZGTkoxdU1takZLQXlqT0cwbGJ6dUpScEF6ckZTX2ZJY1VtS2tJSWc0aFNZSEtJTTljVQ?oc=5",
       "first_reported_at": "2026-12-02T16:08:30+00:00",
       "update_count": 3,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-02T17:07:37.800166+00:00",
@@ -1258,6 +1203,10 @@
         {
           "at": "2026-12-03T01:22:08.283090+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-03T02:17:25.020251+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1265,7 +1214,7 @@
         "coverage_from": null,
         "search_query": "indonesia papua region",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -1326,6 +1275,10 @@
         {
           "at": "2026-12-03T01:22:08.283090+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-03T02:17:25.020251+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1379,10 +1332,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-02T15:17:17.869003+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-02T16:12:19.976274+00:00",
           "source_count": 3
         },
@@ -1425,6 +1374,10 @@
         {
           "at": "2026-12-03T01:22:08.283090+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-03T02:17:25.020251+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -1434,6 +1387,77 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
+      }
+    },
+    {
+      "id": "82a49266cff4",
+      "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+      "summary": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb6d/live/f2740e40-ee81-11f1-a647-5d854ff6b6ff.jpg",
+      "category": "US/Canada",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 39.6,
+      "published_at": "2026-12-02T23:01:50+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZmVaejZwYVViZGlvN1hvNjZEMFNyLUh4Q3l4LU1ySE9taE9XT3FmeFRuMHhmVWd1NXF4cXNpTG5PcnhTeEhaQ2FmdlpSNG5tb0U3UG1wNE90cC1WOXcxT0VCaWpCR2dPOWZZWWdldFJPVk4tUUlzTTRTaUVZRlBqYndmcEdzZklvXzFvOGtyaTFGa1FOX2Zyc3gzODJNeXZ4eDNKYWZVZw?oc=5",
+          "published_at": "2026-12-02T21:43:50+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-02T23:01:50+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+      "first_reported_at": "2026-12-02T22:20:42+00:00",
+      "update_count": 2,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-02T22:37:12.157493+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-02T23:32:19.713636+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-03T00:27:05.047156+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-03T01:22:08.283090+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-03T02:17:25.020251+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Years after Sandy Hook massacre, US Supreme Court case targets assault weapons ban",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYjNwZEJJU0hWWVZXTE45RjRVSEtvdmJ4MEVfaDRxZUhhcGNaQjBvVUlqZkxwRUNZRU1DckwtaENfWDJscm5IQndmUlpINmdacGFRazc5a3pKMUFWaUE2cG5jbjFJRFJpcGFHVnZCR1FpYWxJcE5udXBDekRCX0k0eW9vcnRic2RuRnVGb0lzc1RWNWVqOWFhaUt5MGdPbWRpWGhTZnNzcEM1UFpMWk9JUGtsOENMOWxSR3NwdmU5Y1gyeGtDUjc4ZHRR?oc=5",
+            "published_at": "2026-11-30T08:00:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-11-30T08:00:00+00:00",
+        "search_query": "us supreme court",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
       }
     },
     {
@@ -1471,10 +1495,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-02T15:17:17.869003+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-02T16:12:19.976274+00:00",
           "source_count": 2
         },
@@ -1516,6 +1536,10 @@
         },
         {
           "at": "2026-12-03T01:22:08.283090+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-03T02:17:25.020251+00:00",
           "source_count": 2
         }
       ],
@@ -1569,12 +1593,6 @@
       "published_at": "2026-11-30T08:16:44+00:00"
     },
     {
-      "title": "Years after Sandy Hook massacre, US Supreme Court case targets assault weapons ban",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYjNwZEJJU0hWWVZXTE45RjRVSEtvdmJ4MEVfaDRxZUhhcGNaQjBvVUlqZkxwRUNZRU1DckwtaENfWDJscm5IQndmUlpINmdacGFRazc5a3pKMUFWaUE2cG5jbjFJRFJpcGFHVnZCR1FpYWxJcE5udXBDekRCX0k0eW9vcnRic2RuRnVGb0lzc1RWNWVqOWFhaUt5MGdPbWRpWGhTZnNzcEM1UFpMWk9JUGtsOENMOWxSR3NwdmU5Y1gyeGtDUjc4ZHRR?oc=5",
-      "published_at": "2026-11-30T08:00:00+00:00"
-    },
-    {
       "title": "Pakistani astronaut to board Shenzhou 24 and become the first foreigner on China's space station",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQenFsUWZUMFNoeXpOUXdEX0xad010OWlJemJJQl93YjBrcFhySkxxWVpackkxamQ3Q08yampBaXRtOFNhWVd1VHNjSklUSy1JWC1taUszYTdVbnJ2U2N5aWhmcVlpLVFLSjRQWGhNZS1ieTBpdjVuWG9MRkROWXNBV0YzSkdobnl2T1hwU0hUNThiREQtQWFsZXZHdWFVN2hp?oc=5",
@@ -1603,6 +1621,12 @@
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81SG9VZTI4STg0Yl96ZVRiRlAxeElHdjJvSWFWcUs5akxiWWpBNEktZndCOW9od2NXWDNjN29IQjc3UzVMWFozRlhBOVFFUkRBb002THlYZS0?oc=5",
       "published_at": "2026-11-30T10:40:54+00:00"
+    },
+    {
+      "title": "Years after Sandy Hook massacre, US Supreme Court case targets assault weapons ban",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYjNwZEJJU0hWWVZXTE45RjRVSEtvdmJ4MEVfaDRxZUhhcGNaQjBvVUlqZkxwRUNZRU1DckwtaENfWDJscm5IQndmUlpINmdacGFRazc5a3pKMUFWaUE2cG5jbjFJRFJpcGFHVnZCR1FpYWxJcE5udXBDekRCX0k0eW9vcnRic2RuRnVGb0lzc1RWNWVqOWFhaUt5MGdPbWRpWGhTZnNzcEM1UFpMWk9JUGtsOENMOWxSR3NwdmU5Y1gyeGtDUjc4ZHRR?oc=5",
+      "published_at": "2026-11-30T08:00:00+00:00"
     },
     {
       "title": "Conservative and far-right parties win Spain’s national election, defeating Sánchez",
@@ -3481,11 +3505,11 @@
     "092e046215a1": {
       "version": 4,
       "query": "indonesia papua region",
-      "at": "2026-12-03T01:22:08.283090+00:00",
-      "stage": 1,
+      "at": "2026-12-03T02:17:25.020251+00:00",
+      "stage": 2,
       "matched": false,
       "exhausted": false,
-      "searched_days": 30
+      "searched_days": 180
     },
     "5a4dd3a42509": {
       "version": 4,
