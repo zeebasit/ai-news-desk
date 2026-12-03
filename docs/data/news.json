@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T14:22:18.154579+00:00",
+  "generated_at": "2026-12-03T15:17:27.186738+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -30,10 +30,6 @@
       "update_count": 2,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-03T04:16:41.953348+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-03T05:12:27.826496+00:00",
           "source_count": 1
@@ -77,6 +73,10 @@
         {
           "at": "2026-12-03T14:22:18.154579+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-03T15:17:27.186738+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -97,7 +97,7 @@
       "importance": "Major",
       "background_only": false,
       "score": 58.0,
-      "published_at": "2026-12-03T12:30:00+00:00",
+      "published_at": "2026-12-03T14:50:00+00:00",
       "source_count": 4,
       "reasons": [
         "high-impact event",
@@ -132,7 +132,7 @@
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVjltMDJUaWhyeXB1TEljUTR5NWFwcEhZb2c5OU1PRlVQYkwtSzNaVzB4WEhEYzlOS0I2OFozU3E1NmRiY1lWd09GUXp3Wkdwb05QSW1VN2MtVEhRY282ZzhNWWdoTVRkX0kxRFRQY2Jqa3FqNWtuT2F6ZGp1b1NRcGMwYjZOTFFVbkE?oc=5",
       "first_reported_at": "2026-12-03T06:52:32+00:00",
-      "update_count": 5,
+      "update_count": 6,
       "updated": true,
       "coverage_history": [
         {
@@ -161,6 +161,10 @@
         },
         {
           "at": "2026-12-03T14:22:18.154579+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-03T15:17:27.186738+00:00",
           "source_count": 4
         }
       ],
@@ -244,12 +248,159 @@
         {
           "at": "2026-12-03T14:22:18.154579+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-03T15:17:27.186738+00:00",
+          "source_count": 3
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "eu ai anthropic safety",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "8b041a734392",
+      "title": "Crypto market value plunges below $2 trillion after big tech encryption warning",
+      "summary": "Crypto market value plunges below $2 trillion after big tech encryption warning Reuters",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 54.2,
+      "published_at": "2026-12-03T14:19:37+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "major market-value change"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5",
+          "published_at": "2026-12-03T07:36:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5",
+      "first_reported_at": "2026-12-03T12:27:03+00:00",
+      "update_count": 2,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-12-03T13:27:28.557124+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-03T14:22:18.154579+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-03T15:17:27.186738+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "crypto market value",
+        "search_days": 730,
+        "searched_days": 365,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "092e046215a1",
+      "title": "Violent clashes in Indonesia's Papua region after independence anniversary protests leave 17 dead",
+      "summary": "Violent clashes in Indonesia's Papua region after independence anniversary protests leave 17 dead AP News",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 53.5,
+      "published_at": "2026-12-03T02:48:00+00:00",
+      "source_count": 2,
+      "reasons": [
+        "significant public impact",
+        "reported fatalities",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObEVOWWJfMU1CbU0wdnZmU3NiTnBEeU9mQURLM0g0Q3NLLWNtWGZodS1aOFlHeXZydEc0S19FOTNpOUFzbXBydUtwYjM1aXpVMzNaYmkxMFhhbW9wTUlNalU4T2xtS0duNHJ3Z1N1WVFoM2tJUllPLWVqVkRvLXNUYmZMaExoVGtTYVVsaTMwd1JPTnNxeFhURWtzUVV0ZUJhaUZndDZGNXpFVnZNZTR3ZWk5SQ?oc=5",
+          "published_at": "2026-12-02T13:21:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNnV0YzhVUmg0ZFhQWjgzdmpkUjZIMEhuYnVRQnlpOVFxekdfX181Z19hVnV4M0ZmTlNNd1lSM2VKc0NuLUpjcktDVEQ2aTlxcmdDVzQ4Qm5DOVlTNmR1Mnp1MVYwTDlGTzd5RkVRclc0WndpVzhFX1FaeWo2SlJvSEp2MXlOZzR3c0RLcUJ5ZnkxRFcyLUVKNWloQkN5Q2VoVkR6WmFOdWk1TWxBeWctNnhR0gG3AUFVX3lxTE45bHFPV0otUGYxQ0tBc1FfOWt1cWMxZ0RxWVpGS2JNRW5JOEFLN1cyMFdiREVaN3JKZ2tId1BVblhLVkEwWE0xamdKbk50b0JQNzNteHNLYm9MMVJYV1NMZGo3ei02TG1ucW5PQmJmMVk1T2gyTmVSWDBFS3JpbWMyX0k1MzZGTkoxdU1takZLQXlqT0cwbGJ6dUpScEF6ckZTX2ZJY1VtS2tJSWc0aFNZSEtJTTljVQ?oc=5",
+          "published_at": "2026-12-02T16:18:16+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObEVOWWJfMU1CbU0wdnZmU3NiTnBEeU9mQURLM0g0Q3NLLWNtWGZodS1aOFlHeXZydEc0S19FOTNpOUFzbXBydUtwYjM1aXpVMzNaYmkxMFhhbW9wTUlNalU4T2xtS0duNHJ3Z1N1WVFoM2tJUllPLWVqVkRvLXNUYmZMaExoVGtTYVVsaTMwd1JPTnNxeFhURWtzUVV0ZUJhaUZndDZGNXpFVnZNZTR3ZWk5SQ?oc=5",
+      "first_reported_at": "2026-12-02T16:08:30+00:00",
+      "update_count": 6,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-03T05:12:27.826496+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-03T06:07:20.873685+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-03T07:02:06.593382+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-03T07:57:06.008674+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-03T08:52:07.411606+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-03T09:47:06.547302+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-03T10:42:27.744727+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-03T11:37:33.281795+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-03T12:32:31.449932+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-03T13:27:28.557124+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-03T14:22:18.154579+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-03T15:17:27.186738+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "violent indonesia papua protest",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -263,13 +414,12 @@
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 54.3,
+      "score": 49.3,
       "published_at": "2026-12-01T13:29:13+00:00",
       "source_count": 4,
       "reasons": [
         "significant public impact",
-        "historic space milestone",
-        "leadership/governance change"
+        "historic space milestone"
       ],
       "sources": [
         {
@@ -285,9 +435,9 @@
           "paywalled": false
         },
         {
-          "name": "Nature World News",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMXZSdFpZZ3pvVDJZUWZ2NjRBdm1JUVQ5SzIwdnVVNWR0LUF0cHVfYkVVMGpQS2N1MGhpaWdhUkJobmY5NmE0d24zR2ZCSDlzcnN6cEFyandvS2RNek9vTnppbWxpeGEtdmREXzFvOHFDYXVmMFlabVllNUhINlZTanRRVXRfWTgzbktMQTJRblliYVJPcjRnZFR6N19NTGh3RzVnTG5DLUtiMUZKOWFsVW1UbXh2YVpCR3BWejdmd25MZURGelcwRmQ1RXpBMy1CSjhyUW5WbDl1Q1BvM05j?oc=5",
-          "published_at": "2026-11-30T18:27:11+00:00",
+          "name": "The American Bazaar",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeEp0Y1pGb18xOFNabGtYUmtodDNBMFR6THROZjFnRThPQUNIRWZzb3FkVVctMHpveFBJOHBUbnB6dlJCVDJ5UFkxLWdocmUyNG9jNXZ4b0kyTWtMcUVPaHJLZEFlUmJRLWtGQVFWSXFpRUtGcWlBWjBjOXVUcXdMR0N6Y0ROUUkyZWptaFc4d2JWQnc1TEM3Z05IQnJKR0Y4a1dTQ3ZUeUQ?oc=5",
+          "published_at": "2026-11-30T18:49:09+00:00",
           "paywalled": false
         },
         {
@@ -299,13 +449,9 @@
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWEFhaGRaYkU4S3NzRDVjWHh6MkpKMEh2aHV5NUJmRlJCT2VXWW1JSWRWaHR3ZkhXMlR1S3lEcmNuYWNNZGJBUlRoUzhVSDRPVVNYS3VTS21aWHVmdnV1cmcteTZVRmNYTzd1aUNreV9Qa0FuTTFGNjZFa3JpcEJZbHJZb0h5VURFZlpXNDRhbmhtVENiRXNjWlNvVHdCc2RyamxwRmpkNm1Dc1FpR2lvMW1ld1dmb056eDFF?oc=5",
       "first_reported_at": "2026-12-02T21:27:14+00:00",
-      "update_count": 6,
+      "update_count": 7,
       "updated": true,
       "coverage_history": [
-        {
-          "at": "2026-12-03T04:16:41.953348+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-03T05:12:27.826496+00:00",
           "source_count": 1
@@ -348,6 +494,10 @@
         },
         {
           "at": "2026-12-03T14:22:18.154579+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-03T15:17:27.186738+00:00",
           "source_count": 4
         }
       ],
@@ -392,145 +542,6 @@
       }
     },
     {
-      "id": "8b041a734392",
-      "title": "Crypto market value falls below $2 trillion after big tech encryption warning",
-      "summary": "Crypto market value falls below $2 trillion after big tech encryption warning Reuters",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 53.7,
-      "published_at": "2026-12-03T10:13:38+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event",
-        "major market-value change"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5",
-          "published_at": "2026-12-03T07:36:00+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5",
-      "first_reported_at": "2026-12-03T12:27:03+00:00",
-      "update_count": 1,
-      "updated": true,
-      "coverage_history": [
-        {
-          "at": "2026-12-03T13:27:28.557124+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-03T14:22:18.154579+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "crypto market value",
-        "search_days": 730,
-        "searched_days": 180,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "092e046215a1",
-      "title": "Violent clashes in Indonesia's Papua region after independence anniversary protests leave 17 dead",
-      "summary": "Violent clashes in Indonesia's Papua region after independence anniversary protests leave 17 dead AP News",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 51.0,
-      "published_at": "2026-12-03T05:16:00+00:00",
-      "source_count": 2,
-      "reasons": [
-        "significant public impact",
-        "reported fatalities",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObEVOWWJfMU1CbU0wdnZmU3NiTnBEeU9mQURLM0g0Q3NLLWNtWGZodS1aOFlHeXZydEc0S19FOTNpOUFzbXBydUtwYjM1aXpVMzNaYmkxMFhhbW9wTUlNalU4T2xtS0duNHJ3Z1N1WVFoM2tJUllPLWVqVkRvLXNUYmZMaExoVGtTYVVsaTMwd1JPTnNxeFhURWtzUVV0ZUJhaUZndDZGNXpFVnZNZTR3ZWk5SQ?oc=5",
-          "published_at": "2026-12-02T13:21:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNnV0YzhVUmg0ZFhQWjgzdmpkUjZIMEhuYnVRQnlpOVFxekdfX181Z19hVnV4M0ZmTlNNd1lSM2VKc0NuLUpjcktDVEQ2aTlxcmdDVzQ4Qm5DOVlTNmR1Mnp1MVYwTDlGTzd5RkVRclc0WndpVzhFX1FaeWo2SlJvSEp2MXlOZzR3c0RLcUJ5ZnkxRFcyLUVKNWloQkN5Q2VoVkR6WmFOdWk1TWxBeWctNnhR0gG3AUFVX3lxTE45bHFPV0otUGYxQ0tBc1FfOWt1cWMxZ0RxWVpGS2JNRW5JOEFLN1cyMFdiREVaN3JKZ2tId1BVblhLVkEwWE0xamdKbk50b0JQNzNteHNLYm9MMVJYV1NMZGo3ei02TG1ucW5PQmJmMVk1T2gyTmVSWDBFS3JpbWMyX0k1MzZGTkoxdU1takZLQXlqT0cwbGJ6dUpScEF6ckZTX2ZJY1VtS2tJSWc0aFNZSEtJTTljVQ?oc=5",
-          "published_at": "2026-12-02T16:18:16+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObEVOWWJfMU1CbU0wdnZmU3NiTnBEeU9mQURLM0g0Q3NLLWNtWGZodS1aOFlHeXZydEc0S19FOTNpOUFzbXBydUtwYjM1aXpVMzNaYmkxMFhhbW9wTUlNalU4T2xtS0duNHJ3Z1N1WVFoM2tJUllPLWVqVkRvLXNUYmZMaExoVGtTYVVsaTMwd1JPTnNxeFhURWtzUVV0ZUJhaUZndDZGNXpFVnZNZTR3ZWk5SQ?oc=5",
-      "first_reported_at": "2026-12-02T16:08:30+00:00",
-      "update_count": 6,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-03T04:16:41.953348+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-03T05:12:27.826496+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-03T06:07:20.873685+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-03T07:02:06.593382+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-03T07:57:06.008674+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-03T08:52:07.411606+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-03T09:47:06.547302+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-03T10:42:27.744727+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-03T11:37:33.281795+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-03T12:32:31.449932+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-03T13:27:28.557124+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-03T14:22:18.154579+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "violent indonesia papua protest",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
       "id": "3f6940f61649",
       "title": "Astronaut Adrianos Golemis Prepares for the First Space Mission in Greece’s History",
       "summary": "Astronaut Adrianos Golemis Prepares for the First Space Mission in Greece’s History The National Herald",
@@ -561,6 +572,10 @@
         {
           "at": "2026-12-03T14:22:18.154579+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-03T15:17:27.186738+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -568,93 +583,8 @@
         "coverage_from": null,
         "search_query": "adrianos golemis prepares astronaut",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
-      }
-    },
-    {
-      "id": "a31195379f65",
-      "title": "Pakistani and 2 Chinese astronauts return to Earth after China’s first space mission with foreigner",
-      "summary": "Pakistani and 2 Chinese astronauts return to Earth after China’s first space mission with foreigner Oskaloosa Herald",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 47.6,
-      "published_at": "2026-12-01T23:24:25+00:00",
-      "source_count": 3,
-      "reasons": [
-        "significant public impact",
-        "historic space milestone"
-      ],
-      "sources": [
-        {
-          "name": "Science X",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNzRDblVlclp1TDFpbzBLV2lzQ2pBc3VScjE5TTZqOUNaNEpXSEdoNGtfU01uWFJuREp0eFJYb3M3V0NtNEdBUzI5SmhnVTNjN0VOdFBfYTFYQzZaazAxU1N4RTZrMkdRbWVCX0E2NVRDMG9VZnRYRW56cXVYcFpuQ1lnbXpXUHdYd3Rz0gGLAUFVX3lxTE03NENuVWVyWnVMMWlvMEtXaXNDakFzdVJyMTlNNmo5Q1o0SldIR2g0a19TTW5YUm5ESnR4UlhvczdXQ200R0FTMjlKaGdVM2M3RU50UF9hMVhDNlprMDFTU3hFNmsyR1FtZUJfQTY1VEMwb1VmdFhFbnpxdVhwWm5DWWdteldQd1h3dHM?oc=5",
-          "published_at": "2026-12-01T23:24:25+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Oskaloosa Herald",
-          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxObTkwYkxUWWRfdUdXYkZvVWZIbXN4OWtTdGx4Mkpad3h5Qmo4b2xSeExoS24xRUItbUJ3RDBGUWdVYTlia0VQU2hxMmxCQ2pLaC1ncVhvZGVXR3Q5SU5ONDFuRUJaaVBEM3gwdXUtTmM0VUFNSkljWG1NZmVvaWVNQjZGSXozeVZEclhHOFJ5bU5GTXB6YkVYajBJdUtUTzB6T1pRLXBqQ2FJcGJuUkMtWkI5Vnd1dHFYdHFpUmRyLXlsN3VwenJWemRfR3BmWDFoVHRwcF9fTW9jNUdIbFlYSnpQUUFHZ0V2VElaa0VtTWYtVTVMOHZNOWhmN3ZWTG1EdkxCalJqakFvV2JHaU5XcElB?oc=5",
-          "published_at": "2026-12-01T08:00:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Military.com",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYmJlSDM3WmVIeEhoR0h2dEhMQzVzdTZFUEVvUVFtdFlUZzNlM1d4bm5ZcEk1Q1B1TDJiNDVTSHV6bUNTdU5paXhGMngxenJYTXNoTzczY25pN3pLcUQyalM3RDZYUEtvQThYcmoxSDlzVWxQZVUzcVA2WGV2WllJbkZlVXo5Smw4YW02WUVYbHJmd241eE8xWnZKdkh0bzQxc0NqckNWdU5yUlNXZGN3U0FyYnUwMHJmZ3QwSmUxT3JPY0tLakRCcnln?oc=5",
-          "published_at": "2026-11-30T14:50:58+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxObTkwYkxUWWRfdUdXYkZvVWZIbXN4OWtTdGx4Mkpad3h5Qmo4b2xSeExoS24xRUItbUJ3RDBGUWdVYTlia0VQU2hxMmxCQ2pLaC1ncVhvZGVXR3Q5SU5ONDFuRUJaaVBEM3gwdXUtTmM0VUFNSkljWG1NZmVvaWVNQjZGSXozeVZEclhHOFJ5bU5GTXB6YkVYajBJdUtUTzB6T1pRLXBqQ2FJcGJuUkMtWkI5Vnd1dHFYdHFpUmRyLXlsN3VwenJWemRfR3BmWDFoVHRwcF9fTW9jNUdIbFlYSnpQUUFHZ0V2VElaa0VtTWYtVTVMOHZNOWhmN3ZWTG1EdkxCalJqakFvV2JHaU5XcElB?oc=5",
-      "first_reported_at": "2026-12-01T23:24:25+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-03T14:22:18.154579+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Pakistani astronaut to join China’s next space station mission",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQTRRRXdXNmphejg5d3hubWpfNVZ2Skp0XzNQamJZRE1hN202Y3czZ3JyZWRPalJDaks3VlNvMy10NERJa1YxRDVUUVVxempZRk1oTjBPMVQwdm5UMW52VEJyMFRvSDNBTFI5Q2hQY3RBOWpacnA5eFFicGNYWXZpdXhFUmRKYnlwZ0VaYlNBUFd6Mm16M2hkTW5zd3lLQXYxaXIzQ9IBqgFBVV95cUxQSXZKQ0VIZHBaejV4UGp5Zy04MmJ0Njd2ejNJTkpZOThpX3VZT2huRHY4YzJsNUJyd0pwdnIxQ0xiQ0lDWnd6MmYzQU9CRTZPRTc2bjY0d081NkcwelZBVWhKeDlsV3Z4Q2NXODhMZkVCME5QUHE4YS1oRzRfeDZTaDdaQmdnb09EVjJEM212MEdwclBnaFhtZWttbXd0OUhHTFZ1SGtycXZPUQ?oc=5",
-            "published_at": "2026-11-07T08:00:00+00:00"
-          },
-          {
-            "title": "Pakistani pilot to become first foreigner to fly to China's space station",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTjlOOEE2ZGVBYmJLbmlvRXdLTzF4UjNOVXFoY0J6c29vSDF1cDZBTk02QTFDWlRwbk9ESThyeGI0dzdKUFhhMmRyb0ZmVWlsLXlUR2ZNTHJjckdybTRlMTRYOWNwcDhSV2duaTI4ZXB5dFlCNlBTSnlCYTNQN25ZdThTS3NHVUtlZ1NIQ2Z1cWZLLTgzQ3VocjZNcFRBMmJQZjZ0dFZ1UXRCcU0?oc=5",
-            "published_at": "2026-11-24T02:49:00+00:00"
-          },
-          {
-            "title": "Why has China sent the first Pakistani astronaut to space?",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56c3pfM0ZPaEVVc01sN2tDNTE2Zzg2WnlzbE1HTnpUUjczdHdGN1VrTzAtcXk4WUN1ekpqRE03bnNoeG16ZWJJbC1rNFVXcmhWcm5ZRlVTbk8?oc=5",
-            "published_at": "2026-11-25T10:26:50+00:00"
-          },
-          {
-            "title": "Pakistani astronaut returns to Earth after historic trip to China's space station",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazdOTy1xdWJWZ0hZVkUtc21uZG1YOFhQMVVNZ3c1VVgyRDJrWXNEWXR3R3gzYS1fOGk1RDNfeDZoMng5ODNuWG9fM1FPLUZuYmV4TVdlNkhpci16R2JwREdEMmhDcy1ZSWk5aEpkWGZYWVNMaTUxMmVza0JTU01ZN3JQT0RxTXotZVlSZmNKbUYwMzgybVJYQjI1V0U3YWd1eGdTQnFxOTh3YnlzbWlzZE5oZUFGQ3hNNzhGYjRTYw?oc=5",
-            "published_at": "2026-11-30T08:34:12+00:00"
-          },
-          {
-            "title": "Pakistani astronaut thanks China in Mandarin after returning from space mission",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81SG9VZTI4STg0Yl96ZVRiRlAxeElHdjJvSWFWcUs5akxiWWpBNEktZndCOW9od2NXWDNjN29IQjc3UzVMWFozRlhBOVFFUkRBb002THlYZS0?oc=5",
-            "published_at": "2026-11-30T10:40:54+00:00"
-          }
-        ],
-        "coverage_from": "2026-11-07T08:00:00+00:00",
-        "search_query": "pakistani chinese earth returns",
-        "search_days": 730,
-        "searched_days": 365,
-        "search_status": "matched"
       }
     },
     {
@@ -686,10 +616,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-03T04:16:41.953348+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-03T05:12:27.826496+00:00",
           "source_count": 1
         },
@@ -731,6 +657,10 @@
         },
         {
           "at": "2026-12-03T14:22:18.154579+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-03T15:17:27.186738+00:00",
           "source_count": 1
         }
       ],
@@ -784,10 +714,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-03T04:16:41.953348+00:00",
-          "source_count": 5
-        },
-        {
           "at": "2026-12-03T05:12:27.826496+00:00",
           "source_count": 5
         },
@@ -830,6 +756,10 @@
         {
           "at": "2026-12-03T14:22:18.154579+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-03T15:17:27.186738+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -869,10 +799,6 @@
       "update_count": 1,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-03T04:16:41.953348+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-03T05:12:27.826496+00:00",
           "source_count": 1
@@ -915,6 +841,10 @@
         },
         {
           "at": "2026-12-03T14:22:18.154579+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-03T15:17:27.186738+00:00",
           "source_count": 1
         }
       ],
@@ -956,10 +886,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-03T04:16:41.953348+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-03T05:12:27.826496+00:00",
           "source_count": 1
         },
@@ -1002,6 +928,10 @@
         {
           "at": "2026-12-03T14:22:18.154579+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-03T15:17:27.186738+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1014,65 +944,6 @@
       }
     },
     {
-      "id": "cafc80d763fd",
-      "title": "Tech firms and US warn of urgent encryption threat",
-      "summary": "Tech firms and US warn of urgent encryption threat Financial Times",
-      "image": "",
-      "category": "Tech",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 41.2,
-      "published_at": "2026-12-03T13:58:02+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOXg4S2l4cEV2VlBpM20zUFNMazdablVxWHVDbC1rNHJPclI2bWtCVlM0YjFLQlFNaURaY010T2twQTFVclg3dHY1NTY3QVhXYkZfSnFVd1JwZnAtUTFRSk5KcjdpOTBNeW5FeWJta3E2cVFURjJ0cDJtRFA4bTRrNkpjYm0?oc=5",
-          "published_at": "2026-12-03T06:34:10+00:00",
-          "paywalled": true
-        },
-        {
-          "name": "BBC Technology",
-          "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-03T13:58:02+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOXg4S2l4cEV2VlBpM20zUFNMazdablVxWHVDbC1rNHJPclI2bWtCVlM0YjFLQlFNaURaY010T2twQTFVclg3dHY1NTY3QVhXYkZfSnFVd1JwZnAtUTFRSk5KcjdpOTBNeW5FeWJta3E2cVFURjJ0cDJtRFA4bTRrNkpjYm0?oc=5",
-      "first_reported_at": "2026-12-03T10:57:04+00:00",
-      "update_count": 1,
-      "updated": true,
-      "coverage_history": [
-        {
-          "at": "2026-12-03T13:27:28.557124+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-03T14:22:18.154579+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Watch Major Tech Firms Back US Call For Encryption Overhaul",
-            "source": "Bloomberg.com",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMVVMWHBKN01FTHVOdjdPMXo0aDRod010X0FqV3BPSmNESmowTm51SWUzRE5QaFdwLWVRVTBEeXV6WWpmWmZES2Fqenk0enVOa2xVRGVjdXBrb1lyQkNpYTMtT1VZSFV5ZTZfM0FTakU2RlNaYzRKRUk4ekQ0R1JTZWhPQ2V6WDJRZkNFckFxVTlEdmRBdGRHaDlBVXZlRGhYNUtoQV9qX3Jjc3FH?oc=5",
-            "published_at": "2026-12-03T00:00:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-03T00:00:00+00:00",
-        "search_query": "tech us firms",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "matched"
-      }
-    },
-    {
       "id": "c12036a1e27f",
       "title": "Four injured as shrapnel from intercepted Houthi missile hits Riyadh office tower",
       "summary": "Four injured as shrapnel from intercepted Houthi missile hits Riyadh office tower Reuters",
@@ -1081,7 +952,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 41.2,
-      "published_at": "2026-12-03T04:43:35+00:00",
+      "published_at": "2026-12-03T15:07:05+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -1103,8 +974,8 @@
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMHNOZ2huOU5LSDN2dkdNTG1MVmRieFhfOFNOLWtUMFlnRHFIYlE4eEpobVZ5dG9ZZkZmUGFsZXRkeUdPakJFTDFUTFZmUXBjcnN0UGdZdGxCcmp5aWt5ZGU0YXpVUldRVUFlVVlPVWp6eEdyLWlXeWZ4dG9HWWNVd0JCT0ZUbndVaWlTMlV4LVVOb0JoYllrZFJ1VEdMSEFi?oc=5",
       "first_reported_at": "2026-12-03T04:43:35+00:00",
-      "update_count": 0,
-      "updated": false,
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-03T13:27:28.557124+00:00",
@@ -1112,6 +983,10 @@
         },
         {
           "at": "2026-12-03T14:22:18.154579+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-03T15:17:27.186738+00:00",
           "source_count": 2
         }
       ],
@@ -1134,6 +1009,69 @@
         "search_query": "houthi riyadh injured",
         "search_days": 730,
         "searched_days": 180,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "cafc80d763fd",
+      "title": "Tech firms and US warn of urgent encryption threat",
+      "summary": "Tech firms and US warn of urgent encryption threat Financial Times",
+      "image": "",
+      "category": "Tech",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 41.2,
+      "published_at": "2026-12-03T14:55:41+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOXg4S2l4cEV2VlBpM20zUFNMazdablVxWHVDbC1rNHJPclI2bWtCVlM0YjFLQlFNaURaY010T2twQTFVclg3dHY1NTY3QVhXYkZfSnFVd1JwZnAtUTFRSk5KcjdpOTBNeW5FeWJta3E2cVFURjJ0cDJtRFA4bTRrNkpjYm0?oc=5",
+          "published_at": "2026-12-03T06:34:10+00:00",
+          "paywalled": true
+        },
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-03T14:55:41+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOXg4S2l4cEV2VlBpM20zUFNMazdablVxWHVDbC1rNHJPclI2bWtCVlM0YjFLQlFNaURaY010T2twQTFVclg3dHY1NTY3QVhXYkZfSnFVd1JwZnAtUTFRSk5KcjdpOTBNeW5FeWJta3E2cVFURjJ0cDJtRFA4bTRrNkpjYm0?oc=5",
+      "first_reported_at": "2026-12-03T10:57:04+00:00",
+      "update_count": 2,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-12-03T13:27:28.557124+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-03T14:22:18.154579+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-03T15:17:27.186738+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Watch Major Tech Firms Back US Call For Encryption Overhaul",
+            "source": "Bloomberg.com",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMVVMWHBKN01FTHVOdjdPMXo0aDRod010X0FqV3BPSmNESmowTm51SWUzRE5QaFdwLWVRVTBEeXV6WWpmWmZES2Fqenk0enVOa2xVRGVjdXBrb1lyQkNpYTMtT1VZSFV5ZTZfM0FTakU2RlNaYzRKRUk4ekQ0R1JTZWhPQ2V6WDJRZkNFckFxVTlEdmRBdGRHaDlBVXZlRGhYNUtoQV9qX3Jjc3FH?oc=5",
+            "published_at": "2026-12-03T00:00:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-03T00:00:00+00:00",
+        "search_query": "tech us firms",
+        "search_days": 730,
+        "searched_days": 30,
         "search_status": "matched"
       }
     },
@@ -1191,6 +1129,10 @@
         },
         {
           "at": "2026-12-03T14:22:18.154579+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-03T15:17:27.186738+00:00",
           "source_count": 1
         }
       ],
@@ -1251,6 +1193,10 @@
         {
           "at": "2026-12-03T14:22:18.154579+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-03T15:17:27.186738+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1296,42 +1242,6 @@
       "published_at": "2026-11-30T08:16:44+00:00"
     },
     {
-      "title": "Pakistani astronaut to join China’s next space station mission",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQTRRRXdXNmphejg5d3hubWpfNVZ2Skp0XzNQamJZRE1hN202Y3czZ3JyZWRPalJDaks3VlNvMy10NERJa1YxRDVUUVVxempZRk1oTjBPMVQwdm5UMW52VEJyMFRvSDNBTFI5Q2hQY3RBOWpacnA5eFFicGNYWXZpdXhFUmRKYnlwZ0VaYlNBUFd6Mm16M2hkTW5zd3lLQXYxaXIzQ9IBqgFBVV95cUxQSXZKQ0VIZHBaejV4UGp5Zy04MmJ0Njd2ejNJTkpZOThpX3VZT2huRHY4YzJsNUJyd0pwdnIxQ0xiQ0lDWnd6MmYzQU9CRTZPRTc2bjY0d081NkcwelZBVWhKeDlsV3Z4Q2NXODhMZkVCME5QUHE4YS1oRzRfeDZTaDdaQmdnb09EVjJEM212MEdwclBnaFhtZWttbXd0OUhHTFZ1SGtycXZPUQ?oc=5",
-      "published_at": "2026-11-07T08:00:00+00:00"
-    },
-    {
-      "title": "Pakistani pilot to become first foreigner to fly to China's space station",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTjlOOEE2ZGVBYmJLbmlvRXdLTzF4UjNOVXFoY0J6c29vSDF1cDZBTk02QTFDWlRwbk9ESThyeGI0dzdKUFhhMmRyb0ZmVWlsLXlUR2ZNTHJjckdybTRlMTRYOWNwcDhSV2duaTI4ZXB5dFlCNlBTSnlCYTNQN25ZdThTS3NHVUtlZ1NIQ2Z1cWZLLTgzQ3VocjZNcFRBMmJQZjZ0dFZ1UXRCcU0?oc=5",
-      "published_at": "2026-11-24T02:49:00+00:00"
-    },
-    {
-      "title": "Why has China sent the first Pakistani astronaut to space?",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56c3pfM0ZPaEVVc01sN2tDNTE2Zzg2WnlzbE1HTnpUUjczdHdGN1VrTzAtcXk4WUN1ekpqRE03bnNoeG16ZWJJbC1rNFVXcmhWcm5ZRlVTbk8?oc=5",
-      "published_at": "2026-11-25T10:26:50+00:00"
-    },
-    {
-      "title": "Pakistani astronaut returns to Earth after historic trip to China's space station",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazdOTy1xdWJWZ0hZVkUtc21uZG1YOFhQMVVNZ3c1VVgyRDJrWXNEWXR3R3gzYS1fOGk1RDNfeDZoMng5ODNuWG9fM1FPLUZuYmV4TVdlNkhpci16R2JwREdEMmhDcy1ZSWk5aEpkWGZYWVNMaTUxMmVza0JTU01ZN3JQT0RxTXotZVlSZmNKbUYwMzgybVJYQjI1V0U3YWd1eGdTQnFxOTh3YnlzbWlzZE5oZUFGQ3hNNzhGYjRTYw?oc=5",
-      "published_at": "2026-11-30T08:34:12+00:00"
-    },
-    {
-      "title": "Pakistani astronaut thanks China in Mandarin after returning from space mission",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81SG9VZTI4STg0Yl96ZVRiRlAxeElHdjJvSWFWcUs5akxiWWpBNEktZndCOW9od2NXWDNjN29IQjc3UzVMWFozRlhBOVFFUkRBb002THlYZS0?oc=5",
-      "published_at": "2026-11-30T10:40:54+00:00"
-    },
-    {
-      "title": "Watch Major Tech Firms Back US Call For Encryption Overhaul",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMVVMWHBKN01FTHVOdjdPMXo0aDRod010X0FqV3BPSmNESmowTm51SWUzRE5QaFdwLWVRVTBEeXV6WWpmWmZES2Fqenk0enVOa2xVRGVjdXBrb1lyQkNpYTMtT1VZSFV5ZTZfM0FTakU2RlNaYzRKRUk4ekQ0R1JTZWhPQ2V6WDJRZkNFckFxVTlEdmRBdGRHaDlBVXZlRGhYNUtoQV9qX3Jjc3FH?oc=5",
-      "published_at": "2026-12-03T00:00:00+00:00"
-    },
-    {
       "title": "Three killed, 36 injured in Houthi attacks on Saudi airports, Riyadh says",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWGE5MllDaks0WF9pdmNsMUZpYngxMGtCUjdaVXVyVWRSeHlCYm5tRlRFNExWcGd2Tkh4U3FLM053LWR3T1pmQ05pSnBKRG1mQ1p4WGs3NzhDbURuMFJfOWJnbW1STzBpUHlpMDRnZVZIUUEtNXFCMzlkY0RIWFU3dXAxdEZWSWlxakdOOWhFLWFwVWZtNUFKMFRLcnFhRWlEUFdiT1NBbXlqRHU4N0dNbEx30gG3AUFVX3lxTE1OMXhCclFmR1VCN3ZzSEZnYXcyaU91cGJJbDl4ZUtEazVuQUVfLVE1ZHNueW0zckszaHRjTmo0b2l1bEJzMnNsYnA0b0hBYUhINm5TTUg0ZWhoeE5zbU5vWDhtTVlmMHMzak1yQ1hIQUYwMUZtRDNDMi1QcF9FVkRGZVUtNGdmdUFrd3hNc1VyckhCVC1OLW1LVWlGNnZ6MVlQenIzU0hDM0pmTlREMXFtYWNPV256TQ?oc=5",
@@ -1342,6 +1252,12 @@
       "source": "Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRUoyYnRtNnd0OXpFV2M3VjdGZ0dqdnk0dFp0NmVFMkoxTnAxU28wWXdKZVRRREJEN1Zra1ZpaUE1NmR5eXVjT1hTMTR1SDhNbnpDU0lPMHg2a2c4SjZHUmVrQjRzcE9YTHFfYS0xZ3dwcVdQQno1UHNmb0FUWEs2UjdGQUw?oc=5",
       "published_at": "2026-11-24T08:00:00+00:00"
+    },
+    {
+      "title": "Watch Major Tech Firms Back US Call For Encryption Overhaul",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMVVMWHBKN01FTHVOdjdPMXo0aDRod010X0FqV3BPSmNESmowTm51SWUzRE5QaFdwLWVRVTBEeXV6WWpmWmZES2Fqenk0enVOa2xVRGVjdXBrb1lyQkNpYTMtT1VZSFV5ZTZfM0FTakU2RlNaYzRKRUk4ekQ0R1JTZWhPQ2V6WDJRZkNFckFxVTlEdmRBdGRHaDlBVXZlRGhYNUtoQV9qX3Jjc3FH?oc=5",
+      "published_at": "2026-12-03T00:00:00+00:00"
     },
     {
       "title": "US military says it disabled merchant ship trying to breach Iran blockade",
@@ -1380,7 +1296,7 @@
       "published_at": "2026-12-03T07:52:15+00:00"
     },
     {
-      "title": "Crypto market value falls below $2 trillion after big tech encryption warning",
+      "title": "Crypto market value plunges below $2 trillion after big tech encryption warning",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5",
       "published_at": "2026-12-03T07:36:00+00:00"
@@ -1872,10 +1788,22 @@
       "published_at": "2026-11-30T11:08:00+00:00"
     },
     {
+      "title": "Pakistani astronaut thanks China in Mandarin after returning from space mission",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81SG9VZTI4STg0Yl96ZVRiRlAxeElHdjJvSWFWcUs5akxiWWpBNEktZndCOW9od2NXWDNjN29IQjc3UzVMWFozRlhBOVFFUkRBb002THlYZS0?oc=5",
+      "published_at": "2026-11-30T10:40:54+00:00"
+    },
+    {
       "title": "Ex-Philippine leader Duterte pleads not guilty at ICC trial",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial?traffic_source=rss",
       "published_at": "2026-11-30T09:54:06+00:00"
+    },
+    {
+      "title": "Pakistani astronaut returns to Earth after historic trip to China's space station",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazdOTy1xdWJWZ0hZVkUtc21uZG1YOFhQMVVNZ3c1VVgyRDJrWXNEWXR3R3gzYS1fOGk1RDNfeDZoMng5ODNuWG9fM1FPLUZuYmV4TVdlNkhpci16R2JwREdEMmhDcy1ZSWk5aEpkWGZYWVNMaTUxMmVza0JTU01ZN3JQT0RxTXotZVlSZmNKbUYwMzgybVJYQjI1V0U3YWd1eGdTQnFxOTh3YnlzbWlzZE5oZUFGQ3hNNzhGYjRTYw?oc=5",
+      "published_at": "2026-11-30T08:34:12+00:00"
     },
     {
       "title": "Years after Sandy Hook massacre, US Supreme Court case targets assault weapons ban",
@@ -2670,6 +2598,12 @@
       "published_at": "2026-11-25T10:40:40+00:00"
     },
     {
+      "title": "Why has China sent the first Pakistani astronaut to space?",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56c3pfM0ZPaEVVc01sN2tDNTE2Zzg2WnlzbE1HTnpUUjczdHdGN1VrTzAtcXk4WUN1ekpqRE03bnNoeG16ZWJJbC1rNFVXcmhWcm5ZRlVTbk8?oc=5",
+      "published_at": "2026-11-25T10:26:50+00:00"
+    },
+    {
       "title": "Pakistani astronaut becomes first foreigner to board China's Tiangong space station",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbUNDa1I5NlZaa2hiOFJGSHJlOHkyU3QtMEl0S2lvbGNlTWhJdGd6TzA3TV9VV0p2azc3OUZWeU0zLWtZbjZ3dlc5SXAxSklBbmlOeU5GcFdhMzZWbnJPTExMWG9KcElUOUotS3BGMDJmS2xVVV95MjFiYzdFTEcwOE1DU0tRY1ZmTzFHQ2pvYmFQUVY4dmRCb2tERDZZZV9IMWpLUTA0NXFNYnlwMm1UaTJyaXE2bThCMDRza1JDZlg?oc=5",
@@ -2916,6 +2850,12 @@
       "published_at": "2026-11-24T06:29:06+00:00"
     },
     {
+      "title": "Pakistani pilot to become first foreigner to fly to China's space station",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTjlOOEE2ZGVBYmJLbmlvRXdLTzF4UjNOVXFoY0J6c29vSDF1cDZBTk02QTFDWlRwbk9ESThyeGI0dzdKUFhhMmRyb0ZmVWlsLXlUR2ZNTHJjckdybTRlMTRYOWNwcDhSV2duaTI4ZXB5dFlCNlBTSnlCYTNQN25ZdThTS3NHVUtlZ1NIQ2Z1cWZLLTgzQ3VocjZNcFRBMmJQZjZ0dFZ1UXRCcU0?oc=5",
+      "published_at": "2026-11-24T02:49:00+00:00"
+    },
+    {
       "title": "Anthropic falls below IPO price as tech rally fades",
       "source": "Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPal9tdUdZVTJvVTB5aGJHZ0FwTk1GVW8zRWFzNlFEdU9YTERXNlNPcGFzbHUyaXd5U3I4WlMzTGNFUUtPVlA2VmpYSW94TFZKMFhGOFlsU19WV09kVkFGRk9IQ3h3MkRLUGlqWms3akdWTUNaR1hxX2VXakFVMm1tNWk0MW8?oc=5",
@@ -3156,6 +3096,12 @@
       "published_at": "2026-11-08T08:00:00+00:00"
     },
     {
+      "title": "Pakistani astronaut to join China’s next space station mission",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQTRRRXdXNmphejg5d3hubWpfNVZ2Skp0XzNQamJZRE1hN202Y3czZ3JyZWRPalJDaks3VlNvMy10NERJa1YxRDVUUVVxempZRk1oTjBPMVQwdm5UMW52VEJyMFRvSDNBTFI5Q2hQY3RBOWpacnA5eFFicGNYWXZpdXhFUmRKYnlwZ0VaYlNBUFd6Mm16M2hkTW5zd3lLQXYxaXIzQ9IBqgFBVV95cUxQSXZKQ0VIZHBaejV4UGp5Zy04MmJ0Njd2ejNJTkpZOThpX3VZT2huRHY4YzJsNUJyd0pwdnIxQ0xiQ0lDWnd6MmYzQU9CRTZPRTc2bjY0d081NkcwelZBVWhKeDlsV3Z4Q2NXODhMZkVCME5QUHE4YS1oRzRfeDZTaDdaQmdnb09EVjJEM212MEdwclBnaFhtZWttbXd0OUhHTFZ1SGtycXZPUQ?oc=5",
+      "published_at": "2026-11-07T08:00:00+00:00"
+    },
+    {
       "title": "Leader of Kenyan doomsday cult sentenced to 200 years in prison",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdUw2eEJsbFByTGFvckM5bXBFbHBVOTZZQ1FFTFdtdjJLSXJlU21jNGRGWXZwV2M3WGFLNVZ4a1ZVZDZPRGgtTzU1OVVrdVg2Z2V2TklKTjRzbkRmUXMwd0c0YTlwUDFfWC1EWnFsekxxYUJ0NWhHQ3hUU0swOUpXOUViZGpHV3FuM2N6Wi1WUkotUQ?oc=5",
@@ -3316,20 +3262,29 @@
     "8b041a734392": {
       "version": 4,
       "query": "crypto market value",
-      "at": "2026-12-03T14:22:18.154579+00:00",
+      "at": "2026-12-03T15:17:27.186738+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "3f6940f61649": {
+      "version": 4,
+      "query": "adrianos golemis prepares astronaut",
+      "at": "2026-12-03T15:17:27.186738+00:00",
       "stage": 2,
       "matched": false,
       "exhausted": false,
       "searched_days": 180
     },
-    "3f6940f61649": {
+    "1789b472ec90": {
       "version": 4,
-      "query": "adrianos golemis prepares astronaut",
-      "at": "2026-12-03T14:22:18.154579+00:00",
-      "stage": 1,
+      "query": "universal credit dwp",
+      "at": "2026-12-03T15:17:27.186738+00:00",
+      "stage": 3,
       "matched": false,
-      "exhausted": false,
-      "searched_days": 30
+      "exhausted": true,
+      "searched_days": 730
     },
     "cafc80d763fd": {
       "version": 4,
@@ -3604,15 +3559,6 @@
     "b8e03bdc39ae": {
       "version": 4,
       "query": "uae sudan war",
-      "at": "2026-12-02T15:17:17.869003+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "1789b472ec90": {
-      "version": 4,
-      "query": "universal credit dwp",
       "at": "2026-12-02T15:17:17.869003+00:00",
       "stage": 3,
       "matched": false,
