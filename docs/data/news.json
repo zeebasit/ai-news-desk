@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:47:28.100365+00:00",
+  "generated_at": "2026-12-04T14:06:42.602327+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -10,7 +10,7 @@
       "category": "Europe/UK",
       "importance": "Critical",
       "background_only": false,
-      "score": 78.5,
+      "score": 77.5,
       "published_at": "2026-12-04T13:21:09+00:00",
       "source_count": 2,
       "reasons": [
@@ -41,12 +41,71 @@
         {
           "at": "2026-12-04T13:47:28.100365+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-04T14:06:42.602327+00:00",
+          "source_count": 2
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "russian explosion dead",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "7cb0d4cfa4b3",
+      "title": "5 killed as blast sparks fire at Russian nuclear weapons centre",
+      "summary": "5 killed as blast sparks fire at Russian nuclear weapons centre The Straits Times",
+      "image": "",
+      "category": "Europe/UK",
+      "importance": "Critical",
+      "background_only": false,
+      "score": 68.3,
+      "published_at": "2026-12-04T13:16:37+00:00",
+      "source_count": 3,
+      "reasons": [
+        "high-impact event",
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZOHd3dHlLUlZHOEIxM1czelYyQlNvajRXMGU0VUh5NnV6UVd4YTk2akc1c05Mc3g3MGtFbGhNeF81ZkxnUENOOEVpUF84dVFqWGxYSjV0Xy0?oc=5",
+          "published_at": "2026-12-04T13:16:37+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "NBC News",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSDVMSDZZdUtCSHp0SDZ5bnBqUi0xV0tqbXlCdXgyZ0NyQzBuUVVJcURPZk5PNzd3b1BXYW1aWDRvWnBKSzFJcmRpYWJUaHJLYThkYWJUUE0zaGVtR01IVkNWNnNCZVdmcVVUZl9BQ0tDQ3drVXE1NzlzeEpUOXJMVkNnVFVibTJuSkJOYUZQczFhMGhvai1pVDVFNWIxVUNjMDcwaGFqOFNaN0NOODdLanNfRXN6Vmc?oc=5",
+          "published_at": "2026-12-04T10:29:02+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "The Straits Times",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbW8wdS04VDcyZmRuekNER2h6WkNNLUJCWVJfbUQzanVSWTRPcVVNVnpaNGVoQ2ZSWGdHamJBSmt6TkpCT1huVXh1ZG9rdXA4N2hMR1FwSjJERERmSVJHOXVWNWtmUGZHUnBOY0RFMTFOMlFtdWVHWWhPNGkxdzZZN1RpQU5nNlhDN3FFZXdIRzY2bUJzaWJnVFp5QTcxT092ejNIUjNfdlZEMEYtYjhOcUNYNVJJeUxqQkVKS015N1Q5NmVPSWQxeDVkT2NCN3p0c2Z2bA?oc=5",
+          "published_at": "2026-12-04T07:32:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbW8wdS04VDcyZmRuekNER2h6WkNNLUJCWVJfbUQzanVSWTRPcVVNVnpaNGVoQ2ZSWGdHamJBSmt6TkpCT1huVXh1ZG9rdXA4N2hMR1FwSjJERERmSVJHOXVWNWtmUGZHUnBOY0RFMTFOMlFtdWVHWWhPNGkxdzZZN1RpQU5nNlhDN3FFZXdIRzY2bUJzaWJnVFp5QTcxT092ejNIUjNfdlZEMEYtYjhOcUNYNVJJeUxqQkVKS015N1Q5NmVPSWQxeDVkT2NCN3p0c2Z2bA?oc=5",
+      "first_reported_at": "2026-12-04T13:16:37+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-04T14:06:42.602327+00:00",
+          "source_count": 3
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "russian explosion fire",
         "search_days": 730,
         "searched_days": 30,
         "search_status": "searched"
@@ -100,6 +159,10 @@
         {
           "at": "2026-12-04T13:47:28.100365+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-04T14:06:42.602327+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -144,7 +207,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWWRQVm84VFpCTW1ERFVNRktCRFl3ZVdiaEJ2YUl1WFNNN2I3LVREeFVyakJ3VnpMZUhGUmI5MnB2ZWM0bjJBbDB6ak1nWTRsYmFjbU9hdlJTMXBJYXEweURwQkpqeDk3aU9jWHl6U0xDUFJoaldiQ19LUXVDSUNjTWwzb0FFM3VKNDlzZUUyT08xeW53NlIxbG5WM3JtOGNFRWNKUjIxckxXd3c?oc=5",
       "first_reported_at": "2026-12-02T13:21:00+00:00",
       "update_count": 1,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-04T11:57:08.257700+00:00",
@@ -156,6 +219,10 @@
         },
         {
           "at": "2026-12-04T13:47:28.100365+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-04T14:06:42.602327+00:00",
           "source_count": 2
         }
       ],
@@ -216,10 +283,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-04T04:07:06.608063+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-04T05:02:07.415472+00:00",
           "source_count": 1
         },
@@ -262,6 +325,10 @@
         {
           "at": "2026-12-04T13:47:28.100365+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-04T14:06:42.602327+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -270,56 +337,6 @@
         "search_query": "navy tomahawk harris",
         "search_days": 730,
         "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "024175464965",
-      "title": "'Get Dario and Sam Talking': Anthropic Insider Quits With Warning on AI Safety - International Business Times, Singapore Edition",
-      "summary": "'Get Dario and Sam Talking': Anthropic Insider Quits With Warning on AI Safety International Business Times, Singapore Edition",
-      "image": "",
-      "category": "Tech",
-      "importance": "Major",
-      "background_only": false,
-      "score": 52.4,
-      "published_at": "2026-12-03T13:08:03+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event",
-        "frontier AI safety development"
-      ],
-      "sources": [
-        {
-          "name": "International Business Times, Singapore Edition",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUHRoLTJQZURYWGdmV3dYQTl6UFlGcVQ3c3ZEeWtleHRhZVZRYllNUVdOQ3dlMWs0R0tJZndFeEhRckZJT2hWd1J6SXRja0hIZERNUGgwZ1VsNEIwRGZFNmFJQ09xYmdRMFpvVzhGVE5KUmphbzFOTVdURVRkYWNOUF91OGl4QnBVTjZtMGQweDlRRVBzM2tN?oc=5",
-          "published_at": "2026-12-03T13:08:03+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUHRoLTJQZURYWGdmV3dYQTl6UFlGcVQ3c3ZEeWtleHRhZVZRYllNUVdOQ3dlMWs0R0tJZndFeEhRckZJT2hWd1J6SXRja0hIZERNUGgwZ1VsNEIwRGZFNmFJQ09xYmdRMFpvVzhGVE5KUmphbzFOTVdURVRkYWNOUF91OGl4QnBVTjZtMGQweDlRRVBzM2tN?oc=5",
-      "first_reported_at": "2026-12-03T13:08:03+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-04T11:57:08.257700+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T12:52:11.655376+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T13:47:28.100365+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "get dario sam safety",
-        "search_days": 730,
-        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -390,6 +407,10 @@
         {
           "at": "2026-12-04T13:47:28.100365+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-04T14:06:42.602327+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -440,6 +461,10 @@
         {
           "at": "2026-12-04T13:47:28.100365+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-04T14:06:42.602327+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -479,10 +504,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-04T04:07:06.608063+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-04T05:02:07.415472+00:00",
           "source_count": 1
@@ -525,6 +546,10 @@
         },
         {
           "at": "2026-12-04T13:47:28.100365+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-04T14:06:42.602327+00:00",
           "source_count": 1
         }
       ],
@@ -578,10 +603,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-04T04:07:06.608063+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-04T05:02:07.415472+00:00",
           "source_count": 1
         },
@@ -624,6 +645,10 @@
         {
           "at": "2026-12-04T13:47:28.100365+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-04T14:06:42.602327+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -637,13 +662,13 @@
     },
     {
       "id": "f5252bb7cc83",
-      "title": "China’s Shenzhou-24 mission sends the first Pakistani astronaut to the Tiangong Space Station, marking a milestone in China-Pakistan space cooperation. The mission also comes as the International Space Station approaches its planned retirement around 2",
-      "summary": "China’s Shenzhou-24 mission sends the first Pakistani astronaut to the Tiangong Space Station, marking a milestone in China-Pakistan space cooperation. The mission also comes as the International Space Station approaches its planned retirement around 2 Facebook",
+      "title": "China’s Shenzhou-24 mission sends the first Pakistani astronaut to the Tiangong Space Station, marking a milestone in China-Pakistan space cooperation. The mission also comes as the International Space Station approaches its planned retirement around 2030. #EditorsChoice",
+      "summary": "China’s Shenzhou-24 mission sends the first Pakistani astronaut to the Tiangong Space Station, marking a milestone in China-Pakistan space cooperation. The mission also comes as the International Space Station approaches its planned retirement around 2030. #EditorsChoice Facebook",
       "image": "",
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 46.5,
+      "score": 46.6,
       "published_at": "2026-12-03T16:31:01+00:00",
       "source_count": 1,
       "reasons": [
@@ -660,7 +685,7 @@
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTUNCS3lPbkZodkZSQ3Z0U1RnLWQxNkI1SHNZalpMWHZXU0VOSkh3RUhwcFc1ZGlEWDZ5a1ppNDIxQnNxM2JQV21IbjFaVDFFeFZPcDBIQnp0NlBZa1Y0SGpHajY4eTFOZ2FoM2Rab0lLWlZlM0gwdVN6WmQxX3l2TTZHSk1BZGx5MXRHN2ZhMjdBWW1ILXhIUTVVWHFEVHNOTFdRN0t4YjNUeFhsUmpkWWlGYnNJLUpIVTlSZXZaOFVZa2owYy1sSzJScWJXTk1iSjBJQU5fc1A?oc=5",
       "first_reported_at": "2026-12-03T16:31:01+00:00",
-      "update_count": 8,
+      "update_count": 9,
       "updated": true,
       "coverage_history": [
         {
@@ -701,6 +726,10 @@
         },
         {
           "at": "2026-12-04T13:47:28.100365+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-04T14:06:42.602327+00:00",
           "source_count": 1
         }
       ],
@@ -789,6 +818,10 @@
         {
           "at": "2026-12-04T13:47:28.100365+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-04T14:06:42.602327+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -826,7 +859,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbFRzNjlsRzZLNmN0enJyYmZKNUxXU1BaQTMxOFNzdXN5ZFJsdmc0TGg3Z1BWVERGUUVHUHVXWHZJZ2Jfb1lQZHFSa1hSWU1INVp2N2RJQlRITC1fNndxaW9YZHRmMGN2SzRZV0V0UVRHazRPUXQzRnZ1Z0w5OW5TQXdwQjJvdmxvTzB1MnIxV1ZjS2JJdndfUmtxNm4zbFRub2VMTnNqUzZiNmfSAbABQVVfeXFMT0k1eXRJM2NZaXhUdGJ1Yy1hZHF2LS1GZHpMdjRoWXJNX3hzT25mS19BNklzaWg0NWd2NkNwUVZibmF0c0VsbjdpbE9sblZkWmxmNzJKekdMSnYtWlFYYzB4N3hjcFU4WVVsam5iYW1EeFJNRlU2d0Rtb3hkX0NlUHVQRllXbFBZTllCd1lfQ0dWOGpDSDQyS2ZXUnMyRF8tUkZXeFAtcHFFbU9PR0I1QWw?oc=5",
       "first_reported_at": "2026-12-04T06:02:28+00:00",
       "update_count": 4,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-04T07:22:36.090651+00:00",
@@ -858,6 +891,10 @@
         },
         {
           "at": "2026-12-04T13:47:28.100365+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-04T14:06:42.602327+00:00",
           "source_count": 1
         }
       ],
@@ -948,6 +985,10 @@
         {
           "at": "2026-12-04T13:47:28.100365+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-04T14:06:42.602327+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -998,6 +1039,10 @@
         {
           "at": "2026-12-04T13:47:28.100365+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-04T14:06:42.602327+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1044,10 +1089,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-04T04:07:06.608063+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-04T05:02:07.415472+00:00",
           "source_count": 2
         },
@@ -1089,6 +1130,10 @@
         },
         {
           "at": "2026-12-04T13:47:28.100365+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-04T14:06:42.602327+00:00",
           "source_count": 2
         }
       ],
@@ -1137,7 +1182,7 @@
           "paywalled": true
         },
         {
-          "name": "BBC World",
+          "name": "BBC Technology",
           "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-03T14:55:41+00:00",
           "paywalled": false
@@ -1148,10 +1193,6 @@
       "update_count": 3,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-04T04:07:06.608063+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-12-04T05:02:07.415472+00:00",
           "source_count": 2
@@ -1194,6 +1235,10 @@
         },
         {
           "at": "2026-12-04T13:47:28.100365+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-04T14:06:42.602327+00:00",
           "source_count": 2
         }
       ],
@@ -1242,10 +1287,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-04T04:07:06.608063+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-04T05:02:07.415472+00:00",
           "source_count": 1
         },
@@ -1287,6 +1328,10 @@
         },
         {
           "at": "2026-12-04T13:47:28.100365+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-04T14:06:42.602327+00:00",
           "source_count": 1
         }
       ],
@@ -1350,6 +1395,10 @@
         {
           "at": "2026-12-04T13:47:28.100365+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-04T14:06:42.602327+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1389,10 +1438,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-04T04:07:06.608063+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-04T05:02:07.415472+00:00",
           "source_count": 1
@@ -1435,6 +1480,10 @@
         },
         {
           "at": "2026-12-04T13:47:28.100365+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-04T14:06:42.602327+00:00",
           "source_count": 1
         }
       ],
@@ -3618,6 +3667,15 @@
     }
   ],
   "context_checks": {
+    "7cb0d4cfa4b3": {
+      "version": 4,
+      "query": "russian explosion fire",
+      "at": "2026-12-04T14:06:42.602327+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
     "7f5ab3e502e2": {
       "version": 4,
       "query": "nepal august declares",
