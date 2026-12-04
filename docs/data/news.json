@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T02:17:13.621832+00:00",
+  "generated_at": "2026-12-04T03:12:15.131120+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -36,6 +36,10 @@
         },
         {
           "at": "2026-12-04T02:17:13.621832+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-04T03:12:15.131120+00:00",
           "source_count": 1
         }
       ],
@@ -83,10 +87,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-03T16:12:10.920201+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-03T17:07:32.624260+00:00",
           "source_count": 3
         },
@@ -128,6 +128,10 @@
         },
         {
           "at": "2026-12-04T02:17:13.621832+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-04T03:12:15.131120+00:00",
           "source_count": 2
         }
       ],
@@ -179,6 +183,10 @@
         {
           "at": "2026-12-04T02:17:13.621832+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-04T03:12:15.131120+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -186,7 +194,106 @@
         "coverage_from": null,
         "search_query": "navy tomahawk harris",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "7f5ab3e502e2",
+      "title": "Nepal declares thousands missing in August floods dead, clearing way for closure, death certificates",
+      "summary": "Nepal declares thousands missing in August floods dead, clearing way for closure, death certificates AP News",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 52.0,
+      "published_at": "2026-12-03T19:58:37+00:00",
+      "source_count": 3,
+      "reasons": [
+        "high-impact event",
+        "large human impact",
+        "3 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVjltMDJUaWhyeXB1TEljUTR5NWFwcEhZb2c5OU1PRlVQYkwtSzNaVzB4WEhEYzlOS0I2OFozU3E1NmRiY1lWd09GUXp3Wkdwb05QSW1VN2MtVEhRY282ZzhNWWdoTVRkX0kxRFRQY2Jqa3FqNWtuT2F6ZGp1b1NRcGMwYjZOTFFVbkE?oc=5",
+          "published_at": "2026-12-03T12:30:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-03T09:28:18+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR2VmT0R5enlGNmg5RmhEV3BvanJwNlZxTFo4cTYxb2JWazdMc1dmVWhyNHUwNmVqTlJ6YUl5Vm1fdXdCQ29MMWtzcF96MzdaV3gzRVdvNVhhelZhYkpfQkt2SjRvSnZZMjVTaW9CUnk1ZDQ4NnA5dFZpa1RIUjc2VGh4T2tEaEtUTmc1aDl1RnNuczB0NHUyWU1PaVRvTEQwa1FBaUxzbHk5eGtQ0gGyAUFVX3lxTE9nWVVrRTZuYzhMUTFJZGdWV1I1OFoyVEJYOXNCaWEyeGRjc2VVbTJieWFsQVd5ZnJkRUYtWTdnX2FmeUNqSVZ3dkVqaERfeUp6MDRFSWdOaVl5b1U2eFNCMzJTUGhyXzNzSmpDRnE1dmE1NzBCV25nYUMycWRCYVZCb1BPQUxwY1UwU3pDMnNaUllnYnlkdkhwMHF4VFA2UFZSVmFvNkNwUHdoWnJUSmpRdlE?oc=5",
+          "published_at": "2026-12-03T10:27:38+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVjltMDJUaWhyeXB1TEljUTR5NWFwcEhZb2c5OU1PRlVQYkwtSzNaVzB4WEhEYzlOS0I2OFozU3E1NmRiY1lWd09GUXp3Wkdwb05QSW1VN2MtVEhRY282ZzhNWWdoTVRkX0kxRFRQY2Jqa3FqNWtuT2F6ZGp1b1NRcGMwYjZOTFFVbkE?oc=5",
+      "first_reported_at": "2026-12-03T06:52:32+00:00",
+      "update_count": 9,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-12-03T17:07:32.624260+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-03T18:02:10.501531+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-03T18:57:36.393356+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-03T19:52:27.253477+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-03T20:47:18.515228+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-03T21:42:34.509779+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-03T22:37:07.354081+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-03T23:32:24.116220+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-04T00:27:09.087451+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-04T01:22:12.685588+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-04T02:17:13.621832+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-04T03:12:15.131120+00:00",
+          "source_count": 3
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "nepal august declares",
+        "search_days": 730,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -225,10 +332,6 @@
       "update_count": 6,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-03T16:12:10.920201+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-12-03T17:07:32.624260+00:00",
           "source_count": 2
@@ -272,82 +375,16 @@
         {
           "at": "2026-12-04T02:17:13.621832+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-04T03:12:15.131120+00:00",
+          "source_count": 2
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "violent indonesia papua protest",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "05360740a205",
-      "title": "17 killed in Nagpur factory blast; PM Modi announces ex gratia",
-      "summary": "17 killed in Nagpur factory blast; PM Modi announces ex gratia DD News",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 48.4,
-      "published_at": "2026-12-03T06:36:54+00:00",
-      "source_count": 1,
-      "reasons": [
-        "reported fatalities",
-        "significant accident with human impact"
-      ],
-      "sources": [
-        {
-          "name": "DD News",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOEFZS0xJTW9tUDhMLV9veksxWGxKeUQyVk9sQWFvR2VaVnpRcmJJeFR3RnhXTERCYjhlRnpQamsyaWFmT1hyX1h6Y1VFWGJzWVhISUJKZzQ1aE1xQkJPQ2RQNHNzR0Z2Wm5WSU9zQTZmX1BCYXNRTHhYUk1keFZqTXo2SnpsTFBvQkp5dnlMQjc?oc=5",
-          "published_at": "2026-12-03T06:36:54+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOEFZS0xJTW9tUDhMLV9veksxWGxKeUQyVk9sQWFvR2VaVnpRcmJJeFR3RnhXTERCYjhlRnpQamsyaWFmT1hyX1h6Y1VFWGJzWVhISUJKZzQ1aE1xQkJPQ2RQNHNzR0Z2Wm5WSU9zQTZmX1BCYXNRTHhYUk1keFZqTXo2SnpsTFBvQkp5dnlMQjc?oc=5",
-      "first_reported_at": "2026-12-03T06:36:54+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-03T19:52:27.253477+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-03T20:47:18.515228+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-03T21:42:34.509779+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-03T22:37:07.354081+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-03T23:32:24.116220+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T00:27:09.087451+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T01:22:12.685588+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T02:17:13.621832+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "nagpur pm modi explosion",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -388,10 +425,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-03T16:12:10.920201+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-03T17:07:32.624260+00:00",
           "source_count": 1
         },
@@ -433,6 +466,10 @@
         },
         {
           "at": "2026-12-04T02:17:13.621832+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-04T03:12:15.131120+00:00",
           "source_count": 2
         }
       ],
@@ -474,10 +511,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-03T16:12:10.920201+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-03T17:07:32.624260+00:00",
           "source_count": 1
         },
@@ -519,6 +552,10 @@
         },
         {
           "at": "2026-12-04T02:17:13.621832+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-04T03:12:15.131120+00:00",
           "source_count": 1
         }
       ],
@@ -594,110 +631,16 @@
         {
           "at": "2026-12-04T02:17:13.621832+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-04T03:12:15.131120+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "bae systems us",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "7f5ab3e502e2",
-      "title": "Nepal declares thousands missing in August floods dead, clearing way for closure, death certificates",
-      "summary": "Nepal declares thousands missing in August floods dead, clearing way for closure, death certificates AP News",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 47.0,
-      "published_at": "2026-12-03T18:12:00+00:00",
-      "source_count": 3,
-      "reasons": [
-        "high-impact event",
-        "3 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVjltMDJUaWhyeXB1TEljUTR5NWFwcEhZb2c5OU1PRlVQYkwtSzNaVzB4WEhEYzlOS0I2OFozU3E1NmRiY1lWd09GUXp3Wkdwb05QSW1VN2MtVEhRY282ZzhNWWdoTVRkX0kxRFRQY2Jqa3FqNWtuT2F6ZGp1b1NRcGMwYjZOTFFVbkE?oc=5",
-          "published_at": "2026-12-03T12:30:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-03T09:28:18+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR2VmT0R5enlGNmg5RmhEV3BvanJwNlZxTFo4cTYxb2JWazdMc1dmVWhyNHUwNmVqTlJ6YUl5Vm1fdXdCQ29MMWtzcF96MzdaV3gzRVdvNVhhelZhYkpfQkt2SjRvSnZZMjVTaW9CUnk1ZDQ4NnA5dFZpa1RIUjc2VGh4T2tEaEtUTmc1aDl1RnNuczB0NHUyWU1PaVRvTEQwa1FBaUxzbHk5eGtQ0gGyAUFVX3lxTE9nWVVrRTZuYzhMUTFJZGdWV1I1OFoyVEJYOXNCaWEyeGRjc2VVbTJieWFsQVd5ZnJkRUYtWTdnX2FmeUNqSVZ3dkVqaERfeUp6MDRFSWdOaVl5b1U2eFNCMzJTUGhyXzNzSmpDRnE1dmE1NzBCV25nYUMycWRCYVZCb1BPQUxwY1UwU3pDMnNaUllnYnlkdkhwMHF4VFA2UFZSVmFvNkNwUHdoWnJUSmpRdlE?oc=5",
-          "published_at": "2026-12-03T10:27:38+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVjltMDJUaWhyeXB1TEljUTR5NWFwcEhZb2c5OU1PRlVQYkwtSzNaVzB4WEhEYzlOS0I2OFozU3E1NmRiY1lWd09GUXp3Wkdwb05QSW1VN2MtVEhRY282ZzhNWWdoTVRkX0kxRFRQY2Jqa3FqNWtuT2F6ZGp1b1NRcGMwYjZOTFFVbkE?oc=5",
-      "first_reported_at": "2026-12-03T06:52:32+00:00",
-      "update_count": 8,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-03T16:12:10.920201+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-03T17:07:32.624260+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-03T18:02:10.501531+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-03T18:57:36.393356+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-03T19:52:27.253477+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-03T20:47:18.515228+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-03T21:42:34.509779+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-03T22:37:07.354081+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-03T23:32:24.116220+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-04T00:27:09.087451+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-04T01:22:12.685588+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-04T02:17:13.621832+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "nepal august declares",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -775,6 +718,10 @@
         {
           "at": "2026-12-04T02:17:13.621832+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-04T03:12:15.131120+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -788,13 +735,13 @@
     },
     {
       "id": "f5252bb7cc83",
-      "title": "China’s Shenzhou-24 mission sends the first Pakistani astronaut to the Tiangong Space Station, marking a milestone in China-Pakistan space cooperation. The mission also comes as the International Space Station approaches its planned retirement around 2",
-      "summary": "China’s Shenzhou-24 mission sends the first Pakistani astronaut to the Tiangong Space Station, marking a milestone in China-Pakistan space cooperation. The mission also comes as the International Space Station approaches its planned retirement around 2 Facebook",
+      "title": "China’s Shenzhou-24 mission sends the first Pakistani astronaut to the Tiangong Space Station, marking a milestone in China-Pakistan space cooperation. The mission also comes as the International Space Station approaches its planned retirement around 2030. #EditorsChoice",
+      "summary": "China’s Shenzhou-24 mission sends the first Pakistani astronaut to the Tiangong Space Station, marking a milestone in China-Pakistan space cooperation. The mission also comes as the International Space Station approaches its planned retirement around 2030. #EditorsChoice Facebook",
       "image": "",
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 46.5,
+      "score": 46.6,
       "published_at": "2026-12-03T16:31:01+00:00",
       "source_count": 1,
       "reasons": [
@@ -811,8 +758,8 @@
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTUNCS3lPbkZodkZSQ3Z0U1RnLWQxNkI1SHNZalpMWHZXU0VOSkh3RUhwcFc1ZGlEWDZ5a1ppNDIxQnNxM2JQV21IbjFaVDFFeFZPcDBIQnp0NlBZa1Y0SGpHajY4eTFOZ2FoM2Rab0lLWlZlM0gwdVN6WmQxX3l2TTZHSk1BZGx5MXRHN2ZhMjdBWW1ILXhIUTVVWHFEVHNOTFdRN0t4YjNUeFhsUmpkWWlGYnNJLUpIVTlSZXZaOFVZa2owYy1sSzJScWJXTk1iSjBJQU5fc1A?oc=5",
       "first_reported_at": "2026-12-03T16:31:01+00:00",
-      "update_count": 8,
-      "updated": false,
+      "update_count": 9,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-03T17:07:32.624260+00:00",
@@ -856,6 +803,10 @@
         },
         {
           "at": "2026-12-04T02:17:13.621832+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-04T03:12:15.131120+00:00",
           "source_count": 1
         }
       ],
@@ -934,10 +885,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-03T16:12:10.920201+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-03T17:07:32.624260+00:00",
           "source_count": 4
         },
@@ -979,6 +926,10 @@
         },
         {
           "at": "2026-12-04T02:17:13.621832+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-04T03:12:15.131120+00:00",
           "source_count": 1
         }
       ],
@@ -1023,73 +974,6 @@
       }
     },
     {
-      "id": "948b7b0108fc",
-      "title": "Shenzhou-23 spaceship returns, marking China’s first joint spaceflight with foreign astronaut",
-      "summary": "Shenzhou-23 spaceship returns, marking China’s first joint spaceflight with foreign astronaut Guyana Chronicle",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 46.2,
-      "published_at": "2026-12-03T09:00:26+00:00",
-      "source_count": 2,
-      "reasons": [
-        "significant public impact",
-        "historic space milestone"
-      ],
-      "sources": [
-        {
-          "name": "Guyana Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZk5vZ2JhWVhKOW1Eb1JBTXk5ekdxSWxMRUxmTzB6d2VJNkY3bWtQc2w4ZHNtRmJlVEhUdlItY2NDX24tV1Q1MkEyNWpmaml2YzBXV3dDWVpkUUp3T194akZsREVLZXBKaEhoa2RWWkY0ZHZvaEtNby1ENHRxcktGSkFoeE1WVm1jMGgxZjFMSmk2aFczV0loclpJbVNGUVNZaFg1dDhwTnd2dW1ZREN5amJEdnh3U1BJeWxROFBGd092MC11ZEs1ak90QQ?oc=5",
-          "published_at": "2026-12-03T09:00:26+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Arizona Digital Free Press",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS09IU0FCOTdrN0NsZ3NlZmFMczlpR2JYWHBCeFJDeEJoRzc1WW9uTVpIWU0zbU9HaEVXdFc2TzBpX3lXeUtzcXZoOE9XSWVVcGFRRmpBYTRUNEpKMWNpMkFBdEJYWmE2VnBnLUFRWXBPVDNtWGJpTjNBWG5GTEdBS0V2dWVXcDdlOWxVMGRQb3NpdTJIaFpIM3lUaDVZMG9hSHVv?oc=5",
-          "published_at": "2026-12-02T17:30:00+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZk5vZ2JhWVhKOW1Eb1JBTXk5ekdxSWxMRUxmTzB6d2VJNkY3bWtQc2w4ZHNtRmJlVEhUdlItY2NDX24tV1Q1MkEyNWpmaml2YzBXV3dDWVpkUUp3T194akZsREVLZXBKaEhoa2RWWkY0ZHZvaEtNby1ENHRxcktGSkFoeE1WVm1jMGgxZjFMSmk2aFczV0loclpJbVNGUVNZaFg1dDhwTnd2dW1ZREN5amJEdnh3U1BJeWxROFBGd092MC11ZEs1ak90QQ?oc=5",
-      "first_reported_at": "2026-12-03T09:00:26+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-03T23:32:24.116220+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-04T00:27:09.087451+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-04T01:22:12.685588+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-04T02:17:13.621832+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "China launches Shenzhou-24 with Pakistani as first foreign astronaut",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yMlVqQWJYTUozUzd4SkJZcFhHOWx5TEN4RnJKLVFXbG9UN3N1TVJVVkZUVEJoUXUxTmxyR3B2dXNtWWhwT20tUDJtWHV4YVlrOElPYldiOER0NDNRYkVCYjRYeVRhcFU?oc=5",
-            "published_at": "2026-11-25T06:15:20+00:00"
-          }
-        ],
-        "coverage_from": "2026-11-25T06:15:20+00:00",
-        "search_query": "china returns spaceflight",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "matched"
-      }
-    },
-    {
       "id": "1789b472ec90",
       "title": "Universal Credit back online six days after cyber attack hit DWP",
       "summary": "Millions of people lost access to online services following the cyber attack.",
@@ -1117,10 +1001,6 @@
       "update_count": 1,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-03T16:12:10.920201+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-03T17:07:32.624260+00:00",
           "source_count": 1
@@ -1163,6 +1043,10 @@
         },
         {
           "at": "2026-12-04T02:17:13.621832+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-04T03:12:15.131120+00:00",
           "source_count": 1
         }
       ],
@@ -1204,10 +1088,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-03T16:12:10.920201+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-03T17:07:32.624260+00:00",
           "source_count": 1
         },
@@ -1249,6 +1129,10 @@
         },
         {
           "at": "2026-12-04T02:17:13.621832+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-04T03:12:15.131120+00:00",
           "source_count": 1
         }
       ],
@@ -1330,6 +1214,10 @@
         {
           "at": "2026-12-04T02:17:13.621832+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-04T03:12:15.131120+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1377,7 +1265,7 @@
           "paywalled": true
         },
         {
-          "name": "BBC Technology",
+          "name": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-03T14:55:41+00:00",
           "paywalled": false
@@ -1388,10 +1276,6 @@
       "update_count": 2,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-03T16:12:10.920201+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-12-03T17:07:32.624260+00:00",
           "source_count": 2
@@ -1434,6 +1318,10 @@
         },
         {
           "at": "2026-12-04T02:17:13.621832+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-04T03:12:15.131120+00:00",
           "source_count": 2
         }
       ],
@@ -1482,10 +1370,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-03T16:12:10.920201+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-03T17:07:32.624260+00:00",
           "source_count": 1
         },
@@ -1527,6 +1411,10 @@
         },
         {
           "at": "2026-12-04T02:17:13.621832+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-04T03:12:15.131120+00:00",
           "source_count": 1
         }
       ],
@@ -1613,6 +1501,10 @@
         {
           "at": "2026-12-04T02:17:13.621832+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-04T03:12:15.131120+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1669,6 +1561,10 @@
         },
         {
           "at": "2026-12-04T02:17:13.621832+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-04T03:12:15.131120+00:00",
           "source_count": 1
         }
       ],
@@ -1742,6 +1638,10 @@
         },
         {
           "at": "2026-12-04T02:17:13.621832+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-04T03:12:15.131120+00:00",
           "source_count": 1
         }
       ],
@@ -1822,6 +1722,10 @@
         {
           "at": "2026-12-04T02:17:13.621832+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-04T03:12:15.131120+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1889,12 +1793,6 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZmd6TVl5amRoTU5XSmIya08wUnB4SWRieUNNWTlfQWstbGF1YTBvU0hiMDRUMnd1czJIY1BJbGVMemRPYWhkemdJVHJwa1EzS3M1R1dWSWFHQjF2amRTd3VZZTEyNHFyLVBJUlBXQU80d3ByMlZqNnI1RmN0a0VDYVd4VEw5UU5oNXQxRkV6R0JwWTV5MU11V2tVcVF6RTFjdEk2Sjg4eDNaOG9CNWhiS0FRWdIBuAFBVV95cUxOczQ4YzVoQUQyYzJXMkdTRVNKNktXbHQ3M3pYUDg5WS1tTTE1RXRnclp1T2h2LW14UXB1VjNJWHY0YjJsNUR2TVRGUlo0d0djWlJ1anNsdjJTc3k4NkZYbUJzZl9xM1IwYnE2RFE3Qmp4MDNNNDBONWhWSFFvTUV3N1cyR3ljUGIxbUZuMWFGQXQ2UGtnX1JsVWVxOGRwd2ZjcTFTbDI2bko0QmhtdUQ2TW5pWW4yWmEt?oc=5",
       "published_at": "2026-11-30T08:14:13+00:00"
-    },
-    {
-      "title": "China launches Shenzhou-24 with Pakistani as first foreign astronaut",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yMlVqQWJYTUozUzd4SkJZcFhHOWx5TEN4RnJKLVFXbG9UN3N1TVJVVkZUVEJoUXUxTmxyR3B2dXNtWWhwT20tUDJtWHV4YVlrOElPYldiOER0NDNRYkVCYjRYeVRhcFU?oc=5",
-      "published_at": "2026-11-25T06:15:20+00:00"
     },
     {
       "title": "Three killed, 36 injured in Houthi attacks on Saudi airports, Riyadh says",
@@ -3289,6 +3187,12 @@
       "published_at": "2026-11-25T07:08:22+00:00"
     },
     {
+      "title": "China launches Shenzhou-24 with Pakistani as first foreign astronaut",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yMlVqQWJYTUozUzd4SkJZcFhHOWx5TEN4RnJKLVFXbG9UN3N1TVJVVkZUVEJoUXUxTmxyR3B2dXNtWWhwT20tUDJtWHV4YVlrOElPYldiOER0NDNRYkVCYjRYeVRhcFU?oc=5",
+      "published_at": "2026-11-25T06:15:20+00:00"
+    },
+    {
       "title": "Israeli strike kills four people in Gaza",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/25/israeli-strike-kills-four-people-in-gaza?traffic_source=rss",
@@ -3917,11 +3821,11 @@
     "01b4bc9e95ce": {
       "version": 4,
       "query": "navy tomahawk harris",
-      "at": "2026-12-04T02:17:13.621832+00:00",
+      "at": "2026-12-04T03:12:15.131120+00:00",
       "stage": 3,
       "matched": false,
-      "exhausted": false,
-      "searched_days": 365
+      "exhausted": true,
+      "searched_days": 730
     },
     "cc861ac9fff8": {
       "version": 4,
