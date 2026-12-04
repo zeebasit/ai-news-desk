@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:27:32.125373+00:00",
+  "generated_at": "2026-12-04T21:59:38.365022+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -58,6 +58,10 @@
         {
           "at": "2026-12-04T21:27:32.125373+00:00",
           "source_count": 5
+        },
+        {
+          "at": "2026-12-04T21:59:38.365022+00:00",
+          "source_count": 5
         }
       ],
       "context": {
@@ -65,27 +69,33 @@
         "coverage_from": null,
         "search_query": "russian fire say",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
     {
       "id": "b2fd535e1290",
-      "title": "Was the Sarov incident a nuclear accident? Russia says a powder charge blast and fire killed 5",
-      "summary": "Was the Sarov incident a nuclear accident? Russia says a powder charge blast and fire killed 5 Nacionale",
+      "title": "Was it a Russian nuclear accident? Sarov blast killed 5; officials say radiation is normal",
+      "summary": "Was it a Russian nuclear accident? Sarov blast killed 5; officials say radiation is normal Nacionale",
       "image": "",
       "category": "Europe/UK",
       "importance": "Major",
       "background_only": false,
-      "score": 67.0,
-      "published_at": "2026-12-04T09:31:04+00:00",
-      "source_count": 1,
+      "score": 65.8,
+      "published_at": "2026-12-04T15:47:37+00:00",
+      "source_count": 2,
       "reasons": [
         "high-impact event",
         "reported fatalities",
         "significant accident with human impact"
       ],
       "sources": [
+        {
+          "name": "Aktualita.co",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbUt4eFBVR014M1ZoTzE1ZVc0Ry1WaUdUQlpVN0hiM0JTSHBiakY4cTBOeE44ekNZLXFLWlZsMWF0bUpWdEpENE5ic1ZZT1BMSGlDNGEzdzdIVW8xNmhtTWQxOU1nQl93WkZNWXE0Z0xybGZHT1JFZUN2Mi1lMnlKdHVma1JlcEpEbkpSUjlB?oc=5",
+          "published_at": "2026-12-04T15:47:37+00:00",
+          "paywalled": false
+        },
         {
           "name": "Nacionale",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMHRvZUJBUUdJRlJRQTdEa1dqZml4d096UW1xTEpSZVRfeDVBTVRQYUtSaHlsYkxSUElSa1F4UUJCUWxkT3ctRFBPYU5ESFp5OHlZTEZTZzU5VVZaa0ZvTFJVaTREVXNkZjdzT2JpVDFjNS1EV0R2NXZ5b01fdG9seVNZTGRVNEYtRmYyYUhsRndOd1Q5Q3JIOVJvdTQ1ZlE?oc=5",
@@ -95,13 +105,9 @@
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMHRvZUJBUUdJRlJRQTdEa1dqZml4d096UW1xTEpSZVRfeDVBTVRQYUtSaHlsYkxSUElSa1F4UUJCUWxkT3ctRFBPYU5ESFp5OHlZTEZTZzU5VVZaa0ZvTFJVaTREVXNkZjdzT2JpVDFjNS1EV0R2NXZ5b01fdG9seVNZTGRVNEYtRmYyYUhsRndOd1Q5Q3JIOVJvdTQ1ZlE?oc=5",
       "first_reported_at": "2026-12-04T09:31:04+00:00",
-      "update_count": 1,
-      "updated": false,
+      "update_count": 2,
+      "updated": true,
       "coverage_history": [
-        {
-          "at": "2026-12-04T11:57:08.257700+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-04T12:52:11.655376+00:00",
           "source_count": 1
@@ -145,14 +151,18 @@
         {
           "at": "2026-12-04T21:27:32.125373+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-04T21:59:38.365022+00:00",
+          "source_count": 2
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "sarov russia accident explosion",
+        "search_query": "russian sarov accident explosion",
         "search_days": 730,
-        "searched_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -183,7 +193,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV1RxcDZacDVLbUlvaG40WEkxYXFPdzB5RUR1a1djUmxoZnRselJZb3R1NjZmS2pBY2xCdDlRNm12VkgycE5uSUhPenpFcjllU1ZVRi12Z05JaW9qSGdKUy1rMHlQVW5JUmMyOTIwMHIydGFpaTBCU1ZiR1lJT0FDX1Jlc215VWs3dE5scHJ2NlpQQWhmcjdtdmQ4TDA3dU9VbWp2Y2hjMlFzREJF?oc=5",
       "first_reported_at": "2026-12-04T19:07:44+00:00",
       "update_count": 1,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-04T20:32:06.393435+00:00",
@@ -192,6 +202,10 @@
         {
           "at": "2026-12-04T21:27:32.125373+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-04T21:59:38.365022+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -199,7 +213,7 @@
         "coverage_from": null,
         "search_query": "russian explosion dead",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -234,6 +248,10 @@
         {
           "at": "2026-12-04T21:27:32.125373+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-04T21:59:38.365022+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -241,7 +259,7 @@
         "coverage_from": null,
         "search_query": "global podcast",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -283,6 +301,10 @@
         },
         {
           "at": "2026-12-04T21:27:32.125373+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-04T21:59:38.365022+00:00",
           "source_count": 1
         }
       ],
@@ -331,10 +353,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-04T11:57:08.257700+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-04T12:52:11.655376+00:00",
           "source_count": 1
         },
@@ -376,6 +394,10 @@
         },
         {
           "at": "2026-12-04T21:27:32.125373+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-04T21:59:38.365022+00:00",
           "source_count": 1
         }
       ],
@@ -436,10 +458,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-04T11:57:08.257700+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-04T12:52:11.655376+00:00",
           "source_count": 2
         },
@@ -481,6 +499,10 @@
         },
         {
           "at": "2026-12-04T21:27:32.125373+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-04T21:59:38.365022+00:00",
           "source_count": 4
         }
       ],
@@ -535,10 +557,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-04T11:57:08.257700+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-04T12:52:11.655376+00:00",
           "source_count": 3
         },
@@ -581,6 +599,10 @@
         {
           "at": "2026-12-04T21:27:32.125373+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-04T21:59:38.365022+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -600,7 +622,7 @@
       "category": "Europe/UK",
       "importance": "Major",
       "background_only": false,
-      "score": 50.4,
+      "score": 50.0,
       "published_at": "2026-12-04T18:19:52+00:00",
       "source_count": 3,
       "reasons": [
@@ -636,6 +658,10 @@
         {
           "at": "2026-12-04T21:27:32.125373+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-04T21:59:38.365022+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -643,7 +669,7 @@
         "coverage_from": null,
         "search_query": "russia explosion secretive",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -676,10 +702,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-04T11:57:08.257700+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-04T12:52:11.655376+00:00",
           "source_count": 1
         },
@@ -722,6 +744,10 @@
         {
           "at": "2026-12-04T21:27:32.125373+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-04T21:59:38.365022+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -734,14 +760,92 @@
       }
     },
     {
+      "id": "2f3ff6796602",
+      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+      "summary": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times. It is now scheduled for Saturday.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92d8/live/e32709f0-eeaf-11f1-a094-5fdc692f3e33.jpg",
+      "category": "US/Canada",
+      "importance": "Major",
+      "background_only": false,
+      "score": 46.5,
+      "published_at": "2026-12-04T21:00:52+00:00",
+      "source_count": 2,
+      "reasons": [
+        "reported fatalities",
+        "mass-casualty attack",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOU1OU213cGJwWXdycFBsT1R6VXcwR0paX2Zza0J2c3Q1d2RxSVA5M2ptMWJidDlJNmlqTnRwQjZ6QjJpMGNwN0oxTm5aQ0VTWkZsMC0xaWN2X2QwWi1OQlFhNE9ycmI2dWluQWQxMkozNGFjZDBVZjczOFlhbzlMVlFXUEQ2Y1kzblhRUVpsblltX3l4RVdILTNEMl96Z1F2OTcxcWlSUHA4OUt3Q3laMlU1clBnaXRySGc?oc=5",
+          "published_at": "2026-12-04T20:08:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-04T21:00:52+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+      "first_reported_at": "2026-12-04T21:00:52+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-04T21:27:32.125373+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-04T21:59:38.365022+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "US judge delays execution of Fort Hood shooter Nidal Hasan",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbS1tbGVBVjB4UFB4R01uVGs0WHRqSXpvdW53OHc3S0RFWlA0aThqN1VreFYwR21rdXNEYk1XN2VFdWowMWtVODhPSmtMaTRVeXowY3dhUXVMTEJOdE91cUJ3dzk5d1d5N1dkZ3hqY1RDUXktc1JPSnpocjZtUkN6ZGFpTC1xT3ptZHl3a3FyblZSMWVGb2ZDZE1nbTllU0hzcnBfbG1sMlNyRE0?oc=5",
+            "published_at": "2026-11-30T11:08:00+00:00"
+          },
+          {
+            "title": "Fort Hood shooter's execution pushed back by at least six months",
+            "source": "Axios",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1UekZTR1M2T2Zpakdvd0d4UFd2bEpRc1JVNmV1RExROW9NTHhTbFVUUGd1NTlSNUU4UVV4QUhURW1JNjI2TjBreWhQMFdiOFBWaEtXQjdrS3htckJQUktiRVBIMTV1N2ZPVnFZM2FoWjdpblhKZXMtUFNpdHdKUQ?oc=5",
+            "published_at": "2026-11-30T23:24:33+00:00"
+          },
+          {
+            "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+            "source": "BBC World",
+            "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-01T09:58:55+00:00"
+          },
+          {
+            "title": "Fort Hood gunman asks Supreme Court to delay his execution that Army says will happen Saturday",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUmxzNVU3a1BmQ0RYaldDS3BYZ0wtMHZReEVFeVA4TTZ1dzc2N0ZMRG1rVjZYNTB5OXVtX0lmTy1TWWx6bXJjYTZYV1VwTjhadUhqejJNUFNRQkFRXzRyRm40Y0JvRkF2RGcyZUpTVHowdkdPd3YwRWktdzdxMkpuUEc0RmhDVjhYanJYWnd1NnNXUzVrVU5DRV93QXY2ekxfR2dnVTBNQQ?oc=5",
+            "published_at": "2026-12-03T06:39:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-11-30T11:08:00+00:00",
+        "search_query": "us supreme court",
+        "search_days": 730,
+        "searched_days": null,
+        "search_status": "matched"
+      }
+    },
+    {
       "id": "f5252bb7cc83",
-      "title": "China’s Shenzhou-24 mission sends the first Pakistani astronaut to the Tiangong Space Station, marking a milestone in China-Pakistan space cooperation. The mission also comes as the International Space Station approaches its planned retirement around 2030. #EditorsChoice",
-      "summary": "China’s Shenzhou-24 mission sends the first Pakistani astronaut to the Tiangong Space Station, marking a milestone in China-Pakistan space cooperation. The mission also comes as the International Space Station approaches its planned retirement around 2030. #EditorsChoice Facebook",
+      "title": "China’s Shenzhou-24 mission sends the first Pakistani astronaut to the Tiangong Space Station, marking a milestone in China-Pakistan space cooperation. The mission also comes as the International Space Station approaches its planned retirement around 2",
+      "summary": "China’s Shenzhou-24 mission sends the first Pakistani astronaut to the Tiangong Space Station, marking a milestone in China-Pakistan space cooperation. The mission also comes as the International Space Station approaches its planned retirement around 2 Facebook",
       "image": "",
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 46.6,
+      "score": 46.5,
       "published_at": "2026-12-03T16:31:01+00:00",
       "source_count": 2,
       "reasons": [
@@ -764,13 +868,9 @@
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTUNCS3lPbkZodkZSQ3Z0U1RnLWQxNkI1SHNZalpMWHZXU0VOSkh3RUhwcFc1ZGlEWDZ5a1ppNDIxQnNxM2JQV21IbjFaVDFFeFZPcDBIQnp0NlBZa1Y0SGpHajY4eTFOZ2FoM2Rab0lLWlZlM0gwdVN6WmQxX3l2TTZHSk1BZGx5MXRHN2ZhMjdBWW1ILXhIUTVVWHFEVHNOTFdRN0t4YjNUeFhsUmpkWWlGYnNJLUpIVTlSZXZaOFVZa2owYy1sSzJScWJXTk1iSjBJQU5fc1A?oc=5",
       "first_reported_at": "2026-12-03T16:31:01+00:00",
-      "update_count": 17,
+      "update_count": 18,
       "updated": true,
       "coverage_history": [
-        {
-          "at": "2026-12-04T11:57:08.257700+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-04T12:52:11.655376+00:00",
           "source_count": 1
@@ -813,6 +913,10 @@
         },
         {
           "at": "2026-12-04T21:27:32.125373+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-04T21:59:38.365022+00:00",
           "source_count": 2
         }
       ],
@@ -863,80 +967,6 @@
       }
     },
     {
-      "id": "2f3ff6796602",
-      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-      "summary": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92d8/live/e32709f0-eeaf-11f1-a094-5fdc692f3e33.jpg",
-      "category": "US/Canada",
-      "importance": "Major",
-      "background_only": false,
-      "score": 46.5,
-      "published_at": "2026-12-04T21:00:52+00:00",
-      "source_count": 2,
-      "reasons": [
-        "reported fatalities",
-        "mass-casualty attack",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOU1OU213cGJwWXdycFBsT1R6VXcwR0paX2Zza0J2c3Q1d2RxSVA5M2ptMWJidDlJNmlqTnRwQjZ6QjJpMGNwN0oxTm5aQ0VTWkZsMC0xaWN2X2QwWi1OQlFhNE9ycmI2dWluQWQxMkozNGFjZDBVZjczOFlhbzlMVlFXUEQ2Y1kzblhRUVpsblltX3l4RVdILTNEMl96Z1F2OTcxcWlSUHA4OUt3Q3laMlU1clBnaXRySGc?oc=5",
-          "published_at": "2026-12-04T20:08:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-04T21:00:52+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-      "first_reported_at": "2026-12-04T21:00:52+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-04T21:27:32.125373+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "US judge delays execution of Fort Hood shooter Nidal Hasan",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbS1tbGVBVjB4UFB4R01uVGs0WHRqSXpvdW53OHc3S0RFWlA0aThqN1VreFYwR21rdXNEYk1XN2VFdWowMWtVODhPSmtMaTRVeXowY3dhUXVMTEJOdE91cUJ3dzk5d1d5N1dkZ3hqY1RDUXktc1JPSnpocjZtUkN6ZGFpTC1xT3ptZHl3a3FyblZSMWVGb2ZDZE1nbTllU0hzcnBfbG1sMlNyRE0?oc=5",
-            "published_at": "2026-11-30T11:08:00+00:00"
-          },
-          {
-            "title": "Fort Hood shooter's execution pushed back by at least six months",
-            "source": "Axios",
-            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1UekZTR1M2T2Zpakdvd0d4UFd2bEpRc1JVNmV1RExROW9NTHhTbFVUUGd1NTlSNUU4UVV4QUhURW1JNjI2TjBreWhQMFdiOFBWaEtXQjdrS3htckJQUktiRVBIMTV1N2ZPVnFZM2FoWjdpblhKZXMtUFNpdHdKUQ?oc=5",
-            "published_at": "2026-11-30T23:24:33+00:00"
-          },
-          {
-            "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
-            "source": "BBC World",
-            "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
-            "published_at": "2026-12-01T09:58:55+00:00"
-          },
-          {
-            "title": "Fort Hood gunman asks Supreme Court to delay his execution that Army says will happen Saturday",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUmxzNVU3a1BmQ0RYaldDS3BYZ0wtMHZReEVFeVA4TTZ1dzc2N0ZMRG1rVjZYNTB5OXVtX0lmTy1TWWx6bXJjYTZYV1VwTjhadUhqejJNUFNRQkFRXzRyRm40Y0JvRkF2RGcyZUpTVHowdkdPd3YwRWktdzdxMkpuUEc0RmhDVjhYanJYWnd1NnNXUzVrVU5DRV93QXY2ekxfR2dnVTBNQQ?oc=5",
-            "published_at": "2026-12-03T06:39:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-11-30T11:08:00+00:00",
-        "search_query": "us supreme court",
-        "search_days": 730,
-        "searched_days": null,
-        "search_status": "matched"
-      }
-    },
-    {
       "id": "28028b47cfd8",
       "title": "Violent clashes in Indonesia's Papua region after independence anniversary protests leave 17 dead",
       "summary": "Violent clashes in Indonesia's Papua region after independence anniversary protests leave 17 dead AP News",
@@ -964,10 +994,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-04T11:57:08.257700+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-04T12:52:11.655376+00:00",
           "source_count": 1
@@ -1010,6 +1036,10 @@
         },
         {
           "at": "2026-12-04T21:27:32.125373+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-04T21:59:38.365022+00:00",
           "source_count": 1
         }
       ],
@@ -1058,10 +1088,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-04T11:57:08.257700+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-04T12:52:11.655376+00:00",
           "source_count": 2
         },
@@ -1103,6 +1129,10 @@
         },
         {
           "at": "2026-12-04T21:27:32.125373+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-04T21:59:38.365022+00:00",
           "source_count": 2
         }
       ],
@@ -1150,6 +1180,10 @@
         {
           "at": "2026-12-04T21:27:32.125373+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-04T21:59:38.365022+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1189,10 +1223,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-04T11:57:08.257700+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-04T12:52:11.655376+00:00",
           "source_count": 1
@@ -1235,6 +1265,10 @@
         },
         {
           "at": "2026-12-04T21:27:32.125373+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-04T21:59:38.365022+00:00",
           "source_count": 1
         }
       ],
@@ -1282,10 +1316,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-04T11:57:08.257700+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-04T12:52:11.655376+00:00",
           "source_count": 2
         },
@@ -1327,6 +1357,10 @@
         },
         {
           "at": "2026-12-04T21:27:32.125373+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-04T21:59:38.365022+00:00",
           "source_count": 2
         }
       ],
@@ -1381,10 +1415,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-04T11:57:08.257700+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-04T12:52:11.655376+00:00",
           "source_count": 1
         },
@@ -1427,6 +1457,10 @@
         {
           "at": "2026-12-04T21:27:32.125373+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-04T21:59:38.365022+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1449,48 +1483,6 @@
         "search_days": 730,
         "searched_days": 30,
         "search_status": "matched"
-      }
-    },
-    {
-      "id": "8b1ae1f8ec3c",
-      "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
-      "summary": "Senior officials from 10 nations convene in Tehran amid conflict, sanctions, inflation and a naval blockade by the US.",
-      "image": "",
-      "category": "Middle East",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 38.1,
-      "published_at": "2026-12-04T20:05:19+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event",
-        "strategic chokepoint risk"
-      ],
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
-          "published_at": "2026-12-04T20:05:19+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
-      "first_reported_at": "2026-12-04T20:05:19+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-04T21:27:32.125373+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "iran eco war",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "searched"
       }
     },
     {
@@ -1521,10 +1513,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-04T11:57:08.257700+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-04T12:52:11.655376+00:00",
           "source_count": 1
         },
@@ -1566,6 +1554,10 @@
         },
         {
           "at": "2026-12-04T21:27:32.125373+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-04T21:59:38.365022+00:00",
           "source_count": 1
         }
       ],
@@ -1608,6 +1600,10 @@
         {
           "at": "2026-12-04T21:27:32.125373+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-04T21:59:38.365022+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1631,92 +1627,6 @@
         "searched_days": 730,
         "search_status": "matched"
       }
-    },
-    {
-      "id": "99c5720fa36b",
-      "title": "Protesterte mot Viking – trakk seg fra turnering",
-      "summary": "Bryne og Sandnes Ulf trakk seg fra en ungdomsturnering i helgen. Her er Vikings svar på kritikken.",
-      "image": "https://akamai.vgc.no/v2/images/70def32d-5447-3ea0-91aa-7ca234f8163a?format=auto&w=1000&s=eeedafc2eab33b40feb997384cf74db4e304b9be",
-      "category": "Stavanger/Rogaland",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 36.4,
-      "published_at": "2026-12-03T20:02:20+00:00",
-      "source_count": 1,
-      "reasons": [
-        "significant public impact",
-        "Norway/local relevance"
-      ],
-      "sources": [
-        {
-          "name": "Stavanger Aftenblad",
-          "url": "https://www.aftenbladet.no/sport/i/xJ39Ll/protesterte-mot-viking-trakk-seg-fra-turnering?utm_medium=rss",
-          "published_at": "2026-12-03T20:02:20+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://www.aftenbladet.no/sport/i/xJ39Ll/protesterte-mot-viking-trakk-seg-fra-turnering?utm_medium=rss",
-      "first_reported_at": "2026-12-03T20:02:20+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-04T11:57:08.257700+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T12:52:11.655376+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T13:47:28.100365+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T14:06:42.602327+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T15:02:15.005954+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T15:57:13.944814+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T16:52:05.761635+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T17:47:38.578061+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T18:42:25.131698+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T19:37:23.721179+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T20:32:06.393435+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T21:27:32.125373+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "protesterte viking mot",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
     }
   ],
   "watchlist": [],
@@ -1726,6 +1636,30 @@
       "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONnJiMFdGZG9saldfY2RyMWloOUk5S1VzOGdILUZyT05zT19vWU1BYUx5a0FGMy1vM04xOGwtLVhxbEtuZ0cwcFNINXp5NlFPZUpHT1NoTlNlQWhnQlE1WF9YUkxsdVdyd2lnWUptNmxyal9PdlVYSk5Db1R6ZlpPQXJRSDZSYWY1RlZybnNvLVRFQXBGYV9QTHp0LTl2SjNrQW5UY2hjZmlnVFQwQ0VsS2hyYw?oc=5",
       "published_at": "2026-07-21T07:00:00+00:00"
+    },
+    {
+      "title": "US judge delays execution of Fort Hood shooter Nidal Hasan",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbS1tbGVBVjB4UFB4R01uVGs0WHRqSXpvdW53OHc3S0RFWlA0aThqN1VreFYwR21rdXNEYk1XN2VFdWowMWtVODhPSmtMaTRVeXowY3dhUXVMTEJOdE91cUJ3dzk5d1d5N1dkZ3hqY1RDUXktc1JPSnpocjZtUkN6ZGFpTC1xT3ptZHl3a3FyblZSMWVGb2ZDZE1nbTllU0hzcnBfbG1sMlNyRE0?oc=5",
+      "published_at": "2026-11-30T11:08:00+00:00"
+    },
+    {
+      "title": "Fort Hood shooter's execution pushed back by at least six months",
+      "source": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1UekZTR1M2T2Zpakdvd0d4UFd2bEpRc1JVNmV1RExROW9NTHhTbFVUUGd1NTlSNUU4UVV4QUhURW1JNjI2TjBreWhQMFdiOFBWaEtXQjdrS3htckJQUktiRVBIMTV1N2ZPVnFZM2FoWjdpblhKZXMtUFNpdHdKUQ?oc=5",
+      "published_at": "2026-11-30T23:24:33+00:00"
+    },
+    {
+      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-01T09:58:55+00:00"
+    },
+    {
+      "title": "Fort Hood gunman asks Supreme Court to delay his execution that Army says will happen Saturday",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUmxzNVU3a1BmQ0RYaldDS3BYZ0wtMHZReEVFeVA4TTZ1dzc2N0ZMRG1rVjZYNTB5OXVtX0lmTy1TWWx6bXJjYTZYV1VwTjhadUhqejJNUFNRQkFRXzRyRm40Y0JvRkF2RGcyZUpTVHowdkdPd3YwRWktdzdxMkpuUEc0RmhDVjhYanJYWnd1NnNXUzVrVU5DRV93QXY2ekxfR2dnVTBNQQ?oc=5",
+      "published_at": "2026-12-03T06:39:00+00:00"
     },
     {
       "title": "Hong Kong’s First Astronaut Joins Mission to China Space Station",
@@ -1762,30 +1696,6 @@
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81SG9VZTI4STg0Yl96ZVRiRlAxeElHdjJvSWFWcUs5akxiWWpBNEktZndCOW9od2NXWDNjN29IQjc3UzVMWFozRlhBOVFFUkRBb002THlYZS0?oc=5",
       "published_at": "2026-11-30T10:40:54+00:00"
-    },
-    {
-      "title": "US judge delays execution of Fort Hood shooter Nidal Hasan",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbS1tbGVBVjB4UFB4R01uVGs0WHRqSXpvdW53OHc3S0RFWlA0aThqN1VreFYwR21rdXNEYk1XN2VFdWowMWtVODhPSmtMaTRVeXowY3dhUXVMTEJOdE91cUJ3dzk5d1d5N1dkZ3hqY1RDUXktc1JPSnpocjZtUkN6ZGFpTC1xT3ptZHl3a3FyblZSMWVGb2ZDZE1nbTllU0hzcnBfbG1sMlNyRE0?oc=5",
-      "published_at": "2026-11-30T11:08:00+00:00"
-    },
-    {
-      "title": "Fort Hood shooter's execution pushed back by at least six months",
-      "source": "Axios",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1UekZTR1M2T2Zpakdvd0d4UFd2bEpRc1JVNmV1RExROW9NTHhTbFVUUGd1NTlSNUU4UVV4QUhURW1JNjI2TjBreWhQMFdiOFBWaEtXQjdrS3htckJQUktiRVBIMTV1N2ZPVnFZM2FoWjdpblhKZXMtUFNpdHdKUQ?oc=5",
-      "published_at": "2026-11-30T23:24:33+00:00"
-    },
-    {
-      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-01T09:58:55+00:00"
-    },
-    {
-      "title": "Fort Hood gunman asks Supreme Court to delay his execution that Army says will happen Saturday",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUmxzNVU3a1BmQ0RYaldDS3BYZ0wtMHZReEVFeVA4TTZ1dzc2N0ZMRG1rVjZYNTB5OXVtX0lmTy1TWWx6bXJjYTZYV1VwTjhadUhqejJNUFNRQkFRXzRyRm40Y0JvRkF2RGcyZUpTVHowdkdPd3YwRWktdzdxMkpuUEc0RmhDVjhYanJYWnd1NnNXUzVrVU5DRV93QXY2ekxfR2dnVTBNQQ?oc=5",
-      "published_at": "2026-12-03T06:39:00+00:00"
     },
     {
       "title": "Three killed, 36 injured in Houthi attacks on Saudi airports, Riyadh says",
@@ -3937,6 +3847,51 @@
     }
   ],
   "context_checks": {
+    "429b010e80db": {
+      "version": 4,
+      "query": "russian explosion dead",
+      "at": "2026-12-04T21:59:38.365022+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "fc05fec975d9": {
+      "version": 4,
+      "query": "russia explosion secretive",
+      "at": "2026-12-04T21:59:38.365022+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "9742cff39ec2": {
+      "version": 4,
+      "query": "russian fire say",
+      "at": "2026-12-04T21:59:38.365022+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "6f2ad10f1286": {
+      "version": 4,
+      "query": "global podcast",
+      "at": "2026-12-04T21:59:38.365022+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "b2fd535e1290": {
+      "version": 4,
+      "query": "russian sarov accident explosion",
+      "at": "2026-12-04T21:59:38.365022+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
     "9ab7ac65e8c1": {
       "version": 4,
       "query": "indonesia papua tuesday",
@@ -3945,24 +3900,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "429b010e80db": {
-      "version": 4,
-      "query": "russian explosion dead",
-      "at": "2026-12-04T21:27:32.125373+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
-    },
-    "fc05fec975d9": {
-      "version": 4,
-      "query": "russia explosion secretive",
-      "at": "2026-12-04T21:27:32.125373+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 365
     },
     "45e5693752a2": {
       "version": 4,
@@ -3981,24 +3918,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "9742cff39ec2": {
-      "version": 4,
-      "query": "russian fire say",
-      "at": "2026-12-04T21:27:32.125373+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "6f2ad10f1286": {
-      "version": 4,
-      "query": "global podcast",
-      "at": "2026-12-04T21:27:32.125373+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
     },
     "8b1ae1f8ec3c": {
       "version": 4,
@@ -4071,15 +3990,6 @@
       "matched": false,
       "exhausted": false,
       "searched_days": 365
-    },
-    "b2fd535e1290": {
-      "version": 4,
-      "query": "sarov russia accident explosion",
-      "at": "2026-12-04T18:42:25.131698+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
     },
     "024cd7e36451": {
       "version": 4,
