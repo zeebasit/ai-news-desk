@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:57:08.257700+00:00",
+  "generated_at": "2026-12-04T12:52:11.655376+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -10,8 +10,8 @@
       "category": "Europe/UK",
       "importance": "Critical",
       "background_only": false,
-      "score": 77.0,
-      "published_at": "2026-12-04T11:31:30+00:00",
+      "score": 76.9,
+      "published_at": "2026-12-04T10:27:26+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -41,6 +41,10 @@
         {
           "at": "2026-12-04T11:57:08.257700+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-04T12:52:11.655376+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -48,7 +52,7 @@
         "coverage_from": null,
         "search_query": "russia nuclear research fire",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -92,6 +96,10 @@
         {
           "at": "2026-12-04T11:57:08.257700+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-04T12:52:11.655376+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -99,143 +107,54 @@
         "coverage_from": null,
         "search_query": "sarov russia accident fire",
         "search_days": 730,
-        "searched_days": 365,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "1c60655e5809",
-      "title": "Edmundo González, widely recognized as Venezuela’s presidential election winner, returns from exile",
-      "summary": "Edmundo González, widely recognized as Venezuela’s presidential election winner, returns from exile AP News",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 61.4,
-      "published_at": "2026-12-04T06:32:22+00:00",
-      "source_count": 3,
-      "reasons": [
-        "high-impact event",
-        "leadership/governance change",
-        "3 trusted sources",
-        "broad recent coverage"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVWdtS2hQRThXUmcxUG1wWlhsc2FSWjh5aktidW5OVGRjcUtRTGhZUjBtMndudmowdkJDSTJLZnhzZTlJSEdmdEY0Y0tCMGkzclo5Ml9kS1E0WGpCaE9iSlQ0bFN5UUFDeW0ta29IdmZ2YWpEdW5abHpVMF9wa05nLW5ETjdIbkh2bUhiWDBoUmdQcHpJRHA0QlVZSF96ZlNjX1VjcEU5UW5xeXd1VWJNVEZpcVo3NXot?oc=5",
-          "published_at": "2026-12-04T05:55:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-04T04:22:31+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/venezuelas-rodriguez-asks-for-unity-as-edmundo-returns-from-exile?traffic_source=rss",
-          "published_at": "2026-12-04T05:12:21+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVWdtS2hQRThXUmcxUG1wWlhsc2FSWjh5aktidW5OVGRjcUtRTGhZUjBtMndudmowdkJDSTJLZnhzZTlJSEdmdEY0Y0tCMGkzclo5Ml9kS1E0WGpCaE9iSlQ0bFN5UUFDeW0ta29IdmZ2YWpEdW5abHpVMF9wa05nLW5ETjdIbkh2bUhiWDBoUmdQcHpJRHA0QlVZSF96ZlNjX1VjcEU5UW5xeXd1VWJNVEZpcVo3NXot?oc=5",
-      "first_reported_at": "2026-12-04T04:24:00+00:00",
-      "update_count": 2,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-04T05:02:07.415472+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-04T05:33:14.508738+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-04T06:27:04.476334+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-04T07:22:36.090651+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-04T08:17:26.555873+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-04T09:12:07.616210+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-04T10:07:09.904671+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-04T11:02:20.357442+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-04T11:57:08.257700+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "edmundo venezuela election returns",
-        "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
       }
     },
     {
-      "id": "8f877129949f",
-      "title": "Crypto market value plunges below $2 trillion after big tech encryption warning",
-      "summary": "Crypto market value plunges below $2 trillion after big tech encryption warning Reuters",
+      "id": "1bc51b8d43da",
+      "title": "Blast inside Russia’s main nuclear research centre kills 5, with officials saying no radiation leak",
+      "summary": "Blast inside Russia’s main nuclear research centre kills 5, with officials saying no radiation leak CP24",
       "image": "",
-      "category": "World",
+      "category": "Europe/UK",
       "importance": "Major",
       "background_only": false,
-      "score": 61.1,
-      "published_at": "2026-12-04T10:55:22+00:00",
+      "score": 65.7,
+      "published_at": "2026-12-04T12:10:56+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
-        "large market move",
-        "major market-value change",
-        "2 trusted sources"
+        "reported fatalities",
+        "significant accident with human impact"
       ],
       "sources": [
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5",
-          "published_at": "2026-12-04T08:13:30+00:00",
+          "name": "CP24",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZVBzNzlXSURwSVBOY0t0MUtRQWJ6OFp2NUZEc2pEQm9jTC1acWJNLWtDYVVhWEZnbjA3QUwxcFJPSjZ6c1ZucEc1M1pSeUhWVVQxWkRiVktTclRsLTdjYTI5WnpnMUMwMG10ajhyajdoQ1Zzc0pvbE1hODU1Z0k5OHBGc092NnJxSm5DTEhDbTlkZFVOUjZCdzk3Vm9FN0x1WW5PWExLSUVkX2ItaUtIZzZ0QVJHOExuYkxrMnBodk9nZmRsQndWMC1HRE84UUNpVXRRWEwzaFQ?oc=5",
+          "published_at": "2026-12-04T12:10:56+00:00",
           "paywalled": false
         },
         {
-          "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTjFKV1ExSVVfUGZNNkJHeUV6cGNudVFjS1RVZWRuYWVIWk9nQVNOS0V0YkJmMUhfMnpPMDltWERHZFNRV3dWMUg2UkkyRE5ZTUVsZGdSOXgxUzRBUC1kaEV6dzZ0WVByQlplSDloRExET0ktalpPcTJKcnViYnRzR2t0Q3ZLbTkxeWcwQkRlTXliZXE3SmlNT1BUcnk0UQ?oc=5",
-          "published_at": "2026-12-04T07:15:55+00:00",
+          "name": "NBC News",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSDVMSDZZdUtCSHp0SDZ5bnBqUi0xV0tqbXlCdXgyZ0NyQzBuUVVJcURPZk5PNzd3b1BXYW1aWDRvWnBKSzFJcmRpYWJUaHJLYThkYWJUUE0zaGVtR01IVkNWNnNCZVdmcVVUZl9BQ0tDQ3drVXE1NzlzeEpUOXJMVkNnVFVibTJuSkJOYUZQczFhMGhvai1pVDVFNWIxVUNjMDcwaGFqOFNaN0NOODdLanNfRXN6Vmc?oc=5",
+          "published_at": "2026-12-04T10:29:02+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5",
-      "first_reported_at": "2026-12-04T10:55:22+00:00",
+      "lead_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZVBzNzlXSURwSVBOY0t0MUtRQWJ6OFp2NUZEc2pEQm9jTC1acWJNLWtDYVVhWEZnbjA3QUwxcFJPSjZ6c1ZucEc1M1pSeUhWVVQxWkRiVktTclRsLTdjYTI5WnpnMUMwMG10ajhyajdoQ1Zzc0pvbE1hODU1Z0k5OHBGc092NnJxSm5DTEhDbTlkZFVOUjZCdzk3Vm9FN0x1WW5PWExLSUVkX2ItaUtIZzZ0QVJHOExuYkxrMnBodk9nZmRsQndWMC1HRE84UUNpVXRRWEwzaFQ?oc=5",
+      "first_reported_at": "2026-12-04T12:10:56+00:00",
       "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-04T11:57:08.257700+00:00",
+          "at": "2026-12-04T12:52:11.655376+00:00",
           "source_count": 2
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "crypto market value",
+        "search_query": "russia explosion inside",
         "search_days": 730,
         "searched_days": 30,
         "search_status": "searched"
@@ -299,6 +218,10 @@
         {
           "at": "2026-12-04T11:57:08.257700+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-04T12:52:11.655376+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -338,10 +261,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-04T02:17:13.621832+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-04T03:12:15.131120+00:00",
           "source_count": 1
@@ -384,6 +303,10 @@
         },
         {
           "at": "2026-12-04T11:57:08.257700+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-04T12:52:11.655376+00:00",
           "source_count": 1
         }
       ],
@@ -427,6 +350,10 @@
         {
           "at": "2026-12-04T11:57:08.257700+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-04T12:52:11.655376+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -434,148 +361,7 @@
         "coverage_from": null,
         "search_query": "get dario sam safety",
         "search_days": 730,
-        "searched_days": 30,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "7f5ab3e502e2",
-      "title": "Nepal declares thousands missing in August floods dead, clearing way for closure, death certificates",
-      "summary": "Nepal declares thousands missing in August floods dead, clearing way for closure, death certificates AP News",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 52.0,
-      "published_at": "2026-12-03T19:58:37+00:00",
-      "source_count": 3,
-      "reasons": [
-        "high-impact event",
-        "large human impact",
-        "3 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVjltMDJUaWhyeXB1TEljUTR5NWFwcEhZb2c5OU1PRlVQYkwtSzNaVzB4WEhEYzlOS0I2OFozU3E1NmRiY1lWd09GUXp3Wkdwb05QSW1VN2MtVEhRY282ZzhNWWdoTVRkX0kxRFRQY2Jqa3FqNWtuT2F6ZGp1b1NRcGMwYjZOTFFVbkE?oc=5",
-          "published_at": "2026-12-03T12:30:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-03T09:28:18+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR2VmT0R5enlGNmg5RmhEV3BvanJwNlZxTFo4cTYxb2JWazdMc1dmVWhyNHUwNmVqTlJ6YUl5Vm1fdXdCQ29MMWtzcF96MzdaV3gzRVdvNVhhelZhYkpfQkt2SjRvSnZZMjVTaW9CUnk1ZDQ4NnA5dFZpa1RIUjc2VGh4T2tEaEtUTmc1aDl1RnNuczB0NHUyWU1PaVRvTEQwa1FBaUxzbHk5eGtQ0gGyAUFVX3lxTE9nWVVrRTZuYzhMUTFJZGdWV1I1OFoyVEJYOXNCaWEyeGRjc2VVbTJieWFsQVd5ZnJkRUYtWTdnX2FmeUNqSVZ3dkVqaERfeUp6MDRFSWdOaVl5b1U2eFNCMzJTUGhyXzNzSmpDRnE1dmE1NzBCV25nYUMycWRCYVZCb1BPQUxwY1UwU3pDMnNaUllnYnlkdkhwMHF4VFA2UFZSVmFvNkNwUHdoWnJUSmpRdlE?oc=5",
-          "published_at": "2026-12-03T10:27:38+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVjltMDJUaWhyeXB1TEljUTR5NWFwcEhZb2c5OU1PRlVQYkwtSzNaVzB4WEhEYzlOS0I2OFozU3E1NmRiY1lWd09GUXp3Wkdwb05QSW1VN2MtVEhRY282ZzhNWWdoTVRkX0kxRFRQY2Jqa3FqNWtuT2F6ZGp1b1NRcGMwYjZOTFFVbkE?oc=5",
-      "first_reported_at": "2026-12-03T06:52:32+00:00",
-      "update_count": 15,
-      "updated": true,
-      "coverage_history": [
-        {
-          "at": "2026-12-04T02:17:13.621832+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-04T03:12:15.131120+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-04T04:07:06.608063+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-04T05:02:07.415472+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T05:33:14.508738+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-04T06:27:04.476334+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-04T07:22:36.090651+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-04T08:17:26.555873+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-04T09:12:07.616210+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-04T10:07:09.904671+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-04T11:02:20.357442+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-04T11:57:08.257700+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "nepal august declares",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "05360740a205",
-      "title": "17 killed in Nagpur factory blast; PM Modi announces ex gratia",
-      "summary": "17 killed in Nagpur factory blast; PM Modi announces ex gratia DD News",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 48.4,
-      "published_at": "2026-12-03T06:36:54+00:00",
-      "source_count": 1,
-      "reasons": [
-        "reported fatalities",
-        "significant accident with human impact"
-      ],
-      "sources": [
-        {
-          "name": "DD News",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOEFZS0xJTW9tUDhMLV9veksxWGxKeUQyVk9sQWFvR2VaVnpRcmJJeFR3RnhXTERCYjhlRnpQamsyaWFmT1hyX1h6Y1VFWGJzWVhISUJKZzQ1aE1xQkJPQ2RQNHNzR0Z2Wm5WSU9zQTZmX1BCYXNRTHhYUk1keFZqTXo2SnpsTFBvQkp5dnlMQjc?oc=5",
-          "published_at": "2026-12-03T06:36:54+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOEFZS0xJTW9tUDhMLV9veksxWGxKeUQyVk9sQWFvR2VaVnpRcmJJeFR3RnhXTERCYjhlRnpQamsyaWFmT1hyX1h6Y1VFWGJzWVhISUJKZzQ1aE1xQkJPQ2RQNHNzR0Z2Wm5WSU9zQTZmX1BCYXNRTHhYUk1keFZqTXo2SnpsTFBvQkp5dnlMQjc?oc=5",
-      "first_reported_at": "2026-12-03T06:36:54+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-04T11:57:08.257700+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "nagpur pm modi explosion",
-        "search_days": 730,
-        "searched_days": 730,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -638,6 +424,10 @@
         {
           "at": "2026-12-04T11:57:08.257700+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-04T12:52:11.655376+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -646,6 +436,52 @@
         "search_query": "adrianos golemis prepares astronaut",
         "search_days": 730,
         "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "8f877129949f",
+      "title": "Watch Crypto Market Value Falls Below $2 Trillion",
+      "summary": "Watch Crypto Market Value Falls Below $2 Trillion Bloomberg.com",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 47.1,
+      "published_at": "2026-12-04T10:55:22+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "major market-value change"
+      ],
+      "sources": [
+        {
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTjFKV1ExSVVfUGZNNkJHeUV6cGNudVFjS1RVZWRuYWVIWk9nQVNOS0V0YkJmMUhfMnpPMDltWERHZFNRV3dWMUg2UkkyRE5ZTUVsZGdSOXgxUzRBUC1kaEV6dzZ0WVByQlplSDloRExET0ktalpPcTJKcnViYnRzR2t0Q3ZLbTkxeWcwQkRlTXliZXE3SmlNT1BUcnk0UQ?oc=5",
+          "published_at": "2026-12-04T07:15:55+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTjFKV1ExSVVfUGZNNkJHeUV6cGNudVFjS1RVZWRuYWVIWk9nQVNOS0V0YkJmMUhfMnpPMDltWERHZFNRV3dWMUg2UkkyRE5ZTUVsZGdSOXgxUzRBUC1kaEV6dzZ0WVByQlplSDloRExET0ktalpPcTJKcnViYnRzR2t0Q3ZLbTkxeWcwQkRlTXliZXE3SmlNT1BUcnk0UQ?oc=5",
+      "first_reported_at": "2026-12-04T10:55:22+00:00",
+      "update_count": 1,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-12-04T11:57:08.257700+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-04T12:52:11.655376+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "watch crypto value market",
+        "search_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -677,10 +513,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-04T02:17:13.621832+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-04T03:12:15.131120+00:00",
           "source_count": 1
@@ -724,6 +556,10 @@
         {
           "at": "2026-12-04T11:57:08.257700+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-04T12:52:11.655376+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -736,14 +572,112 @@
       }
     },
     {
-      "id": "f5252bb7cc83",
-      "title": "China’s Shenzhou-24 mission sends the first Pakistani astronaut to the Tiangong Space Station, marking a milestone in China-Pakistan space cooperation. The mission also comes as the International Space Station approaches its planned retirement around 2",
-      "summary": "China’s Shenzhou-24 mission sends the first Pakistani astronaut to the Tiangong Space Station, marking a milestone in China-Pakistan space cooperation. The mission also comes as the International Space Station approaches its planned retirement around 2 Facebook",
+      "id": "7f5ab3e502e2",
+      "title": "Nepal declares thousands missing in August floods dead, clearing way for closure, death certificates",
+      "summary": "Nepal declares thousands missing in August floods dead, clearing way for closure, death certificates AP News",
       "image": "",
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 46.5,
+      "score": 47.0,
+      "published_at": "2026-12-03T12:30:00+00:00",
+      "source_count": 3,
+      "reasons": [
+        "high-impact event",
+        "3 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVjltMDJUaWhyeXB1TEljUTR5NWFwcEhZb2c5OU1PRlVQYkwtSzNaVzB4WEhEYzlOS0I2OFozU3E1NmRiY1lWd09GUXp3Wkdwb05QSW1VN2MtVEhRY282ZzhNWWdoTVRkX0kxRFRQY2Jqa3FqNWtuT2F6ZGp1b1NRcGMwYjZOTFFVbkE?oc=5",
+          "published_at": "2026-12-03T12:30:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-03T09:28:18+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR2VmT0R5enlGNmg5RmhEV3BvanJwNlZxTFo4cTYxb2JWazdMc1dmVWhyNHUwNmVqTlJ6YUl5Vm1fdXdCQ29MMWtzcF96MzdaV3gzRVdvNVhhelZhYkpfQkt2SjRvSnZZMjVTaW9CUnk1ZDQ4NnA5dFZpa1RIUjc2VGh4T2tEaEtUTmc1aDl1RnNuczB0NHUyWU1PaVRvTEQwa1FBaUxzbHk5eGtQ0gGyAUFVX3lxTE9nWVVrRTZuYzhMUTFJZGdWV1I1OFoyVEJYOXNCaWEyeGRjc2VVbTJieWFsQVd5ZnJkRUYtWTdnX2FmeUNqSVZ3dkVqaERfeUp6MDRFSWdOaVl5b1U2eFNCMzJTUGhyXzNzSmpDRnE1dmE1NzBCV25nYUMycWRCYVZCb1BPQUxwY1UwU3pDMnNaUllnYnlkdkhwMHF4VFA2UFZSVmFvNkNwUHdoWnJUSmpRdlE?oc=5",
+          "published_at": "2026-12-03T10:27:38+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVjltMDJUaWhyeXB1TEljUTR5NWFwcEhZb2c5OU1PRlVQYkwtSzNaVzB4WEhEYzlOS0I2OFozU3E1NmRiY1lWd09GUXp3Wkdwb05QSW1VN2MtVEhRY282ZzhNWWdoTVRkX0kxRFRQY2Jqa3FqNWtuT2F6ZGp1b1NRcGMwYjZOTFFVbkE?oc=5",
+      "first_reported_at": "2026-12-03T06:52:32+00:00",
+      "update_count": 15,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-04T03:12:15.131120+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-04T04:07:06.608063+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-04T05:02:07.415472+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-04T05:33:14.508738+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-04T06:27:04.476334+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-04T07:22:36.090651+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-04T08:17:26.555873+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-04T09:12:07.616210+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-04T10:07:09.904671+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-04T11:02:20.357442+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-04T11:57:08.257700+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-04T12:52:11.655376+00:00",
+          "source_count": 3
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "nepal august declares",
+        "search_days": 730,
+        "searched_days": 180,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "f5252bb7cc83",
+      "title": "China’s Shenzhou-24 mission sends the first Pakistani astronaut to the Tiangong Space Station, marking a milestone in China-Pakistan space cooperation. The mission also comes as the International Space Station approaches its planned retirement around 2030. #EditorsChoice",
+      "summary": "China’s Shenzhou-24 mission sends the first Pakistani astronaut to the Tiangong Space Station, marking a milestone in China-Pakistan space cooperation. The mission also comes as the International Space Station approaches its planned retirement around 2030. #EditorsChoice Facebook",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 46.6,
       "published_at": "2026-12-03T16:31:01+00:00",
       "source_count": 1,
       "reasons": [
@@ -760,7 +694,7 @@
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTUNCS3lPbkZodkZSQ3Z0U1RnLWQxNkI1SHNZalpMWHZXU0VOSkh3RUhwcFc1ZGlEWDZ5a1ppNDIxQnNxM2JQV21IbjFaVDFFeFZPcDBIQnp0NlBZa1Y0SGpHajY4eTFOZ2FoM2Rab0lLWlZlM0gwdVN6WmQxX3l2TTZHSk1BZGx5MXRHN2ZhMjdBWW1ILXhIUTVVWHFEVHNOTFdRN0t4YjNUeFhsUmpkWWlGYnNJLUpIVTlSZXZaOFVZa2owYy1sSzJScWJXTk1iSjBJQU5fc1A?oc=5",
       "first_reported_at": "2026-12-03T16:31:01+00:00",
-      "update_count": 6,
+      "update_count": 7,
       "updated": true,
       "coverage_history": [
         {
@@ -793,6 +727,10 @@
         },
         {
           "at": "2026-12-04T11:57:08.257700+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-04T12:52:11.655376+00:00",
           "source_count": 1
         }
       ],
@@ -901,6 +839,10 @@
         {
           "at": "2026-12-04T11:57:08.257700+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-04T12:52:11.655376+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -943,12 +885,101 @@
         {
           "at": "2026-12-04T11:57:08.257700+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-04T12:52:11.655376+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "violent indonesia papua protest",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "1c60655e5809",
+      "title": "Edmundo González, widely recognized as Venezuela’s presidential election winner, returns from exile",
+      "summary": "Edmundo González, widely recognized as Venezuela’s presidential election winner, returns from exile AP News",
+      "image": "",
+      "category": "World",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 44.4,
+      "published_at": "2026-12-04T06:32:22+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "leadership/governance change",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVWdtS2hQRThXUmcxUG1wWlhsc2FSWjh5aktidW5OVGRjcUtRTGhZUjBtMndudmowdkJDSTJLZnhzZTlJSEdmdEY0Y0tCMGkzclo5Ml9kS1E0WGpCaE9iSlQ0bFN5UUFDeW0ta29IdmZ2YWpEdW5abHpVMF9wa05nLW5ETjdIbkh2bUhiWDBoUmdQcHpJRHA0QlVZSF96ZlNjX1VjcEU5UW5xeXd1VWJNVEZpcVo3NXot?oc=5",
+          "published_at": "2026-12-04T05:55:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-04T04:22:31+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVWdtS2hQRThXUmcxUG1wWlhsc2FSWjh5aktidW5OVGRjcUtRTGhZUjBtMndudmowdkJDSTJLZnhzZTlJSEdmdEY0Y0tCMGkzclo5Ml9kS1E0WGpCaE9iSlQ0bFN5UUFDeW0ta29IdmZ2YWpEdW5abHpVMF9wa05nLW5ETjdIbkh2bUhiWDBoUmdQcHpJRHA0QlVZSF96ZlNjX1VjcEU5UW5xeXd1VWJNVEZpcVo3NXot?oc=5",
+      "first_reported_at": "2026-12-04T04:24:00+00:00",
+      "update_count": 2,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-04T05:02:07.415472+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-04T05:33:14.508738+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-04T06:27:04.476334+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-04T07:22:36.090651+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-04T08:17:26.555873+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-04T09:12:07.616210+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-04T10:07:09.904671+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-04T11:02:20.357442+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-04T11:57:08.257700+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-04T12:52:11.655376+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "edmundo venezuela election returns",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -985,6 +1016,10 @@
         {
           "at": "2026-12-04T11:57:08.257700+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-04T12:52:11.655376+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -993,62 +1028,6 @@
         "search_query": "poverty france election",
         "search_days": 730,
         "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "9737b8e24b55",
-      "title": "Five staff at Russian nuclear arms research facility killed in unspecified incident",
-      "summary": "Five staff at Russian nuclear arms research facility killed in unspecified incident Reuters",
-      "image": "",
-      "category": "Europe/UK",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 42.2,
-      "published_at": "2026-12-04T10:36:55+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWjRRZU9oOWdBVjluaUtFUjRKYWctR25lQ1R0SFp2bXVnbWhiRUNxd1Y5dlFSa05XbmxpSFZOVjNuWFp2TUludzJmQkVyY3IwSExxaWgxM2QwRUJZaGN5OUtNTDhBZmtWT0hlUWZsWmU1ZmQyR3ZkVGUwVm5ZNWhMblhnMmNlenBBRFRudW1jdUhYU05ZSEh5cEhhRWlRd09BMldxc2hjaFI3S3BveXJQZFh4NGQ0V2dDTkwtaw?oc=5",
-          "published_at": "2026-12-04T10:36:55+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ3RTRjlyWjI5MkhxNGJENXJKWFB5VHpVQjFiVFNsM0hIaDM2NmZqMEJ4VTNOUmZpWEJYQWtsTDhTRm1uNWotSEpMR0VIVTY3ZExoV3pkOUJMdXBFZ0xKR3k3b1NCSHNKMl91NHpuT2w0Yzg0TmtYWGkzT3I0YVNVOVhEbmlFRUQ3VUVLMnBzdjBxSXdjTlFFX0xmYWU4b3NwQ3pmU0ZYdFbSAa4BQVVfeXFMTnlSRjZvOTdTaGR0UWhOSkV4WVM4VnhPSTVLUnkzNi05U1RiV3MzRnRzYVpVY2NvUU5uOFpYazdBSzdMcDhKOWNMSnp4NkoyVmR6cjlOdWNrMmh5NWFIdTBXNFhrU1pIYTRIUDU5NC1DOUhiVXRGSjk4bkQ5bDNoUXJSSHdnTVFvRmlaWXZKQnJYQmlzcUU3T0RnbUhQc2hLVG55UVk1d0dSeHFiZkdR?oc=5",
-          "published_at": "2026-12-04T09:11:15+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWjRRZU9oOWdBVjluaUtFUjRKYWctR25lQ1R0SFp2bXVnbWhiRUNxd1Y5dlFSa05XbmxpSFZOVjNuWFp2TUludzJmQkVyY3IwSExxaWgxM2QwRUJZaGN5OUtNTDhBZmtWT0hlUWZsWmU1ZmQyR3ZkVGUwVm5ZNWhMblhnMmNlenBBRFRudW1jdUhYU05ZSEh5cEhhRWlRd09BMldxc2hjaFI3S3BveXJQZFh4NGQ0V2dDTkwtaw?oc=5",
-      "first_reported_at": "2026-12-04T09:21:24+00:00",
-      "update_count": 2,
-      "updated": true,
-      "coverage_history": [
-        {
-          "at": "2026-12-04T10:07:09.904671+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-04T11:02:20.357442+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-04T11:57:08.257700+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "russian staff nuclear",
-        "search_days": 730,
-        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -1086,10 +1065,6 @@
       "update_count": 1,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-04T02:17:13.621832+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-12-04T03:12:15.131120+00:00",
           "source_count": 2
@@ -1132,6 +1107,10 @@
         },
         {
           "at": "2026-12-04T11:57:08.257700+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-04T12:52:11.655376+00:00",
           "source_count": 2
         }
       ],
@@ -1192,10 +1171,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-04T02:17:13.621832+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-04T03:12:15.131120+00:00",
           "source_count": 2
         },
@@ -1237,6 +1212,10 @@
         },
         {
           "at": "2026-12-04T11:57:08.257700+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-04T12:52:11.655376+00:00",
           "source_count": 2
         }
       ],
@@ -1285,10 +1264,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-04T02:17:13.621832+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-04T03:12:15.131120+00:00",
           "source_count": 1
         },
@@ -1331,6 +1306,10 @@
         {
           "at": "2026-12-04T11:57:08.257700+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-04T12:52:11.655376+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1353,54 +1332,6 @@
         "search_days": 730,
         "searched_days": 30,
         "search_status": "matched"
-      }
-    },
-    {
-      "id": "264077d9f5c6",
-      "title": "Warren Buffett, Berkshire Hathaway’s 'Oracle of Omaha' and billionaire philanthropist, dies at 96",
-      "summary": "Warren Buffett, Berkshire Hathaway’s 'Oracle of Omaha' and billionaire philanthropist, dies at 96 AP News",
-      "image": "",
-      "category": "World",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 39.6,
-      "published_at": "2026-12-02T03:08:00+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQlhFV1ltakM5OWtsNW5SVVV1LXlaMXhmN25wczl2SlFtVU5oeDVtaFA1azlYYi11emk4SnB1MkhJTlBUem5ubkJveXYxVDlKd0lqZGwyNFVIQVgtbXhKOHpqTGFoQ3AtbGFobV9GMzlqeHZIZFhfT0ZPUlcyZDJ5TG9LVmxMMk4zR1ZmNWxDOHdrMTI4VDFZVnpQd09BRUFfMUFEYzNlWl81LWtYVHByUDFWLVhUZldU?oc=5",
-          "published_at": "2026-12-02T03:08:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRUs5blVEWHp2Q2VtYzlfb0RjcTBGek5OeFBwNU1VOXl3ZnJpdGYxRzVGRW9sM1U0c2xhR1BZLWNZbVpCcDRXbHZIWllfcU9WRG5NdHl3Rkh3Mm10T1Q3Sl9YMHZSOHBqdkhid214ak1XLXg4Y3VzcGdLNjV6eV9lTUtKOG41U1I5WkpZNUZmRmVQS2lMOW5YQTF6c0N2YVZaR2taUNIBqgFBVV95cUxNVkw1ZWREa2FDb1FMa0NIOVF4MDFjTDM0dFBVT19nczJZU0hKODN6STRnb19KT0x3TDRqbmhsZEJjUmVNdkQzVXJkNmRYd01oR004aGMtUDdIZmxtRDMzdHVheG4tX1dpcWIwRlpPVnhWUWtEdW9VTGlHTWNaSEI4Z2xLU3kwTjRpUk15cG1uVFdiZ1RjbXlOWVo4Wmt6bHZZSnY3ZmZoUDVrZw?oc=5",
-          "published_at": "2026-12-01T23:23:35+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQlhFV1ltakM5OWtsNW5SVVV1LXlaMXhmN25wczl2SlFtVU5oeDVtaFA1azlYYi11emk4SnB1MkhJTlBUem5ubkJveXYxVDlKd0lqZGwyNFVIQVgtbXhKOHpqTGFoQ3AtbGFobV9GMzlqeHZIZFhfT0ZPUlcyZDJ5TG9LVmxMMk4zR1ZmNWxDOHdrMTI4VDFZVnpQd09BRUFfMUFEYzNlWl81LWtYVHByUDFWLVhUZldU?oc=5",
-      "first_reported_at": "2026-12-02T03:08:00+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-04T11:57:08.257700+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "warren buffett berkshire",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
       }
     },
     {
@@ -1433,6 +1364,10 @@
         {
           "at": "2026-12-04T11:57:08.257700+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-04T12:52:11.655376+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1440,7 +1375,7 @@
         "coverage_from": null,
         "search_query": "exclusive us iran",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -1472,10 +1407,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-04T02:17:13.621832+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-04T03:12:15.131120+00:00",
           "source_count": 1
@@ -1518,6 +1449,10 @@
         },
         {
           "at": "2026-12-04T11:57:08.257700+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-04T12:52:11.655376+00:00",
           "source_count": 1
         }
       ],
@@ -3692,43 +3627,34 @@
     "b2fd535e1290": {
       "version": 4,
       "query": "sarov russia accident fire",
-      "at": "2026-12-04T11:57:08.257700+00:00",
+      "at": "2026-12-04T12:52:11.655376+00:00",
       "stage": 3,
       "matched": false,
-      "exhausted": false,
-      "searched_days": 365
-    },
-    "9737b8e24b55": {
-      "version": 4,
-      "query": "russian staff nuclear",
-      "at": "2026-12-04T11:57:08.257700+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
+      "exhausted": true,
+      "searched_days": 730
     },
     "7f5ab3e502e2": {
       "version": 4,
       "query": "nepal august declares",
-      "at": "2026-12-04T11:57:08.257700+00:00",
-      "stage": 1,
+      "at": "2026-12-04T12:52:11.655376+00:00",
+      "stage": 2,
       "matched": false,
       "exhausted": false,
-      "searched_days": 30
+      "searched_days": 180
     },
     "6a537ac56041": {
       "version": 4,
       "query": "russia nuclear research fire",
-      "at": "2026-12-04T11:57:08.257700+00:00",
-      "stage": 1,
+      "at": "2026-12-04T12:52:11.655376+00:00",
+      "stage": 2,
       "matched": false,
       "exhausted": false,
-      "searched_days": 30
+      "searched_days": 180
     },
     "8f877129949f": {
       "version": 4,
-      "query": "crypto market value",
-      "at": "2026-12-04T11:57:08.257700+00:00",
+      "query": "watch crypto value market",
+      "at": "2026-12-04T12:52:11.655376+00:00",
       "stage": 1,
       "matched": false,
       "exhausted": false,
@@ -3737,15 +3663,33 @@
     "024175464965": {
       "version": 4,
       "query": "get dario sam safety",
-      "at": "2026-12-04T11:57:08.257700+00:00",
+      "at": "2026-12-04T12:52:11.655376+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "b8f61066783c": {
+      "version": 4,
+      "query": "exclusive us iran",
+      "at": "2026-12-04T12:52:11.655376+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "1bc51b8d43da": {
+      "version": 4,
+      "query": "russia explosion inside",
+      "at": "2026-12-04T12:52:11.655376+00:00",
       "stage": 1,
       "matched": false,
       "exhausted": false,
       "searched_days": 30
     },
-    "b8f61066783c": {
+    "9737b8e24b55": {
       "version": 4,
-      "query": "exclusive us iran",
+      "query": "russian staff nuclear",
       "at": "2026-12-04T11:57:08.257700+00:00",
       "stage": 1,
       "matched": false,
