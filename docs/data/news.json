@@ -1,7 +1,67 @@
 {
-  "generated_at": "2026-12-04T10:07:09.904671+00:00",
+  "generated_at": "2026-12-04T11:02:20.357442+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
+    {
+      "id": "9737b8e24b55",
+      "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+      "summary": "A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c33a/live/3f4229a0-efd1-11f1-a094-5fdc692f3e33.jpg",
+      "category": "Europe/UK",
+      "importance": "Critical",
+      "background_only": false,
+      "score": 71.0,
+      "published_at": "2026-12-04T10:36:55+00:00",
+      "source_count": 3,
+      "reasons": [
+        "high-impact event",
+        "reported fatalities",
+        "significant accident with human impact",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-04T09:21:24+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWjRRZU9oOWdBVjluaUtFUjRKYWctR25lQ1R0SFp2bXVnbWhiRUNxd1Y5dlFSa05XbmxpSFZOVjNuWFp2TUludzJmQkVyY3IwSExxaWgxM2QwRUJZaGN5OUtNTDhBZmtWT0hlUWZsWmU1ZmQyR3ZkVGUwVm5ZNWhMblhnMmNlenBBRFRudW1jdUhYU05ZSEh5cEhhRWlRd09BMldxc2hjaFI3S3BveXJQZFh4NGQ0V2dDTkwtaw?oc=5",
+          "published_at": "2026-12-04T10:36:55+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ3RTRjlyWjI5MkhxNGJENXJKWFB5VHpVQjFiVFNsM0hIaDM2NmZqMEJ4VTNOUmZpWEJYQWtsTDhTRm1uNWotSEpMR0VIVTY3ZExoV3pkOUJMdXBFZ0xKR3k3b1NCSHNKMl91NHpuT2w0Yzg0TmtYWGkzT3I0YVNVOVhEbmlFRUQ3VUVLMnBzdjBxSXdjTlFFX0xmYWU4b3NwQ3pmU0ZYdFbSAa4BQVVfeXFMTnlSRjZvOTdTaGR0UWhOSkV4WVM4VnhPSTVLUnkzNi05U1RiV3MzRnRzYVpVY2NvUU5uOFpYazdBSzdMcDhKOWNMSnp4NkoyVmR6cjlOdWNrMmh5NWFIdTBXNFhrU1pIYTRIUDU5NC1DOUhiVXRGSjk4bkQ5bDNoUXJSSHdnTVFvRmlaWXZKQnJYQmlzcUU3T0RnbUhQc2hLVG55UVk1d0dSeHFiZkdR?oc=5",
+          "published_at": "2026-12-04T09:11:15+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "first_reported_at": "2026-12-04T09:21:24+00:00",
+      "update_count": 1,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-12-04T10:07:09.904671+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-04T11:02:20.357442+00:00",
+          "source_count": 3
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "russian dead serious",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
+      }
+    },
     {
       "id": "b2fd535e1290",
       "title": "Was the Sarov incident a nuclear accident? Russia says a fire at a non-nuclear site killed 5",
@@ -34,12 +94,59 @@
         {
           "at": "2026-12-04T10:07:09.904671+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-04T11:02:20.357442+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "sarov russia accident fire",
+        "search_days": 730,
+        "searched_days": 180,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "76806054a865",
+      "title": "At Least 5 Killed in Fire at Nuclear Research Facility in Nizhny Novgorod",
+      "summary": "At Least 5 Killed in Fire at Nuclear Research Facility in Nizhny Novgorod The Moscow Times",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 65.9,
+      "published_at": "2026-12-04T07:42:01+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "The Moscow Times",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd0h1SUdmYVJCQUtsNTJFZnN2ZHFMRnZFWS02SlhKZVhNaHNYRnJhSG9lN2kxUnFCdy1fVmd4U3hHMkNaS1EwNnZycTE4R1pJRVh4VHhLcE9TemJsZTlzekx6NkhpY2dncmJSM21zS2pmVjUtLVA1UWtpLVZ5by1qcTFnMEEta1ViRXBPWHVfamc3T243OTZBNW5XYkNLLV81UzVraUZxUkZWY1dyVDNId3BWRnNOSUgzTE9YYzVZcmc?oc=5",
+          "published_at": "2026-12-04T07:42:01+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd0h1SUdmYVJCQUtsNTJFZnN2ZHFMRnZFWS02SlhKZVhNaHNYRnJhSG9lN2kxUnFCdy1fVmd4U3hHMkNaS1EwNnZycTE4R1pJRVh4VHhLcE9TemJsZTlzekx6NkhpY2dncmJSM21zS2pmVjUtLVA1UWtpLVZ5by1qcTFnMEEta1ViRXBPWHVfamc3T243OTZBNW5XYkNLLV81UzVraUZxUkZWY1dyVDNId3BWRnNOSUgzTE9YYzVZcmc?oc=5",
+      "first_reported_at": "2026-12-04T07:42:01+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-04T11:02:20.357442+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "nuclear research facility fire",
         "search_days": 730,
         "searched_days": 30,
         "search_status": "searched"
@@ -114,128 +221,16 @@
         {
           "at": "2026-12-04T10:07:09.904671+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-04T11:02:20.357442+00:00",
+          "source_count": 3
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "edmundo venezuela election returns",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "cc861ac9fff8",
-      "title": "Canada confirms government data stolen in cyberattack as Carney warns of AI threat",
-      "summary": "Canada confirms government data stolen in cyberattack as Carney warns of AI threat AP News",
-      "image": "",
-      "category": "Tech",
-      "importance": "Major",
-      "background_only": false,
-      "score": 61.9,
-      "published_at": "2026-12-02T11:33:56+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event",
-        "frontier AI safety development"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQnNLZTZxT0pKd3J2T0R1bVMybF9HYWt0RllmMmRsM0lFTi05ZUZqSF92TlhSWkt6dmZTTzFYQThTa2NmczhPRkNPNU14cVdhY0E0NHpCWXVwTDdTb3BJVjFaakhrRmV4YXBuWExYcGZ0ZFE4ck5URU0tRFZLdWZFRnFMczJsdTJJNEU0Y2llcWh5cU01RkRXNV9aRkdLRWJ0WXV0cXVpSEZ4Y21URTNfRWJXa01IYllISXExTzVqTXFzR1dVU0pFcA?oc=5",
-          "published_at": "2026-12-01T22:46:00+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQnNLZTZxT0pKd3J2T0R1bVMybF9HYWt0RllmMmRsM0lFTi05ZUZqSF92TlhSWkt6dmZTTzFYQThTa2NmczhPRkNPNU14cVdhY0E0NHpCWXVwTDdTb3BJVjFaakhrRmV4YXBuWExYcGZ0ZFE4ck5URU0tRFZLdWZFRnFMczJsdTJJNEU0Y2llcWh5cU01RkRXNV9aRkdLRWJ0WXV0cXVpSEZ4Y21URTNfRWJXa01IYllISXExTzVqTXFzR1dVU0pFcA?oc=5",
-      "first_reported_at": "2026-12-02T11:33:56+00:00",
-      "update_count": 1,
-      "updated": true,
-      "coverage_history": [
-        {
-          "at": "2026-12-04T07:22:36.090651+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T08:17:26.555873+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T09:12:07.616210+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T10:07:09.904671+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "canada carney ai cyberattack",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "8af2673ea3ff",
-      "title": "EU ministers call for global AI safety pact after new Anthropic warning",
-      "summary": "EU ministers call for global AI safety pact after new Anthropic warning POLITICO.eu",
-      "image": "",
-      "category": "Tech",
-      "importance": "Major",
-      "background_only": false,
-      "score": 54.6,
-      "published_at": "2026-12-01T10:46:54+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event",
-        "frontier AI safety development"
-      ],
-      "sources": [
-        {
-          "name": "POLITICO.eu",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcmVCekdpRzNaQjdCUG5SeDNET0FBLUkxX19RV1V1N0ZKdmxTSEZkMUdfV1VmT0tQNFFmLVM3Vm9uX1pDUjhMRmFlS09fd1ZDUWJMelliT2tGUDVkNS1YWEpDaDY0R3R2XzRmVEstY1ZLUmVuTHNsVERWSnk5Z3lnd1QzYWRMaXVqUnlCekVFZlBjMzIwRzVkcWtyMTNnb3B4TktuQ2xkMA?oc=5",
-          "published_at": "2026-12-01T10:46:54+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcmVCekdpRzNaQjdCUG5SeDNET0FBLUkxX19RV1V1N0ZKdmxTSEZkMUdfV1VmT0tQNFFmLVM3Vm9uX1pDUjhMRmFlS09fd1ZDUWJMelliT2tGUDVkNS1YWEpDaDY0R3R2XzRmVEstY1ZLUmVuTHNsVERWSnk5Z3lnd1QzYWRMaXVqUnlCekVFZlBjMzIwRzVkcWtyMTNnb3B4TktuQ2xkMA?oc=5",
-      "first_reported_at": "2026-12-01T10:51:40+00:00",
-      "update_count": 3,
-      "updated": true,
-      "coverage_history": [
-        {
-          "at": "2026-12-04T05:33:14.508738+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-04T06:27:04.476334+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-04T07:22:36.090651+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-04T08:17:26.555873+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T09:12:07.616210+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-04T10:07:09.904671+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "eu ai anthropic safety",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -250,7 +245,7 @@
       "importance": "Major",
       "background_only": false,
       "score": 54.5,
-      "published_at": "2026-12-04T09:04:28+00:00",
+      "published_at": "2026-12-04T09:40:04+00:00",
       "source_count": 2,
       "reasons": [
         "significant public impact",
@@ -273,7 +268,7 @@
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVU1xY1FpeG03SjZiWE9KanhoelZMem5yVklidEFCOGUzTndHN2ZsdFJ2alcwU1BiVmVVdEFiWERhcUhlbWM0ZWQyU21Xc2JOdGxXTFZsUFk0RlhMVTl5ZFFpVE9lUFlpM0dnUXF5UGxRM3cyR2xiSWlqdjhHRnF0N2tFMWZ6WXAyeHJGQVJ4azkzRzZVenZiWHYwRlJqc0VFakxhLUktYzI?oc=5",
       "first_reported_at": "2026-12-04T06:02:28+00:00",
-      "update_count": 2,
+      "update_count": 3,
       "updated": true,
       "coverage_history": [
         {
@@ -290,6 +285,10 @@
         },
         {
           "at": "2026-12-04T10:07:09.904671+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-04T11:02:20.357442+00:00",
           "source_count": 2
         }
       ],
@@ -331,10 +330,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-04T00:27:09.087451+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-04T01:22:12.685588+00:00",
           "source_count": 1
         },
@@ -376,6 +371,10 @@
         },
         {
           "at": "2026-12-04T10:07:09.904671+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-04T11:02:20.357442+00:00",
           "source_count": 1
         }
       ],
@@ -386,164 +385,6 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
-      }
-    },
-    {
-      "id": "7f5ab3e502e2",
-      "title": "Nepal declares thousands missing in August floods dead, clearing way for closure, death certificates",
-      "summary": "Nepal declares thousands missing in August floods dead, clearing way for closure, death certificates AP News",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 52.0,
-      "published_at": "2026-12-03T19:58:37+00:00",
-      "source_count": 3,
-      "reasons": [
-        "high-impact event",
-        "large human impact",
-        "3 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVjltMDJUaWhyeXB1TEljUTR5NWFwcEhZb2c5OU1PRlVQYkwtSzNaVzB4WEhEYzlOS0I2OFozU3E1NmRiY1lWd09GUXp3Wkdwb05QSW1VN2MtVEhRY282ZzhNWWdoTVRkX0kxRFRQY2Jqa3FqNWtuT2F6ZGp1b1NRcGMwYjZOTFFVbkE?oc=5",
-          "published_at": "2026-12-03T12:30:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-03T09:28:18+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR2VmT0R5enlGNmg5RmhEV3BvanJwNlZxTFo4cTYxb2JWazdMc1dmVWhyNHUwNmVqTlJ6YUl5Vm1fdXdCQ29MMWtzcF96MzdaV3gzRVdvNVhhelZhYkpfQkt2SjRvSnZZMjVTaW9CUnk1ZDQ4NnA5dFZpa1RIUjc2VGh4T2tEaEtUTmc1aDl1RnNuczB0NHUyWU1PaVRvTEQwa1FBaUxzbHk5eGtQ0gGyAUFVX3lxTE9nWVVrRTZuYzhMUTFJZGdWV1I1OFoyVEJYOXNCaWEyeGRjc2VVbTJieWFsQVd5ZnJkRUYtWTdnX2FmeUNqSVZ3dkVqaERfeUp6MDRFSWdOaVl5b1U2eFNCMzJTUGhyXzNzSmpDRnE1dmE1NzBCV25nYUMycWRCYVZCb1BPQUxwY1UwU3pDMnNaUllnYnlkdkhwMHF4VFA2UFZSVmFvNkNwUHdoWnJUSmpRdlE?oc=5",
-          "published_at": "2026-12-03T10:27:38+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVjltMDJUaWhyeXB1TEljUTR5NWFwcEhZb2c5OU1PRlVQYkwtSzNaVzB4WEhEYzlOS0I2OFozU3E1NmRiY1lWd09GUXp3Wkdwb05QSW1VN2MtVEhRY282ZzhNWWdoTVRkX0kxRFRQY2Jqa3FqNWtuT2F6ZGp1b1NRcGMwYjZOTFFVbkE?oc=5",
-      "first_reported_at": "2026-12-03T06:52:32+00:00",
-      "update_count": 13,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-04T00:27:09.087451+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-04T01:22:12.685588+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-04T02:17:13.621832+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-04T03:12:15.131120+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-04T04:07:06.608063+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-04T05:02:07.415472+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T05:33:14.508738+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-04T06:27:04.476334+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-04T07:22:36.090651+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-04T08:17:26.555873+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-04T09:12:07.616210+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-04T10:07:09.904671+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "nepal august declares",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "154d1e0c458d",
-      "title": "Apollo Funds, CPP Investments to buy Capital Power in $9.8 billion deal",
-      "summary": "Apollo Funds, CPP Investments to buy Capital Power in $9.8 billion deal Reuters",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 50.6,
-      "published_at": "2026-12-04T06:17:41+00:00",
-      "source_count": 1,
-      "reasons": [
-        "significant public impact",
-        "major transaction"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPb3Nsb2NaZVdDZDI0bnVtSXRFclV3TWEwX2FQVDgtak1JcmFCNnowUllONGx5cGFkV3NoVDBBcEVNUHljdWttcHhrM3ZPSEZwWFQyZ1Nhb1NoNC0xQXJYZFdlc3F1MkdXU2swVXlKei1nUHI1US04SlhMTG54cTFQSVRBbUNpZlJyUUdCYjZIbjRYWkFzMUI2aU8xVE0ydlFWZmRsZHN5QndITXNCbHAwazNOUjI?oc=5",
-          "published_at": "2026-12-03T22:16:07+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPb3Nsb2NaZVdDZDI0bnVtSXRFclV3TWEwX2FQVDgtak1JcmFCNnowUllONGx5cGFkV3NoVDBBcEVNUHljdWttcHhrM3ZPSEZwWFQyZ1Nhb1NoNC0xQXJYZFdlc3F1MkdXU2swVXlKei1nUHI1US04SlhMTG54cTFQSVRBbUNpZlJyUUdCYjZIbjRYWkFzMUI2aU8xVE0ydlFWZmRsZHN5QndITXNCbHAwazNOUjI?oc=5",
-      "first_reported_at": "2026-12-04T06:17:41+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-04T09:12:07.616210+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T10:07:09.904671+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "CPP Investments and Apollo Funds sign deal to buy Capital Power",
-            "source": "BNN Bloomberg",
-            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPX0luM0lUQWptekJVQ2VsUXpxcXdVVEZpNC1EdmJVamtUeG1jelVHX3FDSFI3RE5qV1g1ajB6LVdTakNVOC1sbzVtTVptNkdhTVlNTHpidlVVbTdJbUlDQ25sNnpQeUdKR21WUGZsRE1uS2Uwem0tZkpOc3BHeGFzRkxIVDVqbU1OUXVUWktQN3FyRktXSVZlaENfekpUOFZNOW9ZWjdkM1UtMmNpcEdJRnlTdm5VTG1zT0JPMlBfQzhOWjA?oc=5",
-            "published_at": "2026-12-03T14:02:16+00:00"
-          },
-          {
-            "title": "Apollo Funds and CPP Investments to acquire Capital Power",
-            "source": "BNN Bloomberg",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcG1VVmVTZUVmekJEYzJpcnpCa3RGdDdNcWpESWZXeERFZU9yM3ktaThmdG5FSTFaMDh1WEFQRXpVVlFENnhNbkw2SGdtTlF0dzRmeVNpdmVHWmhGSEgtUklQWkNsUHlQb1N5QXNfODJuWkFvVm8ydXFvNU1DY3Z6SDI4X09qUTVyLUVySEctb2pZWlBCd1k0TThCZTRkNkh1ZGV6QlJfN3h0Q0hKaGEwYXNmenhNSUhvbWc?oc=5",
-            "published_at": "2026-12-03T15:04:57+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-03T14:02:16+00:00",
-        "search_query": "apollo funds cpp",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "matched"
       }
     },
     {
@@ -597,6 +438,10 @@
         {
           "at": "2026-12-04T10:07:09.904671+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-04T11:02:20.357442+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -605,92 +450,6 @@
         "search_query": "adrianos golemis prepares astronaut",
         "search_days": 730,
         "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "8b041a734392",
-      "title": "Crypto market value plunges below $2 trillion after big tech encryption warning",
-      "summary": "Crypto market value plunges below $2 trillion after big tech encryption warning Miami Herald",
-      "image": "",
-      "category": "US/Canada",
-      "importance": "Major",
-      "background_only": false,
-      "score": 47.1,
-      "published_at": "2026-12-03T20:29:15+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event",
-        "major market-value change"
-      ],
-      "sources": [
-        {
-          "name": "Miami Herald",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fdzVQbl9DS3ZaN2JOdk81NmVtUEpVdTZtTVBHVDczYjdUWThPVmFGMl9NYlhYSkxDQ3lGbll1bWI3bnlkWG1qZm1YOTh1LUdMSmM5N3B1eGtvdlRfM3BpZGlpWExvQUxuN0IzWFl4aFU?oc=5",
-          "published_at": "2026-12-03T20:29:15+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fdzVQbl9DS3ZaN2JOdk81NmVtUEpVdTZtTVBHVDczYjdUWThPVmFGMl9NYlhYSkxDQ3lGbll1bWI3bnlkWG1qZm1YOTh1LUdMSmM5N3B1eGtvdlRfM3BpZGlpWExvQUxuN0IzWFl4aFU?oc=5",
-      "first_reported_at": "2026-12-03T12:27:03+00:00",
-      "update_count": 8,
-      "updated": true,
-      "coverage_history": [
-        {
-          "at": "2026-12-04T00:27:09.087451+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T01:22:12.685588+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T02:17:13.621832+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T03:12:15.131120+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T04:07:06.608063+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T05:02:07.415472+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T05:33:14.508738+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T06:27:04.476334+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T07:22:36.090651+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-04T08:17:26.555873+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-04T09:12:07.616210+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T10:07:09.904671+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "crypto market value",
-        "search_days": 730,
-        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -723,10 +482,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-04T00:27:09.087451+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-04T01:22:12.685588+00:00",
           "source_count": 1
         },
@@ -769,6 +524,10 @@
         {
           "at": "2026-12-04T10:07:09.904671+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-04T11:02:20.357442+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -782,15 +541,15 @@
     },
     {
       "id": "f5252bb7cc83",
-      "title": "China’s Shenzhou-24 mission sends the first Pakistani astronaut to the Tiangong Space Station, marking a milestone in China-Pakistan space cooperation. The mission also comes as the International Space Station approaches its planned retirement around 2",
-      "summary": "China’s Shenzhou-24 mission sends the first Pakistani astronaut to the Tiangong Space Station, marking a milestone in China-Pakistan space cooperation. The mission also comes as the International Space Station approaches its planned retirement around 2 Facebook",
+      "title": "China’s Shenzhou-24 mission sends the first Pakistani astronaut to the Tiangong Space Station, marking a milestone in China-Pakistan space cooperation. The mission also comes as the International Space Station approaches its planned retirement around 2030. #EditorsChoice",
+      "summary": "China’s Shenzhou-24 mission sends the first Pakistani astronaut to the Tiangong Space Station, marking a milestone in China-Pakistan space cooperation. The mission also comes as the International Space Station approaches its planned retirement around 2030. #EditorsChoice Facebook",
       "image": "",
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 46.5,
+      "score": 46.6,
       "published_at": "2026-12-03T16:31:01+00:00",
-      "source_count": 2,
+      "source_count": 1,
       "reasons": [
         "significant public impact",
         "historic space milestone"
@@ -801,17 +560,11 @@
           "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTUNCS3lPbkZodkZSQ3Z0U1RnLWQxNkI1SHNZalpMWHZXU0VOSkh3RUhwcFc1ZGlEWDZ5a1ppNDIxQnNxM2JQV21IbjFaVDFFeFZPcDBIQnp0NlBZa1Y0SGpHajY4eTFOZ2FoM2Rab0lLWlZlM0gwdVN6WmQxX3l2TTZHSk1BZGx5MXRHN2ZhMjdBWW1ILXhIUTVVWHFEVHNOTFdRN0t4YjNUeFhsUmpkWWlGYnNJLUpIVTlSZXZaOFVZa2owYy1sSzJScWJXTk1iSjBJQU5fc1A?oc=5",
           "published_at": "2026-12-03T16:31:01+00:00",
           "paywalled": false
-        },
-        {
-          "name": "巴士的報",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVDlNVVpYS0VnS2lKTXlMWG9hNkZvd3BIWXNkR0tzOUhfOFU5X2RQdEhxZWxiMHZnSG5UWE1CMlphNnNEUURqYzJPeENxRUpkV2tnYnVoN1JyUnJtTkFrQkdvMUZIb0VSazZGa2RNSjZrdFhJQ1NNcUZhV0dTQmN0b2g0N05Mbmx4bm44bDZyalh4VF9VNHRYOFJCRjlVU1lZRXoxVUIzMnkwNnVRakxVWmpldlVOb0hZMW1WT3BCd0RMX0tHWFdZQkJyQ2R2dngwYlFsZVkyZG1Vdw?oc=5",
-          "published_at": "2026-12-02T18:21:00+00:00",
-          "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTUNCS3lPbkZodkZSQ3Z0U1RnLWQxNkI1SHNZalpMWHZXU0VOSkh3RUhwcFc1ZGlEWDZ5a1ppNDIxQnNxM2JQV21IbjFaVDFFeFZPcDBIQnp0NlBZa1Y0SGpHajY4eTFOZ2FoM2Rab0lLWlZlM0gwdVN6WmQxX3l2TTZHSk1BZGx5MXRHN2ZhMjdBWW1ILXhIUTVVWHFEVHNOTFdRN0t4YjNUeFhsUmpkWWlGYnNJLUpIVTlSZXZaOFVZa2owYy1sSzJScWJXTk1iSjBJQU5fc1A?oc=5",
       "first_reported_at": "2026-12-03T16:31:01+00:00",
-      "update_count": 4,
+      "update_count": 5,
       "updated": true,
       "coverage_history": [
         {
@@ -837,6 +590,10 @@
         {
           "at": "2026-12-04T10:07:09.904671+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-04T11:02:20.357442+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -936,246 +693,16 @@
         {
           "at": "2026-12-04T10:07:09.904671+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-04T11:02:20.357442+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "exclusive general galactic",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "28028b47cfd8",
-      "title": "Violent clashes in Indonesia's Papua region after independence anniversary protests leave 17 dead",
-      "summary": "Violent clashes in Indonesia's Papua region after independence anniversary protests leave 17 dead AP News",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 46.0,
-      "published_at": "2026-12-02T13:21:00+00:00",
-      "source_count": 1,
-      "reasons": [
-        "significant public impact",
-        "reported fatalities"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObEVOWWJfMU1CbU0wdnZmU3NiTnBEeU9mQURLM0g0Q3NLLWNtWGZodS1aOFlHeXZydEc0S19FOTNpOUFzbXBydUtwYjM1aXpVMzNaYmkxMFhhbW9wTUlNalU4T2xtS0duNHJ3Z1N1WVFoM2tJUllPLWVqVkRvLXNUYmZMaExoVGtTYVVsaTMwd1JPTnNxeFhURWtzUVV0ZUJhaUZndDZGNXpFVnZNZTR3ZWk5SQ?oc=5",
-          "published_at": "2026-12-02T13:21:00+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObEVOWWJfMU1CbU0wdnZmU3NiTnBEeU9mQURLM0g0Q3NLLWNtWGZodS1aOFlHeXZydEc0S19FOTNpOUFzbXBydUtwYjM1aXpVMzNaYmkxMFhhbW9wTUlNalU4T2xtS0duNHJ3Z1N1WVFoM2tJUllPLWVqVkRvLXNUYmZMaExoVGtTYVVsaTMwd1JPTnNxeFhURWtzUVV0ZUJhaUZndDZGNXpFVnZNZTR3ZWk5SQ?oc=5",
-      "first_reported_at": "2026-12-02T16:18:16+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-04T05:33:14.508738+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-04T06:27:04.476334+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-04T07:22:36.090651+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-04T08:17:26.555873+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T09:12:07.616210+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T10:07:09.904671+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "violent indonesia papua protest",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "1789b472ec90",
-      "title": "Universal Credit back online six days after cyber attack hit DWP",
-      "summary": "Millions of people lost access to online services following the cyber attack.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1be0/live/10be76d0-ee53-11f1-99a1-253766e7ad8b.jpg",
-      "category": "Tech",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 43.7,
-      "published_at": "2026-12-02T13:10:16+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event",
-        "large scale"
-      ],
-      "sources": [
-        {
-          "name": "BBC Technology",
-          "url": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-02T13:10:16+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
-      "first_reported_at": "2026-12-02T12:07:00+00:00",
-      "update_count": 1,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-04T00:27:09.087451+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T01:22:12.685588+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T02:17:13.621832+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T03:12:15.131120+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T04:07:06.608063+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T05:02:07.415472+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T05:33:14.508738+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T06:27:04.476334+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T07:22:36.090651+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T08:17:26.555873+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T09:12:07.616210+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T10:07:09.904671+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "universal credit dwp",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "45e5693752a2",
-      "title": "Poverty in France reaches record levels as millions struggle ahead of presidential election",
-      "summary": "Poverty in France reaches record levels as millions struggle ahead of presidential election AP News",
-      "image": "",
-      "category": "Europe/UK",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 42.5,
-      "published_at": "2026-12-02T17:38:00+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event",
-        "large scale"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON2V3dW51OExFUVV5bmVQOFA3eHFtN1ZTb3FuXzJBV0ZsellBS2RxRjVmUG1lY19Ca1NsMURoWlNaNHEtRFhSazBTRG1wd0w4X0NFeFZ1YXNfaEk5TEIzNFNGS1lscDktcnk2TXBnckJjNWI5bThZVnpZcUxYbC1XbTJ0WWE3ZDZDR2ZKbkxSVWtUUGxSNF9TRVZILUtGTnJ0QVJIZEtFbXZZTm9nZXFoZmpiSQ?oc=5",
-          "published_at": "2026-12-02T17:38:00+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON2V3dW51OExFUVV5bmVQOFA3eHFtN1ZTb3FuXzJBV0ZsellBS2RxRjVmUG1lY19Ca1NsMURoWlNaNHEtRFhSazBTRG1wd0w4X0NFeFZ1YXNfaEk5TEIzNFNGS1lscDktcnk2TXBnckJjNWI5bThZVnpZcUxYbC1XbTJ0WWE3ZDZDR2ZKbkxSVWtUUGxSNF9TRVZILUtGTnJ0QVJIZEtFbXZZTm9nZXFoZmpiSQ?oc=5",
-      "first_reported_at": "2026-12-02T12:47:00+00:00",
-      "update_count": 2,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-04T00:27:09.087451+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T01:22:12.685588+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T02:17:13.621832+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T03:12:15.131120+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T04:07:06.608063+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T05:02:07.415472+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T05:33:14.508738+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T06:27:04.476334+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T07:22:36.090651+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T08:17:26.555873+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T09:12:07.616210+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T10:07:09.904671+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "poverty france election",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -1216,10 +743,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-04T00:27:09.087451+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-04T01:22:12.685588+00:00",
           "source_count": 2
         },
@@ -1261,6 +784,10 @@
         },
         {
           "at": "2026-12-04T10:07:09.904671+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-04T11:02:20.357442+00:00",
           "source_count": 2
         }
       ],
@@ -1321,10 +848,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-04T00:27:09.087451+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-04T01:22:12.685588+00:00",
           "source_count": 2
         },
@@ -1367,6 +890,10 @@
         {
           "at": "2026-12-04T10:07:09.904671+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-04T11:02:20.357442+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1386,15 +913,15 @@
       }
     },
     {
-      "id": "9737b8e24b55",
-      "title": "Five dead after incident at Russian nuclear research centre, emergencies ministry says",
-      "summary": "Five dead after incident at Russian nuclear research centre, emergencies ministry says Reuters",
-      "image": "",
-      "category": "Europe/UK",
+      "id": "7f5ab3e502e2",
+      "title": "Nepal confirms thousands more deaths from August floods",
+      "summary": "Grieving families of around 4,000 victims previously listed as missing will no longer be stuck in legal limbo.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f31d/live/1d042f80-eede-11f1-9070-231887bae8fd.jpg",
+      "category": "World",
       "importance": "Notable",
       "background_only": false,
-      "score": 40.8,
-      "published_at": "2026-12-04T09:21:24+00:00",
+      "score": 41.0,
+      "published_at": "2026-12-03T10:27:38+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -1402,32 +929,76 @@
       ],
       "sources": [
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWjRRZU9oOWdBVjluaUtFUjRKYWctR25lQ1R0SFp2bXVnbWhiRUNxd1Y5dlFSa05XbmxpSFZOVjNuWFp2TUludzJmQkVyY3IwSExxaWgxM2QwRUJZaGN5OUtNTDhBZmtWT0hlUWZsWmU1ZmQyR3ZkVGUwVm5ZNWhMblhnMmNlenBBRFRudW1jdUhYU05ZSEh5cEhhRWlRd09BMldxc2hjaFI3S3BveXJQZFh4NGQ0V2dDTkwtaw?oc=5",
-          "published_at": "2026-12-04T09:08:31+00:00",
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-03T09:28:18+00:00",
           "paywalled": false
         },
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-04T09:21:24+00:00",
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR2VmT0R5enlGNmg5RmhEV3BvanJwNlZxTFo4cTYxb2JWazdMc1dmVWhyNHUwNmVqTlJ6YUl5Vm1fdXdCQ29MMWtzcF96MzdaV3gzRVdvNVhhelZhYkpfQkt2SjRvSnZZMjVTaW9CUnk1ZDQ4NnA5dFZpa1RIUjc2VGh4T2tEaEtUTmc1aDl1RnNuczB0NHUyWU1PaVRvTEQwa1FBaUxzbHk5eGtQ0gGyAUFVX3lxTE9nWVVrRTZuYzhMUTFJZGdWV1I1OFoyVEJYOXNCaWEyeGRjc2VVbTJieWFsQVd5ZnJkRUYtWTdnX2FmeUNqSVZ3dkVqaERfeUp6MDRFSWdOaVl5b1U2eFNCMzJTUGhyXzNzSmpDRnE1dmE1NzBCV25nYUMycWRCYVZCb1BPQUxwY1UwU3pDMnNaUllnYnlkdkhwMHF4VFA2UFZSVmFvNkNwUHdoWnJUSmpRdlE?oc=5",
+          "published_at": "2026-12-03T10:27:38+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWjRRZU9oOWdBVjluaUtFUjRKYWctR25lQ1R0SFp2bXVnbWhiRUNxd1Y5dlFSa05XbmxpSFZOVjNuWFp2TUludzJmQkVyY3IwSExxaWgxM2QwRUJZaGN5OUtNTDhBZmtWT0hlUWZsWmU1ZmQyR3ZkVGUwVm5ZNWhMblhnMmNlenBBRFRudW1jdUhYU05ZSEh5cEhhRWlRd09BMldxc2hjaFI3S3BveXJQZFh4NGQ0V2dDTkwtaw?oc=5",
-      "first_reported_at": "2026-12-04T09:21:24+00:00",
-      "update_count": 0,
-      "updated": false,
+      "lead_url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+      "first_reported_at": "2026-12-03T06:52:32+00:00",
+      "update_count": 14,
+      "updated": true,
       "coverage_history": [
         {
+          "at": "2026-12-04T01:22:12.685588+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-04T02:17:13.621832+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-04T03:12:15.131120+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-04T04:07:06.608063+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-04T05:02:07.415472+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-04T05:33:14.508738+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-04T06:27:04.476334+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-04T07:22:36.090651+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-04T08:17:26.555873+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-04T09:12:07.616210+00:00",
+          "source_count": 3
+        },
+        {
           "at": "2026-12-04T10:07:09.904671+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-04T11:02:20.357442+00:00",
           "source_count": 2
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "russian dead incident",
+        "search_query": "nepal august confirms",
         "search_days": 730,
         "searched_days": 30,
         "search_status": "searched"
@@ -1462,10 +1033,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-04T00:27:09.087451+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-04T01:22:12.685588+00:00",
           "source_count": 1
         },
@@ -1507,6 +1074,10 @@
         },
         {
           "at": "2026-12-04T10:07:09.904671+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-04T11:02:20.357442+00:00",
           "source_count": 1
         }
       ],
@@ -1529,104 +1100,6 @@
         "search_query": "iran us blockade military",
         "search_days": 730,
         "searched_days": 30,
-        "search_status": "matched"
-      }
-    },
-    {
-      "id": "410834ebb050",
-      "title": "Massive Southern California storm unleashes mudslides and widespread flooding",
-      "summary": "Massive Southern California storm unleashes mudslides and widespread flooding AP News",
-      "image": "",
-      "category": "US/Canada",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 38.0,
-      "published_at": "2026-12-02T06:53:00+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZzdIQUpXdmxJTGRnYUNGRklHX0I4UHBROE5RRVlUa2RZQUMyZ0s0dklPNkZBYkRXdmRKOEJ1elNDRWhuZHJ6elBrVzdlMko2bktvR3NQWUpSdFVOZVlkMUhQa1ZNenFsN1NvMlRlSFpKcmNGdzhLUWV2Y1RuWjJEYXZrVjl4QjkwcEFrRUdnVDc0dDlnOEd3b01GeFB4eUxSMlFJMnlwVVNuTzQ?oc=5",
-          "published_at": "2026-12-02T06:53:00+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZzdIQUpXdmxJTGRnYUNGRklHX0I4UHBROE5RRVlUa2RZQUMyZ0s0dklPNkZBYkRXdmRKOEJ1elNDRWhuZHJ6elBrVzdlMko2bktvR3NQWUpSdFVOZVlkMUhQa1ZNenFsN1NvMlRlSFpKcmNGdzhLUWV2Y1RuWjJEYXZrVjl4QjkwcEFrRUdnVDc0dDlnOEd3b01GeFB4eUxSMlFJMnlwVVNuTzQ?oc=5",
-      "first_reported_at": "2026-12-02T06:53:00+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-04T00:27:09.087451+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T01:22:12.685588+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T02:17:13.621832+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T03:12:15.131120+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T04:07:06.608063+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T05:02:07.415472+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T05:33:14.508738+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T06:27:04.476334+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T07:22:36.090651+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T08:17:26.555873+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T09:12:07.616210+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-04T10:07:09.904671+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "A powerful storm hits Southern California, in photos",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGFHbGx4cVY0Vkd2YmpvaGNEcjJEOWVVRUFGN0JpVWV2Rk4wbF9fc3dzT0JkMlQxd0lLU3hjbkhoMV9pTjlRdThKS0dhM3R4c2NMamVMcXlxdzkxV3RIaldEWU04QnpNbncxUUwwMVNYcXVtTFBXd2ZXTzY0b0JmZ1U1RjFOeFdRNDNXc3B4R2pmYk5LdG1XNTM4elU0MWlMdEJ6VzNXMDJQa0NNVnZmcWVR?oc=5",
-            "published_at": "2026-12-01T20:02:08+00:00"
-          },
-          {
-            "title": "Powerful storm hits Southern California, spawning widespread flash floods",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQT0tGTzV0ejVPeThYSkNOMFhhcTl1dUc3Ul9OMmR6cVNubnNDMGV6ZEVRbkotRldKajB1amZTVlJ1VDZQdEhBLVllMHA1WmNfQWhUN24tMjg1d2JKNHg2WG5qUWswX3hwQXZJWVJnMGhISWJYY0NBNXFNUVFsbmczOV93eU92cTJabnU2V2w1Z0tjS3Y3QXlsZ1JnOFZTVFZpek5OWXQ5WEZYS0Y0XzRaYV80ajZGN2xNYkU0ZXhONUlPVGdUNU5malJTN1A?oc=5",
-            "published_at": "2026-12-01T20:19:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-01T20:02:08+00:00",
-        "search_query": "massive southern california flood",
-        "search_days": 730,
-        "searched_days": 730,
         "search_status": "matched"
       }
     },
@@ -1659,10 +1132,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-04T00:27:09.087451+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-04T01:22:12.685588+00:00",
           "source_count": 1
         },
@@ -1705,6 +1174,10 @@
         {
           "at": "2026-12-04T10:07:09.904671+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-04T11:02:20.357442+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1719,18 +1192,6 @@
   ],
   "watchlist": [],
   "context_archive": [
-    {
-      "title": "CPP Investments and Apollo Funds sign deal to buy Capital Power",
-      "source": "BNN Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPX0luM0lUQWptekJVQ2VsUXpxcXdVVEZpNC1EdmJVamtUeG1jelVHX3FDSFI3RE5qV1g1ajB6LVdTakNVOC1sbzVtTVptNkdhTVlNTHpidlVVbTdJbUlDQ25sNnpQeUdKR21WUGZsRE1uS2Uwem0tZkpOc3BHeGFzRkxIVDVqbU1OUXVUWktQN3FyRktXSVZlaENfekpUOFZNOW9ZWjdkM1UtMmNpcEdJRnlTdm5VTG1zT0JPMlBfQzhOWjA?oc=5",
-      "published_at": "2026-12-03T14:02:16+00:00"
-    },
-    {
-      "title": "Apollo Funds and CPP Investments to acquire Capital Power",
-      "source": "BNN Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcG1VVmVTZUVmekJEYzJpcnpCa3RGdDdNcWpESWZXeERFZU9yM3ktaThmdG5FSTFaMDh1WEFQRXpVVlFENnhNbkw2SGdtTlF0dzRmeVNpdmVHWmhGSEgtUklQWkNsUHlQb1N5QXNfODJuWkFvVm8ydXFvNU1DY3Z6SDI4X09qUTVyLUVySEctb2pZWlBCd1k0TThCZTRkNkh1ZGV6QlJfN3h0Q0hKaGEwYXNmenhNSUhvbWc?oc=5",
-      "published_at": "2026-12-03T15:04:57+00:00"
-    },
     {
       "title": "Hong Kong’s First Astronaut Joins Mission to China Space Station",
       "source": "Bloomberg.com",
@@ -1798,16 +1259,10 @@
       "published_at": "2026-12-01T00:00:00+00:00"
     },
     {
-      "title": "A powerful storm hits Southern California, in photos",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGFHbGx4cVY0Vkd2YmpvaGNEcjJEOWVVRUFGN0JpVWV2Rk4wbF9fc3dzT0JkMlQxd0lLU3hjbkhoMV9pTjlRdThKS0dhM3R4c2NMamVMcXlxdzkxV3RIaldEWU04QnpNbncxUUwwMVNYcXVtTFBXd2ZXTzY0b0JmZ1U1RjFOeFdRNDNXc3B4R2pmYk5LdG1XNTM4elU0MWlMdEJ6VzNXMDJQa0NNVnZmcWVR?oc=5",
-      "published_at": "2026-12-01T20:02:08+00:00"
-    },
-    {
-      "title": "Powerful storm hits Southern California, spawning widespread flash floods",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQT0tGTzV0ejVPeThYSkNOMFhhcTl1dUc3Ul9OMmR6cVNubnNDMGV6ZEVRbkotRldKajB1amZTVlJ1VDZQdEhBLVllMHA1WmNfQWhUN24tMjg1d2JKNHg2WG5qUWswX3hwQXZJWVJnMGhISWJYY0NBNXFNUVFsbmczOV93eU92cTJabnU2V2w1Z0tjS3Y3QXlsZ1JnOFZTVFZpek5OWXQ5WEZYS0Y0XzRaYV80ajZGN2xNYkU0ZXhONUlPVGdUNU5malJTN1A?oc=5",
-      "published_at": "2026-12-01T20:19:00+00:00"
+      "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-04T09:21:24+00:00"
     },
     {
       "title": "Five dead after incident at Russian nuclear research centre, emergencies ministry says",
@@ -1858,6 +1313,12 @@
       "published_at": "2026-12-03T20:02:20+00:00"
     },
     {
+      "title": "Apollo Funds and CPP Investments to acquire Capital Power",
+      "source": "BNN Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcG1VVmVTZUVmekJEYzJpcnpCa3RGdDdNcWpESWZXeERFZU9yM3ktaThmdG5FSTFaMDh1WEFQRXpVVlFENnhNbkw2SGdtTlF0dzRmeVNpdmVHWmhGSEgtUklQWkNsUHlQb1N5QXNfODJuWkFvVm8ydXFvNU1DY3Z6SDI4X09qUTVyLUVySEctb2pZWlBCd1k0TThCZTRkNkh1ZGV6QlJfN3h0Q0hKaGEwYXNmenhNSUhvbWc?oc=5",
+      "published_at": "2026-12-03T15:04:57+00:00"
+    },
+    {
       "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jS2N2YTN2Nmw5MFFoSklkVnMwcHZ3YUlGSUtBekVSb1otZXlzU0tKZlRWMDNrRFg2bENJQjRCWkE3ckI4ZFdsSmRQT3J2RGV4M1lsdGFCVmlZWUk?oc=5",
@@ -1868,6 +1329,12 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNktEMi1fUExqdzZ1RGRnYTc0M05laWxSODJNSll2U05MdmcyTDhsY1plai03NFljbHN2cWxNRWNva0NQMEhIQVUybGZfS1lrZ3cxNm1DclJyMHZtZXZjQ2Y4N3VvZ2swQ3dHYnBuOHhKQVd0Nk9zdlFQelVqUV9FVG9JeldVYXlqemVKTE1tYllHa2Fib2Nud2ZsNHlUcjVObFFUOUZkQllZOElaOS1ENy1jaXM3NGY2cnpzeEpsT1lhS1FqZDM4?oc=5",
       "published_at": "2026-12-03T14:43:36+00:00"
+    },
+    {
+      "title": "CPP Investments and Apollo Funds sign deal to buy Capital Power",
+      "source": "BNN Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPX0luM0lUQWptekJVQ2VsUXpxcXdVVEZpNC1EdmJVamtUeG1jelVHX3FDSFI3RE5qV1g1ajB6LVdTakNVOC1sbzVtTVptNkdhTVlNTHpidlVVbTdJbUlDQ25sNnpQeUdKR21WUGZsRE1uS2Uwem0tZkpOc3BHeGFzRkxIVDVqbU1OUXVUWktQN3FyRktXSVZlaENfekpUOFZNOW9ZWjdkM1UtMmNpcEdJRnlTdm5VTG1zT0JPMlBfQzhOWjA?oc=5",
+      "published_at": "2026-12-03T14:02:16+00:00"
     },
     {
       "title": "Nepal declares thousands missing in August floods dead, clearing way for closure, death certificates",
@@ -2096,6 +1563,18 @@
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/heavy-rain-pummels-california-in-us-as-millions-face-flood-risk?traffic_source=rss",
       "published_at": "2026-12-01T20:49:37+00:00"
+    },
+    {
+      "title": "Powerful storm hits Southern California, spawning widespread flash floods",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQT0tGTzV0ejVPeThYSkNOMFhhcTl1dUc3Ul9OMmR6cVNubnNDMGV6ZEVRbkotRldKajB1amZTVlJ1VDZQdEhBLVllMHA1WmNfQWhUN24tMjg1d2JKNHg2WG5qUWswX3hwQXZJWVJnMGhISWJYY0NBNXFNUVFsbmczOV93eU92cTJabnU2V2w1Z0tjS3Y3QXlsZ1JnOFZTVFZpek5OWXQ5WEZYS0Y0XzRaYV80ajZGN2xNYkU0ZXhONUlPVGdUNU5malJTN1A?oc=5",
+      "published_at": "2026-12-01T20:19:00+00:00"
+    },
+    {
+      "title": "A powerful storm hits Southern California, in photos",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGFHbGx4cVY0Vkd2YmpvaGNEcjJEOWVVRUFGN0JpVWV2Rk4wbF9fc3dzT0JkMlQxd0lLU3hjbkhoMV9pTjlRdThKS0dhM3R4c2NMamVMcXlxdzkxV3RIaldEWU04QnpNbncxUUwwMVNYcXVtTFBXd2ZXTzY0b0JmZ1U1RjFOeFdRNDNXc3B4R2pmYk5LdG1XNTM4elU0MWlMdEJ6VzNXMDJQa0NNVnZmcWVR?oc=5",
+      "published_at": "2026-12-01T20:02:08+00:00"
     },
     {
       "title": "UK ambassador residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
@@ -3857,6 +3336,42 @@
     }
   ],
   "context_checks": {
+    "b2fd535e1290": {
+      "version": 4,
+      "query": "sarov russia accident fire",
+      "at": "2026-12-04T11:02:20.357442+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "9737b8e24b55": {
+      "version": 4,
+      "query": "russian dead serious",
+      "at": "2026-12-04T11:02:20.357442+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "7f5ab3e502e2": {
+      "version": 4,
+      "query": "nepal august confirms",
+      "at": "2026-12-04T11:02:20.357442+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "76806054a865": {
+      "version": 4,
+      "query": "nuclear research facility fire",
+      "at": "2026-12-04T11:02:20.357442+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
     "cc861ac9fff8": {
       "version": 4,
       "query": "canada carney ai cyberattack",
@@ -3884,24 +3399,6 @@
       "exhausted": false,
       "searched_days": 30
     },
-    "b2fd535e1290": {
-      "version": 4,
-      "query": "sarov russia accident fire",
-      "at": "2026-12-04T10:07:09.904671+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "9737b8e24b55": {
-      "version": 4,
-      "query": "russian dead incident",
-      "at": "2026-12-04T10:07:09.904671+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
     "69004fe3df6b": {
       "version": 4,
       "query": "iran us blockade military",
@@ -3919,15 +3416,6 @@
       "matched": true,
       "exhausted": false,
       "searched_days": 30
-    },
-    "7f5ab3e502e2": {
-      "version": 4,
-      "query": "nepal august declares",
-      "at": "2026-12-04T08:17:26.555873+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
     },
     "28028b47cfd8": {
       "version": 4,
