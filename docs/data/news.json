@@ -1,7 +1,63 @@
 {
-  "generated_at": "2026-12-05T04:32:05.552198+00:00",
+  "generated_at": "2026-12-05T05:27:07.517617+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
+    {
+      "id": "81a9a7d37ad2",
+      "title": "Truck fire in China's Fujian highway tunnel kills 26 people, CCTV reports",
+      "summary": "Truck fire in China's Fujian highway tunnel kills 26 people, CCTV reports Reuters",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 75.8,
+      "published_at": "2026-12-05T04:42:38+00:00",
+      "source_count": 3,
+      "reasons": [
+        "reported fatalities",
+        "significant accident with human impact",
+        "3 trusted sources",
+        "rapid cross-source coverage"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGF5YWIwZkM4anVSVjZTVWx0eS15UF9PX0hwT3QtUlR4bHFjQXJrdlNWSkhtejNLMWxraHpPZF9pMEpqQ2tLY2VET2VWTjVPMllVZWQ3ZURPaWxBMWZBY0M5RUFncVdqeXJmWUJTcVJFSm1WTTlRM09jdXZ4c3RDWVI2M2dTWGRhNmREancydVVrckxSVGZyWlFWNC13VW1LcmZGRHFlQ1VZQkhISWZoaWFFdFFFYXM?oc=5",
+          "published_at": "2026-12-05T03:13:17+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzc0c0RfSGJrQy1TSEh6TkM4LVF2NGNsd2pwSG94SWtiOG15ckcyUzJ6MzRQMm1sWnVtcF8zR2JWemw2WGNNcmxlelRqS0dZejB5RjE5a0lOMkZDWjBDNkNBZzZzdlZkR3dLdFFYTUZkUll2a0IwS0UydFV4YmpZNEh2VEYtMzc1cjRDRzQxNV9UQVZWZUdPMDNpc0M1V2pFaGZUXzlpNGJoTmJUMjFHQjNUZnQ?oc=5",
+          "published_at": "2026-12-05T02:07:00+00:00",
+          "paywalled": true
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss",
+          "published_at": "2026-12-05T04:42:38+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGF5YWIwZkM4anVSVjZTVWx0eS15UF9PX0hwT3QtUlR4bHFjQXJrdlNWSkhtejNLMWxraHpPZF9pMEpqQ2tLY2VET2VWTjVPMllVZWQ3ZURPaWxBMWZBY0M5RUFncVdqeXJmWUJTcVJFSm1WTTlRM09jdXZ4c3RDWVI2M2dTWGRhNmREancydVVrckxSVGZyWlFWNC13VW1LcmZGRHFlQ1VZQkhISWZoaWFFdFFFYXM?oc=5",
+      "first_reported_at": "2026-12-05T04:42:38+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-05T05:27:07.517617+00:00",
+          "source_count": 3
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "truck china fujian fire",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
+      }
+    },
     {
       "id": "3eb6b8b57798",
       "title": "5 people dead after gunpowder blast at Russian nuclear center; no radiation leak, say officials",
@@ -42,10 +98,10 @@
       "lead_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVjZDdTRFMXZfUURVWWVxS09NZlBUY1RLckVtZ3JWOG1ralNYd1F5YTEtOGtFODRIMHNsNk44SDNZV19RM05JRjRxYTRRZjIxNDdiNEdRc3VFZVVKUl9fU2x3OHRDNC1JMF9xanFwazAtci1OWXdWbmVuVXVZR2x4dlljWmo3VlZIc2ZUMmNaOGlmVF9nRU1Ca0ZJT09qNWFZbmFuYVFSZnA0RFJVaHdEOWFmYWZyVUg3eWZRQl9jd3lKUlZCU093dHcxSjdzWVFab1ZqNjN4OVhqenpETkNnVm9uUHJRZGlIa2lfLXhMYTQ?oc=5",
       "first_reported_at": "2026-12-04T16:17:47+00:00",
       "update_count": 1,
-      "updated": true,
+      "updated": false,
       "coverage_momentum": {
         "new_sources": 2,
-        "hours": 1.99,
+        "hours": 2.91,
         "bonus": 6.0
       },
       "coverage_history": [
@@ -64,6 +120,10 @@
         {
           "at": "2026-12-05T04:32:05.552198+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-05T05:27:07.517617+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -73,68 +133,6 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
-      }
-    },
-    {
-      "id": "eff3c6b28247",
-      "title": "Russia: At least 5 killed in nuclear research center blast. What really happened?",
-      "summary": "Russia: At least 5 killed in nuclear research center blast. What really happened? DW.com",
-      "image": "",
-      "category": "Europe/UK",
-      "importance": "Major",
-      "background_only": false,
-      "score": 65.4,
-      "published_at": "2026-12-05T00:28:19+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "reported fatalities",
-        "significant accident with human impact"
-      ],
-      "sources": [
-        {
-          "name": "DW.com",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMDk5S19QVjlZTzZuX3JreGVjajdKclc3UDZVb0pPLWt1LWF6UnVkR2E3MzJqTjNhWjdELWVSdjBxRFkxbHhodFVwVHZSbFFVQU82R3UwYlJELWNNYWwweC13WmVfYVd2M0x2LXFpVzlnMFlIdGtJRV9obHN2Z2thbkM0MEp0Wlpid29GaUYySjJBUGQza2xZUVpsdUVXUdIBngFBVV95cUxNQ0dMWUtlek9qZUl6cU0xSTQ2N2tBQ0MzeGRyWnEzcTdXSXlQcjFZSm5TWldxV3hEQmoxYVpqa2ljb1dVNTZEMDhWUTBiQ2IyWXNQRzUtbnpJR0RTSTEwSkpUWmNCYXByb0VuTENmSnBXMXIwMmtIMGlCcDdLdUp2NWdlbjZCTWFxdEZEbUw2czlIZGY2LW9tTGhSU2NOUQ?oc=5",
-          "published_at": "2026-12-05T00:28:19+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Global News",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pYW13eFV0OS0yRjc1bmJfQkZPWnlfc081S0VYNVFBMjRueDYyMFFoNk9PRlFFSkVzbmNWOG82eXBHb3Z1YWt1QmJpVHY5RmdaOHpTNGJ5bkhab2xCa0JNekRVY0ZOQUVVUUJId0hLc1BLUQ?oc=5",
-          "published_at": "2026-12-04T12:44:46+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMDk5S19QVjlZTzZuX3JreGVjajdKclc3UDZVb0pPLWt1LWF6UnVkR2E3MzJqTjNhWjdELWVSdjBxRFkxbHhodFVwVHZSbFFVQU82R3UwYlJELWNNYWwweC13WmVfYVd2M0x2LXFpVzlnMFlIdGtJRV9obHN2Z2thbkM0MEp0Wlpid29GaUYySjJBUGQza2xZUVpsdUVXUdIBngFBVV95cUxNQ0dMWUtlek9qZUl6cU0xSTQ2N2tBQ0MzeGRyWnEzcTdXSXlQcjFZSm5TWldxV3hEQmoxYVpqa2ljb1dVNTZEMDhWUTBiQ2IyWXNQRzUtbnpJR0RTSTEwSkpUWmNCYXByb0VuTENmSnBXMXIwMmtIMGlCcDdLdUp2NWdlbjZCTWFxdEZEbUw2czlIZGY2LW9tTGhSU2NOUQ?oc=5",
-      "first_reported_at": "2026-12-05T00:28:19+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-05T04:32:05.552198+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Blast at Russia’s main nuclear arms research center kills 5, but officials say no radiation leaked",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnl5LXlEZGI0bERSN3owTUJEeHpidk95UzNhYzlSaFE0XzZ4VnNXekY4NURUYmNEMjZPZ3BnVkdfYjZpcHFPUUpJT3BodnRwdzFYdmlodG1LVXR0SUY5SVZPb2sxanZIU3VWZVFEd0JqbHlFRWxrWFJodE1UU2xMYy0yU2VJcDJ3?oc=5",
-            "published_at": "2026-12-04T09:28:28+00:00"
-          },
-          {
-            "title": "Russia Says Five Killed in Fire at Nuclear Research Center",
-            "source": "Bloomberg.com",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUzd3a0ZOWUF2WWZndUtCMEJYTXFMTGl3MHhNaGkzVlNROVhwNC03Q25RVHNqWXA0bFphN1o2TmpDOFpnVlZ5c2Z5aTJTTzR1OGFHZDYxNDhNZHd5dFFMYXBwbWpxbUsyQ2VpSDMtNHpLMXI2VjNqY1FtNWRMUjlMOUV1blk5c3NXNDY4dU1icGRsZU1XLXQteDRhV21RX1JVZUxLVE9HZFlld3pocEE?oc=5",
-            "published_at": "2026-12-04T12:32:41+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-04T09:28:28+00:00",
-        "search_query": "russia explosion nuclear",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "matched"
       }
     },
     {
@@ -180,6 +178,10 @@
         },
         {
           "at": "2026-12-05T04:32:05.552198+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-05T05:27:07.517617+00:00",
           "source_count": 1
         }
       ],
@@ -235,6 +237,10 @@
         {
           "at": "2026-12-05T04:32:05.552198+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-05T05:27:07.517617+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -288,6 +294,10 @@
         },
         {
           "at": "2026-12-05T04:32:05.552198+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-05T05:27:07.517617+00:00",
           "source_count": 1
         }
       ],
@@ -350,6 +360,10 @@
         {
           "at": "2026-12-05T04:32:05.552198+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-05T05:27:07.517617+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -357,7 +371,7 @@
         "coverage_from": null,
         "search_query": "thailand dec records",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -404,6 +418,10 @@
         {
           "at": "2026-12-05T04:32:05.552198+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-05T05:27:07.517617+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -413,6 +431,78 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
+      }
+    },
+    {
+      "id": "eff3c6b28247",
+      "title": "Russia: At least 5 killed in nuclear research center blast. What really happened?",
+      "summary": "Russia: At least 5 killed in nuclear research center blast. What really happened? DW.com",
+      "image": "",
+      "category": "Europe/UK",
+      "importance": "Major",
+      "background_only": false,
+      "score": 52.3,
+      "published_at": "2026-12-05T00:28:19+00:00",
+      "source_count": 3,
+      "reasons": [
+        "high-impact event",
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "DW.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMDk5S19QVjlZTzZuX3JreGVjajdKclc3UDZVb0pPLWt1LWF6UnVkR2E3MzJqTjNhWjdELWVSdjBxRFkxbHhodFVwVHZSbFFVQU82R3UwYlJELWNNYWwweC13WmVfYVd2M0x2LXFpVzlnMFlIdGtJRV9obHN2Z2thbkM0MEp0Wlpid29GaUYySjJBUGQza2xZUVpsdUVXUdIBngFBVV95cUxNQ0dMWUtlek9qZUl6cU0xSTQ2N2tBQ0MzeGRyWnEzcTdXSXlQcjFZSm5TWldxV3hEQmoxYVpqa2ljb1dVNTZEMDhWUTBiQ2IyWXNQRzUtbnpJR0RTSTEwSkpUWmNCYXByb0VuTENmSnBXMXIwMmtIMGlCcDdLdUp2NWdlbjZCTWFxdEZEbUw2czlIZGY2LW9tTGhSU2NOUQ?oc=5",
+          "published_at": "2026-12-05T00:28:19+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNV2x1RzJ3WHFqRjFDbzNSN1hqTk1lcE1yX0ZiYWhUcEpQSVVBVzNrQ0diQjdINFVRb0VKcWt4M2JLOUUxUjlSTjU2bzJRdDllOXZtZkJVWkZVZThiSjlMZkh4OVFpb3YyWHNIQ2t4MTNiU2JFaTVrZFJDYnFWUUNjc2NhSFBoNENEdzRxNVNYOTJUSjdDS0RpUS1udkpDT1BQY3NTeFZ3aEZxV2l0XzZYeDdYUDAyckNMUmNUUndldGdsYU5mYlFwcFBlamV1emVxVzE0b0ZHOTQ2OTVTRlJzLXlQMW1iT1U5dFHSAe8BQVVfeXFMT0NodHVyX0pmUTJWcWhmMmhLbUdTOUMwS0pvRm1jUlB3TmN5SFNiU0ZveDF2ZHFRNTlzZUxiempXMUwtejQ4OTZfSWRzczBvSjh2aVlKcXBjZjJFV2FicGYyZWhwbENwTm1wUjNrQU9GamphcnRTWVV2RWFqY0RKOWFyTUQ0XzVoNHRlTkl1cXJXTkJ5eW5lVWphVlNoRV9SRWpqWUVpanlSdXp0QkZXOEFMWlBhYzBEaEpEUmZPWHY1WEJwMERVTmVqV3dsZmJVR2VaX2lmc3JrQUNuYkN6SWN6aXBWZ2lOeFRNYTdRZ2s?oc=5",
+          "published_at": "2026-12-04T14:48:32+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Global News",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pYW13eFV0OS0yRjc1bmJfQkZPWnlfc081S0VYNVFBMjRueDYyMFFoNk9PRlFFSkVzbmNWOG82eXBHb3Z1YWt1QmJpVHY5RmdaOHpTNGJ5bkhab2xCa0JNekRVY0ZOQUVVUUJId0hLc1BLUQ?oc=5",
+          "published_at": "2026-12-04T12:44:46+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMDk5S19QVjlZTzZuX3JreGVjajdKclc3UDZVb0pPLWt1LWF6UnVkR2E3MzJqTjNhWjdELWVSdjBxRFkxbHhodFVwVHZSbFFVQU82R3UwYlJELWNNYWwweC13WmVfYVd2M0x2LXFpVzlnMFlIdGtJRV9obHN2Z2thbkM0MEp0Wlpid29GaUYySjJBUGQza2xZUVpsdUVXUdIBngFBVV95cUxNQ0dMWUtlek9qZUl6cU0xSTQ2N2tBQ0MzeGRyWnEzcTdXSXlQcjFZSm5TWldxV3hEQmoxYVpqa2ljb1dVNTZEMDhWUTBiQ2IyWXNQRzUtbnpJR0RTSTEwSkpUWmNCYXByb0VuTENmSnBXMXIwMmtIMGlCcDdLdUp2NWdlbjZCTWFxdEZEbUw2czlIZGY2LW9tTGhSU2NOUQ?oc=5",
+      "first_reported_at": "2026-12-05T00:28:19+00:00",
+      "update_count": 1,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-12-05T04:32:05.552198+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-05T05:27:07.517617+00:00",
+          "source_count": 3
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Blast at Russia’s main nuclear arms research center kills 5, but officials say no radiation leaked",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnl5LXlEZGI0bERSN3owTUJEeHpidk95UzNhYzlSaFE0XzZ4VnNXekY4NURUYmNEMjZPZ3BnVkdfYjZpcHFPUUpJT3BodnRwdzFYdmlodG1LVXR0SUY5SVZPb2sxanZIU3VWZVFEd0JqbHlFRWxrWFJodE1UU2xMYy0yU2VJcDJ3?oc=5",
+            "published_at": "2026-12-04T09:28:28+00:00"
+          },
+          {
+            "title": "Russia Says Five Killed in Fire at Nuclear Research Center",
+            "source": "Bloomberg.com",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUzd3a0ZOWUF2WWZndUtCMEJYTXFMTGl3MHhNaGkzVlNROVhwNC03Q25RVHNqWXA0bFphN1o2TmpDOFpnVlZ5c2Z5aTJTTzR1OGFHZDYxNDhNZHd5dFFMYXBwbWpxbUsyQ2VpSDMtNHpLMXI2VjNqY1FtNWRMUjlMOUV1blk5c3NXNDY4dU1icGRsZU1XLXQteDRhV21RX1JVZUxLVE9HZFlld3pocEE?oc=5",
+            "published_at": "2026-12-04T12:32:41+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-04T09:28:28+00:00",
+        "search_query": "russia explosion nuclear",
+        "search_days": 730,
+        "searched_days": 180,
+        "search_status": "matched"
       }
     },
     {
@@ -471,6 +561,10 @@
         {
           "at": "2026-12-05T04:32:05.552198+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-05T05:27:07.517617+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -525,6 +619,10 @@
         {
           "at": "2026-12-05T04:32:05.552198+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-05T05:27:07.517617+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -532,7 +630,7 @@
         "coverage_from": null,
         "search_query": "china fire tunnel",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -592,6 +690,10 @@
         {
           "at": "2026-12-05T04:32:05.552198+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-05T05:27:07.517617+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -635,7 +737,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWWRQVm84VFpCTW1ERFVNRktCRFl3ZVdiaEJ2YUl1WFNNN2I3LVREeFVyakJ3VnpMZUhGUmI5MnB2ZWM0bjJBbDB6ak1nWTRsYmFjbU9hdlJTMXBJYXEweURwQkpqeDk3aU9jWHl6U0xDUFJoaldiQ19LUXVDSUNjTWwzb0FFM3VKNDlzZUUyT08xeW53NlIxbG5WM3JtOGNFRWNKUjIxckxXd3c?oc=5",
       "first_reported_at": "2026-12-02T13:21:00+00:00",
       "update_count": 1,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-05T02:32:39.477885+00:00",
@@ -651,6 +753,10 @@
         },
         {
           "at": "2026-12-05T04:32:05.552198+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-05T05:27:07.517617+00:00",
           "source_count": 2
         }
       ],
@@ -725,6 +831,10 @@
         {
           "at": "2026-12-05T04:32:05.552198+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-05T05:27:07.517617+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -767,6 +877,10 @@
         {
           "at": "2026-12-05T04:32:05.552198+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-05T05:27:07.517617+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -774,8 +888,109 @@
         "coverage_from": null,
         "search_query": "watch crypto value market",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
+      }
+    },
+    {
+      "id": "8a323e6b4149",
+      "title": "China’s Shenzhou-24 mission sends the first Pakistani astronaut to the Tiangong Space Station, marking a milestone in China-Pakistan space cooperation. The mission also comes as the International Space Station approaches its planned retirement around 2030. #EditorsChoice",
+      "summary": "China’s Shenzhou-24 mission sends the first Pakistani astronaut to the Tiangong Space Station, marking a milestone in China-Pakistan space cooperation. The mission also comes as the International Space Station approaches its planned retirement around 2030. #EditorsChoice Facebook",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 46.6,
+      "published_at": "2026-12-03T16:31:01+00:00",
+      "source_count": 2,
+      "reasons": [
+        "significant public impact",
+        "historic space milestone"
+      ],
+      "sources": [
+        {
+          "name": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTUNCS3lPbkZodkZSQ3Z0U1RnLWQxNkI1SHNZalpMWHZXU0VOSkh3RUhwcFc1ZGlEWDZ5a1ppNDIxQnNxM2JQV21IbjFaVDFFeFZPcDBIQnp0NlBZa1Y0SGpHajY4eTFOZ2FoM2Rab0lLWlZlM0gwdVN6WmQxX3l2TTZHSk1BZGx5MXRHN2ZhMjdBWW1ILXhIUTVVWHFEVHNOTFdRN0t4YjNUeFhsUmpkWWlGYnNJLUpIVTlSZXZaOFVZa2owYy1sSzJScWJXTk1iSjBJQU5fc1A?oc=5",
+          "published_at": "2026-12-03T16:31:01+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "巴士的報",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVDlNVVpYS0VnS2lKTXlMWG9hNkZvd3BIWXNkR0tzOUhfOFU5X2RQdEhxZWxiMHZnSG5UWE1CMlphNnNEUURqYzJPeENxRUpkV2tnYnVoN1JyUnJtTkFrQkdvMUZIb0VSazZGa2RNSjZrdFhJQ1NNcUZhV0dTQmN0b2g0N05Mbmx4bm44bDZyalh4VF9VNHRYOFJCRjlVU1lZRXoxVUIzMnkwNnVRakxVWmpldlVOb0hZMW1WT3BCd0RMX0tHWFdZQkJyQ2R2dngwYlFsZVkyZG1Vdw?oc=5",
+          "published_at": "2026-12-02T18:21:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTUNCS3lPbkZodkZSQ3Z0U1RnLWQxNkI1SHNZalpMWHZXU0VOSkh3RUhwcFc1ZGlEWDZ5a1ppNDIxQnNxM2JQV21IbjFaVDFFeFZPcDBIQnp0NlBZa1Y0SGpHajY4eTFOZ2FoM2Rab0lLWlZlM0gwdVN6WmQxX3l2TTZHSk1BZGx5MXRHN2ZhMjdBWW1ILXhIUTVVWHFEVHNOTFdRN0t4YjNUeFhsUmpkWWlGYnNJLUpIVTlSZXZaOFVZa2owYy1sSzJScWJXTk1iSjBJQU5fc1A?oc=5",
+      "first_reported_at": "2026-12-03T16:31:01+00:00",
+      "update_count": 3,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-12-05T02:32:39.477885+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-05T03:27:32.059871+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-05T03:36:29.054875+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-05T04:32:05.552198+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-05T05:27:07.517617+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Hong Kong’s First Astronaut Joins Mission to China Space Station",
+            "source": "Bloomberg.com",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd3V6NkFWVWRXUVhhdmd1RHlBRGhUREpOUWlpNU5LRTh4cVphMGZVaDdDanJtdjhBZVFXRV93Y1NvenlWczhwTFFoeFVTTC1lRUcyajZLNWdQN0pCMFpTYkk3UXo2ZElycmJNbjBCdGlfejhpdGgydDB4T21QU1pPTURlalhvak84VEh6aV9pS2F0U29Cb0E0RGxna1lHQVVKaGZiaklBbVlQc3padmcxRHFZLXBOUQ?oc=5",
+            "published_at": "2026-05-22T07:00:00+00:00"
+          },
+          {
+            "title": "China launches Shenzhou 24 spacecraft carrying 2 Chinese and 1 Pakistani astronaut",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR3M0QnJvdnFlSmxYai1OZWNwd0pYOFVKa2t3UDZhLXZkcXVkcmNOZHU2ZEVCQk1HX0liM2ZVb3piZDFiaE5SSkY2MWdZeFNmOVhTWkM3RDdqSHYySDNkSTNwcExoemNqTWtoLWNQV1VDNXota0w3Ym1FLUZxOXFPZnB3UlllbEJySmhJ?oc=5",
+            "published_at": "2026-11-25T17:33:00+00:00"
+          },
+          {
+            "title": "Pakistan congratulates China on flight that carried a Pakistani astronaut to space station",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWktkYnY5NmlFTHBBcUxmbmFKdlg3ajdxSmVTQnJlWHd6Qm1wUUJ2VGtGN29zOFM0RlNZeWlJV1kybjVFVS1RNU5TQkY3cUEycURLaXEwTUExRjJMUkpKTXNUZVpvQXo1TGNpSVEwR3daQ0QyU2RTbzJ6N1hUS09PcGhmNlhkYlNXcUM5VDdTVXlNaThHaEtuaHVSVGxYeTg?oc=5",
+            "published_at": "2026-11-26T10:58:00+00:00"
+          },
+          {
+            "title": "Pakistan's first astronaut returns from China's space station",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2azZ5QXJkdDdUVnN2ZHZtQXFqOWRWWXhrRGNaLWJiTGdPcEdIMTR3TXVmaEtzNTJDMnJ3V3lZZnVJdllRYkRkQ3VJUXpPei1Sa2tJY1JJTHFyXzVuZ0k0SmZKY29xazA?oc=5",
+            "published_at": "2026-11-30T08:16:44+00:00"
+          },
+          {
+            "title": "Pakistani astronaut returns to Earth after historic trip to China's space station",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazdOTy1xdWJWZ0hZVkUtc21uZG1YOFhQMVVNZ3c1VVgyRDJrWXNEWXR3R3gzYS1fOGk1RDNfeDZoMng5ODNuWG9fM1FPLUZuYmV4TVdlNkhpci16R2JwREdEMmhDcy1ZSWk5aEpkWGZYWVNMaTUxMmVza0JTU01ZN3JQT0RxTXotZVlSZmNKbUYwMzgybVJYQjI1V0U3YWd1eGdTQnFxOTh3YnlzbWlzZE5oZUFGQ3hNNzhGYjRTYw?oc=5",
+            "published_at": "2026-11-30T08:34:12+00:00"
+          },
+          {
+            "title": "Pakistani astronaut thanks China in Mandarin after returning from space mission",
+            "source": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81SG9VZTI4STg0Yl96ZVRiRlAxeElHdjJvSWFWcUs5akxiWWpBNEktZndCOW9od2NXWDNjN29IQjc3UzVMWFozRlhBOVFFUkRBb002THlYZS0?oc=5",
+            "published_at": "2026-11-30T10:40:54+00:00"
+          }
+        ],
+        "coverage_from": "2026-05-22T07:00:00+00:00",
+        "search_query": "china pakistani tiangong astronaut",
+        "search_days": 730,
+        "searched_days": null,
+        "search_status": "matched"
       }
     },
     {
@@ -852,6 +1067,10 @@
         {
           "at": "2026-12-05T04:32:05.552198+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-05T05:27:07.517617+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -889,103 +1108,6 @@
       }
     },
     {
-      "id": "8a323e6b4149",
-      "title": "China’s Shenzhou-24 mission sends the first Pakistani astronaut to the Tiangong Space Station, marking a milestone in China-Pakistan space cooperation. The mission also comes as the International Space Station approaches its planned retirement around 2",
-      "summary": "China’s Shenzhou-24 mission sends the first Pakistani astronaut to the Tiangong Space Station, marking a milestone in China-Pakistan space cooperation. The mission also comes as the International Space Station approaches its planned retirement around 2 Facebook",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 46.5,
-      "published_at": "2026-12-03T16:31:01+00:00",
-      "source_count": 2,
-      "reasons": [
-        "significant public impact",
-        "historic space milestone"
-      ],
-      "sources": [
-        {
-          "name": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTUNCS3lPbkZodkZSQ3Z0U1RnLWQxNkI1SHNZalpMWHZXU0VOSkh3RUhwcFc1ZGlEWDZ5a1ppNDIxQnNxM2JQV21IbjFaVDFFeFZPcDBIQnp0NlBZa1Y0SGpHajY4eTFOZ2FoM2Rab0lLWlZlM0gwdVN6WmQxX3l2TTZHSk1BZGx5MXRHN2ZhMjdBWW1ILXhIUTVVWHFEVHNOTFdRN0t4YjNUeFhsUmpkWWlGYnNJLUpIVTlSZXZaOFVZa2owYy1sSzJScWJXTk1iSjBJQU5fc1A?oc=5",
-          "published_at": "2026-12-03T16:31:01+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "巴士的報",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVDlNVVpYS0VnS2lKTXlMWG9hNkZvd3BIWXNkR0tzOUhfOFU5X2RQdEhxZWxiMHZnSG5UWE1CMlphNnNEUURqYzJPeENxRUpkV2tnYnVoN1JyUnJtTkFrQkdvMUZIb0VSazZGa2RNSjZrdFhJQ1NNcUZhV0dTQmN0b2g0N05Mbmx4bm44bDZyalh4VF9VNHRYOFJCRjlVU1lZRXoxVUIzMnkwNnVRakxVWmpldlVOb0hZMW1WT3BCd0RMX0tHWFdZQkJyQ2R2dngwYlFsZVkyZG1Vdw?oc=5",
-          "published_at": "2026-12-02T18:21:00+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTUNCS3lPbkZodkZSQ3Z0U1RnLWQxNkI1SHNZalpMWHZXU0VOSkh3RUhwcFc1ZGlEWDZ5a1ppNDIxQnNxM2JQV21IbjFaVDFFeFZPcDBIQnp0NlBZa1Y0SGpHajY4eTFOZ2FoM2Rab0lLWlZlM0gwdVN6WmQxX3l2TTZHSk1BZGx5MXRHN2ZhMjdBWW1ILXhIUTVVWHFEVHNOTFdRN0t4YjNUeFhsUmpkWWlGYnNJLUpIVTlSZXZaOFVZa2owYy1sSzJScWJXTk1iSjBJQU5fc1A?oc=5",
-      "first_reported_at": "2026-12-03T16:31:01+00:00",
-      "update_count": 2,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-05T02:32:39.477885+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-05T03:27:32.059871+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-05T03:36:29.054875+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-05T04:32:05.552198+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Hong Kong’s First Astronaut Joins Mission to China Space Station",
-            "source": "Bloomberg.com",
-            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd3V6NkFWVWRXUVhhdmd1RHlBRGhUREpOUWlpNU5LRTh4cVphMGZVaDdDanJtdjhBZVFXRV93Y1NvenlWczhwTFFoeFVTTC1lRUcyajZLNWdQN0pCMFpTYkk3UXo2ZElycmJNbjBCdGlfejhpdGgydDB4T21QU1pPTURlalhvak84VEh6aV9pS2F0U29Cb0E0RGxna1lHQVVKaGZiaklBbVlQc3padmcxRHFZLXBOUQ?oc=5",
-            "published_at": "2026-05-22T07:00:00+00:00"
-          },
-          {
-            "title": "China launches Shenzhou 24 spacecraft carrying 2 Chinese and 1 Pakistani astronaut",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR3M0QnJvdnFlSmxYai1OZWNwd0pYOFVKa2t3UDZhLXZkcXVkcmNOZHU2ZEVCQk1HX0liM2ZVb3piZDFiaE5SSkY2MWdZeFNmOVhTWkM3RDdqSHYySDNkSTNwcExoemNqTWtoLWNQV1VDNXota0w3Ym1FLUZxOXFPZnB3UlllbEJySmhJ?oc=5",
-            "published_at": "2026-11-25T17:33:00+00:00"
-          },
-          {
-            "title": "Pakistan congratulates China on flight that carried a Pakistani astronaut to space station",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWktkYnY5NmlFTHBBcUxmbmFKdlg3ajdxSmVTQnJlWHd6Qm1wUUJ2VGtGN29zOFM0RlNZeWlJV1kybjVFVS1RNU5TQkY3cUEycURLaXEwTUExRjJMUkpKTXNUZVpvQXo1TGNpSVEwR3daQ0QyU2RTbzJ6N1hUS09PcGhmNlhkYlNXcUM5VDdTVXlNaThHaEtuaHVSVGxYeTg?oc=5",
-            "published_at": "2026-11-26T10:58:00+00:00"
-          },
-          {
-            "title": "Pakistan's first astronaut returns from China's space station",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2azZ5QXJkdDdUVnN2ZHZtQXFqOWRWWXhrRGNaLWJiTGdPcEdIMTR3TXVmaEtzNTJDMnJ3V3lZZnVJdllRYkRkQ3VJUXpPei1Sa2tJY1JJTHFyXzVuZ0k0SmZKY29xazA?oc=5",
-            "published_at": "2026-11-30T08:16:44+00:00"
-          },
-          {
-            "title": "Pakistani astronaut returns to Earth after historic trip to China's space station",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazdOTy1xdWJWZ0hZVkUtc21uZG1YOFhQMVVNZ3c1VVgyRDJrWXNEWXR3R3gzYS1fOGk1RDNfeDZoMng5ODNuWG9fM1FPLUZuYmV4TVdlNkhpci16R2JwREdEMmhDcy1ZSWk5aEpkWGZYWVNMaTUxMmVza0JTU01ZN3JQT0RxTXotZVlSZmNKbUYwMzgybVJYQjI1V0U3YWd1eGdTQnFxOTh3YnlzbWlzZE5oZUFGQ3hNNzhGYjRTYw?oc=5",
-            "published_at": "2026-11-30T08:34:12+00:00"
-          },
-          {
-            "title": "Pakistani astronaut thanks China in Mandarin after returning from space mission",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81SG9VZTI4STg0Yl96ZVRiRlAxeElHdjJvSWFWcUs5akxiWWpBNEktZndCOW9od2NXWDNjN29IQjc3UzVMWFozRlhBOVFFUkRBb002THlYZS0?oc=5",
-            "published_at": "2026-11-30T10:40:54+00:00"
-          }
-        ],
-        "coverage_from": "2026-05-22T07:00:00+00:00",
-        "search_query": "china pakistani tiangong astronaut",
-        "search_days": 730,
-        "searched_days": null,
-        "search_status": "matched"
-      }
-    },
-    {
       "id": "a19b1908f998",
       "title": "NASA launches four astronauts on world’s first crewed lunar mission in half a century",
       "summary": "NASA launches four astronauts on world’s first crewed lunar mission in half a century DD News",
@@ -1016,6 +1138,10 @@
         {
           "at": "2026-12-05T04:32:05.552198+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-05T05:27:07.517617+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1023,7 +1149,7 @@
         "coverage_from": null,
         "search_query": "nasa launches astronauts",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -1070,6 +1196,10 @@
         {
           "at": "2026-12-05T04:32:05.552198+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-05T05:27:07.517617+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1107,7 +1237,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbFRzNjlsRzZLNmN0enJyYmZKNUxXU1BaQTMxOFNzdXN5ZFJsdmc0TGg3Z1BWVERGUUVHUHVXWHZJZ2Jfb1lQZHFSa1hSWU1INVp2N2RJQlRITC1fNndxaW9YZHRmMGN2SzRZV0V0UVRHazRPUXQzRnZ1Z0w5OW5TQXdwQjJvdmxvTzB1MnIxV1ZjS2JJdndfUmtxNm4zbFRub2VMTnNqUzZiNmfSAbABQVVfeXFMT0k1eXRJM2NZaXhUdGJ1Yy1hZHF2LS1GZHpMdjRoWXJNX3hzT25mS19BNklzaWg0NWd2NkNwUVZibmF0c0VsbjdpbE9sblZkWmxmNzJKekdMSnYtWlFYYzB4N3hjcFU4WVVsam5iYW1EeFJNRlU2d0Rtb3hkX0NlUHVQRllXbFBZTllCd1lfQ0dWOGpDSDQyS2ZXUnMyRF8tUkZXeFAtcHFFbU9PR0I1QWw?oc=5",
       "first_reported_at": "2026-12-04T16:00:32+00:00",
       "update_count": 1,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-05T02:32:39.477885+00:00",
@@ -1124,6 +1254,10 @@
         {
           "at": "2026-12-05T04:32:05.552198+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-05T05:27:07.517617+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1131,8 +1265,82 @@
         "coverage_from": null,
         "search_query": "indonesian papua police",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
+      }
+    },
+    {
+      "id": "78ca5570365a",
+      "title": "Trump signs orders renaming California forest, peak after John Wayne airport dispute",
+      "summary": "Trump signs orders renaming California forest, peak after John Wayne airport dispute Reuters",
+      "image": "",
+      "category": "US/Canada",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 44.5,
+      "published_at": "2026-12-05T05:03:35+00:00",
+      "source_count": 3,
+      "reasons": [
+        "significant public impact",
+        "3 trusted sources",
+        "rapid cross-source coverage"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY2c0RlZxaDRWS0F1ME1RZ1p5aVhDYmlyOFhSdjVvcWQ1RGg1OV9URkxENmFBcE9fdTl6R0F4TWxKUl9WZ1BZQW5IVUZmUzJxZXI0T0ZvM0dmbXZWNExRQS1NU0tJUUVzVU1ybmdDbUNSQzlmaWVnSFdMSzduWWJuNmdYOW55VXMzZmY4Qjc2Z3lDVHNPR2E4bGhJUFQ3VzlBWUVhWnRn?oc=5",
+          "published_at": "2026-12-05T04:29:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcVdibFI1d1lFZFBRREhzVnJ0R0lMNE9mRFgtU2lGa0g5Yzl1eWVGNDMxNFRhOUZfMmZJd09pTTdFbnpvb2JxY0FWd1A2akdDSHUwT2Z6NURndTlLZnBIM2lvNHU2WGlmb0Zad3NsMGtIX0xrQUwwUkZVR3hPUlFRSzl3RHJwZE1hdUNLYkJ1Q01Jd3VKVV9vU09PcFlqQUotNTZyb2JncktZS29Jc3VxeTE4SHl4eHZYS2l3Tw?oc=5",
+          "published_at": "2026-12-05T01:26:33+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-mocks-california-county-renames-forest-after-john-wayne?traffic_source=rss",
+          "published_at": "2026-12-05T05:03:35+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcVdibFI1d1lFZFBRREhzVnJ0R0lMNE9mRFgtU2lGa0g5Yzl1eWVGNDMxNFRhOUZfMmZJd09pTTdFbnpvb2JxY0FWd1A2akdDSHUwT2Z6NURndTlLZnBIM2lvNHU2WGlmb0Zad3NsMGtIX0xrQUwwUkZVR3hPUlFRSzl3RHJwZE1hdUNLYkJ1Q01Jd3VKVV9vU09PcFlqQUotNTZyb2JncktZS29Jc3VxeTE4SHl4eHZYS2l3Tw?oc=5",
+      "first_reported_at": "2026-12-05T05:03:35+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-05T05:27:07.517617+00:00",
+          "source_count": 3
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "John Wayne's name could be removed from California airport",
+            "source": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pRlJMWVp2MWNZME9nX1BLRlpTX2tiNGY3WUtpUG8wLXVPWTFzamZFYldoMkFYcThubUM1ZmlZTEp2UnJ3ZFE0T0p0YmZCVzktQVg4Y0ZpT1lUY28?oc=5",
+            "published_at": "2026-11-30T23:35:44+00:00"
+          },
+          {
+            "title": "Officials vote to strip John Wayne’s name from California airport over actor’s racist comments",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX3NNNkVBcUluU2Joa1h4X3FmYUc5VWZrcGRfZUc3SFJhcW5tMXMwUHBCQkRuWU0xNUVqemc5aWgyVFlzLVVXaGl0QkdjalhFRE1yN2FkOTV4SThweDVoYUt0aUd3b2pNczA4NThuWTVqOHFwd3ZoemJneEQzUFBzNDVYX2RlbG1Kc2V2SlBVaTlZdXNrb3VBU2ZCSHNvZkd2YXlxQlM2WQ?oc=5",
+            "published_at": "2026-12-01T22:39:00+00:00"
+          },
+          {
+            "title": "Trump condemns decision to strip John Wayne's name from California airport",
+            "source": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKRmFlbjNsMDk0T0pGMnpKZl9EMFFhY2owNFEzcVNKb01iM2hjTllaOXl3QTRnMFlHQnNpZ0pkM2FadzhGYTZ0TGdBZGNMRUVrNVVvTFpsQVFqTHM?oc=5",
+            "published_at": "2026-12-03T03:46:06+00:00"
+          }
+        ],
+        "coverage_from": "2026-11-30T23:35:44+00:00",
+        "search_query": "trump california john",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
       }
     },
     {
@@ -1184,6 +1392,10 @@
         },
         {
           "at": "2026-12-05T04:32:05.552198+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-05T05:27:07.517617+00:00",
           "source_count": 2
         }
       ],
@@ -1238,6 +1450,10 @@
         },
         {
           "at": "2026-12-05T04:32:05.552198+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-05T05:27:07.517617+00:00",
           "source_count": 1
         }
       ],
@@ -1298,6 +1514,10 @@
         },
         {
           "at": "2026-12-05T04:32:05.552198+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-05T05:27:07.517617+00:00",
           "source_count": 2
         }
       ],
@@ -1366,6 +1586,10 @@
         {
           "at": "2026-12-05T04:32:05.552198+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-05T05:27:07.517617+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1432,6 +1656,10 @@
         {
           "at": "2026-12-05T04:32:05.552198+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-05T05:27:07.517617+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1442,64 +1670,16 @@
         "searched_days": 730,
         "search_status": "searched"
       }
-    },
-    {
-      "id": "410834ebb050",
-      "title": "Massive Southern California storm unleashes mudslides and widespread flooding",
-      "summary": "Massive Southern California storm unleashes mudslides and widespread flooding AP News",
-      "image": "",
-      "category": "US/Canada",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 38.0,
-      "published_at": "2026-12-02T06:53:00+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZzdIQUpXdmxJTGRnYUNGRklHX0I4UHBROE5RRVlUa2RZQUMyZ0s0dklPNkZBYkRXdmRKOEJ1elNDRWhuZHJ6elBrVzdlMko2bktvR3NQWUpSdFVOZVlkMUhQa1ZNenFsN1NvMlRlSFpKcmNGdzhLUWV2Y1RuWjJEYXZrVjl4QjkwcEFrRUdnVDc0dDlnOEd3b01GeFB4eUxSMlFJMnlwVVNuTzQ?oc=5",
-          "published_at": "2026-12-02T06:53:00+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZzdIQUpXdmxJTGRnYUNGRklHX0I4UHBROE5RRVlUa2RZQUMyZ0s0dklPNkZBYkRXdmRKOEJ1elNDRWhuZHJ6elBrVzdlMko2bktvR3NQWUpSdFVOZVlkMUhQa1ZNenFsN1NvMlRlSFpKcmNGdzhLUWV2Y1RuWjJEYXZrVjl4QjkwcEFrRUdnVDc0dDlnOEd3b01GeFB4eUxSMlFJMnlwVVNuTzQ?oc=5",
-      "first_reported_at": "2026-12-02T06:53:00+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-05T04:32:05.552198+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "A powerful storm hits Southern California, in photos",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGFHbGx4cVY0Vkd2YmpvaGNEcjJEOWVVRUFGN0JpVWV2Rk4wbF9fc3dzT0JkMlQxd0lLU3hjbkhoMV9pTjlRdThKS0dhM3R4c2NMamVMcXlxdzkxV3RIaldEWU04QnpNbncxUUwwMVNYcXVtTFBXd2ZXTzY0b0JmZ1U1RjFOeFdRNDNXc3B4R2pmYk5LdG1XNTM4elU0MWlMdEJ6VzNXMDJQa0NNVnZmcWVR?oc=5",
-            "published_at": "2026-12-01T20:02:08+00:00"
-          },
-          {
-            "title": "Powerful storm hits Southern California, spawning widespread flash floods",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQT0tGTzV0ejVPeThYSkNOMFhhcTl1dUc3Ul9OMmR6cVNubnNDMGV6ZEVRbkotRldKajB1amZTVlJ1VDZQdEhBLVllMHA1WmNfQWhUN24tMjg1d2JKNHg2WG5qUWswX3hwQXZJWVJnMGhISWJYY0NBNXFNUVFsbmczOV93eU92cTJabnU2V2w1Z0tjS3Y3QXlsZ1JnOFZTVFZpek5OWXQ5WEZYS0Y0XzRaYV80ajZGN2xNYkU0ZXhONUlPVGdUNU5malJTN1A?oc=5",
-            "published_at": "2026-12-01T20:19:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-01T20:02:08+00:00",
-        "search_query": "massive southern california flood",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "matched"
-      }
     }
   ],
   "watchlist": [],
   "context_archive": [
+    {
+      "title": "Burnham Picks Narayan as First UK AI Minister to Attend Cabinet",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONnJiMFdGZG9saldfY2RyMWloOUk5S1VzOGdILUZyT05zT19vWU1BYUx5a0FGMy1vM04xOGwtLVhxbEtuZ0cwcFNINXp5NlFPZUpHT1NoTlNlQWhnQlE1WF9YUkxsdVdyd2lnWUptNmxyal9PdlVYSk5Db1R6ZlpPQXJRSDZSYWY1RlZybnNvLVRFQXBGYV9QTHp0LTl2SjNrQW5UY2hjZmlnVFQwQ0VsS2hyYw?oc=5",
+      "published_at": "2026-07-21T07:00:00+00:00"
+    },
     {
       "title": "Blast at Russia’s main nuclear arms research center kills 5, but officials say no radiation leaked",
       "source": "AP News",
@@ -1511,12 +1691,6 @@
       "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUzd3a0ZOWUF2WWZndUtCMEJYTXFMTGl3MHhNaGkzVlNROVhwNC03Q25RVHNqWXA0bFphN1o2TmpDOFpnVlZ5c2Z5aTJTTzR1OGFHZDYxNDhNZHd5dFFMYXBwbWpxbUsyQ2VpSDMtNHpLMXI2VjNqY1FtNWRMUjlMOUV1blk5c3NXNDY4dU1icGRsZU1XLXQteDRhV21RX1JVZUxLVE9HZFlld3pocEE?oc=5",
       "published_at": "2026-12-04T12:32:41+00:00"
-    },
-    {
-      "title": "Burnham Picks Narayan as First UK AI Minister to Attend Cabinet",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONnJiMFdGZG9saldfY2RyMWloOUk5S1VzOGdILUZyT05zT19vWU1BYUx5a0FGMy1vM04xOGwtLVhxbEtuZ0cwcFNINXp5NlFPZUpHT1NoTlNlQWhnQlE1WF9YUkxsdVdyd2lnWUptNmxyal9PdlVYSk5Db1R6ZlpPQXJRSDZSYWY1RlZybnNvLVRFQXBGYV9QTHp0LTl2SjNrQW5UY2hjZmlnVFQwQ0VsS2hyYw?oc=5",
-      "published_at": "2026-07-21T07:00:00+00:00"
     },
     {
       "title": "Violent clashes in Indonesia's Papua region after independence anniversary protests leave 17 dead",
@@ -1535,30 +1709,6 @@
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/aje-onl-nf_violence-erupts-amid-indonesias-papua-independence-021226?traffic_source=rss",
       "published_at": "2026-12-02T19:28:33+00:00"
-    },
-    {
-      "title": "US judge delays execution of Fort Hood shooter Nidal Hasan",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbS1tbGVBVjB4UFB4R01uVGs0WHRqSXpvdW53OHc3S0RFWlA0aThqN1VreFYwR21rdXNEYk1XN2VFdWowMWtVODhPSmtMaTRVeXowY3dhUXVMTEJOdE91cUJ3dzk5d1d5N1dkZ3hqY1RDUXktc1JPSnpocjZtUkN6ZGFpTC1xT3ptZHl3a3FyblZSMWVGb2ZDZE1nbTllU0hzcnBfbG1sMlNyRE0?oc=5",
-      "published_at": "2026-11-30T11:08:00+00:00"
-    },
-    {
-      "title": "Fort Hood shooter's execution pushed back by at least six months",
-      "source": "Axios",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1UekZTR1M2T2Zpakdvd0d4UFd2bEpRc1JVNmV1RExROW9NTHhTbFVUUGd1NTlSNUU4UVV4QUhURW1JNjI2TjBreWhQMFdiOFBWaEtXQjdrS3htckJQUktiRVBIMTV1N2ZPVnFZM2FoWjdpblhKZXMtUFNpdHdKUQ?oc=5",
-      "published_at": "2026-11-30T23:24:33+00:00"
-    },
-    {
-      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-01T09:58:55+00:00"
-    },
-    {
-      "title": "Fort Hood gunman asks Supreme Court to delay his execution that Army says will happen Saturday",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUmxzNVU3a1BmQ0RYaldDS3BYZ0wtMHZReEVFeVA4TTZ1dzc2N0ZMRG1rVjZYNTB5OXVtX0lmTy1TWWx6bXJjYTZYV1VwTjhadUhqejJNUFNRQkFRXzRyRm40Y0JvRkF2RGcyZUpTVHowdkdPd3YwRWktdzdxMkpuUEc0RmhDVjhYanJYWnd1NnNXUzVrVU5DRV93QXY2ekxfR2dnVTBNQQ?oc=5",
-      "published_at": "2026-12-03T06:39:00+00:00"
     },
     {
       "title": "Hong Kong’s First Astronaut Joins Mission to China Space Station",
@@ -1597,6 +1747,48 @@
       "published_at": "2026-11-30T10:40:54+00:00"
     },
     {
+      "title": "US judge delays execution of Fort Hood shooter Nidal Hasan",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbS1tbGVBVjB4UFB4R01uVGs0WHRqSXpvdW53OHc3S0RFWlA0aThqN1VreFYwR21rdXNEYk1XN2VFdWowMWtVODhPSmtMaTRVeXowY3dhUXVMTEJOdE91cUJ3dzk5d1d5N1dkZ3hqY1RDUXktc1JPSnpocjZtUkN6ZGFpTC1xT3ptZHl3a3FyblZSMWVGb2ZDZE1nbTllU0hzcnBfbG1sMlNyRE0?oc=5",
+      "published_at": "2026-11-30T11:08:00+00:00"
+    },
+    {
+      "title": "Fort Hood shooter's execution pushed back by at least six months",
+      "source": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1UekZTR1M2T2Zpakdvd0d4UFd2bEpRc1JVNmV1RExROW9NTHhTbFVUUGd1NTlSNUU4UVV4QUhURW1JNjI2TjBreWhQMFdiOFBWaEtXQjdrS3htckJQUktiRVBIMTV1N2ZPVnFZM2FoWjdpblhKZXMtUFNpdHdKUQ?oc=5",
+      "published_at": "2026-11-30T23:24:33+00:00"
+    },
+    {
+      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-01T09:58:55+00:00"
+    },
+    {
+      "title": "Fort Hood gunman asks Supreme Court to delay his execution that Army says will happen Saturday",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUmxzNVU3a1BmQ0RYaldDS3BYZ0wtMHZReEVFeVA4TTZ1dzc2N0ZMRG1rVjZYNTB5OXVtX0lmTy1TWWx6bXJjYTZYV1VwTjhadUhqejJNUFNRQkFRXzRyRm40Y0JvRkF2RGcyZUpTVHowdkdPd3YwRWktdzdxMkpuUEc0RmhDVjhYanJYWnd1NnNXUzVrVU5DRV93QXY2ekxfR2dnVTBNQQ?oc=5",
+      "published_at": "2026-12-03T06:39:00+00:00"
+    },
+    {
+      "title": "John Wayne's name could be removed from California airport",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pRlJMWVp2MWNZME9nX1BLRlpTX2tiNGY3WUtpUG8wLXVPWTFzamZFYldoMkFYcThubUM1ZmlZTEp2UnJ3ZFE0T0p0YmZCVzktQVg4Y0ZpT1lUY28?oc=5",
+      "published_at": "2026-11-30T23:35:44+00:00"
+    },
+    {
+      "title": "Officials vote to strip John Wayne’s name from California airport over actor’s racist comments",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX3NNNkVBcUluU2Joa1h4X3FmYUc5VWZrcGRfZUc3SFJhcW5tMXMwUHBCQkRuWU0xNUVqemc5aWgyVFlzLVVXaGl0QkdjalhFRE1yN2FkOTV4SThweDVoYUt0aUd3b2pNczA4NThuWTVqOHFwd3ZoemJneEQzUFBzNDVYX2RlbG1Kc2V2SlBVaTlZdXNrb3VBU2ZCSHNvZkd2YXlxQlM2WQ?oc=5",
+      "published_at": "2026-12-01T22:39:00+00:00"
+    },
+    {
+      "title": "Trump condemns decision to strip John Wayne's name from California airport",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKRmFlbjNsMDk0T0pGMnpKZl9EMFFhY2owNFEzcVNKb01iM2hjTllaOXl3QTRnMFlHQnNpZ0pkM2FadzhGYTZ0TGdBZGNMRUVrNVVvTFpsQVFqTHM?oc=5",
+      "published_at": "2026-12-03T03:46:06+00:00"
+    },
+    {
       "title": "Three killed, 36 injured in Houthi attacks on Saudi airports, Riyadh says",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWGE5MllDaks0WF9pdmNsMUZpYngxMGtCUjdaVXVyVWRSeHlCYm5tRlRFNExWcGd2Tkh4U3FLM053LWR3T1pmQ05pSnBKRG1mQ1p4WGs3NzhDbURuMFJfOWJnbW1STzBpUHlpMDRnZVZIUUEtNXFCMzlkY0RIWFU3dXAxdEZWSWlxakdOOWhFLWFwVWZtNUFKMFRLcnFhRWlEUFdiT1NBbXlqRHU4N0dNbEx30gG3AUFVX3lxTE1OMXhCclFmR1VCN3ZzSEZnYXcyaU91cGJJbDl4ZUtEazVuQUVfLVE1ZHNueW0zckszaHRjTmo0b2l1bEJzMnNsYnA0b0hBYUhINm5TTUg0ZWhoeE5zbU5vWDhtTVlmMHMzak1yQ1hIQUYwMUZtRDNDMi1QcF9FVkRGZVUtNGdmdUFrd3hNc1VyckhCVC1OLW1LVWlGNnZ6MVlQenIzU0hDM0pmTlREMXFtYWNPV256TQ?oc=5",
@@ -1621,22 +1813,22 @@
       "published_at": "2026-12-01T00:00:00+00:00"
     },
     {
-      "title": "A powerful storm hits Southern California, in photos",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGFHbGx4cVY0Vkd2YmpvaGNEcjJEOWVVRUFGN0JpVWV2Rk4wbF9fc3dzT0JkMlQxd0lLU3hjbkhoMV9pTjlRdThKS0dhM3R4c2NMamVMcXlxdzkxV3RIaldEWU04QnpNbncxUUwwMVNYcXVtTFBXd2ZXTzY0b0JmZ1U1RjFOeFdRNDNXc3B4R2pmYk5LdG1XNTM4elU0MWlMdEJ6VzNXMDJQa0NNVnZmcWVR?oc=5",
-      "published_at": "2026-12-01T20:02:08+00:00"
-    },
-    {
-      "title": "Powerful storm hits Southern California, spawning widespread flash floods",
+      "title": "Truck fire in China's Fujian highway tunnel kills 26 people, CCTV reports",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQT0tGTzV0ejVPeThYSkNOMFhhcTl1dUc3Ul9OMmR6cVNubnNDMGV6ZEVRbkotRldKajB1amZTVlJ1VDZQdEhBLVllMHA1WmNfQWhUN24tMjg1d2JKNHg2WG5qUWswX3hwQXZJWVJnMGhISWJYY0NBNXFNUVFsbmczOV93eU92cTJabnU2V2w1Z0tjS3Y3QXlsZ1JnOFZTVFZpek5OWXQ5WEZYS0Y0XzRaYV80ajZGN2xNYkU0ZXhONUlPVGdUNU5malJTN1A?oc=5",
-      "published_at": "2026-12-01T20:19:00+00:00"
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGF5YWIwZkM4anVSVjZTVWx0eS15UF9PX0hwT3QtUlR4bHFjQXJrdlNWSkhtejNLMWxraHpPZF9pMEpqQ2tLY2VET2VWTjVPMllVZWQ3ZURPaWxBMWZBY0M5RUFncVdqeXJmWUJTcVJFSm1WTTlRM09jdXZ4c3RDWVI2M2dTWGRhNmREancydVVrckxSVGZyWlFWNC13VW1LcmZGRHFlQ1VZQkhISWZoaWFFdFFFYXM?oc=5",
+      "published_at": "2026-12-05T03:13:17+00:00"
     },
     {
       "title": "US Supreme Court will not stop Fort Hood attacker's execution",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-05T02:00:24+00:00"
+    },
+    {
+      "title": "Trump signs orders renaming California forest, peak after John Wayne airport dispute",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcVdibFI1d1lFZFBRREhzVnJ0R0lMNE9mRFgtU2lGa0g5Yzl1eWVGNDMxNFRhOUZfMmZJd09pTTdFbnpvb2JxY0FWd1A2akdDSHUwT2Z6NURndTlLZnBIM2lvNHU2WGlmb0Zad3NsMGtIX0xrQUwwUkZVR3hPUlFRSzl3RHJwZE1hdUNLYkJ1Q01Jd3VKVV9vU09PcFlqQUotNTZyb2JncktZS29Jc3VxeTE4SHl4eHZYS2l3Tw?oc=5",
+      "published_at": "2026-12-05T01:26:33+00:00"
     },
     {
       "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
@@ -1957,12 +2149,6 @@
       "published_at": "2026-12-01T22:46:00+00:00"
     },
     {
-      "title": "Officials vote to strip John Wayne’s name from California airport over actor’s racist comments",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX3NNNkVBcUluU2Joa1h4X3FmYUc5VWZrcGRfZUc3SFJhcW5tMXMwUHBCQkRuWU0xNUVqemc5aWgyVFlzLVVXaGl0QkdjalhFRE1yN2FkOTV4SThweDVoYUt0aUd3b2pNczA4NThuWTVqOHFwd3ZoemJneEQzUFBzNDVYX2RlbG1Kc2V2SlBVaTlZdXNrb3VBU2ZCSHNvZkd2YXlxQlM2WQ?oc=5",
-      "published_at": "2026-12-01T22:39:00+00:00"
-    },
-    {
       "title": "UK's Channel 4 pulls Huw Edwards documentary after criticism",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcHlEd2FPY3lCZmZsSlM5dGdVMXV0Uk9zLUNOLXFINUttNWRnVW9zdDZkdDZ2R1hTTkdVY2l6cjRFWlJLN1BwQlFoUms4M3pyZUhzY1RtY2Z5bjhEbHhVM21FSVJyZmdtb2JnN1Mya2wwN2huam9pSkdkXzhWalVrQkdYalMxYXlUa3UwYTIxVldRUjh5X3BzRWhVTHB0NFVKWm10M1N6QQ?oc=5",
@@ -1973,6 +2159,18 @@
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/heavy-rain-pummels-california-in-us-as-millions-face-flood-risk?traffic_source=rss",
       "published_at": "2026-12-01T20:49:37+00:00"
+    },
+    {
+      "title": "Powerful storm hits Southern California, spawning widespread flash floods",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQT0tGTzV0ejVPeThYSkNOMFhhcTl1dUc3Ul9OMmR6cVNubnNDMGV6ZEVRbkotRldKajB1amZTVlJ1VDZQdEhBLVllMHA1WmNfQWhUN24tMjg1d2JKNHg2WG5qUWswX3hwQXZJWVJnMGhISWJYY0NBNXFNUVFsbmczOV93eU92cTJabnU2V2w1Z0tjS3Y3QXlsZ1JnOFZTVFZpek5OWXQ5WEZYS0Y0XzRaYV80ajZGN2xNYkU0ZXhONUlPVGdUNU5malJTN1A?oc=5",
+      "published_at": "2026-12-01T20:19:00+00:00"
+    },
+    {
+      "title": "A powerful storm hits Southern California, in photos",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGFHbGx4cVY0Vkd2YmpvaGNEcjJEOWVVRUFGN0JpVWV2Rk4wbF9fc3dzT0JkMlQxd0lLU3hjbkhoMV9pTjlRdThKS0dhM3R4c2NMamVMcXlxdzkxV3RIaldEWU04QnpNbncxUUwwMVNYcXVtTFBXd2ZXTzY0b0JmZ1U1RjFOeFdRNDNXc3B4R2pmYk5LdG1XNTM4elU0MWlMdEJ6VzNXMDJQa0NNVnZmcWVR?oc=5",
+      "published_at": "2026-12-01T20:02:08+00:00"
     },
     {
       "title": "UK ambassador residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
@@ -2141,12 +2339,6 @@
       "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb1RWX1VFX2t2UXZKNWVWZWpOeTNCR1BmdEJpRldxVW1NSkpoWGo4ZHlDZ1dlc0VRZGZRV1p5a29KTHpHbmRreVpMVUlRVHJGaml3Qm1tb0RTU0RiNkRyc3djLWROSFZSeFpxMzlDbVlUWElCTkFTb0tYZmRpekluNVBIbUVhSHRhNUU4TnVoQkR5NHpUQVR2Y2RPcWxJR3JSZnJIMkNiZ1kza3hLWnVZOTBybVkxdw?oc=5",
       "published_at": "2026-12-01T01:25:00+00:00"
-    },
-    {
-      "title": "John Wayne's name could be removed from California airport",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pRlJMWVp2MWNZME9nX1BLRlpTX2tiNGY3WUtpUG8wLXVPWTFzamZFYldoMkFYcThubUM1ZmlZTEp2UnJ3ZFE0T0p0YmZCVzktQVg4Y0ZpT1lUY28?oc=5",
-      "published_at": "2026-11-30T23:35:44+00:00"
     },
     {
       "title": "US warns American companies of ‘heightened’ business risks in China",
@@ -3716,6 +3908,78 @@
     }
   ],
   "context_checks": {
+    "fbb6223a03c3": {
+      "version": 4,
+      "query": "thailand dec records",
+      "at": "2026-12-05T05:27:07.517617+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "3fcd385b7cc6": {
+      "version": 4,
+      "query": "china fire tunnel",
+      "at": "2026-12-05T05:27:07.517617+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "a19b1908f998": {
+      "version": 4,
+      "query": "nasa launches astronauts",
+      "at": "2026-12-05T05:27:07.517617+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "9ab7ac65e8c1": {
+      "version": 4,
+      "query": "indonesian papua police",
+      "at": "2026-12-05T05:27:07.517617+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "1ebc4fd81528": {
+      "version": 4,
+      "query": "watch crypto value market",
+      "at": "2026-12-05T05:27:07.517617+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "eff3c6b28247": {
+      "version": 4,
+      "query": "russia explosion nuclear",
+      "at": "2026-12-05T05:27:07.517617+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "81a9a7d37ad2": {
+      "version": 4,
+      "query": "truck china fujian fire",
+      "at": "2026-12-05T05:27:07.517617+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "78ca5570365a": {
+      "version": 4,
+      "query": "trump california john",
+      "at": "2026-12-05T05:27:07.517617+00:00",
+      "stage": 0,
+      "matched": true,
+      "exhausted": false,
+      "searched_days": 30
+    },
     "3eb6b8b57798": {
       "version": 4,
       "query": "russian explosion dead",
@@ -3724,60 +3988,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "fbb6223a03c3": {
-      "version": 4,
-      "query": "thailand dec records",
-      "at": "2026-12-05T04:32:05.552198+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 365
-    },
-    "3fcd385b7cc6": {
-      "version": 4,
-      "query": "china fire tunnel",
-      "at": "2026-12-05T04:32:05.552198+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 365
-    },
-    "a19b1908f998": {
-      "version": 4,
-      "query": "nasa launches astronauts",
-      "at": "2026-12-05T04:32:05.552198+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
-    },
-    "9ab7ac65e8c1": {
-      "version": 4,
-      "query": "indonesian papua police",
-      "at": "2026-12-05T04:32:05.552198+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "1ebc4fd81528": {
-      "version": 4,
-      "query": "watch crypto value market",
-      "at": "2026-12-05T04:32:05.552198+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "eff3c6b28247": {
-      "version": 4,
-      "query": "russia explosion nuclear",
-      "at": "2026-12-05T04:32:05.552198+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
     },
     "ffc40ec30d3e": {
       "version": 4,
