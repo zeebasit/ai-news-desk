@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T12:37:13.681320+00:00",
+  "generated_at": "2026-12-06T13:32:12.042360+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -22,7 +22,7 @@
         {
           "name": "AP News",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnl5LXlEZGI0bERSN3owTUJEeHpidk95UzNhYzlSaFE0XzZ4VnNXekY4NURUYmNEMjZPZ3BnVkdfYjZpcHFPUUpJT3BodnRwdzFYdmlodG1LVXR0SUY5SVZPb2sxanZIU3VWZVFEd0JqbHlFRWxrWFJodE1UU2xMYy0yU2VJcDJ3?oc=5",
-          "published_at": "2026-12-04T09:28:28+00:00",
+          "published_at": "2026-12-04T18:55:00+00:00",
           "paywalled": false
         }
       ],
@@ -58,15 +58,26 @@
         {
           "at": "2026-12-06T12:37:13.681320+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T13:32:12.042360+00:00",
+          "source_count": 1
         }
       ],
       "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
+        "earlier_reporting": [
+          {
+            "title": "Russia Says Five Killed in Fire at Nuclear Research Center",
+            "source": "Bloomberg.com",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUzd3a0ZOWUF2WWZndUtCMEJYTXFMTGl3MHhNaGkzVlNROVhwNC03Q25RVHNqWXA0bFphN1o2TmpDOFpnVlZ5c2Z5aTJTTzR1OGFHZDYxNDhNZHd5dFFMYXBwbWpxbUsyQ2VpSDMtNHpLMXI2VjNqY1FtNWRMUjlMOUV1blk5c3NXNDY4dU1icGRsZU1XLXQteDRhV21RX1JVZUxLVE9HZFlld3pocEE?oc=5",
+            "published_at": "2026-12-04T12:32:41+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-04T12:32:41+00:00",
         "search_query": "russia explosion main",
         "search_days": 730,
         "searched_days": 730,
-        "search_status": "searched"
+        "search_status": "matched"
       }
     },
     {
@@ -121,85 +132,16 @@
         {
           "at": "2026-12-06T12:37:13.681320+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T13:32:12.042360+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "russian fire nuclear",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "fbb6223a03c3",
-      "title": "Thailand records 750,625 flu cases and 174 deaths by Dec 3, with the highest case rate among children aged 5–9",
-      "summary": "Thailand records 750,625 flu cases and 174 deaths by Dec 3, with the highest case rate among children aged 5–9 Nation Thailand",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 67.7,
-      "published_at": "2026-12-05T03:50:00+00:00",
-      "source_count": 2,
-      "reasons": [
-        "significant public impact",
-        "reported fatalities",
-        "record institutional or health trend"
-      ],
-      "sources": [
-        {
-          "name": "The Straits Times",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNUpWYmpCYXpzSVFQZTVlU0F2WEluZVEwdGR5dWlQRjl5eFN5MFVRbHQwbHJIbnRtc0NPeE4wNHo2b0JJVWlnR3dEaWY2c1RtX2pra0N1amN5QkV0M1Y3bGZmd01ZbnR3ME8tM2FyNzBFRXdvMXB5cG1KTU5iVjdIa3N4ZW1UWE1fM01XZEJRUkIyT2kySENMdWZqeS1kZHFR?oc=5",
-          "published_at": "2026-12-05T03:50:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Nation Thailand",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CVEJQWC1feE1xSFNGQkxYeTQ0X3R1VlZVLWt5VnIyRDZnOGRGRkRXLTlvdUdmbThYbm0zV1d3LW1vZUlKYThaUTRhUkNTelZGZHZRQWpHRVpQeFd0SUxQUU13?oc=5",
-          "published_at": "2026-12-05T01:13:00+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CVEJQWC1feE1xSFNGQkxYeTQ0X3R1VlZVLWt5VnIyRDZnOGRGRkRXLTlvdUdmbThYbm0zV1d3LW1vZUlKYThaUTRhUkNTelZGZHZRQWpHRVpQeFd0SUxQUU13?oc=5",
-      "first_reported_at": "2026-12-05T01:13:00+00:00",
-      "update_count": 2,
-      "updated": true,
-      "coverage_history": [
-        {
-          "at": "2026-12-06T07:47:10.584399+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T08:42:01.953891+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T09:37:20.446832+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T10:32:11.264787+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T10:50:41.339877+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-06T11:42:08.830094+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T12:37:13.681320+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "thailand dec records",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -266,6 +208,10 @@
         },
         {
           "at": "2026-12-06T12:37:13.681320+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-06T13:32:12.042360+00:00",
           "source_count": 2
         }
       ],
@@ -334,6 +280,10 @@
         {
           "at": "2026-12-06T12:37:13.681320+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T13:32:12.042360+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -373,10 +323,6 @@
       "update_count": 7,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-06T03:12:00.847523+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-12-06T04:07:10.772931+00:00",
           "source_count": 2
@@ -420,12 +366,86 @@
         {
           "at": "2026-12-06T12:37:13.681320+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T13:32:12.042360+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "highway china fire",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "fbb6223a03c3",
+      "title": "Thailand records 750,625 flu cases and 174 deaths by Dec 3, with the highest case rate among children aged 5–9",
+      "summary": "Thailand records 750,625 flu cases and 174 deaths by Dec 3, with the highest case rate among children aged 5–9 Nation Thailand",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 54.3,
+      "published_at": "2026-12-05T01:13:00+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "record institutional or health trend"
+      ],
+      "sources": [
+        {
+          "name": "Nation Thailand",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CVEJQWC1feE1xSFNGQkxYeTQ0X3R1VlZVLWt5VnIyRDZnOGRGRkRXLTlvdUdmbThYbm0zV1d3LW1vZUlKYThaUTRhUkNTelZGZHZRQWpHRVpQeFd0SUxQUU13?oc=5",
+          "published_at": "2026-12-05T01:13:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CVEJQWC1feE1xSFNGQkxYeTQ0X3R1VlZVLWt5VnIyRDZnOGRGRkRXLTlvdUdmbThYbm0zV1d3LW1vZUlKYThaUTRhUkNTelZGZHZRQWpHRVpQeFd0SUxQUU13?oc=5",
+      "first_reported_at": "2026-12-05T01:13:00+00:00",
+      "update_count": 2,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-06T07:47:10.584399+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T08:42:01.953891+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T09:37:20.446832+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T10:32:11.264787+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T10:50:41.339877+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-06T11:42:08.830094+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T12:37:13.681320+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-06T13:32:12.042360+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "thailand dec records",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -465,6 +485,10 @@
         },
         {
           "at": "2026-12-06T12:37:13.681320+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T13:32:12.042360+00:00",
           "source_count": 1
         }
       ],
@@ -539,6 +563,10 @@
         {
           "at": "2026-12-06T12:37:13.681320+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T13:32:12.042360+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -612,6 +640,10 @@
         {
           "at": "2026-12-06T12:37:13.681320+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-06T13:32:12.042360+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -619,7 +651,7 @@
         "coverage_from": null,
         "search_query": "crypto market value",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -631,25 +663,25 @@
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 52.0,
-      "published_at": "2026-12-06T11:09:18+00:00",
-      "source_count": 4,
+      "score": 49.9,
+      "published_at": "2026-12-06T12:50:20+00:00",
+      "source_count": 3,
       "reasons": [
         "high-impact event",
-        "4 trusted sources",
+        "3 trusted sources",
         "rapid cross-source coverage"
       ],
       "sources": [
         {
           "name": "AP News",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVFhvaXhBd3BJTURkUlZ5cE4zOE1IbmVBWmFINzNsV2JMb1V2UGFQbk9CNms1YVVPY2hzWF85M2MteTF4TEhnX2ZqOHg3V0g4ZnQ4eWNMY3UzcTN6Z3NGU2gwZkNoaGVfUC1WUW84VWJ2YmtuQ0Fpajd4NFN5N3o5Vl9kUEZDU2t3eUE?oc=5",
-          "published_at": "2026-12-06T10:56:00+00:00",
+          "published_at": "2026-12-06T11:11:00+00:00",
           "paywalled": false
         },
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVZUMmlqNlFOcVJFcUVZS3RKQmdCSFJuaVNib3pkc0hOMVZFVkxHT3F0VWZmZ2JlVGdJdEc0cHNGbXlIdklDcWJDVjJrdVRmaHdDTVdiNV9IdzJlZHA3VVp5UEVlV3kxLTRJcWhtYUgzNW9NNkd5TmZhR3lBUkJnTUJMd1l1T0Nha3JDZ3FtOC1Falk5?oc=5",
-          "published_at": "2026-12-06T10:45:08+00:00",
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVN3doVGJLbTVrYTFCMlFqRlE2NDdEQkJURDVxc3JJY0RtNkY1cUdmc3hHckdhMExMM045LUFhdlBPT0NLRTV4YWlEWGJNSTZnd2FTZUFMdEFFVnM?oc=5",
+          "published_at": "2026-12-06T12:50:20+00:00",
           "paywalled": false
         },
         {
@@ -657,22 +689,20 @@
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yU0ExcXBMdUpvZE5fcUZ1T2NDM0RUVzctelduV1dYT3N0dzVDT19IYjZ2Y283LVZJdnFoUG1nMUZLRzhvWlJRMi1VWWpNNTNwbkJkbzRIUkxtYnE2NW4tMHVpRUZqdGc4Y3c?oc=5",
           "published_at": "2026-12-06T10:53:46+00:00",
           "paywalled": false
-        },
-        {
-          "name": "Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS0ZTYmtZUGRFX0RSY3o0LUxoY3dtbUJMeXkzNEdlVld3NXQ4Rnh2ZUJpMGw5eUF3bGtrc2xxQlFlWEp6UXJQWjAzak80VHV6OEdaVDdkckNpTjhpRUdkdkc1Tl82WVVSZFpIekZiMFhtanRWNDlzOER2eVhUX3VoVkIyRUoxVks4M1NfdlVSQ2JDNkE0eW1mRVBWLUtpQWwxOTFzcl9hZnpMRlREVXhxb0hB?oc=5",
-          "published_at": "2026-12-06T11:09:18+00:00",
-          "paywalled": true
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVFhvaXhBd3BJTURkUlZ5cE4zOE1IbmVBWmFINzNsV2JMb1V2UGFQbk9CNms1YVVPY2hzWF85M2MteTF4TEhnX2ZqOHg3V0g4ZnQ4eWNMY3UzcTN6Z3NGU2gwZkNoaGVfUC1WUW84VWJ2YmtuQ0Fpajd4NFN5N3o5Vl9kUEZDU2t3eUE?oc=5",
       "first_reported_at": "2026-12-06T11:09:18+00:00",
-      "update_count": 0,
-      "updated": false,
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-06T12:37:13.681320+00:00",
           "source_count": 4
+        },
+        {
+          "at": "2026-12-06T13:32:12.042360+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -764,6 +794,10 @@
         {
           "at": "2026-12-06T12:37:13.681320+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T13:32:12.042360+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -849,6 +883,10 @@
         {
           "at": "2026-12-06T12:37:13.681320+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T13:32:12.042360+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -915,6 +953,10 @@
         {
           "at": "2026-12-06T12:37:13.681320+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T13:32:12.042360+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -952,7 +994,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTUNCS3lPbkZodkZSQ3Z0U1RnLWQxNkI1SHNZalpMWHZXU0VOSkh3RUhwcFc1ZGlEWDZ5a1ppNDIxQnNxM2JQV21IbjFaVDFFeFZPcDBIQnp0NlBZa1Y0SGpHajY4eTFOZ2FoM2Rab0lLWlZlM0gwdVN6WmQxX3l2TTZHSk1BZGx5MXRHN2ZhMjdBWW1ILXhIUTVVWHFEVHNOTFdRN0t4YjNUeFhsUmpkWWlGYnNJLUpIVTlSZXZaOFVZa2owYy1sSzJScWJXTk1iSjBJQU5fc1A?oc=5",
       "first_reported_at": "2026-12-03T16:31:01+00:00",
       "update_count": 4,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-06T07:47:10.584399+00:00",
@@ -980,6 +1022,10 @@
         },
         {
           "at": "2026-12-06T12:37:13.681320+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T13:32:12.042360+00:00",
           "source_count": 1
         }
       ],
@@ -1084,6 +1130,10 @@
         {
           "at": "2026-12-06T12:37:13.681320+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T13:32:12.042360+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1150,6 +1200,10 @@
         {
           "at": "2026-12-06T12:37:13.681320+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T13:32:12.042360+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1162,178 +1216,6 @@
       }
     },
     {
-      "id": "b3fbd3c49432",
-      "title": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people",
-      "summary": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people AP News",
-      "image": "",
-      "category": "World",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 45.2,
-      "published_at": "2026-12-06T04:53:03+00:00",
-      "source_count": 4,
-      "reasons": [
-        "reported fatalities",
-        "4 trusted sources",
-        "broad recent coverage"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEJoNFlvd3Z4Sll6elBVcDRnYmZiSzdFend3ejdmX0l6NTRqdk9WU25MRHgzTXpxcEZqY3JWX3d1endKR0RiVEZFSVVQU0ZwdTVWRTBzTjAxZXVzeWMzQmhwLXJWbVpqNXVzMXE4S3hjZzJmaTMzc29qckloRWtaYzNoNC1YZ2xTUzdPOUFUUVhxS1o1RVRLbml1U283endD?oc=5",
-          "published_at": "2026-12-06T04:53:03+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZXpLN2MybzllU3B0ejRramQ1VVBfRUJpWC0yZEtXc1phQWxTYUdqdVZ0eHg1WDd3NnJJMzN4MDlQaVludWVPb2t1ODdfRU9YV3haQk5IV2VaRDdINUd5Vms1TlVGN0RHNzQ0V0U4YnJOMHM4aDIwTE4zanBQc0tnbDV2SDJpMGNWd21XZDk5SHpSVk5sWmtiQjNYWEs3QW5USEZTRTV1WQ?oc=5",
-          "published_at": "2026-12-06T00:23:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-06T02:39:16+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY0UzQU02ZHpvNW52VnpvbUpnTWlyOXV6S3NKYTFEc01jVGtCZ3NzQU1oSlp5eHdsRVRuclVTRVJranQ2NXN1Yy1VejA4Y3JObTRFazRNR2tuYlJ5a3A2WHFibFZfeFI3QjdxamVhTzhiTy1oaHFKdk1uQnJGUkJBc1BYZm00US00OHd0SV96U0JmTF80TFlQamE4Z24tZ9IBowFBVV95cUxNVWlzU0xJV3hIT2JRX1AzNkhLa0wyR0VSOWhxeEVOLWl0OWxTOXpCdVhndXhlcGhLUEhud3BQWUNvM005OXR6RmpmTWdkZ1dZVnhlRWpYbm5FbnlhT1pQbHh0dEVad2szazlRM2FQLWhyZ0xXci1HQllubTJBWE84bDJVWEtid0l5R0U0WFo1NDl0X1hrUnJRTFpZWUdOdzhmaEFn?oc=5",
-          "published_at": "2026-12-05T22:22:24+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZXpLN2MybzllU3B0ejRramQ1VVBfRUJpWC0yZEtXc1phQWxTYUdqdVZ0eHg1WDd3NnJJMzN4MDlQaVludWVPb2t1ODdfRU9YV3haQk5IV2VaRDdINUd5Vms1TlVGN0RHNzQ0V0U4YnJOMHM4aDIwTE4zanBQc0tnbDV2SDJpMGNWd21XZDk5SHpSVk5sWmtiQjNYWEs3QW5USEZTRTV1WQ?oc=5",
-      "first_reported_at": "2026-12-06T04:53:03+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-06T10:32:11.264787+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-06T10:50:41.339877+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-06T11:42:08.830094+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-06T12:37:13.681320+00:00",
-          "source_count": 4
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Army prepares for firing squad execution of Nidal Hasan as he makes a final Supreme Court appeal",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcWg0WGx0c2xhRmQ4WDN6b3p6MEh0NkIyYU80WjZoZ3U1SlQyT3V6Y0FSdEx3MHVJREFodGN3ZzUwRjBHSEVJVnRYNFBnb2lOUThFV1RVLV9aUG5HQVV5b1FPZTBZOXBjOG1QVEhETEpzZHhQeW8yWmxCSW5hbTZRY3JQWVV2NzVLOGV5RTkyMnotNjc5ZGloTlZlWV9WYVlwRno0bHgxbw?oc=5",
-            "published_at": "2026-12-03T23:43:00+00:00"
-          },
-          {
-            "title": "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOU1OU213cGJwWXdycFBsT1R6VXcwR0paX2Zza0J2c3Q1d2RxSVA5M2ptMWJidDlJNmlqTnRwQjZ6QjJpMGNwN0oxTm5aQ0VTWkZsMC0xaWN2X2QwWi1OQlFhNE9ycmI2dWluQWQxMkozNGFjZDBVZjczOFlhbzlMVlFXUEQ2Y1kzblhRUVpsblltX3l4RVdILTNEMl96Z1F2OTcxcWlSUHA4OUt3Q3laMlU1clBnaXRySGc?oc=5",
-            "published_at": "2026-12-05T03:05:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-03T23:43:00+00:00",
-        "search_query": "firing army maj",
-        "search_days": 730,
-        "searched_days": 365,
-        "search_status": "matched"
-      }
-    },
-    {
-      "id": "d43223982777",
-      "title": "Surfer dies in shark attack in eastern Australia",
-      "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5257/live/73600020-f113-11f1-89b1-c5570cfb5faa.jpg",
-      "category": "World",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 39.6,
-      "published_at": "2026-12-06T10:09:53+00:00",
-      "source_count": 3,
-      "reasons": [
-        "significant public impact",
-        "3 trusted sources",
-        "broad recent coverage"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVGUzX201SEtHcE11NWFKclRWZGthQUpLYjlNN0NNYVl4SkFjQkJMWV9nbXZxdmNpa3V0VVRPRURJWFA5MU5aRzJtMjhUM3BjZ3k3dGxnYmhLLTR5NENZUHVfdnBWVkoxS3M2U3ZWbXRwdmV1cnpWNnBTZUpReklwXzNmWjE1QnlsSTlKLXBMRjEySGk4NjlNa045SW5DWFRNVHlVaEMzWE1FQW83?oc=5",
-          "published_at": "2026-12-06T02:16:05+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcjUzdzRla1I0N3Fjamg1clpXYUZrN3JoY0xJZEF4SlE1T3FSM0xodERIYnhhNERKbzR6VTdTbFIySVhKSS1HUEFyQ3JzVDlPU3FDd3dHU01HZ1JyRF9jOWpxWk00WGtCSm1MdEFNdUdNYjZiYTJDTllOVU42TkJDV09DdUhvaktUWlFNOURxbFpqR1lMcFpLX0psSktkRGhXbTBheFlBdU1QS0VkRkczWGZB?oc=5",
-          "published_at": "2026-12-06T01:35:00+00:00",
-          "paywalled": true
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-06T03:04:45+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-      "first_reported_at": "2026-12-06T03:04:45+00:00",
-      "update_count": 2,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-06T07:47:10.584399+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-06T08:42:01.953891+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-06T09:37:20.446832+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-06T10:32:11.264787+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-06T10:50:41.339877+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-06T11:42:08.830094+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-06T12:37:13.681320+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Man dies in northeast Australia after shark attack",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZjhSQnZRM0pnaFZZQjFYU2xoYnhvNzhqeERkRmY1LVBNYlZBZGVHVlJnZlh4SFp1TEtGT28zZGxlTmhmRm1EcXltMjROb2w4Z2tvUDh6bjVuTkVOVjlKSVJ1c1EzLWhjSU9nSEM2UHZJM2xLa25ldHRJdUM0ZTJnTmwyTnhpNnNrZVZJUW0weUpmYk9lN2fSAZsBQVVfeXFMTy12LXd6ekZGNmRlY0xZdG9ETnhIdW1tR2NTZVg5SXU2MnhVZWlyZ1JYQnFhZGVoUmIzS3c2T3lFN2c3cDVnUnFYeXVXS2c3UVIwV1Q5Mlo4dDlRRS1EdXBWZ09UZW9VMWJ2ME5ITk5jaFBqUU9iOTlHNGlfSXBvZURycHdTS0lZbW9nSDNZVU8xLVNzWkFDWF8yWms?oc=5",
-            "published_at": "2026-05-24T07:00:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-05-24T07:00:00+00:00",
-        "search_query": "surfer australia dies",
-        "search_days": 730,
-        "searched_days": 365,
-        "search_status": "matched"
-      }
-    },
-    {
       "id": "1c60655e5809",
       "title": "Edmundo González, widely recognized as Venezuela’s presidential election winner, returns from exile",
       "summary": "Edmundo González, widely recognized as Venezuela’s presidential election winner, returns from exile AP News",
@@ -1342,7 +1224,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 39.4,
-      "published_at": "2026-12-04T05:55:00+00:00",
+      "published_at": "2026-12-04T06:32:22+00:00",
       "source_count": 1,
       "reasons": [
         "high-impact event",
@@ -1358,8 +1240,8 @@
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVWdtS2hQRThXUmcxUG1wWlhsc2FSWjh5aktidW5OVGRjcUtRTGhZUjBtMndudmowdkJDSTJLZnhzZTlJSEdmdEY0Y0tCMGkzclo5Ml9kS1E0WGpCaE9iSlQ0bFN5UUFDeW0ta29IdmZ2YWpEdW5abHpVMF9wa05nLW5ETjdIbkh2bUhiWDBoUmdQcHpJRHA0QlVZSF96ZlNjX1VjcEU5UW5xeXd1VWJNVEZpcVo3NXot?oc=5",
       "first_reported_at": "2026-12-04T06:32:22+00:00",
-      "update_count": 0,
-      "updated": false,
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-06T07:47:10.584399+00:00",
@@ -1387,6 +1269,10 @@
         },
         {
           "at": "2026-12-06T12:37:13.681320+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T13:32:12.042360+00:00",
           "source_count": 1
         }
       ],
@@ -1453,6 +1339,10 @@
         {
           "at": "2026-12-06T12:37:13.681320+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T13:32:12.042360+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1518,6 +1408,10 @@
         },
         {
           "at": "2026-12-06T12:37:13.681320+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T13:32:12.042360+00:00",
           "source_count": 1
         }
       ],
@@ -1597,6 +1491,10 @@
         {
           "at": "2026-12-06T12:37:13.681320+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T13:32:12.042360+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1607,75 +1505,16 @@
         "searched_days": 730,
         "search_status": "searched"
       }
-    },
-    {
-      "id": "b8f61066783c",
-      "title": "EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails",
-      "summary": "EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails Reuters",
-      "image": "",
-      "category": "Tech",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 38.1,
-      "published_at": "2026-12-04T18:02:38+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUDktQjZKQmZEdy1PZWdLaFhaeTUxdDJqY0NsTjJrcnFaVE9VNC1hTHI0Z285LTk1LURHNkY5NzM1eFlFb1dGQlpaZzdTNjM5bF9CZ3hVZXBIeHV3N2ZXbHd2X0NiMVpLeXUxaDZpYTRlbDRQbnQ2V2UwNkdDcWRtTmxIUG9DeGdjOEIxSXMwckQ1MzlFUHVZRjNLbWVZVldjeHhnczdET2FsSHdEa0E?oc=5",
-          "published_at": "2026-12-04T18:02:38+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUDktQjZKQmZEdy1PZWdLaFhaeTUxdDJqY0NsTjJrcnFaVE9VNC1hTHI0Z285LTk1LURHNkY5NzM1eFlFb1dGQlpaZzdTNjM5bF9CZ3hVZXBIeHV3N2ZXbHd2X0NiMVpLeXUxaDZpYTRlbDRQbnQ2V2UwNkdDcWRtTmxIUG9DeGdjOEIxSXMwckQ1MzlFUHVZRjNLbWVZVldjeHhnczdET2FsSHdEa0E?oc=5",
-      "first_reported_at": "2026-12-04T18:02:38+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-06T07:47:10.584399+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T08:42:01.953891+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T09:37:20.446832+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T10:32:11.264787+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T10:50:41.339877+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T11:42:08.830094+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T12:37:13.681320+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "exclusive us iran",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
     }
   ],
   "watchlist": [],
   "context_archive": [
+    {
+      "title": "Russia Says Five Killed in Fire at Nuclear Research Center",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUzd3a0ZOWUF2WWZndUtCMEJYTXFMTGl3MHhNaGkzVlNROVhwNC03Q25RVHNqWXA0bFphN1o2TmpDOFpnVlZ5c2Z5aTJTTzR1OGFHZDYxNDhNZHd5dFFMYXBwbWpxbUsyQ2VpSDMtNHpLMXI2VjNqY1FtNWRMUjlMOUV1blk5c3NXNDY4dU1icGRsZU1XLXQteDRhV21RX1JVZUxLVE9HZFlld3pocEE?oc=5",
+      "published_at": "2026-12-04T12:32:41+00:00"
+    },
     {
       "title": "UN chief urges global AI cooperation saying world can't afford 'a race to the bottom on AI safety'",
       "source": "AP News",
@@ -1761,24 +1600,6 @@
       "published_at": "2026-11-30T10:40:54+00:00"
     },
     {
-      "title": "Army prepares for firing squad execution of Nidal Hasan as he makes a final Supreme Court appeal",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcWg0WGx0c2xhRmQ4WDN6b3p6MEh0NkIyYU80WjZoZ3U1SlQyT3V6Y0FSdEx3MHVJREFodGN3ZzUwRjBHSEVJVnRYNFBnb2lOUThFV1RVLV9aUG5HQVV5b1FPZTBZOXBjOG1QVEhETEpzZHhQeW8yWmxCSW5hbTZRY3JQWVV2NzVLOGV5RTkyMnotNjc5ZGloTlZlWV9WYVlwRno0bHgxbw?oc=5",
-      "published_at": "2026-12-03T23:43:00+00:00"
-    },
-    {
-      "title": "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOU1OU213cGJwWXdycFBsT1R6VXcwR0paX2Zza0J2c3Q1d2RxSVA5M2ptMWJidDlJNmlqTnRwQjZ6QjJpMGNwN0oxTm5aQ0VTWkZsMC0xaWN2X2QwWi1OQlFhNE9ycmI2dWluQWQxMkozNGFjZDBVZjczOFlhbzlMVlFXUEQ2Y1kzblhRUVpsblltX3l4RVdILTNEMl96Z1F2OTcxcWlSUHA4OUt3Q3laMlU1clBnaXRySGc?oc=5",
-      "published_at": "2026-12-05T03:05:00+00:00"
-    },
-    {
-      "title": "Man dies in northeast Australia after shark attack",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZjhSQnZRM0pnaFZZQjFYU2xoYnhvNzhqeERkRmY1LVBNYlZBZGVHVlJnZlh4SFp1TEtGT28zZGxlTmhmRm1EcXltMjROb2w4Z2tvUDh6bjVuTkVOVjlKSVJ1c1EzLWhjSU9nSEM2UHZJM2xLa25ldHRJdUM0ZTJnTmwyTnhpNnNrZVZJUW0weUpmYk9lN2fSAZsBQVVfeXFMTy12LXd6ekZGNmRlY0xZdG9ETnhIdW1tR2NTZVg5SXU2MnhVZWlyZ1JYQnFhZGVoUmIzS3c2T3lFN2c3cDVnUnFYeXVXS2c3UVIwV1Q5Mlo4dDlRRS1EdXBWZ09UZW9VMWJ2ME5ITk5jaFBqUU9iOTlHNGlfSXBvZURycHdTS0lZbW9nSDNZVU8xLVNzWkFDWF8yWms?oc=5",
-      "published_at": "2026-05-24T07:00:00+00:00"
-    },
-    {
       "title": "Zelenskyy says Ukraine behind attacks on Russian ships near Libya",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa3VvbkVaT2lpTFVnTUcxaHBGdHRma1Z0ZFZtU1RUS1lqZFRTMHRqbXVacXNaRld3NW16dmtxdkI2cHZWbmZNSTJialQwRi1ETnE1OWowY29vQkhjelFCQ29hb2ludEMtcThQMkE5MDBtTnpxSzdaWW16Zk1XMDBSRnN2Wkx0ZFRfR0RXOWtaSFBYNTlsSklORERqNUVScmNLb0cyT2E3S1ZWclA3UXlrZS1UUDRxb3Z50gG-AUFVX3lxTFBhRG1GRldGZmVLUFJQclVUbXZLRHFjbFZRSVh4ZTMxakNvYzBBbkdQOHQ4T0lsUV8xMlNsVXI5eVVCWjlIcURxeF9mcFpxV2ozYkc4dGFicWZEVnJ5RHdvNkVwLXpDeTBhazh0WWY1Zk43NzVPODlDc01MeWItcW5fMnZZaWctbEdPN3MtaU96ZlI5cU1ETWFOeTRTTjhNT1BJOGZISkRtWExOOUpDSEtaZkVjaDdYb3ZkTnVJb1E?oc=5",
@@ -1794,7 +1615,7 @@
       "title": "Chuck Schumer will not seek reelection in 2028 after bid to oust him as Senate Democratic leader",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVFhvaXhBd3BJTURkUlZ5cE4zOE1IbmVBWmFINzNsV2JMb1V2UGFQbk9CNms1YVVPY2hzWF85M2MteTF4TEhnX2ZqOHg3V0g4ZnQ4eWNMY3UzcTN6Z3NGU2gwZkNoaGVfUC1WUW84VWJ2YmtuQ0Fpajd4NFN5N3o5Vl9kUEZDU2t3eUE?oc=5",
-      "published_at": "2026-12-06T10:56:00+00:00"
+      "published_at": "2026-12-06T11:11:00+00:00"
     },
     {
       "title": "Surfer dies in shark attack in eastern Australia",
@@ -1917,6 +1738,12 @@
       "published_at": "2026-12-05T03:45:00+00:00"
     },
     {
+      "title": "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOU1OU213cGJwWXdycFBsT1R6VXcwR0paX2Zza0J2c3Q1d2RxSVA5M2ptMWJidDlJNmlqTnRwQjZ6QjJpMGNwN0oxTm5aQ0VTWkZsMC0xaWN2X2QwWi1OQlFhNE9ycmI2dWluQWQxMkozNGFjZDBVZjczOFlhbzlMVlFXUEQ2Y1kzblhRUVpsblltX3l4RVdILTNEMl96Z1F2OTcxcWlSUHA4OUt3Q3laMlU1clBnaXRySGc?oc=5",
+      "published_at": "2026-12-05T03:05:00+00:00"
+    },
+    {
       "title": "US Supreme Court will not stop Fort Hood attacker's execution",
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oRFktdkVmWjVTcVRqcE9nWkVjRnlORmJDNGdzbnN4UUFkMFBSQTFqdDRWdzk2VnRLeG8waWh2Wld1c3dsVEx4TWMtWFVuYVFETVNWQjZmWUxtaWM?oc=5",
@@ -1971,6 +1798,12 @@
       "published_at": "2026-12-04T20:05:19+00:00"
     },
     {
+      "title": "Blast at Russia’s main nuclear arms research center kills 5, but officials say no radiation leaked",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnl5LXlEZGI0bERSN3owTUJEeHpidk95UzNhYzlSaFE0XzZ4VnNXekY4NURUYmNEMjZPZ3BnVkdfYjZpcHFPUUpJT3BodnRwdzFYdmlodG1LVXR0SUY5SVZPb2sxanZIU3VWZVFEd0JqbHlFRWxrWFJodE1UU2xMYy0yU2VJcDJ3?oc=5",
+      "published_at": "2026-12-04T18:55:00+00:00"
+    },
+    {
       "title": "EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUDktQjZKQmZEdy1PZWdLaFhaeTUxdDJqY0NsTjJrcnFaVE9VNC1hTHI0Z285LTk1LURHNkY5NzM1eFlFb1dGQlpaZzdTNjM5bF9CZ3hVZXBIeHV3N2ZXbHd2X0NiMVpLeXUxaDZpYTRlbDRQbnQ2V2UwNkdDcWRtTmxIUG9DeGdjOEIxSXMwckQ1MzlFUHVZRjNLbWVZVldjeHhnczdET2FsSHdEa0E?oc=5",
@@ -1989,12 +1822,6 @@
       "published_at": "2026-12-04T14:59:19+00:00"
     },
     {
-      "title": "Russia Says Five Killed in Fire at Nuclear Research Center",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUzd3a0ZOWUF2WWZndUtCMEJYTXFMTGl3MHhNaGkzVlNROVhwNC03Q25RVHNqWXA0bFphN1o2TmpDOFpnVlZ5c2Z5aTJTTzR1OGFHZDYxNDhNZHd5dFFMYXBwbWpxbUsyQ2VpSDMtNHpLMXI2VjNqY1FtNWRMUjlMOUV1blk5c3NXNDY4dU1icGRsZU1XLXQteDRhV21RX1JVZUxLVE9HZFlld3pocEE?oc=5",
-      "published_at": "2026-12-04T12:32:41+00:00"
-    },
-    {
       "title": "Explosion at Russia’s secretive nuclear weapons centre kills five",
       "source": "Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS0wzSENUQjNPb1BwcThqZFEtZlRqOWRiYWQ0REdJZDlacXJxMWRvellsdUdZelhtOEtyY2x3TTl4SnE0TC1UbUlDTDg3MzlnV1AxaDNLOWFyeTFfbXZHMVpJSlRKSmZaVEFxcEZvajBFSzJRTnV2dzdkUmotYVZyNG54QmQ?oc=5",
@@ -2005,12 +1832,6 @@
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWWRQVm84VFpCTW1ERFVNRktCRFl3ZVdiaEJ2YUl1WFNNN2I3LVREeFVyakJ3VnpMZUhGUmI5MnB2ZWM0bjJBbDB6ak1nWTRsYmFjbU9hdlJTMXBJYXEweURwQkpqeDk3aU9jWHl6U0xDUFJoaldiQ19LUXVDSUNjTWwzb0FFM3VKNDlzZUUyT08xeW53NlIxbG5WM3JtOGNFRWNKUjIxckxXd3c?oc=5",
       "published_at": "2026-12-04T10:23:00+00:00"
-    },
-    {
-      "title": "Blast at Russia’s main nuclear arms research center kills 5, but officials say no radiation leaked",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnl5LXlEZGI0bERSN3owTUJEeHpidk95UzNhYzlSaFE0XzZ4VnNXekY4NURUYmNEMjZPZ3BnVkdfYjZpcHFPUUpJT3BodnRwdzFYdmlodG1LVXR0SUY5SVZPb2sxanZIU3VWZVFEd0JqbHlFRWxrWFJodE1UU2xMYy0yU2VJcDJ3?oc=5",
-      "published_at": "2026-12-04T09:28:28+00:00"
     },
     {
       "title": "Five dead in serious incident at Russian nuclear centre, officials say",
@@ -2053,6 +1874,12 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5",
       "published_at": "2026-12-04T03:33:04+00:00"
+    },
+    {
+      "title": "Army prepares for firing squad execution of Nidal Hasan as he makes a final Supreme Court appeal",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcWg0WGx0c2xhRmQ4WDN6b3p6MEh0NkIyYU80WjZoZ3U1SlQyT3V6Y0FSdEx3MHVJREFodGN3ZzUwRjBHSEVJVnRYNFBnb2lOUThFV1RVLV9aUG5HQVV5b1FPZTBZOXBjOG1QVEhETEpzZHhQeW8yWmxCSW5hbTZRY3JQWVV2NzVLOGV5RTkyMnotNjc5ZGloTlZlWV9WYVlwRno0bHgxbw?oc=5",
+      "published_at": "2026-12-03T23:43:00+00:00"
     },
     {
       "title": "Apollo Funds, CPP Investments to buy Capital Power in $9.8 billion deal",
@@ -4071,6 +3898,12 @@
       "published_at": "2026-05-25T07:00:00+00:00"
     },
     {
+      "title": "Man dies in northeast Australia after shark attack",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZjhSQnZRM0pnaFZZQjFYU2xoYnhvNzhqeERkRmY1LVBNYlZBZGVHVlJnZlh4SFp1TEtGT28zZGxlTmhmRm1EcXltMjROb2w4Z2tvUDh6bjVuTkVOVjlKSVJ1c1EzLWhjSU9nSEM2UHZJM2xLa25ldHRJdUM0ZTJnTmwyTnhpNnNrZVZJUW0weUpmYk9lN2fSAZsBQVVfeXFMTy12LXd6ekZGNmRlY0xZdG9ETnhIdW1tR2NTZVg5SXU2MnhVZWlyZ1JYQnFhZGVoUmIzS3c2T3lFN2c3cDVnUnFYeXVXS2c3UVIwV1Q5Mlo4dDlRRS1EdXBWZ09UZW9VMWJ2ME5ITk5jaFBqUU9iOTlHNGlfSXBvZURycHdTS0lZbW9nSDNZVU8xLVNzWkFDWF8yWms?oc=5",
+      "published_at": "2026-05-24T07:00:00+00:00"
+    },
+    {
       "title": "SpaceX Tapped for Industry Group Developing Golden Dome Software",
       "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVmxaRk55R2RBV3EyOC1WMTVPRWxUVDRCSlZQdFJ1T0RkN1NKV1lJZjhoODd4cVJDbnFKd1BWM1c4MlE3MHVfSnVqZDFwR29UTFBWbkQtNVZXSzE3VzlEZmFHTUQ5Zl8tLTFUVVpvNkZwNVlXM0w4aWstRXJhaTNRNTA1MGR4QktjYXYxOE9yR01CVkpBSWhKUk51NVZiYXZpYVo0a0tiT193N29GVnRuM1ZaempJdw?oc=5",
@@ -4129,11 +3962,11 @@
     "8f877129949f": {
       "version": 4,
       "query": "crypto market value",
-      "at": "2026-12-06T12:37:13.681320+00:00",
+      "at": "2026-12-06T13:32:12.042360+00:00",
       "stage": 3,
       "matched": false,
-      "exhausted": false,
-      "searched_days": 365
+      "exhausted": true,
+      "searched_days": 730
     },
     "b3fbd3c49432": {
       "version": 4,
