@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:07:01.363173+00:00",
+  "generated_at": "2026-12-06T19:02:12.053212+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -42,17 +42,13 @@
       "lead_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnl5LXlEZGI0bERSN3owTUJEeHpidk95UzNhYzlSaFE0XzZ4VnNXekY4NURUYmNEMjZPZ3BnVkdfYjZpcHFPUUpJT3BodnRwdzFYdmlodG1LVXR0SUY5SVZPb2sxanZIU3VWZVFEd0JqbHlFRWxrWFJodE1UU2xMYy0yU2VJcDJ3?oc=5",
       "first_reported_at": "2026-12-05T00:05:26+00:00",
       "update_count": 4,
-      "updated": true,
+      "updated": false,
       "coverage_momentum": {
         "new_sources": 2,
         "hours": 2.75,
         "bonus": 6.0
       },
       "coverage_history": [
-        {
-          "at": "2026-12-06T08:42:01.953891+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-06T09:37:20.446832+00:00",
           "source_count": 1
@@ -96,6 +92,10 @@
         {
           "at": "2026-12-06T18:07:01.363173+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-06T19:02:12.053212+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -110,8 +110,51 @@
         "coverage_from": "2026-12-04T12:32:41+00:00",
         "search_query": "russia explosion main",
         "search_days": 730,
-        "searched_days": 730,
+        "searched_days": 30,
         "search_status": "matched"
+      }
+    },
+    {
+      "id": "141974217c29",
+      "title": "Fire at Russian nuclear research centre kills five, no wider risk reported",
+      "summary": "Fire at Russian nuclear research centre kills five, no wider risk reported Al Jazeera",
+      "image": "",
+      "category": "Europe/UK",
+      "importance": "Critical",
+      "background_only": false,
+      "score": 70.5,
+      "published_at": "2026-12-04T20:10:29+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ3RTRjlyWjI5MkhxNGJENXJKWFB5VHpVQjFiVFNsM0hIaDM2NmZqMEJ4VTNOUmZpWEJYQWtsTDhTRm1uNWotSEpMR0VIVTY3ZExoV3pkOUJMdXBFZ0xKR3k3b1NCSHNKMl91NHpuT2w0Yzg0TmtYWGkzT3I0YVNVOVhEbmlFRUQ3VUVLMnBzdjBxSXdjTlFFX0xmYWU4b3NwQ3pmU0ZYdFbSAa4BQVVfeXFMTnlSRjZvOTdTaGR0UWhOSkV4WVM4VnhPSTVLUnkzNi05U1RiV3MzRnRzYVpVY2NvUU5uOFpYazdBSzdMcDhKOWNMSnp4NkoyVmR6cjlOdWNrMmh5NWFIdTBXNFhrU1pIYTRIUDU5NC1DOUhiVXRGSjk4bkQ5bDNoUXJSSHdnTVFvRmlaWXZKQnJYQmlzcUU3T0RnbUhQc2hLVG55UVk1d0dSeHFiZkdR?oc=5",
+          "published_at": "2026-12-04T20:10:29+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ3RTRjlyWjI5MkhxNGJENXJKWFB5VHpVQjFiVFNsM0hIaDM2NmZqMEJ4VTNOUmZpWEJYQWtsTDhTRm1uNWotSEpMR0VIVTY3ZExoV3pkOUJMdXBFZ0xKR3k3b1NCSHNKMl91NHpuT2w0Yzg0TmtYWGkzT3I0YVNVOVhEbmlFRUQ3VUVLMnBzdjBxSXdjTlFFX0xmYWU4b3NwQ3pmU0ZYdFbSAa4BQVVfeXFMTnlSRjZvOTdTaGR0UWhOSkV4WVM4VnhPSTVLUnkzNi05U1RiV3MzRnRzYVpVY2NvUU5uOFpYazdBSzdMcDhKOWNMSnp4NkoyVmR6cjlOdWNrMmh5NWFIdTBXNFhrU1pIYTRIUDU5NC1DOUhiVXRGSjk4bkQ5bDNoUXJSSHdnTVFvRmlaWXZKQnJYQmlzcUU3T0RnbUhQc2hLVG55UVk1d0dSeHFiZkdR?oc=5",
+      "first_reported_at": "2026-12-04T20:10:29+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-06T19:02:12.053212+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "russian fire nuclear",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
       }
     },
     {
@@ -143,10 +186,6 @@
       "update_count": 3,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-06T08:42:01.953891+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-06T09:37:20.446832+00:00",
           "source_count": 1
@@ -190,6 +229,10 @@
         {
           "at": "2026-12-06T18:07:01.363173+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T19:02:12.053212+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -197,7 +240,7 @@
         "coverage_from": null,
         "search_query": "russian sarov accident explosion",
         "search_days": 730,
-        "searched_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -249,6 +292,10 @@
         {
           "at": "2026-12-06T18:07:01.363173+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T19:02:12.053212+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -264,140 +311,6 @@
         "search_query": "australia bondi shooting",
         "search_days": 876,
         "searched_days": 876,
-        "search_status": "matched"
-      }
-    },
-    {
-      "id": "e3ab1e4baa9b",
-      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "summary": "Schumer, who first won election to public office in 1974, said on Sunday that \"this is where I pass the baton\".",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4233/live/053047a0-f194-11f1-a094-5fdc692f3e33.jpg",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 58.6,
-      "published_at": "2026-12-06T18:02:44+00:00",
-      "source_count": 7,
-      "reasons": [
-        "high-impact event",
-        "7 trusted sources",
-        "broad recent coverage",
-        "rapid coverage growth"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVZUMmlqNlFOcVJFcUVZS3RKQmdCSFJuaVNib3pkc0hOMVZFVkxHT3F0VWZmZ2JlVGdJdEc0cHNGbXlIdklDcWJDVjJrdVRmaHdDTVdiNV9IdzJlZHA3VVp5UEVlV3kxLTRJcWhtYUgzNW9NNkd5TmZhR3lBUkJnTUJMd1l1T0Nha3JDZ3FtOC1Falk5?oc=5",
-          "published_at": "2026-12-06T17:05:43+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVFhvaXhBd3BJTURkUlZ5cE4zOE1IbmVBWmFINzNsV2JMb1V2UGFQbk9CNms1YVVPY2hzWF85M2MteTF4TEhnX2ZqOHg3V0g4ZnQ4eWNMY3UzcTN6Z3NGU2gwZkNoaGVfUC1WUW84VWJ2YmtuQ0Fpajd4NFN5N3o5Vl9kUEZDU2t3eUE?oc=5",
-          "published_at": "2026-12-06T16:33:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS0ZTYmtZUGRFX0RSY3o0LUxoY3dtbUJMeXkzNEdlVld3NXQ4Rnh2ZUJpMGw5eUF3bGtrc2xxQlFlWEp6UXJQWjAzak80VHV6OEdaVDdkckNpTjhpRUdkdkc1Tl82WVVSZFpIekZiMFhtanRWNDlzOER2eVhUX3VoVkIyRUoxVks4M1NfdlVSQ2JDNkE0eW1mRVBWLUtpQWwxOTFzcl9hZnpMRlREVXhxb0hB?oc=5",
-          "published_at": "2026-12-06T16:42:53+00:00",
-          "paywalled": true
-        },
-        {
-          "name": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZG90c3BXTENuQ3JyaGNCUHBJYzl1RmMtOFNiVG5JOV8zS0pBZ1gtbXhFaGJzTjVWUGxxUFBBQVRPM044dXhjaGFCZzlZUTVJRjBJeW52Yy1iQmRfb0ZFQ2JvVmtNd2tDbkNHQnlaVmJybU5oaUE2REpFRWlGX0o3UHRSblU?oc=5",
-          "published_at": "2026-12-06T13:22:00+00:00",
-          "paywalled": true
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-06T18:02:44+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss",
-          "published_at": "2026-12-06T16:49:47+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Axios",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yU0ExcXBMdUpvZE5fcUZ1T2NDM0RUVzctelduV1dYT3N0dzVDT19IYjZ2Y283LVZJdnFoUG1nMUZLRzhvWlJRMi1VWWpNNTNwbkJkbzRIUkxtYnE2NW4tMHVpRUZqdGc4Y3c?oc=5",
-          "published_at": "2026-12-06T10:53:46+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-      "first_reported_at": "2026-12-06T11:09:18+00:00",
-      "update_count": 6,
-      "updated": true,
-      "coverage_momentum": {
-        "new_sources": 2,
-        "hours": 2.75,
-        "bonus": 6.0
-      },
-      "coverage_history": [
-        {
-          "at": "2026-12-06T12:37:13.681320+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-06T13:32:12.042360+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-06T14:27:46.417927+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-12-06T15:22:08.688905+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-12-06T16:17:07.683529+00:00",
-          "source_count": 6
-        },
-        {
-          "at": "2026-12-06T17:12:09.698141+00:00",
-          "source_count": 7
-        },
-        {
-          "at": "2026-12-06T18:07:01.363173+00:00",
-          "source_count": 7
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Democrats re-elect Chuck Schumer as US Senate leader",
-            "source": "Financial Times",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ3plTkhwaklBS0dlZDJDVWNkbU5iQ0ZMZ043VWVwR3V6cktCMXJPd3VxRXprMUlxazBGMUp3Q0diYnlJQnZnSVVLdGxSUnVxLTFsXzJubTRNZzZFdEVJaDE0UE1fSEdUeVBtZjZDLVEzb2owMmxleDAtdDYzaVR4bEhFTnE?oc=5",
-            "published_at": "2026-12-01T16:27:30+00:00"
-          },
-          {
-            "title": "Democrats select Chuck Schumer as US Senate majority leader",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XQzBodVNJaDlQUEc5M1UzNlAxS3BHVnV4OFVfcEdrYzM2amtMVkpVeVlsUFVaNzFQRzJSZjFhWHJTaXRCT1FLdlZFMklzakJLc0lqSXRGZmF3VUE?oc=5",
-            "published_at": "2026-12-01T17:29:24+00:00"
-          },
-          {
-            "title": "Schumer reelected as Senate Dem leader",
-            "source": "Axios",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeWxfS2lLS29GMzVJc2JZd05BTi0xVG9XbU9yQk5fYmEwem9abWxKbEtHVWhqRHpEZlpfUk1aNUVnQnRIODNQTWhMb3ZyUVpEZHJJNDV1VWNrT2xOMWJIb2xfOUpWNEo0V2h5MEp2c1pzRG53X0Q3Z3ZjM0RVRWxOZXRfTHRXamFpYnB5aVF3LTB1ZVpiZDZvMFlnOA?oc=5",
-            "published_at": "2026-12-01T18:02:22+00:00"
-          },
-          {
-            "title": "Who is Chuck Schumer, US Senate majority leader?",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcHdDM1ZUY2JoMkZGTUlnZnY1RGZvRVVXQXNVaTIwUjg2OHBkNHYwZDd2UlFkWnp3OEc4dkEtSDIzNnN6RXFsTnc4djBGYTAwMm9UaVN1UWhaSFBlSGpEM0N5ZlpVcHhEcHBITFhLaGtWVi1xelhaTjFUakg3VmpPYnFLMk5vWXY5cDF5cWlObjbSAZYBQVVfeXFMTzd4ZkFjZFJUdW56R3F1NmNPMlJ0MV8xYWZ4T2lIUXV3SDk4d19Cd09vbk50bWZXTy1yeDZ3UVg2N2p6UnJIRFc5TU9samhSaDJrSjBsdkwzdnpfc0JwN2VBSzEwczhzQ2hHcHQ0UDJaSmVJT0tmMDJmVmVWSkZaUThqRTN2enVIRU13b1piZVRwNzBOY3lB?oc=5",
-            "published_at": "2026-12-01T21:20:42+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-01T16:27:30+00:00",
-        "search_query": "senate chuck schumer election",
-        "search_days": 730,
-        "searched_days": 30,
         "search_status": "matched"
       }
     },
@@ -429,10 +342,6 @@
       "update_count": 7,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-06T08:42:01.953891+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-06T09:37:20.446832+00:00",
           "source_count": 1
@@ -475,6 +384,10 @@
         },
         {
           "at": "2026-12-06T18:07:01.363173+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T19:02:12.053212+00:00",
           "source_count": 1
         }
       ],
@@ -530,6 +443,10 @@
         {
           "at": "2026-12-06T18:07:01.363173+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T19:02:12.053212+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -577,10 +494,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-06T08:42:01.953891+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-06T09:37:20.446832+00:00",
           "source_count": 1
         },
@@ -623,6 +536,10 @@
         {
           "at": "2026-12-06T18:07:01.363173+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T19:02:12.053212+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -631,6 +548,225 @@
         "search_query": "navy tomahawk harris",
         "search_days": 730,
         "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "e3ab1e4baa9b",
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "summary": "Schumer, who first won election to public office in 1974, said on Sunday that \"this is where I pass the baton\".",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f40/live/6929d060-f1a2-11f1-b840-d5fc1d3f36fd.jpg",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 52.3,
+      "published_at": "2026-12-06T18:02:44+00:00",
+      "source_count": 6,
+      "reasons": [
+        "high-impact event",
+        "6 trusted sources",
+        "broad recent coverage"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVZUMmlqNlFOcVJFcUVZS3RKQmdCSFJuaVNib3pkc0hOMVZFVkxHT3F0VWZmZ2JlVGdJdEc0cHNGbXlIdklDcWJDVjJrdVRmaHdDTVdiNV9IdzJlZHA3VVp5UEVlV3kxLTRJcWhtYUgzNW9NNkd5TmZhR3lBUkJnTUJMd1l1T0Nha3JDZ3FtOC1Falk5?oc=5",
+          "published_at": "2026-12-06T17:05:43+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVFhvaXhBd3BJTURkUlZ5cE4zOE1IbmVBWmFINzNsV2JMb1V2UGFQbk9CNms1YVVPY2hzWF85M2MteTF4TEhnX2ZqOHg3V0g4ZnQ4eWNMY3UzcTN6Z3NGU2gwZkNoaGVfUC1WUW84VWJ2YmtuQ0Fpajd4NFN5N3o5Vl9kUEZDU2t3eUE?oc=5",
+          "published_at": "2026-12-06T16:33:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZG90c3BXTENuQ3JyaGNCUHBJYzl1RmMtOFNiVG5JOV8zS0pBZ1gtbXhFaGJzTjVWUGxxUFBBQVRPM044dXhjaGFCZzlZUTVJRjBJeW52Yy1iQmRfb0ZFQ2JvVmtNd2tDbkNHQnlaVmJybU5oaUE2REpFRWlGX0o3UHRSblU?oc=5",
+          "published_at": "2026-12-06T13:22:00+00:00",
+          "paywalled": true
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-06T18:02:44+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZE9wclN6eTIxTW9rVWx3blpEenlRY2xJekVmczhZTHlYcFZDclVHaWVRWWd5SHdQRjBCRmtudjkwakJtYkoyTzQ1cUU2TlloZGNDb1k4TlN6NDdTZ2JwMXlDZjV0UXhVcGZmdUt4dTUzU1dpSndLakoxUVRVNU1ZSUlDeWk1TnpNU0NPbEp3R2VFUmtpaVhZZlR4Mk9BTVHSAaQBQVVfeXFMTmJ6Ulg3WGhnZkQzZFo3TEdDQldQSW1wcENQdUYwN2x4LU45WUx6d2F6RWxnWlBDdzJlVlZPWkRmZkNVWjE2QlU3Y3ViWmVCT1U5aTkxVlZrR1RNUXBnZHZJU3BKNTlBWXQyOUlINTJ4UWVEUjFQUHVBUnZfdm80LVcxRktjVGQwRVNVMWpQeFcxXzRjaUVtaWVaNWlWdkM3cUdtMVQ?oc=5",
+          "published_at": "2026-12-06T16:52:30+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Axios",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yU0ExcXBMdUpvZE5fcUZ1T2NDM0RUVzctelduV1dYT3N0dzVDT19IYjZ2Y283LVZJdnFoUG1nMUZLRzhvWlJRMi1VWWpNNTNwbkJkbzRIUkxtYnE2NW4tMHVpRUZqdGc4Y3c?oc=5",
+          "published_at": "2026-12-06T10:53:46+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "first_reported_at": "2026-12-06T11:09:18+00:00",
+      "update_count": 6,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-06T12:37:13.681320+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-06T13:32:12.042360+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-06T14:27:46.417927+00:00",
+          "source_count": 5
+        },
+        {
+          "at": "2026-12-06T15:22:08.688905+00:00",
+          "source_count": 5
+        },
+        {
+          "at": "2026-12-06T16:17:07.683529+00:00",
+          "source_count": 6
+        },
+        {
+          "at": "2026-12-06T17:12:09.698141+00:00",
+          "source_count": 7
+        },
+        {
+          "at": "2026-12-06T18:07:01.363173+00:00",
+          "source_count": 7
+        },
+        {
+          "at": "2026-12-06T19:02:12.053212+00:00",
+          "source_count": 6
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Democrats re-elect Chuck Schumer as US Senate leader",
+            "source": "Financial Times",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ3plTkhwaklBS0dlZDJDVWNkbU5iQ0ZMZ043VWVwR3V6cktCMXJPd3VxRXprMUlxazBGMUp3Q0diYnlJQnZnSVVLdGxSUnVxLTFsXzJubTRNZzZFdEVJaDE0UE1fSEdUeVBtZjZDLVEzb2owMmxleDAtdDYzaVR4bEhFTnE?oc=5",
+            "published_at": "2026-12-01T16:27:30+00:00"
+          },
+          {
+            "title": "Democrats select Chuck Schumer as US Senate majority leader",
+            "source": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XQzBodVNJaDlQUEc5M1UzNlAxS3BHVnV4OFVfcEdrYzM2amtMVkpVeVlsUFVaNzFQRzJSZjFhWHJTaXRCT1FLdlZFMklzakJLc0lqSXRGZmF3VUE?oc=5",
+            "published_at": "2026-12-01T17:29:24+00:00"
+          },
+          {
+            "title": "Schumer reelected as Senate Dem leader",
+            "source": "Axios",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeWxfS2lLS29GMzVJc2JZd05BTi0xVG9XbU9yQk5fYmEwem9abWxKbEtHVWhqRHpEZlpfUk1aNUVnQnRIODNQTWhMb3ZyUVpEZHJJNDV1VWNrT2xOMWJIb2xfOUpWNEo0V2h5MEp2c1pzRG53X0Q3Z3ZjM0RVRWxOZXRfTHRXamFpYnB5aVF3LTB1ZVpiZDZvMFlnOA?oc=5",
+            "published_at": "2026-12-01T18:02:22+00:00"
+          },
+          {
+            "title": "Who is Chuck Schumer, US Senate majority leader?",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcHdDM1ZUY2JoMkZGTUlnZnY1RGZvRVVXQXNVaTIwUjg2OHBkNHYwZDd2UlFkWnp3OEc4dkEtSDIzNnN6RXFsTnc4djBGYTAwMm9UaVN1UWhaSFBlSGpEM0N5ZlpVcHhEcHBITFhLaGtWVi1xelhaTjFUakg3VmpPYnFLMk5vWXY5cDF5cWlObjbSAZYBQVVfeXFMTzd4ZkFjZFJUdW56R3F1NmNPMlJ0MV8xYWZ4T2lIUXV3SDk4d19Cd09vbk50bWZXTy1yeDZ3UVg2N2p6UnJIRFc5TU9samhSaDJrSjBsdkwzdnpfc0JwN2VBSzEwczhzQ2hHcHQ0UDJaSmVJT0tmMDJmVmVWSkZaUThqRTN2enVIRU13b1piZVRwNzBOY3lB?oc=5",
+            "published_at": "2026-12-01T21:20:42+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-01T16:27:30+00:00",
+        "search_query": "senate chuck schumer election",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "8f877129949f",
+      "title": "Crypto market value plunges below $2 trillion after big tech encryption warning",
+      "summary": "Crypto market value plunges below $2 trillion after big tech encryption warning Reuters",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 52.1,
+      "published_at": "2026-12-04T10:55:22+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "major market-value change",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTjFKV1ExSVVfUGZNNkJHeUV6cGNudVFjS1RVZWRuYWVIWk9nQVNOS0V0YkJmMUhfMnpPMDltWERHZFNRV3dWMUg2UkkyRE5ZTUVsZGdSOXgxUzRBUC1kaEV6dzZ0WVByQlplSDloRExET0ktalpPcTJKcnViYnRzR2t0Q3ZLbTkxeWcwQkRlTXliZXE3SmlNT1BUcnk0UQ?oc=5",
+          "published_at": "2026-12-04T07:15:55+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5",
+          "published_at": "2026-12-04T03:33:04+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5",
+      "first_reported_at": "2026-12-04T10:55:22+00:00",
+      "update_count": 6,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-12-06T09:37:20.446832+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T10:32:11.264787+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T10:50:41.339877+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-06T11:42:08.830094+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-06T12:37:13.681320+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-06T13:32:12.042360+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-06T14:27:46.417927+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T15:22:08.688905+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-06T16:17:07.683529+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-06T17:12:09.698141+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-06T18:07:01.363173+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T19:02:12.053212+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "crypto market value",
+        "search_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -663,10 +799,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-06T08:42:01.953891+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-06T09:37:20.446832+00:00",
           "source_count": 1
         },
@@ -708,6 +840,10 @@
         },
         {
           "at": "2026-12-06T18:07:01.363173+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T19:02:12.053212+00:00",
           "source_count": 1
         }
       ],
@@ -740,188 +876,6 @@
       }
     },
     {
-      "id": "8d3403217643",
-      "title": "At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria",
-      "summary": "At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria AP News",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 48.2,
-      "published_at": "2026-12-06T15:48:00+00:00",
-      "source_count": 1,
-      "reasons": [
-        "reported fatalities",
-        "mass-casualty attack"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWpIT09Pcno2OWdzMmJ6Q2Y1bEJsZmVDYUF1QXNpdzNoc0VSRnRsSjQzc091UFdic0FoampabjhOS19lclNkVGZGZC1oQ2RWZ1d0bGZmS25NNnh2bjRRTlZJOFliZnBiNVU1MzJKVTRjeVZfUGFZR1pDNUVUbzcwbHVkWlFxdGdUXy1pVEFrTGlONDJvYmRpNHAtdy13QU5Fc25LVV9STmE?oc=5",
-          "published_at": "2026-12-06T15:48:00+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWpIT09Pcno2OWdzMmJ6Q2Y1bEJsZmVDYUF1QXNpdzNoc0VSRnRsSjQzc091UFdic0FoampabjhOS19lclNkVGZGZC1oQ2RWZ1d0bGZmS25NNnh2bjRRTlZJOFliZnBiNVU1MzJKVTRjeVZfUGFZR1pDNUVUbzcwbHVkWlFxdGdUXy1pVEFrTGlONDJvYmRpNHAtdy13QU5Fc25LVV9STmE?oc=5",
-      "first_reported_at": "2026-12-06T11:48:00+00:00",
-      "update_count": 1,
-      "updated": true,
-      "coverage_history": [
-        {
-          "at": "2026-12-06T15:22:08.688905+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T16:17:07.683529+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T17:12:09.698141+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T18:07:01.363173+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "nigeria gunmen simultaneous",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "8f877129949f",
-      "title": "Watch Crypto Market Value Falls Below $2 Trillion",
-      "summary": "Watch Crypto Market Value Falls Below $2 Trillion Bloomberg.com",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 47.1,
-      "published_at": "2026-12-04T10:55:22+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event",
-        "major market-value change"
-      ],
-      "sources": [
-        {
-          "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTjFKV1ExSVVfUGZNNkJHeUV6cGNudVFjS1RVZWRuYWVIWk9nQVNOS0V0YkJmMUhfMnpPMDltWERHZFNRV3dWMUg2UkkyRE5ZTUVsZGdSOXgxUzRBUC1kaEV6dzZ0WVByQlplSDloRExET0ktalpPcTJKcnViYnRzR2t0Q3ZLbTkxeWcwQkRlTXliZXE3SmlNT1BUcnk0UQ?oc=5",
-          "published_at": "2026-12-04T07:15:55+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTjFKV1ExSVVfUGZNNkJHeUV6cGNudVFjS1RVZWRuYWVIWk9nQVNOS0V0YkJmMUhfMnpPMDltWERHZFNRV3dWMUg2UkkyRE5ZTUVsZGdSOXgxUzRBUC1kaEV6dzZ0WVByQlplSDloRExET0ktalpPcTJKcnViYnRzR2t0Q3ZLbTkxeWcwQkRlTXliZXE3SmlNT1BUcnk0UQ?oc=5",
-      "first_reported_at": "2026-12-04T10:55:22+00:00",
-      "update_count": 5,
-      "updated": true,
-      "coverage_history": [
-        {
-          "at": "2026-12-06T08:42:01.953891+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-06T09:37:20.446832+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T10:32:11.264787+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T10:50:41.339877+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-06T11:42:08.830094+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-06T12:37:13.681320+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-06T13:32:12.042360+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-06T14:27:46.417927+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T15:22:08.688905+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-06T16:17:07.683529+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-06T17:12:09.698141+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-06T18:07:01.363173+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "watch crypto value market",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "2c5558a6b88c",
-      "title": "Rocket and spacecraft models displayed at ancestral hall of Hong Kong’s first astronaut",
-      "summary": "Rocket and spacecraft models displayed at ancestral hall of Hong Kong’s first astronaut 联合早报",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 46.7,
-      "published_at": "2026-12-05T07:43:08+00:00",
-      "source_count": 1,
-      "reasons": [
-        "significant public impact",
-        "historic space milestone"
-      ],
-      "sources": [
-        {
-          "name": "联合早报",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVXpUbDc2LTR5NEpqOTlSRDNHTk1vX2FwZGpPdGFsd004RmtOa19aeW5Tb3ZvOUE2cWN0TEFWSENSTjZWTy1SNXB2Tmw2dzBaWVRxdW9QcHktVXcxdVhlamNGRGR2M1MtU2RDWEZ6akJzZ21SdXNFbElNalBUd3NvNHo5S29XMm1oaThhR0J2QnJDb0VldHBxZVpZRk9YM2FxX3hrczZHcEZCenh2WUdTWkM2Y0hjcnd0UVk3NQ?oc=5",
-          "published_at": "2026-12-05T07:43:08+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVXpUbDc2LTR5NEpqOTlSRDNHTk1vX2FwZGpPdGFsd004RmtOa19aeW5Tb3ZvOUE2cWN0TEFWSENSTjZWTy1SNXB2Tmw2dzBaWVRxdW9QcHktVXcxdVhlamNGRGR2M1MtU2RDWEZ6akJzZ21SdXNFbElNalBUd3NvNHo5S29XMm1oaThhR0J2QnJDb0VldHBxZVpZRk9YM2FxX3hrczZHcEZCenh2WUdTWkM2Y0hjcnd0UVk3NQ?oc=5",
-      "first_reported_at": "2026-12-05T07:43:08+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-06T18:07:01.363173+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "rocket hong kong astronaut",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
       "id": "a19b1908f998",
       "title": "NASA launches four astronauts on world’s first crewed lunar mission in half a century",
       "summary": "NASA launches four astronauts on world’s first crewed lunar mission in half a century DD News",
@@ -951,6 +905,10 @@
       "coverage_history": [
         {
           "at": "2026-12-06T18:07:01.363173+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T19:02:12.053212+00:00",
           "source_count": 1
         }
       ],
@@ -992,10 +950,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-06T08:42:01.953891+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-06T09:37:20.446832+00:00",
           "source_count": 1
         },
@@ -1037,6 +991,10 @@
         },
         {
           "at": "2026-12-06T18:07:01.363173+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T19:02:12.053212+00:00",
           "source_count": 1
         }
       ],
@@ -1058,7 +1016,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 44.4,
-      "published_at": "2026-12-04T06:32:22+00:00",
+      "published_at": "2026-12-04T05:55:00+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -1068,7 +1026,7 @@
       "sources": [
         {
           "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVWdtS2hQRThXUmcxUG1wWlhsc2FSWjh5aktidW5OVGRjcUtRTGhZUjBtMndudmowdkJDSTJLZnhzZTlJSEdmdEY0Y0tCMGkzclo5Ml9kS1E0WGpCaE9iSlQ0bFN5UUFDeW0ta29IdmZ2YWpEdW5abHpVMF9wa05nLW5ETjdIbkh2bUhiWDBoUmdQcHpJRHA0QlVZSF96ZlNjX1VjcEU5UW5xeXd1VWJNVEZpcVo3NXot?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVjVJVDZHRS0tWmdTSkpCTzJhWkh5NENHeGlqLVVTbHloYzUwVGJvbHBuWnBPUG9OOWhQMXdTLWwwYjg5cVlHeHlMVFVKeHZrMUJiN0J5MlVzYnd0WERVWW9OZWI4SDViQ0ZGTmo1aWpjVWIyTzRHaXpvNG9mdUlSOEpTaTc4NWpoM0xoYWRmTHA2Z3NPOFVjWFhnS05MZF9acEJuTnhQZW02MnNaRl90RndkTWZGQ3ZKX2k3LW1pby1GN3lCSlNjUkQ4a1JjWWkxSl90X2pCVjFYekZ0MW01N2ZJY3NOTERacGc?oc=5",
           "published_at": "2026-12-04T05:55:00+00:00",
           "paywalled": false
         },
@@ -1079,15 +1037,11 @@
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVWdtS2hQRThXUmcxUG1wWlhsc2FSWjh5aktidW5OVGRjcUtRTGhZUjBtMndudmowdkJDSTJLZnhzZTlJSEdmdEY0Y0tCMGkzclo5Ml9kS1E0WGpCaE9iSlQ0bFN5UUFDeW0ta29IdmZ2YWpEdW5abHpVMF9wa05nLW5ETjdIbkh2bUhiWDBoUmdQcHpJRHA0QlVZSF96ZlNjX1VjcEU5UW5xeXd1VWJNVEZpcVo3NXot?oc=5",
+      "lead_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVjVJVDZHRS0tWmdTSkpCTzJhWkh5NENHeGlqLVVTbHloYzUwVGJvbHBuWnBPUG9OOWhQMXdTLWwwYjg5cVlHeHlMVFVKeHZrMUJiN0J5MlVzYnd0WERVWW9OZWI4SDViQ0ZGTmo1aWpjVWIyTzRHaXpvNG9mdUlSOEpTaTc4NWpoM0xoYWRmTHA2Z3NPOFVjWFhnS05MZF9acEJuTnhQZW02MnNaRl90RndkTWZGQ3ZKX2k3LW1pby1GN3lCSlNjUkQ4a1JjWWkxSl90X2pCVjFYekZ0MW01N2ZJY3NOTERacGc?oc=5",
       "first_reported_at": "2026-12-04T06:32:22+00:00",
       "update_count": 2,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-06T08:42:01.953891+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-12-06T09:37:20.446832+00:00",
           "source_count": 2
@@ -1131,72 +1085,16 @@
         {
           "at": "2026-12-06T18:07:01.363173+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-06T19:02:12.053212+00:00",
+          "source_count": 2
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "edmundo venezuela election returns",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "a68f1a342593",
-      "title": "South Africa’s Transnet Declares Force Majeure After Cyberattack",
-      "summary": "South Africa’s Transnet Declares Force Majeure After Cyberattack Bloomberg.com",
-      "image": "",
-      "category": "Tech",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 42.1,
-      "published_at": "2026-12-06T12:15:19+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZjdMNE52bHVmVFB3cUV2N3UxUmVtQmtRZkZhbDhLN3JSbnkzeThqdkhrQkNKcFdqdGk3a3ZSSU5ZLXhRZVhidXR1Q216YnFmek5jX0JscmpVYndQVExaYkw5anJ2STRvSlIwNUFRTHp2M1h3VDZuZ1NrSUxrT3BLNk5jWHUzcHNCUUQ4dk5OR2EzSS1MVGJ2b3FWZHpsTW4zd2xLZGUtODg1QnlNUEZUd2Z0R05LdVBsSFRUeHdMS28?oc=5",
-          "published_at": "2026-12-06T12:09:03+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObV96Q2NMOG9hODkwcFpFc0hZZlJzYVFmRDV4WUxER1IzMlQ0STFMc0ZnczZIQ0NrZTY3MXRFamd1UUJBc3RUYWdXMmY0VU9IOXdOOGVFSUwyZTV6OG81TVRLbHBKTlRxRmZweEdncTJxOFNINUZuN2hWenZMUE5LMDRoR0Z4ZnFEQ1V6elEtOXdQT1VxWjBka2JuOTFZVk1aNkdZbk9UTHRoamJBa2NtNENSMWZoZw?oc=5",
-          "published_at": "2026-12-06T12:15:19+00:00",
-          "paywalled": true
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObV96Q2NMOG9hODkwcFpFc0hZZlJzYVFmRDV4WUxER1IzMlQ0STFMc0ZnczZIQ0NrZTY3MXRFamd1UUJBc3RUYWdXMmY0VU9IOXdOOGVFSUwyZTV6OG81TVRLbHBKTlRxRmZweEdncTJxOFNINUZuN2hWenZMUE5LMDRoR0Z4ZnFEQ1V6elEtOXdQT1VxWjBka2JuOTFZVk1aNkdZbk9UTHRoamJBa2NtNENSMWZoZw?oc=5",
-      "first_reported_at": "2026-12-06T12:15:19+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-06T15:22:08.688905+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-06T16:17:07.683529+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-06T17:12:09.698141+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-06T18:07:01.363173+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "south africa transnet cyberattack",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -1227,7 +1125,7 @@
         {
           "name": "AP News",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZXpLN2MybzllU3B0ejRramQ1VVBfRUJpWC0yZEtXc1phQWxTYUdqdVZ0eHg1WDd3NnJJMzN4MDlQaVludWVPb2t1ODdfRU9YV3haQk5IV2VaRDdINUd5Vms1TlVGN0RHNzQ0V0U4YnJOMHM4aDIwTE4zanBQc0tnbDV2SDJpMGNWd21XZDk5SHpSVk5sWmtiQjNYWEs3QW5USEZTRTV1WQ?oc=5",
-          "published_at": "2026-12-05T08:25:18+00:00",
+          "published_at": "2026-12-06T00:23:00+00:00",
           "paywalled": false
         },
         {
@@ -1267,6 +1165,10 @@
         {
           "at": "2026-12-06T18:07:01.363173+00:00",
           "source_count": 4
+        },
+        {
+          "at": "2026-12-06T19:02:12.053212+00:00",
+          "source_count": 4
         }
       ],
       "context": {
@@ -1294,12 +1196,12 @@
     {
       "id": "af20b1b2026f",
       "title": "Lawyers Suing Nvidia Seize ‘Gold Mine’ in Huang Senate Testimony",
-      "summary": "Lawyers Suing Nvidia Seize ‘Gold Mine’ in Huang Senate Testimony Bloomberg.com",
+      "summary": "Lawyers Suing Nvidia Seize ‘Gold Mine’ in Huang Senate Testimony Bloomberg",
       "image": "",
       "category": "Tech",
       "importance": "Notable",
       "background_only": false,
-      "score": 39.4,
+      "score": 39.3,
       "published_at": "2026-12-05T15:15:09+00:00",
       "source_count": 1,
       "reasons": [
@@ -1307,7 +1209,7 @@
       ],
       "sources": [
         {
-          "name": "Bloomberg.com",
+          "name": "Bloomberg",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS0VIbzMtVTdNVnVfY3hoNlB1ekZsOGhubG1YRGlzb1JNVFBjeGpYZ0xlVXpPNlBBU2JQU3VIUkc3NFhZdW5RaHgxLTBrZmw2SjdUYTg2eGh0UjFfYU5xTkROTFFBU1lKSUk4YlR1SmlCeUVUQlNTNnNsZTRrM3hsUGREUTduSElXT3c0bDZzaG1tbXBzWFN6R1ZFZDBJTnpXZnhzdTlkUy13dnJtSl9LSWdsOA?oc=5",
           "published_at": "2026-12-05T15:15:09+00:00",
           "paywalled": true
@@ -1318,10 +1220,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-06T08:42:01.953891+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-06T09:37:20.446832+00:00",
           "source_count": 1
@@ -1364,6 +1262,10 @@
         },
         {
           "at": "2026-12-06T18:07:01.363173+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T19:02:12.053212+00:00",
           "source_count": 1
         }
       ],
@@ -1405,10 +1307,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-06T08:42:01.953891+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-06T09:37:20.446832+00:00",
           "source_count": 1
         },
@@ -1451,6 +1349,10 @@
         {
           "at": "2026-12-06T18:07:01.363173+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T19:02:12.053212+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1472,6 +1374,67 @@
         "search_query": "russian ukraine attacks",
         "search_days": 730,
         "searched_days": null,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "aa4482834779",
+      "title": "Polls close in Gambia, where voters use marbles not ballots and President Barrow seeks a third term",
+      "summary": "Polls close in Gambia, where voters use marbles not ballots and President Barrow seeks a third term AP News",
+      "image": "",
+      "category": "World",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 38.6,
+      "published_at": "2026-12-06T17:15:53+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUjZBVTIxZEJ0NmpOMzNFNmdYTGNxSkJpbUhrcVhITm1UT1JldVJ2RnFEMXRLUmN5RDA5cGc0X2syNFpUdU5aTVlyZmdWLXg1Y2tjLWpQc20xa3ZNVG5DOW0xYms0dWxGYmU0dVNaT2lKaGJSakhjMzV2VHNERHFTNHlUNDg4YUxzdm1PNXk0c1NkZjZqcWVVQg?oc=5",
+          "published_at": "2026-12-06T05:09:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY2JwNUlOWXhJWlcwaE50U01Yc3hvU2F1cHY4MjkwVXU5N1AyeS1nRElTbElKRHJTMkxqazFRV3BMcW5ZVG9vLXVWZlE3Q282cUV4OVZ1UVF5VHNncVhhb0dURTN4dFdXTkFJcFBUaDU5VVdQUVlydS1TVVhWQmRUUDJnMWs3dTgyczZsWnJUMWs4RWJHZUNqaFhTZ0xScm1C0gGmAUFVX3lxTE9NTjZWSDZNajZOcktWYzBseDdfWU9Pa2VjMGJrclYzQUl1RFlZYXd0a200Yl9CWFE1MldXQWROVThoRjhjRmFrZDV3YnRXcEYwdC1fWHhuaUgtbFdBdUwyN3ctdDFLNlJBTmlYR1Z6UEJ5V1piQURMMHNuVU9tRWR5MVlwV09BZWFpcUJlZWcwVDZ6TzhSNTJLZThRbUNvUktnckY3d3c?oc=5",
+          "published_at": "2026-12-05T17:06:45+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUjZBVTIxZEJ0NmpOMzNFNmdYTGNxSkJpbUhrcVhITm1UT1JldVJ2RnFEMXRLUmN5RDA5cGc0X2syNFpUdU5aTVlyZmdWLXg1Y2tjLWpQc20xa3ZNVG5DOW0xYms0dWxGYmU0dVNaT2lKaGJSakhjMzV2VHNERHFTNHlUNDg4YUxzdm1PNXk0c1NkZjZqcWVVQg?oc=5",
+      "first_reported_at": "2026-12-06T17:15:53+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-06T19:02:12.053212+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Incumbent Barrow seeks third term as Gambia votes for president",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWUdKTWQ2T2oydG5HS3d2TmRuU0RDcGZ3Ri1YZS1SZ2swU0oyR0xaWnQ2YXBhREdnZXEyZUlwYk5zRmJ5bjI0Q3pqcWNzd1ZudGZScXB5dFg4UHUwakp5QlFlS1AyemlMYjlpU2Y1SkZkOWNLZ0tHeEozTHhtVTA2eXFVWllmNGFsdE9FLTVTVjNtTTBFZlFpVnJ2Z19ocEx0MGIwWHR4aHo?oc=5",
+            "published_at": "2026-12-05T05:03:00+00:00"
+          },
+          {
+            "title": "The Gambia votes for new president with incumbent Barrow leading in polls",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWEZkN0FsWDNfTlJPMFhLZld5RlJYeTVDU3FjalAwVTR0SFpDcEs3anlDckNnSTQ1NWljeHJ4aVp5Mm1PSXNYV2NUbXZLMzN6Y1VsaWVtR2tOVnpENXpFX2dHV0tMZHFPOXpTSFcwVDVmdDctVnhldHd5SEM3anNrRkxGRjBuQzhkcnZtNF96TFE2NjVYZld6Y3llV2FGS1kwdkZnc3hYZ2d1UdIBrwFBVV95cUxNQmNLWjJ0am9YR2cwbVRzTHZsTXpvOGpfdUQteTg5THVuVkhFVENITndicnhFZ0NSQU83QjNUaXFka3lZdkdxb1ZVSF9Lb1dHYjJqLXl3TFAtc1ZkQ2xMMUU3RDRVUy1BTGh2TmZBMWljVFVIRTNGU3dkUjRtaEF2T1RUOENycDVHWFdvX1phMHFCOEN6VkZpWExVNU53djNMYWlYeEVqdTgyYlkzYzZ3?oc=5",
+            "published_at": "2026-12-05T11:34:13+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-05T05:03:00+00:00",
+        "search_query": "polls gambia barrow",
+        "search_days": 730,
+        "searched_days": 30,
         "search_status": "matched"
       }
     },
@@ -1503,10 +1466,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-06T08:42:01.953891+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-06T09:37:20.446832+00:00",
           "source_count": 1
         },
@@ -1549,69 +1508,16 @@
         {
           "at": "2026-12-06T18:07:01.363173+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T19:02:12.053212+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "british ai spy",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "b8f61066783c",
-      "title": "EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails",
-      "summary": "EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails Reuters",
-      "image": "",
-      "category": "Tech",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 38.1,
-      "published_at": "2026-12-04T18:02:38+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUDktQjZKQmZEdy1PZWdLaFhaeTUxdDJqY0NsTjJrcnFaVE9VNC1hTHI0Z285LTk1LURHNkY5NzM1eFlFb1dGQlpaZzdTNjM5bF9CZ3hVZXBIeHV3N2ZXbHd2X0NiMVpLeXUxaDZpYTRlbDRQbnQ2V2UwNkdDcWRtTmxIUG9DeGdjOEIxSXMwckQ1MzlFUHVZRjNLbWVZVldjeHhnczdET2FsSHdEa0E?oc=5",
-          "published_at": "2026-12-04T18:02:38+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUDktQjZKQmZEdy1PZWdLaFhaeTUxdDJqY0NsTjJrcnFaVE9VNC1hTHI0Z285LTk1LURHNkY5NzM1eFlFb1dGQlpaZzdTNjM5bF9CZ3hVZXBIeHV3N2ZXbHd2X0NiMVpLeXUxaDZpYTRlbDRQbnQ2V2UwNkdDcWRtTmxIUG9DeGdjOEIxSXMwckQ1MzlFUHVZRjNLbWVZVldjeHhnczdET2FsSHdEa0E?oc=5",
-      "first_reported_at": "2026-12-04T18:02:38+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-06T14:27:46.417927+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T15:22:08.688905+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T16:17:07.683529+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T17:12:09.698141+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T18:07:01.363173+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "exclusive us iran",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -1631,6 +1537,12 @@
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HWVJ4N2JoYlJsSnhtT1JzcXY0R0hTbERnTGpCeHNZa3NLRUZDQmVjUkQ0LUxvaHJnMEtXdC0xXzB5eldldFltZjktTWR2YlBxc3pSTGJ6WmtOZw?oc=5",
       "published_at": "2026-01-08T08:00:00+00:00"
+    },
+    {
+      "title": "UN chief urges global AI cooperation saying world can't afford 'a race to the bottom on AI safety'",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVFZiWDFYOEI1THJDSkNUek1MV3VXcVFpOWIzLTJZMU1YLVp2bndjWEFGRkVudFZfc29USWpEYlNldnk0ZmxreTFWTWV3Q1lVNmY5UUxwUzM5bmtMcXYzSGNZUHliTXZsWUhySlZ2bkVZajJVaVJDZC12b0ZUSWNiV2tBNE1EVVphNnJNT1pPR2twaU9FSFJlUTZUQTg4RUJ2bVdXaXZrVTJxM2c4ckQ4bw?oc=5",
+      "published_at": "2026-09-16T07:00:00+00:00"
     },
     {
       "title": "Democrats re-elect Chuck Schumer as US Senate leader",
@@ -1655,12 +1567,6 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcHdDM1ZUY2JoMkZGTUlnZnY1RGZvRVVXQXNVaTIwUjg2OHBkNHYwZDd2UlFkWnp3OEc4dkEtSDIzNnN6RXFsTnc4djBGYTAwMm9UaVN1UWhaSFBlSGpEM0N5ZlpVcHhEcHBITFhLaGtWVi1xelhaTjFUakg3VmpPYnFLMk5vWXY5cDF5cWlObjbSAZYBQVVfeXFMTzd4ZkFjZFJUdW56R3F1NmNPMlJ0MV8xYWZ4T2lIUXV3SDk4d19Cd09vbk50bWZXTy1yeDZ3UVg2N2p6UnJIRFc5TU9samhSaDJrSjBsdkwzdnpfc0JwN2VBSzEwczhzQ2hHcHQ0UDJaSmVJT0tmMDJmVmVWSkZaUThqRTN2enVIRU13b1piZVRwNzBOY3lB?oc=5",
       "published_at": "2026-12-01T21:20:42+00:00"
-    },
-    {
-      "title": "UN chief urges global AI cooperation saying world can't afford 'a race to the bottom on AI safety'",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVFZiWDFYOEI1THJDSkNUek1MV3VXcVFpOWIzLTJZMU1YLVp2bndjWEFGRkVudFZfc29USWpEYlNldnk0ZmxreTFWTWV3Q1lVNmY5UUxwUzM5bmtMcXYzSGNZUHliTXZsWUhySlZ2bkVZajJVaVJDZC12b0ZUSWNiV2tBNE1EVVphNnJNT1pPR2twaU9FSFJlUTZUQTg4RUJ2bVdXaXZrVTJxM2c4ckQ4bw?oc=5",
-      "published_at": "2026-09-16T07:00:00+00:00"
     },
     {
       "title": "Violent clashes in Indonesia's Papua region after independence anniversary protests leave 17 dead",
@@ -1705,6 +1611,18 @@
       "published_at": "2026-12-03T00:15:42+00:00"
     },
     {
+      "title": "Incumbent Barrow seeks third term as Gambia votes for president",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWUdKTWQ2T2oydG5HS3d2TmRuU0RDcGZ3Ri1YZS1SZ2swU0oyR0xaWnQ2YXBhREdnZXEyZUlwYk5zRmJ5bjI0Q3pqcWNzd1ZudGZScXB5dFg4UHUwakp5QlFlS1AyemlMYjlpU2Y1SkZkOWNLZ0tHeEozTHhtVTA2eXFVWllmNGFsdE9FLTVTVjNtTTBFZlFpVnJ2Z19ocEx0MGIwWHR4aHo?oc=5",
+      "published_at": "2026-12-05T05:03:00+00:00"
+    },
+    {
+      "title": "The Gambia votes for new president with incumbent Barrow leading in polls",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWEZkN0FsWDNfTlJPMFhLZld5RlJYeTVDU3FjalAwVTR0SFpDcEs3anlDckNnSTQ1NWljeHJ4aVp5Mm1PSXNYV2NUbXZLMzN6Y1VsaWVtR2tOVnpENXpFX2dHV0tMZHFPOXpTSFcwVDVmdDctVnhldHd5SEM3anNrRkxGRjBuQzhkcnZtNF96TFE2NjVYZld6Y3llV2FGS1kwdkZnc3hYZ2d1UdIBrwFBVV95cUxNQmNLWjJ0am9YR2cwbVRzTHZsTXpvOGpfdUQteTg5THVuVkhFVENITndicnhFZ0NSQU83QjNUaXFka3lZdkdxb1ZVSF9Lb1dHYjJqLXl3TFAtc1ZkQ2xMMUU3RDRVUy1BTGh2TmZBMWljVFVIRTNGU3dkUjRtaEF2T1RUOENycDVHWFdvX1phMHFCOEN6VkZpWExVNU53djNMYWlYeEVqdTgyYlkzYzZ3?oc=5",
+      "published_at": "2026-12-05T11:34:13+00:00"
+    },
+    {
       "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
@@ -1747,10 +1665,22 @@
       "published_at": "2026-12-06T11:11:00+00:00"
     },
     {
+      "title": "Polls close in Gambia, where voters use marbles not ballots and President Barrow seeks a third term",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUjZBVTIxZEJ0NmpOMzNFNmdYTGNxSkJpbUhrcVhITm1UT1JldVJ2RnFEMXRLUmN5RDA5cGc0X2syNFpUdU5aTVlyZmdWLXg1Y2tjLWpQc20xa3ZNVG5DOW0xYms0dWxGYmU0dVNaT2lKaGJSakhjMzV2VHNERHFTNHlUNDg4YUxzdm1PNXk0c1NkZjZqcWVVQg?oc=5",
+      "published_at": "2026-12-06T05:09:00+00:00"
+    },
+    {
       "title": "Surfer dies in shark attack in eastern Australia",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-06T03:04:45+00:00"
+    },
+    {
+      "title": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZXpLN2MybzllU3B0ejRramQ1VVBfRUJpWC0yZEtXc1phQWxTYUdqdVZ0eHg1WDd3NnJJMzN4MDlQaVludWVPb2t1ODdfRU9YV3haQk5IV2VaRDdINUd5Vms1TlVGN0RHNzQ0V0U4YnJOMHM4aDIwTE4zanBQc0tnbDV2SDJpMGNWd21XZDk5SHpSVk5sWmtiQjNYWEs3QW5USEZTRTV1WQ?oc=5",
+      "published_at": "2026-12-06T00:23:00+00:00"
     },
     {
       "title": "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead",
@@ -1771,12 +1701,6 @@
       "published_at": "2026-12-05T19:35:28+00:00"
     },
     {
-      "title": "Incumbent Barrow seeks third term as Gambia votes for president",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWUdKTWQ2T2oydG5HS3d2TmRuU0RDcGZ3Ri1YZS1SZ2swU0oyR0xaWnQ2YXBhREdnZXEyZUlwYk5zRmJ5bjI0Q3pqcWNzd1ZudGZScXB5dFg4UHUwakp5QlFlS1AyemlMYjlpU2Y1SkZkOWNLZ0tHeEozTHhtVTA2eXFVWllmNGFsdE9FLTVTVjNtTTBFZlFpVnJ2Z19ocEx0MGIwWHR4aHo?oc=5",
-      "published_at": "2026-12-05T18:35:43+00:00"
-    },
-    {
       "title": "Man United v Coventry game delayed 95 minutes by fan protest",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbTB4ZXdrU1daeDdUaVlTYjBsN18wUFVEWlEyY0cxSnJUQ3VqUTFwdzJHaDhUQ00ybldQRDJPQ3l1UW44Z2pYcUtKRHptdHFUc1I5bmlnX3JON0VVQVFyS0JOaHQ3S04tdjVSNDVSZW1XZERWSjh6SXVwU1lUNG1tQUNnVGpobDNwQ0lERnVnMmx4WkVwYmhoaFk1Q2hFNWVLWFF3S29BX3lidEx2Tmo2UmdYelRFVmVz?oc=5",
@@ -1790,7 +1714,7 @@
     },
     {
       "title": "Lawyers Suing Nvidia Seize ‘Gold Mine’ in Huang Senate Testimony",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS0VIbzMtVTdNVnVfY3hoNlB1ekZsOGhubG1YRGlzb1JNVFBjeGpYZ0xlVXpPNlBBU2JQU3VIUkc3NFhZdW5RaHgxLTBrZmw2SjdUYTg2eGh0UjFfYU5xTkROTFFBU1lKSUk4YlR1SmlCeUVUQlNTNnNsZTRrM3hsUGREUTduSElXT3c0bDZzaG1tbXBzWFN6R1ZFZDBJTnpXZnhzdTlkUy13dnJtSl9LSWdsOA?oc=5",
       "published_at": "2026-12-05T15:15:09+00:00"
     },
@@ -1813,22 +1737,10 @@
       "published_at": "2026-12-05T11:58:22+00:00"
     },
     {
-      "title": "The Gambia votes for new president with incumbent Barrow leading in polls",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWEZkN0FsWDNfTlJPMFhLZld5RlJYeTVDU3FjalAwVTR0SFpDcEs3anlDckNnSTQ1NWljeHJ4aVp5Mm1PSXNYV2NUbXZLMzN6Y1VsaWVtR2tOVnpENXpFX2dHV0tMZHFPOXpTSFcwVDVmdDctVnhldHd5SEM3anNrRkxGRjBuQzhkcnZtNF96TFE2NjVYZld6Y3llV2FGS1kwdkZnc3hYZ2d1UdIBrwFBVV95cUxNQmNLWjJ0am9YR2cwbVRzTHZsTXpvOGpfdUQteTg5THVuVkhFVENITndicnhFZ0NSQU83QjNUaXFka3lZdkdxb1ZVSF9Lb1dHYjJqLXl3TFAtc1ZkQ2xMMUU3RDRVUy1BTGh2TmZBMWljVFVIRTNGU3dkUjRtaEF2T1RUOENycDVHWFdvX1phMHFCOEN6VkZpWExVNU53djNMYWlYeEVqdTgyYlkzYzZ3?oc=5",
-      "published_at": "2026-12-05T11:34:13+00:00"
-    },
-    {
       "title": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGF5YWIwZkM4anVSVjZTVWx0eS15UF9PX0hwT3QtUlR4bHFjQXJrdlNWSkhtejNLMWxraHpPZF9pMEpqQ2tLY2VET2VWTjVPMllVZWQ3ZURPaWxBMWZBY0M5RUFncVdqeXJmWUJTcVJFSm1WTTlRM09jdXZ4c3RDWVI2M2dTWGRhNmREancydVVrckxSVGZyWlFWNC13VW1LcmZGRHFlQ1VZQkhISWZoaWFFdFFFYXM?oc=5",
       "published_at": "2026-12-05T11:19:20+00:00"
-    },
-    {
-      "title": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZXpLN2MybzllU3B0ejRramQ1VVBfRUJpWC0yZEtXc1phQWxTYUdqdVZ0eHg1WDd3NnJJMzN4MDlQaVludWVPb2t1ODdfRU9YV3haQk5IV2VaRDdINUd5Vms1TlVGN0RHNzQ0V0U4YnJOMHM4aDIwTE4zanBQc0tnbDV2SDJpMGNWd21XZDk5SHpSVk5sWmtiQjNYWEs3QW5USEZTRTV1WQ?oc=5",
-      "published_at": "2026-12-05T08:25:18+00:00"
     },
     {
       "title": "Highway tunnel fire in China kills 26, state media reports",
@@ -1841,12 +1753,6 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeWFiaFBfWHdfWjZhRzlGbFFCQnJsNWNuVFV6d25ucTR6VlFyM0JQbERaVzFDdTBXQm1SMWI4T05JZGVWcWpEaDliUFRINnpjU2FvdVpwNXc0Yi14Y2pubm5kLVlPMWtKRG9aU2JzeUtySG12NzBMSU9pejJYZDM2X1lUandfbnd1dEROWXhncHJDLTdULVHSAZsBQVVfeXFMT214Mk9vdmpBT01qVVZ6QkhpYU45NGNMU0JTRTVwaEQxemM2aVdEOFo4Qm9GbDBQS1l2dXJFVjhKZHZ1cHNQZjkybWRERng2c1JUclJKMUtwM3p1UlQtTFVSUDVoUURla3A2UDBXOTAxX0NYNEhiNGpJNUtwQWNEMF9ZdjFhVC1QSDF0aGJWeFNPcm45ckNtb0l2N1U?oc=5",
       "published_at": "2026-12-05T04:44:49+00:00"
-    },
-    {
-      "title": "Polls close in Gambia, where voters use marbles not ballots and President Barrow seeks a third term",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUjZBVTIxZEJ0NmpOMzNFNmdYTGNxSkJpbUhrcVhITm1UT1JldVJ2RnFEMXRLUmN5RDA5cGc0X2syNFpUdU5aTVlyZmdWLXg1Y2tjLWpQc20xa3ZNVG5DOW0xYms0dWxGYmU0dVNaT2lKaGJSakhjMzV2VHNERHFTNHlUNDg4YUxzdm1PNXk0c1NkZjZqcWVVQg?oc=5",
-      "published_at": "2026-12-05T04:37:16+00:00"
     },
     {
       "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
@@ -4126,8 +4032,8 @@
   "context_checks": {
     "8f877129949f": {
       "version": 4,
-      "query": "watch crypto value market",
-      "at": "2026-12-06T18:07:01.363173+00:00",
+      "query": "crypto market value",
+      "at": "2026-12-06T19:02:12.053212+00:00",
       "stage": 1,
       "matched": false,
       "exhausted": false,
@@ -4135,12 +4041,12 @@
     },
     "429b010e80db": {
       "version": 4,
-      "query": "russia explosion main",
-      "at": "2026-12-06T18:07:01.363173+00:00",
-      "stage": 3,
+      "query": "russian sarov accident explosion",
+      "at": "2026-12-06T19:02:12.053212+00:00",
+      "stage": 1,
       "matched": false,
-      "exhausted": true,
-      "searched_days": 730
+      "exhausted": false,
+      "searched_days": 30
     },
     "8d3403217643": {
       "version": 4,
