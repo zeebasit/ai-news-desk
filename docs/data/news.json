@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:02:01.378040+00:00",
+  "generated_at": "2026-12-06T21:57:15.190463+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -12,7 +12,7 @@
       "background_only": false,
       "score": 72.4,
       "published_at": "2026-12-05T00:05:26+00:00",
-      "source_count": 4,
+      "source_count": 3,
       "reasons": [
         "high-impact event",
         "reported fatalities",
@@ -32,12 +32,6 @@
           "paywalled": false
         },
         {
-          "name": "파이낸셜뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZOHd3dHlLUlZHOEIxM1czelYyQlNvajRXMGU0VUh5NnV6UVd4YTk2akc1c05Mc3g3MGtFbGhNeF81ZkxnUENOOEVpUF84dVFqWGxYSjV0Xy0?oc=5",
-          "published_at": "2026-12-04T13:16:37+00:00",
-          "paywalled": false
-        },
-        {
           "name": "Yahoo",
           "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVjZDdTRFMXZfUURVWWVxS09NZlBUY1RLckVtZ3JWOG1ralNYd1F5YTEtOGtFODRIMHNsNk44SDNZV19RM05JRjRxYTRRZjIxNDdiNEdRc3VFZVVKUl9fU2x3OHRDNC1JMF9xanFwazAtci1OWXdWbmVuVXVZR2x4dlljWmo3VlZIc2ZUMmNaOGlmVF9nRU1Ca0ZJT09qNWFZbmFuYVFSZnA0RFJVaHdEOWFmYWZyVUg3eWZRQl9jd3lKUlZCU093dHcxSjdzWVFab1ZqNjN4OVhqenpETkNnVm9uUHJRZGlIa2lfLXhMYTQ?oc=5",
           "published_at": "2026-12-04T12:30:33+00:00",
@@ -52,6 +46,10 @@
         {
           "at": "2026-12-06T21:02:01.378040+00:00",
           "source_count": 4
+        },
+        {
+          "at": "2026-12-06T21:57:15.190463+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -68,49 +66,6 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "matched"
-      }
-    },
-    {
-      "id": "141974217c29",
-      "title": "Fire at Russian nuclear research centre kills five, no wider risk reported",
-      "summary": "Fire at Russian nuclear research centre kills five, no wider risk reported Al Jazeera",
-      "image": "",
-      "category": "Europe/UK",
-      "importance": "Critical",
-      "background_only": false,
-      "score": 70.5,
-      "published_at": "2026-12-04T20:10:29+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event",
-        "reported fatalities",
-        "significant accident with human impact"
-      ],
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ3RTRjlyWjI5MkhxNGJENXJKWFB5VHpVQjFiVFNsM0hIaDM2NmZqMEJ4VTNOUmZpWEJYQWtsTDhTRm1uNWotSEpMR0VIVTY3ZExoV3pkOUJMdXBFZ0xKR3k3b1NCSHNKMl91NHpuT2w0Yzg0TmtYWGkzT3I0YVNVOVhEbmlFRUQ3VUVLMnBzdjBxSXdjTlFFX0xmYWU4b3NwQ3pmU0ZYdFbSAa4BQVVfeXFMTnlSRjZvOTdTaGR0UWhOSkV4WVM4VnhPSTVLUnkzNi05U1RiV3MzRnRzYVpVY2NvUU5uOFpYazdBSzdMcDhKOWNMSnp4NkoyVmR6cjlOdWNrMmh5NWFIdTBXNFhrU1pIYTRIUDU5NC1DOUhiVXRGSjk4bkQ5bDNoUXJSSHdnTVFvRmlaWXZKQnJYQmlzcUU3T0RnbUhQc2hLVG55UVk1d0dSeHFiZkdR?oc=5",
-          "published_at": "2026-12-04T20:10:29+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ3RTRjlyWjI5MkhxNGJENXJKWFB5VHpVQjFiVFNsM0hIaDM2NmZqMEJ4VTNOUmZpWEJYQWtsTDhTRm1uNWotSEpMR0VIVTY3ZExoV3pkOUJMdXBFZ0xKR3k3b1NCSHNKMl91NHpuT2w0Yzg0TmtYWGkzT3I0YVNVOVhEbmlFRUQ3VUVLMnBzdjBxSXdjTlFFX0xmYWU4b3NwQ3pmU0ZYdFbSAa4BQVVfeXFMTnlSRjZvOTdTaGR0UWhOSkV4WVM4VnhPSTVLUnkzNi05U1RiV3MzRnRzYVpVY2NvUU5uOFpYazdBSzdMcDhKOWNMSnp4NkoyVmR6cjlOdWNrMmh5NWFIdTBXNFhrU1pIYTRIUDU5NC1DOUhiVXRGSjk4bkQ5bDNoUXJSSHdnTVFvRmlaWXZKQnJYQmlzcUU3T0RnbUhQc2hLVG55UVk1d0dSeHFiZkdR?oc=5",
-      "first_reported_at": "2026-12-04T20:10:29+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-06T21:02:01.378040+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "russian fire nuclear",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
       }
     },
     {
@@ -145,6 +100,10 @@
         {
           "at": "2026-12-06T21:02:01.378040+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T21:57:15.190463+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -154,6 +113,120 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
+      }
+    },
+    {
+      "id": "248c54a5a210",
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d75/live/ac9cdcb0-f1b2-11f1-99a1-253766e7ad8b.jpg",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 58.8,
+      "published_at": "2026-12-06T20:34:44+00:00",
+      "source_count": 7,
+      "reasons": [
+        "high-impact event",
+        "7 trusted sources",
+        "broad recent coverage",
+        "rapid coverage growth"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVZUMmlqNlFOcVJFcUVZS3RKQmdCSFJuaVNib3pkc0hOMVZFVkxHT3F0VWZmZ2JlVGdJdEc0cHNGbXlIdklDcWJDVjJrdVRmaHdDTVdiNV9IdzJlZHA3VVp5UEVlV3kxLTRJcWhtYUgzNW9NNkd5TmZhR3lBUkJnTUJMd1l1T0Nha3JDZ3FtOC1Falk5?oc=5",
+          "published_at": "2026-12-06T20:01:33+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVFhvaXhBd3BJTURkUlZ5cE4zOE1IbmVBWmFINzNsV2JMb1V2UGFQbk9CNms1YVVPY2hzWF85M2MteTF4TEhnX2ZqOHg3V0g4ZnQ4eWNMY3UzcTN6Z3NGU2gwZkNoaGVfUC1WUW84VWJ2YmtuQ0Fpajd4NFN5N3o5Vl9kUEZDU2t3eUE?oc=5",
+          "published_at": "2026-12-06T18:43:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS0ZTYmtZUGRFX0RSY3o0LUxoY3dtbUJMeXkzNEdlVld3NXQ4Rnh2ZUJpMGw5eUF3bGtrc2xxQlFlWEp6UXJQWjAzak80VHV6OEdaVDdkckNpTjhpRUdkdkc1Tl82WVVSZFpIekZiMFhtanRWNDlzOER2eVhUX3VoVkIyRUoxVks4M1NfdlVSQ2JDNkE0eW1mRVBWLUtpQWwxOTFzcl9hZnpMRlREVXhxb0hB?oc=5",
+          "published_at": "2026-12-06T16:42:53+00:00",
+          "paywalled": true
+        },
+        {
+          "name": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZG90c3BXTENuQ3JyaGNCUHBJYzl1RmMtOFNiVG5JOV8zS0pBZ1gtbXhFaGJzTjVWUGxxUFBBQVRPM044dXhjaGFCZzlZUTVJRjBJeW52Yy1iQmRfb0ZFQ2JvVmtNd2tDbkNHQnlaVmJybU5oaUE2REpFRWlGX0o3UHRSblU?oc=5",
+          "published_at": "2026-12-06T13:22:00+00:00",
+          "paywalled": true
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-06T18:02:44+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Axios",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yU0ExcXBMdUpvZE5fcUZ1T2NDM0RUVzctelduV1dYT3N0dzVDT19IYjZ2Y283LVZJdnFoUG1nMUZLRzhvWlJRMi1VWWpNNTNwbkJkbzRIUkxtYnE2NW4tMHVpRUZqdGc4Y3c?oc=5",
+          "published_at": "2026-12-06T18:00:11+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZE9wclN6eTIxTW9rVWx3blpEenlRY2xJekVmczhZTHlYcFZDclVHaWVRWWd5SHdQRjBCRmtudjkwakJtYkoyTzQ1cUU2TlloZGNDb1k4TlN6NDdTZ2JwMXlDZjV0UXhVcGZmdUt4dTUzU1dpSndLakoxUVRVNU1ZSUlDeWk1TnpNU0NPbEp3R2VFUmtpaVhZZlR4Mk9BTVHSAaQBQVVfeXFMTmJ6Ulg3WGhnZkQzZFo3TEdDQldQSW1wcENQdUYwN2x4LU45WUx6d2F6RWxnWlBDdzJlVlZPWkRmZkNVWjE2QlU3Y3ViWmVCT1U5aTkxVlZrR1RNUXBnZHZJU3BKNTlBWXQyOUlINTJ4UWVEUjFQUHVBUnZfdm80LVcxRktjVGQwRVNVMWpQeFcxXzRjaUVtaWVaNWlWdkM3cUdtMVQ?oc=5",
+          "published_at": "2026-12-06T16:56:47+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "first_reported_at": "2026-12-06T18:43:00+00:00",
+      "update_count": 1,
+      "updated": true,
+      "coverage_momentum": {
+        "new_sources": 2,
+        "hours": 0.92,
+        "bonus": 6.0
+      },
+      "coverage_history": [
+        {
+          "at": "2026-12-06T21:02:01.378040+00:00",
+          "source_count": 5
+        },
+        {
+          "at": "2026-12-06T21:57:15.190463+00:00",
+          "source_count": 7
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Democrats re-elect Chuck Schumer as US Senate leader",
+            "source": "Financial Times",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ3plTkhwaklBS0dlZDJDVWNkbU5iQ0ZMZ043VWVwR3V6cktCMXJPd3VxRXprMUlxazBGMUp3Q0diYnlJQnZnSVVLdGxSUnVxLTFsXzJubTRNZzZFdEVJaDE0UE1fSEdUeVBtZjZDLVEzb2owMmxleDAtdDYzaVR4bEhFTnE?oc=5",
+            "published_at": "2026-12-01T16:27:30+00:00"
+          },
+          {
+            "title": "Democrats select Chuck Schumer as US Senate majority leader",
+            "source": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XQzBodVNJaDlQUEc5M1UzNlAxS3BHVnV4OFVfcEdrYzM2amtMVkpVeVlsUFVaNzFQRzJSZjFhWHJTaXRCT1FLdlZFMklzakJLc0lqSXRGZmF3VUE?oc=5",
+            "published_at": "2026-12-01T17:29:24+00:00"
+          },
+          {
+            "title": "Schumer reelected as Senate Dem leader",
+            "source": "Axios",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeWxfS2lLS29GMzVJc2JZd05BTi0xVG9XbU9yQk5fYmEwem9abWxKbEtHVWhqRHpEZlpfUk1aNUVnQnRIODNQTWhMb3ZyUVpEZHJJNDV1VWNrT2xOMWJIb2xfOUpWNEo0V2h5MEp2c1pzRG53X0Q3Z3ZjM0RVRWxOZXRfTHRXamFpYnB5aVF3LTB1ZVpiZDZvMFlnOA?oc=5",
+            "published_at": "2026-12-01T18:02:22+00:00"
+          },
+          {
+            "title": "Who is Chuck Schumer, US Senate majority leader?",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcHdDM1ZUY2JoMkZGTUlnZnY1RGZvRVVXQXNVaTIwUjg2OHBkNHYwZDd2UlFkWnp3OEc4dkEtSDIzNnN6RXFsTnc4djBGYTAwMm9UaVN1UWhaSFBlSGpEM0N5ZlpVcHhEcHBITFhLaGtWVi1xelhaTjFUakg3VmpPYnFLMk5vWXY5cDF5cWlObjbSAZYBQVVfeXFMTzd4ZkFjZFJUdW56R3F1NmNPMlJ0MV8xYWZ4T2lIUXV3SDk4d19Cd09vbk50bWZXTy1yeDZ3UVg2N2p6UnJIRFc5TU9samhSaDJrSjBsdkwzdnpfc0JwN2VBSzEwczhzQ2hHcHQ0UDJaSmVJT0tmMDJmVmVWSkZaUThqRTN2enVIRU13b1piZVRwNzBOY3lB?oc=5",
+            "published_at": "2026-12-01T21:20:42+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-01T16:27:30+00:00",
+        "search_query": "senate chuck schumer election",
+        "search_days": 730,
+        "searched_days": null,
+        "search_status": "matched"
       }
     },
     {
@@ -184,10 +257,6 @@
       "update_count": 7,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-06T11:42:08.830094+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-06T12:37:13.681320+00:00",
           "source_count": 1
@@ -231,6 +300,10 @@
         {
           "at": "2026-12-06T21:02:01.378040+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T21:57:15.190463+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -243,94 +316,92 @@
       }
     },
     {
-      "id": "248c54a5a210",
-      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d75/live/ac9cdcb0-f1b2-11f1-99a1-253766e7ad8b.jpg",
-      "category": "World",
+      "id": "10298be2af5b",
+      "title": "Israel’s Eisenkot says he has formed a new government for parliament approval",
+      "summary": "Israel’s Eisenkot says he has formed a new government for parliament approval AP News",
+      "image": "",
+      "category": "Middle East",
       "importance": "Major",
       "background_only": false,
-      "score": 55.3,
-      "published_at": "2026-12-06T18:43:00+00:00",
-      "source_count": 5,
+      "score": 53.9,
+      "published_at": "2026-12-06T21:05:56+00:00",
+      "source_count": 4,
       "reasons": [
         "high-impact event",
-        "5 trusted sources",
-        "rapid cross-source coverage"
+        "3 trusted sources",
+        "broad recent coverage",
+        "2 trusted sources"
       ],
       "sources": [
         {
           "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVFhvaXhBd3BJTURkUlZ5cE4zOE1IbmVBWmFINzNsV2JMb1V2UGFQbk9CNms1YVVPY2hzWF85M2MteTF4TEhnX2ZqOHg3V0g4ZnQ4eWNMY3UzcTN6Z3NGU2gwZkNoaGVfUC1WUW84VWJ2YmtuQ0Fpajd4NFN5N3o5Vl9kUEZDU2t3eUE?oc=5",
-          "published_at": "2026-12-06T18:43:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVZUMmlqNlFOcVJFcUVZS3RKQmdCSFJuaVNib3pkc0hOMVZFVkxHT3F0VWZmZ2JlVGdJdEc0cHNGbXlIdklDcWJDVjJrdVRmaHdDTVdiNV9IdzJlZHA3VVp5UEVlV3kxLTRJcWhtYUgzNW9NNkd5TmZhR3lBUkJnTUJMd1l1T0Nha3JDZ3FtOC1Falk5?oc=5",
-          "published_at": "2026-12-06T18:28:57+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZG90c3BXTENuQ3JyaGNCUHBJYzl1RmMtOFNiVG5JOV8zS0pBZ1gtbXhFaGJzTjVWUGxxUFBBQVRPM044dXhjaGFCZzlZUTVJRjBJeW52Yy1iQmRfb0ZFQ2JvVmtNd2tDbkNHQnlaVmJybU5oaUE2REpFRWlGX0o3UHRSblU?oc=5",
-          "published_at": "2026-12-06T13:22:00+00:00",
-          "paywalled": true
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-06T18:02:44+00:00",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5",
+          "published_at": "2026-12-06T12:08:10+00:00",
           "paywalled": false
         },
         {
           "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZE9wclN6eTIxTW9rVWx3blpEenlRY2xJekVmczhZTHlYcFZDclVHaWVRWWd5SHdQRjBCRmtudjkwakJtYkoyTzQ1cUU2TlloZGNDb1k4TlN6NDdTZ2JwMXlDZjV0UXhVcGZmdUt4dTUzU1dpSndLakoxUVRVNU1ZSUlDeWk1TnpNU0NPbEp3R2VFUmtpaVhZZlR4Mk9BTVHSAaQBQVVfeXFMTmJ6Ulg3WGhnZkQzZFo3TEdDQldQSW1wcENQdUYwN2x4LU45WUx6d2F6RWxnWlBDdzJlVlZPWkRmZkNVWjE2QlU3Y3ViWmVCT1U5aTkxVlZrR1RNUXBnZHZJU3BKNTlBWXQyOUlINTJ4UWVEUjFQUHVBUnZfdm80LVcxRktjVGQwRVNVMWpQeFcxXzRjaUVtaWVaNWlWdkM3cUdtMVQ?oc=5",
-          "published_at": "2026-12-06T16:56:47+00:00",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss",
+          "published_at": "2026-12-06T21:05:56+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Axios",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JZklCUnFmSE5sTklCSTA0Vk1DQU9EMy0zZEZ0bWlySUxEc0F3djFSc2U3MjMweWVRdjlpenBzMEhSREFienRMZEVvZHNPaThJOGV0MzBDaDNETkRVdU9OV3VQdDJvdXBraWtKbERyZmFuRjFGM2V1ZGY0VWJOUQ?oc=5",
+          "published_at": "2026-12-06T19:25:59+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNXy14TkYtVU50S1pnS3FGd2dXNHFSVWo3UkVjdkpaamdRdWtZaUlKTUJpODR0T1pFTXdUWS15RE5UU2RyakNTNk5jc01oMmNSek15bk5WbjdBUU5OVWtZLTgtWUZIaDhKWXdIRUtNZnhwQkNaVjZBWkR6UFd4Yi0yZmhyTXQwcjFiRlJDWXk0QU5rb29OVXZxdUxuZ05fLWJlOHdGTm9KeFVKSEE?oc=5",
+          "published_at": "2026-12-06T19:45:58+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-      "first_reported_at": "2026-12-06T18:43:00+00:00",
-      "update_count": 0,
-      "updated": false,
+      "lead_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5",
+      "first_reported_at": "2026-12-06T19:45:58+00:00",
+      "update_count": 1,
+      "updated": true,
+      "coverage_momentum": {
+        "new_sources": 2,
+        "hours": 0.92,
+        "bonus": 6.0
+      },
       "coverage_history": [
         {
           "at": "2026-12-06T21:02:01.378040+00:00",
-          "source_count": 5
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-06T21:57:15.190463+00:00",
+          "source_count": 4
         }
       ],
       "context": {
         "earlier_reporting": [
           {
-            "title": "Democrats re-elect Chuck Schumer as US Senate leader",
-            "source": "Financial Times",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ3plTkhwaklBS0dlZDJDVWNkbU5iQ0ZMZ043VWVwR3V6cktCMXJPd3VxRXprMUlxazBGMUp3Q0diYnlJQnZnSVVLdGxSUnVxLTFsXzJubTRNZzZFdEVJaDE0UE1fSEdUeVBtZjZDLVEzb2owMmxleDAtdDYzaVR4bEhFTnE?oc=5",
-            "published_at": "2026-12-01T16:27:30+00:00"
-          },
-          {
-            "title": "Democrats select Chuck Schumer as US Senate majority leader",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XQzBodVNJaDlQUEc5M1UzNlAxS3BHVnV4OFVfcEdrYzM2amtMVkpVeVlsUFVaNzFQRzJSZjFhWHJTaXRCT1FLdlZFMklzakJLc0lqSXRGZmF3VUE?oc=5",
-            "published_at": "2026-12-01T17:29:24+00:00"
-          },
-          {
-            "title": "Schumer reelected as Senate Dem leader",
-            "source": "Axios",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeWxfS2lLS29GMzVJc2JZd05BTi0xVG9XbU9yQk5fYmEwem9abWxKbEtHVWhqRHpEZlpfUk1aNUVnQnRIODNQTWhMb3ZyUVpEZHJJNDV1VWNrT2xOMWJIb2xfOUpWNEo0V2h5MEp2c1pzRG53X0Q3Z3ZjM0RVRWxOZXRfTHRXamFpYnB5aVF3LTB1ZVpiZDZvMFlnOA?oc=5",
-            "published_at": "2026-12-01T18:02:22+00:00"
-          },
-          {
-            "title": "Who is Chuck Schumer, US Senate majority leader?",
+            "title": "Eisenkot open to Netanyahu joining Israel’s next government",
             "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcHdDM1ZUY2JoMkZGTUlnZnY1RGZvRVVXQXNVaTIwUjg2OHBkNHYwZDd2UlFkWnp3OEc4dkEtSDIzNnN6RXFsTnc4djBGYTAwMm9UaVN1UWhaSFBlSGpEM0N5ZlpVcHhEcHBITFhLaGtWVi1xelhaTjFUakg3VmpPYnFLMk5vWXY5cDF5cWlObjbSAZYBQVVfeXFMTzd4ZkFjZFJUdW56R3F1NmNPMlJ0MV8xYWZ4T2lIUXV3SDk4d19Cd09vbk50bWZXTy1yeDZ3UVg2N2p6UnJIRFc5TU9samhSaDJrSjBsdkwzdnpfc0JwN2VBSzEwczhzQ2hHcHQ0UDJaSmVJT0tmMDJmVmVWSkZaUThqRTN2enVIRU13b1piZVRwNzBOY3lB?oc=5",
-            "published_at": "2026-12-01T21:20:42+00:00"
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSWJndTBjVU90M3NvOURyOEE4V2NBeW5qbi1ONnF1S2ZpWjE1dE9QTEtnc2lfZmxCX0phZC1aWkw4WXhpNV95d0otelVhTkIxcEtQYTFleTVCaWkxWVNFWXZpU0p0cTdUZ0hMSGIzUHlIVGh6cjI2cnVncEMxM0xTTW5NY05ISndQNjYwR2VlOVJxWVlJWUsyaUxvQVl6WUVMSFU2aktoRzQ1QdIBrwFBVV95cUxQem95MVBFMy1naHV2QVZDMWJmZ25pZ0FVMTljSzFSaTlxN2F2RWJZcWFBMnozWXdLLTZIdzVHV05FaDN5T1B3djdRNElIQTVOYWFYanpPcmZzYVpuZkQzVlpZNV9MNi1EcFZTQ1VEQzMzVm9VRUdaNlZPbkRVbElGZTlVczJHdFMxNkNSekdnNENCQWJoNzVKdFlxQ0Rhank3X21jTVhSX245WTJYZjJz?oc=5",
+            "published_at": "2026-11-08T08:00:00+00:00"
+          },
+          {
+            "title": "Can Netanyahu and Eisenkot form a ‘unity’ government in Israel?",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdkRfYkd0am5DQXFqYVNqQkRQemNTZTJFeThMYlpHUDBGNW4wQUJHQnhPUWpqMy1hS0lKQVJSanJQTHdyaV8xNnZ0M0ZBVVpJaEpOVjNyMWdMYTlDaHBjTE1sVGlVc2tNUW5SbXdJcUlUUTd6NHJvcmpXWmJuNVlCQ3g1QlM4WFJKWjllaUpvcFZRdDE4ak1CM0tXMmlySDY0QkxJX9IBqgFBVV95cUxQNDdzTVBIYW02R3ZNLTMtRVNsdjM0OU1jUFVDT1ZTT2VnaUhFV1dPMFdCRjdZOFJsXzVDTEYycDhJbWhrZXJKdGdXOHExcFBfNGVnWkhaS3NVR0JrRWYyWkFrZWduZ0NzWDEyOV9KWm01RmVkTHp5VkZsaVEtVnc3NEkzdzFqaVdvV3REUWliclJMMzRiendQaFgxS0tBMWpqWXN4MzUzUlhFdw?oc=5",
+            "published_at": "2026-11-15T08:00:00+00:00"
+          },
+          {
+            "title": "Can Israel's Gadi Eisenkot form a government?",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb0Q4V3ZES0lXLWxnaHJIdlNhbHBjcXo2VnRBSVhtVnlIc1ZUbXJ5QjhiaVBmYTcwekxabVhqTGtRYWRPeVpBaTMzQncwSU5nNHhnSC1pSXltamZnYmZNdHU4RklpNlF1alpMeXNXdllfZVc2ZTM0Y1RuM2tfdWVxeUlBblltRmpPNlNXSzEzMnh4djhVU1NvWEZ0OGxOWlU?oc=5",
+            "published_at": "2026-12-02T10:24:03+00:00"
           }
         ],
-        "coverage_from": "2026-12-01T16:27:30+00:00",
-        "search_query": "senate chuck schumer election",
+        "coverage_from": "2026-11-08T08:00:00+00:00",
+        "search_query": "israel eisenkot he",
         "search_days": 730,
-        "searched_days": null,
+        "searched_days": 30,
         "search_status": "matched"
       }
     },
@@ -364,6 +435,10 @@
       "coverage_history": [
         {
           "at": "2026-12-06T21:02:01.378040+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T21:57:15.190463+00:00",
           "source_count": 1
         }
       ],
@@ -414,6 +489,10 @@
         {
           "at": "2026-12-06T21:02:01.378040+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T21:57:15.190463+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -426,74 +505,6 @@
       }
     },
     {
-      "id": "4bc1b260dd05",
-      "title": "Israeli strike kills Hamas’ military chief and 3 others in Gaza",
-      "summary": "Israeli strike kills Hamas’ military chief and 3 others in Gaza AP News",
-      "image": "",
-      "category": "Middle East",
-      "importance": "Major",
-      "background_only": false,
-      "score": 51.9,
-      "published_at": "2026-12-06T16:12:45+00:00",
-      "source_count": 3,
-      "reasons": [
-        "high-impact event",
-        "3 trusted sources",
-        "rapid cross-source coverage"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2g1LVZBTkxrY1ItYlVhXzhDSEZmMVpoRnZXVFpGekk1WWNXekhhandGWG9YbVR3UVpEek5ESE9uNldjUHFfNVZHV3JYa2FGQXVZcF9OWTJQWi0yMjZUZjRZYTJWNVdmWmRWRkozczBSMkJIRDFjSlI1ckVpWE1GU0p3WWNtRmx0YkZoZHVjX01VMWoyOEs5TzlqMGdwYi03VkpiNUZxTV8wbnplaTExTDB6eDFuaDA0?oc=5",
-          "published_at": "2026-12-06T15:07:29+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU09hcl9Ga3JMVDQ0RmFnMU9kdzJNNlBXdnJWWmhsMHdvUzRmVEVHZTh4UVF5VHE2bVNXZXVXSjNqcV9iNnAxSHpSUi1sU25BbHhzdmxFYUtOcmhkTU4xRkwwaS1kYTVZeV9EdVJYaE5lenJud1pHaTdaODRlQWVWOWFtZm55Qy1ROUplTS14SDdtdXBVR1QtOFZjLXlRWXZac1Fua01zdw?oc=5",
-          "published_at": "2026-12-06T14:43:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-06T12:17:02+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU09hcl9Ga3JMVDQ0RmFnMU9kdzJNNlBXdnJWWmhsMHdvUzRmVEVHZTh4UVF5VHE2bVNXZXVXSjNqcV9iNnAxSHpSUi1sU25BbHhzdmxFYUtOcmhkTU4xRkwwaS1kYTVZeV9EdVJYaE5lenJud1pHaTdaODRlQWVWOWFtZm55Qy1ROUplTS14SDdtdXBVR1QtOFZjLXlRWXZac1Fua01zdw?oc=5",
-      "first_reported_at": "2026-12-06T16:12:45+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-06T21:02:01.378040+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Israeli air strike kills Hamas internal security chief in Gaza",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aWXBtVV9ybjU2N1lialNXc0EtYlJQU1NpRWdtcURtY3ZaMVZJcklRNVdpQ0xhcUUzOUhSMzJtUTY3d0FueUpTWEVKVE5QUDVlUTVVeFZNbVFHMWc?oc=5",
-            "published_at": "2026-11-24T08:00:00+00:00"
-          },
-          {
-            "title": "Israeli strike kills senior Hamas security official and family in Gaza City",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSWlhxUzE2OGZrcWhJQVYyUDYxTHFwbXJRdmFiUTdXSzdzVTFzdXlxSC03RndEVktlX3hhRmhwQ25VNk1SdWpvTzN0NzNkb0J0bzY3WExVVXhYWHc?oc=5",
-            "published_at": "2026-11-25T08:00:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-11-24T08:00:00+00:00",
-        "search_query": "israeli hamas gaza strike military",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "matched"
-      }
-    },
-    {
       "id": "713c117604e7",
       "title": "Houthi drone strikes iconic Riyadh tower",
       "summary": "Houthi drone strikes iconic Riyadh tower Al Jazeera",
@@ -502,7 +513,7 @@
       "importance": "Major",
       "background_only": false,
       "score": 51.5,
-      "published_at": "2026-12-06T20:26:28+00:00",
+      "published_at": "2026-12-06T20:31:43+00:00",
       "source_count": 3,
       "reasons": [
         "high-impact event",
@@ -513,7 +524,7 @@
         {
           "name": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5",
-          "published_at": "2026-12-06T16:50:36+00:00",
+          "published_at": "2026-12-06T20:31:43+00:00",
           "paywalled": false
         },
         {
@@ -536,6 +547,10 @@
       "coverage_history": [
         {
           "at": "2026-12-06T21:02:01.378040+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-06T21:57:15.190463+00:00",
           "source_count": 3
         }
       ],
@@ -610,6 +625,10 @@
         {
           "at": "2026-12-06T21:02:01.378040+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T21:57:15.190463+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -637,6 +656,78 @@
         "search_query": "indonesia papua toll",
         "search_days": 730,
         "searched_days": null,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "4bc1b260dd05",
+      "title": "Israeli strike kills Hamas’ military chief and 3 others in Gaza",
+      "summary": "Israeli strike kills Hamas’ military chief and 3 others in Gaza AP News",
+      "image": "",
+      "category": "Middle East",
+      "importance": "Major",
+      "background_only": false,
+      "score": 48.9,
+      "published_at": "2026-12-06T16:12:45+00:00",
+      "source_count": 3,
+      "reasons": [
+        "high-impact event",
+        "3 trusted sources",
+        "broad recent coverage"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2g1LVZBTkxrY1ItYlVhXzhDSEZmMVpoRnZXVFpGekk1WWNXekhhandGWG9YbVR3UVpEek5ESE9uNldjUHFfNVZHV3JYa2FGQXVZcF9OWTJQWi0yMjZUZjRZYTJWNVdmWmRWRkozczBSMkJIRDFjSlI1ckVpWE1GU0p3WWNtRmx0YkZoZHVjX01VMWoyOEs5TzlqMGdwYi03VkpiNUZxTV8wbnplaTExTDB6eDFuaDA0?oc=5",
+          "published_at": "2026-12-06T15:07:29+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU09hcl9Ga3JMVDQ0RmFnMU9kdzJNNlBXdnJWWmhsMHdvUzRmVEVHZTh4UVF5VHE2bVNXZXVXSjNqcV9iNnAxSHpSUi1sU25BbHhzdmxFYUtOcmhkTU4xRkwwaS1kYTVZeV9EdVJYaE5lenJud1pHaTdaODRlQWVWOWFtZm55Qy1ROUplTS14SDdtdXBVR1QtOFZjLXlRWXZac1Fua01zdw?oc=5",
+          "published_at": "2026-12-06T14:43:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-06T12:17:02+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU09hcl9Ga3JMVDQ0RmFnMU9kdzJNNlBXdnJWWmhsMHdvUzRmVEVHZTh4UVF5VHE2bVNXZXVXSjNqcV9iNnAxSHpSUi1sU25BbHhzdmxFYUtOcmhkTU4xRkwwaS1kYTVZeV9EdVJYaE5lenJud1pHaTdaODRlQWVWOWFtZm55Qy1ROUplTS14SDdtdXBVR1QtOFZjLXlRWXZac1Fua01zdw?oc=5",
+      "first_reported_at": "2026-12-06T16:12:45+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-06T21:02:01.378040+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-06T21:57:15.190463+00:00",
+          "source_count": 3
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Israeli air strike kills Hamas internal security chief in Gaza",
+            "source": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aWXBtVV9ybjU2N1lialNXc0EtYlJQU1NpRWdtcURtY3ZaMVZJcklRNVdpQ0xhcUUzOUhSMzJtUTY3d0FueUpTWEVKVE5QUDVlUTVVeFZNbVFHMWc?oc=5",
+            "published_at": "2026-11-24T08:00:00+00:00"
+          },
+          {
+            "title": "Israeli strike kills senior Hamas security official and family in Gaza City",
+            "source": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSWlhxUzE2OGZrcWhJQVYyUDYxTHFwbXJRdmFiUTdXSzdzVTFzdXlxSC03RndEVktlX3hhRmhwQ25VNk1SdWpvTzN0NzNkb0J0bzY3WExVVXhYWHc?oc=5",
+            "published_at": "2026-11-25T08:00:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-11-24T08:00:00+00:00",
+        "search_query": "israeli hamas gaza strike military",
+        "search_days": 730,
+        "searched_days": 30,
         "search_status": "matched"
       }
     },
@@ -670,6 +761,10 @@
       "coverage_history": [
         {
           "at": "2026-12-06T21:02:01.378040+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T21:57:15.190463+00:00",
           "source_count": 1
         }
       ],
@@ -713,6 +808,10 @@
         {
           "at": "2026-12-06T21:02:01.378040+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T21:57:15.190463+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -720,49 +819,49 @@
         "coverage_from": null,
         "search_query": "watch crypto value market",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
     {
-      "id": "a19b1908f998",
-      "title": "NASA launches four astronauts on world’s first crewed lunar mission in half a century",
-      "summary": "NASA launches four astronauts on world’s first crewed lunar mission in half a century DD News",
+      "id": "0fb479dfb66e",
+      "title": "Evidence indicates parts of jet broke off before Palm Beach county crash that killed 9, investigators say",
+      "summary": "Evidence indicates parts of jet broke off before Palm Beach county crash that killed 9, investigators say WINK News",
       "image": "",
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 46.4,
-      "published_at": "2026-12-04T18:22:50+00:00",
+      "score": 47.0,
+      "published_at": "2026-12-04T08:00:00+00:00",
       "source_count": 1,
       "reasons": [
-        "significant public impact",
-        "historic space milestone"
+        "reported fatalities",
+        "significant accident with human impact"
       ],
       "sources": [
         {
-          "name": "DD News",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObjZOQzB5UldnOFhlTnEwTjZScDV4QmVCekdiN2JPcWgzWF85cGdLRTMwSHdMMGhnRU5peU92OWNTeVNCV0xwTi1OWHFrX0c0UWtVb1dORDlmVUV2eWsyV3l5TjFlVWlfbk5GTWFnU0ZJZVlZYjRDSWtMaFJYVktRVjZlSFg1RW9tMC12Vld6cktmdWU1SDRHMHl2azNROF9lRFowdWw3WWhZaFpSM2kw?oc=5",
-          "published_at": "2026-12-04T18:22:50+00:00",
+          "name": "WINK News",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNRFZtb1B4N3dvWUdlWndSYW9Zc2hZcllIeHdjQnZ4by1peWxxajEzYVJrenpYeDB0Mjl5TV8xWUlkMkg1cVhxb2l0RHVMdTlxZG9Ha203QllaU1RLSktfYWdpUGl6a3hLNlN5Wnh0TDJsWG9oQ1JJcHN4QzJIMmk5dU5nazVsTy13X1Z0VjNWMUVYdm1XMDVHS3h4SGRSVlZIZ29ldWlvMXA4NVNYZGJkOWdZczBkRVFseXFDTmhNWVRWeGFxMmdZZDZZVzdyVlRzQzRBV1VzSUpaYXB6cHVJOENUTFBsZ3FtdlJqdlVZTldOVkl6c2drN3BmOG9KSW04bUE?oc=5",
+          "published_at": "2026-12-04T08:00:00+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObjZOQzB5UldnOFhlTnEwTjZScDV4QmVCekdiN2JPcWgzWF85cGdLRTMwSHdMMGhnRU5peU92OWNTeVNCV0xwTi1OWHFrX0c0UWtVb1dORDlmVUV2eWsyV3l5TjFlVWlfbk5GTWFnU0ZJZVlZYjRDSWtMaFJYVktRVjZlSFg1RW9tMC12Vld6cktmdWU1SDRHMHl2azNROF9lRFowdWw3WWhZaFpSM2kw?oc=5",
-      "first_reported_at": "2026-12-04T18:22:50+00:00",
+      "lead_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNRFZtb1B4N3dvWUdlWndSYW9Zc2hZcllIeHdjQnZ4by1peWxxajEzYVJrenpYeDB0Mjl5TV8xWUlkMkg1cVhxb2l0RHVMdTlxZG9Ha203QllaU1RLSktfYWdpUGl6a3hLNlN5Wnh0TDJsWG9oQ1JJcHN4QzJIMmk5dU5nazVsTy13X1Z0VjNWMUVYdm1XMDVHS3h4SGRSVlZIZ29ldWlvMXA4NVNYZGJkOWdZczBkRVFseXFDTmhNWVRWeGFxMmdZZDZZVzdyVlRzQzRBV1VzSUpaYXB6cHVJOENUTFBsZ3FtdlJqdlVZTldOVkl6c2drN3BmOG9KSW04bUE?oc=5",
+      "first_reported_at": "2026-12-04T08:00:00+00:00",
       "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-06T21:02:01.378040+00:00",
+          "at": "2026-12-06T21:57:15.190463+00:00",
           "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "nasa launches astronauts",
+        "search_query": "evidence palm beach crash",
         "search_days": 730,
-        "searched_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -797,6 +896,10 @@
         {
           "at": "2026-12-06T21:02:01.378040+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T21:57:15.190463+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -817,7 +920,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 44.4,
-      "published_at": "2026-12-04T16:40:02+00:00",
+      "published_at": "2026-12-04T06:32:22+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -827,7 +930,7 @@
       "sources": [
         {
           "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVjVJVDZHRS0tWmdTSkpCTzJhWkh5NENHeGlqLVVTbHloYzUwVGJvbHBuWnBPUG9OOWhQMXdTLWwwYjg5cVlHeHlMVFVKeHZrMUJiN0J5MlVzYnd0WERVWW9OZWI4SDViQ0ZGTmo1aWpjVWIyTzRHaXpvNG9mdUlSOEpTaTc4NWpoM0xoYWRmTHA2Z3NPOFVjWFhnS05MZF9acEJuTnhQZW02MnNaRl90RndkTWZGQ3ZKX2k3LW1pby1GN3lCSlNjUkQ4a1JjWWkxSl90X2pCVjFYekZ0MW01N2ZJY3NOTERacGc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVWdtS2hQRThXUmcxUG1wWlhsc2FSWjh5aktidW5OVGRjcUtRTGhZUjBtMndudmowdkJDSTJLZnhzZTlJSEdmdEY0Y0tCMGkzclo5Ml9kS1E0WGpCaE9iSlQ0bFN5UUFDeW0ta29IdmZ2YWpEdW5abHpVMF9wa05nLW5ETjdIbkh2bUhiWDBoUmdQcHpJRHA0QlVZSF96ZlNjX1VjcEU5UW5xeXd1VWJNVEZpcVo3NXot?oc=5",
           "published_at": "2026-12-04T05:55:00+00:00",
           "paywalled": false
         },
@@ -838,13 +941,17 @@
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVjVJVDZHRS0tWmdTSkpCTzJhWkh5NENHeGlqLVVTbHloYzUwVGJvbHBuWnBPUG9OOWhQMXdTLWwwYjg5cVlHeHlMVFVKeHZrMUJiN0J5MlVzYnd0WERVWW9OZWI4SDViQ0ZGTmo1aWpjVWIyTzRHaXpvNG9mdUlSOEpTaTc4NWpoM0xoYWRmTHA2Z3NPOFVjWFhnS05MZF9acEJuTnhQZW02MnNaRl90RndkTWZGQ3ZKX2k3LW1pby1GN3lCSlNjUkQ4a1JjWWkxSl90X2pCVjFYekZ0MW01N2ZJY3NOTERacGc?oc=5",
+      "lead_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVWdtS2hQRThXUmcxUG1wWlhsc2FSWjh5aktidW5OVGRjcUtRTGhZUjBtMndudmowdkJDSTJLZnhzZTlJSEdmdEY0Y0tCMGkzclo5Ml9kS1E0WGpCaE9iSlQ0bFN5UUFDeW0ta29IdmZ2YWpEdW5abHpVMF9wa05nLW5ETjdIbkh2bUhiWDBoUmdQcHpJRHA0QlVZSF96ZlNjX1VjcEU5UW5xeXd1VWJNVEZpcVo3NXot?oc=5",
       "first_reported_at": "2026-12-04T16:40:02+00:00",
       "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-06T21:02:01.378040+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-06T21:57:15.190463+00:00",
           "source_count": 2
         }
       ],
@@ -894,6 +1001,10 @@
         {
           "at": "2026-12-06T21:02:01.378040+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-06T21:57:15.190463+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -903,6 +1014,55 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
+      }
+    },
+    {
+      "id": "da141aea6145",
+      "title": "Ukraine Gains $1.6 Billion Deal With IMF as War Spending Mounts",
+      "summary": "Ukraine Gains $1.6 Billion Deal With IMF as War Spending Mounts Bloomberg",
+      "image": "",
+      "category": "Europe/UK",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 42.0,
+      "published_at": "2026-12-06T14:34:18+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "significant transaction"
+      ],
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa1g3Ujcwb3R2a3dzNWlTRlNJVno3WEc5WEYxNVRpSkt1TWdLNFBqNDV5SHV0VlFkX0xHcy1Qamp3R0NVZjBrM2gxWF80WDNqNnR3RXZyOWI5aWhNN0E3bGgzSnA0T0R4UE5MNE9FU2VIcEZJM2k0ZGVfMWk5NjQzSF9USlQ4X00yMW9ic3E5NzdkZ1dDeHFCOUNxN0dKRUlQM2NDTGp3QkI2UFBCSU1FblpQaw?oc=5",
+          "published_at": "2026-12-06T14:34:18+00:00",
+          "paywalled": true
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa1g3Ujcwb3R2a3dzNWlTRlNJVno3WEc5WEYxNVRpSkt1TWdLNFBqNDV5SHV0VlFkX0xHcy1Qamp3R0NVZjBrM2gxWF80WDNqNnR3RXZyOWI5aWhNN0E3bGgzSnA0T0R4UE5MNE9FU2VIcEZJM2k0ZGVfMWk5NjQzSF9USlQ4X00yMW9ic3E5NzdkZ1dDeHFCOUNxN0dKRUlQM2NDTGp3QkI2UFBCSU1FblpQaw?oc=5",
+      "first_reported_at": "2026-12-06T14:34:18+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-06T21:57:15.190463+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Ukraine and IMF Closing in on Deal to Release $1.7 Billion Loan",
+            "source": "Bloomberg.com",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTi1zcEVnQ0QyQk5peGxrN1RvcGc4cUdwWjFHcEZGRnV2Yy0zc0I3dW1mSG5yeHNqRWdjQlJrbnBOeDd2QnF3N0RsVTd6cFkwdVJPaTNkU2p1d0tFRHcyNzd2WlVGQjJBa2dCUEhKLWN5azBFTGM4UzJlQ21BWWVKazZTYTVaSHBKdHJWa0lHcnI1WF84RXlheTRjU25RRXdvYWdNRkk4cmVrT3VHRUhqeEs1TQ?oc=5",
+            "published_at": "2026-12-03T14:14:05+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-03T14:14:05+00:00",
+        "search_query": "ukraine gains billion war",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
       }
     },
     {
@@ -953,6 +1113,10 @@
       "coverage_history": [
         {
           "at": "2026-12-06T21:02:01.378040+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-06T21:57:15.190463+00:00",
           "source_count": 4
         }
       ],
@@ -1008,6 +1172,10 @@
         {
           "at": "2026-12-06T21:02:01.378040+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T21:57:15.190463+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1050,6 +1218,10 @@
         {
           "at": "2026-12-06T21:02:01.378040+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T21:57:15.190463+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1075,6 +1247,58 @@
       }
     },
     {
+      "id": "141974217c29",
+      "title": "Fire at Russian nuclear research centre kills five, no wider risk reported",
+      "summary": "Fire at Russian nuclear research centre kills five, no wider risk reported Al Jazeera",
+      "image": "",
+      "category": "Europe/UK",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 39.0,
+      "published_at": "2026-12-04T20:10:29+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ3RTRjlyWjI5MkhxNGJENXJKWFB5VHpVQjFiVFNsM0hIaDM2NmZqMEJ4VTNOUmZpWEJYQWtsTDhTRm1uNWotSEpMR0VIVTY3ZExoV3pkOUJMdXBFZ0xKR3k3b1NCSHNKMl91NHpuT2w0Yzg0TmtYWGkzT3I0YVNVOVhEbmlFRUQ3VUVLMnBzdjBxSXdjTlFFX0xmYWU4b3NwQ3pmU0ZYdFbSAa4BQVVfeXFMTnlSRjZvOTdTaGR0UWhOSkV4WVM4VnhPSTVLUnkzNi05U1RiV3MzRnRzYVpVY2NvUU5uOFpYazdBSzdMcDhKOWNMSnp4NkoyVmR6cjlOdWNrMmh5NWFIdTBXNFhrU1pIYTRIUDU5NC1DOUhiVXRGSjk4bkQ5bDNoUXJSSHdnTVFvRmlaWXZKQnJYQmlzcUU3T0RnbUhQc2hLVG55UVk1d0dSeHFiZkdR?oc=5",
+          "published_at": "2026-12-04T20:10:29+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tbUlROWhhVDBPNHBacmtrWTJ2ZE9wRGd2dmwydkdiUHJmbXd3S1NQWUJDWFNuN25tQnRMVHdtQ0d6dGdaajZTMld4bzBCVll6MWJzWWtPYzBpbHc?oc=5",
+          "published_at": "2026-12-04T18:19:52+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ3RTRjlyWjI5MkhxNGJENXJKWFB5VHpVQjFiVFNsM0hIaDM2NmZqMEJ4VTNOUmZpWEJYQWtsTDhTRm1uNWotSEpMR0VIVTY3ZExoV3pkOUJMdXBFZ0xKR3k3b1NCSHNKMl91NHpuT2w0Yzg0TmtYWGkzT3I0YVNVOVhEbmlFRUQ3VUVLMnBzdjBxSXdjTlFFX0xmYWU4b3NwQ3pmU0ZYdFbSAa4BQVVfeXFMTnlSRjZvOTdTaGR0UWhOSkV4WVM4VnhPSTVLUnkzNi05U1RiV3MzRnRzYVpVY2NvUU5uOFpYazdBSzdMcDhKOWNMSnp4NkoyVmR6cjlOdWNrMmh5NWFIdTBXNFhrU1pIYTRIUDU5NC1DOUhiVXRGSjk4bkQ5bDNoUXJSSHdnTVFvRmlaWXZKQnJYQmlzcUU3T0RnbUhQc2hLVG55UVk1d0dSeHFiZkdR?oc=5",
+      "first_reported_at": "2026-12-04T20:10:29+00:00",
+      "update_count": 1,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-12-06T21:02:01.378040+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T21:57:15.190463+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "russian fire nuclear",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
       "id": "0cfc71ce9c4a",
       "title": "President Adama Barrow secures controversial third term in Gambia’s election",
       "summary": "President Adama Barrow secures controversial third term in Gambia’s election AP News",
@@ -1083,7 +1307,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 38.4,
-      "published_at": "2026-12-06T18:59:00+00:00",
+      "published_at": "2026-12-06T19:49:21+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -1093,7 +1317,7 @@
         {
           "name": "AP News",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVkdqVzVaLWhncmk4SVJwRnBGallnbVJrVzZ1X01DOExnN1FXZ0NkQ0FXa0t5aHJiWlNndHM3TEtKOGZzXzNuNVNpZWM4QXJLNzNZc1RNbWdhR056NnFCS0dyWkYzWVJNWDV4VE9fMWkxVktkMGxUSm5ucnNBU2lYbw?oc=5",
-          "published_at": "2026-12-06T18:59:00+00:00",
+          "published_at": "2026-12-06T19:49:21+00:00",
           "paywalled": false
         },
         {
@@ -1105,11 +1329,15 @@
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVkdqVzVaLWhncmk4SVJwRnBGallnbVJrVzZ1X01DOExnN1FXZ0NkQ0FXa0t5aHJiWlNndHM3TEtKOGZzXzNuNVNpZWM4QXJLNzNZc1RNbWdhR056NnFCS0dyWkYzWVJNWDV4VE9fMWkxVktkMGxUSm5ucnNBU2lYbw?oc=5",
       "first_reported_at": "2026-12-06T18:59:00+00:00",
-      "update_count": 0,
-      "updated": false,
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-06T21:02:01.378040+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-06T21:57:15.190463+00:00",
           "source_count": 2
         }
       ],
@@ -1171,6 +1399,10 @@
         {
           "at": "2026-12-06T21:02:01.378040+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T21:57:15.190463+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1183,88 +1415,44 @@
       }
     },
     {
-      "id": "10298be2af5b",
-      "title": "Israel coalition live: Eisenkot reaches agreement to form new government",
-      "summary": "Gadi Eisenkot, leader of the centrist Yashar party, will now seek parliament's approval to unseat Benjamin Netanyahu.",
+      "id": "9cde1108fda2",
+      "title": "Thousands flood Mexico streets in protest over election rules",
+      "summary": "Thousands flood Mexico streets in protest over election rules Reuters",
       "image": "",
-      "category": "Middle East",
+      "category": "World",
       "importance": "Notable",
       "background_only": false,
-      "score": 38.3,
-      "published_at": "2026-12-06T19:45:58+00:00",
-      "source_count": 2,
+      "score": 38.2,
+      "published_at": "2026-12-06T20:35:09+00:00",
+      "source_count": 1,
       "reasons": [
-        "high-impact event",
-        "2 trusted sources"
+        "high-impact event"
       ],
       "sources": [
         {
           "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNXy14TkYtVU50S1pnS3FGd2dXNHFSVWo3UkVjdkpaamdRdWtZaUlKTUJpODR0T1pFTXdUWS15RE5UU2RyakNTNk5jc01oMmNSek15bk5WbjdBUU5OVWtZLTgtWUZIaDhKWXdIRUtNZnhwQkNaVjZBWkR6UFd4Yi0yZmhyTXQwcjFiRlJDWXk0QU5rb29OVXZxdUxuZ05fLWJlOHdGTm9KeFVKSEE?oc=5",
-          "published_at": "2026-12-06T19:45:58+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss",
-          "published_at": "2026-12-06T19:37:35+00:00",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONVNrZFEtSk1hZC1ISHZNZ0xvNUwyeHZ5eGdRQktoR1Fxby1pMnJWMG5NcEh2ckEwVTJXZHIyT21sMXZHWjZXaS13aGY5bTVkODF4ekk1eDJ3amZwdlYyc3NCdGNxRXllMEtmb0w1THpPazh5YVpXaWFHbDJWT0xOeHdGdDlfb1A1NGdUVnMzVWl5ZHh4TzZDVkpqMjJ6WHpneWc3NkJlbFNYY2dFY0E?oc=5",
+          "published_at": "2026-12-06T18:53:58+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss",
-      "first_reported_at": "2026-12-06T19:45:58+00:00",
+      "lead_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONVNrZFEtSk1hZC1ISHZNZ0xvNUwyeHZ5eGdRQktoR1Fxby1pMnJWMG5NcEh2ckEwVTJXZHIyT21sMXZHWjZXaS13aGY5bTVkODF4ekk1eDJ3amZwdlYyc3NCdGNxRXllMEtmb0w1THpPazh5YVpXaWFHbDJWT0xOeHdGdDlfb1A1NGdUVnMzVWl5ZHh4TzZDVkpqMjJ6WHpneWc3NkJlbFNYY2dFY0E?oc=5",
+      "first_reported_at": "2026-12-06T20:35:09+00:00",
       "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-06T21:02:01.378040+00:00",
-          "source_count": 2
+          "at": "2026-12-06T21:57:15.190463+00:00",
+          "source_count": 1
         }
       ],
       "context": {
-        "earlier_reporting": [
-          {
-            "title": "Eisenkot open to Netanyahu joining Israel’s next government",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSWJndTBjVU90M3NvOURyOEE4V2NBeW5qbi1ONnF1S2ZpWjE1dE9QTEtnc2lfZmxCX0phZC1aWkw4WXhpNV95d0otelVhTkIxcEtQYTFleTVCaWkxWVNFWXZpU0p0cTdUZ0hMSGIzUHlIVGh6cjI2cnVncEMxM0xTTW5NY05ISndQNjYwR2VlOVJxWVlJWUsyaUxvQVl6WUVMSFU2aktoRzQ1QdIBrwFBVV95cUxQem95MVBFMy1naHV2QVZDMWJmZ25pZ0FVMTljSzFSaTlxN2F2RWJZcWFBMnozWXdLLTZIdzVHV05FaDN5T1B3djdRNElIQTVOYWFYanpPcmZzYVpuZkQzVlpZNV9MNi1EcFZTQ1VEQzMzVm9VRUdaNlZPbkRVbElGZTlVczJHdFMxNkNSekdnNENCQWJoNzVKdFlxQ0Rhank3X21jTVhSX245WTJYZjJz?oc=5",
-            "published_at": "2026-11-08T08:00:00+00:00"
-          },
-          {
-            "title": "Can Netanyahu and Eisenkot form a ‘unity’ government in Israel?",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdkRfYkd0am5DQXFqYVNqQkRQemNTZTJFeThMYlpHUDBGNW4wQUJHQnhPUWpqMy1hS0lKQVJSanJQTHdyaV8xNnZ0M0ZBVVpJaEpOVjNyMWdMYTlDaHBjTE1sVGlVc2tNUW5SbXdJcUlUUTd6NHJvcmpXWmJuNVlCQ3g1QlM4WFJKWjllaUpvcFZRdDE4ak1CM0tXMmlySDY0QkxJX9IBqgFBVV95cUxQNDdzTVBIYW02R3ZNLTMtRVNsdjM0OU1jUFVDT1ZTT2VnaUhFV1dPMFdCRjdZOFJsXzVDTEYycDhJbWhrZXJKdGdXOHExcFBfNGVnWkhaS3NVR0JrRWYyWkFrZWduZ0NzWDEyOV9KWm01RmVkTHp5VkZsaVEtVnc3NEkzdzFqaVdvV3REUWliclJMMzRiendQaFgxS0tBMWpqWXN4MzUzUlhFdw?oc=5",
-            "published_at": "2026-11-15T08:00:00+00:00"
-          },
-          {
-            "title": "Israel’s Eisenkot secures first coalition partner in bid to form government",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZko5TURpc0NyWmNtX3F2LVpWZkRYQjQxNTdhYVlKRHhfRS0yOXN2V0ZON09NeEVwclpQR0lsTXRCcDQ3ekRueEZXTVd3ZGVUNWNMQXdOWkNYT0tsTHBoaTJHTWU3amlmLTJ3dFp6alJFeVdEelRZQkwzRzhjUmU0ZnhSMUpOYnY1QkpsZkk1OUJGTXg1aTlfNWVKVUkxdWFCcDNvZmxZYW56SjhXVnFEUkpSMVZTTzjSAbwBQVVfeXFMUE1vcDlDZUE5SDRBZ3FiN0pOTlczalZmZ1M1aW04YVRmT1RYTUpEbl9PVm5nZjRlMjZjaDk2b2xjQXdISHd4UzNReXFMMjVCUUwzeURLRVk2ZDRKQWQ1U0dXS0d4ZDZtUFRpTDFjaE0zQjBBeTZqS05LLUstS21CSFhBM0N4VFJHTV9IM0xZM2otS1FmTFFFQmJmTUhKcWN6NDMyeWN6WTJWRGJxRkt1RlZsY0JkZUpSd1JfM0Q?oc=5",
-            "published_at": "2026-11-25T08:00:00+00:00"
-          },
-          {
-            "title": "Israel's Eisenkot reaches deal with left-wing faction as coalition talks gain steam",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQnltOGlBZG16OU1LUGlBS25WVUFhN2VnM0NhWHpzTlVscC1iOE5kdFZnaGhBbmNOdm80b05IQWttZm9MV0liVmZzVE56bXVxSHJXYXBmMktWSVQwZ2hfNmVGdWVJQmp5RkRtS1dXR0wwT0pXX1dFdUM5dDJrUWNTNHVsYjRNWXBWcmx3RTlqQ0ZQNEJWWFVxalA1Z0tkRExSbGJVOWpWX1pMY25aZHB3VnlvTWF0QUNvaElpM0FORVM5a1ZPa05mWDBXQQ?oc=5",
-            "published_at": "2026-11-26T08:00:00+00:00"
-          },
-          {
-            "title": "Israel’s Eisenkot reaches coalition deal with Naftali Bennett, Yair Lapid",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUWdiWVd0SElObS1Bd2ZPOTRraTNHX3ZpYkV3YXU1Tmx4OHdIRFpIQWZVcGtaVUdPR0ZoZXllZ3RERWFOMWVsMXd4c2VTSDFNTzd5cEh2emRtTTRHc3JObFNSSmFaTlozNjJyWlg2aVhQN2JvUVc3bGd1U0pTRnU1RG5IN2EzUXZ0aVNYRjlMTDJ2eEhHSWJITVBoMFpoaGo3RDZNazFHWmM0UlVmTW80RUZ30gG3AUFVX3lxTE9pR21sT05HSjk4RWZyWFJILWpGWjJ2YXNuNWl4b2I1LUg3RjdMZjlYQzNzcmFNaUZrVWJER0VSSy1PV3dhVnB3Zk53b2JESW1MWFRRM0xLQW9pamN2S0NzZ2NPNE9fQjlLN2IyY1I4NWV2Y2V3cW0tMzVLZG9kQlhCRWZhQXl0M2o2NGxIZVFoRG5YQ2xXYzNmOVpzNjNQNFlTeXhJOUV6QmVfVm8zejEwaVhKb05kVQ?oc=5",
-            "published_at": "2026-12-01T21:26:22+00:00"
-          },
-          {
-            "title": "Can Israel's Gadi Eisenkot form a government?",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb0Q4V3ZES0lXLWxnaHJIdlNhbHBjcXo2VnRBSVhtVnlIc1ZUbXJ5QjhiaVBmYTcwekxabVhqTGtRYWRPeVpBaTMzQncwSU5nNHhnSC1pSXltamZnYmZNdHU4RklpNlF1alpMeXNXdllfZVc2ZTM0Y1RuM2tfdWVxeUlBblltRmpPNlNXSzEzMnh4djhVU1NvWEZ0OGxOWlU?oc=5",
-            "published_at": "2026-12-02T10:24:03+00:00"
-          }
-        ],
-        "coverage_from": "2026-11-08T08:00:00+00:00",
-        "search_query": "israel eisenkot coalition",
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "thousands mexico flood protest",
         "search_days": 730,
         "searched_days": 30,
-        "search_status": "matched"
+        "search_status": "searched"
       }
     },
     {
@@ -1296,6 +1484,10 @@
       "coverage_history": [
         {
           "at": "2026-12-06T21:02:01.378040+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T21:57:15.190463+00:00",
           "source_count": 1
         }
       ],
@@ -1342,22 +1534,28 @@
       "published_at": "2026-12-01T21:20:42+00:00"
     },
     {
+      "title": "Eisenkot open to Netanyahu joining Israel’s next government",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSWJndTBjVU90M3NvOURyOEE4V2NBeW5qbi1ONnF1S2ZpWjE1dE9QTEtnc2lfZmxCX0phZC1aWkw4WXhpNV95d0otelVhTkIxcEtQYTFleTVCaWkxWVNFWXZpU0p0cTdUZ0hMSGIzUHlIVGh6cjI2cnVncEMxM0xTTW5NY05ISndQNjYwR2VlOVJxWVlJWUsyaUxvQVl6WUVMSFU2aktoRzQ1QdIBrwFBVV95cUxQem95MVBFMy1naHV2QVZDMWJmZ25pZ0FVMTljSzFSaTlxN2F2RWJZcWFBMnozWXdLLTZIdzVHV05FaDN5T1B3djdRNElIQTVOYWFYanpPcmZzYVpuZkQzVlpZNV9MNi1EcFZTQ1VEQzMzVm9VRUdaNlZPbkRVbElGZTlVczJHdFMxNkNSekdnNENCQWJoNzVKdFlxQ0Rhank3X21jTVhSX245WTJYZjJz?oc=5",
+      "published_at": "2026-11-08T08:00:00+00:00"
+    },
+    {
+      "title": "Can Netanyahu and Eisenkot form a ‘unity’ government in Israel?",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdkRfYkd0am5DQXFqYVNqQkRQemNTZTJFeThMYlpHUDBGNW4wQUJHQnhPUWpqMy1hS0lKQVJSanJQTHdyaV8xNnZ0M0ZBVVpJaEpOVjNyMWdMYTlDaHBjTE1sVGlVc2tNUW5SbXdJcUlUUTd6NHJvcmpXWmJuNVlCQ3g1QlM4WFJKWjllaUpvcFZRdDE4ak1CM0tXMmlySDY0QkxJX9IBqgFBVV95cUxQNDdzTVBIYW02R3ZNLTMtRVNsdjM0OU1jUFVDT1ZTT2VnaUhFV1dPMFdCRjdZOFJsXzVDTEYycDhJbWhrZXJKdGdXOHExcFBfNGVnWkhaS3NVR0JrRWYyWkFrZWduZ0NzWDEyOV9KWm01RmVkTHp5VkZsaVEtVnc3NEkzdzFqaVdvV3REUWliclJMMzRiendQaFgxS0tBMWpqWXN4MzUzUlhFdw?oc=5",
+      "published_at": "2026-11-15T08:00:00+00:00"
+    },
+    {
+      "title": "Can Israel's Gadi Eisenkot form a government?",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb0Q4V3ZES0lXLWxnaHJIdlNhbHBjcXo2VnRBSVhtVnlIc1ZUbXJ5QjhiaVBmYTcwekxabVhqTGtRYWRPeVpBaTMzQncwSU5nNHhnSC1pSXltamZnYmZNdHU4RklpNlF1alpMeXNXdllfZVc2ZTM0Y1RuM2tfdWVxeUlBblltRmpPNlNXSzEzMnh4djhVU1NvWEZ0OGxOWlU?oc=5",
+      "published_at": "2026-12-02T10:24:03+00:00"
+    },
+    {
       "title": "UN chief urges global AI cooperation saying world can't afford 'a race to the bottom on AI safety'",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVFZiWDFYOEI1THJDSkNUek1MV3VXcVFpOWIzLTJZMU1YLVp2bndjWEFGRkVudFZfc29USWpEYlNldnk0ZmxreTFWTWV3Q1lVNmY5UUxwUzM5bmtMcXYzSGNZUHliTXZsWUhySlZ2bkVZajJVaVJDZC12b0ZUSWNiV2tBNE1EVVphNnJNT1pPR2twaU9FSFJlUTZUQTg4RUJ2bVdXaXZrVTJxM2c4ckQ4bw?oc=5",
       "published_at": "2026-09-16T07:00:00+00:00"
-    },
-    {
-      "title": "Israeli air strike kills Hamas internal security chief in Gaza",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aWXBtVV9ybjU2N1lialNXc0EtYlJQU1NpRWdtcURtY3ZaMVZJcklRNVdpQ0xhcUUzOUhSMzJtUTY3d0FueUpTWEVKVE5QUDVlUTVVeFZNbVFHMWc?oc=5",
-      "published_at": "2026-11-24T08:00:00+00:00"
-    },
-    {
-      "title": "Israeli strike kills senior Hamas security official and family in Gaza City",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSWlhxUzE2OGZrcWhJQVYyUDYxTHFwbXJRdmFiUTdXSzdzVTFzdXlxSC03RndEVktlX3hhRmhwQ25VNk1SdWpvTzN0NzNkb0J0bzY3WExVVXhYWHc?oc=5",
-      "published_at": "2026-11-25T08:00:00+00:00"
     },
     {
       "title": "Houthi attack on Riyadh’s PIF Tower injures 11",
@@ -1408,6 +1606,24 @@
       "published_at": "2026-12-02T19:28:33+00:00"
     },
     {
+      "title": "Israeli air strike kills Hamas internal security chief in Gaza",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aWXBtVV9ybjU2N1lialNXc0EtYlJQU1NpRWdtcURtY3ZaMVZJcklRNVdpQ0xhcUUzOUhSMzJtUTY3d0FueUpTWEVKVE5QUDVlUTVVeFZNbVFHMWc?oc=5",
+      "published_at": "2026-11-24T08:00:00+00:00"
+    },
+    {
+      "title": "Israeli strike kills senior Hamas security official and family in Gaza City",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSWlhxUzE2OGZrcWhJQVYyUDYxTHFwbXJRdmFiUTdXSzdzVTFzdXlxSC03RndEVktlX3hhRmhwQ25VNk1SdWpvTzN0NzNkb0J0bzY3WExVVXhYWHc?oc=5",
+      "published_at": "2026-11-25T08:00:00+00:00"
+    },
+    {
+      "title": "Ukraine and IMF Closing in on Deal to Release $1.7 Billion Loan",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTi1zcEVnQ0QyQk5peGxrN1RvcGc4cUdwWjFHcEZGRnV2Yy0zc0I3dW1mSG5yeHNqRWdjQlJrbnBOeDd2QnF3N0RsVTd6cFkwdVJPaTNkU2p1d0tFRHcyNzd2WlVGQjJBa2dCUEhKLWN5azBFTGM4UzJlQ21BWWVKazZTYTVaSHBKdHJWa0lHcnI1WF84RXlheTRjU25RRXdvYWdNRkk4cmVrT3VHRUhqeEs1TQ?oc=5",
+      "published_at": "2026-12-03T14:14:05+00:00"
+    },
+    {
       "title": "Army prepares for firing squad execution of Nidal Hasan as he makes a final Supreme Court appeal",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcWg0WGx0c2xhRmQ4WDN6b3p6MEh0NkIyYU80WjZoZ3U1SlQyT3V6Y0FSdEx3MHVJREFodGN3ZzUwRjBHSEVJVnRYNFBnb2lOUThFV1RVLV9aUG5HQVV5b1FPZTBZOXBjOG1QVEhETEpzZHhQeW8yWmxCSW5hbTZRY3JQWVV2NzVLOGV5RTkyMnotNjc5ZGloTlZlWV9WYVlwRno0bHgxbw?oc=5",
@@ -1450,46 +1666,16 @@
       "published_at": "2026-12-05T17:06:45+00:00"
     },
     {
-      "title": "Eisenkot open to Netanyahu joining Israel’s next government",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSWJndTBjVU90M3NvOURyOEE4V2NBeW5qbi1ONnF1S2ZpWjE1dE9QTEtnc2lfZmxCX0phZC1aWkw4WXhpNV95d0otelVhTkIxcEtQYTFleTVCaWkxWVNFWXZpU0p0cTdUZ0hMSGIzUHlIVGh6cjI2cnVncEMxM0xTTW5NY05ISndQNjYwR2VlOVJxWVlJWUsyaUxvQVl6WUVMSFU2aktoRzQ1QdIBrwFBVV95cUxQem95MVBFMy1naHV2QVZDMWJmZ25pZ0FVMTljSzFSaTlxN2F2RWJZcWFBMnozWXdLLTZIdzVHV05FaDN5T1B3djdRNElIQTVOYWFYanpPcmZzYVpuZkQzVlpZNV9MNi1EcFZTQ1VEQzMzVm9VRUdaNlZPbkRVbElGZTlVczJHdFMxNkNSekdnNENCQWJoNzVKdFlxQ0Rhank3X21jTVhSX245WTJYZjJz?oc=5",
-      "published_at": "2026-11-08T08:00:00+00:00"
-    },
-    {
-      "title": "Can Netanyahu and Eisenkot form a ‘unity’ government in Israel?",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdkRfYkd0am5DQXFqYVNqQkRQemNTZTJFeThMYlpHUDBGNW4wQUJHQnhPUWpqMy1hS0lKQVJSanJQTHdyaV8xNnZ0M0ZBVVpJaEpOVjNyMWdMYTlDaHBjTE1sVGlVc2tNUW5SbXdJcUlUUTd6NHJvcmpXWmJuNVlCQ3g1QlM4WFJKWjllaUpvcFZRdDE4ak1CM0tXMmlySDY0QkxJX9IBqgFBVV95cUxQNDdzTVBIYW02R3ZNLTMtRVNsdjM0OU1jUFVDT1ZTT2VnaUhFV1dPMFdCRjdZOFJsXzVDTEYycDhJbWhrZXJKdGdXOHExcFBfNGVnWkhaS3NVR0JrRWYyWkFrZWduZ0NzWDEyOV9KWm01RmVkTHp5VkZsaVEtVnc3NEkzdzFqaVdvV3REUWliclJMMzRiendQaFgxS0tBMWpqWXN4MzUzUlhFdw?oc=5",
-      "published_at": "2026-11-15T08:00:00+00:00"
-    },
-    {
-      "title": "Israel’s Eisenkot secures first coalition partner in bid to form government",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZko5TURpc0NyWmNtX3F2LVpWZkRYQjQxNTdhYVlKRHhfRS0yOXN2V0ZON09NeEVwclpQR0lsTXRCcDQ3ekRueEZXTVd3ZGVUNWNMQXdOWkNYT0tsTHBoaTJHTWU3amlmLTJ3dFp6alJFeVdEelRZQkwzRzhjUmU0ZnhSMUpOYnY1QkpsZkk1OUJGTXg1aTlfNWVKVUkxdWFCcDNvZmxZYW56SjhXVnFEUkpSMVZTTzjSAbwBQVVfeXFMUE1vcDlDZUE5SDRBZ3FiN0pOTlczalZmZ1M1aW04YVRmT1RYTUpEbl9PVm5nZjRlMjZjaDk2b2xjQXdISHd4UzNReXFMMjVCUUwzeURLRVk2ZDRKQWQ1U0dXS0d4ZDZtUFRpTDFjaE0zQjBBeTZqS05LLUstS21CSFhBM0N4VFJHTV9IM0xZM2otS1FmTFFFQmJmTUhKcWN6NDMyeWN6WTJWRGJxRkt1RlZsY0JkZUpSd1JfM0Q?oc=5",
-      "published_at": "2026-11-25T08:00:00+00:00"
-    },
-    {
-      "title": "Israel's Eisenkot reaches deal with left-wing faction as coalition talks gain steam",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQnltOGlBZG16OU1LUGlBS25WVUFhN2VnM0NhWHpzTlVscC1iOE5kdFZnaGhBbmNOdm80b05IQWttZm9MV0liVmZzVE56bXVxSHJXYXBmMktWSVQwZ2hfNmVGdWVJQmp5RkRtS1dXR0wwT0pXX1dFdUM5dDJrUWNTNHVsYjRNWXBWcmx3RTlqQ0ZQNEJWWFVxalA1Z0tkRExSbGJVOWpWX1pMY25aZHB3VnlvTWF0QUNvaElpM0FORVM5a1ZPa05mWDBXQQ?oc=5",
-      "published_at": "2026-11-26T08:00:00+00:00"
-    },
-    {
-      "title": "Israel’s Eisenkot reaches coalition deal with Naftali Bennett, Yair Lapid",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUWdiWVd0SElObS1Bd2ZPOTRraTNHX3ZpYkV3YXU1Tmx4OHdIRFpIQWZVcGtaVUdPR0ZoZXllZ3RERWFOMWVsMXd4c2VTSDFNTzd5cEh2emRtTTRHc3JObFNSSmFaTlozNjJyWlg2aVhQN2JvUVc3bGd1U0pTRnU1RG5IN2EzUXZ0aVNYRjlMTDJ2eEhHSWJITVBoMFpoaGo3RDZNazFHWmM0UlVmTW80RUZ30gG3AUFVX3lxTE9pR21sT05HSjk4RWZyWFJILWpGWjJ2YXNuNWl4b2I1LUg3RjdMZjlYQzNzcmFNaUZrVWJER0VSSy1PV3dhVnB3Zk53b2JESW1MWFRRM0xLQW9pamN2S0NzZ2NPNE9fQjlLN2IyY1I4NWV2Y2V3cW0tMzVLZG9kQlhCRWZhQXl0M2o2NGxIZVFoRG5YQ2xXYzNmOVpzNjNQNFlTeXhJOUV6QmVfVm8zejEwaVhKb05kVQ?oc=5",
-      "published_at": "2026-12-01T21:26:22+00:00"
-    },
-    {
-      "title": "Can Israel's Gadi Eisenkot form a government?",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb0Q4V3ZES0lXLWxnaHJIdlNhbHBjcXo2VnRBSVhtVnlIc1ZUbXJ5QjhiaVBmYTcwekxabVhqTGtRYWRPeVpBaTMzQncwSU5nNHhnSC1pSXltamZnYmZNdHU4RklpNlF1alpMeXNXdllfZVc2ZTM0Y1RuM2tfdWVxeUlBblltRmpPNlNXSzEzMnh4djhVU1NvWEZ0OGxOWlU?oc=5",
-      "published_at": "2026-12-02T10:24:03+00:00"
-    },
-    {
       "title": "Houthi drone strikes iconic Riyadh tower",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWxDTzZ2V0FTbUVXbktHTUZsRmpKc1BPcHVDMHVGdGNmZUs0aXNzSzJVdGlJeUJaQjBqZVVIYllBMkFfbWNpTzdvWEsxMEtPVy1kdlEzOFo2YWlzM2duTmxEZDYyRGpIWmktSjBKMUw4WGgyTU5tZ05aQ2xKMUlNYXN4MTMzSlNU0gGOAUFVX3lxTFA0emkxV3JOM0J5QzhFUTV3TmhaLXAtNnJsMEQ5LUprUlhHM3JFa2haWUxUZVhwbDBjUk4xYnBXMFhLZWhFeXFlNWU4RlhvVHNpMk1sY2p5VllFN0Iyd2ZWci1GZ1UyVWVjakNqRWUyMDhkdzBrSE5GclJkcjc2M0NGTUplVV9RQzdlVUJwVXc?oc=5",
       "published_at": "2026-12-06T20:26:28+00:00"
+    },
+    {
+      "title": "President Adama Barrow secures controversial third term in Gambia’s election",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVkdqVzVaLWhncmk4SVJwRnBGallnbVJrVzZ1X01DOExnN1FXZ0NkQ0FXa0t5aHJiWlNndHM3TEtKOGZzXzNuNVNpZWM4QXJLNzNZc1RNbWdhR056NnFCS0dyWkYzWVJNWDV4VE9fMWkxVktkMGxUSm5ucnNBU2lYbw?oc=5",
+      "published_at": "2026-12-06T19:49:21+00:00"
     },
     {
       "title": "Israel coalition live: Eisenkot reaches agreement to form new government",
@@ -1498,10 +1684,10 @@
       "published_at": "2026-12-06T19:37:35+00:00"
     },
     {
-      "title": "President Adama Barrow secures controversial third term in Gambia’s election",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVkdqVzVaLWhncmk4SVJwRnBGallnbVJrVzZ1X01DOExnN1FXZ0NkQ0FXa0t5aHJiWlNndHM3TEtKOGZzXzNuNVNpZWM4QXJLNzNZc1RNbWdhR056NnFCS0dyWkYzWVJNWDV4VE9fMWkxVktkMGxUSm5ucnNBU2lYbw?oc=5",
-      "published_at": "2026-12-06T18:59:00+00:00"
+      "title": "Thousands flood Mexico streets in protest over election rules",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONVNrZFEtSk1hZC1ISHZNZ0xvNUwyeHZ5eGdRQktoR1Fxby1pMnJWMG5NcEh2ckEwVTJXZHIyT21sMXZHWjZXaS13aGY5bTVkODF4ekk1eDJ3amZwdlYyc3NCdGNxRXllMEtmb0w1THpPazh5YVpXaWFHbDJWT0xOeHdGdDlfb1A1NGdUVnMzVWl5ZHh4TzZDVkpqMjJ6WHpneWc3NkJlbFNYY2dFY0E?oc=5",
+      "published_at": "2026-12-06T18:53:58+00:00"
     },
     {
       "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
@@ -1522,6 +1708,12 @@
       "published_at": "2026-12-06T14:43:00+00:00"
     },
     {
+      "title": "Ukraine Gains $1.6 Billion Deal With IMF as War Spending Mounts",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa1g3Ujcwb3R2a3dzNWlTRlNJVno3WEc5WEYxNVRpSkt1TWdLNFBqNDV5SHV0VlFkX0xHcy1Qamp3R0NVZjBrM2gxWF80WDNqNnR3RXZyOWI5aWhNN0E3bGgzSnA0T0R4UE5MNE9FU2VIcEZJM2k0ZGVfMWk5NjQzSF9USlQ4X00yMW9ic3E5NzdkZ1dDeHFCOUNxN0dKRUlQM2NDTGp3QkI2UFBCSU1FblpQaw?oc=5",
+      "published_at": "2026-12-06T14:34:18+00:00"
+    },
+    {
       "title": "Senator Chuck Schumer Won’t Seek Re-Election in 2028, NYT Says",
       "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS0ZTYmtZUGRFX0RSY3o0LUxoY3dtbUJMeXkzNEdlVld3NXQ4Rnh2ZUJpMGw5eUF3bGtrc2xxQlFlWEp6UXJQWjAzak80VHV6OEdaVDdkckNpTjhpRUdkdkc1Tl82WVVSZFpIekZiMFhtanRWNDlzOER2eVhUX3VoVkIyRUoxVks4M1NfdlVSQ2JDNkE0eW1mRVBWLUtpQWwxOTFzcl9hZnpMRlREVXhxb0hB?oc=5",
@@ -1538,6 +1730,12 @@
       "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObV96Q2NMOG9hODkwcFpFc0hZZlJzYVFmRDV4WUxER1IzMlQ0STFMc0ZnczZIQ0NrZTY3MXRFamd1UUJBc3RUYWdXMmY0VU9IOXdOOGVFSUwyZTV6OG81TVRLbHBKTlRxRmZweEdncTJxOFNINUZuN2hWenZMUE5LMDRoR0Z4ZnFEQ1V6elEtOXdQT1VxWjBka2JuOTFZVk1aNkdZbk9UTHRoamJBa2NtNENSMWZoZw?oc=5",
       "published_at": "2026-12-06T12:15:19+00:00"
+    },
+    {
+      "title": "Israel’s Eisenkot says he has formed a new government for parliament approval",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5",
+      "published_at": "2026-12-06T12:08:10+00:00"
     },
     {
       "title": "Chuck Schumer will not seek reelection in 2028 after bid to oust him as Senate Democratic leader",
@@ -2048,6 +2246,12 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcHlEd2FPY3lCZmZsSlM5dGdVMXV0Uk9zLUNOLXFINUttNWRnVW9zdDZkdDZ2R1hTTkdVY2l6cjRFWlJLN1BwQlFoUms4M3pyZUhzY1RtY2Z5bjhEbHhVM21FSVJyZmdtb2JnN1Mya2wwN2huam9pSkdkXzhWalVrQkdYalMxYXlUa3UwYTIxVldRUjh5X3BzRWhVTHB0NFVKWm10M1N6QQ?oc=5",
       "published_at": "2026-12-01T22:25:42+00:00"
+    },
+    {
+      "title": "Israel’s Eisenkot reaches coalition deal with Naftali Bennett, Yair Lapid",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUWdiWVd0SElObS1Bd2ZPOTRraTNHX3ZpYkV3YXU1Tmx4OHdIRFpIQWZVcGtaVUdPR0ZoZXllZ3RERWFOMWVsMXd4c2VTSDFNTzd5cEh2emRtTTRHc3JObFNSSmFaTlozNjJyWlg2aVhQN2JvUVc3bGd1U0pTRnU1RG5IN2EzUXZ0aVNYRjlMTDJ2eEhHSWJITVBoMFpoaGo3RDZNazFHWmM0UlVmTW80RUZ30gG3AUFVX3lxTE9pR21sT05HSjk4RWZyWFJILWpGWjJ2YXNuNWl4b2I1LUg3RjdMZjlYQzNzcmFNaUZrVWJER0VSSy1PV3dhVnB3Zk53b2JESW1MWFRRM0xLQW9pamN2S0NzZ2NPNE9fQjlLN2IyY1I4NWV2Y2V3cW0tMzVLZG9kQlhCRWZhQXl0M2o2NGxIZVFoRG5YQ2xXYzNmOVpzNjNQNFlTeXhJOUV6QmVfVm8zejEwaVhKb05kVQ?oc=5",
+      "published_at": "2026-12-01T21:26:22+00:00"
     },
     {
       "title": "Heavy rain pummels California in US as millions face flood risk",
@@ -3016,6 +3220,12 @@
       "published_at": "2026-11-26T08:07:42+00:00"
     },
     {
+      "title": "Israel's Eisenkot reaches deal with left-wing faction as coalition talks gain steam",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQnltOGlBZG16OU1LUGlBS25WVUFhN2VnM0NhWHpzTlVscC1iOE5kdFZnaGhBbmNOdm80b05IQWttZm9MV0liVmZzVE56bXVxSHJXYXBmMktWSVQwZ2hfNmVGdWVJQmp5RkRtS1dXR0wwT0pXX1dFdUM5dDJrUWNTNHVsYjRNWXBWcmx3RTlqQ0ZQNEJWWFVxalA1Z0tkRExSbGJVOWpWX1pMY25aZHB3VnlvTWF0QUNvaElpM0FORVM5a1ZPa05mWDBXQQ?oc=5",
+      "published_at": "2026-11-26T08:00:00+00:00"
+    },
+    {
       "title": "Thirteen dead as mine disaster highlights illegal hunt for gold",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cmde1zr0nlyro?at_medium=RSS&at_campaign=rss",
@@ -3206,6 +3416,12 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTlpJSC1pNHl1UjQwXzUwV0dtUnl6dElWcENYSkVPVFFKeWo1QkFEU1BfRHFDa2psOGhCWk5uNmNmb1B1aC04TWh2dU15WkNKbHFSeWtqOHJMLWlQQXRVbkZpeGlzaXI1Z2RfNVJMYkxkVGpPQ1RRSVRzMWJhY2pJek1yNi1kb1FpNUxDNVhyNkY3WjNnZ3B5aXQ5aTdhaDlHMEN1b2FhbGlmcmpYZ1B6QzYyem9ibW9mNzQ00gHAAUFVX3lxTE9aWjVRYVc5TnlPYm45bm96UnVlS0hhd095aGw2S1BSS2Vjaml6Q3U4RHpMWWZzb1VlSEZiWjczMEhoeDNMYjdMb3RTU25ZOGhLQ1N3V0doenJXTDZtZjFzeVNrd1g3R0JnWEVVVlItbDcwWGVOTFZKczNESUFkTmdwNlhJRGV0QlV2ajJhVXBJTUJTTDlNUHc1TlBRbTNiYmtkOVFYVXhaZUNvMWNIakh1QnZ5OGRwVF9TWW9nNi1vMw?oc=5",
       "published_at": "2026-11-25T08:14:44+00:00"
+    },
+    {
+      "title": "Israel’s Eisenkot secures first coalition partner in bid to form government",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZko5TURpc0NyWmNtX3F2LVpWZkRYQjQxNTdhYVlKRHhfRS0yOXN2V0ZON09NeEVwclpQR0lsTXRCcDQ3ekRueEZXTVd3ZGVUNWNMQXdOWkNYT0tsTHBoaTJHTWU3amlmLTJ3dFp6alJFeVdEelRZQkwzRzhjUmU0ZnhSMUpOYnY1QkpsZkk1OUJGTXg1aTlfNWVKVUkxdWFCcDNvZmxZYW56SjhXVnFEUkpSMVZTTzjSAbwBQVVfeXFMUE1vcDlDZUE5SDRBZ3FiN0pOTlczalZmZ1M1aW04YVRmT1RYTUpEbl9PVm5nZjRlMjZjaDk2b2xjQXdISHd4UzNReXFMMjVCUUwzeURLRVk2ZDRKQWQ1U0dXS0d4ZDZtUFRpTDFjaE0zQjBBeTZqS05LLUstS21CSFhBM0N4VFJHTV9IM0xZM2otS1FmTFFFQmJmTUhKcWN6NDMyeWN6WTJWRGJxRkt1RlZsY0JkZUpSd1JfM0Q?oc=5",
+      "published_at": "2026-11-25T08:00:00+00:00"
     },
     {
       "title": "Bangladesh raises minimum wage for garment workers after weeks of protests",
@@ -3884,11 +4100,47 @@
     "1ebc4fd81528": {
       "version": 4,
       "query": "watch crypto value market",
-      "at": "2026-12-06T21:02:01.378040+00:00",
+      "at": "2026-12-06T21:57:15.190463+00:00",
       "stage": 3,
       "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "af20b1b2026f": {
+      "version": 4,
+      "query": "lawyers suing nvidia",
+      "at": "2026-12-06T21:57:15.190463+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "0fb479dfb66e": {
+      "version": 4,
+      "query": "evidence palm beach crash",
+      "at": "2026-12-06T21:57:15.190463+00:00",
+      "stage": 1,
+      "matched": false,
       "exhausted": false,
-      "searched_days": 365
+      "searched_days": 30
+    },
+    "da141aea6145": {
+      "version": 4,
+      "query": "ukraine gains billion war",
+      "at": "2026-12-06T21:57:15.190463+00:00",
+      "stage": 0,
+      "matched": true,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "9cde1108fda2": {
+      "version": 4,
+      "query": "thousands mexico flood protest",
+      "at": "2026-12-06T21:57:15.190463+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
     },
     "ffc40ec30d3e": {
       "version": 4,
@@ -4191,15 +4443,6 @@
       "version": 4,
       "query": "incumbent barrow gambia",
       "at": "2026-12-05T23:36:58.531136+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "af20b1b2026f": {
-      "version": 4,
-      "query": "lawyers suing nvidia",
-      "at": "2026-12-05T21:47:25.509498+00:00",
       "stage": 3,
       "matched": false,
       "exhausted": true,
