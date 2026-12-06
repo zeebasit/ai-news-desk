@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T05:02:09.732741+00:00",
+  "generated_at": "2026-12-06T05:57:00.092771+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -31,10 +31,6 @@
       "update_count": 6,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-05T19:57:17.334652+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-05T20:52:22.532048+00:00",
           "source_count": 1
@@ -77,6 +73,10 @@
         },
         {
           "at": "2026-12-06T05:02:09.732741+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T05:57:00.092771+00:00",
           "source_count": 1
         }
       ],
@@ -126,10 +126,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-05T19:57:17.334652+00:00",
-          "source_count": 4
-        },
-        {
           "at": "2026-12-05T20:52:22.532048+00:00",
           "source_count": 1
         },
@@ -172,6 +168,10 @@
         {
           "at": "2026-12-06T05:02:09.732741+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T05:57:00.092771+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -179,7 +179,100 @@
         "coverage_from": null,
         "search_query": "russian fire nuclear",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "ffc40ec30d3e",
+      "title": "Was it a Russian nuclear accident? Sarov blast killed 5; officials say radiation is normal",
+      "summary": "Was it a Russian nuclear accident? Sarov blast killed 5; officials say radiation is normal Nacionale",
+      "image": "",
+      "category": "Europe/UK",
+      "importance": "Major",
+      "background_only": false,
+      "score": 65.8,
+      "published_at": "2026-12-04T15:47:37+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "Aktualita.co",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbUt4eFBVR014M1ZoTzE1ZVc0Ry1WaUdUQlpVN0hiM0JTSHBiakY4cTBOeE44ekNZLXFLWlZsMWF0bUpWdEpENE5ic1ZZT1BMSGlDNGEzdzdIVW8xNmhtTWQxOU1nQl93WkZNWXE0Z0xybGZHT1JFZUN2Mi1lMnlKdHVma1JlcEpEbkpSUjlB?oc=5",
+          "published_at": "2026-12-04T15:47:37+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Nacionale",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMHRvZUJBUUdJRlJRQTdEa1dqZml4d096UW1xTEpSZVRfeDVBTVRQYUtSaHlsYkxSUElSa1F4UUJCUWxkT3ctRFBPYU5ESFp5OHlZTEZTZzU5VVZaa0ZvTFJVaTREVXNkZjdzT2JpVDFjNS1EV0R2NXZ5b01fdG9seVNZTGRVNEYtRmYyYUhsRndOd1Q5Q3JIOVJvdTQ1ZlE?oc=5",
+          "published_at": "2026-12-04T09:31:04+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMHRvZUJBUUdJRlJRQTdEa1dqZml4d096UW1xTEpSZVRfeDVBTVRQYUtSaHlsYkxSUElSa1F4UUJCUWxkT3ctRFBPYU5ESFp5OHlZTEZTZzU5VVZaa0ZvTFJVaTREVXNkZjdzT2JpVDFjNS1EV0R2NXZ5b01fdG9seVNZTGRVNEYtRmYyYUhsRndOd1Q5Q3JIOVJvdTQ1ZlE?oc=5",
+      "first_reported_at": "2026-12-04T09:31:04+00:00",
+      "update_count": 5,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-12-05T20:52:22.532048+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-05T20:54:56.257530+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-05T21:47:25.509498+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-05T22:42:19.005578+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-05T23:36:58.531136+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T00:32:23.116880+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-06T01:27:04.525015+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-06T02:17:03.839101+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T03:12:00.847523+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-06T04:07:10.772931+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T05:02:09.732741+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T05:57:00.092771+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "russian sarov accident explosion",
+        "search_days": 730,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -213,10 +306,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-05T19:57:17.334652+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-05T20:52:22.532048+00:00",
           "source_count": 1
         },
@@ -258,6 +347,10 @@
         },
         {
           "at": "2026-12-06T05:02:09.732741+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T05:57:00.092771+00:00",
           "source_count": 1
         }
       ],
@@ -266,120 +359,68 @@
         "coverage_from": null,
         "search_query": "russian explosion dead",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
     {
-      "id": "ffc40ec30d3e",
-      "title": "Was it a Russian nuclear accident? Sarov blast killed 5; officials say radiation is normal",
-      "summary": "Was it a Russian nuclear accident? Sarov blast killed 5; officials say radiation is normal Nacionale",
+      "id": "319b5a26cd9c",
+      "title": "An AI safety expert warned 2027 could be worse than Covid; now a Microsoft researcher reveals how AI insi",
+      "summary": "An AI safety expert warned 2027 could be worse than Covid; now a Microsoft researcher reveals how AI insi The Times of India",
       "image": "",
-      "category": "Europe/UK",
+      "category": "Tech",
       "importance": "Major",
       "background_only": false,
-      "score": 65.2,
-      "published_at": "2026-12-04T09:31:04+00:00",
+      "score": 56.3,
+      "published_at": "2026-12-03T09:49:00+00:00",
       "source_count": 1,
       "reasons": [
         "high-impact event",
-        "reported fatalities",
-        "significant accident with human impact"
+        "frontier AI safety development"
       ],
       "sources": [
         {
-          "name": "Nacionale",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMHRvZUJBUUdJRlJRQTdEa1dqZml4d096UW1xTEpSZVRfeDVBTVRQYUtSaHlsYkxSUElSa1F4UUJCUWxkT3ctRFBPYU5ESFp5OHlZTEZTZzU5VVZaa0ZvTFJVaTREVXNkZjdzT2JpVDFjNS1EV0R2NXZ5b01fdG9seVNZTGRVNEYtRmYyYUhsRndOd1Q5Q3JIOVJvdTQ1ZlE?oc=5",
-          "published_at": "2026-12-04T09:31:04+00:00",
+          "name": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxObk4wS3Z2OWtVTXE2RVdsWFlnb2dQbDZoZU1Lak5Nak05YUI5STNYQkVTM01OOVhkT3lHOElEWlVKa1NVbWJvajY1amQtbm8yQU95a3RaWk5FSlgzX1pXam9uWW13TU1PYWNoTVNDdWVhZ0JTUmpxSjRxYkhYbHBrdnlZTHdoQmN3MXY5MGpuelY0Ykp0UXVLLUI0bkNwUGE5UUN5YWhtVzZJY2l6RExZZGo2VUxkazlHV09sdVlIalllR1N4NjBWQTZWendvWXB0QUdHZWxQdHNvMWxlcFRDUV9nS2VNNzQyUVpIVV9MeEI2ZTZEeGZWRXNQd1JwUW96QkhNelkyb0hkUnpybHJsNjB0U2JYdVBXT1JfU0Z5cTgyRi1ETWhPN3VrdFNUQdIBswJBVV95cUxNa1pTblJZVklGajNqMTdVTXVHQ2liNXNBOEJpNXNQQzA5Rlh3VWtrYnkwQTU5WkprS0dnNEhPN1JrMmxKdHNVcjhnTzY5WHNCT1lnbHlWQmNuWTFSRGFjWkVvZ0FUMlo5ZWVpVzUxUGJNR1l6dWpoUy1OTFlBbm9HcUVXR0IzRVN6MkxFQlRJMzVBeHB2YWozTTlNeFZLSnd1ZmVvbndQUThlNENjNFUzOHp5UVJkRDhJYzNGX21pM09HZzJfZjg3NHloMUZVNWc5ZlVXVE1DZFkwRkNLaFVXaVJfZzVKSXlqczlheU02NFhnMDNqLUt3T0JiT3J3WXpnQVh5Q2RyMGRNTnVxWkQzTXhldjZpVmVKTUl2TTRCSmYyU21PSFdFMkQ3MHBnX205Y0Y0?oc=5",
+          "published_at": "2026-12-03T09:49:00+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMHRvZUJBUUdJRlJRQTdEa1dqZml4d096UW1xTEpSZVRfeDVBTVRQYUtSaHlsYkxSUElSa1F4UUJCUWxkT3ctRFBPYU5ESFp5OHlZTEZTZzU5VVZaa0ZvTFJVaTREVXNkZjdzT2JpVDFjNS1EV0R2NXZ5b01fdG9seVNZTGRVNEYtRmYyYUhsRndOd1Q5Q3JIOVJvdTQ1ZlE?oc=5",
-      "first_reported_at": "2026-12-04T09:31:04+00:00",
-      "update_count": 4,
+      "lead_url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxObk4wS3Z2OWtVTXE2RVdsWFlnb2dQbDZoZU1Lak5Nak05YUI5STNYQkVTM01OOVhkT3lHOElEWlVKa1NVbWJvajY1amQtbm8yQU95a3RaWk5FSlgzX1pXam9uWW13TU1PYWNoTVNDdWVhZ0JTUmpxSjRxYkhYbHBrdnlZTHdoQmN3MXY5MGpuelY0Ykp0UXVLLUI0bkNwUGE5UUN5YWhtVzZJY2l6RExZZGo2VUxkazlHV09sdVlIalllR1N4NjBWQTZWendvWXB0QUdHZWxQdHNvMWxlcFRDUV9nS2VNNzQyUVpIVV9MeEI2ZTZEeGZWRXNQd1JwUW96QkhNelkyb0hkUnpybHJsNjB0U2JYdVBXT1JfU0Z5cTgyRi1ETWhPN3VrdFNUQdIBswJBVV95cUxNa1pTblJZVklGajNqMTdVTXVHQ2liNXNBOEJpNXNQQzA5Rlh3VWtrYnkwQTU5WkprS0dnNEhPN1JrMmxKdHNVcjhnTzY5WHNCT1lnbHlWQmNuWTFSRGFjWkVvZ0FUMlo5ZWVpVzUxUGJNR1l6dWpoUy1OTFlBbm9HcUVXR0IzRVN6MkxFQlRJMzVBeHB2YWozTTlNeFZLSnd1ZmVvbndQUThlNENjNFUzOHp5UVJkRDhJYzNGX21pM09HZzJfZjg3NHloMUZVNWc5ZlVXVE1DZFkwRkNLaFVXaVJfZzVKSXlqczlheU02NFhnMDNqLUt3T0JiT3J3WXpnQVh5Q2RyMGRNTnVxWkQzTXhldjZpVmVKTUl2TTRCSmYyU21PSFdFMkQ3MHBnX205Y0Y0?oc=5",
+      "first_reported_at": "2026-12-03T09:49:00+00:00",
+      "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-05T19:57:17.334652+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-05T20:52:22.532048+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-05T20:54:56.257530+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-05T21:47:25.509498+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-05T22:42:19.005578+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-05T23:36:58.531136+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T00:32:23.116880+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-06T01:27:04.525015+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-06T02:17:03.839101+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T03:12:00.847523+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-06T04:07:10.772931+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T05:02:09.732741+00:00",
+          "at": "2026-12-06T05:57:00.092771+00:00",
           "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "russian sarov accident explosion",
+        "search_query": "ai covid microsoft safety",
         "search_days": 730,
-        "searched_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
     {
       "id": "81a9a7d37ad2",
-      "title": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports",
-      "summary": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports Reuters",
-      "image": "",
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b9ca/live/5e135f40-f06f-11f1-b723-01dcedbb92b1.jpg",
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 63.0,
-      "published_at": "2026-12-05T11:19:20+00:00",
-      "source_count": 2,
+      "score": 55.6,
+      "published_at": "2026-12-05T06:05:38+00:00",
+      "source_count": 1,
       "reasons": [
         "reported fatalities",
-        "significant accident with human impact",
-        "2 trusted sources"
+        "significant accident with human impact"
       ],
       "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGF5YWIwZkM4anVSVjZTVWx0eS15UF9PX0hwT3QtUlR4bHFjQXJrdlNWSkhtejNLMWxraHpPZF9pMEpqQ2tLY2VET2VWTjVPMllVZWQ3ZURPaWxBMWZBY0M5RUFncVdqeXJmWUJTcVJFSm1WTTlRM09jdXZ4c3RDWVI2M2dTWGRhNmREancydVVrckxSVGZyWlFWNC13VW1LcmZGRHFlQ1VZQkhISWZoaWFFdFFFYXM?oc=5",
-          "published_at": "2026-12-05T11:19:20+00:00",
-          "paywalled": false
-        },
         {
           "name": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
@@ -387,15 +428,11 @@
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGF5YWIwZkM4anVSVjZTVWx0eS15UF9PX0hwT3QtUlR4bHFjQXJrdlNWSkhtejNLMWxraHpPZF9pMEpqQ2tLY2VET2VWTjVPMllVZWQ3ZURPaWxBMWZBY0M5RUFncVdqeXJmWUJTcVJFSm1WTTlRM09jdXZ4c3RDWVI2M2dTWGRhNmREancydVVrckxSVGZyWlFWNC13VW1LcmZGRHFlQ1VZQkhISWZoaWFFdFFFYXM?oc=5",
+      "lead_url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
       "first_reported_at": "2026-12-05T04:42:38+00:00",
-      "update_count": 6,
-      "updated": false,
+      "update_count": 7,
+      "updated": true,
       "coverage_history": [
-        {
-          "at": "2026-12-05T19:57:17.334652+00:00",
-          "source_count": 3
-        },
         {
           "at": "2026-12-05T20:52:22.532048+00:00",
           "source_count": 3
@@ -439,15 +476,68 @@
         {
           "at": "2026-12-06T05:02:09.732741+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-06T05:57:00.092771+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "truck china fujian fire",
+        "search_query": "highway china fire",
         "search_days": 730,
-        "searched_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
+      }
+    },
+    {
+      "id": "80df20f0cf85",
+      "title": "Narayan brings AI safety warnings to Burnham as advisers rework UK government plans",
+      "summary": "Narayan brings AI safety warnings to Burnham as advisers rework UK government plans Superpower Daily",
+      "image": "",
+      "category": "Tech",
+      "importance": "Major",
+      "background_only": false,
+      "score": 55.3,
+      "published_at": "2026-12-04T19:01:02+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "frontier AI safety development"
+      ],
+      "sources": [
+        {
+          "name": "Superpower Daily",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRkVkYXBHTW9GU3NTdFhGRE94bmhFMzhVcjUwdFFVY0NBREpjTk1wU0NLTVQ0dU4yMDBkZUJUUXpMbXNHbm1KLTNib0hwc2R1NFpfX3QtdEg3Nl9qRFlOYWpreUN5UFZPWk16LTVsSmpTbndzT21yNnVyVGRoaEZIWHVLajFjdDc0aXJXblNwRkRCd0RvTTI0ZUd5YkVOZ3hvdUtacGp3aUUwR0NMV3NBdkd1NzBvLTZn?oc=5",
+          "published_at": "2026-12-04T19:01:02+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRkVkYXBHTW9GU3NTdFhGRE94bmhFMzhVcjUwdFFVY0NBREpjTk1wU0NLTVQ0dU4yMDBkZUJUUXpMbXNHbm1KLTNib0hwc2R1NFpfX3QtdEg3Nl9qRFlOYWpreUN5UFZPWk16LTVsSmpTbndzT21yNnVyVGRoaEZIWHVLajFjdDc0aXJXblNwRkRCd0RvTTI0ZUd5YkVOZ3hvdUtacGp3aUUwR0NMV3NBdkd1NzBvLTZn?oc=5",
+      "first_reported_at": "2026-12-04T19:01:02+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-06T05:57:00.092771+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Burnham Picks Narayan as First UK AI Minister to Attend Cabinet",
+            "source": "Bloomberg.com",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONnJiMFdGZG9saldfY2RyMWloOUk5S1VzOGdILUZyT05zT19vWU1BYUx5a0FGMy1vM04xOGwtLVhxbEtuZ0cwcFNINXp5NlFPZUpHT1NoTlNlQWhnQlE1WF9YUkxsdVdyd2lnWUptNmxyal9PdlVYSk5Db1R6ZlpPQXJRSDZSYWY1RlZybnNvLVRFQXBGYV9QTHp0LTl2SjNrQW5UY2hjZmlnVFQwQ0VsS2hyYw?oc=5",
+            "published_at": "2026-07-21T07:00:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-07-21T07:00:00+00:00",
+        "search_query": "narayan ai burnham safety",
+        "search_days": 730,
+        "searched_days": 180,
+        "search_status": "matched"
       }
     },
     {
@@ -479,10 +569,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-05T19:57:17.334652+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-05T20:52:22.532048+00:00",
           "source_count": 2
         },
@@ -525,6 +611,10 @@
         {
           "at": "2026-12-06T05:02:09.732741+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T05:57:00.092771+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -534,67 +624,6 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
-      }
-    },
-    {
-      "id": "bf932f56bb2e",
-      "title": "UN chief urges talks on global AI safety framework, warns of historic shift in power",
-      "summary": "UN chief urges talks on global AI safety framework, warns of historic shift in power Welcome to the United Nations",
-      "image": "",
-      "category": "Tech",
-      "importance": "Major",
-      "background_only": false,
-      "score": 53.9,
-      "published_at": "2026-12-04T14:37:06+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event",
-        "frontier AI safety development"
-      ],
-      "sources": [
-        {
-          "name": "Welcome to the United Nations",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUWtzY0dKMDdscjBNZGxhTWpyLUdsZWJpUjRZSUhUa2hJTVozNXl2NldjRUcyUGZzVTdNcXd6WWFWQ1pBNWNCMmVydkZ0YmNkZTdORWpLaUdLZGo4REJuVnd0ZWFYeV9SSzF1WWcxSWN5bERRZHNjdjRpX1JEdnRkVE8ybUk5SE9PWE1jY1lvcVh0ZEQ0QjlkX1JzdWVaYlVTTkh5WWYwamh6YlRMV1E?oc=5",
-          "published_at": "2026-12-04T14:37:06+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUWtzY0dKMDdscjBNZGxhTWpyLUdsZWJpUjRZSUhUa2hJTVozNXl2NldjRUcyUGZzVTdNcXd6WWFWQ1pBNWNCMmVydkZ0YmNkZTdORWpLaUdLZGo4REJuVnd0ZWFYeV9SSzF1WWcxSWN5bERRZHNjdjRpX1JEdnRkVE8ybUk5SE9PWE1jY1lvcVh0ZEQ0QjlkX1JzdWVaYlVTTkh5WWYwamh6YlRMV1E?oc=5",
-      "first_reported_at": "2026-12-04T14:37:06+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-06T02:17:03.839101+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T03:12:00.847523+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T04:07:10.772931+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T05:02:09.732741+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "UN chief urges global AI cooperation saying world can't afford 'a race to the bottom on AI safety'",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVFZiWDFYOEI1THJDSkNUek1MV3VXcVFpOWIzLTJZMU1YLVp2bndjWEFGRkVudFZfc29USWpEYlNldnk0ZmxreTFWTWV3Q1lVNmY5UUxwUzM5bmtMcXYzSGNZUHliTXZsWUhySlZ2bkVZajJVaVJDZC12b0ZUSWNiV2tBNE1EVVphNnJNT1pPR2twaU9FSFJlUTZUQTg4RUJ2bVdXaXZrVTJxM2c4ckQ4bw?oc=5",
-            "published_at": "2026-09-16T07:00:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-09-16T07:00:00+00:00",
-        "search_query": "un ai safety framework",
-        "search_days": 730,
-        "searched_days": 365,
-        "search_status": "matched"
       }
     },
     {
@@ -626,10 +655,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-05T19:57:17.334652+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-05T20:52:22.532048+00:00",
           "source_count": 1
         },
@@ -671,6 +696,10 @@
         },
         {
           "at": "2026-12-06T05:02:09.732741+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T05:57:00.092771+00:00",
           "source_count": 1
         }
       ],
@@ -721,7 +750,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOckU5dHZGMnhub1VsYmJQRi1sZjBRYVhYYTl3Z3d1QW1LaXJ6VlJfMjZXbVlManVkbF8yNkoxbG1WZDFpZVlmSHJJOWtvTWxiel9vc0U1elRnRmFsQTlKS3EwbzJaVm1MenRvRjk0QjZQZUVoaWtTUFJJTGhMbVpqSm81aUJHR1ZxMGZHRXJPSkgyR1RYNnNr?oc=5",
       "first_reported_at": "2026-12-05T20:11:26+00:00",
       "update_count": 1,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-05T21:47:25.509498+00:00",
@@ -757,6 +786,10 @@
         },
         {
           "at": "2026-12-06T05:02:09.732741+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-06T05:57:00.092771+00:00",
           "source_count": 3
         }
       ],
@@ -764,92 +797,6 @@
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "ebola africa outbreak",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "3fcd385b7cc6",
-      "title": "China tunnel fire kills 22 after dozens trapped",
-      "summary": "China tunnel fire kills 22 after dozens trapped Gulf News",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 50.3,
-      "published_at": "2026-12-05T02:24:08+00:00",
-      "source_count": 1,
-      "reasons": [
-        "reported fatalities",
-        "significant accident with human impact"
-      ],
-      "sources": [
-        {
-          "name": "Gulf News",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcHJGTTRUenRTZ0hHMnRHdF9mOEQwRmlVdzYwZjVPSTFoOXpVVWlJS1ZDbndRVVhvcEY4ZWtwQ0NNMkxleWFMQlg4NVIycHlYMThqdTByWEI4Njk1RTE1T1IxemtJOWd0dXRKWEprWnE1dkpXWXlyc0xjeUVkTzZDSHVoOGl4V29aa083SG93UUNJa19SWHfSAagBQVVfeXFMTWYxWm02Qi1nTEVYeWI1SmpEdzhzeUVCTVI4U0F2WUJhSWk1UzMwU2VIanBrSUpRUGNyQk04Ry13RW9vaTl5aUF4OThnVU8tSTY3ZnJuOEpSTENCS2xkRzEydTdKUi1XZDFMUVlESFI1aVJ6dzVQWlBnZEVqSFhlVllqenJycl9ISF9VRlhxVzZHMkhTU2NFWlF5RW8zRTRmS3c4eXhBUUFn?oc=5",
-          "published_at": "2026-12-05T02:24:08+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcHJGTTRUenRTZ0hHMnRHdF9mOEQwRmlVdzYwZjVPSTFoOXpVVWlJS1ZDbndRVVhvcEY4ZWtwQ0NNMkxleWFMQlg4NVIycHlYMThqdTByWEI4Njk1RTE1T1IxemtJOWd0dXRKWEprWnE1dkpXWXlyc0xjeUVkTzZDSHVoOGl4V29aa083SG93UUNJa19SWHfSAagBQVVfeXFMTWYxWm02Qi1nTEVYeWI1SmpEdzhzeUVCTVI4U0F2WUJhSWk1UzMwU2VIanBrSUpRUGNyQk04Ry13RW9vaTl5aUF4OThnVU8tSTY3ZnJuOEpSTENCS2xkRzEydTdKUi1XZDFMUVlESFI1aVJ6dzVQWlBnZEVqSFhlVllqenJycl9ISF9VRlhxVzZHMkhTU2NFWlF5RW8zRTRmS3c4eXhBUUFn?oc=5",
-      "first_reported_at": "2026-12-05T02:24:08+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-05T19:57:17.334652+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-05T20:52:22.532048+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-05T20:54:56.257530+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-05T21:47:25.509498+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-05T22:42:19.005578+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-05T23:36:58.531136+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T00:32:23.116880+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T01:27:04.525015+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T02:17:03.839101+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T03:12:00.847523+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T04:07:10.772931+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T05:02:09.732741+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "china fire tunnel",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -890,10 +837,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-05T19:57:17.334652+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-05T20:52:22.532048+00:00",
           "source_count": 1
         },
@@ -935,6 +878,10 @@
         },
         {
           "at": "2026-12-06T05:02:09.732741+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-06T05:57:00.092771+00:00",
           "source_count": 2
         }
       ],
@@ -976,7 +923,7 @@
       "background_only": false,
       "score": 47.6,
       "published_at": "2026-12-03T13:44:50+00:00",
-      "source_count": 2,
+      "source_count": 3,
       "reasons": [
         "significant public impact",
         "historic space milestone"
@@ -993,17 +940,19 @@
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWEFhaGRaYkU4S3NzRDVjWHh6MkpKMEh2aHV5NUJmRlJCT2VXWW1JSWRWaHR3ZkhXMlR1S3lEcmNuYWNNZGJBUlRoUzhVSDRPVVNYS3VTS21aWHVmdnV1cmcteTZVRmNYTzd1aUNreV9Qa0FuTTFGNjZFa3JpcEJZbHJZb0h5VURFZlpXNDRhbmhtVENiRXNjWlNvVHdCc2RyamxwRmpkNm1Dc1FpR2lvMW1ld1dmb056eDFF?oc=5",
           "published_at": "2026-12-03T11:40:36+00:00",
           "paywalled": false
+        },
+        {
+          "name": "Digital Pakistan",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWWVNd3NUMlIwOXp2S2hNam5pQnVZUU54RTNZVnNoSUpKNlFKakNZUTFxS3BaVGJ1TDJza3F6V2tORFU1bmJpanUtTFdCMlJxYVBQX09aR3F6TGtTaTRWMGZLSUFNeWVqT3FGaUstaVJIQV9naFhhemh1RWFfQmhoQk1OWVk3Q21oWF8tcE1KVnM1emc?oc=5",
+          "published_at": "2026-12-03T06:00:31+00:00",
+          "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOek5hSlJ0ZW5FZms0ei1va0ltZEdsYmU3eHBJb3VMck5EOGJ0M3FDVVZ3Rm03ajZ0YlYyeWRQeTQ5SVQxTW5hZlgtUzROUEItWXFYYkFzazdlVlJVXzNOanFaU1RkblZBT0hVcFU3SFUwTW91NWpvSFdvZDBTNVUwaUVscTZfTlN0X2YxUGdaNThnM1F0cV9JS2VnZmhLeWVfY3VkWnhTWHpxeXR3eXBSU2dodEQycm9R?oc=5",
       "first_reported_at": "2026-12-03T13:44:50+00:00",
-      "update_count": 6,
-      "updated": false,
+      "update_count": 7,
+      "updated": true,
       "coverage_history": [
-        {
-          "at": "2026-12-05T19:57:17.334652+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-12-05T20:52:22.532048+00:00",
           "source_count": 2
@@ -1047,6 +996,10 @@
         {
           "at": "2026-12-06T05:02:09.732741+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-06T05:57:00.092771+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -1094,10 +1047,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-05T19:57:17.334652+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-05T20:52:22.532048+00:00",
           "source_count": 2
         },
@@ -1139,6 +1088,10 @@
         },
         {
           "at": "2026-12-06T05:02:09.732741+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-06T05:57:00.092771+00:00",
           "source_count": 2
         }
       ],
@@ -1177,12 +1130,8 @@
       "lead_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTjFKV1ExSVVfUGZNNkJHeUV6cGNudVFjS1RVZWRuYWVIWk9nQVNOS0V0YkJmMUhfMnpPMDltWERHZFNRV3dWMUg2UkkyRE5ZTUVsZGdSOXgxUzRBUC1kaEV6dzZ0WVByQlplSDloRExET0ktalpPcTJKcnViYnRzR2t0Q3ZLbTkxeWcwQkRlTXliZXE3SmlNT1BUcnk0UQ?oc=5",
       "first_reported_at": "2026-12-04T10:55:22+00:00",
       "update_count": 4,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-05T19:57:17.334652+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-05T20:52:22.532048+00:00",
           "source_count": 1
@@ -1226,6 +1175,10 @@
         {
           "at": "2026-12-06T05:02:09.732741+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T05:57:00.092771+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1233,7 +1186,7 @@
         "coverage_from": null,
         "search_query": "watch crypto value market",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -1266,10 +1219,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-05T19:57:17.334652+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-05T20:52:22.532048+00:00",
           "source_count": 1
         },
@@ -1312,6 +1261,10 @@
         {
           "at": "2026-12-06T05:02:09.732741+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T05:57:00.092771+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1325,13 +1278,13 @@
     },
     {
       "id": "8a323e6b4149",
-      "title": "China’s Shenzhou-24 mission sends the first Pakistani astronaut to the Tiangong Space Station, marking a milestone in China-Pakistan space cooperation. The mission also comes as the International Space Station approaches its planned retirement around 2030. #EditorsChoice",
-      "summary": "China’s Shenzhou-24 mission sends the first Pakistani astronaut to the Tiangong Space Station, marking a milestone in China-Pakistan space cooperation. The mission also comes as the International Space Station approaches its planned retirement around 2030. #EditorsChoice Facebook",
+      "title": "China’s Shenzhou-24 mission sends the first Pakistani astronaut to the Tiangong Space Station, marking a milestone in China-Pakistan space cooperation. The mission also comes as the International Space Station approaches its planned retirement around 2",
+      "summary": "China’s Shenzhou-24 mission sends the first Pakistani astronaut to the Tiangong Space Station, marking a milestone in China-Pakistan space cooperation. The mission also comes as the International Space Station approaches its planned retirement around 2 Facebook",
       "image": "",
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 46.6,
+      "score": 46.5,
       "published_at": "2026-12-03T16:31:01+00:00",
       "source_count": 1,
       "reasons": [
@@ -1348,13 +1301,9 @@
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTUNCS3lPbkZodkZSQ3Z0U1RnLWQxNkI1SHNZalpMWHZXU0VOSkh3RUhwcFc1ZGlEWDZ5a1ppNDIxQnNxM2JQV21IbjFaVDFFeFZPcDBIQnp0NlBZa1Y0SGpHajY4eTFOZ2FoM2Rab0lLWlZlM0gwdVN6WmQxX3l2TTZHSk1BZGx5MXRHN2ZhMjdBWW1ILXhIUTVVWHFEVHNOTFdRN0t4YjNUeFhsUmpkWWlGYnNJLUpIVTlSZXZaOFVZa2owYy1sSzJScWJXTk1iSjBJQU5fc1A?oc=5",
       "first_reported_at": "2026-12-03T16:31:01+00:00",
-      "update_count": 22,
-      "updated": false,
+      "update_count": 23,
+      "updated": true,
       "coverage_history": [
-        {
-          "at": "2026-12-05T19:57:17.334652+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-05T20:52:22.532048+00:00",
           "source_count": 1
@@ -1397,6 +1346,10 @@
         },
         {
           "at": "2026-12-06T05:02:09.732741+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T05:57:00.092771+00:00",
           "source_count": 1
         }
       ],
@@ -1447,6 +1400,134 @@
       }
     },
     {
+      "id": "a19b1908f998",
+      "title": "NASA launches four astronauts on world’s first crewed lunar mission in half a century",
+      "summary": "NASA launches four astronauts on world’s first crewed lunar mission in half a century DD News",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 46.4,
+      "published_at": "2026-12-04T18:22:50+00:00",
+      "source_count": 1,
+      "reasons": [
+        "significant public impact",
+        "historic space milestone"
+      ],
+      "sources": [
+        {
+          "name": "DD News",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObjZOQzB5UldnOFhlTnEwTjZScDV4QmVCekdiN2JPcWgzWF85cGdLRTMwSHdMMGhnRU5peU92OWNTeVNCV0xwTi1OWHFrX0c0UWtVb1dORDlmVUV2eWsyV3l5TjFlVWlfbk5GTWFnU0ZJZVlZYjRDSWtMaFJYVktRVjZlSFg1RW9tMC12Vld6cktmdWU1SDRHMHl2azNROF9lRFowdWw3WWhZaFpSM2kw?oc=5",
+          "published_at": "2026-12-04T18:22:50+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObjZOQzB5UldnOFhlTnEwTjZScDV4QmVCekdiN2JPcWgzWF85cGdLRTMwSHdMMGhnRU5peU92OWNTeVNCV0xwTi1OWHFrX0c0UWtVb1dORDlmVUV2eWsyV3l5TjFlVWlfbk5GTWFnU0ZJZVlZYjRDSWtMaFJYVktRVjZlSFg1RW9tMC12Vld6cktmdWU1SDRHMHl2azNROF9lRFowdWw3WWhZaFpSM2kw?oc=5",
+      "first_reported_at": "2026-12-04T18:22:50+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-06T05:57:00.092771+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "nasa launches astronauts",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "9ab7ac65e8c1",
+      "title": "Indonesian police report at least 62 people killed in Papua unrest",
+      "summary": "Indonesian police report at least 62 people killed in Papua unrest Al Jazeera",
+      "image": "",
+      "category": "World",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 45.8,
+      "published_at": "2026-12-04T08:08:17+00:00",
+      "source_count": 1,
+      "reasons": [
+        "significant public impact",
+        "reported fatalities"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbFRzNjlsRzZLNmN0enJyYmZKNUxXU1BaQTMxOFNzdXN5ZFJsdmc0TGg3Z1BWVERGUUVHUHVXWHZJZ2Jfb1lQZHFSa1hSWU1INVp2N2RJQlRITC1fNndxaW9YZHRmMGN2SzRZV0V0UVRHazRPUXQzRnZ1Z0w5OW5TQXdwQjJvdmxvTzB1MnIxV1ZjS2JJdndfUmtxNm4zbFRub2VMTnNqUzZiNmfSAbABQVVfeXFMT0k1eXRJM2NZaXhUdGJ1Yy1hZHF2LS1GZHpMdjRoWXJNX3hzT25mS19BNklzaWg0NWd2NkNwUVZibmF0c0VsbjdpbE9sblZkWmxmNzJKekdMSnYtWlFYYzB4N3hjcFU4WVVsam5iYW1EeFJNRlU2d0Rtb3hkX0NlUHVQRllXbFBZTllCd1lfQ0dWOGpDSDQyS2ZXUnMyRF8tUkZXeFAtcHFFbU9PR0I1QWw?oc=5",
+          "published_at": "2026-12-04T08:08:17+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbFRzNjlsRzZLNmN0enJyYmZKNUxXU1BaQTMxOFNzdXN5ZFJsdmc0TGg3Z1BWVERGUUVHUHVXWHZJZ2Jfb1lQZHFSa1hSWU1INVp2N2RJQlRITC1fNndxaW9YZHRmMGN2SzRZV0V0UVRHazRPUXQzRnZ1Z0w5OW5TQXdwQjJvdmxvTzB1MnIxV1ZjS2JJdndfUmtxNm4zbFRub2VMTnNqUzZiNmfSAbABQVVfeXFMT0k1eXRJM2NZaXhUdGJ1Yy1hZHF2LS1GZHpMdjRoWXJNX3hzT25mS19BNklzaWg0NWd2NkNwUVZibmF0c0VsbjdpbE9sblZkWmxmNzJKekdMSnYtWlFYYzB4N3hjcFU4WVVsam5iYW1EeFJNRlU2d0Rtb3hkX0NlUHVQRllXbFBZTllCd1lfQ0dWOGpDSDQyS2ZXUnMyRF8tUkZXeFAtcHFFbU9PR0I1QWw?oc=5",
+      "first_reported_at": "2026-12-04T16:00:32+00:00",
+      "update_count": 1,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-05T20:52:22.532048+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-05T20:54:56.257530+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-05T21:47:25.509498+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-05T22:42:19.005578+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-05T23:36:58.531136+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T00:32:23.116880+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T01:27:04.525015+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T02:17:03.839101+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T03:12:00.847523+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T04:07:10.772931+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T05:02:09.732741+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T05:57:00.092771+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "indonesian papua police",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
       "id": "1c60655e5809",
       "title": "Edmundo González, widely recognized as Venezuela’s presidential election winner, returns from exile",
       "summary": "Edmundo González, widely recognized as Venezuela’s presidential election winner, returns from exile AP News",
@@ -1482,10 +1563,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-05T19:57:17.334652+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-05T20:52:22.532048+00:00",
           "source_count": 2
         },
@@ -1527,6 +1604,10 @@
         },
         {
           "at": "2026-12-06T05:02:09.732741+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-06T05:57:00.092771+00:00",
           "source_count": 2
         }
       ],
@@ -1534,92 +1615,6 @@
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "edmundo venezuela election returns",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "9ab7ac65e8c1",
-      "title": "Indonesian police report at least 62 people killed in Papua unrest",
-      "summary": "Indonesian police report at least 62 people killed in Papua unrest Al Jazeera",
-      "image": "",
-      "category": "World",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 41.8,
-      "published_at": "2026-12-04T08:08:17+00:00",
-      "source_count": 1,
-      "reasons": [
-        "significant public impact",
-        "reported fatalities"
-      ],
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbFRzNjlsRzZLNmN0enJyYmZKNUxXU1BaQTMxOFNzdXN5ZFJsdmc0TGg3Z1BWVERGUUVHUHVXWHZJZ2Jfb1lQZHFSa1hSWU1INVp2N2RJQlRITC1fNndxaW9YZHRmMGN2SzRZV0V0UVRHazRPUXQzRnZ1Z0w5OW5TQXdwQjJvdmxvTzB1MnIxV1ZjS2JJdndfUmtxNm4zbFRub2VMTnNqUzZiNmfSAbABQVVfeXFMT0k1eXRJM2NZaXhUdGJ1Yy1hZHF2LS1GZHpMdjRoWXJNX3hzT25mS19BNklzaWg0NWd2NkNwUVZibmF0c0VsbjdpbE9sblZkWmxmNzJKekdMSnYtWlFYYzB4N3hjcFU4WVVsam5iYW1EeFJNRlU2d0Rtb3hkX0NlUHVQRllXbFBZTllCd1lfQ0dWOGpDSDQyS2ZXUnMyRF8tUkZXeFAtcHFFbU9PR0I1QWw?oc=5",
-          "published_at": "2026-12-04T08:08:17+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbFRzNjlsRzZLNmN0enJyYmZKNUxXU1BaQTMxOFNzdXN5ZFJsdmc0TGg3Z1BWVERGUUVHUHVXWHZJZ2Jfb1lQZHFSa1hSWU1INVp2N2RJQlRITC1fNndxaW9YZHRmMGN2SzRZV0V0UVRHazRPUXQzRnZ1Z0w5OW5TQXdwQjJvdmxvTzB1MnIxV1ZjS2JJdndfUmtxNm4zbFRub2VMTnNqUzZiNmfSAbABQVVfeXFMT0k1eXRJM2NZaXhUdGJ1Yy1hZHF2LS1GZHpMdjRoWXJNX3hzT25mS19BNklzaWg0NWd2NkNwUVZibmF0c0VsbjdpbE9sblZkWmxmNzJKekdMSnYtWlFYYzB4N3hjcFU4WVVsam5iYW1EeFJNRlU2d0Rtb3hkX0NlUHVQRllXbFBZTllCd1lfQ0dWOGpDSDQyS2ZXUnMyRF8tUkZXeFAtcHFFbU9PR0I1QWw?oc=5",
-      "first_reported_at": "2026-12-04T16:00:32+00:00",
-      "update_count": 1,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-05T19:57:17.334652+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-05T20:52:22.532048+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-05T20:54:56.257530+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-05T21:47:25.509498+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-05T22:42:19.005578+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-05T23:36:58.531136+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T00:32:23.116880+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T01:27:04.525015+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T02:17:03.839101+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T03:12:00.847523+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T04:07:10.772931+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-06T05:02:09.732741+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "indonesian papua police",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -1654,10 +1649,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-05T19:57:17.334652+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-05T20:52:22.532048+00:00",
           "source_count": 1
         },
@@ -1699,6 +1690,10 @@
         },
         {
           "at": "2026-12-06T05:02:09.732741+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T05:57:00.092771+00:00",
           "source_count": 1
         }
       ],
@@ -1752,10 +1747,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-05T19:57:17.334652+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-05T20:52:22.532048+00:00",
           "source_count": 1
         },
@@ -1797,6 +1788,10 @@
         },
         {
           "at": "2026-12-06T05:02:09.732741+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T05:57:00.092771+00:00",
           "source_count": 1
         }
       ],
@@ -1852,6 +1847,10 @@
         {
           "at": "2026-12-06T05:02:09.732741+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T05:57:00.092771+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1874,6 +1873,47 @@
         "search_days": 730,
         "searched_days": null,
         "search_status": "matched"
+      }
+    },
+    {
+      "id": "135f68a65c03",
+      "title": "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead",
+      "summary": "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead AP News",
+      "image": "",
+      "category": "Tech",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 38.4,
+      "published_at": "2026-12-05T23:52:00+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkV2eGE0TnpHZWYyS0pZbzJUcWRWRlJuY3Y5eUwxSjFRemplekE0QWpwQmF4cFRGdDZaQk1KVDZPYVNnVU9rWDU5VkRGNDlrMGxSaHhOREJVeWRFOE9uX0hpbXRnLWVmbnV5Vm1MUXkxcEpGYVJYXzFzWjJiSG43X2k4a25WVkRRYW1wTTlKdEJCNFgyQlpGNw?oc=5",
+          "published_at": "2026-12-05T23:52:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkV2eGE0TnpHZWYyS0pZbzJUcWRWRlJuY3Y5eUwxSjFRemplekE0QWpwQmF4cFRGdDZaQk1KVDZPYVNnVU9rWDU5VkRGNDlrMGxSaHhOREJVeWRFOE9uX0hpbXRnLWVmbnV5Vm1MUXkxcEpGYVJYXzFzWjJiSG43X2k4a25WVkRRYW1wTTlKdEJCNFgyQlpGNw?oc=5",
+      "first_reported_at": "2026-12-05T23:52:00+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-06T05:57:00.092771+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "british ai spy",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
       }
     },
     {
@@ -1903,10 +1943,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-05T19:57:17.334652+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-05T20:52:22.532048+00:00",
           "source_count": 1
@@ -1950,6 +1986,10 @@
         {
           "at": "2026-12-06T05:02:09.732741+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T05:57:00.092771+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1971,10 +2011,10 @@
       "published_at": "2026-12-04T12:32:41+00:00"
     },
     {
-      "title": "UN chief urges global AI cooperation saying world can't afford 'a race to the bottom on AI safety'",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVFZiWDFYOEI1THJDSkNUek1MV3VXcVFpOWIzLTJZMU1YLVp2bndjWEFGRkVudFZfc29USWpEYlNldnk0ZmxreTFWTWV3Q1lVNmY5UUxwUzM5bmtMcXYzSGNZUHliTXZsWUhySlZ2bkVZajJVaVJDZC12b0ZUSWNiV2tBNE1EVVphNnJNT1pPR2twaU9FSFJlUTZUQTg4RUJ2bVdXaXZrVTJxM2c4ckQ4bw?oc=5",
-      "published_at": "2026-09-16T07:00:00+00:00"
+      "title": "Burnham Picks Narayan as First UK AI Minister to Attend Cabinet",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONnJiMFdGZG9saldfY2RyMWloOUk5S1VzOGdILUZyT05zT19vWU1BYUx5a0FGMy1vM04xOGwtLVhxbEtuZ0cwcFNINXp5NlFPZUpHT1NoTlNlQWhnQlE1WF9YUkxsdVdyd2lnWUptNmxyal9PdlVYSk5Db1R6ZlpPQXJRSDZSYWY1RlZybnNvLVRFQXBGYV9QTHp0LTl2SjNrQW5UY2hjZmlnVFQwQ0VsS2hyYw?oc=5",
+      "published_at": "2026-07-21T07:00:00+00:00"
     },
     {
       "title": "Violent clashes in Indonesia's Papua region after independence anniversary protests leave 17 dead",
@@ -2119,6 +2159,12 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGF5YWIwZkM4anVSVjZTVWx0eS15UF9PX0hwT3QtUlR4bHFjQXJrdlNWSkhtejNLMWxraHpPZF9pMEpqQ2tLY2VET2VWTjVPMllVZWQ3ZURPaWxBMWZBY0M5RUFncVdqeXJmWUJTcVJFSm1WTTlRM09jdXZ4c3RDWVI2M2dTWGRhNmREancydVVrckxSVGZyWlFWNC13VW1LcmZGRHFlQ1VZQkhISWZoaWFFdFFFYXM?oc=5",
       "published_at": "2026-12-05T11:19:20+00:00"
+    },
+    {
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-05T06:05:38+00:00"
     },
     {
       "title": "Fire breaks out in Chinese traffic tunnel, kills 26",
@@ -4227,6 +4273,12 @@
       "published_at": "2026-09-20T07:00:00+00:00"
     },
     {
+      "title": "UN chief urges global AI cooperation saying world can't afford 'a race to the bottom on AI safety'",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVFZiWDFYOEI1THJDSkNUek1MV3VXcVFpOWIzLTJZMU1YLVp2bndjWEFGRkVudFZfc29USWpEYlNldnk0ZmxreTFWTWV3Q1lVNmY5UUxwUzM5bmtMcXYzSGNZUHliTXZsWUhySlZ2bkVZajJVaVJDZC12b0ZUSWNiV2tBNE1EVVphNnJNT1pPR2twaU9FSFJlUTZUQTg4RUJ2bVdXaXZrVTJxM2c4ckQ4bw?oc=5",
+      "published_at": "2026-09-16T07:00:00+00:00"
+    },
+    {
       "title": "Australia's capital to join gun buyback in response to Bondi Beach attack, Albanese says",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPenRaNnd1U3ozM1hRTE9jTG9vcGlvc2xHUjBVRTVaVTBaOUx3MHgtX0NBZGVnX2dDOXRROTRIOG43dm9tNjhySG84a2ZYVjNEZmh6VnQ3cXZ6bXBzbTJFSGdKOUIzSTBOWlhLeEZWMXBvT3M0Mk5YMWZ6Y01pSE5hbDNNMnNVZ01MS2YyQ1F5WVVyU3FNcnlkQkVLVG1NbGw1Q3BDQWEwcWVDendMcDgxY1dSdzZKUHRlREJRQzA1ZFRtNzByejFLenBOUDg?oc=5",
@@ -4249,12 +4301,6 @@
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9URTZ5ZVNDbU1pb3gyakZvemtCRk5hRG16Vl9veS1XWDRMVmpPd1R1UEJza0hqX1JYdVhIaDZfZ3Y3YnU2OXQ0Rk1oYU1nbFU2eHphQ255dkFlQQ?oc=5",
       "published_at": "2026-07-26T07:00:00+00:00"
-    },
-    {
-      "title": "Burnham Picks Narayan as First UK AI Minister to Attend Cabinet",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONnJiMFdGZG9saldfY2RyMWloOUk5S1VzOGdILUZyT05zT19vWU1BYUx5a0FGMy1vM04xOGwtLVhxbEtuZ0cwcFNINXp5NlFPZUpHT1NoTlNlQWhnQlE1WF9YUkxsdVdyd2lnWUptNmxyal9PdlVYSk5Db1R6ZlpPQXJRSDZSYWY1RlZybnNvLVRFQXBGYV9QTHp0LTl2SjNrQW5UY2hjZmlnVFQwQ0VsS2hyYw?oc=5",
-      "published_at": "2026-07-21T07:00:00+00:00"
     },
     {
       "title": "Paramount Skydance ordered to pause Warner Bros acquisition through August 3",
@@ -4345,16 +4391,52 @@
     "7cb0d4cfa4b3": {
       "version": 4,
       "query": "russian fire nuclear",
-      "at": "2026-12-06T05:02:09.732741+00:00",
+      "at": "2026-12-06T05:57:00.092771+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "1ebc4fd81528": {
+      "version": 4,
+      "query": "watch crypto value market",
+      "at": "2026-12-06T05:57:00.092771+00:00",
       "stage": 2,
       "matched": false,
       "exhausted": false,
       "searched_days": 180
     },
-    "1ebc4fd81528": {
+    "81a9a7d37ad2": {
       "version": 4,
-      "query": "watch crypto value market",
-      "at": "2026-12-06T05:02:09.732741+00:00",
+      "query": "highway china fire",
+      "at": "2026-12-06T05:57:00.092771+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "fbb6223a03c3": {
+      "version": 4,
+      "query": "thailand dec records",
+      "at": "2026-12-06T05:57:00.092771+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "80df20f0cf85": {
+      "version": 4,
+      "query": "narayan ai burnham safety",
+      "at": "2026-12-06T05:57:00.092771+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "319b5a26cd9c": {
+      "version": 4,
+      "query": "ai covid microsoft safety",
+      "at": "2026-12-06T05:57:00.092771+00:00",
       "stage": 1,
       "matched": false,
       "exhausted": false,
@@ -4612,15 +4694,6 @@
       "exhausted": true,
       "searched_days": 730
     },
-    "81a9a7d37ad2": {
-      "version": 4,
-      "query": "truck china fujian fire",
-      "at": "2026-12-05T08:12:10.268840+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
     "a19b1908f998": {
       "version": 4,
       "query": "nasa launches astronauts",
@@ -4683,15 +4756,6 @@
       "matched": false,
       "exhausted": false,
       "searched_days": 30
-    },
-    "fbb6223a03c3": {
-      "version": 4,
-      "query": "thailand dec records",
-      "at": "2026-12-05T05:27:07.517617+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
     },
     "3fcd385b7cc6": {
       "version": 4,
@@ -4809,15 +4873,6 @@
       "matched": false,
       "exhausted": false,
       "searched_days": 365
-    },
-    "80df20f0cf85": {
-      "version": 4,
-      "query": "narayan ai burnham safety",
-      "at": "2026-12-04T20:32:06.393435+00:00",
-      "stage": 1,
-      "matched": true,
-      "exhausted": false,
-      "searched_days": 180
     },
     "04c2706c22bb": {
       "version": 4,
