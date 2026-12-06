@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:36:58.531136+00:00",
+  "generated_at": "2026-12-06T00:32:23.116880+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -10,14 +10,13 @@
       "category": "Europe/UK",
       "importance": "Critical",
       "background_only": false,
-      "score": 78.9,
+      "score": 72.9,
       "published_at": "2026-12-05T21:31:18+00:00",
       "source_count": 3,
       "reasons": [
         "high-impact event",
         "reported fatalities",
-        "significant accident with human impact",
-        "rapid coverage growth"
+        "significant accident with human impact"
       ],
       "sources": [
         {
@@ -43,16 +42,7 @@
       "first_reported_at": "2026-12-05T09:29:39+00:00",
       "update_count": 6,
       "updated": false,
-      "coverage_momentum": {
-        "new_sources": 2,
-        "hours": 2.74,
-        "bonus": 6.0
-      },
       "coverage_history": [
-        {
-          "at": "2026-12-05T14:27:22.893825+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-05T15:22:05.981849+00:00",
           "source_count": 2
@@ -95,6 +85,10 @@
         },
         {
           "at": "2026-12-05T23:36:58.531136+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-06T00:32:23.116880+00:00",
           "source_count": 3
         }
       ],
@@ -174,6 +168,10 @@
         {
           "at": "2026-12-05T23:36:58.531136+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T00:32:23.116880+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -181,7 +179,7 @@
         "coverage_from": null,
         "search_query": "russian fire nuclear",
         "search_days": 730,
-        "searched_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -220,10 +218,6 @@
       "update_count": 1,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-05T14:27:22.893825+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-12-05T15:22:05.981849+00:00",
           "source_count": 2
@@ -266,6 +260,10 @@
         },
         {
           "at": "2026-12-05T23:36:58.531136+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-06T00:32:23.116880+00:00",
           "source_count": 2
         }
       ],
@@ -320,10 +318,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-05T14:27:22.893825+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-05T15:22:05.981849+00:00",
           "source_count": 2
         },
@@ -366,12 +360,105 @@
         {
           "at": "2026-12-05T23:36:58.531136+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-06T00:32:23.116880+00:00",
+          "source_count": 3
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "truck china fujian fire",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "ffc40ec30d3e",
+      "title": "Was it a Russian nuclear accident? Sarov blast killed 5; officials say radiation is normal",
+      "summary": "Was it a Russian nuclear accident? Sarov blast killed 5; officials say radiation is normal Nacionale",
+      "image": "",
+      "category": "Europe/UK",
+      "importance": "Major",
+      "background_only": false,
+      "score": 65.8,
+      "published_at": "2026-12-04T15:47:37+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "Aktualita.co",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbUt4eFBVR014M1ZoTzE1ZVc0Ry1WaUdUQlpVN0hiM0JTSHBiakY4cTBOeE44ekNZLXFLWlZsMWF0bUpWdEpENE5ic1ZZT1BMSGlDNGEzdzdIVW8xNmhtTWQxOU1nQl93WkZNWXE0Z0xybGZHT1JFZUN2Mi1lMnlKdHVma1JlcEpEbkpSUjlB?oc=5",
+          "published_at": "2026-12-04T15:47:37+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Nacionale",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMHRvZUJBUUdJRlJRQTdEa1dqZml4d096UW1xTEpSZVRfeDVBTVRQYUtSaHlsYkxSUElSa1F4UUJCUWxkT3ctRFBPYU5ESFp5OHlZTEZTZzU5VVZaa0ZvTFJVaTREVXNkZjdzT2JpVDFjNS1EV0R2NXZ5b01fdG9seVNZTGRVNEYtRmYyYUhsRndOd1Q5Q3JIOVJvdTQ1ZlE?oc=5",
+          "published_at": "2026-12-04T09:31:04+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMHRvZUJBUUdJRlJRQTdEa1dqZml4d096UW1xTEpSZVRfeDVBTVRQYUtSaHlsYkxSUElSa1F4UUJCUWxkT3ctRFBPYU5ESFp5OHlZTEZTZzU5VVZaa0ZvTFJVaTREVXNkZjdzT2JpVDFjNS1EV0R2NXZ5b01fdG9seVNZTGRVNEYtRmYyYUhsRndOd1Q5Q3JIOVJvdTQ1ZlE?oc=5",
+      "first_reported_at": "2026-12-04T09:31:04+00:00",
+      "update_count": 3,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-12-05T16:17:08.432402+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-05T17:12:02.090546+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-05T18:07:05.814026+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-05T19:02:08.855091+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-05T19:57:17.334652+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-05T20:52:22.532048+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-05T20:54:56.257530+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-05T21:47:25.509498+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-05T22:42:19.005578+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-05T23:36:58.531136+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T00:32:23.116880+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "russian sarov accident explosion",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -407,10 +494,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-05T14:27:22.893825+00:00",
-          "source_count": 6
-        },
-        {
           "at": "2026-12-05T15:22:05.981849+00:00",
           "source_count": 3
         },
@@ -453,6 +536,10 @@
         {
           "at": "2026-12-05T23:36:58.531136+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T00:32:23.116880+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -460,86 +547,7 @@
         "coverage_from": null,
         "search_query": "russian explosion dead",
         "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "ffc40ec30d3e",
-      "title": "Was it a Russian nuclear accident? Sarov blast killed 5; officials say radiation is normal",
-      "summary": "Was it a Russian nuclear accident? Sarov blast killed 5; officials say radiation is normal Nacionale",
-      "image": "",
-      "category": "Europe/UK",
-      "importance": "Major",
-      "background_only": false,
-      "score": 65.2,
-      "published_at": "2026-12-04T09:31:04+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event",
-        "reported fatalities",
-        "significant accident with human impact"
-      ],
-      "sources": [
-        {
-          "name": "Nacionale",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMHRvZUJBUUdJRlJRQTdEa1dqZml4d096UW1xTEpSZVRfeDVBTVRQYUtSaHlsYkxSUElSa1F4UUJCUWxkT3ctRFBPYU5ESFp5OHlZTEZTZzU5VVZaa0ZvTFJVaTREVXNkZjdzT2JpVDFjNS1EV0R2NXZ5b01fdG9seVNZTGRVNEYtRmYyYUhsRndOd1Q5Q3JIOVJvdTQ1ZlE?oc=5",
-          "published_at": "2026-12-04T09:31:04+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMHRvZUJBUUdJRlJRQTdEa1dqZml4d096UW1xTEpSZVRfeDVBTVRQYUtSaHlsYkxSUElSa1F4UUJCUWxkT3ctRFBPYU5ESFp5OHlZTEZTZzU5VVZaa0ZvTFJVaTREVXNkZjdzT2JpVDFjNS1EV0R2NXZ5b01fdG9seVNZTGRVNEYtRmYyYUhsRndOd1Q5Q3JIOVJvdTQ1ZlE?oc=5",
-      "first_reported_at": "2026-12-04T09:31:04+00:00",
-      "update_count": 2,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-05T16:17:08.432402+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-05T17:12:02.090546+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-05T18:07:05.814026+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-05T19:02:08.855091+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-05T19:57:17.334652+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-05T20:52:22.532048+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-05T20:54:56.257530+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-05T21:47:25.509498+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-05T22:42:19.005578+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-05T23:36:58.531136+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "russian sarov accident explosion",
-        "search_days": 730,
-        "searched_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -572,10 +580,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-05T14:27:22.893825+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-05T15:22:05.981849+00:00",
           "source_count": 1
         },
@@ -618,6 +622,10 @@
         {
           "at": "2026-12-05T23:36:58.531136+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T00:32:23.116880+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -626,68 +634,6 @@
         "search_query": "navy tomahawk harris",
         "search_days": 730,
         "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "0791f497bd0d",
-      "title": "Ebola outbreak: Over 12,500 cases, 6,100 deaths in Africa.",
-      "summary": "Ebola outbreak: Over 12,500 cases, 6,100 deaths in Africa. Vietnam.vn",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 51.9,
-      "published_at": "2026-12-05T20:11:26+00:00",
-      "source_count": 3,
-      "reasons": [
-        "high-impact event",
-        "reported fatalities"
-      ],
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOckU5dHZGMnhub1VsYmJQRi1sZjBRYVhYYTl3Z3d1QW1LaXJ6VlJfMjZXbVlManVkbF8yNkoxbG1WZDFpZVlmSHJJOWtvTWxiel9vc0U1elRnRmFsQTlKS3EwbzJaVm1MenRvRjk0QjZQZUVoaWtTUFJJTGhMbVpqSm81aUJHR1ZxMGZHRXJPSkgyR1RYNnNr?oc=5",
-          "published_at": "2026-12-05T20:11:26+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Free Press Kashmir",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZGJpRXZkMlowOUpNRnQ2LWN4VjFZQ3Y4dmM2anROV1FTQ0xWRlV1dzZyLTkzZHBaeGcxUE1tZ0R1SFhqZ2xXYnllb2FwRzNiNXZPVHczNEpUaG5NQjZVZTFpbjI3cFhJT3VrT1JCTWwyaC1LUlFhRmZKTjBtMjFEcFZibGR2cmQ2RDR1Ym9wNkM2SUtVRTBZMmlwU2FDdUFwdkY1aHpsVWlLSHhSTldJelJFbDXSAboBQVVfeXFMTzY1aVp3MEJEaWtoeVg0UUtXc2xqQzVOQ3A3eG9fdE4zWFg2eUdjS0ZQRGxMOWRTbW52bHJMUUVaeTNnOE95SmNVNmQxbTVfS3UwYURIdGp4SFZiM0gyMGlnV053SFRsRnFRbkY0WGx4OFBGc21naTBISVkyb21TSzRzRjYxWC1lOENhZ3BvT2t5bUxUTXo4OGJVTzhYTjU5bERjbzFzcVlkTnhSQTdWcF8xbTBuZG83LW93?oc=5",
-          "published_at": "2026-12-05T09:37:35+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "The Eastleigh Voice",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ0lWRHY4dkpRNFJvR1F6V0tQcWtMNUJNZUZCTmQtZkcwNmxFSncyTEY3cnUyRlhpd0pJcFhZSXBjdnZMTWRMTW0wcndONWJHSHU3RzlzZzFYVjYyTjBUaThIa3dOUWdMbFE3TS1ONXlvSTdSeF9qTWx5UE9fT3dldXh6OFYtOUh6MGprdTd3dHpvVFlYZjNJd1J6NW5VQzZoTUxZVmRjUXNDb2FVdHpweWZGdERqT1A5ZGdr?oc=5",
-          "published_at": "2026-12-05T04:10:14+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOckU5dHZGMnhub1VsYmJQRi1sZjBRYVhYYTl3Z3d1QW1LaXJ6VlJfMjZXbVlManVkbF8yNkoxbG1WZDFpZVlmSHJJOWtvTWxiel9vc0U1elRnRmFsQTlKS3EwbzJaVm1MenRvRjk0QjZQZUVoaWtTUFJJTGhMbVpqSm81aUJHR1ZxMGZHRXJPSkgyR1RYNnNr?oc=5",
-      "first_reported_at": "2026-12-05T20:11:26+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-05T21:47:25.509498+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-05T22:42:19.005578+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-05T23:36:58.531136+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "ebola africa outbreak",
-        "search_days": 730,
-        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -720,10 +666,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-05T14:27:22.893825+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-05T15:22:05.981849+00:00",
           "source_count": 1
         },
@@ -766,12 +708,76 @@
         {
           "at": "2026-12-05T23:36:58.531136+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T00:32:23.116880+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "china fire tunnel",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "0791f497bd0d",
+      "title": "Ebola outbreak: Over 12,500 cases, 6,100 deaths in Africa.",
+      "summary": "Ebola outbreak: Over 12,500 cases, 6,100 deaths in Africa. Vietnam.vn",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 49.9,
+      "published_at": "2026-12-05T20:11:26+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "reported fatalities"
+      ],
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOckU5dHZGMnhub1VsYmJQRi1sZjBRYVhYYTl3Z3d1QW1LaXJ6VlJfMjZXbVlManVkbF8yNkoxbG1WZDFpZVlmSHJJOWtvTWxiel9vc0U1elRnRmFsQTlKS3EwbzJaVm1MenRvRjk0QjZQZUVoaWtTUFJJTGhMbVpqSm81aUJHR1ZxMGZHRXJPSkgyR1RYNnNr?oc=5",
+          "published_at": "2026-12-05T20:11:26+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Free Press Kashmir",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZGJpRXZkMlowOUpNRnQ2LWN4VjFZQ3Y4dmM2anROV1FTQ0xWRlV1dzZyLTkzZHBaeGcxUE1tZ0R1SFhqZ2xXYnllb2FwRzNiNXZPVHczNEpUaG5NQjZVZTFpbjI3cFhJT3VrT1JCTWwyaC1LUlFhRmZKTjBtMjFEcFZibGR2cmQ2RDR1Ym9wNkM2SUtVRTBZMmlwU2FDdUFwdkY1aHpsVWlLSHhSTldJelJFbDXSAboBQVVfeXFMTzY1aVp3MEJEaWtoeVg0UUtXc2xqQzVOQ3A3eG9fdE4zWFg2eUdjS0ZQRGxMOWRTbW52bHJMUUVaeTNnOE95SmNVNmQxbTVfS3UwYURIdGp4SFZiM0gyMGlnV053SFRsRnFRbkY0WGx4OFBGc21naTBISVkyb21TSzRzRjYxWC1lOENhZ3BvT2t5bUxUTXo4OGJVTzhYTjU5bERjbzFzcVlkTnhSQTdWcF8xbTBuZG83LW93?oc=5",
+          "published_at": "2026-12-05T09:37:35+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOckU5dHZGMnhub1VsYmJQRi1sZjBRYVhYYTl3Z3d1QW1LaXJ6VlJfMjZXbVlManVkbF8yNkoxbG1WZDFpZVlmSHJJOWtvTWxiel9vc0U1elRnRmFsQTlKS3EwbzJaVm1MenRvRjk0QjZQZUVoaWtTUFJJTGhMbVpqSm81aUJHR1ZxMGZHRXJPSkgyR1RYNnNr?oc=5",
+      "first_reported_at": "2026-12-05T20:11:26+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-05T21:47:25.509498+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-05T22:42:19.005578+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-05T23:36:58.531136+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-06T00:32:23.116880+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "ebola africa outbreak",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -786,8 +792,8 @@
       "importance": "Major",
       "background_only": false,
       "score": 49.5,
-      "published_at": "2026-12-05T09:47:31+00:00",
-      "source_count": 2,
+      "published_at": "2026-12-04T10:23:00+00:00",
+      "source_count": 1,
       "reasons": [
         "significant public impact",
         "reported fatalities"
@@ -798,23 +804,13 @@
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWWRQVm84VFpCTW1ERFVNRktCRFl3ZVdiaEJ2YUl1WFNNN2I3LVREeFVyakJ3VnpMZUhGUmI5MnB2ZWM0bjJBbDB6ak1nWTRsYmFjbU9hdlJTMXBJYXEweURwQkpqeDk3aU9jWHl6U0xDUFJoaldiQ19LUXVDSUNjTWwzb0FFM3VKNDlzZUUyT08xeW53NlIxbG5WM3JtOGNFRWNKUjIxckxXd3c?oc=5",
           "published_at": "2026-12-04T10:23:00+00:00",
           "paywalled": false
-        },
-        {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB3WTYxWnZMekVoN1VvcmpZdGR4SThGd3ZidDZwMldqeV85RS1OYkw1Y0VycVBIVS15MVVIekduYkg3SWxqblR5WThlWjhEZmV5MWNpaFJjdzc?oc=5",
-          "published_at": "2026-12-04T16:00:32+00:00",
-          "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWWRQVm84VFpCTW1ERFVNRktCRFl3ZVdiaEJ2YUl1WFNNN2I3LVREeFVyakJ3VnpMZUhGUmI5MnB2ZWM0bjJBbDB6ak1nWTRsYmFjbU9hdlJTMXBJYXEweURwQkpqeDk3aU9jWHl6U0xDUFJoaldiQ19LUXVDSUNjTWwzb0FFM3VKNDlzZUUyT08xeW53NlIxbG5WM3JtOGNFRWNKUjIxckxXd3c?oc=5",
       "first_reported_at": "2026-12-02T13:21:00+00:00",
       "update_count": 4,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-05T14:27:22.893825+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-12-05T15:22:05.981849+00:00",
           "source_count": 2
@@ -858,6 +854,10 @@
         {
           "at": "2026-12-05T23:36:58.531136+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-06T00:32:23.116880+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -898,7 +898,7 @@
       "background_only": false,
       "score": 47.6,
       "published_at": "2026-12-03T13:44:50+00:00",
-      "source_count": 2,
+      "source_count": 1,
       "reasons": [
         "significant public impact",
         "historic space milestone"
@@ -909,12 +909,6 @@
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOek5hSlJ0ZW5FZms0ei1va0ltZEdsYmU3eHBJb3VMck5EOGJ0M3FDVVZ3Rm03ajZ0YlYyeWRQeTQ5SVQxTW5hZlgtUzROUEItWXFYYkFzazdlVlJVXzNOanFaU1RkblZBT0hVcFU3SFUwTW91NWpvSFdvZDBTNVUwaUVscTZfTlN0X2YxUGdaNThnM1F0cV9JS2VnZmhLeWVfY3VkWnhTWHpxeXR3eXBSU2dodEQycm9R?oc=5",
           "published_at": "2026-12-03T13:44:50+00:00",
           "paywalled": false
-        },
-        {
-          "name": "Digital Pakistan",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWWVNd3NUMlIwOXp2S2hNam5pQnVZUU54RTNZVnNoSUpKNlFKakNZUTFxS3BaVGJ1TDJza3F6V2tORFU1bmJpanUtTFdCMlJxYVBQX09aR3F6TGtTaTRWMGZLSUFNeWVqT3FGaUstaVJIQV9naFhhemh1RWFfQmhoQk1OWVk3Q21oWF8tcE1KVnM1emc?oc=5",
-          "published_at": "2026-12-03T06:00:31+00:00",
-          "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOek5hSlJ0ZW5FZms0ei1va0ltZEdsYmU3eHBJb3VMck5EOGJ0M3FDVVZ3Rm03ajZ0YlYyeWRQeTQ5SVQxTW5hZlgtUzROUEItWXFYYkFzazdlVlJVXzNOanFaU1RkblZBT0hVcFU3SFUwTW91NWpvSFdvZDBTNVUwaUVscTZfTlN0X2YxUGdaNThnM1F0cV9JS2VnZmhLeWVfY3VkWnhTWHpxeXR3eXBSU2dodEQycm9R?oc=5",
@@ -922,10 +916,6 @@
       "update_count": 5,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-05T14:27:22.893825+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-05T15:22:05.981849+00:00",
           "source_count": 1
@@ -969,6 +959,10 @@
         {
           "at": "2026-12-05T23:36:58.531136+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-06T00:32:23.116880+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1016,10 +1010,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-05T14:27:22.893825+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-05T15:22:05.981849+00:00",
           "source_count": 3
         },
@@ -1061,6 +1051,10 @@
         },
         {
           "at": "2026-12-05T23:36:58.531136+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-06T00:32:23.116880+00:00",
           "source_count": 2
         }
       ],
@@ -1102,10 +1096,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-05T14:27:22.893825+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-05T15:22:05.981849+00:00",
           "source_count": 1
         },
@@ -1147,6 +1137,10 @@
         },
         {
           "at": "2026-12-05T23:36:58.531136+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T00:32:23.116880+00:00",
           "source_count": 1
         }
       ],
@@ -1188,10 +1182,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-05T14:27:22.893825+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-05T15:22:05.981849+00:00",
           "source_count": 1
         },
@@ -1234,6 +1224,10 @@
         {
           "at": "2026-12-05T23:36:58.531136+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T00:32:23.116880+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1247,13 +1241,13 @@
     },
     {
       "id": "8a323e6b4149",
-      "title": "China’s Shenzhou-24 mission sends the first Pakistani astronaut to the Tiangong Space Station, marking a milestone in China-Pakistan space cooperation. The mission also comes as the International Space Station approaches its planned retirement around 2",
-      "summary": "China’s Shenzhou-24 mission sends the first Pakistani astronaut to the Tiangong Space Station, marking a milestone in China-Pakistan space cooperation. The mission also comes as the International Space Station approaches its planned retirement around 2 Facebook",
+      "title": "China’s Shenzhou-24 mission sends the first Pakistani astronaut to the Tiangong Space Station, marking a milestone in China-Pakistan space cooperation. The mission also comes as the International Space Station approaches its planned retirement around 2030. #EditorsChoice",
+      "summary": "China’s Shenzhou-24 mission sends the first Pakistani astronaut to the Tiangong Space Station, marking a milestone in China-Pakistan space cooperation. The mission also comes as the International Space Station approaches its planned retirement around 2030. #EditorsChoice Facebook",
       "image": "",
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 46.5,
+      "score": 46.6,
       "published_at": "2026-12-03T16:31:01+00:00",
       "source_count": 1,
       "reasons": [
@@ -1270,13 +1264,9 @@
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTUNCS3lPbkZodkZSQ3Z0U1RnLWQxNkI1SHNZalpMWHZXU0VOSkh3RUhwcFc1ZGlEWDZ5a1ppNDIxQnNxM2JQV21IbjFaVDFFeFZPcDBIQnp0NlBZa1Y0SGpHajY4eTFOZ2FoM2Rab0lLWlZlM0gwdVN6WmQxX3l2TTZHSk1BZGx5MXRHN2ZhMjdBWW1ILXhIUTVVWHFEVHNOTFdRN0t4YjNUeFhsUmpkWWlGYnNJLUpIVTlSZXZaOFVZa2owYy1sSzJScWJXTk1iSjBJQU5fc1A?oc=5",
       "first_reported_at": "2026-12-03T16:31:01+00:00",
-      "update_count": 19,
+      "update_count": 20,
       "updated": true,
       "coverage_history": [
-        {
-          "at": "2026-12-05T14:27:22.893825+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-12-05T15:22:05.981849+00:00",
           "source_count": 2
@@ -1319,6 +1309,10 @@
         },
         {
           "at": "2026-12-05T23:36:58.531136+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T00:32:23.116880+00:00",
           "source_count": 1
         }
       ],
@@ -1369,52 +1363,6 @@
       }
     },
     {
-      "id": "a19b1908f998",
-      "title": "NASA launches four astronauts on world’s first crewed lunar mission in half a century",
-      "summary": "NASA launches four astronauts on world’s first crewed lunar mission in half a century DD News",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 46.4,
-      "published_at": "2026-12-04T18:22:50+00:00",
-      "source_count": 1,
-      "reasons": [
-        "significant public impact",
-        "historic space milestone"
-      ],
-      "sources": [
-        {
-          "name": "DD News",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObjZOQzB5UldnOFhlTnEwTjZScDV4QmVCekdiN2JPcWgzWF85cGdLRTMwSHdMMGhnRU5peU92OWNTeVNCV0xwTi1OWHFrX0c0UWtVb1dORDlmVUV2eWsyV3l5TjFlVWlfbk5GTWFnU0ZJZVlZYjRDSWtMaFJYVktRVjZlSFg1RW9tMC12Vld6cktmdWU1SDRHMHl2azNROF9lRFowdWw3WWhZaFpSM2kw?oc=5",
-          "published_at": "2026-12-04T18:22:50+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObjZOQzB5UldnOFhlTnEwTjZScDV4QmVCekdiN2JPcWgzWF85cGdLRTMwSHdMMGhnRU5peU92OWNTeVNCV0xwTi1OWHFrX0c0UWtVb1dORDlmVUV2eWsyV3l5TjFlVWlfbk5GTWFnU0ZJZVlZYjRDSWtMaFJYVktRVjZlSFg1RW9tMC12Vld6cktmdWU1SDRHMHl2azNROF9lRFowdWw3WWhZaFpSM2kw?oc=5",
-      "first_reported_at": "2026-12-04T18:22:50+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-05T22:42:19.005578+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-05T23:36:58.531136+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "nasa launches astronauts",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
       "id": "9ab7ac65e8c1",
       "title": "Indonesian police report at least 62 people killed in Papua unrest",
       "summary": "Indonesian police report at least 62 people killed in Papua unrest Al Jazeera",
@@ -1442,10 +1390,6 @@
       "update_count": 1,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-05T14:27:22.893825+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-05T15:22:05.981849+00:00",
           "source_count": 1
@@ -1488,6 +1432,10 @@
         },
         {
           "at": "2026-12-05T23:36:58.531136+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T00:32:23.116880+00:00",
           "source_count": 1
         }
       ],
@@ -1571,6 +1519,10 @@
         {
           "at": "2026-12-05T23:36:58.531136+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T00:32:23.116880+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1618,10 +1570,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-05T14:27:22.893825+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-05T15:22:05.981849+00:00",
           "source_count": 2
         },
@@ -1663,6 +1611,10 @@
         },
         {
           "at": "2026-12-05T23:36:58.531136+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-06T00:32:23.116880+00:00",
           "source_count": 2
         }
       ],
@@ -1704,10 +1656,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-05T14:27:22.893825+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-05T15:22:05.981849+00:00",
           "source_count": 1
         },
@@ -1749,6 +1697,10 @@
         },
         {
           "at": "2026-12-05T23:36:58.531136+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T00:32:23.116880+00:00",
           "source_count": 1
         }
       ],
@@ -1827,6 +1779,10 @@
         {
           "at": "2026-12-05T23:36:58.531136+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-06T00:32:23.116880+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1888,12 +1844,101 @@
         {
           "at": "2026-12-05T23:36:58.531136+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-06T00:32:23.116880+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "lawyers suing nvidia",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "135f68a65c03",
+      "title": "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead",
+      "summary": "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead AP News",
+      "image": "",
+      "category": "Tech",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 38.4,
+      "published_at": "2026-12-05T17:20:00+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkV2eGE0TnpHZWYyS0pZbzJUcWRWRlJuY3Y5eUwxSjFRemplekE0QWpwQmF4cFRGdDZaQk1KVDZPYVNnVU9rWDU5VkRGNDlrMGxSaHhOREJVeWRFOE9uX0hpbXRnLWVmbnV5Vm1MUXkxcEpGYVJYXzFzWjJiSG43X2k4a25WVkRRYW1wTTlKdEJCNFgyQlpGNw?oc=5",
+          "published_at": "2026-12-05T17:20:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkV2eGE0TnpHZWYyS0pZbzJUcWRWRlJuY3Y5eUwxSjFRemplekE0QWpwQmF4cFRGdDZaQk1KVDZPYVNnVU9rWDU5VkRGNDlrMGxSaHhOREJVeWRFOE9uX0hpbXRnLWVmbnV5Vm1MUXkxcEpGYVJYXzFzWjJiSG43X2k4a25WVkRRYW1wTTlKdEJCNFgyQlpGNw?oc=5",
+      "first_reported_at": "2026-12-05T12:23:00+00:00",
+      "update_count": 2,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-05T15:22:05.981849+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-05T16:17:08.432402+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-05T17:12:02.090546+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-05T18:07:05.814026+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-05T19:02:08.855091+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-05T19:57:17.334652+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-05T20:52:22.532048+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-05T20:54:56.257530+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-05T21:47:25.509498+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-05T22:42:19.005578+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-05T23:36:58.531136+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T00:32:23.116880+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "british ai spy",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -1907,7 +1952,7 @@
       "category": "World",
       "importance": "Notable",
       "background_only": false,
-      "score": 38.8,
+      "score": 38.2,
       "published_at": "2026-12-05T18:35:43+00:00",
       "source_count": 2,
       "reasons": [
@@ -1952,100 +1997,26 @@
         {
           "at": "2026-12-05T23:36:58.531136+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-06T00:32:23.116880+00:00",
+          "source_count": 2
         }
       ],
       "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
+        "earlier_reporting": [
+          {
+            "title": "Polls close in Gambia, where voters use marbles not ballots and President Barrow seeks a third term",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUjZBVTIxZEJ0NmpOMzNFNmdYTGNxSkJpbUhrcVhITm1UT1JldVJ2RnFEMXRLUmN5RDA5cGc0X2syNFpUdU5aTVlyZmdWLXg1Y2tjLWpQc20xa3ZNVG5DOW0xYms0dWxGYmU0dVNaT2lKaGJSakhjMzV2VHNERHFTNHlUNDg4YUxzdm1PNXk0c1NkZjZqcWVVQg?oc=5",
+            "published_at": "2026-12-05T04:37:16+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-05T04:37:16+00:00",
         "search_query": "incumbent barrow gambia",
         "search_days": 730,
         "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "135f68a65c03",
-      "title": "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead",
-      "summary": "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead AP News",
-      "image": "",
-      "category": "Tech",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 38.4,
-      "published_at": "2026-12-05T17:20:00+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkV2eGE0TnpHZWYyS0pZbzJUcWRWRlJuY3Y5eUwxSjFRemplekE0QWpwQmF4cFRGdDZaQk1KVDZPYVNnVU9rWDU5VkRGNDlrMGxSaHhOREJVeWRFOE9uX0hpbXRnLWVmbnV5Vm1MUXkxcEpGYVJYXzFzWjJiSG43X2k4a25WVkRRYW1wTTlKdEJCNFgyQlpGNw?oc=5",
-          "published_at": "2026-12-05T17:20:00+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkV2eGE0TnpHZWYyS0pZbzJUcWRWRlJuY3Y5eUwxSjFRemplekE0QWpwQmF4cFRGdDZaQk1KVDZPYVNnVU9rWDU5VkRGNDlrMGxSaHhOREJVeWRFOE9uX0hpbXRnLWVmbnV5Vm1MUXkxcEpGYVJYXzFzWjJiSG43X2k4a25WVkRRYW1wTTlKdEJCNFgyQlpGNw?oc=5",
-      "first_reported_at": "2026-12-05T12:23:00+00:00",
-      "update_count": 2,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-05T14:27:22.893825+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-05T15:22:05.981849+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-05T16:17:08.432402+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-05T17:12:02.090546+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-05T18:07:05.814026+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-05T19:02:08.855091+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-05T19:57:17.334652+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-05T20:52:22.532048+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-05T20:54:56.257530+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-05T21:47:25.509498+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-05T22:42:19.005578+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-05T23:36:58.531136+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "british ai spy",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
+        "search_status": "matched"
       }
     },
     {
@@ -2076,10 +2047,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-05T14:27:22.893825+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-05T15:22:05.981849+00:00",
           "source_count": 1
         },
@@ -2121,6 +2088,10 @@
         },
         {
           "at": "2026-12-05T23:36:58.531136+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-06T00:32:23.116880+00:00",
           "source_count": 1
         }
       ],
@@ -2209,6 +2180,12 @@
       "published_at": "2026-12-01T00:00:00+00:00"
     },
     {
+      "title": "Polls close in Gambia, where voters use marbles not ballots and President Barrow seeks a third term",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUjZBVTIxZEJ0NmpOMzNFNmdYTGNxSkJpbUhrcVhITm1UT1JldVJ2RnFEMXRLUmN5RDA5cGc0X2syNFpUdU5aTVlyZmdWLXg1Y2tjLWpQc20xa3ZNVG5DOW0xYms0dWxGYmU0dVNaT2lKaGJSakhjMzV2VHNERHFTNHlUNDg4YUxzdm1PNXk0c1NkZjZqcWVVQg?oc=5",
+      "published_at": "2026-12-05T04:37:16+00:00"
+    },
+    {
       "title": "Luigi Mangione says he’s ‘not a hero’ as he requests 25 year jail sentence",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/5/luigi-mangione-says-hes-not-a-hero-as-he-requests-25-year-jail-sentence?traffic_source=rss",
@@ -2237,12 +2214,6 @@
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sc1FEMHN0OVJaUDlrZloxelhFUU5Rc3ZiMlJIampmRzNHbVVjSmdpZVBfY1NpaUJWdmhkd0RHYk5EdnBFemVnVlhybkRaWWlZMEd5T2kxUVRrb3M?oc=5",
       "published_at": "2026-12-05T15:39:33+00:00"
-    },
-    {
-      "title": "Gambians vote with marbles for the next president, with incumbent Barrow seeking a 3rd term",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUjZBVTIxZEJ0NmpOMzNFNmdYTGNxSkJpbUhrcVhITm1UT1JldVJ2RnFEMXRLUmN5RDA5cGc0X2syNFpUdU5aTVlyZmdWLXg1Y2tjLWpQc20xa3ZNVG5DOW0xYms0dWxGYmU0dVNaT2lKaGJSakhjMzV2VHNERHFTNHlUNDg4YUxzdm1PNXk0c1NkZjZqcWVVQg?oc=5",
-      "published_at": "2026-12-05T15:32:00+00:00"
     },
     {
       "title": "Lawyers Suing Nvidia Seize ‘Gold Mine’ in Huang Senate Testimony",
@@ -4510,8 +4481,17 @@
   "context_checks": {
     "7cb0d4cfa4b3": {
       "version": 4,
-      "query": "russian fire nuclear",
-      "at": "2026-12-05T23:36:58.531136+00:00",
+      "query": "russian explosion dead",
+      "at": "2026-12-06T00:32:23.116880+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "0791f497bd0d": {
+      "version": 4,
+      "query": "ebola africa outbreak",
+      "at": "2026-12-06T00:32:23.116880+00:00",
       "stage": 3,
       "matched": false,
       "exhausted": true,
@@ -4534,15 +4514,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "0791f497bd0d": {
-      "version": 4,
-      "query": "ebola africa outbreak",
-      "at": "2026-12-05T23:36:58.531136+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 365
     },
     "af20b1b2026f": {
       "version": 4,
