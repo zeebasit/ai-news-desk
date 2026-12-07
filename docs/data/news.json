@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T19:57:37.045417+00:00",
+  "generated_at": "2026-12-07T20:52:09.619822+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -10,7 +10,7 @@
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 76.0,
+      "score": 68.0,
       "published_at": "2026-12-07T19:46:00+00:00",
       "source_count": 6,
       "reasons": [
@@ -33,7 +33,7 @@
           "paywalled": false
         },
         {
-          "name": "Bloomberg",
+          "name": "Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVlhBMHh5ZXN4aTI5SEZMVTNLTnUtSENJSkVURHJPQmZoaTUySFdoT3BkMjRIWGFaNi1jMDhvNFJMOWk0dWNqdEMwN29UOVQtRmo5b1JOUlRpWWd2UEY4ZndPSFdxcXZ3UDkxd3dYdmFpQ0RQVU04NjFsZE5wcE8yeE9YUFhhcEgxdTF1NDFvMVVuNVd4RDVBN25wX2lMenRodnB4eC1uWUVSWjlQaWJSNF9R?oc=5",
           "published_at": "2026-12-07T17:10:42+00:00",
           "paywalled": true
@@ -60,12 +60,7 @@
       "lead_url": "https://www.aljazeera.com/economy/2026/12/7/tesla-spacex-merger-fails-to-take-off-amid-valuation-roadblock?traffic_source=rss",
       "first_reported_at": "2026-12-07T13:04:49+00:00",
       "update_count": 7,
-      "updated": true,
-      "coverage_momentum": {
-        "new_sources": 3,
-        "hours": 2.76,
-        "bonus": 8.0
-      },
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-07T13:12:18.848237+00:00",
@@ -98,99 +93,16 @@
         {
           "at": "2026-12-07T19:57:37.045417+00:00",
           "source_count": 6
+        },
+        {
+          "at": "2026-12-07T20:52:09.619822+00:00",
+          "source_count": 6
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "merger valuation tesla",
-        "search_days": 730,
-        "searched_days": 365,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "141974217c29",
-      "title": "Fire at Russian nuclear research centre kills five, no wider risk reported",
-      "summary": "Fire at Russian nuclear research centre kills five, no wider risk reported Al Jazeera",
-      "image": "",
-      "category": "Europe/UK",
-      "importance": "Critical",
-      "background_only": false,
-      "score": 71.0,
-      "published_at": "2026-12-05T00:14:14+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event",
-        "reported fatalities",
-        "significant accident with human impact"
-      ],
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ3RTRjlyWjI5MkhxNGJENXJKWFB5VHpVQjFiVFNsM0hIaDM2NmZqMEJ4VTNOUmZpWEJYQWtsTDhTRm1uNWotSEpMR0VIVTY3ZExoV3pkOUJMdXBFZ0xKR3k3b1NCSHNKMl91NHpuT2w0Yzg0TmtYWGkzT3I0YVNVOVhEbmlFRUQ3VUVLMnBzdjBxSXdjTlFFX0xmYWU4b3NwQ3pmU0ZYdFbSAa4BQVVfeXFMTnlSRjZvOTdTaGR0UWhOSkV4WVM4VnhPSTVLUnkzNi05U1RiV3MzRnRzYVpVY2NvUU5uOFpYazdBSzdMcDhKOWNMSnp4NkoyVmR6cjlOdWNrMmh5NWFIdTBXNFhrU1pIYTRIUDU5NC1DOUhiVXRGSjk4bkQ5bDNoUXJSSHdnTVFvRmlaWXZKQnJYQmlzcUU3T0RnbUhQc2hLVG55UVk1d0dSeHFiZkdR?oc=5",
-          "published_at": "2026-12-04T20:10:29+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ3RTRjlyWjI5MkhxNGJENXJKWFB5VHpVQjFiVFNsM0hIaDM2NmZqMEJ4VTNOUmZpWEJYQWtsTDhTRm1uNWotSEpMR0VIVTY3ZExoV3pkOUJMdXBFZ0xKR3k3b1NCSHNKMl91NHpuT2w0Yzg0TmtYWGkzT3I0YVNVOVhEbmlFRUQ3VUVLMnBzdjBxSXdjTlFFX0xmYWU4b3NwQ3pmU0ZYdFbSAa4BQVVfeXFMTnlSRjZvOTdTaGR0UWhOSkV4WVM4VnhPSTVLUnkzNi05U1RiV3MzRnRzYVpVY2NvUU5uOFpYazdBSzdMcDhKOWNMSnp4NkoyVmR6cjlOdWNrMmh5NWFIdTBXNFhrU1pIYTRIUDU5NC1DOUhiVXRGSjk4bkQ5bDNoUXJSSHdnTVFvRmlaWXZKQnJYQmlzcUU3T0RnbUhQc2hLVG55UVk1d0dSeHFiZkdR?oc=5",
-      "first_reported_at": "2026-12-04T20:10:29+00:00",
-      "update_count": 7,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-07T09:42:10.948184+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-07T10:30:18.577178+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-07T11:22:16.281657+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-07T12:17:18.896375+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-07T13:12:18.848237+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-07T14:27:07.860835+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-07T15:22:12.462975+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-07T16:17:25.977887+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-07T17:12:10.126308+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-07T18:07:21.065608+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-07T19:02:14.899195+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-07T19:57:37.045417+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "russian fire nuclear",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -229,7 +141,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CVEJQWC1feE1xSFNGQkxYeTQ0X3R1VlZVLWt5VnIyRDZnOGRGRkRXLTlvdUdmbThYbm0zV1d3LW1vZUlKYThaUTRhUkNTelZGZHZRQWpHRVpQeFd0SUxQUU13?oc=5",
       "first_reported_at": "2026-12-05T01:13:00+00:00",
       "update_count": 1,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-07T19:02:14.899195+00:00",
@@ -237,6 +149,10 @@
         },
         {
           "at": "2026-12-07T19:57:37.045417+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-07T20:52:09.619822+00:00",
           "source_count": 2
         }
       ],
@@ -246,6 +162,115 @@
         "search_query": "thailand dec records",
         "search_days": 730,
         "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "1bc51b8d43da",
+      "title": "Blast inside Russia's main nuclear research centre kills 5, with officials saying no radiation leak",
+      "summary": "Blast inside Russia's main nuclear research centre kills 5, with officials saying no radiation leak ET EnergyWorld",
+      "image": "",
+      "category": "Europe/UK",
+      "importance": "Major",
+      "background_only": false,
+      "score": 67.1,
+      "published_at": "2026-12-05T03:01:00+00:00",
+      "source_count": 3,
+      "reasons": [
+        "high-impact event",
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "ET EnergyWorld",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPU1N0S3hlNVN5YWJfMmFYTXNPUjhDWFZ5ZFdyYmdRNWx6QTRzbUhHZl9KTXJ1WmZtaENKRWhjclZFRV9IMnZycUxIVk1nbWZ0VFFrLTY5V1lwZWJQWl93cEdLYV9EdlpHYzFvWllDOFIyaEZKcjJzcGsxeHdGWWk3Y0ZEVFl5Tjc2SENabWhkRWdYbnFMWGF5ZEdyNjRqQ0NJUkpwWGRoQ3RsaGVyazV1dUl4cTRBbnBzTnN2MWZBQWRDUmhDTWJlQ0pqUVJKam5qcy15YkZFQ21QV19YYlViMkdwS29HSHVhcEpleUpsTF9FRDBm0gH6AUFVX3lxTE5uSHdNdjk0a0U3R2kzZVU5QW9UQTF3QjlxOXlEQ3BEa081aEJVT3VqcTJYdnhkbW44UWc3aVBrRXZMMExYWlhNUnFuZjhYVkNXMGtpTDRoSU1zazE1RmRqYjYzRnp3UWlwOVY3TGRpY1ZPUnRQSTNwdzJxeHpFbW1KVXM5VDRSeGkxV3Voc3NLcHlNNFVVZzRQNERYNG9pbjlXdE9QVWNrbkFLSElZRWJUMWVmX0haaDdmRDNjeXE5SDNyN2RaejZvS0hDdXJ3MTk0NFpmRlN2WWlmTU00RGNHSnE1ME1RUXZlNURTbDAtMngwbWlxT09DbXc?oc=5",
+          "published_at": "2026-12-05T03:01:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "RiverBender.com",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGaVV4YTMxdllNUWctekdLQ1F1dXdUdWtFckV0cDRCc1dmVXhhMUFHekRPRVNuVmdBbG5od0FsZUFPQ2xPUUpZcHNnNWZtTGpiSHNZY25tdzJWaFpZVjRURy1rT3FkV0lP?oc=5",
+          "published_at": "2026-12-04T23:19:45+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Alloa Advertiser",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWDNVUVdRQlFBdXE0M25McW40blc0ckQ3YzRpWWZpZTJQVkxsU1R4ak5UODhnS29LQkZkd1dpLTVkY2pOWElnMkxVSXA0cVJiUjBVRXdlT2JUcVJ6ZWMxVzJLd3k2RVd4bHhkUTZIcmYtS1R5MVpZWEQ3MUQ1alk2SWhxSkFJX3V5bVRBNnpzZmc2b0x6Mk10MmhPOWtlQnlrOEhDcTY1a3dzLVdpcDVQdm9YTkNkc2Vj?oc=5",
+          "published_at": "2026-12-04T21:10:06+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPU1N0S3hlNVN5YWJfMmFYTXNPUjhDWFZ5ZFdyYmdRNWx6QTRzbUhHZl9KTXJ1WmZtaENKRWhjclZFRV9IMnZycUxIVk1nbWZ0VFFrLTY5V1lwZWJQWl93cEdLYV9EdlpHYzFvWllDOFIyaEZKcjJzcGsxeHdGWWk3Y0ZEVFl5Tjc2SENabWhkRWdYbnFMWGF5ZEdyNjRqQ0NJUkpwWGRoQ3RsaGVyazV1dUl4cTRBbnBzTnN2MWZBQWRDUmhDTWJlQ0pqUVJKam5qcy15YkZFQ21QV19YYlViMkdwS29HSHVhcEpleUpsTF9FRDBm0gH6AUFVX3lxTE5uSHdNdjk0a0U3R2kzZVU5QW9UQTF3QjlxOXlEQ3BEa081aEJVT3VqcTJYdnhkbW44UWc3aVBrRXZMMExYWlhNUnFuZjhYVkNXMGtpTDRoSU1zazE1RmRqYjYzRnp3UWlwOVY3TGRpY1ZPUnRQSTNwdzJxeHpFbW1KVXM5VDRSeGkxV3Voc3NLcHlNNFVVZzRQNERYNG9pbjlXdE9QVWNrbkFLSElZRWJUMWVmX0haaDdmRDNjeXE5SDNyN2RaejZvS0hDdXJ3MTk0NFpmRlN2WWlmTU00RGNHSnE1ME1RUXZlNURTbDAtMngwbWlxT09DbXc?oc=5",
+      "first_reported_at": "2026-12-05T03:01:00+00:00",
+      "update_count": 1,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-12-07T19:57:37.045417+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-07T20:52:09.619822+00:00",
+          "source_count": 3
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Explosion at Russia’s secretive nuclear weapons centre kills five",
+            "source": "Financial Times",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS0wzSENUQjNPb1BwcThqZFEtZlRqOWRiYWQ0REdJZDlacXJxMWRvellsdUdZelhtOEtyY2x3TTl4SnE0TC1UbUlDTDg3MzlnV1AxaDNLOWFyeTFfbXZHMVpJSlRKSmZaVEFxcEZvajBFSzJRTnV2dzdkUmotYVZyNG54QmQ?oc=5",
+            "published_at": "2026-12-04T11:04:42+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-04T11:04:42+00:00",
+        "search_query": "russia explosion inside",
+        "search_days": 730,
+        "searched_days": 365,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "66cdd107e6e8",
+      "title": "5 killed in explosion at Russian nuclear weapons research institute; no nuclear risk, officials say",
+      "summary": "5 killed in explosion at Russian nuclear weapons research institute; no nuclear risk, officials say 헤럴드경제",
+      "image": "",
+      "category": "Europe/UK",
+      "importance": "Major",
+      "background_only": false,
+      "score": 65.8,
+      "published_at": "2026-12-05T00:14:14+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "헤럴드경제",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1feWV0NG1qeGQxblJTeDNBTTAxMG9CMDlBaFNDaDA2U1RseW1HR2lNQWdlT2xvMXhIamN2aEJDeTdvdFV6MG5KRVFsREVsRUFuZENBN29uNA?oc=5",
+          "published_at": "2026-12-05T00:14:14+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1feWV0NG1qeGQxblJTeDNBTTAxMG9CMDlBaFNDaDA2U1RseW1HR2lNQWdlT2xvMXhIamN2aEJDeTdvdFV6MG5KRVFsREVsRUFuZENBN29uNA?oc=5",
+      "first_reported_at": "2026-12-05T00:14:14+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-07T20:52:09.619822+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "russian explosion nuclear",
+        "search_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -285,6 +310,10 @@
         {
           "at": "2026-12-07T19:57:37.045417+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-07T20:52:09.619822+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -300,62 +329,6 @@
         "search_query": "russia explosion nuclear",
         "search_days": 730,
         "searched_days": 730,
-        "search_status": "matched"
-      }
-    },
-    {
-      "id": "1bc51b8d43da",
-      "title": "Blast inside Russia's main nuclear research centre kills 5, with officials saying no radiation leak",
-      "summary": "Blast inside Russia's main nuclear research centre kills 5, with officials saying no radiation leak ET EnergyWorld",
-      "image": "",
-      "category": "Europe/UK",
-      "importance": "Major",
-      "background_only": false,
-      "score": 65.1,
-      "published_at": "2026-12-05T03:01:00+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "reported fatalities",
-        "significant accident with human impact"
-      ],
-      "sources": [
-        {
-          "name": "ET EnergyWorld",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPU1N0S3hlNVN5YWJfMmFYTXNPUjhDWFZ5ZFdyYmdRNWx6QTRzbUhHZl9KTXJ1WmZtaENKRWhjclZFRV9IMnZycUxIVk1nbWZ0VFFrLTY5V1lwZWJQWl93cEdLYV9EdlpHYzFvWllDOFIyaEZKcjJzcGsxeHdGWWk3Y0ZEVFl5Tjc2SENabWhkRWdYbnFMWGF5ZEdyNjRqQ0NJUkpwWGRoQ3RsaGVyazV1dUl4cTRBbnBzTnN2MWZBQWRDUmhDTWJlQ0pqUVJKam5qcy15YkZFQ21QV19YYlViMkdwS29HSHVhcEpleUpsTF9FRDBm0gH6AUFVX3lxTE5uSHdNdjk0a0U3R2kzZVU5QW9UQTF3QjlxOXlEQ3BEa081aEJVT3VqcTJYdnhkbW44UWc3aVBrRXZMMExYWlhNUnFuZjhYVkNXMGtpTDRoSU1zazE1RmRqYjYzRnp3UWlwOVY3TGRpY1ZPUnRQSTNwdzJxeHpFbW1KVXM5VDRSeGkxV3Voc3NLcHlNNFVVZzRQNERYNG9pbjlXdE9QVWNrbkFLSElZRWJUMWVmX0haaDdmRDNjeXE5SDNyN2RaejZvS0hDdXJ3MTk0NFpmRlN2WWlmTU00RGNHSnE1ME1RUXZlNURTbDAtMngwbWlxT09DbXc?oc=5",
-          "published_at": "2026-12-05T03:01:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "RiverBender.com",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGaVV4YTMxdllNUWctekdLQ1F1dXdUdWtFckV0cDRCc1dmVXhhMUFHekRPRVNuVmdBbG5od0FsZUFPQ2xPUUpZcHNnNWZtTGpiSHNZY25tdzJWaFpZVjRURy1rT3FkV0lP?oc=5",
-          "published_at": "2026-12-04T23:19:45+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPU1N0S3hlNVN5YWJfMmFYTXNPUjhDWFZ5ZFdyYmdRNWx6QTRzbUhHZl9KTXJ1WmZtaENKRWhjclZFRV9IMnZycUxIVk1nbWZ0VFFrLTY5V1lwZWJQWl93cEdLYV9EdlpHYzFvWllDOFIyaEZKcjJzcGsxeHdGWWk3Y0ZEVFl5Tjc2SENabWhkRWdYbnFMWGF5ZEdyNjRqQ0NJUkpwWGRoQ3RsaGVyazV1dUl4cTRBbnBzTnN2MWZBQWRDUmhDTWJlQ0pqUVJKam5qcy15YkZFQ21QV19YYlViMkdwS29HSHVhcEpleUpsTF9FRDBm0gH6AUFVX3lxTE5uSHdNdjk0a0U3R2kzZVU5QW9UQTF3QjlxOXlEQ3BEa081aEJVT3VqcTJYdnhkbW44UWc3aVBrRXZMMExYWlhNUnFuZjhYVkNXMGtpTDRoSU1zazE1RmRqYjYzRnp3UWlwOVY3TGRpY1ZPUnRQSTNwdzJxeHpFbW1KVXM5VDRSeGkxV3Voc3NLcHlNNFVVZzRQNERYNG9pbjlXdE9QVWNrbkFLSElZRWJUMWVmX0haaDdmRDNjeXE5SDNyN2RaejZvS0hDdXJ3MTk0NFpmRlN2WWlmTU00RGNHSnE1ME1RUXZlNURTbDAtMngwbWlxT09DbXc?oc=5",
-      "first_reported_at": "2026-12-05T03:01:00+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-07T19:57:37.045417+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Explosion at Russia’s secretive nuclear weapons centre kills five",
-            "source": "Financial Times",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS0wzSENUQjNPb1BwcThqZFEtZlRqOWRiYWQ0REdJZDlacXJxMWRvellsdUdZelhtOEtyY2x3TTl4SnE0TC1UbUlDTDg3MzlnV1AxaDNLOWFyeTFfbXZHMVpJSlRKSmZaVEFxcEZvajBFSzJRTnV2dzdkUmotYVZyNG54QmQ?oc=5",
-            "published_at": "2026-12-04T11:04:42+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-04T11:04:42+00:00",
-        "search_query": "russia explosion inside",
-        "search_days": 730,
-        "searched_days": 180,
         "search_status": "matched"
       }
     },
@@ -426,6 +399,10 @@
         {
           "at": "2026-12-07T19:57:37.045417+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-07T20:52:09.619822+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -434,61 +411,6 @@
         "search_query": "defense alliances south",
         "search_days": 730,
         "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "25da97aff952",
-      "title": "Nigeria declared Ebola-free after no new cases found",
-      "summary": "Nigeria declared Ebola-free after no new cases found Reuters",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 52.0,
-      "published_at": "2026-12-07T16:22:49+00:00",
-      "source_count": 3,
-      "reasons": [
-        "high-impact event",
-        "3 trusted sources",
-        "rapid cross-source coverage"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN3JnRWdJaG1ZTUttYXB3dzAzVGFfOFhmMFJFdXJYbFhkdEU3dnJfTW1BTTlqemp0X0tyUmVQb0J3ZllfN0FOY0lFNUo4OFZydzVQNzlXVnJTS1BKWUVGRnlkWW9KWVRNWFhndFF5b2hJcEVleWNIQWo4X1FIVjdpRzhYR0dGMklJMU9pRVNSa242OU1NU2VacnJ6XzdRdTlJTmRpNU9ieGlVY1dBdHZjWUFxMVByeXpEN0tzNk5jZExpZw?oc=5",
-          "published_at": "2026-12-07T12:13:11+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-07T11:52:50+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection?traffic_source=rss",
-          "published_at": "2026-12-07T16:22:49+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN3JnRWdJaG1ZTUttYXB3dzAzVGFfOFhmMFJFdXJYbFhkdEU3dnJfTW1BTTlqemp0X0tyUmVQb0J3ZllfN0FOY0lFNUo4OFZydzVQNzlXVnJTS1BKWUVGRnlkWW9KWVRNWFhndFF5b2hJcEVleWNIQWo4X1FIVjdpRzhYR0dGMklJMU9pRVNSa242OU1NU2VacnJ6XzdRdTlJTmRpNU9ieGlVY1dBdHZjWUFxMVByeXpEN0tzNk5jZExpZw?oc=5",
-      "first_reported_at": "2026-12-07T16:22:49+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-07T19:57:37.045417+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "nigeria declared ebola",
-        "search_days": 730,
-        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -526,10 +448,6 @@
       "update_count": 10,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-07T09:42:10.948184+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-07T10:30:18.577178+00:00",
           "source_count": 1
@@ -573,6 +491,10 @@
         {
           "at": "2026-12-07T19:57:37.045417+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-07T20:52:09.619822+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -587,7 +509,7 @@
         "coverage_from": "2026-12-05T04:44:49+00:00",
         "search_query": "chinese fire truck",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "matched"
       }
     },
@@ -646,6 +568,10 @@
         {
           "at": "2026-12-07T19:57:37.045417+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-07T20:52:09.619822+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -691,6 +617,10 @@
         },
         {
           "at": "2026-12-07T19:57:37.045417+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-07T20:52:09.619822+00:00",
           "source_count": 1
         }
       ],
@@ -738,6 +668,10 @@
         {
           "at": "2026-12-07T19:57:37.045417+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-07T20:52:09.619822+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -777,10 +711,6 @@
       "update_count": 1,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-07T09:42:10.948184+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-07T10:30:18.577178+00:00",
           "source_count": 1
@@ -823,6 +753,10 @@
         },
         {
           "at": "2026-12-07T19:57:37.045417+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-07T20:52:09.619822+00:00",
           "source_count": 1
         }
       ],
@@ -864,10 +798,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-07T09:42:10.948184+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-07T10:30:18.577178+00:00",
           "source_count": 1
         },
@@ -909,6 +839,10 @@
         },
         {
           "at": "2026-12-07T19:57:37.045417+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-07T20:52:09.619822+00:00",
           "source_count": 1
         }
       ],
@@ -966,12 +900,8 @@
       "lead_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVkdqVzVaLWhncmk4SVJwRnBGallnbVJrVzZ1X01DOExnN1FXZ0NkQ0FXa0t5aHJiWlNndHM3TEtKOGZzXzNuNVNpZWM4QXJLNzNZc1RNbWdhR056NnFCS0dyWkYzWVJNWDV4VE9fMWkxVktkMGxUSm5ucnNBU2lYbw?oc=5",
       "first_reported_at": "2026-12-06T18:59:00+00:00",
       "update_count": 8,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-07T09:42:10.948184+00:00",
-          "source_count": 4
-        },
         {
           "at": "2026-12-07T10:30:18.577178+00:00",
           "source_count": 4
@@ -1014,6 +944,10 @@
         },
         {
           "at": "2026-12-07T19:57:37.045417+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-07T20:52:09.619822+00:00",
           "source_count": 4
         }
       ],
@@ -1066,7 +1000,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 44.1,
-      "published_at": "2026-12-06T18:43:00+00:00",
+      "published_at": "2026-12-07T14:11:50+00:00",
       "source_count": 4,
       "reasons": [
         "high-impact event",
@@ -1088,7 +1022,7 @@
         {
           "name": "Axios",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yU0ExcXBMdUpvZE5fcUZ1T2NDM0RUVzctelduV1dYT3N0dzVDT19IYjZ2Y283LVZJdnFoUG1nMUZLRzhvWlJRMi1VWWpNNTNwbkJkbzRIUkxtYnE2NW4tMHVpRUZqdGc4Y3c?oc=5",
-          "published_at": "2026-12-06T18:13:10+00:00",
+          "published_at": "2026-12-07T14:11:50+00:00",
           "paywalled": false
         },
         {
@@ -1100,13 +1034,9 @@
       ],
       "lead_url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
       "first_reported_at": "2026-12-06T18:43:00+00:00",
-      "update_count": 8,
-      "updated": false,
+      "update_count": 9,
+      "updated": true,
       "coverage_history": [
-        {
-          "at": "2026-12-07T09:42:10.948184+00:00",
-          "source_count": 4
-        },
         {
           "at": "2026-12-07T10:30:18.577178+00:00",
           "source_count": 4
@@ -1150,6 +1080,10 @@
         {
           "at": "2026-12-07T19:57:37.045417+00:00",
           "source_count": 4
+        },
+        {
+          "at": "2026-12-07T20:52:09.619822+00:00",
+          "source_count": 4
         }
       ],
       "context": {
@@ -1187,6 +1121,61 @@
       }
     },
     {
+      "id": "cfc6374b3e96",
+      "title": "South Korean battery maker LG Energy Solution resumes production following cyberattack",
+      "summary": "South Korean battery maker LG Energy Solution resumes production following cyberattack AP News",
+      "image": "",
+      "category": "Tech",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 40.7,
+      "published_at": "2026-12-07T15:15:20+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcENJSXdCZ2p6SnRlN3JvQ01oaURFMUdPdC1XMmVVTEJnVENOa1lXWTRTSHFBbFNYUlFqaTVpck9zQ3lCYnI1bkNmcjZnSEdaNW43R01saEF0T0lBV2FVS1JLWlpXVmxmem5PenJIWW1jUWF0WEJyTkxXWmloQ1ZhenBPNjRUZ1BrLThIMVN1UmhkVWVlMnNNX3pEOVNmemRYVEdpTXE5VmZmU3ZnUmRUOURsdFE0QzFOVDAzSFY1cmI3SVljSFBIdA?oc=5",
+          "published_at": "2026-12-07T15:15:20+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSUhXZWNPckVKTnU3TzJ0UGtzOUVHQkRWa2llTXc1R2hZbFFrUTBNNmhPa2xESk9zUDYtSDB1RXF5N2RWU192STlwSmZDS25UbW9VclFxcTUxMEdCMjdpT21vSUtvcDU0U2x0cVBxQVBCbzhRY3BZcV9CeEpwUmNuRXNBRUY5blV0MkhjdmQ5bHY1b1l1Rko1TA?oc=5",
+          "published_at": "2026-12-07T14:47:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSUhXZWNPckVKTnU3TzJ0UGtzOUVHQkRWa2llTXc1R2hZbFFrUTBNNmhPa2xESk9zUDYtSDB1RXF5N2RWU192STlwSmZDS25UbW9VclFxcTUxMEdCMjdpT21vSUtvcDU0U2x0cVBxQVBCbzhRY3BZcV9CeEpwUmNuRXNBRUY5blV0MkhjdmQ5bHY1b1l1Rko1TA?oc=5",
+      "first_reported_at": "2026-12-07T15:15:20+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-07T20:52:09.619822+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "LG Energy Solution says it resumes operations at seven plants after cyberattack",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSldBT1VKODZidnh3NFNvVWRzbUdfNFNNZlQ4Y2kzUjNMTGhuWFpmQ1V3ZVZFQ2RQbVdYQzJDN3lhZlJYbmZBT0VEQUhCbmRoMmYtc1dhT1pDSDFxcEc3WnBnMENGNGN1R2RHaC1kYkc1Sjc3b3JRQW5ldVNFV19nbEd4NUtmVzl5RWloYUJ3SWV0eTNKdnpoeGt3WWtHYTVwclZ3SWJJX1N1QXozVDVlOC1zX1oxWWFQUUlRb0VQTFJiVGxSSmFqZThYcw?oc=5",
+            "published_at": "2026-12-07T07:18:20+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-07T07:18:20+00:00",
+        "search_query": "south korean lg cyberattack",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
+      }
+    },
+    {
       "id": "a2d3d659016a",
       "title": "Thomas Begay, one of the last surviving Navajo Code Talkers from World War II, has died",
       "summary": "Thomas Begay, one of the last surviving Navajo Code Talkers from World War II, has died AP News",
@@ -1194,8 +1183,8 @@
       "category": "World",
       "importance": "Notable",
       "background_only": false,
-      "score": 39.7,
-      "published_at": "2026-12-07T13:47:00+00:00",
+      "score": 40.0,
+      "published_at": "2026-12-07T19:26:00+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -1204,8 +1193,8 @@
       "sources": [
         {
           "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVldJTE45VUFYbFJoZ2ozLVVsb2s2U05ZTzY0bWdyeUdkU0JPT1N3SUNKRmFkZnE3SlhrQTctSEYwOFRfR3JqWTAtOUlyREFwb2tKT0lFbEZnMmp6UFdmOVcyWngtczF5OFk5WVg4OWNtU2p4ODBOemxXd1JBWDNQZGluRW1mbVdXeXd1TzJhNDhHLWc2c1FpLTczOG5xWV9Ya0w1Wng3TUU2VEV3YlhRdjhkbmRwakpTY2xhVjMyLUFFTUJhbDNTbmZXZmlsczR4Tlc5RjlLMGdHVWc?oc=5",
-          "published_at": "2026-12-07T13:47:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORzVXNDVzQWRoXzBlRVJELXp0NUE4cWp4WjktaUdVYzhKcndlMFF1Y0kwX1ROY213TVZ4ZndoR0czVF9XRnZQeDNWUk0wSVJXamNDYVU5VUxpd0FrUGxyczdTMzRDem9GNkRucjJDdm9WY1VBT3dGbHd5SDgyUjZTMU4zWmU4MXcweG1ZSUE2MkktYWpDR0xQUW81cFQ?oc=5",
+          "published_at": "2026-12-07T17:41:00+00:00",
           "paywalled": false
         },
         {
@@ -1215,10 +1204,10 @@
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVldJTE45VUFYbFJoZ2ozLVVsb2s2U05ZTzY0bWdyeUdkU0JPT1N3SUNKRmFkZnE3SlhrQTctSEYwOFRfR3JqWTAtOUlyREFwb2tKT0lFbEZnMmp6UFdmOVcyWngtczF5OFk5WVg4OWNtU2p4ODBOemxXd1JBWDNQZGluRW1mbVdXeXd1TzJhNDhHLWc2c1FpLTczOG5xWV9Ya0w1Wng3TUU2VEV3YlhRdjhkbmRwakpTY2xhVjMyLUFFTUJhbDNTbmZXZmlsczR4Tlc5RjlLMGdHVWc?oc=5",
+      "lead_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORzVXNDVzQWRoXzBlRVJELXp0NUE4cWp4WjktaUdVYzhKcndlMFF1Y0kwX1ROY213TVZ4ZndoR0czVF9XRnZQeDNWUk0wSVJXamNDYVU5VUxpd0FrUGxyczdTMzRDem9GNkRucjJDdm9WY1VBT3dGbHd5SDgyUjZTMU4zWmU4MXcweG1ZSUE2MkktYWpDR0xQUW81cFQ?oc=5",
       "first_reported_at": "2026-12-07T11:16:10+00:00",
-      "update_count": 4,
-      "updated": false,
+      "update_count": 5,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-07T12:17:18.896375+00:00",
@@ -1255,6 +1244,10 @@
         {
           "at": "2026-12-07T19:57:37.045417+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-07T20:52:09.619822+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1276,12 +1269,12 @@
     {
       "id": "af20b1b2026f",
       "title": "Lawyers Suing Nvidia Seize ‘Gold Mine’ in Huang Senate Testimony",
-      "summary": "Lawyers Suing Nvidia Seize ‘Gold Mine’ in Huang Senate Testimony Bloomberg",
+      "summary": "Lawyers Suing Nvidia Seize ‘Gold Mine’ in Huang Senate Testimony Bloomberg.com",
       "image": "",
       "category": "Tech",
       "importance": "Notable",
       "background_only": false,
-      "score": 39.3,
+      "score": 39.4,
       "published_at": "2026-12-05T15:15:09+00:00",
       "source_count": 1,
       "reasons": [
@@ -1289,10 +1282,10 @@
       ],
       "sources": [
         {
-          "name": "Bloomberg",
+          "name": "Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS0VIbzMtVTdNVnVfY3hoNlB1ekZsOGhubG1YRGlzb1JNVFBjeGpYZ0xlVXpPNlBBU2JQU3VIUkc3NFhZdW5RaHgxLTBrZmw2SjdUYTg2eGh0UjFfYU5xTkROTFFBU1lKSUk4YlR1SmlCeUVUQlNTNnNsZTRrM3hsUGREUTduSElXT3c0bDZzaG1tbXBzWFN6R1ZFZDBJTnpXZnhzdTlkUy13dnJtSl9LSWdsOA?oc=5",
           "published_at": "2026-12-05T15:15:09+00:00",
-          "paywalled": true
+          "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS0VIbzMtVTdNVnVfY3hoNlB1ekZsOGhubG1YRGlzb1JNVFBjeGpYZ0xlVXpPNlBBU2JQU3VIUkc3NFhZdW5RaHgxLTBrZmw2SjdUYTg2eGh0UjFfYU5xTkROTFFBU1lKSUk4YlR1SmlCeUVUQlNTNnNsZTRrM3hsUGREUTduSElXT3c0bDZzaG1tbXBzWFN6R1ZFZDBJTnpXZnhzdTlkUy13dnJtSl9LSWdsOA?oc=5",
@@ -1300,10 +1293,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-07T09:42:10.948184+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-07T10:30:18.577178+00:00",
           "source_count": 1
@@ -1346,6 +1335,10 @@
         },
         {
           "at": "2026-12-07T19:57:37.045417+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-07T20:52:09.619822+00:00",
           "source_count": 1
         }
       ],
@@ -1409,6 +1402,10 @@
         {
           "at": "2026-12-07T19:57:37.045417+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-07T20:52:09.619822+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1431,6 +1428,58 @@
         "search_days": 730,
         "searched_days": null,
         "search_status": "matched"
+      }
+    },
+    {
+      "id": "25da97aff952",
+      "title": "Nigeria declared free of Ebola after 42-day monitoring period",
+      "summary": "The only confirmed case was a 42-year-old Ugandan woman who travelled to Nigeria with her Swiss diplomat husband.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/84de/live/6af66280-f230-11f1-9783-c7064e7ae82a.jpg",
+      "category": "Middle East",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 38.9,
+      "published_at": "2026-12-07T20:36:16+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-07T11:52:50+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection?traffic_source=rss",
+          "published_at": "2026-12-07T16:22:49+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
+      "first_reported_at": "2026-12-07T16:22:49+00:00",
+      "update_count": 1,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-12-07T19:57:37.045417+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-07T20:52:09.619822+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "nigeria ebola declared",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
       }
     },
     {
@@ -1478,6 +1527,10 @@
         {
           "at": "2026-12-07T19:57:37.045417+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-07T20:52:09.619822+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1485,7 +1538,7 @@
         "coverage_from": null,
         "search_query": "full golden globe",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -1498,7 +1551,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 38.6,
-      "published_at": "2026-12-07T00:25:00+00:00",
+      "published_at": "2026-12-07T15:29:18+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -1508,20 +1561,20 @@
         {
           "name": "AP News",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5",
-          "published_at": "2026-12-07T00:25:00+00:00",
+          "published_at": "2026-12-06T12:08:10+00:00",
           "paywalled": false
         },
         {
           "name": "Axios",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JZklCUnFmSE5sTklCSTA0Vk1DQU9EMy0zZEZ0bWlySUxEc0F3djFSc2U3MjMweWVRdjlpenBzMEhSREFienRMZEVvZHNPaThJOGV0MzBDaDNETkRVdU9OV3VQdDJvdXBraWtKbERyZmFuRjFGM2V1ZGY0VWJOUQ?oc=5",
-          "published_at": "2026-12-06T20:29:18+00:00",
+          "published_at": "2026-12-07T15:29:18+00:00",
           "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5",
       "first_reported_at": "2026-12-07T05:00:00+00:00",
-      "update_count": 1,
-      "updated": false,
+      "update_count": 2,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-07T18:07:21.065608+00:00",
@@ -1533,6 +1586,10 @@
         },
         {
           "at": "2026-12-07T19:57:37.045417+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-07T20:52:09.619822+00:00",
           "source_count": 2
         }
       ],
@@ -1598,6 +1655,10 @@
         {
           "at": "2026-12-07T19:57:37.045417+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-07T20:52:09.619822+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1605,7 +1666,7 @@
         "coverage_from": null,
         "search_query": "massive st louis fire",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -1636,10 +1697,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-07T09:42:10.948184+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-07T10:30:18.577178+00:00",
           "source_count": 1
@@ -1682,6 +1739,10 @@
         },
         {
           "at": "2026-12-07T19:57:37.045417+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-07T20:52:09.619822+00:00",
           "source_count": 1
         }
       ],
@@ -1745,6 +1806,10 @@
         {
           "at": "2026-12-07T19:57:37.045417+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-07T20:52:09.619822+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1802,6 +1867,10 @@
         {
           "at": "2026-12-07T19:57:37.045417+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-07T20:52:09.619822+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1817,16 +1886,16 @@
   "watchlist": [],
   "context_archive": [
     {
-      "title": "Russia Says Five Killed in Fire at Nuclear Research Center",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUzd3a0ZOWUF2WWZndUtCMEJYTXFMTGl3MHhNaGkzVlNROVhwNC03Q25RVHNqWXA0bFphN1o2TmpDOFpnVlZ5c2Z5aTJTTzR1OGFHZDYxNDhNZHd5dFFMYXBwbWpxbUsyQ2VpSDMtNHpLMXI2VjNqY1FtNWRMUjlMOUV1blk5c3NXNDY4dU1icGRsZU1XLXQteDRhV21RX1JVZUxLVE9HZFlld3pocEE?oc=5",
-      "published_at": "2026-12-04T12:32:41+00:00"
-    },
-    {
       "title": "Explosion at Russia’s secretive nuclear weapons centre kills five",
       "source": "Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS0wzSENUQjNPb1BwcThqZFEtZlRqOWRiYWQ0REdJZDlacXJxMWRvellsdUdZelhtOEtyY2x3TTl4SnE0TC1UbUlDTDg3MzlnV1AxaDNLOWFyeTFfbXZHMVpJSlRKSmZaVEFxcEZvajBFSzJRTnV2dzdkUmotYVZyNG54QmQ?oc=5",
       "published_at": "2026-12-04T11:04:42+00:00"
+    },
+    {
+      "title": "Russia Says Five Killed in Fire at Nuclear Research Center",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUzd3a0ZOWUF2WWZndUtCMEJYTXFMTGl3MHhNaGkzVlNROVhwNC03Q25RVHNqWXA0bFphN1o2TmpDOFpnVlZ5c2Z5aTJTTzR1OGFHZDYxNDhNZHd5dFFMYXBwbWpxbUsyQ2VpSDMtNHpLMXI2VjNqY1FtNWRMUjlMOUV1blk5c3NXNDY4dU1icGRsZU1XLXQteDRhV21RX1JVZUxLVE9HZFlld3pocEE?oc=5",
+      "published_at": "2026-12-04T12:32:41+00:00"
     },
     {
       "title": "Fire breaks out in Chinese traffic tunnel, kills 26",
@@ -1887,6 +1956,12 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcHdDM1ZUY2JoMkZGTUlnZnY1RGZvRVVXQXNVaTIwUjg2OHBkNHYwZDd2UlFkWnp3OEc4dkEtSDIzNnN6RXFsTnc4djBGYTAwMm9UaVN1UWhaSFBlSGpEM0N5ZlpVcHhEcHBITFhLaGtWVi1xelhaTjFUakg3VmpPYnFLMk5vWXY5cDF5cWlObjbSAZYBQVVfeXFMTzd4ZkFjZFJUdW56R3F1NmNPMlJ0MV8xYWZ4T2lIUXV3SDk4d19Cd09vbk50bWZXTy1yeDZ3UVg2N2p6UnJIRFc5TU9samhSaDJrSjBsdkwzdnpfc0JwN2VBSzEwczhzQ2hHcHQ0UDJaSmVJT0tmMDJmVmVWSkZaUThqRTN2enVIRU13b1piZVRwNzBOY3lB?oc=5",
       "published_at": "2026-12-01T21:20:42+00:00"
+    },
+    {
+      "title": "LG Energy Solution says it resumes operations at seven plants after cyberattack",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSldBT1VKODZidnh3NFNvVWRzbUdfNFNNZlQ4Y2kzUjNMTGhuWFpmQ1V3ZVZFQ2RQbVdYQzJDN3lhZlJYbmZBT0VEQUhCbmRoMmYtc1dhT1pDSDFxcEc3WnBnMENGNGN1R2RHaC1kYkc1Sjc3b3JRQW5ldVNFV19nbEd4NUtmVzl5RWloYUJ3SWV0eTNKdnpoeGt3WWtHYTVwclZ3SWJJX1N1QXozVDVlOC1zX1oxWWFQUUlRb0VQTFJiVGxSSmFqZThYcw?oc=5",
+      "published_at": "2026-12-07T07:18:20+00:00"
     },
     {
       "title": "Thomas Begay: One of last WW2 Navajo Code Talkers dies",
@@ -1985,6 +2060,12 @@
       "published_at": "2026-12-07T12:04:03+00:00"
     },
     {
+      "title": "Nigeria declared free of Ebola after 42-day monitoring period",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-07T11:52:50+00:00"
+    },
+    {
       "title": "President Adama Barrow secures controversial third term in Gambia’s election",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVkdqVzVaLWhncmk4SVJwRnBGallnbVJrVzZ1X01DOExnN1FXZ0NkQ0FXa0t5aHJiWlNndHM3TEtKOGZzXzNuNVNpZWM4QXJLNzNZc1RNbWdhR056NnFCS0dyWkYzWVJNWDV4VE9fMWkxVktkMGxUSm5ucnNBU2lYbw?oc=5",
@@ -2025,12 +2106,6 @@
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbmZvOHp5NGlTNnppbEhjQW8ybER4Yk1yLWVEZ0VoajR3M2c1YzhVR3laa0xyamhiOWRiWDhWOVhXNTVzUVVNTGc0WGtqRnZxTDNpU3pVakVSMUZoUUtwZmRva2J4MVdkdHY0V09zSjJiTWt5dUhHMzJMWk9WQXRCSnBGek5HY0hiMVF2TC1BbFpzZ3pJVW5xUnJ5NGpHQVVPZHBBMA?oc=5",
       "published_at": "2026-12-07T02:00:00+00:00"
-    },
-    {
-      "title": "Israel’s Eisenkot says he has formed a new government for parliament approval",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5",
-      "published_at": "2026-12-07T00:25:00+00:00"
     },
     {
       "title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
@@ -2117,6 +2192,12 @@
       "published_at": "2026-12-06T12:09:25+00:00"
     },
     {
+      "title": "Israel’s Eisenkot says he has formed a new government for parliament approval",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5",
+      "published_at": "2026-12-06T12:08:10+00:00"
+    },
+    {
       "title": "Chuck Schumer will not seek reelection in 2028 after bid to oust him as Senate Democratic leader",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVFhvaXhBd3BJTURkUlZ5cE4zOE1IbmVBWmFINzNsV2JMb1V2UGFQbk9CNms1YVVPY2hzWF85M2MteTF4TEhnX2ZqOHg3V0g4ZnQ4eWNMY3UzcTN6Z3NGU2gwZkNoaGVfUC1WUW84VWJ2YmtuQ0Fpajd4NFN5N3o5Vl9kUEZDU2t3eUE?oc=5",
@@ -2178,7 +2259,7 @@
     },
     {
       "title": "Lawyers Suing Nvidia Seize ‘Gold Mine’ in Huang Senate Testimony",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS0VIbzMtVTdNVnVfY3hoNlB1ekZsOGhubG1YRGlzb1JNVFBjeGpYZ0xlVXpPNlBBU2JQU3VIUkc3NFhZdW5RaHgxLTBrZmw2SjdUYTg2eGh0UjFfYU5xTkROTFFBU1lKSUk4YlR1SmlCeUVUQlNTNnNsZTRrM3hsUGREUTduSElXT3c0bDZzaG1tbXBzWFN6R1ZFZDBJTnpXZnhzdTlkUy13dnJtSl9LSWdsOA?oc=5",
       "published_at": "2026-12-05T15:15:09+00:00"
     },
@@ -4641,54 +4722,72 @@
     "08807ffc847c": {
       "version": 4,
       "query": "merger valuation tesla",
-      "at": "2026-12-07T19:57:37.045417+00:00",
+      "at": "2026-12-07T20:52:09.619822+00:00",
       "stage": 3,
       "matched": false,
-      "exhausted": false,
-      "searched_days": 365
+      "exhausted": true,
+      "searched_days": 730
     },
     "81a9a7d37ad2": {
       "version": 4,
       "query": "chinese fire truck",
-      "at": "2026-12-07T19:57:37.045417+00:00",
+      "at": "2026-12-07T20:52:09.619822+00:00",
       "stage": 3,
       "matched": false,
-      "exhausted": false,
-      "searched_days": 365
+      "exhausted": true,
+      "searched_days": 730
     },
     "b1fd69fd5bf4": {
       "version": 4,
       "query": "full golden globe",
-      "at": "2026-12-07T19:57:37.045417+00:00",
+      "at": "2026-12-07T20:52:09.619822+00:00",
       "stage": 3,
       "matched": false,
-      "exhausted": false,
-      "searched_days": 365
+      "exhausted": true,
+      "searched_days": 730
     },
     "7bf9913f5c86": {
       "version": 4,
       "query": "massive st louis fire",
-      "at": "2026-12-07T19:57:37.045417+00:00",
+      "at": "2026-12-07T20:52:09.619822+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "1bc51b8d43da": {
+      "version": 4,
+      "query": "russia explosion inside",
+      "at": "2026-12-07T20:52:09.619822+00:00",
       "stage": 3,
       "matched": false,
       "exhausted": false,
       "searched_days": 365
     },
-    "1bc51b8d43da": {
-      "version": 4,
-      "query": "russia explosion inside",
-      "at": "2026-12-07T19:57:37.045417+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
-    },
     "25da97aff952": {
       "version": 4,
-      "query": "nigeria declared ebola",
-      "at": "2026-12-07T19:57:37.045417+00:00",
+      "query": "nigeria ebola declared",
+      "at": "2026-12-07T20:52:09.619822+00:00",
       "stage": 1,
       "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "66cdd107e6e8": {
+      "version": 4,
+      "query": "russian explosion nuclear",
+      "at": "2026-12-07T20:52:09.619822+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "cfc6374b3e96": {
+      "version": 4,
+      "query": "south korean lg cyberattack",
+      "at": "2026-12-07T20:52:09.619822+00:00",
+      "stage": 0,
+      "matched": true,
       "exhausted": false,
       "searched_days": 30
     },
