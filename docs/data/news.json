@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:07:21.065608+00:00",
+  "generated_at": "2026-12-07T19:02:14.899195+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -10,26 +10,19 @@
       "category": "Europe/UK",
       "importance": "Critical",
       "background_only": false,
-      "score": 76.0,
+      "score": 71.0,
       "published_at": "2026-12-05T00:14:14+00:00",
-      "source_count": 2,
+      "source_count": 1,
       "reasons": [
         "high-impact event",
         "reported fatalities",
-        "significant accident with human impact",
-        "2 trusted sources"
+        "significant accident with human impact"
       ],
       "sources": [
         {
           "name": "Al Jazeera",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ3RTRjlyWjI5MkhxNGJENXJKWFB5VHpVQjFiVFNsM0hIaDM2NmZqMEJ4VTNOUmZpWEJYQWtsTDhTRm1uNWotSEpMR0VIVTY3ZExoV3pkOUJMdXBFZ0xKR3k3b1NCSHNKMl91NHpuT2w0Yzg0TmtYWGkzT3I0YVNVOVhEbmlFRUQ3VUVLMnBzdjBxSXdjTlFFX0xmYWU4b3NwQ3pmU0ZYdFbSAa4BQVVfeXFMTnlSRjZvOTdTaGR0UWhOSkV4WVM4VnhPSTVLUnkzNi05U1RiV3MzRnRzYVpVY2NvUU5uOFpYazdBSzdMcDhKOWNMSnp4NkoyVmR6cjlOdWNrMmh5NWFIdTBXNFhrU1pIYTRIUDU5NC1DOUhiVXRGSjk4bkQ5bDNoUXJSSHdnTVFvRmlaWXZKQnJYQmlzcUU3T0RnbUhQc2hLVG55UVk1d0dSeHFiZkdR?oc=5",
           "published_at": "2026-12-04T20:10:29+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tbUlROWhhVDBPNHBacmtrWTJ2ZE9wRGd2dmwydkdiUHJmbXd3S1NQWUJDWFNuN25tQnRMVHdtQ0d6dGdaajZTMld4bzBCVll6MWJzWWtPYzBpbHc?oc=5",
-          "published_at": "2026-12-04T18:19:52+00:00",
           "paywalled": false
         }
       ],
@@ -38,10 +31,6 @@
       "update_count": 7,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-07T07:52:19.121067+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-12-07T08:47:17.640581+00:00",
           "source_count": 2
@@ -85,6 +74,10 @@
         {
           "at": "2026-12-07T18:07:21.065608+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-07T19:02:14.899195+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -104,20 +97,20 @@
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 70.9,
-      "published_at": "2026-12-07T17:21:57+00:00",
+      "score": 67.5,
+      "published_at": "2026-12-07T18:45:07+00:00",
       "source_count": 5,
       "reasons": [
         "significant public impact",
         "company market move",
         "5 trusted sources",
-        "rapid cross-source coverage"
+        "broad recent coverage"
       ],
       "sources": [
         {
           "name": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ?oc=5",
-          "published_at": "2026-12-07T17:21:57+00:00",
+          "published_at": "2026-12-07T18:45:07+00:00",
           "paywalled": false
         },
         {
@@ -147,7 +140,7 @@
       ],
       "lead_url": "https://www.aljazeera.com/economy/2026/12/7/tesla-spacex-merger-fails-to-take-off-amid-valuation-roadblock?traffic_source=rss",
       "first_reported_at": "2026-12-07T13:04:49+00:00",
-      "update_count": 5,
+      "update_count": 6,
       "updated": true,
       "coverage_history": [
         {
@@ -173,6 +166,10 @@
         {
           "at": "2026-12-07T18:07:21.065608+00:00",
           "source_count": 5
+        },
+        {
+          "at": "2026-12-07T19:02:14.899195+00:00",
+          "source_count": 5
         }
       ],
       "context": {
@@ -180,21 +177,21 @@
         "coverage_from": null,
         "search_query": "merger valuation tesla",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
     {
-      "id": "b611746ad2de",
-      "title": "Blast at Russia’s main nuclear arms research center kills 5, but officials say no radiation leaked",
-      "summary": "Blast at Russia’s main nuclear arms research center kills 5, but officials say no radiation leaked AP News",
+      "id": "eff3c6b28247",
+      "title": "Russia: At least 5 killed in nuclear research center blast. What really happened?",
+      "summary": "Russia: At least 5 killed in nuclear research center blast. What really happened? DW.com",
       "image": "",
       "category": "Europe/UK",
       "importance": "Major",
       "background_only": false,
       "score": 65.4,
       "published_at": "2026-12-05T00:05:26+00:00",
-      "source_count": 1,
+      "source_count": 2,
       "reasons": [
         "high-impact event",
         "reported fatalities",
@@ -202,21 +199,90 @@
       ],
       "sources": [
         {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnl5LXlEZGI0bERSN3owTUJEeHpidk95UzNhYzlSaFE0XzZ4VnNXekY4NURUYmNEMjZPZ3BnVkdfYjZpcHFPUUpJT3BodnRwdzFYdmlodG1LVXR0SUY5SVZPb2sxanZIU3VWZVFEd0JqbHlFRWxrWFJodE1UU2xMYy0yU2VJcDJ3?oc=5",
-          "published_at": "2026-12-04T18:55:00+00:00",
+          "name": "DW.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMDk5S19QVjlZTzZuX3JreGVjajdKclc3UDZVb0pPLWt1LWF6UnVkR2E3MzJqTjNhWjdELWVSdjBxRFkxbHhodFVwVHZSbFFVQU82R3UwYlJELWNNYWwweC13WmVfYVd2M0x2LXFpVzlnMFlIdGtJRV9obHN2Z2thbkM0MEp0Wlpid29GaUYySjJBUGQza2xZUVpsdUVXUdIBngFBVV95cUxNQ0dMWUtlek9qZUl6cU0xSTQ2N2tBQ0MzeGRyWnEzcTdXSXlQcjFZSm5TWldxV3hEQmoxYVpqa2ljb1dVNTZEMDhWUTBiQ2IyWXNQRzUtbnpJR0RTSTEwSkpUWmNCYXByb0VuTENmSnBXMXIwMmtIMGlCcDdLdUp2NWdlbjZCTWFxdEZEbUw2czlIZGY2LW9tTGhSU2NOUQ?oc=5",
+          "published_at": "2026-12-05T00:05:26+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "RiverBender.com",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGaVV4YTMxdllNUWctekdLQ1F1dXdUdWtFckV0cDRCc1dmVXhhMUFHekRPRVNuVmdBbG5od0FsZUFPQ2xPUUpZcHNnNWZtTGpiSHNZY25tdzJWaFpZVjRURy1rT3FkV0lP?oc=5",
+          "published_at": "2026-12-04T23:19:45+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnl5LXlEZGI0bERSN3owTUJEeHpidk95UzNhYzlSaFE0XzZ4VnNXekY4NURUYmNEMjZPZ3BnVkdfYjZpcHFPUUpJT3BodnRwdzFYdmlodG1LVXR0SUY5SVZPb2sxanZIU3VWZVFEd0JqbHlFRWxrWFJodE1UU2xMYy0yU2VJcDJ3?oc=5",
+      "lead_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMDk5S19QVjlZTzZuX3JreGVjajdKclc3UDZVb0pPLWt1LWF6UnVkR2E3MzJqTjNhWjdELWVSdjBxRFkxbHhodFVwVHZSbFFVQU82R3UwYlJELWNNYWwweC13WmVfYVd2M0x2LXFpVzlnMFlIdGtJRV9obHN2Z2thbkM0MEp0Wlpid29GaUYySjJBUGQza2xZUVpsdUVXUdIBngFBVV95cUxNQ0dMWUtlek9qZUl6cU0xSTQ2N2tBQ0MzeGRyWnEzcTdXSXlQcjFZSm5TWldxV3hEQmoxYVpqa2ljb1dVNTZEMDhWUTBiQ2IyWXNQRzUtbnpJR0RTSTEwSkpUWmNCYXByb0VuTENmSnBXMXIwMmtIMGlCcDdLdUp2NWdlbjZCTWFxdEZEbUw2czlIZGY2LW9tTGhSU2NOUQ?oc=5",
       "first_reported_at": "2026-12-05T00:05:26+00:00",
       "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-07T07:52:19.121067+00:00",
-          "source_count": 1
+          "at": "2026-12-07T19:02:14.899195+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Russia Says Five Killed in Fire at Nuclear Research Center",
+            "source": "Bloomberg.com",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUzd3a0ZOWUF2WWZndUtCMEJYTXFMTGl3MHhNaGkzVlNROVhwNC03Q25RVHNqWXA0bFphN1o2TmpDOFpnVlZ5c2Z5aTJTTzR1OGFHZDYxNDhNZHd5dFFMYXBwbWpxbUsyQ2VpSDMtNHpLMXI2VjNqY1FtNWRMUjlMOUV1blk5c3NXNDY4dU1icGRsZU1XLXQteDRhV21RX1JVZUxLVE9HZFlld3pocEE?oc=5",
+            "published_at": "2026-12-04T12:32:41+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-04T12:32:41+00:00",
+        "search_query": "russia explosion nuclear",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "81a9a7d37ad2",
+      "title": "Fire from truck tires in Chinese traffic tunnel kills 26",
+      "summary": "Fire from truck tires in Chinese traffic tunnel kills 26 CBC",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 59.3,
+      "published_at": "2026-12-06T09:20:25+00:00",
+      "source_count": 3,
+      "reasons": [
+        "reported fatalities",
+        "significant accident with human impact",
+        "rapid coverage growth"
+      ],
+      "sources": [
+        {
+          "name": "NPR",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWC1VMnNkMGZoX1BWeEhSQ2hKNWhNWXVhQWg3QnVJWjBPeVp1WVp2eHNGWGNJUVdlbG9TVTNHakJhc0FvRGstbnNRbFVQZTloSXRxcmNuSHFrN3VhMmFQc1BuVTNaOFpWQUtOZmx6VFJBWmZnd3otYWV3YTlGaVRnZXNLM181Ri14N1BCWVdWalRVbl9kVnF0T1NnWQ?oc=5",
+          "published_at": "2026-12-06T09:20:25+00:00",
+          "paywalled": false
         },
+        {
+          "name": "CBC",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FbUZUQlFndmZRMnFkcWZTd1JzUmNVUTlqRmFKTmp6YnlZbTg1RUlRSDRaNWdqMUdzdFUtRlZfLUloQ1hackFoOGpZY1I1Mm1udTh4S1NiZ0xHMF9KdjhjYlQ3SHZlMkZ0TkNHMHM5NUZEUkEyT1E?oc=5",
+          "published_at": "2026-12-05T13:14:06+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Gulf News",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcHJGTTRUenRTZ0hHMnRHdF9mOEQwRmlVdzYwZjVPSTFoOXpVVWlJS1ZDbndRVVhvcEY4ZWtwQ0NNMkxleWFMQlg4NVIycHlYMThqdTByWEI4Njk1RTE1T1IxemtJOWd0dXRKWEprWnE1dkpXWXlyc0xjeUVkTzZDSHVoOGl4V29aa083SG93UUNJa19SWHfSAagBQVVfeXFMTWYxWm02Qi1nTEVYeWI1SmpEdzhzeUVCTVI4U0F2WUJhSWk1UzMwU2VIanBrSUpRUGNyQk04Ry13RW9vaTl5aUF4OThnVU8tSTY3ZnJuOEpSTENCS2xkRzEydTdKUi1XZDFMUVlESFI1aVJ6dzVQWlBnZEVqSFhlVllqenJycl9ISF9VRlhxVzZHMkhTU2NFWlF5RW8zRTRmS3c4eXhBUUFn?oc=5",
+          "published_at": "2026-12-05T02:24:08+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FbUZUQlFndmZRMnFkcWZTd1JzUmNVUTlqRmFKTmp6YnlZbTg1RUlRSDRaNWdqMUdzdFUtRlZfLUloQ1hackFoOGpZY1I1Mm1udTh4S1NiZ0xHMF9KdjhjYlQ3SHZlMkZ0TkNHMHM5NUZEUkEyT1E?oc=5",
+      "first_reported_at": "2026-12-05T04:42:38+00:00",
+      "update_count": 10,
+      "updated": true,
+      "coverage_momentum": {
+        "new_sources": 2,
+        "hours": 2.75,
+        "bonus": 6.0
+      },
+      "coverage_history": [
         {
           "at": "2026-12-07T08:47:17.640581+00:00",
           "source_count": 1
@@ -259,91 +325,26 @@
         },
         {
           "at": "2026-12-07T18:07:21.065608+00:00",
-          "source_count": 1
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-07T19:02:14.899195+00:00",
+          "source_count": 3
         }
       ],
       "context": {
         "earlier_reporting": [
           {
-            "title": "Russia Says Five Killed in Fire at Nuclear Research Center",
-            "source": "Bloomberg.com",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUzd3a0ZOWUF2WWZndUtCMEJYTXFMTGl3MHhNaGkzVlNROVhwNC03Q25RVHNqWXA0bFphN1o2TmpDOFpnVlZ5c2Z5aTJTTzR1OGFHZDYxNDhNZHd5dFFMYXBwbWpxbUsyQ2VpSDMtNHpLMXI2VjNqY1FtNWRMUjlMOUV1blk5c3NXNDY4dU1icGRsZU1XLXQteDRhV21RX1JVZUxLVE9HZFlld3pocEE?oc=5",
-            "published_at": "2026-12-04T12:32:41+00:00"
+            "title": "Fire breaks out in Chinese traffic tunnel, kills 26",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeWFiaFBfWHdfWjZhRzlGbFFCQnJsNWNuVFV6d25ucTR6VlFyM0JQbERaVzFDdTBXQm1SMWI4T05JZGVWcWpEaDliUFRINnpjU2FvdVpwNXc0Yi14Y2pubm5kLVlPMWtKRG9aU2JzeUtySG12NzBMSU9pejJYZDM2X1lUandfbnd1dEROWXhncHJDLTdULVHSAZsBQVVfeXFMT214Mk9vdmpBT01qVVZ6QkhpYU45NGNMU0JTRTVwaEQxemM2aVdEOFo4Qm9GbDBQS1l2dXJFVjhKZHZ1cHNQZjkybWRERng2c1JUclJKMUtwM3p1UlQtTFVSUDVoUURla3A2UDBXOTAxX0NYNEhiNGpJNUtwQWNEMF9ZdjFhVC1QSDF0aGJWeFNPcm45ckNtb0l2N1U?oc=5",
+            "published_at": "2026-12-05T04:44:49+00:00"
           }
         ],
-        "coverage_from": "2026-12-04T12:32:41+00:00",
-        "search_query": "russia explosion main",
+        "coverage_from": "2026-12-05T04:44:49+00:00",
+        "search_query": "chinese fire truck",
         "search_days": 730,
-        "searched_days": 730,
-        "search_status": "matched"
-      }
-    },
-    {
-      "id": "80df20f0cf85",
-      "title": "Narayan brings AI safety warnings to Burnham as advisers rework UK government plans",
-      "summary": "Narayan brings AI safety warnings to Burnham as advisers rework UK government plans Superpower Daily",
-      "image": "",
-      "category": "Tech",
-      "importance": "Major",
-      "background_only": false,
-      "score": 55.3,
-      "published_at": "2026-12-04T19:01:02+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event",
-        "frontier AI safety development"
-      ],
-      "sources": [
-        {
-          "name": "Superpower Daily",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRkVkYXBHTW9GU3NTdFhGRE94bmhFMzhVcjUwdFFVY0NBREpjTk1wU0NLTVQ0dU4yMDBkZUJUUXpMbXNHbm1KLTNib0hwc2R1NFpfX3QtdEg3Nl9qRFlOYWpreUN5UFZPWk16LTVsSmpTbndzT21yNnVyVGRoaEZIWHVLajFjdDc0aXJXblNwRkRCd0RvTTI0ZUd5YkVOZ3hvdUtacGp3aUUwR0NMV3NBdkd1NzBvLTZn?oc=5",
-          "published_at": "2026-12-04T19:01:02+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRkVkYXBHTW9GU3NTdFhGRE94bmhFMzhVcjUwdFFVY0NBREpjTk1wU0NLTVQ0dU4yMDBkZUJUUXpMbXNHbm1KLTNib0hwc2R1NFpfX3QtdEg3Nl9qRFlOYWpreUN5UFZPWk16LTVsSmpTbndzT21yNnVyVGRoaEZIWHVLajFjdDc0aXJXblNwRkRCd0RvTTI0ZUd5YkVOZ3hvdUtacGp3aUUwR0NMV3NBdkd1NzBvLTZn?oc=5",
-      "first_reported_at": "2026-12-04T19:01:02+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-07T13:12:18.848237+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-07T14:27:07.860835+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-07T15:22:12.462975+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-07T16:17:25.977887+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-07T17:12:10.126308+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-07T18:07:21.065608+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Burnham Picks Narayan as First UK AI Minister to Attend Cabinet",
-            "source": "Bloomberg.com",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONnJiMFdGZG9saldfY2RyMWloOUk5S1VzOGdILUZyT05zT19vWU1BYUx5a0FGMy1vM04xOGwtLVhxbEtuZ0cwcFNINXp5NlFPZUpHT1NoTlNlQWhnQlE1WF9YUkxsdVdyd2lnWUptNmxyal9PdlVYSk5Db1R6ZlpPQXJRSDZSYWY1RlZybnNvLVRFQXBGYV9QTHp0LTl2SjNrQW5UY2hjZmlnVFQwQ0VsS2hyYw?oc=5",
-            "published_at": "2026-07-21T07:00:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-07-21T07:00:00+00:00",
-        "search_query": "narayan ai burnham safety",
-        "search_days": 730,
-        "searched_days": 730,
+        "searched_days": 180,
         "search_status": "matched"
       }
     },
@@ -406,12 +407,58 @@
         {
           "at": "2026-12-07T18:07:21.065608+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-07T19:02:14.899195+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "defense alliances south",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "fbb6223a03c3",
+      "title": "Thailand records 750,625 flu cases and 174 deaths by Dec 3, with the highest case rate among children aged 5–9",
+      "summary": "Thailand records 750,625 flu cases and 174 deaths by Dec 3, with the highest case rate among children aged 5–9 Nation Thailand",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 54.3,
+      "published_at": "2026-12-05T01:13:00+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "record institutional or health trend"
+      ],
+      "sources": [
+        {
+          "name": "Nation Thailand",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CVEJQWC1feE1xSFNGQkxYeTQ0X3R1VlZVLWt5VnIyRDZnOGRGRkRXLTlvdUdmbThYbm0zV1d3LW1vZUlKYThaUTRhUkNTelZGZHZRQWpHRVpQeFd0SUxQUU13?oc=5",
+          "published_at": "2026-12-05T01:13:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CVEJQWC1feE1xSFNGQkxYeTQ0X3R1VlZVLWt5VnIyRDZnOGRGRkRXLTlvdUdmbThYbm0zV1d3LW1vZUlKYThaUTRhUkNTelZGZHZRQWpHRVpQeFd0SUxQUU13?oc=5",
+      "first_reported_at": "2026-12-05T01:13:00+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-07T19:02:14.899195+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "thailand dec records",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -452,6 +499,10 @@
         {
           "at": "2026-12-07T18:07:21.065608+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-07T19:02:14.899195+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -467,105 +518,6 @@
         "search_query": "crypto market value",
         "search_days": 730,
         "searched_days": 180,
-        "search_status": "matched"
-      }
-    },
-    {
-      "id": "81a9a7d37ad2",
-      "title": "Fire from truck tires in Chinese traffic tunnel kills 26",
-      "summary": "Fire from truck tires in Chinese traffic tunnel kills 26 CBC",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 51.3,
-      "published_at": "2026-12-05T13:14:06+00:00",
-      "source_count": 2,
-      "reasons": [
-        "reported fatalities",
-        "significant accident with human impact"
-      ],
-      "sources": [
-        {
-          "name": "CBC",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FbUZUQlFndmZRMnFkcWZTd1JzUmNVUTlqRmFKTmp6YnlZbTg1RUlRSDRaNWdqMUdzdFUtRlZfLUloQ1hackFoOGpZY1I1Mm1udTh4S1NiZ0xHMF9KdjhjYlQ3SHZlMkZ0TkNHMHM5NUZEUkEyT1E?oc=5",
-          "published_at": "2026-12-05T13:14:06+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Gulf News",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcHJGTTRUenRTZ0hHMnRHdF9mOEQwRmlVdzYwZjVPSTFoOXpVVWlJS1ZDbndRVVhvcEY4ZWtwQ0NNMkxleWFMQlg4NVIycHlYMThqdTByWEI4Njk1RTE1T1IxemtJOWd0dXRKWEprWnE1dkpXWXlyc0xjeUVkTzZDSHVoOGl4V29aa083SG93UUNJa19SWHfSAagBQVVfeXFMTWYxWm02Qi1nTEVYeWI1SmpEdzhzeUVCTVI4U0F2WUJhSWk1UzMwU2VIanBrSUpRUGNyQk04Ry13RW9vaTl5aUF4OThnVU8tSTY3ZnJuOEpSTENCS2xkRzEydTdKUi1XZDFMUVlESFI1aVJ6dzVQWlBnZEVqSFhlVllqenJycl9ISF9VRlhxVzZHMkhTU2NFWlF5RW8zRTRmS3c4eXhBUUFn?oc=5",
-          "published_at": "2026-12-05T02:24:08+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FbUZUQlFndmZRMnFkcWZTd1JzUmNVUTlqRmFKTmp6YnlZbTg1RUlRSDRaNWdqMUdzdFUtRlZfLUloQ1hackFoOGpZY1I1Mm1udTh4S1NiZ0xHMF9KdjhjYlQ3SHZlMkZ0TkNHMHM5NUZEUkEyT1E?oc=5",
-      "first_reported_at": "2026-12-05T04:42:38+00:00",
-      "update_count": 9,
-      "updated": true,
-      "coverage_history": [
-        {
-          "at": "2026-12-07T07:52:19.121067+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-07T08:47:17.640581+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-07T09:42:10.948184+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-07T10:30:18.577178+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-07T11:22:16.281657+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-07T12:17:18.896375+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-07T13:12:18.848237+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-07T14:27:07.860835+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-07T15:22:12.462975+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-07T16:17:25.977887+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-07T17:12:10.126308+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-07T18:07:21.065608+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Fire breaks out in Chinese traffic tunnel, kills 26",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeWFiaFBfWHdfWjZhRzlGbFFCQnJsNWNuVFV6d25ucTR6VlFyM0JQbERaVzFDdTBXQm1SMWI4T05JZGVWcWpEaDliUFRINnpjU2FvdVpwNXc0Yi14Y2pubm5kLVlPMWtKRG9aU2JzeUtySG12NzBMSU9pejJYZDM2X1lUandfbnd1dEROWXhncHJDLTdULVHSAZsBQVVfeXFMT214Mk9vdmpBT01qVVZ6QkhpYU45NGNMU0JTRTVwaEQxemM2aVdEOFo4Qm9GbDBQS1l2dXJFVjhKZHZ1cHNQZjkybWRERng2c1JUclJKMUtwM3p1UlQtTFVSUDVoUURla3A2UDBXOTAxX0NYNEhiNGpJNUtwQWNEMF9ZdjFhVC1QSDF0aGJWeFNPcm45ckNtb0l2N1U?oc=5",
-            "published_at": "2026-12-05T04:44:49+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-05T04:44:49+00:00",
-        "search_query": "chinese fire truck",
-        "search_days": 730,
-        "searched_days": 30,
         "search_status": "matched"
       }
     },
@@ -616,12 +568,100 @@
         {
           "at": "2026-12-07T18:07:21.065608+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-07T19:02:14.899195+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "anthropic refuses uk safety",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "8d3403217643",
+      "title": "At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria",
+      "summary": "At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria AP News",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 48.2,
+      "published_at": "2026-12-06T17:51:00+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "mass-casualty attack"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWpIT09Pcno2OWdzMmJ6Q2Y1bEJsZmVDYUF1QXNpdzNoc0VSRnRsSjQzc091UFdic0FoampabjhOS19lclNkVGZGZC1oQ2RWZ1d0bGZmS25NNnh2bjRRTlZJOFliZnBiNVU1MzJKVTRjeVZfUGFZR1pDNUVUbzcwbHVkWlFxdGdUXy1pVEFrTGlONDJvYmRpNHAtdy13QU5Fc25LVV9STmE?oc=5",
+          "published_at": "2026-12-06T17:51:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWpIT09Pcno2OWdzMmJ6Q2Y1bEJsZmVDYUF1QXNpdzNoc0VSRnRsSjQzc091UFdic0FoampabjhOS19lclNkVGZGZC1oQ2RWZ1d0bGZmS25NNnh2bjRRTlZJOFliZnBiNVU1MzJKVTRjeVZfUGFZR1pDNUVUbzcwbHVkWlFxdGdUXy1pVEFrTGlONDJvYmRpNHAtdy13QU5Fc25LVV9STmE?oc=5",
+      "first_reported_at": "2026-12-06T17:51:00+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-07T19:02:14.899195+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "nigeria gunmen simultaneous",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "2c5558a6b88c",
+      "title": "Rocket and spacecraft models displayed at ancestral hall of Hong Kong’s first astronaut",
+      "summary": "Rocket and spacecraft models displayed at ancestral hall of Hong Kong’s first astronaut 联合早报",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 46.7,
+      "published_at": "2026-12-05T07:43:08+00:00",
+      "source_count": 1,
+      "reasons": [
+        "significant public impact",
+        "historic space milestone"
+      ],
+      "sources": [
+        {
+          "name": "联合早报",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVXpUbDc2LTR5NEpqOTlSRDNHTk1vX2FwZGpPdGFsd004RmtOa19aeW5Tb3ZvOUE2cWN0TEFWSENSTjZWTy1SNXB2Tmw2dzBaWVRxdW9QcHktVXcxdVhlamNGRGR2M1MtU2RDWEZ6akJzZ21SdXNFbElNalBUd3NvNHo5S29XMm1oaThhR0J2QnJDb0VldHBxZVpZRk9YM2FxX3hrczZHcEZCenh2WUdTWkM2Y0hjcnd0UVk3NQ?oc=5",
+          "published_at": "2026-12-05T07:43:08+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVXpUbDc2LTR5NEpqOTlSRDNHTk1vX2FwZGpPdGFsd004RmtOa19aeW5Tb3ZvOUE2cWN0TEFWSENSTjZWTy1SNXB2Tmw2dzBaWVRxdW9QcHktVXcxdVhlamNGRGR2M1MtU2RDWEZ6akJzZ21SdXNFbElNalBUd3NvNHo5S29XMm1oaThhR0J2QnJDb0VldHBxZVpZRk9YM2FxX3hrczZHcEZCenh2WUdTWkM2Y0hjcnd0UVk3NQ?oc=5",
+      "first_reported_at": "2026-12-05T07:43:08+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-07T19:02:14.899195+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "rocket hong kong astronaut",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -697,6 +737,10 @@
         },
         {
           "at": "2026-12-07T18:07:21.065608+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-07T19:02:14.899195+00:00",
           "source_count": 1
         }
       ],
@@ -776,6 +820,10 @@
         {
           "at": "2026-12-07T18:07:21.065608+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-07T19:02:14.899195+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -785,142 +833,6 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
-      }
-    },
-    {
-      "id": "0cfc71ce9c4a",
-      "title": "President Adama Barrow secures controversial third term in Gambia’s election",
-      "summary": "President Adama Barrow secures controversial third term in Gambia’s election AP News",
-      "image": "",
-      "category": "World",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 45.4,
-      "published_at": "2026-12-07T10:49:00+00:00",
-      "source_count": 4,
-      "reasons": [
-        "high-impact event",
-        "4 trusted sources",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVkdqVzVaLWhncmk4SVJwRnBGallnbVJrVzZ1X01DOExnN1FXZ0NkQ0FXa0t5aHJiWlNndHM3TEtKOGZzXzNuNVNpZWM4QXJLNzNZc1RNbWdhR056NnFCS0dyWkYzWVJNWDV4VE9fMWkxVktkMGxUSm5ucnNBU2lYbw?oc=5",
-          "published_at": "2026-12-07T10:49:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-06T18:53:33+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdUViZXY0MGZRT0E2M09lVDlieGtQS3RKal9uRHIzZl8tdkliTlpmbEowU3VicWJaZFMxa1d1VktKZHRrZUhpTHduQjhTM0ZablhucGlNMkNlcmNQdXkzdzM5endjMHZ5aE1pV2ljQTk2dmxZWHRkSmhwUmhNT2JyUGlDTG5STnhSYUxQZWdoaktvRTdVTGN3b3c3b3dFdWlFbm0xRng3U1U5LV9I0gGyAUFVX3lxTE1oR3c2MkRNVDVZNlo0cS1ZSDlnRno1U2UxaE5wWVNUQzJNZEdndWRwWmx0ZzRIdzFGbjNKZlRHbGlIaGI3Q0gxalVBV2M3TFNQUi1PeFN3bnpkcXN1T2J6Zl9ldFhlZnhVMGEwV19mZ3QtTkcyMDZ6Zko1dWdVdkx1TFk3MllWUzBSVUFwM3JvYUNXZTFiM3Axc2kzSk04bU1JTGZEMC1vbDl2ZzBMaDhyX3c?oc=5",
-          "published_at": "2026-12-06T21:25:05+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWUdKTWQ2T2oydG5HS3d2TmRuU0RDcGZ3Ri1YZS1SZ2swU0oyR0xaWnQ2YXBhREdnZXEyZUlwYk5zRmJ5bjI0Q3pqcWNzd1ZudGZScXB5dFg4UHUwakp5QlFlS1AyemlMYjlpU2Y1SkZkOWNLZ0tHeEozTHhtVTA2eXFVWllmNGFsdE9FLTVTVjNtTTBFZlFpVnJ2Z19ocEx0MGIwWHR4aHo?oc=5",
-          "published_at": "2026-12-06T13:25:02+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVkdqVzVaLWhncmk4SVJwRnBGallnbVJrVzZ1X01DOExnN1FXZ0NkQ0FXa0t5aHJiWlNndHM3TEtKOGZzXzNuNVNpZWM4QXJLNzNZc1RNbWdhR056NnFCS0dyWkYzWVJNWDV4VE9fMWkxVktkMGxUSm5ucnNBU2lYbw?oc=5",
-      "first_reported_at": "2026-12-06T18:59:00+00:00",
-      "update_count": 7,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-07T07:52:19.121067+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-07T08:47:17.640581+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-07T09:42:10.948184+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-07T10:30:18.577178+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-07T11:22:16.281657+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-07T12:17:18.896375+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-07T13:12:18.848237+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-07T14:27:07.860835+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-07T15:22:12.462975+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-07T16:17:25.977887+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-07T17:12:10.126308+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-07T18:07:21.065608+00:00",
-          "source_count": 4
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Gambia clears Barrow to run for third presidential term, approves eight other candidates",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWXg3LVk3YnM1ZUhIYmZ5SldUWk1wUVJ5Vm56T2YydTFnd2VLWmFCR2NFT2dTNTV4MzRRNDdGWWlLa1FhbDBNeUEyNUIzWG1nWWpLNlJBa1AzSXkzc1pnZ0JEM09HTm5BWUxHUk1ZQTlNY1NBVEJyWVNfSVd1VEdvWU83ZGFmSXFhMDNDS1V5NnJuUkxGOHRoSk5DaTJzRm44c3N2NUl1ekthVkRscUMtUHlCNFhydG53ZFJwQkZfemUzYnJ4Q2FDdw?oc=5",
-            "published_at": "2026-11-16T08:00:00+00:00"
-          },
-          {
-            "title": "Gambia's Barrow, security guard turned president, seeks third term",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVGdiVE8ySTdrYl9USmZ0QnhVY3N1UHBER2VrSHQ5bGJOT1p3RUdhU2E0ZVJIdXlWN2hPY2cwUGF6dHgzYWM4US1pd1BFYUptRk9jQUFCcWN1OG81U0FxcmpMcUlMVjU3ZGlMRG10RjBmeXIxSDVXSENRWHlSck5MazFJVUJWOUxPZC0tQzdZaG1uM29MeUhKUnRDVXNUWU9FRmNMOU4wMmF1Q1hPaEh3VlV3?oc=5",
-            "published_at": "2026-12-01T07:03:00+00:00"
-          },
-          {
-            "title": "Polls close in Gambia, where voters use marbles not ballots and President Barrow seeks a third term",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUjZBVTIxZEJ0NmpOMzNFNmdYTGNxSkJpbUhrcVhITm1UT1JldVJ2RnFEMXRLUmN5RDA5cGc0X2syNFpUdU5aTVlyZmdWLXg1Y2tjLWpQc20xa3ZNVG5DOW0xYms0dWxGYmU0dVNaT2lKaGJSakhjMzV2VHNERHFTNHlUNDg4YUxzdm1PNXk0c1NkZjZqcWVVQg?oc=5",
-            "published_at": "2026-12-05T04:37:16+00:00"
-          },
-          {
-            "title": "Polls close in The Gambia as Adama Barrow seeks third term",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTU42Vkg2TWo2TnJLVmMwbHg3X1lPT2tlYzBia3JWM0FJdURZWWF3dGttNGJfQlhRNTJXV0FkTlU4aEY4Y0Zha2Q1d2J0V3BGMHQtX1h4bmlILWxXQXVMMjd3LXQxSzZSQU5pWEdWelBCeVdaYkFETDBzblVPbUVkeTFZcFdPQWVhaXFCZWVnMFQ2ek84UjUyS2U4UW1Db1JLZ3JGN3d30gGmAUFVX3lxTE9NTjZWSDZNajZOcktWYzBseDdfWU9Pa2VjMGJrclYzQUl1RFlZYXd0a200Yl9CWFE1MldXQWROVThoRjhjRmFrZDV3YnRXcEYwdC1fWHhuaUgtbFdBdUwyN3ctdDFLNlJBTmlYR1Z6UEJ5V1piQURMMHNuVU9tRWR5MVlwV09BZWFpcUJlZWcwVDZ6TzhSNTJLZThRbUNvUktnckY3d3c?oc=5",
-            "published_at": "2026-12-05T17:05:40+00:00"
-          },
-          {
-            "title": "Gambia election: Adama Barrow wins third term in tight vote",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVclc3cndQRG85UUlyZ0xvaWIxcldMenZxT0pTQ1l5c3gzUDkyU2lweUtPN1lXR21KX21JbWRkOXBPck5nUS1QSWcxSV94QkxxQWFPRjRORV9DcTg?oc=5",
-            "published_at": "2026-12-06T18:53:33+00:00"
-          }
-        ],
-        "coverage_from": "2026-11-16T08:00:00+00:00",
-        "search_query": "adama barrow gambia election",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "matched"
       }
     },
     {
@@ -967,12 +879,8 @@
       "lead_url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
       "first_reported_at": "2026-12-06T18:43:00+00:00",
       "update_count": 8,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-07T07:52:19.121067+00:00",
-          "source_count": 5
-        },
         {
           "at": "2026-12-07T08:47:17.640581+00:00",
           "source_count": 4
@@ -1015,6 +923,10 @@
         },
         {
           "at": "2026-12-07T18:07:21.065608+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-07T19:02:14.899195+00:00",
           "source_count": 4
         }
       ],
@@ -1053,164 +965,139 @@
       }
     },
     {
-      "id": "278108e175d6",
-      "title": "Israel’s Eisenkot says he has formed a new government for parliament approval",
-      "summary": "Israel’s Eisenkot says he has formed a new government for parliament approval AP News",
+      "id": "0cfc71ce9c4a",
+      "title": "President Adama Barrow secures controversial third term in Gambia’s election",
+      "summary": "President Adama Barrow secures controversial third term in Gambia’s election AP News",
       "image": "",
-      "category": "Middle East",
+      "category": "World",
       "importance": "Notable",
       "background_only": false,
-      "score": 42.6,
-      "published_at": "2026-12-07T05:00:00+00:00",
+      "score": 42.4,
+      "published_at": "2026-12-07T10:49:00+00:00",
       "source_count": 3,
       "reasons": [
         "high-impact event",
-        "3 trusted sources"
+        "3 trusted sources",
+        "2 trusted sources"
       ],
       "sources": [
         {
           "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5",
-          "published_at": "2026-12-07T00:25:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVkdqVzVaLWhncmk4SVJwRnBGallnbVJrVzZ1X01DOExnN1FXZ0NkQ0FXa0t5aHJiWlNndHM3TEtKOGZzXzNuNVNpZWM4QXJLNzNZc1RNbWdhR056NnFCS0dyWkYzWVJNWDV4VE9fMWkxVktkMGxUSm5ucnNBU2lYbw?oc=5",
+          "published_at": "2026-12-07T10:49:00+00:00",
           "paywalled": false
         },
         {
-          "name": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORGl5cmp6SUdSazVmMXpRcmVFNENzdEdhN1VPRTltM21qSmFCVnNFZDdlNUJNUmpRblh4LWtpa2E1am9qZEZiMjg1QWFpRWdQb0ZXbkt2dTRJX0RrcTFlblhpRDJKTmo0RnZ1V0RvelhsdHdjdDVVNG5EY3dQRmNGbENBa2s?oc=5",
-          "published_at": "2026-12-07T05:00:00+00:00",
-          "paywalled": true
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-06T18:53:33+00:00",
+          "paywalled": false
         },
         {
-          "name": "Axios",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JZklCUnFmSE5sTklCSTA0Vk1DQU9EMy0zZEZ0bWlySUxEc0F3djFSc2U3MjMweWVRdjlpenBzMEhSREFienRMZEVvZHNPaThJOGV0MzBDaDNETkRVdU9OV3VQdDJvdXBraWtKbERyZmFuRjFGM2V1ZGY0VWJOUQ?oc=5",
-          "published_at": "2026-12-06T20:26:54+00:00",
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdUViZXY0MGZRT0E2M09lVDlieGtQS3RKal9uRHIzZl8tdkliTlpmbEowU3VicWJaZFMxa1d1VktKZHRrZUhpTHduQjhTM0ZablhucGlNMkNlcmNQdXkzdzM5endjMHZ5aE1pV2ljQTk2dmxZWHRkSmhwUmhNT2JyUGlDTG5STnhSYUxQZWdoaktvRTdVTGN3b3c3b3dFdWlFbm0xRng3U1U5LV9I0gGyAUFVX3lxTE1oR3c2MkRNVDVZNlo0cS1ZSDlnRno1U2UxaE5wWVNUQzJNZEdndWRwWmx0ZzRIdzFGbjNKZlRHbGlIaGI3Q0gxalVBV2M3TFNQUi1PeFN3bnpkcXN1T2J6Zl9ldFhlZnhVMGEwV19mZ3QtTkcyMDZ6Zko1dWdVdkx1TFk3MllWUzBSVUFwM3JvYUNXZTFiM3Axc2kzSk04bU1JTGZEMC1vbDl2ZzBMaDhyX3c?oc=5",
+          "published_at": "2026-12-06T21:25:05+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5",
-      "first_reported_at": "2026-12-07T05:00:00+00:00",
-      "update_count": 0,
+      "lead_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVkdqVzVaLWhncmk4SVJwRnBGallnbVJrVzZ1X01DOExnN1FXZ0NkQ0FXa0t5aHJiWlNndHM3TEtKOGZzXzNuNVNpZWM4QXJLNzNZc1RNbWdhR056NnFCS0dyWkYzWVJNWDV4VE9fMWkxVktkMGxUSm5ucnNBU2lYbw?oc=5",
+      "first_reported_at": "2026-12-06T18:59:00+00:00",
+      "update_count": 7,
       "updated": false,
       "coverage_history": [
         {
+          "at": "2026-12-07T08:47:17.640581+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-07T09:42:10.948184+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-07T10:30:18.577178+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-07T11:22:16.281657+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-07T12:17:18.896375+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-07T13:12:18.848237+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-07T14:27:07.860835+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-07T15:22:12.462975+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-07T16:17:25.977887+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-07T17:12:10.126308+00:00",
+          "source_count": 4
+        },
+        {
           "at": "2026-12-07T18:07:21.065608+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-07T19:02:14.899195+00:00",
           "source_count": 3
         }
       ],
       "context": {
         "earlier_reporting": [
           {
-            "title": "Eisenkot open to Netanyahu joining Israel’s next government",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSWJndTBjVU90M3NvOURyOEE4V2NBeW5qbi1ONnF1S2ZpWjE1dE9QTEtnc2lfZmxCX0phZC1aWkw4WXhpNV95d0otelVhTkIxcEtQYTFleTVCaWkxWVNFWXZpU0p0cTdUZ0hMSGIzUHlIVGh6cjI2cnVncEMxM0xTTW5NY05ISndQNjYwR2VlOVJxWVlJWUsyaUxvQVl6WUVMSFU2aktoRzQ1QdIBrwFBVV95cUxQem95MVBFMy1naHV2QVZDMWJmZ25pZ0FVMTljSzFSaTlxN2F2RWJZcWFBMnozWXdLLTZIdzVHV05FaDN5T1B3djdRNElIQTVOYWFYanpPcmZzYVpuZkQzVlpZNV9MNi1EcFZTQ1VEQzMzVm9VRUdaNlZPbkRVbElGZTlVczJHdFMxNkNSekdnNENCQWJoNzVKdFlxQ0Rhank3X21jTVhSX245WTJYZjJz?oc=5",
-            "published_at": "2026-11-08T08:00:00+00:00"
-          },
-          {
-            "title": "Can Netanyahu and Eisenkot form a ‘unity’ government in Israel?",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdkRfYkd0am5DQXFqYVNqQkRQemNTZTJFeThMYlpHUDBGNW4wQUJHQnhPUWpqMy1hS0lKQVJSanJQTHdyaV8xNnZ0M0ZBVVpJaEpOVjNyMWdMYTlDaHBjTE1sVGlVc2tNUW5SbXdJcUlUUTd6NHJvcmpXWmJuNVlCQ3g1QlM4WFJKWjllaUpvcFZRdDE4ak1CM0tXMmlySDY0QkxJX9IBqgFBVV95cUxQNDdzTVBIYW02R3ZNLTMtRVNsdjM0OU1jUFVDT1ZTT2VnaUhFV1dPMFdCRjdZOFJsXzVDTEYycDhJbWhrZXJKdGdXOHExcFBfNGVnWkhaS3NVR0JrRWYyWkFrZWduZ0NzWDEyOV9KWm01RmVkTHp5VkZsaVEtVnc3NEkzdzFqaVdvV3REUWliclJMMzRiendQaFgxS0tBMWpqWXN4MzUzUlhFdw?oc=5",
-            "published_at": "2026-11-15T08:00:00+00:00"
-          },
-          {
-            "title": "Can Israel's Gadi Eisenkot form a government?",
+            "title": "Gambia clears Barrow to run for third presidential term, approves eight other candidates",
             "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb0Q4V3ZES0lXLWxnaHJIdlNhbHBjcXo2VnRBSVhtVnlIc1ZUbXJ5QjhiaVBmYTcwekxabVhqTGtRYWRPeVpBaTMzQncwSU5nNHhnSC1pSXltamZnYmZNdHU4RklpNlF1alpMeXNXdllfZVc2ZTM0Y1RuM2tfdWVxeUlBblltRmpPNlNXSzEzMnh4djhVU1NvWEZ0OGxOWlU?oc=5",
-            "published_at": "2026-12-02T10:24:03+00:00"
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWXg3LVk3YnM1ZUhIYmZ5SldUWk1wUVJ5Vm56T2YydTFnd2VLWmFCR2NFT2dTNTV4MzRRNDdGWWlLa1FhbDBNeUEyNUIzWG1nWWpLNlJBa1AzSXkzc1pnZ0JEM09HTm5BWUxHUk1ZQTlNY1NBVEJyWVNfSVd1VEdvWU83ZGFmSXFhMDNDS1V5NnJuUkxGOHRoSk5DaTJzRm44c3N2NUl1ekthVkRscUMtUHlCNFhydG53ZFJwQkZfemUzYnJ4Q2FDdw?oc=5",
+            "published_at": "2026-11-16T08:00:00+00:00"
+          },
+          {
+            "title": "Gambia's Barrow, security guard turned president, seeks third term",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVGdiVE8ySTdrYl9USmZ0QnhVY3N1UHBER2VrSHQ5bGJOT1p3RUdhU2E0ZVJIdXlWN2hPY2cwUGF6dHgzYWM4US1pd1BFYUptRk9jQUFCcWN1OG81U0FxcmpMcUlMVjU3ZGlMRG10RjBmeXIxSDVXSENRWHlSck5MazFJVUJWOUxPZC0tQzdZaG1uM29MeUhKUnRDVXNUWU9FRmNMOU4wMmF1Q1hPaEh3VlV3?oc=5",
+            "published_at": "2026-12-01T07:03:00+00:00"
+          },
+          {
+            "title": "Polls close in Gambia, where voters use marbles not ballots and President Barrow seeks a third term",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUjZBVTIxZEJ0NmpOMzNFNmdYTGNxSkJpbUhrcVhITm1UT1JldVJ2RnFEMXRLUmN5RDA5cGc0X2syNFpUdU5aTVlyZmdWLXg1Y2tjLWpQc20xa3ZNVG5DOW0xYms0dWxGYmU0dVNaT2lKaGJSakhjMzV2VHNERHFTNHlUNDg4YUxzdm1PNXk0c1NkZjZqcWVVQg?oc=5",
+            "published_at": "2026-12-05T04:37:16+00:00"
+          },
+          {
+            "title": "Incumbent Barrow seeks third term as Gambia votes for president",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWUdKTWQ2T2oydG5HS3d2TmRuU0RDcGZ3Ri1YZS1SZ2swU0oyR0xaWnQ2YXBhREdnZXEyZUlwYk5zRmJ5bjI0Q3pqcWNzd1ZudGZScXB5dFg4UHUwakp5QlFlS1AyemlMYjlpU2Y1SkZkOWNLZ0tHeEozTHhtVTA2eXFVWllmNGFsdE9FLTVTVjNtTTBFZlFpVnJ2Z19ocEx0MGIwWHR4aHo?oc=5",
+            "published_at": "2026-12-05T05:03:00+00:00"
+          },
+          {
+            "title": "Polls close in The Gambia as Adama Barrow seeks third term",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTU42Vkg2TWo2TnJLVmMwbHg3X1lPT2tlYzBia3JWM0FJdURZWWF3dGttNGJfQlhRNTJXV0FkTlU4aEY4Y0Zha2Q1d2J0V3BGMHQtX1h4bmlILWxXQXVMMjd3LXQxSzZSQU5pWEdWelBCeVdaYkFETDBzblVPbUVkeTFZcFdPQWVhaXFCZWVnMFQ2ek84UjUyS2U4UW1Db1JLZ3JGN3d30gGmAUFVX3lxTE9NTjZWSDZNajZOcktWYzBseDdfWU9Pa2VjMGJrclYzQUl1RFlZYXd0a200Yl9CWFE1MldXQWROVThoRjhjRmFrZDV3YnRXcEYwdC1fWHhuaUgtbFdBdUwyN3ctdDFLNlJBTmlYR1Z6UEJ5V1piQURMMHNuVU9tRWR5MVlwV09BZWFpcUJlZWcwVDZ6TzhSNTJLZThRbUNvUktnckY3d3c?oc=5",
+            "published_at": "2026-12-05T17:05:40+00:00"
+          },
+          {
+            "title": "Gambia election: Adama Barrow wins third term in tight vote",
+            "source": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVclc3cndQRG85UUlyZ0xvaWIxcldMenZxT0pTQ1l5c3gzUDkyU2lweUtPN1lXR21KX21JbWRkOXBPck5nUS1QSWcxSV94QkxxQWFPRjRORV9DcTg?oc=5",
+            "published_at": "2026-12-06T18:53:33+00:00"
           }
         ],
-        "coverage_from": "2026-11-08T08:00:00+00:00",
-        "search_query": "israel eisenkot he",
+        "coverage_from": "2026-11-16T08:00:00+00:00",
+        "search_query": "adama barrow gambia election",
         "search_days": 730,
-        "searched_days": null,
+        "searched_days": 30,
         "search_status": "matched"
-      }
-    },
-    {
-      "id": "5e9cd08788e3",
-      "title": "South Korean battery maker LG Energy Solution resumes production following cyberattack",
-      "summary": "South Korean battery maker LG Energy Solution resumes production following cyberattack AP News",
-      "image": "",
-      "category": "Tech",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 40.7,
-      "published_at": "2026-12-07T15:15:20+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcENJSXdCZ2p6SnRlN3JvQ01oaURFMUdPdC1XMmVVTEJnVENOa1lXWTRTSHFBbFNYUlFqaTVpck9zQ3lCYnI1bkNmcjZnSEdaNW43R01saEF0T0lBV2FVS1JLWlpXVmxmem5PenJIWW1jUWF0WEJyTkxXWmloQ1ZhenBPNjRUZ1BrLThIMVN1UmhkVWVlMnNNX3pEOVNmemRYVEdpTXE5VmZmU3ZnUmRUOURsdFE0QzFOVDAzSFY1cmI3SVljSFBIdA?oc=5",
-          "published_at": "2026-12-07T15:15:20+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSUhXZWNPckVKTnU3TzJ0UGtzOUVHQkRWa2llTXc1R2hZbFFrUTBNNmhPa2xESk9zUDYtSDB1RXF5N2RWU192STlwSmZDS25UbW9VclFxcTUxMEdCMjdpT21vSUtvcDU0U2x0cVBxQVBCbzhRY3BZcV9CeEpwUmNuRXNBRUY5blV0MkhjdmQ5bHY1b1l1Rko1TA?oc=5",
-          "published_at": "2026-12-07T14:47:00+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSUhXZWNPckVKTnU3TzJ0UGtzOUVHQkRWa2llTXc1R2hZbFFrUTBNNmhPa2xESk9zUDYtSDB1RXF5N2RWU192STlwSmZDS25UbW9VclFxcTUxMEdCMjdpT21vSUtvcDU0U2x0cVBxQVBCbzhRY3BZcV9CeEpwUmNuRXNBRUY5blV0MkhjdmQ5bHY1b1l1Rko1TA?oc=5",
-      "first_reported_at": "2026-12-07T08:12:55+00:00",
-      "update_count": 4,
-      "updated": true,
-      "coverage_history": [
-        {
-          "at": "2026-12-07T08:47:17.640581+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-07T09:42:10.948184+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-07T10:30:18.577178+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-07T11:22:16.281657+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-07T12:17:18.896375+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-07T13:12:18.848237+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-07T14:27:07.860835+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-07T15:22:12.462975+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-07T16:17:25.977887+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-07T17:12:10.126308+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-07T18:07:21.065608+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "south korean lg cyberattack",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
       }
     },
     {
@@ -1245,7 +1132,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORzVXNDVzQWRoXzBlRVJELXp0NUE4cWp4WjktaUdVYzhKcndlMFF1Y0kwX1ROY213TVZ4ZndoR0czVF9XRnZQeDNWUk0wSVJXamNDYVU5VUxpd0FrUGxyczdTMzRDem9GNkRucjJDdm9WY1VBT3dGbHd5SDgyUjZTMU4zWmU4MXcweG1ZSUE2MkktYWpDR0xQUW81cFQ?oc=5",
       "first_reported_at": "2026-12-07T11:16:10+00:00",
       "update_count": 4,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-07T12:17:18.896375+00:00",
@@ -1273,6 +1160,10 @@
         },
         {
           "at": "2026-12-07T18:07:21.065608+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-07T19:02:14.899195+00:00",
           "source_count": 2
         }
       ],
@@ -1320,10 +1211,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-07T07:52:19.121067+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-07T08:47:17.640581+00:00",
           "source_count": 1
         },
@@ -1365,6 +1252,10 @@
         },
         {
           "at": "2026-12-07T18:07:21.065608+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-07T19:02:14.899195+00:00",
           "source_count": 1
         }
       ],
@@ -1419,6 +1310,10 @@
         },
         {
           "at": "2026-12-07T18:07:21.065608+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-07T19:02:14.899195+00:00",
           "source_count": 1
         }
       ],
@@ -1481,6 +1376,10 @@
         {
           "at": "2026-12-07T18:07:21.065608+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-07T19:02:14.899195+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1488,7 +1387,119 @@
         "coverage_from": null,
         "search_query": "full golden globe",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "278108e175d6",
+      "title": "Israel’s Eisenkot says he has formed a new government for parliament approval",
+      "summary": "Israel’s Eisenkot says he has formed a new government for parliament approval AP News",
+      "image": "",
+      "category": "Middle East",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 38.6,
+      "published_at": "2026-12-07T12:26:54+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5",
+          "published_at": "2026-12-06T12:08:10+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Axios",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JZklCUnFmSE5sTklCSTA0Vk1DQU9EMy0zZEZ0bWlySUxEc0F3djFSc2U3MjMweWVRdjlpenBzMEhSREFienRMZEVvZHNPaThJOGV0MzBDaDNETkRVdU9OV3VQdDJvdXBraWtKbERyZmFuRjFGM2V1ZGY0VWJOUQ?oc=5",
+          "published_at": "2026-12-07T12:26:54+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5",
+      "first_reported_at": "2026-12-07T05:00:00+00:00",
+      "update_count": 1,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-12-07T18:07:21.065608+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-07T19:02:14.899195+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Eisenkot open to Netanyahu joining Israel’s next government",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSWJndTBjVU90M3NvOURyOEE4V2NBeW5qbi1ONnF1S2ZpWjE1dE9QTEtnc2lfZmxCX0phZC1aWkw4WXhpNV95d0otelVhTkIxcEtQYTFleTVCaWkxWVNFWXZpU0p0cTdUZ0hMSGIzUHlIVGh6cjI2cnVncEMxM0xTTW5NY05ISndQNjYwR2VlOVJxWVlJWUsyaUxvQVl6WUVMSFU2aktoRzQ1QdIBrwFBVV95cUxQem95MVBFMy1naHV2QVZDMWJmZ25pZ0FVMTljSzFSaTlxN2F2RWJZcWFBMnozWXdLLTZIdzVHV05FaDN5T1B3djdRNElIQTVOYWFYanpPcmZzYVpuZkQzVlpZNV9MNi1EcFZTQ1VEQzMzVm9VRUdaNlZPbkRVbElGZTlVczJHdFMxNkNSekdnNENCQWJoNzVKdFlxQ0Rhank3X21jTVhSX245WTJYZjJz?oc=5",
+            "published_at": "2026-11-08T08:00:00+00:00"
+          },
+          {
+            "title": "Can Netanyahu and Eisenkot form a ‘unity’ government in Israel?",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdkRfYkd0am5DQXFqYVNqQkRQemNTZTJFeThMYlpHUDBGNW4wQUJHQnhPUWpqMy1hS0lKQVJSanJQTHdyaV8xNnZ0M0ZBVVpJaEpOVjNyMWdMYTlDaHBjTE1sVGlVc2tNUW5SbXdJcUlUUTd6NHJvcmpXWmJuNVlCQ3g1QlM4WFJKWjllaUpvcFZRdDE4ak1CM0tXMmlySDY0QkxJX9IBqgFBVV95cUxQNDdzTVBIYW02R3ZNLTMtRVNsdjM0OU1jUFVDT1ZTT2VnaUhFV1dPMFdCRjdZOFJsXzVDTEYycDhJbWhrZXJKdGdXOHExcFBfNGVnWkhaS3NVR0JrRWYyWkFrZWduZ0NzWDEyOV9KWm01RmVkTHp5VkZsaVEtVnc3NEkzdzFqaVdvV3REUWliclJMMzRiendQaFgxS0tBMWpqWXN4MzUzUlhFdw?oc=5",
+            "published_at": "2026-11-15T08:00:00+00:00"
+          },
+          {
+            "title": "Can Israel's Gadi Eisenkot form a government?",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb0Q4V3ZES0lXLWxnaHJIdlNhbHBjcXo2VnRBSVhtVnlIc1ZUbXJ5QjhiaVBmYTcwekxabVhqTGtRYWRPeVpBaTMzQncwSU5nNHhnSC1pSXltamZnYmZNdHU4RklpNlF1alpMeXNXdllfZVc2ZTM0Y1RuM2tfdWVxeUlBblltRmpPNlNXSzEzMnh4djhVU1NvWEZ0OGxOWlU?oc=5",
+            "published_at": "2026-12-02T10:24:03+00:00"
+          }
+        ],
+        "coverage_from": "2026-11-08T08:00:00+00:00",
+        "search_query": "israel eisenkot he",
+        "search_days": 730,
+        "searched_days": null,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "7bf9913f5c86",
+      "title": "Massive fire breaks out at warehouse in St. Louis, Missouri",
+      "summary": "Massive fire breaks out at warehouse in St. Louis, Missouri AP News",
+      "image": "",
+      "category": "US/Canada",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 38.5,
+      "published_at": "2026-12-05T04:40:00+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRXg1bXFIRnEydjdQRWc0b3p1QVkxV2E2VlVEVHZ2NlMxeHVlQ0FLLWxCRnRUeGRRRjFqVzF4N3BLa3NMYW5mblN5Ullkb1RRRGZwRnZHQmhHek0xaHVxZW5Ra3FMR1JfY0ppNWlxenVIbUN5alE0R014SFR0SFZ2dXZabjF4Yl8tUnQ5ZEIzUW1HdVpFS1BxeHdrT3d1Vm0yeDhvcjZHZHJYN2piR29yR1VlaDh4QQ?oc=5",
+          "published_at": "2026-12-05T04:40:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRXg1bXFIRnEydjdQRWc0b3p1QVkxV2E2VlVEVHZ2NlMxeHVlQ0FLLWxCRnRUeGRRRjFqVzF4N3BLa3NMYW5mblN5Ullkb1RRRGZwRnZHQmhHek0xaHVxZW5Ra3FMR1JfY0ppNWlxenVIbUN5alE0R014SFR0SFZ2dXZabjF4Yl8tUnQ5ZEIzUW1HdVpFS1BxeHdrT3d1Vm0yeDhvcjZHZHJYN2piR29yR1VlaDh4QQ?oc=5",
+      "first_reported_at": "2026-12-05T04:40:00+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-07T19:02:14.899195+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "massive st louis fire",
+        "search_days": 730,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -1519,10 +1530,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-07T07:52:19.121067+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-07T08:47:17.640581+00:00",
           "source_count": 1
@@ -1565,6 +1572,10 @@
         },
         {
           "at": "2026-12-07T18:07:21.065608+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-07T19:02:14.899195+00:00",
           "source_count": 1
         }
       ],
@@ -1620,6 +1631,10 @@
         {
           "at": "2026-12-07T18:07:21.065608+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-07T19:02:14.899195+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1669,6 +1684,10 @@
         {
           "at": "2026-12-07T18:07:21.065608+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-07T19:02:14.899195+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1690,52 +1709,16 @@
       "published_at": "2026-12-04T12:32:41+00:00"
     },
     {
-      "title": "Burnham Picks Narayan as First UK AI Minister to Attend Cabinet",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONnJiMFdGZG9saldfY2RyMWloOUk5S1VzOGdILUZyT05zT19vWU1BYUx5a0FGMy1vM04xOGwtLVhxbEtuZ0cwcFNINXp5NlFPZUpHT1NoTlNlQWhnQlE1WF9YUkxsdVdyd2lnWUptNmxyal9PdlVYSk5Db1R6ZlpPQXJRSDZSYWY1RlZybnNvLVRFQXBGYV9QTHp0LTl2SjNrQW5UY2hjZmlnVFQwQ0VsS2hyYw?oc=5",
-      "published_at": "2026-07-21T07:00:00+00:00"
-    },
-    {
-      "title": "Watch Crypto Market Value Falls Below $2 Trillion",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTjFKV1ExSVVfUGZNNkJHeUV6cGNudVFjS1RVZWRuYWVIWk9nQVNOS0V0YkJmMUhfMnpPMDltWERHZFNRV3dWMUg2UkkyRE5ZTUVsZGdSOXgxUzRBUC1kaEV6dzZ0WVByQlplSDloRExET0ktalpPcTJKcnViYnRzR2t0Q3ZLbTkxeWcwQkRlTXliZXE3SmlNT1BUcnk0UQ?oc=5",
-      "published_at": "2026-12-04T07:15:55+00:00"
-    },
-    {
       "title": "Fire breaks out in Chinese traffic tunnel, kills 26",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeWFiaFBfWHdfWjZhRzlGbFFCQnJsNWNuVFV6d25ucTR6VlFyM0JQbERaVzFDdTBXQm1SMWI4T05JZGVWcWpEaDliUFRINnpjU2FvdVpwNXc0Yi14Y2pubm5kLVlPMWtKRG9aU2JzeUtySG12NzBMSU9pejJYZDM2X1lUandfbnd1dEROWXhncHJDLTdULVHSAZsBQVVfeXFMT214Mk9vdmpBT01qVVZ6QkhpYU45NGNMU0JTRTVwaEQxemM2aVdEOFo4Qm9GbDBQS1l2dXJFVjhKZHZ1cHNQZjkybWRERng2c1JUclJKMUtwM3p1UlQtTFVSUDVoUURla3A2UDBXOTAxX0NYNEhiNGpJNUtwQWNEMF9ZdjFhVC1QSDF0aGJWeFNPcm45ckNtb0l2N1U?oc=5",
       "published_at": "2026-12-05T04:44:49+00:00"
     },
     {
-      "title": "Gambia clears Barrow to run for third presidential term, approves eight other candidates",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWXg3LVk3YnM1ZUhIYmZ5SldUWk1wUVJ5Vm56T2YydTFnd2VLWmFCR2NFT2dTNTV4MzRRNDdGWWlLa1FhbDBNeUEyNUIzWG1nWWpLNlJBa1AzSXkzc1pnZ0JEM09HTm5BWUxHUk1ZQTlNY1NBVEJyWVNfSVd1VEdvWU83ZGFmSXFhMDNDS1V5NnJuUkxGOHRoSk5DaTJzRm44c3N2NUl1ekthVkRscUMtUHlCNFhydG53ZFJwQkZfemUzYnJ4Q2FDdw?oc=5",
-      "published_at": "2026-11-16T08:00:00+00:00"
-    },
-    {
-      "title": "Gambia's Barrow, security guard turned president, seeks third term",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVGdiVE8ySTdrYl9USmZ0QnhVY3N1UHBER2VrSHQ5bGJOT1p3RUdhU2E0ZVJIdXlWN2hPY2cwUGF6dHgzYWM4US1pd1BFYUptRk9jQUFCcWN1OG81U0FxcmpMcUlMVjU3ZGlMRG10RjBmeXIxSDVXSENRWHlSck5MazFJVUJWOUxPZC0tQzdZaG1uM29MeUhKUnRDVXNUWU9FRmNMOU4wMmF1Q1hPaEh3VlV3?oc=5",
-      "published_at": "2026-12-01T07:03:00+00:00"
-    },
-    {
-      "title": "Polls close in Gambia, where voters use marbles not ballots and President Barrow seeks a third term",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUjZBVTIxZEJ0NmpOMzNFNmdYTGNxSkJpbUhrcVhITm1UT1JldVJ2RnFEMXRLUmN5RDA5cGc0X2syNFpUdU5aTVlyZmdWLXg1Y2tjLWpQc20xa3ZNVG5DOW0xYms0dWxGYmU0dVNaT2lKaGJSakhjMzV2VHNERHFTNHlUNDg4YUxzdm1PNXk0c1NkZjZqcWVVQg?oc=5",
-      "published_at": "2026-12-05T04:37:16+00:00"
-    },
-    {
-      "title": "Polls close in The Gambia as Adama Barrow seeks third term",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTU42Vkg2TWo2TnJLVmMwbHg3X1lPT2tlYzBia3JWM0FJdURZWWF3dGttNGJfQlhRNTJXV0FkTlU4aEY4Y0Zha2Q1d2J0V3BGMHQtX1h4bmlILWxXQXVMMjd3LXQxSzZSQU5pWEdWelBCeVdaYkFETDBzblVPbUVkeTFZcFdPQWVhaXFCZWVnMFQ2ek84UjUyS2U4UW1Db1JLZ3JGN3d30gGmAUFVX3lxTE9NTjZWSDZNajZOcktWYzBseDdfWU9Pa2VjMGJrclYzQUl1RFlZYXd0a200Yl9CWFE1MldXQWROVThoRjhjRmFrZDV3YnRXcEYwdC1fWHhuaUgtbFdBdUwyN3ctdDFLNlJBTmlYR1Z6UEJ5V1piQURMMHNuVU9tRWR5MVlwV09BZWFpcUJlZWcwVDZ6TzhSNTJLZThRbUNvUktnckY3d3c?oc=5",
-      "published_at": "2026-12-05T17:05:40+00:00"
-    },
-    {
-      "title": "Gambia election: Adama Barrow wins third term in tight vote",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVclc3cndQRG85UUlyZ0xvaWIxcldMenZxT0pTQ1l5c3gzUDkyU2lweUtPN1lXR21KX21JbWRkOXBPck5nUS1QSWcxSV94QkxxQWFPRjRORV9DcTg?oc=5",
-      "published_at": "2026-12-06T18:53:33+00:00"
+      "title": "Watch Crypto Market Value Falls Below $2 Trillion",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTjFKV1ExSVVfUGZNNkJHeUV6cGNudVFjS1RVZWRuYWVIWk9nQVNOS0V0YkJmMUhfMnpPMDltWERHZFNRV3dWMUg2UkkyRE5ZTUVsZGdSOXgxUzRBUC1kaEV6dzZ0WVByQlplSDloRExET0ktalpPcTJKcnViYnRzR2t0Q3ZLbTkxeWcwQkRlTXliZXE3SmlNT1BUcnk0UQ?oc=5",
+      "published_at": "2026-12-04T07:15:55+00:00"
     },
     {
       "title": "Democrats re-elect Chuck Schumer as US Senate leader",
@@ -1762,22 +1745,40 @@
       "published_at": "2026-12-01T21:20:42+00:00"
     },
     {
-      "title": "Eisenkot open to Netanyahu joining Israel’s next government",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSWJndTBjVU90M3NvOURyOEE4V2NBeW5qbi1ONnF1S2ZpWjE1dE9QTEtnc2lfZmxCX0phZC1aWkw4WXhpNV95d0otelVhTkIxcEtQYTFleTVCaWkxWVNFWXZpU0p0cTdUZ0hMSGIzUHlIVGh6cjI2cnVncEMxM0xTTW5NY05ISndQNjYwR2VlOVJxWVlJWUsyaUxvQVl6WUVMSFU2aktoRzQ1QdIBrwFBVV95cUxQem95MVBFMy1naHV2QVZDMWJmZ25pZ0FVMTljSzFSaTlxN2F2RWJZcWFBMnozWXdLLTZIdzVHV05FaDN5T1B3djdRNElIQTVOYWFYanpPcmZzYVpuZkQzVlpZNV9MNi1EcFZTQ1VEQzMzVm9VRUdaNlZPbkRVbElGZTlVczJHdFMxNkNSekdnNENCQWJoNzVKdFlxQ0Rhank3X21jTVhSX245WTJYZjJz?oc=5",
-      "published_at": "2026-11-08T08:00:00+00:00"
-    },
-    {
-      "title": "Can Netanyahu and Eisenkot form a ‘unity’ government in Israel?",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdkRfYkd0am5DQXFqYVNqQkRQemNTZTJFeThMYlpHUDBGNW4wQUJHQnhPUWpqMy1hS0lKQVJSanJQTHdyaV8xNnZ0M0ZBVVpJaEpOVjNyMWdMYTlDaHBjTE1sVGlVc2tNUW5SbXdJcUlUUTd6NHJvcmpXWmJuNVlCQ3g1QlM4WFJKWjllaUpvcFZRdDE4ak1CM0tXMmlySDY0QkxJX9IBqgFBVV95cUxQNDdzTVBIYW02R3ZNLTMtRVNsdjM0OU1jUFVDT1ZTT2VnaUhFV1dPMFdCRjdZOFJsXzVDTEYycDhJbWhrZXJKdGdXOHExcFBfNGVnWkhaS3NVR0JrRWYyWkFrZWduZ0NzWDEyOV9KWm01RmVkTHp5VkZsaVEtVnc3NEkzdzFqaVdvV3REUWliclJMMzRiendQaFgxS0tBMWpqWXN4MzUzUlhFdw?oc=5",
-      "published_at": "2026-11-15T08:00:00+00:00"
-    },
-    {
-      "title": "Can Israel's Gadi Eisenkot form a government?",
+      "title": "Gambia clears Barrow to run for third presidential term, approves eight other candidates",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb0Q4V3ZES0lXLWxnaHJIdlNhbHBjcXo2VnRBSVhtVnlIc1ZUbXJ5QjhiaVBmYTcwekxabVhqTGtRYWRPeVpBaTMzQncwSU5nNHhnSC1pSXltamZnYmZNdHU4RklpNlF1alpMeXNXdllfZVc2ZTM0Y1RuM2tfdWVxeUlBblltRmpPNlNXSzEzMnh4djhVU1NvWEZ0OGxOWlU?oc=5",
-      "published_at": "2026-12-02T10:24:03+00:00"
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWXg3LVk3YnM1ZUhIYmZ5SldUWk1wUVJ5Vm56T2YydTFnd2VLWmFCR2NFT2dTNTV4MzRRNDdGWWlLa1FhbDBNeUEyNUIzWG1nWWpLNlJBa1AzSXkzc1pnZ0JEM09HTm5BWUxHUk1ZQTlNY1NBVEJyWVNfSVd1VEdvWU83ZGFmSXFhMDNDS1V5NnJuUkxGOHRoSk5DaTJzRm44c3N2NUl1ekthVkRscUMtUHlCNFhydG53ZFJwQkZfemUzYnJ4Q2FDdw?oc=5",
+      "published_at": "2026-11-16T08:00:00+00:00"
+    },
+    {
+      "title": "Gambia's Barrow, security guard turned president, seeks third term",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVGdiVE8ySTdrYl9USmZ0QnhVY3N1UHBER2VrSHQ5bGJOT1p3RUdhU2E0ZVJIdXlWN2hPY2cwUGF6dHgzYWM4US1pd1BFYUptRk9jQUFCcWN1OG81U0FxcmpMcUlMVjU3ZGlMRG10RjBmeXIxSDVXSENRWHlSck5MazFJVUJWOUxPZC0tQzdZaG1uM29MeUhKUnRDVXNUWU9FRmNMOU4wMmF1Q1hPaEh3VlV3?oc=5",
+      "published_at": "2026-12-01T07:03:00+00:00"
+    },
+    {
+      "title": "Polls close in Gambia, where voters use marbles not ballots and President Barrow seeks a third term",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUjZBVTIxZEJ0NmpOMzNFNmdYTGNxSkJpbUhrcVhITm1UT1JldVJ2RnFEMXRLUmN5RDA5cGc0X2syNFpUdU5aTVlyZmdWLXg1Y2tjLWpQc20xa3ZNVG5DOW0xYms0dWxGYmU0dVNaT2lKaGJSakhjMzV2VHNERHFTNHlUNDg4YUxzdm1PNXk0c1NkZjZqcWVVQg?oc=5",
+      "published_at": "2026-12-05T04:37:16+00:00"
+    },
+    {
+      "title": "Incumbent Barrow seeks third term as Gambia votes for president",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWUdKTWQ2T2oydG5HS3d2TmRuU0RDcGZ3Ri1YZS1SZ2swU0oyR0xaWnQ2YXBhREdnZXEyZUlwYk5zRmJ5bjI0Q3pqcWNzd1ZudGZScXB5dFg4UHUwakp5QlFlS1AyemlMYjlpU2Y1SkZkOWNLZ0tHeEozTHhtVTA2eXFVWllmNGFsdE9FLTVTVjNtTTBFZlFpVnJ2Z19ocEx0MGIwWHR4aHo?oc=5",
+      "published_at": "2026-12-05T05:03:00+00:00"
+    },
+    {
+      "title": "Polls close in The Gambia as Adama Barrow seeks third term",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTU42Vkg2TWo2TnJLVmMwbHg3X1lPT2tlYzBia3JWM0FJdURZWWF3dGttNGJfQlhRNTJXV0FkTlU4aEY4Y0Zha2Q1d2J0V3BGMHQtX1h4bmlILWxXQXVMMjd3LXQxSzZSQU5pWEdWelBCeVdaYkFETDBzblVPbUVkeTFZcFdPQWVhaXFCZWVnMFQ2ek84UjUyS2U4UW1Db1JLZ3JGN3d30gGmAUFVX3lxTE9NTjZWSDZNajZOcktWYzBseDdfWU9Pa2VjMGJrclYzQUl1RFlZYXd0a200Yl9CWFE1MldXQWROVThoRjhjRmFrZDV3YnRXcEYwdC1fWHhuaUgtbFdBdUwyN3ctdDFLNlJBTmlYR1Z6UEJ5V1piQURMMHNuVU9tRWR5MVlwV09BZWFpcUJlZWcwVDZ6TzhSNTJLZThRbUNvUktnckY3d3c?oc=5",
+      "published_at": "2026-12-05T17:05:40+00:00"
+    },
+    {
+      "title": "Gambia election: Adama Barrow wins third term in tight vote",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVclc3cndQRG85UUlyZ0xvaWIxcldMenZxT0pTQ1l5c3gzUDkyU2lweUtPN1lXR21KX21JbWRkOXBPck5nUS1QSWcxSV94QkxxQWFPRjRORV9DcTg?oc=5",
+      "published_at": "2026-12-06T18:53:33+00:00"
     },
     {
       "title": "Thomas Begay: One of last WW2 Navajo Code Talkers dies",
@@ -1796,6 +1797,24 @@
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-03T00:15:42+00:00"
+    },
+    {
+      "title": "Eisenkot open to Netanyahu joining Israel’s next government",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSWJndTBjVU90M3NvOURyOEE4V2NBeW5qbi1ONnF1S2ZpWjE1dE9QTEtnc2lfZmxCX0phZC1aWkw4WXhpNV95d0otelVhTkIxcEtQYTFleTVCaWkxWVNFWXZpU0p0cTdUZ0hMSGIzUHlIVGh6cjI2cnVncEMxM0xTTW5NY05ISndQNjYwR2VlOVJxWVlJWUsyaUxvQVl6WUVMSFU2aktoRzQ1QdIBrwFBVV95cUxQem95MVBFMy1naHV2QVZDMWJmZ25pZ0FVMTljSzFSaTlxN2F2RWJZcWFBMnozWXdLLTZIdzVHV05FaDN5T1B3djdRNElIQTVOYWFYanpPcmZzYVpuZkQzVlpZNV9MNi1EcFZTQ1VEQzMzVm9VRUdaNlZPbkRVbElGZTlVczJHdFMxNkNSekdnNENCQWJoNzVKdFlxQ0Rhank3X21jTVhSX245WTJYZjJz?oc=5",
+      "published_at": "2026-11-08T08:00:00+00:00"
+    },
+    {
+      "title": "Can Netanyahu and Eisenkot form a ‘unity’ government in Israel?",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdkRfYkd0am5DQXFqYVNqQkRQemNTZTJFeThMYlpHUDBGNW4wQUJHQnhPUWpqMy1hS0lKQVJSanJQTHdyaV8xNnZ0M0ZBVVpJaEpOVjNyMWdMYTlDaHBjTE1sVGlVc2tNUW5SbXdJcUlUUTd6NHJvcmpXWmJuNVlCQ3g1QlM4WFJKWjllaUpvcFZRdDE4ak1CM0tXMmlySDY0QkxJX9IBqgFBVV95cUxQNDdzTVBIYW02R3ZNLTMtRVNsdjM0OU1jUFVDT1ZTT2VnaUhFV1dPMFdCRjdZOFJsXzVDTEYycDhJbWhrZXJKdGdXOHExcFBfNGVnWkhaS3NVR0JrRWYyWkFrZWduZ0NzWDEyOV9KWm01RmVkTHp5VkZsaVEtVnc3NEkzdzFqaVdvV3REUWliclJMMzRiendQaFgxS0tBMWpqWXN4MzUzUlhFdw?oc=5",
+      "published_at": "2026-11-15T08:00:00+00:00"
+    },
+    {
+      "title": "Can Israel's Gadi Eisenkot form a government?",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb0Q4V3ZES0lXLWxnaHJIdlNhbHBjcXo2VnRBSVhtVnlIc1ZUbXJ5QjhiaVBmYTcwekxabVhqTGtRYWRPeVpBaTMzQncwSU5nNHhnSC1pSXltamZnYmZNdHU4RklpNlF1alpMeXNXdllfZVc2ZTM0Y1RuM2tfdWVxeUlBblltRmpPNlNXSzEzMnh4djhVU1NvWEZ0OGxOWlU?oc=5",
+      "published_at": "2026-12-02T10:24:03+00:00"
     },
     {
       "title": "Thomas Begay, one of the last surviving Navajo Code Talkers from World War II, has died",
@@ -1894,12 +1913,6 @@
       "published_at": "2026-12-07T02:00:00+00:00"
     },
     {
-      "title": "Israel’s Eisenkot says he has formed a new government for parliament approval",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5",
-      "published_at": "2026-12-07T00:25:00+00:00"
-    },
-    {
       "title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
@@ -1982,6 +1995,12 @@
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/videos/c9143m34epz2o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-06T12:09:25+00:00"
+    },
+    {
+      "title": "Israel’s Eisenkot says he has formed a new government for parliament approval",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5",
+      "published_at": "2026-12-06T12:08:10+00:00"
     },
     {
       "title": "Chuck Schumer will not seek reelection in 2028 after bid to oust him as Senate Democratic leader",
@@ -2084,12 +2103,6 @@
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-05T06:05:38+00:00"
-    },
-    {
-      "title": "Incumbent Barrow seeks third term as Gambia votes for president",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWUdKTWQ2T2oydG5HS3d2TmRuU0RDcGZ3Ri1YZS1SZ2swU0oyR0xaWnQ2YXBhREdnZXEyZUlwYk5zRmJ5bjI0Q3pqcWNzd1ZudGZScXB5dFg4UHUwakp5QlFlS1AyemlMYjlpU2Y1SkZkOWNLZ0tHeEozTHhtVTA2eXFVWllmNGFsdE9FLTVTVjNtTTBFZlFpVnJ2Z19ocEx0MGIwWHR4aHo?oc=5",
-      "published_at": "2026-12-05T05:03:00+00:00"
     },
     {
       "title": "Massive fire breaks out at warehouse in St. Louis, Missouri",
@@ -4396,6 +4409,12 @@
       "published_at": "2026-07-26T07:00:00+00:00"
     },
     {
+      "title": "Burnham Picks Narayan as First UK AI Minister to Attend Cabinet",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONnJiMFdGZG9saldfY2RyMWloOUk5S1VzOGdILUZyT05zT19vWU1BYUx5a0FGMy1vM04xOGwtLVhxbEtuZ0cwcFNINXp5NlFPZUpHT1NoTlNlQWhnQlE1WF9YUkxsdVdyd2lnWUptNmxyal9PdlVYSk5Db1R6ZlpPQXJRSDZSYWY1RlZybnNvLVRFQXBGYV9QTHp0LTl2SjNrQW5UY2hjZmlnVFQwQ0VsS2hyYw?oc=5",
+      "published_at": "2026-07-21T07:00:00+00:00"
+    },
+    {
       "title": "Paramount Skydance ordered to pause Warner Bros acquisition through August 3",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa1FaMy1UbHJsTGt0b2hvMjdMSTJseExFVXljU0Q2QXphMzVRZ0h2SFAzRHdXdjBNNGF2enFHZUc5eGRHUzhDS3hKTlc4WWtqYzA2b1U3eGV2RlNpYXZsME1xUEViRnZISklTS3NRXzVRQlJEMWE5aHlGTnFCMFhXeXJ2UlgwWURISGRkdFE5bzgtMDRfUnlnUXRicDhTYUVjSGhwTEpLNWluZw?oc=5",
@@ -4499,6 +4518,69 @@
     }
   ],
   "context_checks": {
+    "08807ffc847c": {
+      "version": 4,
+      "query": "merger valuation tesla",
+      "at": "2026-12-07T19:02:14.899195+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "81a9a7d37ad2": {
+      "version": 4,
+      "query": "chinese fire truck",
+      "at": "2026-12-07T19:02:14.899195+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "b1fd69fd5bf4": {
+      "version": 4,
+      "query": "full golden globe",
+      "at": "2026-12-07T19:02:14.899195+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "7bf9913f5c86": {
+      "version": 4,
+      "query": "massive st louis fire",
+      "at": "2026-12-07T19:02:14.899195+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "8d3403217643": {
+      "version": 4,
+      "query": "nigeria gunmen simultaneous",
+      "at": "2026-12-07T19:02:14.899195+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "2c5558a6b88c": {
+      "version": 4,
+      "query": "rocket hong kong astronaut",
+      "at": "2026-12-07T19:02:14.899195+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "eff3c6b28247": {
+      "version": 4,
+      "query": "russia explosion nuclear",
+      "at": "2026-12-07T19:02:14.899195+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
     "141974217c29": {
       "version": 4,
       "query": "russian fire nuclear",
@@ -4516,33 +4598,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "08807ffc847c": {
-      "version": 4,
-      "query": "merger valuation tesla",
-      "at": "2026-12-07T18:07:21.065608+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "81a9a7d37ad2": {
-      "version": 4,
-      "query": "chinese fire truck",
-      "at": "2026-12-07T18:07:21.065608+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "b1fd69fd5bf4": {
-      "version": 4,
-      "query": "full golden globe",
-      "at": "2026-12-07T18:07:21.065608+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
     },
     "583e2f87754a": {
       "version": 4,
@@ -4570,15 +4625,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "7bf9913f5c86": {
-      "version": 4,
-      "query": "massive st louis fire",
-      "at": "2026-12-07T17:12:10.126308+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
     },
     "a2d3d659016a": {
       "version": 4,
@@ -4850,15 +4896,6 @@
       "exhausted": false,
       "searched_days": 30
     },
-    "8d3403217643": {
-      "version": 4,
-      "query": "nigeria gunmen simultaneous",
-      "at": "2026-12-06T18:07:01.363173+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
     "a68f1a342593": {
       "version": 4,
       "query": "south africa transnet cyberattack",
@@ -4903,15 +4940,6 @@
       "matched": false,
       "exhausted": false,
       "searched_days": 30
-    },
-    "2c5558a6b88c": {
-      "version": 4,
-      "query": "rocket hong kong astronaut",
-      "at": "2026-12-06T11:42:08.830094+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
     },
     "e6ec0f1cd62c": {
       "version": 4,
@@ -5128,15 +5156,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 7300
-    },
-    "eff3c6b28247": {
-      "version": 4,
-      "query": "russia explosion nuclear",
-      "at": "2026-12-05T10:02:00.569193+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 365
     },
     "69004fe3df6b": {
       "version": 4,
