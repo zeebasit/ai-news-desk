@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:27:13.956811+00:00",
+  "generated_at": "2026-12-08T15:22:27.602687+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -10,8 +10,8 @@
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 58.8,
-      "published_at": "2026-12-08T09:38:55+00:00",
+      "score": 60.8,
+      "published_at": "2026-12-08T09:28:05+00:00",
       "source_count": 9,
       "reasons": [
         "significant public impact",
@@ -72,17 +72,13 @@
       "lead_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTHdoaGxfUm5Vcm5qR0h6RWpxMDB5YlNwUEZNTlEwdjFZSVRiU1FxREdURFgydVAtbXJhYW95NmRCNkd6R2pMUGN0NVhWUTFFMEpNWlVkR1Atdk1VWldZRnBqUXV5aUxBOWdYWUVWd1hKRmNLZ1lsa3RfTmxfOWd4bS02SThlOUdOXzhjZzVwdHRsWjhPUG9tdTVTX3g2MVZfZlY4UHp1ZTFqbC1XZncweGg0MmRQd1Nka1lXSWI4Tk5RUnlwYmxMVjY5YW13MGRRWkFzX1lkNXFlbnZSVEZ3?oc=5",
       "first_reported_at": "2026-12-07T13:04:49+00:00",
       "update_count": 22,
-      "updated": true,
+      "updated": false,
       "coverage_momentum": {
-        "new_sources": 2,
-        "hours": 2.74,
-        "bonus": 6.0
+        "new_sources": 3,
+        "hours": 2.76,
+        "bonus": 8.0
       },
       "coverage_history": [
-        {
-          "at": "2026-12-08T04:37:17.977741+00:00",
-          "source_count": 10
-        },
         {
           "at": "2026-12-08T05:32:22.911285+00:00",
           "source_count": 10
@@ -126,6 +122,10 @@
         {
           "at": "2026-12-08T14:27:13.956811+00:00",
           "source_count": 9
+        },
+        {
+          "at": "2026-12-08T15:22:27.602687+00:00",
+          "source_count": 9
         }
       ],
       "context": {
@@ -140,7 +140,7 @@
         "coverage_from": "2026-12-07T11:53:22+00:00",
         "search_query": "tsla tesla stock merger collapse",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "matched"
       }
     },
@@ -217,6 +217,10 @@
         {
           "at": "2026-12-08T14:27:13.956811+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-08T15:22:27.602687+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -263,6 +267,10 @@
         {
           "at": "2026-12-08T14:27:13.956811+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-08T15:22:27.602687+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -275,69 +283,151 @@
       }
     },
     {
-      "id": "583e2f87754a",
-      "title": "Anthropic Refuses UK Parliament's Request For Unredacted AI Safety Report",
-      "summary": "Anthropic Refuses UK Parliament's Request For Unredacted AI Safety Report Dataconomy",
+      "id": "248c54a5a210",
+      "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run",
+      "summary": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run AP News",
       "image": "",
-      "category": "Tech",
+      "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 51.0,
-      "published_at": "2026-12-07T07:30:25+00:00",
-      "source_count": 1,
+      "score": 55.1,
+      "published_at": "2026-12-08T14:55:00+00:00",
+      "source_count": 5,
       "reasons": [
         "high-impact event",
-        "frontier AI safety development"
+        "5 trusted sources",
+        "rapid cross-source coverage"
       ],
       "sources": [
         {
-          "name": "Dataconomy",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTG5nQUdTbXlvd1FBV0RISWRwc1RZWlAxS1ZJOVh6dDZvWGRKQ2hGdlJpY0NBemtzSHUxaFhRUEhiRWdzT3ppaGxjc2dhQVRIand3MVYxMWhCcmZPbl9oM0hJREJBZ1NfMWNHM3N1MENRbTlHNERJLThUWk5iY3UySXRUTkVDNXlBTmtWMG1WYnhjaEw5dVo4dA?oc=5",
-          "published_at": "2026-12-07T07:30:25+00:00",
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOS1keEJkR3lrMzAtWEFLMkZDUlZ3VDBSZTVSV3E5Vy1aV0tlbWZ3MTVraXhWbXBXRnBpdjgwS3VJdVBUMk83Y2NRYklvcnY2YjJFclBsTGR3LWxweHJkMVR1dTJPdmUxWTBQZ2xTVEpxQ1dhRHBnb0M2LUhMS3QyQkU0eGFFZnJmTW9nM3dZYnV1Y20tWTlWdGVkY01oeEJ4VzNuNDBkQklCbUtiQ1hvUk4yc1l5N2ZmVElv?oc=5",
+          "published_at": "2026-12-08T14:55:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLTBycWQxcmw4cmdRZXdqM2pNSUlGbzcxVE0wSnFBSE5ZOWRFRFQ3Qi1RbkRHei04VXF3NnROSExEMUxVTk15VWtoY1A3ZVMxX1RVM19zNkppMWptbXAwb0U4Umh0U3JPWlVQcFhYUHJTaHZWOVFBdVNKMGN3cWVmUE9FVHZRVnZjNUpKcnZXR2E5UFU3eFE?oc=5",
+          "published_at": "2026-12-08T14:20:46+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc2FEd2N4OGtMbC1zM2tPZjVJNnMwSk1XbWFHei1nQ2R3Z3Z5WDBJZEZSVjdEZVBqdGFKR2FkU01hZ19CaGRZbUN4bnI2aVRZSlZlOE9nYkd6VjZMc0VnbXFFUHczeXdldTFHWFg5N2Y2S1UxN1hvTUlMQ1pZaU1FbjE0VlQ4MDd2TWl5N3JmeGtiOUNWMGpOYnJLS0Jnb1ZVQjhBdWtRb1VZN09pNXc?oc=5",
+          "published_at": "2026-12-08T14:38:47+00:00",
+          "paywalled": true
+        },
+        {
+          "name": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRnJrWWdlQ21IVHNtZDcxUHRISTFTNWhYcTZjWThnbFpBbjRDdTRPU2JYRzdKX1ZMYzhwYnRRR0x1eHQwNDhRZV9uS3dWaGZaMUxvd1UwNl9HZEg4c2lsQXJfd21LcWxEN0hKQnhycUtnWTVVS1RmZHdGQWtIcFdMTE1fWTI?oc=5",
+          "published_at": "2026-12-08T13:17:16+00:00",
+          "paywalled": true
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-08T14:10:15+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTG5nQUdTbXlvd1FBV0RISWRwc1RZWlAxS1ZJOVh6dDZvWGRKQ2hGdlJpY0NBemtzSHUxaFhRUEhiRWdzT3ppaGxjc2dhQVRIand3MVYxMWhCcmZPbl9oM0hJREJBZ1NfMWNHM3N1MENRbTlHNERJLThUWk5iY3UySXRUTkVDNXlBTmtWMG1WYnhjaEw5dVo4dA?oc=5",
-      "first_reported_at": "2026-12-07T07:30:25+00:00",
-      "update_count": 0,
-      "updated": false,
+      "lead_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOS1keEJkR3lrMzAtWEFLMkZDUlZ3VDBSZTVSV3E5Vy1aV0tlbWZ3MTVraXhWbXBXRnBpdjgwS3VJdVBUMk83Y2NRYklvcnY2YjJFclBsTGR3LWxweHJkMVR1dTJPdmUxWTBQZ2xTVEpxQ1dhRHBnb0M2LUhMS3QyQkU0eGFFZnJmTW9nM3dZYnV1Y20tWTlWdGVkY01oeEJ4VzNuNDBkQklCbUtiQ1hvUk4yc1l5N2ZmVElv?oc=5",
+      "first_reported_at": "2026-12-06T18:43:00+00:00",
+      "update_count": 11,
+      "updated": true,
       "coverage_history": [
         {
-          "at": "2026-12-08T04:37:17.977741+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-08T05:32:22.911285+00:00",
-          "source_count": 1
+          "source_count": 4
         },
         {
           "at": "2026-12-08T06:27:42.273681+00:00",
-          "source_count": 1
+          "source_count": 4
         },
         {
           "at": "2026-12-08T07:22:18.584884+00:00",
-          "source_count": 1
+          "source_count": 4
         },
         {
           "at": "2026-12-08T08:17:19.763790+00:00",
-          "source_count": 1
+          "source_count": 4
         },
         {
           "at": "2026-12-08T09:12:17.630854+00:00",
-          "source_count": 1
+          "source_count": 4
         },
         {
           "at": "2026-12-08T10:07:06.584049+00:00",
-          "source_count": 1
+          "source_count": 4
         },
         {
           "at": "2026-12-08T10:50:33.719244+00:00",
-          "source_count": 1
+          "source_count": 4
         },
         {
           "at": "2026-12-08T11:42:35.087104+00:00",
-          "source_count": 1
+          "source_count": 4
         },
+        {
+          "at": "2026-12-08T12:37:07.964455+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-08T13:32:01.563351+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-08T14:27:13.956811+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-08T15:22:27.602687+00:00",
+          "source_count": 5
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "senate schumer ocasio",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "8d3403217643",
+      "title": "At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria",
+      "summary": "At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria AP News",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 53.3,
+      "published_at": "2026-12-08T15:09:06+00:00",
+      "source_count": 2,
+      "reasons": [
+        "reported fatalities",
+        "mass-casualty attack",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWpIT09Pcno2OWdzMmJ6Q2Y1bEJsZmVDYUF1QXNpdzNoc0VSRnRsSjQzc091UFdic0FoampabjhOS19lclNkVGZGZC1oQ2RWZ1d0bGZmS25NNnh2bjRRTlZJOFliZnBiNVU1MzJKVTRjeVZfUGFZR1pDNUVUbzcwbHVkWlFxdGdUXy1pVEFrTGlONDJvYmRpNHAtdy13QU5Fc25LVV9STmE?oc=5",
+          "published_at": "2026-12-06T17:51:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-kill-dozens-in-coordinated-attacks-in-nigeria?traffic_source=rss",
+          "published_at": "2026-12-08T15:09:06+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWpIT09Pcno2OWdzMmJ6Q2Y1bEJsZmVDYUF1QXNpdzNoc0VSRnRsSjQzc091UFdic0FoampabjhOS19lclNkVGZGZC1oQ2RWZ1d0bGZmS25NNnh2bjRRTlZJOFliZnBiNVU1MzJKVTRjeVZfUGFZR1pDNUVUbzcwbHVkWlFxdGdUXy1pVEFrTGlONDJvYmRpNHAtdy13QU5Fc25LVV9STmE?oc=5",
+      "first_reported_at": "2026-12-06T17:51:00+00:00",
+      "update_count": 1,
+      "updated": true,
+      "coverage_history": [
         {
           "at": "2026-12-08T12:37:07.964455+00:00",
           "source_count": 1
@@ -349,12 +439,16 @@
         {
           "at": "2026-12-08T14:27:13.956811+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-08T15:22:27.602687+00:00",
+          "source_count": 2
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "anthropic refuses uk safety",
+        "search_query": "nigeria gunmen simultaneous",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -391,6 +485,10 @@
         {
           "at": "2026-12-08T14:27:13.956811+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-08T15:22:27.602687+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -403,53 +501,106 @@
       }
     },
     {
-      "id": "8d3403217643",
-      "title": "At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria",
-      "summary": "At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria AP News",
+      "id": "05360740a205",
+      "title": "17 killed in Nagpur factory blast; PM Modi announces ex gratia",
+      "summary": "17 killed in Nagpur factory blast; PM Modi announces ex gratia DD News",
       "image": "",
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 48.2,
-      "published_at": "2026-12-06T17:51:00+00:00",
+      "score": 48.4,
+      "published_at": "2026-12-08T10:41:49+00:00",
       "source_count": 1,
       "reasons": [
         "reported fatalities",
-        "mass-casualty attack"
+        "significant accident with human impact"
       ],
       "sources": [
         {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWpIT09Pcno2OWdzMmJ6Q2Y1bEJsZmVDYUF1QXNpdzNoc0VSRnRsSjQzc091UFdic0FoampabjhOS19lclNkVGZGZC1oQ2RWZ1d0bGZmS25NNnh2bjRRTlZJOFliZnBiNVU1MzJKVTRjeVZfUGFZR1pDNUVUbzcwbHVkWlFxdGdUXy1pVEFrTGlONDJvYmRpNHAtdy13QU5Fc25LVV9STmE?oc=5",
-          "published_at": "2026-12-06T17:51:00+00:00",
+          "name": "DD News",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOEFZS0xJTW9tUDhMLV9veksxWGxKeUQyVk9sQWFvR2VaVnpRcmJJeFR3RnhXTERCYjhlRnpQamsyaWFmT1hyX1h6Y1VFWGJzWVhISUJKZzQ1aE1xQkJPQ2RQNHNzR0Z2Wm5WSU9zQTZmX1BCYXNRTHhYUk1keFZqTXo2SnpsTFBvQkp5dnlMQjc?oc=5",
+          "published_at": "2026-12-08T10:41:49+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWpIT09Pcno2OWdzMmJ6Q2Y1bEJsZmVDYUF1QXNpdzNoc0VSRnRsSjQzc091UFdic0FoampabjhOS19lclNkVGZGZC1oQ2RWZ1d0bGZmS25NNnh2bjRRTlZJOFliZnBiNVU1MzJKVTRjeVZfUGFZR1pDNUVUbzcwbHVkWlFxdGdUXy1pVEFrTGlONDJvYmRpNHAtdy13QU5Fc25LVV9STmE?oc=5",
-      "first_reported_at": "2026-12-06T17:51:00+00:00",
+      "lead_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOEFZS0xJTW9tUDhMLV9veksxWGxKeUQyVk9sQWFvR2VaVnpRcmJJeFR3RnhXTERCYjhlRnpQamsyaWFmT1hyX1h6Y1VFWGJzWVhISUJKZzQ1aE1xQkJPQ2RQNHNzR0Z2Wm5WSU9zQTZmX1BCYXNRTHhYUk1keFZqTXo2SnpsTFBvQkp5dnlMQjc?oc=5",
+      "first_reported_at": "2026-12-08T10:41:49+00:00",
       "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-08T12:37:07.964455+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T13:32:01.563351+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T14:27:13.956811+00:00",
+          "at": "2026-12-08T15:22:27.602687+00:00",
           "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "nigeria gunmen simultaneous",
+        "search_query": "nagpur pm modi explosion",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
+      }
+    },
+    {
+      "id": "a75ce46b5dab",
+      "title": "Indonesia’s military evacuates thousands from Papua after riots",
+      "summary": "Thousands were evacuated from the Papuan city of Wamena after at least 60 people died in riots last week.",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 46.6,
+      "published_at": "2026-12-08T15:04:42+00:00",
+      "source_count": 1,
+      "reasons": [
+        "significant public impact",
+        "reported fatalities"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/indonesias-military-evacuates-thousands-from-papua-after-riots?traffic_source=rss",
+          "published_at": "2026-12-08T15:04:42+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/indonesias-military-evacuates-thousands-from-papua-after-riots?traffic_source=rss",
+      "first_reported_at": "2026-12-08T15:04:42+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-08T15:22:27.602687+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "At least 62 killed in Indonesia's Papua riots since Tuesday, police say",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVU1xY1FpeG03SjZiWE9KanhoelZMem5yVklidEFCOGUzTndHN2ZsdFJ2alcwU1BiVmVVdEFiWERhcUhlbWM0ZWQyU21Xc2JOdGxXTFZsUFk0RlhMVTl5ZFFpVE9lUFlpM0dnUXF5UGxRM3cyR2xiSWlqdjhHRnF0N2tFMWZ6WXAyeHJGQVJ4azkzRzZVenZiWHYwRlJqc0VFakxhLUktYzI?oc=5",
+            "published_at": "2026-12-04T09:04:28+00:00"
+          },
+          {
+            "title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua, military says",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaDdFOGNDNVNiYmJ4OXVILVFheFlTZXVoQVNiVnZYRVFDeG5iTFVPWkRJODJETmVtOW1KR3RrUUxTcDBwOFAzOEF6NXVpYlFMVXlUYWhkY2pIMEltMkg0T1NMcFo0WC1IcWZleFQ3cTF0ek10WklJX1dBa1pnT24tbk01Z1hEaGlkZ0dkWk5QV1QtMEtlMmxnNWpjVlhYdXVLVTBDQjBCUDJ5TkZtWE9Yeklra29BLWMya1ZZUVBzSlI?oc=5",
+            "published_at": "2026-12-08T05:57:20+00:00"
+          },
+          {
+            "title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcUg2ZER0VV9kQk1PSUJ6VmFLSlNoWmhlVk5ORzFaUjBPSUQwRW9JWkowN1BEdUVhNTBFcmstU1o4RTJGUWNJS0tHQW1UcEhzSG1YcFRxSnFjSkUwb0c4SXFuYWdhemMtTm9hZ1RQYXBFZXBNZWY5Zy1ZR0tyX1F3eUpnbWg1cW9EWTVLdjBLZXl4WHlLYmwtZ1EtVXY0d0Fua3NFb1BR0gGrAUFVX3lxTE5rOVRrTnJET1Q4TGNRdDhpdmVxUl9acFhkX3MydjFiV195aHdfMWFHUVhCU2V4WU1QVUFxVG85SU1jUU1MZUstbzBHOWJvNVVEbV9WMnJWWks4SUNXbWRidnZJTkxtUUFKb3lYdFg0SzRkTENqOE1hb1kyVmoxNEFwZ3BtWTFGZm5kT0w1UVNpZ3hZa0RWZGlrNW9BbkFvMnRlU2lqa0NWdnlFZw?oc=5",
+            "published_at": "2026-12-08T08:29:05+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-04T09:04:28+00:00",
+        "search_query": "indonesia papua military",
+        "search_days": 730,
+        "searched_days": null,
+        "search_status": "matched"
       }
     },
     {
@@ -461,7 +612,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 42.7,
-      "published_at": "2026-12-08T13:34:42+00:00",
+      "published_at": "2026-12-08T14:40:37+00:00",
       "source_count": 1,
       "reasons": [
         "frontier AI safety development"
@@ -470,17 +621,21 @@
         {
           "name": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNWNncW1XMlBmZUZIQjFST3JVNHI0eDU1Wkl5YS0tSk5OTzA1MWFXUHAxMWhYRGpZUVJnTkJtYlluM1RHcURMN3NHbUEzcFVVY1RmUXVVR1BoZ3RjcDRuUXJkYWg0VVpMRGF4SGVJSlllT0VzWHBZUFNhSzlBQmFGWkZaMElOUzZCOG5JaVEyQWFNbWp6VV96ZF9sNjdhX2xTQkI4RmREOVdYTm5JQld3VEtIQnAwbVhrTnBiUm93?oc=5",
-          "published_at": "2026-12-08T13:34:42+00:00",
+          "published_at": "2026-12-08T14:40:37+00:00",
           "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNWNncW1XMlBmZUZIQjFST3JVNHI0eDU1Wkl5YS0tSk5OTzA1MWFXUHAxMWhYRGpZUVJnTkJtYlluM1RHcURMN3NHbUEzcFVVY1RmUXVVR1BoZ3RjcDRuUXJkYWg0VVpMRGF4SGVJSlllT0VzWHBZUFNhSzlBQmFGWkZaMElOUzZCOG5JaVEyQWFNbWp6VV96ZF9sNjdhX2xTQkI4RmREOVdYTm5JQld3VEtIQnAwbVhrTnBiUm93?oc=5",
       "first_reported_at": "2026-12-08T13:34:42+00:00",
-      "update_count": 0,
-      "updated": false,
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-08T14:27:13.956811+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-08T15:22:27.602687+00:00",
           "source_count": 1
         }
       ],
@@ -489,7 +644,7 @@
         "coverage_from": null,
         "search_query": "microsoft ai safety",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -503,7 +658,7 @@
       "background_only": false,
       "score": 42.3,
       "published_at": "2026-12-06T21:25:05+00:00",
-      "source_count": 3,
+      "source_count": 4,
       "reasons": [
         "high-impact event",
         "3 trusted sources",
@@ -527,17 +682,19 @@
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdUViZXY0MGZRT0E2M09lVDlieGtQS3RKal9uRHIzZl8tdkliTlpmbEowU3VicWJaZFMxa1d1VktKZHRrZUhpTHduQjhTM0ZablhucGlNMkNlcmNQdXkzdzM5endjMHZ5aE1pV2ljQTk2dmxZWHRkSmhwUmhNT2JyUGlDTG5STnhSYUxQZWdoaktvRTdVTGN3b3c3b3dFdWlFbm0xRng3U1U5LV9I0gGyAUFVX3lxTE1oR3c2MkRNVDVZNlo0cS1ZSDlnRno1U2UxaE5wWVNUQzJNZEdndWRwWmx0ZzRIdzFGbjNKZlRHbGlIaGI3Q0gxalVBV2M3TFNQUi1PeFN3bnpkcXN1T2J6Zl9ldFhlZnhVMGEwV19mZ3QtTkcyMDZ6Zko1dWdVdkx1TFk3MllWUzBSVUFwM3JvYUNXZTFiM3Axc2kzSk04bU1JTGZEMC1vbDl2ZzBMaDhyX3c?oc=5",
           "published_at": "2026-12-06T21:25:05+00:00",
           "paywalled": false
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96SzRBMlhZU1Q4dDNSWlgwZ2Q3SUt4VHRuQTRQbTdOdXRscjlPUWs4MlhhYUdxNDZpTlRNS0stalRNVzNlal9jN1hRQ0ZUc2c1T3FOXzJ1S0NyVzB2N1JlWVlJWW9DOUdVQnRRWHI3VG1GeFJXdDBDOGNB?oc=5",
+          "published_at": "2026-12-06T13:30:00+00:00",
+          "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVkdqVzVaLWhncmk4SVJwRnBGallnbVJrVzZ1X01DOExnN1FXZ0NkQ0FXa0t5aHJiWlNndHM3TEtKOGZzXzNuNVNpZWM4QXJLNzNZc1RNbWdhR056NnFCS0dyWkYzWVJNWDV4VE9fMWkxVktkMGxUSm5ucnNBU2lYbw?oc=5",
       "first_reported_at": "2026-12-06T18:59:00+00:00",
-      "update_count": 10,
-      "updated": false,
+      "update_count": 11,
+      "updated": true,
       "coverage_history": [
-        {
-          "at": "2026-12-08T04:37:17.977741+00:00",
-          "source_count": 4
-        },
         {
           "at": "2026-12-08T05:32:22.911285+00:00",
           "source_count": 4
@@ -581,6 +738,10 @@
         {
           "at": "2026-12-08T14:27:13.956811+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-08T15:22:27.602687+00:00",
+          "source_count": 4
         }
       ],
       "context": {
@@ -624,54 +785,6 @@
       }
     },
     {
-      "id": "292db3c7b49b",
-      "title": "Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits",
-      "summary": "Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits AP News",
-      "image": "",
-      "category": "Europe/UK",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 41.5,
-      "published_at": "2026-12-07T19:05:00+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRF9HRjIzN283ZDBySW1vQUVVcm9OUUd1SVIyaTNhTGxCR2haQnliQmhBb01OTlpKaXBfN3VTMTlqcENZTF8zS1EwQVNZLUxWYVBlaWJ3V1hBTDJ4LWprVWYxeHBXa2sxM3hQeEhQYXJNNHNUTFVQVEI0ZUNpSWF6U3g2ZWNtdDFhODQtYjAwWVhWSmFPWFVqNklwZHhyazg?oc=5",
-          "published_at": "2026-12-07T19:05:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU3Y3VW1xcG9ld1FKTmNseFpJQ3ZIRWd0SnlpcjlqQUdENGFjWVhZZGVyWjJqcjhCZW5jWmkzSTJ5cE1hV19oNDBLOHJMSjJfYTJxWmlrNV81cWZ2V1RJc3NnQjNIZnJOaWJ6dHpMdHpjeVJWa2Z3ZGF1WG1WVUdRMkZFUms?oc=5",
-          "published_at": "2026-12-07T16:02:54+00:00",
-          "paywalled": true
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRF9HRjIzN283ZDBySW1vQUVVcm9OUUd1SVIyaTNhTGxCR2haQnliQmhBb01OTlpKaXBfN3VTMTlqcENZTF8zS1EwQVNZLUxWYVBlaWJ3V1hBTDJ4LWprVWYxeHBXa2sxM3hQeEhQYXJNNHNUTFVQVEI0ZUNpSWF6U3g2ZWNtdDFhODQtYjAwWVhWSmFPWFVqNklwZHhyazg?oc=5",
-      "first_reported_at": "2026-12-07T19:05:00+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-08T14:27:13.956811+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "britain ukraine burnham",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "searched"
-      }
-    },
-    {
       "id": "248c54a5a210",
       "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
       "summary": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028 BBC",
@@ -711,10 +824,6 @@
       "update_count": 10,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-08T04:37:17.977741+00:00",
-          "source_count": 3
-        },
         {
           "at": "2026-12-08T05:32:22.911285+00:00",
           "source_count": 4
@@ -758,6 +867,10 @@
         {
           "at": "2026-12-08T14:27:13.956811+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-08T15:22:27.602687+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -790,7 +903,7 @@
         "coverage_from": "2026-12-01T16:27:30+00:00",
         "search_query": "senate chuck schumer election",
         "search_days": 730,
-        "searched_days": null,
+        "searched_days": 30,
         "search_status": "matched"
       }
     },
@@ -845,6 +958,10 @@
         {
           "at": "2026-12-08T14:27:13.956811+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-08T15:22:27.602687+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -852,7 +969,7 @@
         "coverage_from": null,
         "search_query": "court trump kenya",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -864,8 +981,8 @@
       "category": "World",
       "importance": "Notable",
       "background_only": false,
-      "score": 40.4,
-      "published_at": "2026-12-08T02:28:45+00:00",
+      "score": 40.2,
+      "published_at": "2026-12-08T06:05:00+00:00",
       "source_count": 1,
       "reasons": [
         "record institutional or health trend"
@@ -880,8 +997,8 @@
       ],
       "lead_url": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
       "first_reported_at": "2026-12-08T06:05:00+00:00",
-      "update_count": 1,
-      "updated": false,
+      "update_count": 2,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-08T07:22:18.584884+00:00",
@@ -917,6 +1034,10 @@
         },
         {
           "at": "2026-12-08T14:27:13.956811+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-08T15:22:27.602687+00:00",
           "source_count": 1
         }
       ],
@@ -938,42 +1059,36 @@
     },
     {
       "id": "bbf3769c4838",
-      "title": "AfD to lead Germany's first far-right state government since World War Two",
-      "summary": "AfD to lead Germany's first far-right state government since World War Two Reuters",
+      "title": "Far right takes power in German state for first time since World War Two",
+      "summary": "Far right takes power in German state for first time since World War Two BBC",
       "image": "",
       "category": "Europe/UK",
       "importance": "Notable",
       "background_only": false,
-      "score": 40.1,
-      "published_at": "2026-12-08T13:44:12+00:00",
-      "source_count": 3,
+      "score": 39.4,
+      "published_at": "2026-12-08T13:55:21+00:00",
+      "source_count": 2,
       "reasons": [
         "high-impact event",
         "2 trusted sources"
       ],
       "sources": [
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUFpbnozb2JZY1hHSDVrRHVzMTVDYWhMMDRVckp5Znp1bkZnRF9udklzQW1jZE9iM0YxVlpYZG8yMlRHcXpYQkpOY2x5SzRIZ0g4WVhxZHFVaFdoSDctVWt2RGV0TWVIX2JtbFkxd0NjQnpsd1plcTlyOXh4TERKTXFMUjd4YmtsUnVRRF9KamJkV1VMcjZwNzd4LTlnbk9w?oc=5",
-          "published_at": "2026-12-08T13:35:53+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-08T13:44:12+00:00",
-          "paywalled": false
-        },
-        {
           "name": "Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTURpSHd2OUVZQldUd0RaOTJUV21YWUg1NS1VWnNyd2I0QnE1XzVHeHRPVlY3ZE9BREMzX0lyZFgwZ3VVWkdxVUVfS0p6ZkFpV290TFJRQlFwamdsaHVQRTBwQVU3UV9BTkw4WVVvdFRRNERoem5vM0tRTFQ1WkpJVHVwNV81cmRKbWhDb1plMjkzZ0IzUUlnc3JzMm80X2pOOXpVQm5QY19PNGNQR1hjcA?oc=5",
-          "published_at": "2026-12-08T11:35:06+00:00",
+          "published_at": "2026-12-08T13:55:21+00:00",
           "paywalled": true
+        },
+        {
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mQnZXTnk3bDdtRTZIWE9iU3dqZVpuZHcwbmtiYlQtU1FndEFKWmRMRHhvTW1Mb3ZSTmhvcURCZjJCeGlyWF9Dd3BsemQ1VzQ1VzJ0WUtmZWxZNE0?oc=5",
+          "published_at": "2026-12-08T12:47:17+00:00",
+          "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUFpbnozb2JZY1hHSDVrRHVzMTVDYWhMMDRVckp5Znp1bkZnRF9udklzQW1jZE9iM0YxVlpYZG8yMlRHcXpYQkpOY2x5SzRIZ0g4WVhxZHFVaFdoSDctVWt2RGV0TWVIX2JtbFkxd0NjQnpsd1plcTlyOXh4TERKTXFMUjd4YmtsUnVRRF9KamJkV1VMcjZwNzd4LTlnbk9w?oc=5",
+      "lead_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mQnZXTnk3bDdtRTZIWE9iU3dqZVpuZHcwbmtiYlQtU1FndEFKWmRMRHhvTW1Mb3ZSTmhvcURCZjJCeGlyWF9Dd3BsemQ1VzQ1VzJ0WUtmZWxZNE0?oc=5",
       "first_reported_at": "2026-12-08T12:29:47+00:00",
-      "update_count": 2,
+      "update_count": 3,
       "updated": true,
       "coverage_history": [
         {
@@ -987,97 +1102,98 @@
         {
           "at": "2026-12-08T14:27:13.956811+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-08T15:22:27.602687+00:00",
+          "source_count": 2
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "afd germany war",
+        "search_query": "far german war",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
     {
-      "id": "af20b1b2026f",
-      "title": "Lawyers Suing Nvidia Seize ‘Gold Mine’ in Huang Senate Testimony",
-      "summary": "Lawyers Suing Nvidia Seize ‘Gold Mine’ in Huang Senate Testimony Bloomberg.com",
+      "id": "b4c626cc1a53",
+      "title": "Bomb threat against Turkish Airlines flight forces temporary closure of airport in Croatia",
+      "summary": "Bomb threat against Turkish Airlines flight forces temporary closure of airport in Croatia AP News",
       "image": "",
-      "category": "Tech",
+      "category": "World",
       "importance": "Notable",
       "background_only": false,
-      "score": 39.4,
-      "published_at": "2026-12-05T15:15:09+00:00",
+      "score": 38.4,
+      "published_at": "2026-12-07T16:55:00+00:00",
       "source_count": 1,
       "reasons": [
-        "strategic asset intervention"
+        "high-impact event"
       ],
       "sources": [
         {
-          "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS0VIbzMtVTdNVnVfY3hoNlB1ekZsOGhubG1YRGlzb1JNVFBjeGpYZ0xlVXpPNlBBU2JQU3VIUkc3NFhZdW5RaHgxLTBrZmw2SjdUYTg2eGh0UjFfYU5xTkROTFFBU1lKSUk4YlR1SmlCeUVUQlNTNnNsZTRrM3hsUGREUTduSElXT3c0bDZzaG1tbXBzWFN6R1ZFZDBJTnpXZnhzdTlkUy13dnJtSl9LSWdsOA?oc=5",
-          "published_at": "2026-12-05T15:15:09+00:00",
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcldmcGpZdzRIYUJ2UTBhOUdlS2k3N0RkS2h3WlpzUnBsT0NXVl9ZMko5alhLSVg4SVVqeEpDUUYxeEJTUHh3YkVLd0psTTRNYzJOVE9SVUlQQmZzUHZBa1B6VFVfbDlhTU5oRkxnTVRDSkZ6YjJaLVM0MDM2a3NjYWU4TkhhS2Y5a2Z3d1NoZHd1NnhrYWhSakRQQy16TzJxeUc3Rg?oc=5",
+          "published_at": "2026-12-07T11:58:00+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS0VIbzMtVTdNVnVfY3hoNlB1ekZsOGhubG1YRGlzb1JNVFBjeGpYZ0xlVXpPNlBBU2JQU3VIUkc3NFhZdW5RaHgxLTBrZmw2SjdUYTg2eGh0UjFfYU5xTkROTFFBU1lKSUk4YlR1SmlCeUVUQlNTNnNsZTRrM3hsUGREUTduSElXT3c0bDZzaG1tbXBzWFN6R1ZFZDBJTnpXZnhzdTlkUy13dnJtSl9LSWdsOA?oc=5",
-      "first_reported_at": "2026-12-05T15:15:09+00:00",
+      "lead_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcldmcGpZdzRIYUJ2UTBhOUdlS2k3N0RkS2h3WlpzUnBsT0NXVl9ZMko5alhLSVg4SVVqeEpDUUYxeEJTUHh3YkVLd0psTTRNYzJOVE9SVUlQQmZzUHZBa1B6VFVfbDlhTU5oRkxnTVRDSkZ6YjJaLVM0MDM2a3NjYWU4TkhhS2Y5a2Z3d1NoZHd1NnhrYWhSakRQQy16TzJxeUc3Rg?oc=5",
+      "first_reported_at": "2026-12-07T16:55:00+00:00",
       "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-08T04:37:17.977741+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T05:32:22.911285+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T06:27:42.273681+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T07:22:18.584884+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T08:17:19.763790+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T09:12:17.630854+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T10:07:06.584049+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T10:50:33.719244+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T11:42:35.087104+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T12:37:07.964455+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T13:32:01.563351+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T14:27:13.956811+00:00",
+          "at": "2026-12-08T15:22:27.602687+00:00",
           "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "lawyers suing nvidia",
+        "search_query": "bomb turkish airlines",
+        "search_days": 730,
+        "searched_days": 180,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "135f68a65c03",
+      "title": "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead",
+      "summary": "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead AP News",
+      "image": "",
+      "category": "Tech",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 38.4,
+      "published_at": "2026-12-05T23:52:00+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkV2eGE0TnpHZWYyS0pZbzJUcWRWRlJuY3Y5eUwxSjFRemplekE0QWpwQmF4cFRGdDZaQk1KVDZPYVNnVU9rWDU5VkRGNDlrMGxSaHhOREJVeWRFOE9uX0hpbXRnLWVmbnV5Vm1MUXkxcEpGYVJYXzFzWjJiSG43X2k4a25WVkRRYW1wTTlKdEJCNFgyQlpGNw?oc=5",
+          "published_at": "2026-12-05T23:52:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkV2eGE0TnpHZWYyS0pZbzJUcWRWRlJuY3Y5eUwxSjFRemplekE0QWpwQmF4cFRGdDZaQk1KVDZPYVNnVU9rWDU5VkRGNDlrMGxSaHhOREJVeWRFOE9uX0hpbXRnLWVmbnV5Vm1MUXkxcEpGYVJYXzFzWjJiSG43X2k4a25WVkRRYW1wTTlKdEJCNFgyQlpGNw?oc=5",
+      "first_reported_at": "2026-12-05T23:52:00+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-08T15:22:27.602687+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "british ai spy",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -1091,6 +1207,24 @@
       "source": "Financial Times",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwaExYMS1XNlU0WWFxY0l4OS1XQjk2eGQyOWVBakNPZGRzRHBFbTRRaU9nRjlTdTRsWDM3cFNCcTRMdjRWUU9jOTQzSURhQjlBRFFfTm81SVh2eFlxbjJ3T1NoYmxRR3lqSWtKVXItNG4?oc=5",
       "published_at": "2026-12-07T11:53:22+00:00"
+    },
+    {
+      "title": "At least 62 killed in Indonesia's Papua riots since Tuesday, police say",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVU1xY1FpeG03SjZiWE9KanhoelZMem5yVklidEFCOGUzTndHN2ZsdFJ2alcwU1BiVmVVdEFiWERhcUhlbWM0ZWQyU21Xc2JOdGxXTFZsUFk0RlhMVTl5ZFFpVE9lUFlpM0dnUXF5UGxRM3cyR2xiSWlqdjhHRnF0N2tFMWZ6WXAyeHJGQVJ4azkzRzZVenZiWHYwRlJqc0VFakxhLUktYzI?oc=5",
+      "published_at": "2026-12-04T09:04:28+00:00"
+    },
+    {
+      "title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua, military says",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaDdFOGNDNVNiYmJ4OXVILVFheFlTZXVoQVNiVnZYRVFDeG5iTFVPWkRJODJETmVtOW1KR3RrUUxTcDBwOFAzOEF6NXVpYlFMVXlUYWhkY2pIMEltMkg0T1NMcFo0WC1IcWZleFQ3cTF0ek10WklJX1dBa1pnT24tbk01Z1hEaGlkZ0dkWk5QV1QtMEtlMmxnNWpjVlhYdXVLVTBDQjBCUDJ5TkZtWE9Yeklra29BLWMya1ZZUVBzSlI?oc=5",
+      "published_at": "2026-12-08T05:57:20+00:00"
+    },
+    {
+      "title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcUg2ZER0VV9kQk1PSUJ6VmFLSlNoWmhlVk5ORzFaUjBPSUQwRW9JWkowN1BEdUVhNTBFcmstU1o4RTJGUWNJS0tHQW1UcEhzSG1YcFRxSnFjSkUwb0c4SXFuYWdhemMtTm9hZ1RQYXBFZXBNZWY5Zy1ZR0tyX1F3eUpnbWg1cW9EWTVLdjBLZXl4WHlLYmwtZ1EtVXY0d0Fua3NFb1BR0gGrAUFVX3lxTE5rOVRrTnJET1Q4TGNRdDhpdmVxUl9acFhkX3MydjFiV195aHdfMWFHUVhCU2V4WU1QVUFxVG85SU1jUU1MZUstbzBHOWJvNVVEbV9WMnJWWks4SUNXbWRidnZJTkxtUUFKb3lYdFg0SzRkTENqOE1hb1kyVmoxNEFwZ3BtWTFGZm5kT0w1UVNpZ3hZa0RWZGlrNW9BbkFvMnRlU2lqa0NWdnlFZw?oc=5",
+      "published_at": "2026-12-08T08:29:05+00:00"
     },
     {
       "title": "Gambia clears Barrow to run for third presidential term, approves eight other candidates",
@@ -1153,16 +1287,34 @@
       "published_at": "2025-12-11T08:00:00+00:00"
     },
     {
+      "title": "Indonesia’s military evacuates thousands from Papua after riots",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/indonesias-military-evacuates-thousands-from-papua-after-riots?traffic_source=rss",
+      "published_at": "2026-12-08T15:04:42+00:00"
+    },
+    {
+      "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOS1keEJkR3lrMzAtWEFLMkZDUlZ3VDBSZTVSV3E5Vy1aV0tlbWZ3MTVraXhWbXBXRnBpdjgwS3VJdVBUMk83Y2NRYklvcnY2YjJFclBsTGR3LWxweHJkMVR1dTJPdmUxWTBQZ2xTVEpxQ1dhRHBnb0M2LUhMS3QyQkU0eGFFZnJmTW9nM3dZYnV1Y20tWTlWdGVkY01oeEJ4VzNuNDBkQklCbUtiQ1hvUk4yc1l5N2ZmVElv?oc=5",
+      "published_at": "2026-12-08T14:55:00+00:00"
+    },
+    {
+      "title": "Microsoft president urges mandatory safety testing for advanced AI",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNWNncW1XMlBmZUZIQjFST3JVNHI0eDU1Wkl5YS0tSk5OTzA1MWFXUHAxMWhYRGpZUVJnTkJtYlluM1RHcURMN3NHbUEzcFVVY1RmUXVVR1BoZ3RjcDRuUXJkYWg0VVpMRGF4SGVJSlllT0VzWHBZUFNhSzlBQmFGWkZaMElOUzZCOG5JaVEyQWFNbWp6VV96ZF9sNjdhX2xTQkI4RmREOVdYTm5JQld3VEtIQnAwbVhrTnBiUm93?oc=5",
+      "published_at": "2026-12-08T14:40:37+00:00"
+    },
+    {
       "title": "AfD to lead Germany's first far-right state government since World War Two",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUFpbnozb2JZY1hHSDVrRHVzMTVDYWhMMDRVckp5Znp1bkZnRF9udklzQW1jZE9iM0YxVlpYZG8yMlRHcXpYQkpOY2x5SzRIZ0g4WVhxZHFVaFdoSDctVWt2RGV0TWVIX2JtbFkxd0NjQnpsd1plcTlyOXh4TERKTXFMUjd4YmtsUnVRRF9KamJkV1VMcjZwNzd4LTlnbk9w?oc=5",
       "published_at": "2026-12-08T13:35:53+00:00"
     },
     {
-      "title": "Microsoft president urges mandatory safety testing for advanced AI",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNWNncW1XMlBmZUZIQjFST3JVNHI0eDU1Wkl5YS0tSk5OTzA1MWFXUHAxMWhYRGpZUVJnTkJtYlluM1RHcURMN3NHbUEzcFVVY1RmUXVVR1BoZ3RjcDRuUXJkYWg0VVpMRGF4SGVJSlllT0VzWHBZUFNhSzlBQmFGWkZaMElOUzZCOG5JaVEyQWFNbWp6VV96ZF9sNjdhX2xTQkI4RmREOVdYTm5JQld3VEtIQnAwbVhrTnBiUm93?oc=5",
-      "published_at": "2026-12-08T13:34:42+00:00"
+      "title": "Far right takes power in German state for first time since World War Two",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mQnZXTnk3bDdtRTZIWE9iU3dqZVpuZHcwbmtiYlQtU1FndEFKWmRMRHhvTW1Mb3ZSTmhvcURCZjJCeGlyWF9Dd3BsemQ1VzQ1VzJ0WUtmZWxZNE0?oc=5",
+      "published_at": "2026-12-08T12:47:17+00:00"
     },
     {
       "title": "Kenya court declares $2.5bn US health deal unconstitutional",
@@ -1175,12 +1327,6 @@
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/wall-street-extends-trading-hours-in-appeal-to-international-investors?traffic_source=rss",
       "published_at": "2026-12-08T09:19:49+00:00"
-    },
-    {
-      "title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua, military says",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaDdFOGNDNVNiYmJ4OXVILVFheFlTZXVoQVNiVnZYRVFDeG5iTFVPWkRJODJETmVtOW1KR3RrUUxTcDBwOFAzOEF6NXVpYlFMVXlUYWhkY2pIMEltMkg0T1NMcFo0WC1IcWZleFQ3cTF0ek10WklJX1dBa1pnT24tbk01Z1hEaGlkZ0dkWk5QV1QtMEtlMmxnNWpjVlhYdXVLVTBDQjBCUDJ5TkZtWE9Yeklra29BLWMya1ZZUVBzSlI?oc=5",
-      "published_at": "2026-12-08T05:57:20+00:00"
     },
     {
       "title": "Pakistani airstrikes kill at least 3 security personnel in Afghanistan's Nimroz province",
@@ -1739,12 +1885,6 @@
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-04T09:21:24+00:00"
-    },
-    {
-      "title": "At least 62 killed in Indonesia's Papua riots since Tuesday, police say",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVU1xY1FpeG03SjZiWE9KanhoelZMem5yVklidEFCOGUzTndHN2ZsdFJ2alcwU1BiVmVVdEFiWERhcUhlbWM0ZWQyU21Xc2JOdGxXTFZsUFk0RlhMVTl5ZFFpVE9lUFlpM0dnUXF5UGxRM3cyR2xiSWlqdjhHRnF0N2tFMWZ6WXAyeHJGQVJ4azkzRzZVenZiWHYwRlJqc0VFakxhLUktYzI?oc=5",
-      "published_at": "2026-12-04T09:04:28+00:00"
     },
     {
       "title": "Indonesian police report at least 62 people killed in Papua unrest",
@@ -4061,58 +4201,67 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9saWl2ZFNGczc3M2ZGb2JPeTkyTERXNmdLQVNFRnZHcGVHX1lIU3A2WHVYeWJGOGpPZFk4dndLQ0dVMmw2eFpYN2oyWmpkdnd5a2d2QUpaNUJWc19NYmhVSnBpUFMyNjNJcEY1Nkc2QzVuN09WTnlPX1c2Yw?oc=5",
       "published_at": "2025-12-04T08:00:00+00:00"
-    },
-    {
-      "title": "'My heart breaks every time I'm called a hero' - Hong Kong fire survivor",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyRGlLeEE0QUZ5ZlNhV0dpcFJTclRBeWFOajA5cUFJUzlnQkpIV0l2YTBUc19rU0ctTjFCYUFxVDdpYk1HQ2UzYXROZlBVTHR6VEpKcHlsbnd4Zw?oc=5",
-      "published_at": "2025-12-03T08:00:00+00:00"
-    },
-    {
-      "title": "Hong Kong high-rise fire death toll rises to 159 as authorities arrest 6 over failed fire alarms",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUnp0dXRBQldCQkhaNGxqUHVVNTc1WGNYM1d2SWhpaEF3UU9yMExkMFF4TnNJY3JOaDY5dUhlcUdtSXdFeUdvMmlvd3VjaElYNWRnN3B3a1lKeUpzQ2YtRDVmZHc1VVpuNU1MYmJGQ1RoMFVNRFZSbWFIdTM2cEZRSDF1RWRIUEM5Z2p1cXRnRmp0aHNl?oc=5",
-      "published_at": "2025-12-03T08:00:00+00:00"
-    },
-    {
-      "title": "Hong Kong buildings blaze kills 36, nearly 300 missing",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPd2JkUEZBb1RHQ1RiYV9pbEUtZ0pTa1l5Vk8yRzNCY0ZJX1pNQmdIbEVzQTZRRC16cFZyWkh2RkozRXBOMHBsbU9VX0NZZWlJOHJQSm0wM3RjbVVMMWRWZG0tcXdwRDBwMzF0UW1SNUpZdzNuRk90OVI4TXNwS0dFYnAwLVFBWG92dlpNM2JKVTdFdS1QN0E?oc=5",
-      "published_at": "2025-11-26T08:00:00+00:00"
     }
   ],
   "context_checks": {
     "09b272b767f5": {
       "version": 4,
       "query": "court trump kenya",
-      "at": "2026-12-08T14:27:13.956811+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
-    },
-    "bbf3769c4838": {
-      "version": 4,
-      "query": "afd germany war",
-      "at": "2026-12-08T14:27:13.956811+00:00",
+      "at": "2026-12-08T15:22:27.602687+00:00",
       "stage": 3,
       "matched": false,
       "exhausted": false,
       "searched_days": 365
     },
+    "bbf3769c4838": {
+      "version": 4,
+      "query": "far german war",
+      "at": "2026-12-08T15:22:27.602687+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
     "08807ffc847c": {
       "version": 4,
       "query": "tsla tesla stock merger collapse",
-      "at": "2026-12-08T14:27:13.956811+00:00",
+      "at": "2026-12-08T15:22:27.602687+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "e60a4bb2cfbb": {
+      "version": 4,
+      "query": "microsoft ai safety",
+      "at": "2026-12-08T15:22:27.602687+00:00",
       "stage": 2,
       "matched": false,
       "exhausted": false,
       "searched_days": 180
     },
-    "e60a4bb2cfbb": {
+    "b4c626cc1a53": {
       "version": 4,
-      "query": "microsoft ai safety",
-      "at": "2026-12-08T14:27:13.956811+00:00",
+      "query": "bomb turkish airlines",
+      "at": "2026-12-08T15:22:27.602687+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "05360740a205": {
+      "version": 4,
+      "query": "nagpur pm modi explosion",
+      "at": "2026-12-08T15:22:27.602687+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "248c54a5a210": {
+      "version": 4,
+      "query": "senate schumer ocasio",
+      "at": "2026-12-08T15:22:27.602687+00:00",
       "stage": 1,
       "matched": false,
       "exhausted": false,
@@ -4270,15 +4419,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "b4c626cc1a53": {
-      "version": 4,
-      "query": "bomb turkish airlines",
-      "at": "2026-12-07T22:42:22.151569+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
     },
     "20afb2a87920": {
       "version": 4,
@@ -5292,15 +5432,6 @@
       "version": 4,
       "query": "bae systems us",
       "at": "2026-12-03T20:47:18.515228+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "05360740a205": {
-      "version": 4,
-      "query": "nagpur pm modi explosion",
-      "at": "2026-12-03T19:52:27.253477+00:00",
       "stage": 3,
       "matched": false,
       "exhausted": true,
