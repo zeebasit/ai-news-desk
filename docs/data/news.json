@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T09:12:17.630854+00:00",
+  "generated_at": "2026-12-08T10:07:06.584049+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -10,16 +10,22 @@
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 70.4,
+      "score": 67.4,
       "published_at": "2026-12-08T07:22:23+00:00",
-      "source_count": 8,
+      "source_count": 7,
       "reasons": [
         "significant public impact",
         "major transaction",
-        "4 trusted sources",
+        "3 trusted sources",
         "corroborated transaction impact"
       ],
       "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ?oc=5",
+          "published_at": "2026-12-07T20:25:30+00:00",
+          "paywalled": false
+        },
         {
           "name": "AP News",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYTdyV29hZkd4dllIMVR5bEJ0XzNrNjFDNUVUTWJ4U21fb0txbk1DSF9qMW83ZnFKREtaZzZDd0dYSThUR1BpdWxURlRjb0huY1l2TDlia3M2ZjNJMXJxWjYzWndoMDlSLV9IaG1QVDdEOEFSaFI3OE14em9VdGd5T1dmQTByMjY5dVRmWGloUVNJLXYtb0Fn?oc=5",
@@ -31,18 +37,6 @@
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYWttUWVnUDRJOXBjeG1GaHZ1azR3Z0pLWFVZMS1tdkYwSkxVMk1XQkxRLWpWTnZ1ZmoxcGZJZkYwQ2dEeE11cEFhdk11bld1Mkt1Y0g3c1RzRGxMN0tiTjNXSUo0M3c1aEhtRzcwT3M3V1hPRXFlWWhvTkNPTVNHQkJSU1U?oc=5",
           "published_at": "2026-12-07T11:53:22+00:00",
           "paywalled": true
-        },
-        {
-          "name": "Axios",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04ZHMyM0tXcExUOUEycWxIODZKYmVaY0dfdjVsSzZ4V0MzSDUtSEIwblNUaThKaHJ0X21KVzYzX2d1Ti1XblFXUG9LNHlveHdHTXhldTZvNk9PLXl4SW1OYkZB?oc=5",
-          "published_at": "2026-12-08T01:24:50+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ?oc=5",
-          "published_at": "2026-12-07T20:25:30+00:00",
-          "paywalled": false
         },
         {
           "name": "TradingView",
@@ -72,12 +66,8 @@
       "lead_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYTdyV29hZkd4dllIMVR5bEJ0XzNrNjFDNUVUTWJ4U21fb0txbk1DSF9qMW83ZnFKREtaZzZDd0dYSThUR1BpdWxURlRjb0huY1l2TDlia3M2ZjNJMXJxWjYzWndoMDlSLV9IaG1QVDdEOEFSaFI3OE14em9VdGd5T1dmQTByMjY5dVRmWGloUVNJLXYtb0Fn?oc=5",
       "first_reported_at": "2026-12-07T13:04:49+00:00",
       "update_count": 17,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-07T23:37:11.270139+00:00",
-          "source_count": 5
-        },
         {
           "at": "2026-12-08T00:01:04.203610+00:00",
           "source_count": 4
@@ -121,6 +111,10 @@
         {
           "at": "2026-12-08T09:12:17.630854+00:00",
           "source_count": 8
+        },
+        {
+          "at": "2026-12-08T10:07:06.584049+00:00",
+          "source_count": 7
         }
       ],
       "context": {
@@ -188,6 +182,10 @@
         {
           "at": "2026-12-08T09:12:17.630854+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-08T10:07:06.584049+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -227,10 +225,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-07T23:37:11.270139+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-08T00:01:04.203610+00:00",
           "source_count": 1
@@ -273,6 +267,10 @@
         },
         {
           "at": "2026-12-08T09:12:17.630854+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-08T10:07:06.584049+00:00",
           "source_count": 1
         }
       ],
@@ -317,12 +315,8 @@
       "lead_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FbUZUQlFndmZRMnFkcWZTd1JzUmNVUTlqRmFKTmp6YnlZbTg1RUlRSDRaNWdqMUdzdFUtRlZfLUloQ1hackFoOGpZY1I1Mm1udTh4S1NiZ0xHMF9KdjhjYlQ3SHZlMkZ0TkNHMHM5NUZEUkEyT1E?oc=5",
       "first_reported_at": "2026-12-05T04:42:38+00:00",
       "update_count": 11,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-07T23:37:11.270139+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-12-08T00:01:04.203610+00:00",
           "source_count": 2
@@ -365,6 +359,10 @@
         },
         {
           "at": "2026-12-08T09:12:17.630854+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-08T10:07:06.584049+00:00",
           "source_count": 2
         }
       ],
@@ -413,10 +411,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-07T23:37:11.270139+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-08T00:01:04.203610+00:00",
           "source_count": 1
         },
@@ -458,6 +452,10 @@
         },
         {
           "at": "2026-12-08T09:12:17.630854+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-08T10:07:06.584049+00:00",
           "source_count": 1
         }
       ],
@@ -505,6 +503,10 @@
         {
           "at": "2026-12-08T09:12:17.630854+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-08T10:07:06.584049+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -512,7 +514,7 @@
         "coverage_from": null,
         "search_query": "man highway dui crash",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -583,6 +585,10 @@
         {
           "at": "2026-12-08T09:12:17.630854+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-08T10:07:06.584049+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -622,10 +628,6 @@
       "update_count": 1,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-07T23:37:11.270139+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-08T00:01:04.203610+00:00",
           "source_count": 1
@@ -668,6 +670,10 @@
         },
         {
           "at": "2026-12-08T09:12:17.630854+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-08T10:07:06.584049+00:00",
           "source_count": 1
         }
       ],
@@ -727,10 +733,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-07T23:37:11.270139+00:00",
-          "source_count": 4
-        },
-        {
           "at": "2026-12-08T00:01:04.203610+00:00",
           "source_count": 4
         },
@@ -772,6 +774,10 @@
         },
         {
           "at": "2026-12-08T09:12:17.630854+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-08T10:07:06.584049+00:00",
           "source_count": 4
         }
       ],
@@ -822,8 +828,7 @@
       "source_count": 3,
       "reasons": [
         "high-impact event",
-        "3 trusted sources",
-        "2 trusted sources"
+        "3 trusted sources"
       ],
       "sources": [
         {
@@ -850,10 +855,6 @@
       "update_count": 9,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-07T23:37:11.270139+00:00",
-          "source_count": 3
-        },
         {
           "at": "2026-12-08T00:01:04.203610+00:00",
           "source_count": 3
@@ -896,6 +897,10 @@
         },
         {
           "at": "2026-12-08T09:12:17.630854+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-08T10:07:06.584049+00:00",
           "source_count": 3
         }
       ],
@@ -940,6 +945,61 @@
       }
     },
     {
+      "id": "cfc6374b3e96",
+      "title": "South Korean battery maker LG Energy Solution resumes production following cyberattack",
+      "summary": "South Korean battery maker LG Energy Solution resumes production following cyberattack AP News",
+      "image": "",
+      "category": "Tech",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 41.0,
+      "published_at": "2026-12-07T14:47:00+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSUhXZWNPckVKTnU3TzJ0UGtzOUVHQkRWa2llTXc1R2hZbFFrUTBNNmhPa2xESk9zUDYtSDB1RXF5N2RWU192STlwSmZDS25UbW9VclFxcTUxMEdCMjdpT21vSUtvcDU0U2x0cVBxQVBCbzhRY3BZcV9CeEpwUmNuRXNBRUY5blV0MkhjdmQ5bHY1b1l1Rko1TA?oc=5",
+          "published_at": "2026-12-07T14:47:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcENJSXdCZ2p6SnRlN3JvQ01oaURFMUdPdC1XMmVVTEJnVENOa1lXWTRTSHFBbFNYUlFqaTVpck9zQ3lCYnI1bkNmcjZnSEdaNW43R01saEF0T0lBV2FVS1JLWlpXVmxmem5PenJIWW1jUWF0WEJyTkxXWmloQ1ZhenBPNjRUZ1BrLThIMVN1UmhkVWVlMnNNX3pEOVNmemRYVEdpTXE5VmZmU3ZnUmRUOURsdFE0QzFOVDAzSFY1cmI3SVljSFBIdA?oc=5",
+          "published_at": "2026-12-07T01:15:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSUhXZWNPckVKTnU3TzJ0UGtzOUVHQkRWa2llTXc1R2hZbFFrUTBNNmhPa2xESk9zUDYtSDB1RXF5N2RWU192STlwSmZDS25UbW9VclFxcTUxMEdCMjdpT21vSUtvcDU0U2x0cVBxQVBCbzhRY3BZcV9CeEpwUmNuRXNBRUY5blV0MkhjdmQ5bHY1b1l1Rko1TA?oc=5",
+      "first_reported_at": "2026-12-07T14:47:00+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-08T10:07:06.584049+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "LG Energy Solution says it resumes operations at seven plants after cyberattack",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSldBT1VKODZidnh3NFNvVWRzbUdfNFNNZlQ4Y2kzUjNMTGhuWFpmQ1V3ZVZFQ2RQbVdYQzJDN3lhZlJYbmZBT0VEQUhCbmRoMmYtc1dhT1pDSDFxcEc3WnBnMENGNGN1R2RHaC1kYkc1Sjc3b3JRQW5ldVNFV19nbEd4NUtmVzl5RWloYUJ3SWV0eTNKdnpoeGt3WWtHYTVwclZ3SWJJX1N1QXozVDVlOC1zX1oxWWFQUUlRb0VQTFJiVGxSSmFqZThYcw?oc=5",
+            "published_at": "2026-12-07T07:18:20+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-07T07:18:20+00:00",
+        "search_query": "south korean lg cyberattack",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
+      }
+    },
+    {
       "id": "414afa047b70",
       "title": "Indigenous deaths in custody jump to record level in Australia",
       "summary": "Overall deaths in custody jumped by 30 per cent to 147, the highest number since records began in 1979-80.",
@@ -947,8 +1007,8 @@
       "category": "World",
       "importance": "Notable",
       "background_only": false,
-      "score": 40.2,
-      "published_at": "2026-12-08T06:05:00+00:00",
+      "score": 40.4,
+      "published_at": "2026-12-08T02:28:45+00:00",
       "source_count": 1,
       "reasons": [
         "record institutional or health trend"
@@ -977,14 +1037,67 @@
         {
           "at": "2026-12-08T09:12:17.630854+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-08T10:07:06.584049+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Indigenous deaths in custody hit record high in Australia",
+            "source": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42NEZhZmJianlGZlVGeHJkaElEc1ItSTJ1VmNXOVZRRFhNczN0cVBlUmFKd0NYZjgxdjJJNDBBN3NGajcyU2cwZjItQkF4YUlzd0U4Rl9meWR6Zw?oc=5",
+            "published_at": "2025-12-11T08:00:00+00:00"
+          }
+        ],
+        "coverage_from": "2025-12-11T08:00:00+00:00",
+        "search_query": "indigenous australia custody",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "09b272b767f5",
+      "title": "Kenya court declares $2.5bn US health deal unconstitutional",
+      "summary": "The court found the Kenyan government in breach of public participation and data protection rules.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2da/live/39ac9400-f2e5-11f1-9540-23dedee026a3.jpg",
+      "category": "World",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 40.0,
+      "published_at": "2026-12-08T09:21:13+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "significant transaction"
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-08T09:21:13+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
+      "first_reported_at": "2026-12-08T09:21:13+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-08T10:07:06.584049+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "indigenous australia custody",
+        "search_query": "kenya us court",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -1033,6 +1146,10 @@
         {
           "at": "2026-12-08T09:12:17.630854+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-08T10:07:06.584049+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1040,7 +1157,7 @@
         "coverage_from": null,
         "search_query": "california wildfire arsonist",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -1072,10 +1189,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-07T23:37:11.270139+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-08T00:01:04.203610+00:00",
           "source_count": 1
         },
@@ -1117,6 +1230,10 @@
         },
         {
           "at": "2026-12-08T09:12:17.630854+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-08T10:07:06.584049+00:00",
           "source_count": 1
         }
       ],
@@ -1127,117 +1244,6 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
-      }
-    },
-    {
-      "id": "278108e175d6",
-      "title": "Israel’s Eisenkot says he has formed a new government for parliament approval",
-      "summary": "Israel’s Eisenkot says he has formed a new government for parliament approval AP News",
-      "image": "",
-      "category": "Middle East",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 38.6,
-      "published_at": "2026-12-07T00:25:00+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5",
-          "published_at": "2026-12-07T00:25:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Axios",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JZklCUnFmSE5sTklCSTA0Vk1DQU9EMy0zZEZ0bWlySUxEc0F3djFSc2U3MjMweWVRdjlpenBzMEhSREFienRMZEVvZHNPaThJOGV0MzBDaDNETkRVdU9OV3VQdDJvdXBraWtKbERyZmFuRjFGM2V1ZGY0VWJOUQ?oc=5",
-          "published_at": "2026-12-06T19:17:13+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5",
-      "first_reported_at": "2026-12-07T05:00:00+00:00",
-      "update_count": 6,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-07T23:37:11.270139+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-08T00:01:04.203610+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-08T00:56:49.386791+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-08T01:52:10.189407+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-08T02:47:03.086116+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-08T03:42:40.731306+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-08T04:37:17.977741+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-08T05:32:22.911285+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-08T06:27:42.273681+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-08T07:22:18.584884+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-08T08:17:19.763790+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-08T09:12:17.630854+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Eisenkot open to Netanyahu joining Israel’s next government",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSWJndTBjVU90M3NvOURyOEE4V2NBeW5qbi1ONnF1S2ZpWjE1dE9QTEtnc2lfZmxCX0phZC1aWkw4WXhpNV95d0otelVhTkIxcEtQYTFleTVCaWkxWVNFWXZpU0p0cTdUZ0hMSGIzUHlIVGh6cjI2cnVncEMxM0xTTW5NY05ISndQNjYwR2VlOVJxWVlJWUsyaUxvQVl6WUVMSFU2aktoRzQ1QdIBrwFBVV95cUxQem95MVBFMy1naHV2QVZDMWJmZ25pZ0FVMTljSzFSaTlxN2F2RWJZcWFBMnozWXdLLTZIdzVHV05FaDN5T1B3djdRNElIQTVOYWFYanpPcmZzYVpuZkQzVlpZNV9MNi1EcFZTQ1VEQzMzVm9VRUdaNlZPbkRVbElGZTlVczJHdFMxNkNSekdnNENCQWJoNzVKdFlxQ0Rhank3X21jTVhSX245WTJYZjJz?oc=5",
-            "published_at": "2026-11-08T08:00:00+00:00"
-          },
-          {
-            "title": "Can Netanyahu and Eisenkot form a ‘unity’ government in Israel?",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdkRfYkd0am5DQXFqYVNqQkRQemNTZTJFeThMYlpHUDBGNW4wQUJHQnhPUWpqMy1hS0lKQVJSanJQTHdyaV8xNnZ0M0ZBVVpJaEpOVjNyMWdMYTlDaHBjTE1sVGlVc2tNUW5SbXdJcUlUUTd6NHJvcmpXWmJuNVlCQ3g1QlM4WFJKWjllaUpvcFZRdDE4ak1CM0tXMmlySDY0QkxJX9IBqgFBVV95cUxQNDdzTVBIYW02R3ZNLTMtRVNsdjM0OU1jUFVDT1ZTT2VnaUhFV1dPMFdCRjdZOFJsXzVDTEYycDhJbWhrZXJKdGdXOHExcFBfNGVnWkhaS3NVR0JrRWYyWkFrZWduZ0NzWDEyOV9KWm01RmVkTHp5VkZsaVEtVnc3NEkzdzFqaVdvV3REUWliclJMMzRiendQaFgxS0tBMWpqWXN4MzUzUlhFdw?oc=5",
-            "published_at": "2026-11-15T08:00:00+00:00"
-          },
-          {
-            "title": "Can Israel's Gadi Eisenkot form a government?",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb0Q4V3ZES0lXLWxnaHJIdlNhbHBjcXo2VnRBSVhtVnlIc1ZUbXJ5QjhiaVBmYTcwekxabVhqTGtRYWRPeVpBaTMzQncwSU5nNHhnSC1pSXltamZnYmZNdHU4RklpNlF1alpMeXNXdllfZVc2ZTM0Y1RuM2tfdWVxeUlBblltRmpPNlNXSzEzMnh4djhVU1NvWEZ0OGxOWlU?oc=5",
-            "published_at": "2026-12-02T10:24:03+00:00"
-          }
-        ],
-        "coverage_from": "2026-11-08T08:00:00+00:00",
-        "search_query": "israel eisenkot he",
-        "search_days": 730,
-        "searched_days": null,
-        "search_status": "matched"
       }
     },
     {
@@ -1268,10 +1274,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-07T23:37:11.270139+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-08T00:01:04.203610+00:00",
           "source_count": 1
         },
@@ -1313,6 +1315,10 @@
         },
         {
           "at": "2026-12-08T09:12:17.630854+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-08T10:07:06.584049+00:00",
           "source_count": 1
         }
       ],
@@ -1395,22 +1401,22 @@
       "published_at": "2026-12-05T17:05:40+00:00"
     },
     {
-      "title": "Eisenkot open to Netanyahu joining Israel’s next government",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSWJndTBjVU90M3NvOURyOEE4V2NBeW5qbi1ONnF1S2ZpWjE1dE9QTEtnc2lfZmxCX0phZC1aWkw4WXhpNV95d0otelVhTkIxcEtQYTFleTVCaWkxWVNFWXZpU0p0cTdUZ0hMSGIzUHlIVGh6cjI2cnVncEMxM0xTTW5NY05ISndQNjYwR2VlOVJxWVlJWUsyaUxvQVl6WUVMSFU2aktoRzQ1QdIBrwFBVV95cUxQem95MVBFMy1naHV2QVZDMWJmZ25pZ0FVMTljSzFSaTlxN2F2RWJZcWFBMnozWXdLLTZIdzVHV05FaDN5T1B3djdRNElIQTVOYWFYanpPcmZzYVpuZkQzVlpZNV9MNi1EcFZTQ1VEQzMzVm9VRUdaNlZPbkRVbElGZTlVczJHdFMxNkNSekdnNENCQWJoNzVKdFlxQ0Rhank3X21jTVhSX245WTJYZjJz?oc=5",
-      "published_at": "2026-11-08T08:00:00+00:00"
-    },
-    {
-      "title": "Can Netanyahu and Eisenkot form a ‘unity’ government in Israel?",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdkRfYkd0am5DQXFqYVNqQkRQemNTZTJFeThMYlpHUDBGNW4wQUJHQnhPUWpqMy1hS0lKQVJSanJQTHdyaV8xNnZ0M0ZBVVpJaEpOVjNyMWdMYTlDaHBjTE1sVGlVc2tNUW5SbXdJcUlUUTd6NHJvcmpXWmJuNVlCQ3g1QlM4WFJKWjllaUpvcFZRdDE4ak1CM0tXMmlySDY0QkxJX9IBqgFBVV95cUxQNDdzTVBIYW02R3ZNLTMtRVNsdjM0OU1jUFVDT1ZTT2VnaUhFV1dPMFdCRjdZOFJsXzVDTEYycDhJbWhrZXJKdGdXOHExcFBfNGVnWkhaS3NVR0JrRWYyWkFrZWduZ0NzWDEyOV9KWm01RmVkTHp5VkZsaVEtVnc3NEkzdzFqaVdvV3REUWliclJMMzRiendQaFgxS0tBMWpqWXN4MzUzUlhFdw?oc=5",
-      "published_at": "2026-11-15T08:00:00+00:00"
-    },
-    {
-      "title": "Can Israel's Gadi Eisenkot form a government?",
+      "title": "LG Energy Solution says it resumes operations at seven plants after cyberattack",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb0Q4V3ZES0lXLWxnaHJIdlNhbHBjcXo2VnRBSVhtVnlIc1ZUbXJ5QjhiaVBmYTcwekxabVhqTGtRYWRPeVpBaTMzQncwSU5nNHhnSC1pSXltamZnYmZNdHU4RklpNlF1alpMeXNXdllfZVc2ZTM0Y1RuM2tfdWVxeUlBblltRmpPNlNXSzEzMnh4djhVU1NvWEZ0OGxOWlU?oc=5",
-      "published_at": "2026-12-02T10:24:03+00:00"
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSldBT1VKODZidnh3NFNvVWRzbUdfNFNNZlQ4Y2kzUjNMTGhuWFpmQ1V3ZVZFQ2RQbVdYQzJDN3lhZlJYbmZBT0VEQUhCbmRoMmYtc1dhT1pDSDFxcEc3WnBnMENGNGN1R2RHaC1kYkc1Sjc3b3JRQW5ldVNFV19nbEd4NUtmVzl5RWloYUJ3SWV0eTNKdnpoeGt3WWtHYTVwclZ3SWJJX1N1QXozVDVlOC1zX1oxWWFQUUlRb0VQTFJiVGxSSmFqZThYcw?oc=5",
+      "published_at": "2026-12-07T07:18:20+00:00"
+    },
+    {
+      "title": "Indigenous deaths in custody hit record high in Australia",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42NEZhZmJianlGZlVGeHJkaElEc1ItSTJ1VmNXOVZRRFhNczN0cVBlUmFKd0NYZjgxdjJJNDBBN3NGajcyU2cwZjItQkF4YUlzd0U4Rl9meWR6Zw?oc=5",
+      "published_at": "2025-12-11T08:00:00+00:00"
+    },
+    {
+      "title": "Kenya court declares $2.5bn US health deal unconstitutional",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-08T09:21:13+00:00"
     },
     {
       "title": "Pakistani airstrikes kill at least 3 security personnel in Afghanistan's Nimroz province",
@@ -1567,12 +1573,6 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcENJSXdCZ2p6SnRlN3JvQ01oaURFMUdPdC1XMmVVTEJnVENOa1lXWTRTSHFBbFNYUlFqaTVpck9zQ3lCYnI1bkNmcjZnSEdaNW43R01saEF0T0lBV2FVS1JLWlpXVmxmem5PenJIWW1jUWF0WEJyTkxXWmloQ1ZhenBPNjRUZ1BrLThIMVN1UmhkVWVlMnNNX3pEOVNmemRYVEdpTXE5VmZmU3ZnUmRUOURsdFE0QzFOVDAzSFY1cmI3SVljSFBIdA?oc=5",
       "published_at": "2026-12-07T08:12:55+00:00"
-    },
-    {
-      "title": "LG Energy Solution says it resumes operations at seven plants after cyberattack",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSldBT1VKODZidnh3NFNvVWRzbUdfNFNNZlQ4Y2kzUjNMTGhuWFpmQ1V3ZVZFQ2RQbVdYQzJDN3lhZlJYbmZBT0VEQUhCbmRoMmYtc1dhT1pDSDFxcEc3WnBnMENGNGN1R2RHaC1kYkc1Sjc3b3JRQW5ldVNFV19nbEd4NUtmVzl5RWloYUJ3SWV0eTNKdnpoeGt3WWtHYTVwclZ3SWJJX1N1QXozVDVlOC1zX1oxWWFQUUlRb0VQTFJiVGxSSmFqZThYcw?oc=5",
-      "published_at": "2026-12-07T07:18:20+00:00"
     },
     {
       "title": "Cyber attack derails Japan’s biggest IPO this year",
@@ -2245,6 +2245,12 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWDF3S2c3dmR2c05xOWxWa3JJNEtrR1Q1aTdLamstRkFpWmY3Y1JDUHBITUE2ZFVucm10SzBPSGl5bVp3TUNsYUhObDliVUpwanVVSHdvU1N4U1ljUWwyMExVLUVVakxHTHQ5Y2dDV29yUDZMdF9mX3hKbTRqdXA3VWMzOTAySWxsZ0o2d0Q5VGNzWTdpdkt5SEI0bHdVUF9HeHdJYVYwQi1uNC04clJCdlZZTXZfZGpuVUFwWm43Q2RpcUFvSWg4?oc=5",
       "published_at": "2026-12-02T10:54:40+00:00"
+    },
+    {
+      "title": "Can Israel's Gadi Eisenkot form a government?",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb0Q4V3ZES0lXLWxnaHJIdlNhbHBjcXo2VnRBSVhtVnlIc1ZUbXJ5QjhiaVBmYTcwekxabVhqTGtRYWRPeVpBaTMzQncwSU5nNHhnSC1pSXltamZnYmZNdHU4RklpNlF1alpMeXNXdllfZVc2ZTM0Y1RuM2tfdWVxeUlBblltRmpPNlNXSzEzMnh4djhVU1NvWEZ0OGxOWlU?oc=5",
+      "published_at": "2026-12-02T10:24:03+00:00"
     },
     {
       "title": "Iran says tanker catches fire after hitting sea mine in Strait of Hormuz",
@@ -3975,6 +3981,12 @@
       "published_at": "2026-11-17T08:00:00+00:00"
     },
     {
+      "title": "Can Netanyahu and Eisenkot form a ‘unity’ government in Israel?",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdkRfYkd0am5DQXFqYVNqQkRQemNTZTJFeThMYlpHUDBGNW4wQUJHQnhPUWpqMy1hS0lKQVJSanJQTHdyaV8xNnZ0M0ZBVVpJaEpOVjNyMWdMYTlDaHBjTE1sVGlVc2tNUW5SbXdJcUlUUTd6NHJvcmpXWmJuNVlCQ3g1QlM4WFJKWjllaUpvcFZRdDE4ak1CM0tXMmlySDY0QkxJX9IBqgFBVV95cUxQNDdzTVBIYW02R3ZNLTMtRVNsdjM0OU1jUFVDT1ZTT2VnaUhFV1dPMFdCRjdZOFJsXzVDTEYycDhJbWhrZXJKdGdXOHExcFBfNGVnWkhaS3NVR0JrRWYyWkFrZWduZ0NzWDEyOV9KWm01RmVkTHp5VkZsaVEtVnc3NEkzdzFqaVdvV3REUWliclJMMzRiendQaFgxS0tBMWpqWXN4MzUzUlhFdw?oc=5",
+      "published_at": "2026-11-15T08:00:00+00:00"
+    },
+    {
       "title": "Iran's navy says three tankers on fire after hitting mines in Hormuz",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZWt1cHFualJEVktnTTVvd21uVnljc0FqR2dRaWpaRnYwZ3luZ2t1dUlJNVUtLTVlWHJFOS1ocDBlaVZsTFNZdjRMeldFVFE1Q0Jqem9FbU9fMmp1YTBUTUhqTmYzR3FJN1Z1Y1dHY2d0Yjlzb2lBR0JvNllyT3pScjI2SEpkbkhiYzZSWW9Tb3dwemdWaVVmMjBPbXZqd0hOZzdpRDVSZlVlbzBnV1BjMQ?oc=5",
@@ -4027,6 +4039,12 @@
       "source": "Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeHBnamJTa0pVQ0g3dVFFNlVIOXRvLTE0QVRmbVVNcnY5c3d5MHVHUEdCQXhlZEpUZU1XaUFHZWMyUkFoRHVva2Mwc3FhdEtKRy1Vdl9kbERTYndCalNWMXpFQXUzZTI2ZnBRSWkyTUs3bFlRRUNDMF9zY2liSHJIajBsSjE?oc=5",
       "published_at": "2026-11-09T08:00:00+00:00"
+    },
+    {
+      "title": "Eisenkot open to Netanyahu joining Israel’s next government",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSWJndTBjVU90M3NvOURyOEE4V2NBeW5qbi1ONnF1S2ZpWjE1dE9QTEtnc2lfZmxCX0phZC1aWkw4WXhpNV95d0otelVhTkIxcEtQYTFleTVCaWkxWVNFWXZpU0p0cTdUZ0hMSGIzUHlIVGh6cjI2cnVncEMxM0xTTW5NY05ISndQNjYwR2VlOVJxWVlJWUsyaUxvQVl6WUVMSFU2aktoRzQ1QdIBrwFBVV95cUxQem95MVBFMy1naHV2QVZDMWJmZ25pZ0FVMTljSzFSaTlxN2F2RWJZcWFBMnozWXdLLTZIdzVHV05FaDN5T1B3djdRNElIQTVOYWFYanpPcmZzYVpuZkQzVlpZNV9MNi1EcFZTQ1VEQzMzVm9VRUdaNlZPbkRVbElGZTlVczJHdFMxNkNSekdnNENCQWJoNzVKdFlxQ0Rhank3X21jTVhSX245WTJYZjJz?oc=5",
+      "published_at": "2026-11-08T08:00:00+00:00"
     },
     {
       "title": "Rains flood 70,000 displaced families’ tents in Gaza",
@@ -4270,6 +4288,42 @@
     }
   ],
   "context_checks": {
+    "414afa047b70": {
+      "version": 4,
+      "query": "indigenous australia custody",
+      "at": "2026-12-08T10:07:06.584049+00:00",
+      "stage": 3,
+      "matched": true,
+      "exhausted": false,
+      "searched_days": 730
+    },
+    "8ad7bf0fec39": {
+      "version": 4,
+      "query": "california wildfire arsonist",
+      "at": "2026-12-08T10:07:06.584049+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "109bcae2c996": {
+      "version": 4,
+      "query": "man highway dui crash",
+      "at": "2026-12-08T10:07:06.584049+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "09b272b767f5": {
+      "version": 4,
+      "query": "kenya us court",
+      "at": "2026-12-08T10:07:06.584049+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
     "e758047f8c99": {
       "version": 4,
       "query": "mp fire explosion",
@@ -4278,33 +4332,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "414afa047b70": {
-      "version": 4,
-      "query": "indigenous australia custody",
-      "at": "2026-12-08T09:12:17.630854+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 365
-    },
-    "8ad7bf0fec39": {
-      "version": 4,
-      "query": "california wildfire arsonist",
-      "at": "2026-12-08T09:12:17.630854+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 365
-    },
-    "109bcae2c996": {
-      "version": 4,
-      "query": "man highway dui crash",
-      "at": "2026-12-08T09:12:17.630854+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
     },
     "db1c7bcaa121": {
       "version": 4,
