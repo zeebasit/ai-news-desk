@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T06:27:42.273681+00:00",
+  "generated_at": "2026-12-08T07:22:18.584884+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -31,10 +31,6 @@
       "update_count": 3,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-07T20:52:09.619822+00:00",
-          "source_count": 3
-        },
         {
           "at": "2026-12-07T21:47:07.693033+00:00",
           "source_count": 2
@@ -77,6 +73,10 @@
         },
         {
           "at": "2026-12-08T06:27:42.273681+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-08T07:22:18.584884+00:00",
           "source_count": 1
         }
       ],
@@ -133,6 +133,10 @@
         {
           "at": "2026-12-08T06:27:42.273681+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-08T07:22:18.584884+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -140,7 +144,7 @@
         "coverage_from": null,
         "search_query": "mp fire explosion",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -172,10 +176,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-07T20:52:09.619822+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-07T21:47:07.693033+00:00",
           "source_count": 1
@@ -219,6 +219,10 @@
         {
           "at": "2026-12-08T06:27:42.273681+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-08T07:22:18.584884+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -232,22 +236,28 @@
     },
     {
       "id": "08807ffc847c",
-      "title": "Tesla shares plunge 11% as SpaceX merger talks collapse",
-      "summary": "Tesla shares plunge 11% as SpaceX merger talks collapse Proactive financial news",
+      "title": "TSLA: Tesla Stock Plunges 10% as Blockbuster $3.5 Trillion SpaceX Merger Talks Collapse",
+      "summary": "TSLA: Tesla Stock Plunges 10% as Blockbuster $3.5 Trillion SpaceX Merger Talks Collapse TradingView",
       "image": "",
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 53.6,
-      "published_at": "2026-12-08T04:01:43+00:00",
-      "source_count": 10,
+      "score": 52.8,
+      "published_at": "2026-12-08T06:35:48+00:00",
+      "source_count": 8,
       "reasons": [
         "significant public impact",
-        "large company market move",
+        "company market move",
         "major transaction",
         "4 trusted sources"
       ],
       "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTHdoaGxfUm5Vcm5qR0h6RWpxMDB5YlNwUEZNTlEwdjFZSVRiU1FxREdURFgydVAtbXJhYW95NmRCNkd6R2pMUGN0NVhWUTFFMEpNWlVkR1Atdk1VWldZRnBqUXV5aUxBOWdYWUVWd1hKRmNLZ1lsa3RfTmxfOWd4bS02SThlOUdOXzhjZzVwdHRsWjhPUG9tdTVTX3g2MVZfZlY4UHp1ZTFqbC1XZncweGg0MmRQd1Nka1lXSWI4Tk5RUnlwYmxMVjY5YW13MGRRWkFzX1lkNXFlbnZSVEZ3?oc=5",
+          "published_at": "2026-12-08T06:35:48+00:00",
+          "paywalled": false
+        },
         {
           "name": "Proactive financial news",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORVBEbWk4V1BpeXBpS2wxWWZabXhZWUpCOG4wLTJqUHNNVVRYbzl6VmItcUpnQlBoYzZ3bU1kTkw2VUxaOVRtSWo3a1dGUnZobm1YTEJReHU1QlJkdlFzMjhJbVVnVVo1S0JWQjl2Q0FSS2hMN1dqdGRGazV4Mkh1aVZWV2pvdGhUckdGWjA1QmliMmNBRWUyWmV0ZGVVVU9jdUg0VlZnRkRXUDM1WmwtMEVZVFFWc3NTNGp2MXVQTHU1ODQ?oc=5",
@@ -255,27 +265,9 @@
           "paywalled": false
         },
         {
-          "name": "Kalshi News",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON01VVGlDZTdvQ3RISjRJY1VISXVqSndQQTBGcFpyaDFFWjJUdDR2TVdBYmg0aEZkWXhaTEZhWGZWYy0yTFpWTjRVSXVNVnphdUJqeEN5aEljMERUZXIzWXNkNy1HVlZncFNLc295aVpaWllGQVJ5bmRySXRVY3FtN0NvdTAwa1Q3eW1j?oc=5",
-          "published_at": "2026-12-07T23:46:56+00:00",
-          "paywalled": false
-        },
-        {
           "name": "Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUlhnaEVTU0k0UHBHSTRybHJlazRJMm5IXzRLbEJJMUNsdW9SQXg3aUZlaEFiU3FPbDBIT3Q2bmJZNzE2NzhkVTFLRm9mOU8wZkV1S1NrWk1LSWpEZ0FKbXl2MnNXc3psUGV4eWQyWmNkU3NDcThILWhVLTlSLUFqN1VzTy1ZSDliWERsWW5oLWljRTg4LWp0WnFlMFV0eFdSUjlxcy1jR2Q1RFNuNzUwR3I2d1JTd0JhWFp4ZGhfaDNfQ1k?oc=5",
           "published_at": "2026-12-07T21:38:53+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BeInCrypto",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CRXRoLUNUeEpmYzNfZ3hWbzNBYng1MlEzVENKVERDa2tjVGNFT1NsWW5Dam5IQXhMbXRrd0dKSTFRRE93WVBUZVFjS3lkY3pXXzhETmJpaFlWdllySXppS2tfRFdidnF6YmgtX3ZqUWV2Snc?oc=5",
-          "published_at": "2026-12-07T19:28:27+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Schaeffer's Investment Research",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWjZ6Q1U2dHRrbkZpa3dWQXlzN1JXbVlGaGpVU25VeUNWdl9aTW1YUHZsT2ZkdFFjZkw0YmVRdlhkVFBBQ1NaM2hCUEMxYWZ4ZDE3UlZXTU9saFNkbFluMy1UWUprX1ZHbGhIc1QyUHQwRFdnTURWdl8wX3RVaS1tSGlNR3o1WXR4THVQV2VFaXNFWkNFV0s5MGl4Nk1YaUZsTWZMTlRtZDhrSmJkQWplZzBhRQ?oc=5",
-          "published_at": "2026-12-07T15:48:33+00:00",
           "paywalled": false
         },
         {
@@ -295,17 +287,25 @@
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYTdyV29hZkd4dllIMVR5bEJ0XzNrNjFDNUVUTWJ4U21fb0txbk1DSF9qMW83ZnFKREtaZzZDd0dYSThUR1BpdWxURlRjb0huY1l2TDlia3M2ZjNJMXJxWjYzWndoMDlSLV9IaG1QVDdEOEFSaFI3OE14em9VdGd5T1dmQTByMjY5dVRmWGloUVNJLXYtb0Fn?oc=5",
           "published_at": "2026-12-07T19:46:00+00:00",
           "paywalled": false
+        },
+        {
+          "name": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYWttUWVnUDRJOXBjeG1GaHZ1azR3Z0pLWFVZMS1tdkYwSkxVMk1XQkxRLWpWTnZ1ZmoxcGZJZkYwQ2dEeE11cEFhdk11bld1Mkt1Y0g3c1RzRGxMN0tiTjNXSUo0M3c1aEhtRzcwT3M3V1hPRXFlWWhvTkNPTVNHQkJSU1U?oc=5",
+          "published_at": "2026-12-07T11:53:22+00:00",
+          "paywalled": true
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSkxfR0RMaUVOZnpKOGltYUVsTEhfdC1CSUliNTB6aEM3SVVyd0FPQjU5OC1xMi1weWdBUW9IS05ubXdlbTU5aXByVk9zV3JsajUwZmUtcWt2ME1wMV9uS2ZINFRLako3U213U1FUaC1odWwyTEdoRElLTGxMMjRDV3ZKMzZMZno3UHVfZ3JtVXhJdHBRUThsOHJxQmJTZFdGU3JNRFZsSFVlUdIBrwFBVV95cUxQNld4dzl0eGtiY3ljbmkyUTFDSmlCaUsxSjR3YXZmTWZmQWFxREJ1cGFSRGxITnpxMFFIOTlLLTNrcjJiQlpxY3VINVR4MHMyOG54dlVTV1ctYXVSX1lqWDJMcmY2N3RmS3d3cEtkSmg1RHZ0akJmdGt0Uzh6S1Y3aWlpcC1Qc0NfQlJIeUtOVzVuTFNHQXU1V0tzbEZlT2NlaFNvTExSbG5rNXc3S0FV?oc=5",
+          "published_at": "2026-12-07T17:13:20+00:00",
+          "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORVBEbWk4V1BpeXBpS2wxWWZabXhZWUpCOG4wLTJqUHNNVVRYbzl6VmItcUpnQlBoYzZ3bU1kTkw2VUxaOVRtSWo3a1dGUnZobm1YTEJReHU1QlJkdlFzMjhJbVVnVVo1S0JWQjl2Q0FSS2hMN1dqdGRGazV4Mkh1aVZWV2pvdGhUckdGWjA1QmliMmNBRWUyWmV0ZGVVVU9jdUg0VlZnRkRXUDM1WmwtMEVZVFFWc3NTNGp2MXVQTHU1ODQ?oc=5",
+      "lead_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTHdoaGxfUm5Vcm5qR0h6RWpxMDB5YlNwUEZNTlEwdjFZSVRiU1FxREdURFgydVAtbXJhYW95NmRCNkd6R2pMUGN0NVhWUTFFMEpNWlVkR1Atdk1VWldZRnBqUXV5aUxBOWdYWUVWd1hKRmNLZ1lsa3RfTmxfOWd4bS02SThlOUdOXzhjZzVwdHRsWjhPUG9tdTVTX3g2MVZfZlY4UHp1ZTFqbC1XZncweGg0MmRQd1Nka1lXSWI4Tk5RUnlwYmxMVjY5YW13MGRRWkFzX1lkNXFlbnZSVEZ3?oc=5",
       "first_reported_at": "2026-12-07T13:04:49+00:00",
-      "update_count": 14,
-      "updated": false,
+      "update_count": 15,
+      "updated": true,
       "coverage_history": [
-        {
-          "at": "2026-12-07T20:52:09.619822+00:00",
-          "source_count": 6
-        },
         {
           "at": "2026-12-07T21:47:07.693033+00:00",
           "source_count": 5
@@ -349,6 +349,10 @@
         {
           "at": "2026-12-08T06:27:42.273681+00:00",
           "source_count": 10
+        },
+        {
+          "at": "2026-12-08T07:22:18.584884+00:00",
+          "source_count": 8
         }
       ],
       "context": {
@@ -379,10 +383,52 @@
           }
         ],
         "coverage_from": "2026-12-07T11:53:22+00:00",
-        "search_query": "tesla spacex shares merger",
+        "search_query": "tsla tesla stock merger collapse",
         "search_days": 730,
         "searched_days": 30,
         "search_status": "matched"
+      }
+    },
+    {
+      "id": "eac5928ce6ef",
+      "title": "Kongsberg says Australia signs A$175 million full-rate production order for locally made Naval Strike Missiles",
+      "summary": "Kongsberg says Australia signs A$175 million full-rate production order for locally made Naval Strike Missiles Defence Industry Europe",
+      "image": "",
+      "category": "Europe/UK",
+      "importance": "Major",
+      "background_only": false,
+      "score": 52.5,
+      "published_at": "2026-12-07T13:57:45+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "defence industrial agreement"
+      ],
+      "sources": [
+        {
+          "name": "Defence Industry Europe",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTndNOWRKZFJ0VzBaN0RGa3UzVjcxQ3R5RFVfOENRNTJWb3FHNXNCaWl1aWpCU0V2YmxsVW9kN0kwNVVSY1NLalRTUkdWMkViUGsyNW5JQ3pJRFRyeTU1U2lwNnllVHdRdHdyUUE4Nmh5M2p4cXYwN0pWbkhySXZUeHBzWm1QdXNWYmJJS29NV0lBNjdwdVpqclpoRFNzaEM2UVgta1BsOXc0aHRRV01mUWFWTmR2R2xBN0JuR182YXRnUkZvT3h1dTROUFJMd3hkX2thNA?oc=5",
+          "published_at": "2026-12-07T13:57:45+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTndNOWRKZFJ0VzBaN0RGa3UzVjcxQ3R5RFVfOENRNTJWb3FHNXNCaWl1aWpCU0V2YmxsVW9kN0kwNVVSY1NLalRTUkdWMkViUGsyNW5JQ3pJRFRyeTU1U2lwNnllVHdRdHdyUUE4Nmh5M2p4cXYwN0pWbkhySXZUeHBzWm1QdXNWYmJJS29NV0lBNjdwdVpqclpoRFNzaEM2UVgta1BsOXc0aHRRV01mUWFWTmR2R2xBN0JuR182YXRnUkZvT3h1dTROUFJMd3hkX2thNA?oc=5",
+      "first_reported_at": "2026-12-07T13:57:45+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-08T07:22:18.584884+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "kongsberg australia naval strike",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
       }
     },
     {
@@ -413,10 +459,6 @@
       "update_count": 10,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-07T20:52:09.619822+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-12-07T21:47:07.693033+00:00",
           "source_count": 2
@@ -459,6 +501,10 @@
         },
         {
           "at": "2026-12-08T06:27:42.273681+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-08T07:22:18.584884+00:00",
           "source_count": 1
         }
       ],
@@ -507,10 +553,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-07T20:52:09.619822+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-07T21:47:07.693033+00:00",
           "source_count": 1
         },
@@ -552,6 +594,10 @@
         },
         {
           "at": "2026-12-08T06:27:42.273681+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-08T07:22:18.584884+00:00",
           "source_count": 1
         }
       ],
@@ -619,98 +665,16 @@
         {
           "at": "2026-12-08T06:27:42.273681+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-08T07:22:18.584884+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "nigeria gunmen simultaneous",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "2c5558a6b88c",
-      "title": "Rocket and spacecraft models displayed at ancestral hall of Hong Kong’s first astronaut",
-      "summary": "Rocket and spacecraft models displayed at ancestral hall of Hong Kong’s first astronaut 联合早报",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 46.7,
-      "published_at": "2026-12-05T07:43:08+00:00",
-      "source_count": 1,
-      "reasons": [
-        "significant public impact",
-        "historic space milestone"
-      ],
-      "sources": [
-        {
-          "name": "联合早报",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVXpUbDc2LTR5NEpqOTlSRDNHTk1vX2FwZGpPdGFsd004RmtOa19aeW5Tb3ZvOUE2cWN0TEFWSENSTjZWTy1SNXB2Tmw2dzBaWVRxdW9QcHktVXcxdVhlamNGRGR2M1MtU2RDWEZ6akJzZ21SdXNFbElNalBUd3NvNHo5S29XMm1oaThhR0J2QnJDb0VldHBxZVpZRk9YM2FxX3hrczZHcEZCenh2WUdTWkM2Y0hjcnd0UVk3NQ?oc=5",
-          "published_at": "2026-12-05T07:43:08+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVXpUbDc2LTR5NEpqOTlSRDNHTk1vX2FwZGpPdGFsd004RmtOa19aeW5Tb3ZvOUE2cWN0TEFWSENSTjZWTy1SNXB2Tmw2dzBaWVRxdW9QcHktVXcxdVhlamNGRGR2M1MtU2RDWEZ6akJzZ21SdXNFbElNalBUd3NvNHo5S29XMm1oaThhR0J2QnJDb0VldHBxZVpZRk9YM2FxX3hrczZHcEZCenh2WUdTWkM2Y0hjcnd0UVk3NQ?oc=5",
-      "first_reported_at": "2026-12-05T07:43:08+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-07T20:52:09.619822+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-07T21:47:07.693033+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-07T22:42:22.151569+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-07T23:37:11.270139+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T00:01:04.203610+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T00:56:49.386791+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T01:52:10.189407+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T02:47:03.086116+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T03:42:40.731306+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T04:37:17.977741+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T05:32:22.911285+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T06:27:42.273681+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "rocket hong kong astronaut",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -745,10 +709,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-07T20:52:09.619822+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-07T21:47:07.693033+00:00",
           "source_count": 1
         },
@@ -790,6 +750,10 @@
         },
         {
           "at": "2026-12-08T06:27:42.273681+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-08T07:22:18.584884+00:00",
           "source_count": 1
         }
       ],
@@ -849,6 +813,10 @@
         {
           "at": "2026-12-08T06:27:42.273681+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-08T07:22:18.584884+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -863,12 +831,12 @@
     {
       "id": "248c54a5a210",
       "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d75/live/ac9cdcb0-f1b2-11f1-99a1-253766e7ad8b.jpg",
+      "summary": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028 BBC",
+      "image": "",
       "category": "World",
       "importance": "Notable",
       "background_only": false,
-      "score": 44.1,
+      "score": 44.0,
       "published_at": "2026-12-06T19:18:31+00:00",
       "source_count": 4,
       "reasons": [
@@ -883,8 +851,8 @@
           "paywalled": false
         },
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVN3doVGJLbTVrYTFCMlFqRlE2NDdEQkJURDVxc3JJY0RtNkY1cUdmc3hHckdhMExMM045LUFhdlBPT0NLRTV4YWlEWGJNSTZnd2FTZUFMdEFFVnM?oc=5",
           "published_at": "2026-12-06T18:02:44+00:00",
           "paywalled": false
         },
@@ -901,15 +869,11 @@
           "paywalled": false
         }
       ],
-      "lead_url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "lead_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVN3doVGJLbTVrYTFCMlFqRlE2NDdEQkJURDVxc3JJY0RtNkY1cUdmc3hHckdhMExMM045LUFhdlBPT0NLRTV4YWlEWGJNSTZnd2FTZUFMdEFFVnM?oc=5",
       "first_reported_at": "2026-12-06T18:43:00+00:00",
       "update_count": 10,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-07T20:52:09.619822+00:00",
-          "source_count": 4
-        },
         {
           "at": "2026-12-07T21:47:07.693033+00:00",
           "source_count": 4
@@ -952,6 +916,10 @@
         },
         {
           "at": "2026-12-08T06:27:42.273681+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-08T07:22:18.584884+00:00",
           "source_count": 4
         }
       ],
@@ -1030,10 +998,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-07T20:52:09.619822+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-07T21:47:07.693033+00:00",
           "source_count": 3
         },
@@ -1075,6 +1039,10 @@
         },
         {
           "at": "2026-12-08T06:27:42.273681+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-08T07:22:18.584884+00:00",
           "source_count": 3
         }
       ],
@@ -1114,7 +1082,7 @@
       "category": "World",
       "importance": "Notable",
       "background_only": false,
-      "score": 42.4,
+      "score": 42.3,
       "published_at": "2026-12-06T21:25:05+00:00",
       "source_count": 4,
       "reasons": [
@@ -1130,8 +1098,8 @@
           "paywalled": false
         },
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVclc3cndQRG85UUlyZ0xvaWIxcldMenZxT0pTQ1l5c3gzUDkyU2lweUtPN1lXR21KX21JbWRkOXBPck5nUS1QSWcxSV94QkxxQWFPRjRORV9DcTg?oc=5",
           "published_at": "2026-12-06T18:53:33+00:00",
           "paywalled": false
         },
@@ -1153,10 +1121,6 @@
       "update_count": 9,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-07T20:52:09.619822+00:00",
-          "source_count": 4
-        },
         {
           "at": "2026-12-07T21:47:07.693033+00:00",
           "source_count": 4
@@ -1199,6 +1163,10 @@
         },
         {
           "at": "2026-12-08T06:27:42.273681+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-08T07:22:18.584884+00:00",
           "source_count": 4
         }
       ],
@@ -1233,12 +1201,6 @@
             "source": "Al Jazeera",
             "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTU42Vkg2TWo2TnJLVmMwbHg3X1lPT2tlYzBia3JWM0FJdURZWWF3dGttNGJfQlhRNTJXV0FkTlU4aEY4Y0Zha2Q1d2J0V3BGMHQtX1h4bmlILWxXQXVMMjd3LXQxSzZSQU5pWEdWelBCeVdaYkFETDBzblVPbUVkeTFZcFdPQWVhaXFCZWVnMFQ2ek84UjUyS2U4UW1Db1JLZ3JGN3d30gGmAUFVX3lxTE9NTjZWSDZNajZOcktWYzBseDdfWU9Pa2VjMGJrclYzQUl1RFlZYXd0a200Yl9CWFE1MldXQWROVThoRjhjRmFrZDV3YnRXcEYwdC1fWHhuaUgtbFdBdUwyN3ctdDFLNlJBTmlYR1Z6UEJ5V1piQURMMHNuVU9tRWR5MVlwV09BZWFpcUJlZWcwVDZ6TzhSNTJLZThRbUNvUktnckY3d3c?oc=5",
             "published_at": "2026-12-05T17:05:40+00:00"
-          },
-          {
-            "title": "Gambia election: Adama Barrow wins third term in tight vote",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVclc3cndQRG85UUlyZ0xvaWIxcldMenZxT0pTQ1l5c3gzUDkyU2lweUtPN1lXR21KX21JbWRkOXBPck5nUS1QSWcxSV94QkxxQWFPRjRORV9DcTg?oc=5",
-            "published_at": "2026-12-06T18:53:33+00:00"
           }
         ],
         "coverage_from": "2026-11-16T08:00:00+00:00",
@@ -1246,6 +1208,150 @@
         "search_days": 730,
         "searched_days": 30,
         "search_status": "matched"
+      }
+    },
+    {
+      "id": "cfc6374b3e96",
+      "title": "South Korean battery maker LG Energy Solution resumes production following cyberattack",
+      "summary": "South Korean battery maker LG Energy Solution resumes production following cyberattack AP News",
+      "image": "",
+      "category": "Tech",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 40.7,
+      "published_at": "2026-12-07T15:15:20+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcENJSXdCZ2p6SnRlN3JvQ01oaURFMUdPdC1XMmVVTEJnVENOa1lXWTRTSHFBbFNYUlFqaTVpck9zQ3lCYnI1bkNmcjZnSEdaNW43R01saEF0T0lBV2FVS1JLWlpXVmxmem5PenJIWW1jUWF0WEJyTkxXWmloQ1ZhenBPNjRUZ1BrLThIMVN1UmhkVWVlMnNNX3pEOVNmemRYVEdpTXE5VmZmU3ZnUmRUOURsdFE0QzFOVDAzSFY1cmI3SVljSFBIdA?oc=5",
+          "published_at": "2026-12-07T15:15:20+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSUhXZWNPckVKTnU3TzJ0UGtzOUVHQkRWa2llTXc1R2hZbFFrUTBNNmhPa2xESk9zUDYtSDB1RXF5N2RWU192STlwSmZDS25UbW9VclFxcTUxMEdCMjdpT21vSUtvcDU0U2x0cVBxQVBCbzhRY3BZcV9CeEpwUmNuRXNBRUY5blV0MkhjdmQ5bHY1b1l1Rko1TA?oc=5",
+          "published_at": "2026-12-07T14:47:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSUhXZWNPckVKTnU3TzJ0UGtzOUVHQkRWa2llTXc1R2hZbFFrUTBNNmhPa2xESk9zUDYtSDB1RXF5N2RWU192STlwSmZDS25UbW9VclFxcTUxMEdCMjdpT21vSUtvcDU0U2x0cVBxQVBCbzhRY3BZcV9CeEpwUmNuRXNBRUY5blV0MkhjdmQ5bHY1b1l1Rko1TA?oc=5",
+      "first_reported_at": "2026-12-07T15:15:20+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-08T07:22:18.584884+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "LG Energy Solution says it resumes operations at seven plants after cyberattack",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSldBT1VKODZidnh3NFNvVWRzbUdfNFNNZlQ4Y2kzUjNMTGhuWFpmQ1V3ZVZFQ2RQbVdYQzJDN3lhZlJYbmZBT0VEQUhCbmRoMmYtc1dhT1pDSDFxcEc3WnBnMENGNGN1R2RHaC1kYkc1Sjc3b3JRQW5ldVNFV19nbEd4NUtmVzl5RWloYUJ3SWV0eTNKdnpoeGt3WWtHYTVwclZ3SWJJX1N1QXozVDVlOC1zX1oxWWFQUUlRb0VQTFJiVGxSSmFqZThYcw?oc=5",
+            "published_at": "2026-12-07T07:18:20+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-07T07:18:20+00:00",
+        "search_query": "south korean lg cyberattack",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "414afa047b70",
+      "title": "Indigenous deaths in custody jump to record level in Australia",
+      "summary": "Overall deaths in custody jumped by 30 per cent to 147, the highest number since records began in 1979-80.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5404/live/12f746b0-f2af-11f1-b68f-dbee3135a29e.jpg",
+      "category": "World",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 40.2,
+      "published_at": "2026-12-08T06:05:00+00:00",
+      "source_count": 1,
+      "reasons": [
+        "record institutional or health trend"
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-08T02:28:45+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
+      "first_reported_at": "2026-12-08T06:05:00+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-08T07:22:18.584884+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "indigenous australia custody",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "8ad7bf0fec39",
+      "title": "California wildfire arsonist gets 34 years to life in prison",
+      "summary": "California wildfire arsonist gets 34 years to life in prison Reuters",
+      "image": "",
+      "category": "US/Canada",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 40.0,
+      "published_at": "2026-12-08T06:38:08+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOHhqNnVtMUtVYVNZRTktU0VWMGlsNV9EZ05iTGg2MXktNTNQdU9KZHd6NkpZZDZPTlFEbXVhdGlCZTBMbVVUWHRzS194UWc5MmtsUDJ5SWl1UWtfQS1oZDd4dTRrU0F1cFhtdmdORjZWTXVBU25IcmdQM0hEQ0g0TVh5ZHhBU0lxRGstbE1OTDdsVXBpNHJpSmlNbTBDbzI4Y1Q2dkxya2dET3c?oc=5",
+          "published_at": "2026-12-08T03:24:44+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
+          "published_at": "2026-12-08T06:38:08+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOHhqNnVtMUtVYVNZRTktU0VWMGlsNV9EZ05iTGg2MXktNTNQdU9KZHd6NkpZZDZPTlFEbXVhdGlCZTBMbVVUWHRzS194UWc5MmtsUDJ5SWl1UWtfQS1oZDd4dTRrU0F1cFhtdmdORjZWTXVBU25IcmdQM0hEQ0g0TVh5ZHhBU0lxRGstbE1OTDdsVXBpNHJpSmlNbTBDbzI4Y1Q2dkxya2dET3c?oc=5",
+      "first_reported_at": "2026-12-08T06:38:08+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-08T07:22:18.584884+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "california wildfire arsonist",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
       }
     },
     {
@@ -1276,10 +1382,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-07T20:52:09.619822+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-07T21:47:07.693033+00:00",
           "source_count": 1
         },
@@ -1321,6 +1423,10 @@
         },
         {
           "at": "2026-12-08T06:27:42.273681+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-08T07:22:18.584884+00:00",
           "source_count": 1
         }
       ],
@@ -1331,105 +1437,6 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
-      }
-    },
-    {
-      "id": "80e37772703e",
-      "title": "At least 12 people killed in Russian attacks across Ukraine",
-      "summary": "At least 12 people killed in Russian attacks across Ukraine Al Jazeera",
-      "image": "",
-      "category": "Europe/UK",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 39.0,
-      "published_at": "2026-12-05T20:35:20+00:00",
-      "source_count": 1,
-      "reasons": [
-        "reported fatalities",
-        "mass-casualty attack"
-      ],
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWZ3SVNmQUljS2lrNW13ZDl5QndySWJMTWFqdzZHRlJmLWNxbkROSnA1My1YTlVma05rYlB1dVZUcmNoWWpYd2l2M2NldXo5azlzeGpOTHh5cDJYSTk2c2doZklBZ2h5ZExUcGl6ZHRBSW8yaGZrOXJLZDJwZzUwLUNsWkE5LVFqTmEwckR2VG91dkFaV0o3Z3gxVks3eEkwR1puOE1KZFVkQ25Cc2fSAbMBQVVfeXFMTTMzWEVwRElUdlk1Z1FyWlNPQW5ncEZ0dnNnLW1ielZHLXNlZjRWY1NQMkN0dDJsRS1oSlBaYjlnZnFNU2dob21hUWNZNi1nUDc3dUV2bjA1RHRqWHV5SHRLbnBjWHpXS21hM01Td1BHUzVuLVhqMlh0OFZSZERHUjVEMjdicUhMTVhFNUZmWU5uQXBvRHF5TUZZaktJeUpKTTFTSkRCTzNGU0F6YU5CV0haUms?oc=5",
-          "published_at": "2026-12-05T20:35:20+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWZ3SVNmQUljS2lrNW13ZDl5QndySWJMTWFqdzZHRlJmLWNxbkROSnA1My1YTlVma05rYlB1dVZUcmNoWWpYd2l2M2NldXo5azlzeGpOTHh5cDJYSTk2c2doZklBZ2h5ZExUcGl6ZHRBSW8yaGZrOXJLZDJwZzUwLUNsWkE5LVFqTmEwckR2VG91dkFaV0o3Z3gxVks3eEkwR1puOE1KZFVkQ25Cc2fSAbMBQVVfeXFMTTMzWEVwRElUdlk1Z1FyWlNPQW5ncEZ0dnNnLW1ielZHLXNlZjRWY1NQMkN0dDJsRS1oSlBaYjlnZnFNU2dob21hUWNZNi1nUDc3dUV2bjA1RHRqWHV5SHRLbnBjWHpXS21hM01Td1BHUzVuLVhqMlh0OFZSZERHUjVEMjdicUhMTVhFNUZmWU5uQXBvRHF5TUZZaktJeUpKTTFTSkRCTzNGU0F6YU5CV0haUms?oc=5",
-      "first_reported_at": "2026-12-05T20:35:20+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-07T20:52:09.619822+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-07T21:47:07.693033+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-07T22:42:22.151569+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-07T23:37:11.270139+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T00:01:04.203610+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T00:56:49.386791+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T01:52:10.189407+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T02:47:03.086116+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T03:42:40.731306+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T04:37:17.977741+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T05:32:22.911285+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T06:27:42.273681+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Zelenskyy says Ukraine behind attacks on Russian ships near Libya",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa3VvbkVaT2lpTFVnTUcxaHBGdHRma1Z0ZFZtU1RUS1lqZFRTMHRqbXVacXNaRld3NW16dmtxdkI2cHZWbmZNSTJialQwRi1ETnE1OWowY29vQkhjelFCQ29hb2ludEMtcThQMkE5MDBtTnpxSzdaWW16Zk1XMDBSRnN2Wkx0ZFRfR0RXOWtaSFBYNTlsSklORERqNUVScmNLb0cyT2E3S1ZWclA3UXlrZS1UUDRxb3Z50gG-AUFVX3lxTFBhRG1GRldGZmVLUFJQclVUbXZLRHFjbFZRSVh4ZTMxakNvYzBBbkdQOHQ4T0lsUV8xMlNsVXI5eVVCWjlIcURxeF9mcFpxV2ozYkc4dGFicWZEVnJ5RHdvNkVwLXpDeTBhazh0WWY1Zk43NzVPODlDc01MeWItcW5fMnZZaWctbEdPN3MtaU96ZlI5cU1ETWFOeTRTTjhNT1BJOGZISkRtWExOOUpDSEtaZkVjaDdYb3ZkTnVJb1E?oc=5",
-            "published_at": "2026-11-23T09:46:10+00:00"
-          },
-          {
-            "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
-            "source": "BBC World",
-            "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-            "published_at": "2026-12-03T00:15:42+00:00"
-          }
-        ],
-        "coverage_from": "2026-11-23T09:46:10+00:00",
-        "search_query": "russian ukraine attacks",
-        "search_days": 730,
-        "searched_days": null,
-        "search_status": "matched"
       }
     },
     {
@@ -1460,10 +1467,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-07T20:52:09.619822+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-07T21:47:07.693033+00:00",
           "source_count": 1
         },
@@ -1505,6 +1508,10 @@
         },
         {
           "at": "2026-12-08T06:27:42.273681+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-08T07:22:18.584884+00:00",
           "source_count": 1
         }
       ],
@@ -1629,22 +1636,22 @@
       "published_at": "2026-12-05T17:05:40+00:00"
     },
     {
-      "title": "Gambia election: Adama Barrow wins third term in tight vote",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVclc3cndQRG85UUlyZ0xvaWIxcldMenZxT0pTQ1l5c3gzUDkyU2lweUtPN1lXR21KX21JbWRkOXBPck5nUS1QSWcxSV94QkxxQWFPRjRORV9DcTg?oc=5",
-      "published_at": "2026-12-06T18:53:33+00:00"
+      "title": "LG Energy Solution says it resumes operations at seven plants after cyberattack",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSldBT1VKODZidnh3NFNvVWRzbUdfNFNNZlQ4Y2kzUjNMTGhuWFpmQ1V3ZVZFQ2RQbVdYQzJDN3lhZlJYbmZBT0VEQUhCbmRoMmYtc1dhT1pDSDFxcEc3WnBnMENGNGN1R2RHaC1kYkc1Sjc3b3JRQW5ldVNFV19nbEd4NUtmVzl5RWloYUJ3SWV0eTNKdnpoeGt3WWtHYTVwclZ3SWJJX1N1QXozVDVlOC1zX1oxWWFQUUlRb0VQTFJiVGxSSmFqZThYcw?oc=5",
+      "published_at": "2026-12-07T07:18:20+00:00"
     },
     {
-      "title": "Zelenskyy says Ukraine behind attacks on Russian ships near Libya",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa3VvbkVaT2lpTFVnTUcxaHBGdHRma1Z0ZFZtU1RUS1lqZFRTMHRqbXVacXNaRld3NW16dmtxdkI2cHZWbmZNSTJialQwRi1ETnE1OWowY29vQkhjelFCQ29hb2ludEMtcThQMkE5MDBtTnpxSzdaWW16Zk1XMDBSRnN2Wkx0ZFRfR0RXOWtaSFBYNTlsSklORERqNUVScmNLb0cyT2E3S1ZWclA3UXlrZS1UUDRxb3Z50gG-AUFVX3lxTFBhRG1GRldGZmVLUFJQclVUbXZLRHFjbFZRSVh4ZTMxakNvYzBBbkdQOHQ4T0lsUV8xMlNsVXI5eVVCWjlIcURxeF9mcFpxV2ozYkc4dGFicWZEVnJ5RHdvNkVwLXpDeTBhazh0WWY1Zk43NzVPODlDc01MeWItcW5fMnZZaWctbEdPN3MtaU96ZlI5cU1ETWFOeTRTTjhNT1BJOGZISkRtWExOOUpDSEtaZkVjaDdYb3ZkTnVJb1E?oc=5",
-      "published_at": "2026-11-23T09:46:10+00:00"
+      "title": "California wildfire arsonist gets 34 years to life in prison",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOHhqNnVtMUtVYVNZRTktU0VWMGlsNV9EZ05iTGg2MXktNTNQdU9KZHd6NkpZZDZPTlFEbXVhdGlCZTBMbVVUWHRzS194UWc5MmtsUDJ5SWl1UWtfQS1oZDd4dTRrU0F1cFhtdmdORjZWTXVBU25IcmdQM0hEQ0g0TVh5ZHhBU0lxRGstbE1OTDdsVXBpNHJpSmlNbTBDbzI4Y1Q2dkxya2dET3c?oc=5",
+      "published_at": "2026-12-08T03:24:44+00:00"
     },
     {
-      "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+      "title": "Indigenous deaths in custody jump to record level in Australia",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-03T00:15:42+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-08T02:28:45+00:00"
     },
     {
       "title": "Thousands protest election rules that ‘favour the ruling party’ in Mexico",
@@ -1761,12 +1768,6 @@
       "published_at": "2026-12-07T08:12:55+00:00"
     },
     {
-      "title": "LG Energy Solution says it resumes operations at seven plants after cyberattack",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSldBT1VKODZidnh3NFNvVWRzbUdfNFNNZlQ4Y2kzUjNMTGhuWFpmQ1V3ZVZFQ2RQbVdYQzJDN3lhZlJYbmZBT0VEQUhCbmRoMmYtc1dhT1pDSDFxcEc3WnBnMENGNGN1R2RHaC1kYkc1Sjc3b3JRQW5ldVNFV19nbEd4NUtmVzl5RWloYUJ3SWV0eTNKdnpoeGt3WWtHYTVwclZ3SWJJX1N1QXozVDVlOC1zX1oxWWFQUUlRb0VQTFJiVGxSSmFqZThYcw?oc=5",
-      "published_at": "2026-12-07T07:18:20+00:00"
-    },
-    {
       "title": "Cyber attack derails Japan’s biggest IPO this year",
       "source": "Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOenFaYjJhbHVfWmloVzVOSGQzQmVjZF9FTWk3TURSemdBZ3A4X2x1MmtBdmdQNEsxeTlLZEJKZ0V0NnBYckJyTlY1Tkp5YnVqcHRuTWFzT1AzNWR6R0dZb2owWDRYc01zSmVkRWNkVGZUYWlhS0x6Nks2REhqUlN0cXVWN3U?oc=5",
@@ -1827,9 +1828,21 @@
       "published_at": "2026-12-06T18:53:58+00:00"
     },
     {
+      "title": "Gambia election: Adama Barrow wins third term in tight vote",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVclc3cndQRG85UUlyZ0xvaWIxcldMenZxT0pTQ1l5c3gzUDkyU2lweUtPN1lXR21KX21JbWRkOXBPck5nUS1QSWcxSV94QkxxQWFPRjRORV9DcTg?oc=5",
+      "published_at": "2026-12-06T18:53:33+00:00"
+    },
+    {
       "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-06T18:02:44+00:00"
+    },
+    {
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVN3doVGJLbTVrYTFCMlFqRlE2NDdEQkJURDVxc3JJY0RtNkY1cUdmc3hHckdhMExMM045LUFhdlBPT0NLRTV4YWlEWGJNSTZnd2FTZUFMdEFFVnM?oc=5",
       "published_at": "2026-12-06T18:02:44+00:00"
     },
     {
@@ -2287,6 +2300,12 @@
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKRmFlbjNsMDk0T0pGMnpKZl9EMFFhY2owNFEzcVNKb01iM2hjTllaOXl3QTRnMFlHQnNpZ0pkM2FadzhGYTZ0TGdBZGNMRUVrNVVvTFpsQVFqTHM?oc=5",
       "published_at": "2026-12-03T03:46:06+00:00"
+    },
+    {
+      "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T00:15:42+00:00"
     },
     {
       "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
@@ -4017,6 +4036,12 @@
       "published_at": "2026-11-23T10:13:09+00:00"
     },
     {
+      "title": "Zelenskyy says Ukraine behind attacks on Russian ships near Libya",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa3VvbkVaT2lpTFVnTUcxaHBGdHRma1Z0ZFZtU1RUS1lqZFRTMHRqbXVacXNaRld3NW16dmtxdkI2cHZWbmZNSTJialQwRi1ETnE1OWowY29vQkhjelFCQ29hb2ludEMtcThQMkE5MDBtTnpxSzdaWW16Zk1XMDBSRnN2Wkx0ZFRfR0RXOWtaSFBYNTlsSklORERqNUVScmNLb0cyT2E3S1ZWclA3UXlrZS1UUDRxb3Z50gG-AUFVX3lxTFBhRG1GRldGZmVLUFJQclVUbXZLRHFjbFZRSVh4ZTMxakNvYzBBbkdQOHQ4T0lsUV8xMlNsVXI5eVVCWjlIcURxeF9mcFpxV2ozYkc4dGFicWZEVnJ5RHdvNkVwLXpDeTBhazh0WWY1Zk43NzVPODlDc01MeWItcW5fMnZZaWctbEdPN3MtaU96ZlI5cU1ETWFOeTRTTjhNT1BJOGZISkRtWExOOUpDSEtaZkVjaDdYb3ZkTnVJb1E?oc=5",
+      "published_at": "2026-11-23T09:46:10+00:00"
+    },
+    {
       "title": "Ukraine blows up Russian warship in Libya’s Benghazi naval base",
       "source": "Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTHJicXdLY1Nhd3J3ZURuYkhJRGdwWjdJMkxwZTAtazd3aHZ0WU1wVkVVZzN1Yl9SRlVqTURrUC1EUk1HSDMyWDhlRTc3cVEtSV9RdkVzV3o5OGFnOFV2QXZ5b0RhZC00R0poZFhGdmhpYUhXSFdna1A4UXUzWEFQMWF4NTY?oc=5",
@@ -4441,7 +4466,25 @@
     "e758047f8c99": {
       "version": 4,
       "query": "mp fire explosion",
-      "at": "2026-12-08T06:27:42.273681+00:00",
+      "at": "2026-12-08T07:22:18.584884+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "414afa047b70": {
+      "version": 4,
+      "query": "indigenous australia custody",
+      "at": "2026-12-08T07:22:18.584884+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "8ad7bf0fec39": {
+      "version": 4,
+      "query": "california wildfire arsonist",
+      "at": "2026-12-08T07:22:18.584884+00:00",
       "stage": 1,
       "matched": false,
       "exhausted": false,
