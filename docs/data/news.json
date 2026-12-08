@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:32:01.563351+00:00",
+  "generated_at": "2026-12-08T14:27:13.956811+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -10,9 +10,9 @@
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 60.8,
-      "published_at": "2026-12-08T09:28:05+00:00",
-      "source_count": 10,
+      "score": 58.8,
+      "published_at": "2026-12-08T09:38:55+00:00",
+      "source_count": 9,
       "reasons": [
         "significant public impact",
         "company market move",
@@ -39,12 +39,6 @@
           "paywalled": false
         },
         {
-          "name": "BeInCrypto",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CRXRoLUNUeEpmYzNfZ3hWbzNBYng1MlEzVENKVERDa2tjVGNFT1NsWW5Dam5IQXhMbXRrd0dKSTFRRE93WVBUZVFjS3lkY3pXXzhETmJpaFlWdllySXppS2tfRFdidnF6YmgtX3ZqUWV2Snc?oc=5",
-          "published_at": "2026-12-07T19:28:27+00:00",
-          "paywalled": false
-        },
-        {
           "name": "Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY2JTZmVfTnZCOU1SV2h3Ul9HcFhxRllGTGlFRldaWGVDbnk3NnF1eEN2am1OcmM5OGR0V2hlRlUwX2Y0anhvWDFYalpnQVhQTlpCWF9OUXlKc3JYWk1wZ2h4bUd0SkxYeksyMzN5UDdaNkI4MUJ0T0hwdlMyY3BfYlRPdE5PRWhWS214ZTA0S2xDZw?oc=5",
           "published_at": "2026-12-07T19:14:34+00:00",
@@ -67,22 +61,24 @@
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ?oc=5",
           "published_at": "2026-12-07T11:53:00+00:00",
           "paywalled": false
+        },
+        {
+          "name": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYWttUWVnUDRJOXBjeG1GaHZ1azR3Z0pLWFVZMS1tdkYwSkxVMk1XQkxRLWpWTnZ1ZmoxcGZJZkYwQ2dEeE11cEFhdk11bld1Mkt1Y0g3c1RzRGxMN0tiTjNXSUo0M3c1aEhtRzcwT3M3V1hPRXFlWWhvTkNPTVNHQkJSU1U?oc=5",
+          "published_at": "2026-12-07T11:53:22+00:00",
+          "paywalled": true
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTHdoaGxfUm5Vcm5qR0h6RWpxMDB5YlNwUEZNTlEwdjFZSVRiU1FxREdURFgydVAtbXJhYW95NmRCNkd6R2pMUGN0NVhWUTFFMEpNWlVkR1Atdk1VWldZRnBqUXV5aUxBOWdYWUVWd1hKRmNLZ1lsa3RfTmxfOWd4bS02SThlOUdOXzhjZzVwdHRsWjhPUG9tdTVTX3g2MVZfZlY4UHp1ZTFqbC1XZncweGg0MmRQd1Nka1lXSWI4Tk5RUnlwYmxMVjY5YW13MGRRWkFzX1lkNXFlbnZSVEZ3?oc=5",
       "first_reported_at": "2026-12-07T13:04:49+00:00",
-      "update_count": 21,
+      "update_count": 22,
       "updated": true,
       "coverage_momentum": {
-        "new_sources": 3,
-        "hours": 2.69,
-        "bonus": 8.0
+        "new_sources": 2,
+        "hours": 2.74,
+        "bonus": 6.0
       },
       "coverage_history": [
-        {
-          "at": "2026-12-08T03:42:40.731306+00:00",
-          "source_count": 11
-        },
         {
           "at": "2026-12-08T04:37:17.977741+00:00",
           "source_count": 10
@@ -126,6 +122,10 @@
         {
           "at": "2026-12-08T13:32:01.563351+00:00",
           "source_count": 10
+        },
+        {
+          "at": "2026-12-08T14:27:13.956811+00:00",
+          "source_count": 9
         }
       ],
       "context": {
@@ -140,7 +140,7 @@
         "coverage_from": "2026-12-07T11:53:22+00:00",
         "search_query": "tsla tesla stock merger collapse",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "matched"
       }
     },
@@ -213,6 +213,10 @@
         {
           "at": "2026-12-08T13:32:01.563351+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-08T14:27:13.956811+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -255,6 +259,10 @@
         {
           "at": "2026-12-08T13:32:01.563351+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-08T14:27:13.956811+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -264,105 +272,6 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
-      }
-    },
-    {
-      "id": "81a9a7d37ad2",
-      "title": "Fire from truck tires in Chinese traffic tunnel kills 26",
-      "summary": "Fire from truck tires in Chinese traffic tunnel kills 26 CBC",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 51.3,
-      "published_at": "2026-12-06T09:20:25+00:00",
-      "source_count": 2,
-      "reasons": [
-        "reported fatalities",
-        "significant accident with human impact"
-      ],
-      "sources": [
-        {
-          "name": "NPR",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWC1VMnNkMGZoX1BWeEhSQ2hKNWhNWXVhQWg3QnVJWjBPeVp1WVp2eHNGWGNJUVdlbG9TVTNHakJhc0FvRGstbnNRbFVQZTloSXRxcmNuSHFrN3VhMmFQc1BuVTNaOFpWQUtOZmx6VFJBWmZnd3otYWV3YTlGaVRnZXNLM181Ri14N1BCWVdWalRVbl9kVnF0T1NnWQ?oc=5",
-          "published_at": "2026-12-06T09:20:25+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "CBC",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13aG95UFFHbFY1RkJ0Ukk1dmQzMEhCOTUwazVTNE9uaVZKcm1XZ21NalFKVnU0b2V4b0tBLTBWSEl0WGxtcWd1RUtoNm13VldH?oc=5",
-          "published_at": "2026-12-05T13:41:19+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13aG95UFFHbFY1RkJ0Ukk1dmQzMEhCOTUwazVTNE9uaVZKcm1XZ21NalFKVnU0b2V4b0tBLTBWSEl0WGxtcWd1RUtoNm13VldH?oc=5",
-      "first_reported_at": "2026-12-05T04:42:38+00:00",
-      "update_count": 12,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-08T03:42:40.731306+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T04:37:17.977741+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T05:32:22.911285+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T06:27:42.273681+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T07:22:18.584884+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T08:17:19.763790+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T09:12:17.630854+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-08T10:07:06.584049+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-08T10:50:33.719244+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-08T11:42:35.087104+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T12:37:07.964455+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-08T13:32:01.563351+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Fire breaks out in Chinese traffic tunnel, kills 26",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeWFiaFBfWHdfWjZhRzlGbFFCQnJsNWNuVFV6d25ucTR6VlFyM0JQbERaVzFDdTBXQm1SMWI4T05JZGVWcWpEaDliUFRINnpjU2FvdVpwNXc0Yi14Y2pubm5kLVlPMWtKRG9aU2JzeUtySG12NzBMSU9pejJYZDM2X1lUandfbnd1dEROWXhncHJDLTdULVHSAZsBQVVfeXFMT214Mk9vdmpBT01qVVZ6QkhpYU45NGNMU0JTRTVwaEQxemM2aVdEOFo4Qm9GbDBQS1l2dXJFVjhKZHZ1cHNQZjkybWRERng2c1JUclJKMUtwM3p1UlQtTFVSUDVoUURla3A2UDBXOTAxX0NYNEhiNGpJNUtwQWNEMF9ZdjFhVC1QSDF0aGJWeFNPcm45ckNtb0l2N1U?oc=5",
-            "published_at": "2026-12-05T04:44:49+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-05T04:44:49+00:00",
-        "search_query": "chinese fire truck",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "matched"
       }
     },
     {
@@ -394,10 +303,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-08T03:42:40.731306+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-08T04:37:17.977741+00:00",
           "source_count": 1
         },
@@ -440,12 +345,58 @@
         {
           "at": "2026-12-08T13:32:01.563351+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-08T14:27:13.956811+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "anthropic refuses uk safety",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "109bcae2c996",
+      "title": "Man charged with murder in deadly Highway 41 DUI crash that killed 24-year-old woman",
+      "summary": "Man charged with murder in deadly Highway 41 DUI crash that killed 24-year-old woman ABC30 Fresno",
+      "image": "",
+      "category": "Middle East",
+      "importance": "Major",
+      "background_only": false,
+      "score": 48.8,
+      "published_at": "2026-12-08T07:31:58+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "ABC30 Fresno",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVWg3WWhOc2gyNTJ4X3gzaUZtSVNjeTRiYy1RbFd2NDJKakdtOFFrbEgyQ2ZsOENUSWJjMFpPWEV6aXVUSEdodndPNVNFNjFINUo2U2tqU2pUYS1YYjdMRTdiWXR1SVJhaDl2MUNUWkVJN29FQ25CU0F4bldvVkRCRUYxOGFfYjJ6cVExcUpKaHY1SjRrdmp6NTB6c19BUDhrYmdNTlJoUdIBrAFBVV95cUxPcmlMM3dUZkhYRC1jY0tiVzg1c3RXUnR5bjJ3VmREd2Q1ZHdvOGhzanJtWmRHcDB6YWdsWkw2LUNfUkl1Tkd2TkxLWDI0S2d3Sm9OOUpDVFdrekpVZGNZOGVyYkl2VllmN3ZNMlBtQVM4YmsxdVRTWmV3WkV4c1ZXeTdrS1l1cm83SHFWUGM4QjFGNEwzUTdEMlNqcG9vR2RvNkp2c1BZaVlJTHhS?oc=5",
+          "published_at": "2026-12-08T07:31:58+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVWg3WWhOc2gyNTJ4X3gzaUZtSVNjeTRiYy1RbFd2NDJKakdtOFFrbEgyQ2ZsOENUSWJjMFpPWEV6aXVUSEdodndPNVNFNjFINUo2U2tqU2pUYS1YYjdMRTdiWXR1SVJhaDl2MUNUWkVJN29FQ25CU0F4bldvVkRCRUYxOGFfYjJ6cVExcUpKaHY1SjRrdmp6NTB6c19BUDhrYmdNTlJoUdIBrAFBVV95cUxPcmlMM3dUZkhYRC1jY0tiVzg1c3RXUnR5bjJ3VmREd2Q1ZHdvOGhzanJtWmRHcDB6YWdsWkw2LUNfUkl1Tkd2TkxLWDI0S2d3Sm9OOUpDVFdrekpVZGNZOGVyYkl2VllmN3ZNMlBtQVM4YmsxdVRTWmV3WkV4c1ZXeTdrS1l1cm83SHFWUGM4QjFGNEwzUTdEMlNqcG9vR2RvNkp2c1BZaVlJTHhS?oc=5",
+      "first_reported_at": "2026-12-08T07:31:58+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-08T14:27:13.956811+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "man highway dui crash",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -486,6 +437,10 @@
         {
           "at": "2026-12-08T13:32:01.563351+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-08T14:27:13.956811+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -494,6 +449,47 @@
         "search_query": "nigeria gunmen simultaneous",
         "search_days": 730,
         "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "e60a4bb2cfbb",
+      "title": "Microsoft president urges mandatory safety testing for advanced AI",
+      "summary": "Microsoft president urges mandatory safety testing for advanced AI Reuters",
+      "image": "",
+      "category": "Tech",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 42.7,
+      "published_at": "2026-12-08T13:34:42+00:00",
+      "source_count": 1,
+      "reasons": [
+        "frontier AI safety development"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNWNncW1XMlBmZUZIQjFST3JVNHI0eDU1Wkl5YS0tSk5OTzA1MWFXUHAxMWhYRGpZUVJnTkJtYlluM1RHcURMN3NHbUEzcFVVY1RmUXVVR1BoZ3RjcDRuUXJkYWg0VVpMRGF4SGVJSlllT0VzWHBZUFNhSzlBQmFGWkZaMElOUzZCOG5JaVEyQWFNbWp6VV96ZF9sNjdhX2xTQkI4RmREOVdYTm5JQld3VEtIQnAwbVhrTnBiUm93?oc=5",
+          "published_at": "2026-12-08T13:34:42+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNWNncW1XMlBmZUZIQjFST3JVNHI0eDU1Wkl5YS0tSk5OTzA1MWFXUHAxMWhYRGpZUVJnTkJtYlluM1RHcURMN3NHbUEzcFVVY1RmUXVVR1BoZ3RjcDRuUXJkYWg0VVpMRGF4SGVJSlllT0VzWHBZUFNhSzlBQmFGWkZaMElOUzZCOG5JaVEyQWFNbWp6VV96ZF9sNjdhX2xTQkI4RmREOVdYTm5JQld3VEtIQnAwbVhrTnBiUm93?oc=5",
+      "first_reported_at": "2026-12-08T13:34:42+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-08T14:27:13.956811+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "microsoft ai safety",
+        "search_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -510,7 +506,8 @@
       "source_count": 3,
       "reasons": [
         "high-impact event",
-        "3 trusted sources"
+        "3 trusted sources",
+        "2 trusted sources"
       ],
       "sources": [
         {
@@ -537,10 +534,6 @@
       "update_count": 10,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-08T03:42:40.731306+00:00",
-          "source_count": 4
-        },
         {
           "at": "2026-12-08T04:37:17.977741+00:00",
           "source_count": 4
@@ -583,6 +576,10 @@
         },
         {
           "at": "2026-12-08T13:32:01.563351+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-08T14:27:13.956811+00:00",
           "source_count": 3
         }
       ],
@@ -627,6 +624,54 @@
       }
     },
     {
+      "id": "292db3c7b49b",
+      "title": "Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits",
+      "summary": "Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits AP News",
+      "image": "",
+      "category": "Europe/UK",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 41.5,
+      "published_at": "2026-12-07T19:05:00+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRF9HRjIzN283ZDBySW1vQUVVcm9OUUd1SVIyaTNhTGxCR2haQnliQmhBb01OTlpKaXBfN3VTMTlqcENZTF8zS1EwQVNZLUxWYVBlaWJ3V1hBTDJ4LWprVWYxeHBXa2sxM3hQeEhQYXJNNHNUTFVQVEI0ZUNpSWF6U3g2ZWNtdDFhODQtYjAwWVhWSmFPWFVqNklwZHhyazg?oc=5",
+          "published_at": "2026-12-07T19:05:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU3Y3VW1xcG9ld1FKTmNseFpJQ3ZIRWd0SnlpcjlqQUdENGFjWVhZZGVyWjJqcjhCZW5jWmkzSTJ5cE1hV19oNDBLOHJMSjJfYTJxWmlrNV81cWZ2V1RJc3NnQjNIZnJOaWJ6dHpMdHpjeVJWa2Z3ZGF1WG1WVUdRMkZFUms?oc=5",
+          "published_at": "2026-12-07T16:02:54+00:00",
+          "paywalled": true
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRF9HRjIzN283ZDBySW1vQUVVcm9OUUd1SVIyaTNhTGxCR2haQnliQmhBb01OTlpKaXBfN3VTMTlqcENZTF8zS1EwQVNZLUxWYVBlaWJ3V1hBTDJ4LWprVWYxeHBXa2sxM3hQeEhQYXJNNHNUTFVQVEI0ZUNpSWF6U3g2ZWNtdDFhODQtYjAwWVhWSmFPWFVqNklwZHhyazg?oc=5",
+      "first_reported_at": "2026-12-07T19:05:00+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-08T14:27:13.956811+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "britain ukraine burnham",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
+      }
+    },
+    {
       "id": "248c54a5a210",
       "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
       "summary": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028 BBC",
@@ -666,10 +711,6 @@
       "update_count": 10,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-08T03:42:40.731306+00:00",
-          "source_count": 4
-        },
         {
           "at": "2026-12-08T04:37:17.977741+00:00",
           "source_count": 3
@@ -712,6 +753,10 @@
         },
         {
           "at": "2026-12-08T13:32:01.563351+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-08T14:27:13.956811+00:00",
           "source_count": 3
         }
       ],
@@ -775,7 +820,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQYXRVZElOZkVzMlowR1U3MkhBU2tidnlCUnJmeGNFSkhiTHhPV2stMzk5bDctaXcya09hWHNHbFRKQ1drTkJwT1ZlYzJja3JSUGpveUFJWmN6Q1E?oc=5",
       "first_reported_at": "2026-12-08T09:21:13+00:00",
       "update_count": 1,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-08T10:07:06.584049+00:00",
@@ -796,6 +841,10 @@
         {
           "at": "2026-12-08T13:32:01.563351+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-08T14:27:13.956811+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -803,7 +852,7 @@
         "coverage_from": null,
         "search_query": "court trump kenya",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -815,8 +864,8 @@
       "category": "World",
       "importance": "Notable",
       "background_only": false,
-      "score": 40.2,
-      "published_at": "2026-12-08T06:05:00+00:00",
+      "score": 40.4,
+      "published_at": "2026-12-08T02:28:45+00:00",
       "source_count": 1,
       "reasons": [
         "record institutional or health trend"
@@ -865,6 +914,10 @@
         {
           "at": "2026-12-08T13:32:01.563351+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-08T14:27:13.956811+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -892,7 +945,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 40.1,
-      "published_at": "2026-12-08T12:47:17+00:00",
+      "published_at": "2026-12-08T13:44:12+00:00",
       "source_count": 3,
       "reasons": [
         "high-impact event",
@@ -902,13 +955,13 @@
         {
           "name": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUFpbnozb2JZY1hHSDVrRHVzMTVDYWhMMDRVckp5Znp1bkZnRF9udklzQW1jZE9iM0YxVlpYZG8yMlRHcXpYQkpOY2x5SzRIZ0g4WVhxZHFVaFdoSDctVWt2RGV0TWVIX2JtbFkxd0NjQnpsd1plcTlyOXh4TERKTXFMUjd4YmtsUnVRRF9KamJkV1VMcjZwNzd4LTlnbk9w?oc=5",
-          "published_at": "2026-12-08T12:20:47+00:00",
+          "published_at": "2026-12-08T13:35:53+00:00",
           "paywalled": false
         },
         {
           "name": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-08T12:47:17+00:00",
+          "published_at": "2026-12-08T13:44:12+00:00",
           "paywalled": false
         },
         {
@@ -920,7 +973,7 @@
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUFpbnozb2JZY1hHSDVrRHVzMTVDYWhMMDRVckp5Znp1bkZnRF9udklzQW1jZE9iM0YxVlpYZG8yMlRHcXpYQkpOY2x5SzRIZ0g4WVhxZHFVaFdoSDctVWt2RGV0TWVIX2JtbFkxd0NjQnpsd1plcTlyOXh4TERKTXFMUjd4YmtsUnVRRF9KamJkV1VMcjZwNzd4LTlnbk9w?oc=5",
       "first_reported_at": "2026-12-08T12:29:47+00:00",
-      "update_count": 1,
+      "update_count": 2,
       "updated": true,
       "coverage_history": [
         {
@@ -930,6 +983,10 @@
         {
           "at": "2026-12-08T13:32:01.563351+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-08T14:27:13.956811+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -937,7 +994,7 @@
         "coverage_from": null,
         "search_query": "afd germany war",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -969,10 +1026,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-08T03:42:40.731306+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-08T04:37:17.977741+00:00",
           "source_count": 1
         },
@@ -1014,6 +1067,10 @@
         },
         {
           "at": "2026-12-08T13:32:01.563351+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-08T14:27:13.956811+00:00",
           "source_count": 1
         }
       ],
@@ -1021,143 +1078,6 @@
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "lawyers suing nvidia",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "563a9ba94ea0",
-      "title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua, military says",
-      "summary": "Indonesia evacuates more than 3,600 from riot-hit city in Papua, military says Reuters",
-      "image": "",
-      "category": "World",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 38.4,
-      "published_at": "2026-12-08T07:51:31+00:00",
-      "source_count": 2,
-      "reasons": [
-        "significant public impact",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaDdFOGNDNVNiYmJ4OXVILVFheFlTZXVoQVNiVnZYRVFDeG5iTFVPWkRJODJETmVtOW1KR3RrUUxTcDBwOFAzOEF6NXVpYlFMVXlUYWhkY2pIMEltMkg0T1NMcFo0WC1IcWZleFQ3cTF0ek10WklJX1dBa1pnT24tbk01Z1hEaGlkZ0dkWk5QV1QtMEtlMmxnNWpjVlhYdXVLVTBDQjBCUDJ5TkZtWE9Yeklra29BLWMya1ZZUVBzSlI?oc=5",
-          "published_at": "2026-12-08T05:57:20+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss",
-          "published_at": "2026-12-08T07:51:31+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaDdFOGNDNVNiYmJ4OXVILVFheFlTZXVoQVNiVnZYRVFDeG5iTFVPWkRJODJETmVtOW1KR3RrUUxTcDBwOFAzOEF6NXVpYlFMVXlUYWhkY2pIMEltMkg0T1NMcFo0WC1IcWZleFQ3cTF0ek10WklJX1dBa1pnT24tbk01Z1hEaGlkZ0dkWk5QV1QtMEtlMmxnNWpjVlhYdXVLVTBDQjBCUDJ5TkZtWE9Yeklra29BLWMya1ZZUVBzSlI?oc=5",
-      "first_reported_at": "2026-12-08T07:51:31+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-08T12:37:07.964455+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-08T13:32:01.563351+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "indonesia papua military",
-        "search_days": 730,
-        "searched_days": 180,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "135f68a65c03",
-      "title": "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead",
-      "summary": "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead AP News",
-      "image": "",
-      "category": "Tech",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 38.4,
-      "published_at": "2026-12-05T23:52:00+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkV2eGE0TnpHZWYyS0pZbzJUcWRWRlJuY3Y5eUwxSjFRemplekE0QWpwQmF4cFRGdDZaQk1KVDZPYVNnVU9rWDU5VkRGNDlrMGxSaHhOREJVeWRFOE9uX0hpbXRnLWVmbnV5Vm1MUXkxcEpGYVJYXzFzWjJiSG43X2k4a25WVkRRYW1wTTlKdEJCNFgyQlpGNw?oc=5",
-          "published_at": "2026-12-05T23:52:00+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkV2eGE0TnpHZWYyS0pZbzJUcWRWRlJuY3Y5eUwxSjFRemplekE0QWpwQmF4cFRGdDZaQk1KVDZPYVNnVU9rWDU5VkRGNDlrMGxSaHhOREJVeWRFOE9uX0hpbXRnLWVmbnV5Vm1MUXkxcEpGYVJYXzFzWjJiSG43X2k4a25WVkRRYW1wTTlKdEJCNFgyQlpGNw?oc=5",
-      "first_reported_at": "2026-12-05T23:52:00+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-08T03:42:40.731306+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T04:37:17.977741+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T05:32:22.911285+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T06:27:42.273681+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T07:22:18.584884+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T08:17:19.763790+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T09:12:17.630854+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T10:07:06.584049+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T10:50:33.719244+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T11:42:35.087104+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T12:37:07.964455+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T13:32:01.563351+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "british ai spy",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -1171,12 +1091,6 @@
       "source": "Financial Times",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwaExYMS1XNlU0WWFxY0l4OS1XQjk2eGQyOWVBakNPZGRzRHBFbTRRaU9nRjlTdTRsWDM3cFNCcTRMdjRWUU9jOTQzSURhQjlBRFFfTm81SVh2eFlxbjJ3T1NoYmxRR3lqSWtKVXItNG4?oc=5",
       "published_at": "2026-12-07T11:53:22+00:00"
-    },
-    {
-      "title": "Fire breaks out in Chinese traffic tunnel, kills 26",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeWFiaFBfWHdfWjZhRzlGbFFCQnJsNWNuVFV6d25ucTR6VlFyM0JQbERaVzFDdTBXQm1SMWI4T05JZGVWcWpEaDliUFRINnpjU2FvdVpwNXc0Yi14Y2pubm5kLVlPMWtKRG9aU2JzeUtySG12NzBMSU9pejJYZDM2X1lUandfbnd1dEROWXhncHJDLTdULVHSAZsBQVVfeXFMT214Mk9vdmpBT01qVVZ6QkhpYU45NGNMU0JTRTVwaEQxemM2aVdEOFo4Qm9GbDBQS1l2dXJFVjhKZHZ1cHNQZjkybWRERng2c1JUclJKMUtwM3p1UlQtTFVSUDVoUURla3A2UDBXOTAxX0NYNEhiNGpJNUtwQWNEMF9ZdjFhVC1QSDF0aGJWeFNPcm45ckNtb0l2N1U?oc=5",
-      "published_at": "2026-12-05T04:44:49+00:00"
     },
     {
       "title": "Gambia clears Barrow to run for third presidential term, approves eight other candidates",
@@ -1242,7 +1156,13 @@
       "title": "AfD to lead Germany's first far-right state government since World War Two",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUFpbnozb2JZY1hHSDVrRHVzMTVDYWhMMDRVckp5Znp1bkZnRF9udklzQW1jZE9iM0YxVlpYZG8yMlRHcXpYQkpOY2x5SzRIZ0g4WVhxZHFVaFdoSDctVWt2RGV0TWVIX2JtbFkxd0NjQnpsd1plcTlyOXh4TERKTXFMUjd4YmtsUnVRRF9KamJkV1VMcjZwNzd4LTlnbk9w?oc=5",
-      "published_at": "2026-12-08T12:20:47+00:00"
+      "published_at": "2026-12-08T13:35:53+00:00"
+    },
+    {
+      "title": "Microsoft president urges mandatory safety testing for advanced AI",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNWNncW1XMlBmZUZIQjFST3JVNHI0eDU1Wkl5YS0tSk5OTzA1MWFXUHAxMWhYRGpZUVJnTkJtYlluM1RHcURMN3NHbUEzcFVVY1RmUXVVR1BoZ3RjcDRuUXJkYWg0VVpMRGF4SGVJSlllT0VzWHBZUFNhSzlBQmFGWkZaMElOUzZCOG5JaVEyQWFNbWp6VV96ZF9sNjdhX2xTQkI4RmREOVdYTm5JQld3VEtIQnAwbVhrTnBiUm93?oc=5",
+      "published_at": "2026-12-08T13:34:42+00:00"
     },
     {
       "title": "Kenya court declares $2.5bn US health deal unconstitutional",
@@ -1303,6 +1223,12 @@
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYTdyV29hZkd4dllIMVR5bEJ0XzNrNjFDNUVUTWJ4U21fb0txbk1DSF9qMW83ZnFKREtaZzZDd0dYSThUR1BpdWxURlRjb0huY1l2TDlia3M2ZjNJMXJxWjYzWndoMDlSLV9IaG1QVDdEOEFSaFI3OE14em9VdGd5T1dmQTByMjY5dVRmWGloUVNJLXYtb0Fn?oc=5",
       "published_at": "2026-12-07T19:46:00+00:00"
+    },
+    {
+      "title": "Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRF9HRjIzN283ZDBySW1vQUVVcm9OUUd1SVIyaTNhTGxCR2haQnliQmhBb01OTlpKaXBfN3VTMTlqcENZTF8zS1EwQVNZLUxWYVBlaWJ3V1hBTDJ4LWprVWYxeHBXa2sxM3hQeEhQYXJNNHNUTFVQVEI0ZUNpSWF6U3g2ZWNtdDFhODQtYjAwWVhWSmFPWFVqNklwZHhyazg?oc=5",
+      "published_at": "2026-12-07T19:05:00+00:00"
     },
     {
       "title": "Tesla, SpaceX end merger talks: mapping Musk's vast business empire",
@@ -1663,6 +1589,12 @@
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-05T06:05:38+00:00"
+    },
+    {
+      "title": "Fire breaks out in Chinese traffic tunnel, kills 26",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeWFiaFBfWHdfWjZhRzlGbFFCQnJsNWNuVFV6d25ucTR6VlFyM0JQbERaVzFDdTBXQm1SMWI4T05JZGVWcWpEaDliUFRINnpjU2FvdVpwNXc0Yi14Y2pubm5kLVlPMWtKRG9aU2JzeUtySG12NzBMSU9pejJYZDM2X1lUandfbnd1dEROWXhncHJDLTdULVHSAZsBQVVfeXFMT214Mk9vdmpBT01qVVZ6QkhpYU45NGNMU0JTRTVwaEQxemM2aVdEOFo4Qm9GbDBQS1l2dXJFVjhKZHZ1cHNQZjkybWRERng2c1JUclJKMUtwM3p1UlQtTFVSUDVoUURla3A2UDBXOTAxX0NYNEhiNGpJNUtwQWNEMF9ZdjFhVC1QSDF0aGJWeFNPcm45ckNtb0l2N1U?oc=5",
+      "published_at": "2026-12-05T04:44:49+00:00"
     },
     {
       "title": "Massive fire breaks out at warehouse in St. Louis, Missouri",
@@ -4153,20 +4085,47 @@
     "09b272b767f5": {
       "version": 4,
       "query": "court trump kenya",
-      "at": "2026-12-08T13:32:01.563351+00:00",
+      "at": "2026-12-08T14:27:13.956811+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "bbf3769c4838": {
+      "version": 4,
+      "query": "afd germany war",
+      "at": "2026-12-08T14:27:13.956811+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "08807ffc847c": {
+      "version": 4,
+      "query": "tsla tesla stock merger collapse",
+      "at": "2026-12-08T14:27:13.956811+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "e60a4bb2cfbb": {
+      "version": 4,
+      "query": "microsoft ai safety",
+      "at": "2026-12-08T14:27:13.956811+00:00",
       "stage": 1,
       "matched": false,
       "exhausted": false,
       "searched_days": 30
     },
-    "bbf3769c4838": {
+    "292db3c7b49b": {
       "version": 4,
-      "query": "afd germany war",
-      "at": "2026-12-08T13:32:01.563351+00:00",
-      "stage": 2,
+      "query": "britain ukraine burnham",
+      "at": "2026-12-08T14:27:13.956811+00:00",
+      "stage": 1,
       "matched": false,
       "exhausted": false,
-      "searched_days": 180
+      "searched_days": 30
     },
     "563a9ba94ea0": {
       "version": 4,
@@ -4176,15 +4135,6 @@
       "matched": false,
       "exhausted": false,
       "searched_days": 180
-    },
-    "08807ffc847c": {
-      "version": 4,
-      "query": "tsla tesla stock merger collapse",
-      "at": "2026-12-08T13:32:01.563351+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
     },
     "7b568fef2a71": {
       "version": 4,
