@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:02:28.554613+00:00",
+  "generated_at": "2026-12-09T19:57:21.503305+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -36,10 +36,6 @@
       "update_count": 13,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-09T08:57:06.092792+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-12-09T09:52:05.064423+00:00",
           "source_count": 2
@@ -82,6 +78,10 @@
         },
         {
           "at": "2026-12-09T19:02:28.554613+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-09T19:57:21.503305+00:00",
           "source_count": 2
         }
       ],
@@ -136,10 +136,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-09T08:57:06.092792+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-09T09:52:05.064423+00:00",
           "source_count": 2
         },
@@ -181,6 +177,10 @@
         },
         {
           "at": "2026-12-09T19:02:28.554613+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-09T19:57:21.503305+00:00",
           "source_count": 2
         }
       ],
@@ -194,156 +194,42 @@
       }
     },
     {
-      "id": "97c8f6d7829d",
-      "title": "Far-right party takes power in a German state for the first time since World War II",
-      "summary": "Far-right party takes power in a German state for the first time since World War II AP News",
+      "id": "d78b2825d9ed",
+      "title": "[Reporter’s Notebook] Jeju Governor Ignored Early Warnings of Highest Suicide Rate, Then Made a Spectacle After President’s Remark",
+      "summary": "[Reporter’s Notebook] Jeju Governor Ignored Early Warnings of Highest Suicide Rate, Then Made a Spectacle After President’s Remark 아시아경제",
       "image": "",
-      "category": "Europe/UK",
+      "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 53.2,
-      "published_at": "2026-12-09T18:48:59+00:00",
-      "source_count": 4,
-      "reasons": [
-        "high-impact event",
-        "4 trusted sources",
-        "rapid coverage growth"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZks0b3JXOUY4QzZyMHNfZTB2RTBiQlBnWHA1dDBzeVVjT2NINHVzWkdaNmYtdnN0VnBSd0lrb3hTclZsYlkxR0xvWVlEdHdqalRjWDhJTTZXRTg4bjlnRjhkYnNFN0FXV1J5aGZLdkR0bUZPQTJPLXV4ejBpektGb1B2RExCWjBHcEpha19kdjhWX2hRTlo4Q2ludUFxS2tkaGtUX2ZXX1I?oc=5",
-          "published_at": "2026-12-08T20:29:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcXU5ZHRibjhMOGkyMmk5RnhuNVhMbVlCMmljcG5yNjdzUzgyTk5wTGJ6NXFHY1ljRFF0RTV3Skh6M0JfUnZGcmZ4MEQzVU51Q1Mybkx0UjRrcERiZnUzQnBrQ1BqNldINmxmVjFQNGtzX1Fia0FaT2pZVzBjMDJDalJRYXA?oc=5",
-          "published_at": "2026-12-08T11:34:45+00:00",
-          "paywalled": true
-        },
-        {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mQnZXTnk3bDdtRTZIWE9iU3dqZVpuZHcwbmtiYlQtU1FndEFKWmRMRHhvTW1Mb3ZSTmhvcURCZjJCeGlyWF9Dd3BsemQ1VzQ1VzJ0WUtmZWxZNE0?oc=5",
-          "published_at": "2026-12-08T16:56:50+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/inside-story/2026/12/9/why-has-the-far-right-won-power-in?traffic_source=rss",
-          "published_at": "2026-12-09T18:48:59+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZks0b3JXOUY4QzZyMHNfZTB2RTBiQlBnWHA1dDBzeVVjT2NINHVzWkdaNmYtdnN0VnBSd0lrb3hTclZsYlkxR0xvWVlEdHdqalRjWDhJTTZXRTg4bjlnRjhkYnNFN0FXV1J5aGZLdkR0bUZPQTJPLXV4ejBpektGb1B2RExCWjBHcEpha19kdjhWX2hRTlo4Q2ludUFxS2tkaGtUX2ZXX1I?oc=5",
-      "first_reported_at": "2026-12-08T16:56:50+00:00",
-      "update_count": 4,
-      "updated": true,
-      "coverage_momentum": {
-        "new_sources": 2,
-        "hours": 2.75,
-        "bonus": 6.0
-      },
-      "coverage_history": [
-        {
-          "at": "2026-12-09T08:57:06.092792+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-09T09:52:05.064423+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-09T10:47:08.579697+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-09T11:42:40.626599+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-09T12:37:01.776580+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-09T13:32:10.761976+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-09T14:27:34.268077+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-09T15:22:08.975014+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-09T16:17:21.316725+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-09T17:12:22.203794+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-09T18:07:28.602256+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-09T19:02:28.554613+00:00",
-          "source_count": 4
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "german ii war",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "9c6a54356376",
-      "title": "DIRKS Defence awarded build deal for German CAVS programme",
-      "summary": "DIRKS Defence awarded build deal for German CAVS programme Army Technology",
-      "image": "",
-      "category": "Europe/UK",
-      "importance": "Major",
-      "background_only": false,
-      "score": 53.0,
-      "published_at": "2026-12-08T19:18:54+00:00",
+      "score": 53.7,
+      "published_at": "2026-12-09T01:56:58+00:00",
       "source_count": 1,
       "reasons": [
         "high-impact event",
-        "defence industrial agreement"
+        "record institutional or health trend"
       ],
       "sources": [
         {
-          "name": "Army Technology",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc0Rnc181ZEhlTndUMWU5NlhwbWFwRGJRdkdzWGFCcXhmc190dkJHODNEVjRIeGlQYXNheVRFZjFfWk5JZ0o5N2FuQ1VSYWRTZjNLMG02dG9nVjdueXRlSll4Qm03RGw1THZDOG55SkYtalJYVFRnRkpGQ3NfSy02bFlabC1lelBmN3A1bDB5S0RjNkRCclE0anpzV3Q?oc=5",
-          "published_at": "2026-12-08T19:18:54+00:00",
+          "name": "아시아경제",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NSUxtVkpsellaVW5rUUR3d0lHV0dWamxWejc5amFzM2p3QzhhbWhtc0E5YXVEZDRKb1VQSFZJYnIwUzluLTdFemhHNE1hNENvZ1Mwd215MlpRQXNyNjhTNGFOZ28?oc=5",
+          "published_at": "2026-12-09T01:56:58+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc0Rnc181ZEhlTndUMWU5NlhwbWFwRGJRdkdzWGFCcXhmc190dkJHODNEVjRIeGlQYXNheVRFZjFfWk5JZ0o5N2FuQ1VSYWRTZjNLMG02dG9nVjdueXRlSll4Qm03RGw1THZDOG55SkYtalJYVFRnRkpGQ3NfSy02bFlabC1lelBmN3A1bDB5S0RjNkRCclE0anpzV3Q?oc=5",
-      "first_reported_at": "2026-12-08T19:18:54+00:00",
+      "lead_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NSUxtVkpsellaVW5rUUR3d0lHV0dWamxWejc5amFzM2p3QzhhbWhtc0E5YXVEZDRKb1VQSFZJYnIwUzluLTdFemhHNE1hNENvZ1Mwd215MlpRQXNyNjhTNGFOZ28?oc=5",
+      "first_reported_at": "2026-12-09T01:56:58+00:00",
       "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-09T18:07:28.602256+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-09T19:02:28.554613+00:00",
+          "at": "2026-12-09T19:57:21.503305+00:00",
           "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "dirks defence german",
+        "search_query": "reporter notebook jeju suicide",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -416,6 +302,10 @@
         {
           "at": "2026-12-09T19:02:28.554613+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-09T19:57:21.503305+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -474,10 +364,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-09T08:57:06.092792+00:00",
-          "source_count": 5
-        },
-        {
           "at": "2026-12-09T09:52:05.064423+00:00",
           "source_count": 5
         },
@@ -519,6 +405,10 @@
         },
         {
           "at": "2026-12-09T19:02:28.554613+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-09T19:57:21.503305+00:00",
           "source_count": 4
         }
       ],
@@ -609,6 +499,10 @@
         {
           "at": "2026-12-09T19:02:28.554613+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-09T19:57:21.503305+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -658,6 +552,10 @@
         {
           "at": "2026-12-09T19:02:28.554613+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-09T19:57:21.503305+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -674,136 +572,6 @@
         "search_days": 730,
         "searched_days": 30,
         "search_status": "matched"
-      }
-    },
-    {
-      "id": "48b83e71d184",
-      "title": "UK says Iranian state actors likely carried out July cyberattack that disrupted a British company",
-      "summary": "UK says Iranian state actors likely carried out July cyberattack that disrupted a British company AP News",
-      "image": "",
-      "category": "Tech",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 41.8,
-      "published_at": "2026-12-09T11:57:00+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdGZNQWRZUGdlX0pWNS1sMjNiWExKWU5zaWkxYUw3RjZyNktlaW9ZNkFBOHEzYWhFOGQ2NDR5NVJqSENsQTA1aGRqVy1NTEhvWlBKM1diSk91ZjhXWGVRNEtvMDFqRjlqdmN4TTdSM3pNUnFtV2U0WUZCekFvWFpUeFdJbmFFVG11VTBsbmxkbU96c2FPR1R4YnVTc0VwazF4QXhqVkZkd0NfUG1kQ1REaQ?oc=5",
-          "published_at": "2026-12-09T11:57:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU29NeUlpaVpDb2JoS0k4Qmg4T21GYW1yWlI3VmV6dkZlRjRyUDhmZmVrZHkyMDE2MjRHU2EwNEFtcjZ4amRGbDVWbTlkeG1wdW9ubDhrWWxWOHZnb3JOZVU3cWRLTmJQTzlKSVlyaDFZWGEteDlOVjVHZm5lM3Vna0wtYnRCaUNLMzVNVmFhNzk4VHR5dGpmTkkxU21qOGNqMTRVMTc2NExrUmFCcUlLMmNOOUpNWEdF?oc=5",
-          "published_at": "2026-12-09T11:38:03+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdGZNQWRZUGdlX0pWNS1sMjNiWExKWU5zaWkxYUw3RjZyNktlaW9ZNkFBOHEzYWhFOGQ2NDR5NVJqSENsQTA1aGRqVy1NTEhvWlBKM1diSk91ZjhXWGVRNEtvMDFqRjlqdmN4TTdSM3pNUnFtV2U0WUZCekFvWFpUeFdJbmFFVG11VTBsbmxkbU96c2FPR1R4YnVTc0VwazF4QXhqVkZkd0NfUG1kQ1REaQ?oc=5",
-      "first_reported_at": "2026-12-09T11:57:00+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-09T15:22:08.975014+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-09T16:17:21.316725+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-09T17:12:22.203794+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-09T18:07:28.602256+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-09T19:02:28.554613+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "uk iranian july cyberattack",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "4a23f7782d26",
-      "title": "Cyclone Kaani affects 23,000 Sri Lankans, with over 2,400 evacuated",
-      "summary": "Cyclone Kaani affects 23,000 Sri Lankans, with over 2,400 evacuated Reuters",
-      "image": "",
-      "category": "World",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 41.7,
-      "published_at": "2026-12-09T18:29:41+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event",
-        "large human impact"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOUdkTjdWOXRNeVpvcTBCVjJxa2VWejlKajZLSVhpNDFHNWlKUG1yZElYWW9SbGlOLTl1N29hX1I0Tmg3enZpMVFMdHFFRXdrbEFKZ3ZEbXhfT19KUkozRWU2Rlpmd3FSNWo1dzN0VFlhc0tybnVIUnRmRGc4WkQ3MHFJbVFlUzNUbXJfRHJad0ZFUnNaanpMbmZjYmVJOE4taGt0b1B6R0ZZSzdnV0lfU2R4N0t5T1pHU0hEX1Rn?oc=5",
-          "published_at": "2026-12-09T18:29:41+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOUdkTjdWOXRNeVpvcTBCVjJxa2VWejlKajZLSVhpNDFHNWlKUG1yZElYWW9SbGlOLTl1N29hX1I0Tmg3enZpMVFMdHFFRXdrbEFKZ3ZEbXhfT19KUkozRWU2Rlpmd3FSNWo1dzN0VFlhc0tybnVIUnRmRGc4WkQ3MHFJbVFlUzNUbXJfRHJad0ZFUnNaanpMbmZjYmVJOE4taGt0b1B6R0ZZSzdnV0lfU2R4N0t5T1pHU0hEX1Rn?oc=5",
-      "first_reported_at": "2026-12-09T10:00:53+00:00",
-      "update_count": 2,
-      "updated": true,
-      "coverage_history": [
-        {
-          "at": "2026-12-09T13:32:10.761976+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-09T14:27:34.268077+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-09T15:22:08.975014+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-09T16:17:21.316725+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-09T17:12:22.203794+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-09T18:07:28.602256+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-09T19:02:28.554613+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "kaani sri lankans cyclone",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
       }
     },
     {
@@ -834,10 +602,6 @@
       "update_count": 4,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-09T08:57:06.092792+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-09T09:52:05.064423+00:00",
           "source_count": 1
@@ -881,6 +645,10 @@
         {
           "at": "2026-12-09T19:02:28.554613+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-09T19:57:21.503305+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -893,15 +661,15 @@
       }
     },
     {
-      "id": "afa2b25828df",
-      "title": "Israel election: Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-      "summary": "Israel election: Eisenkot says he has formed a government to replace Netanyahu as Israeli PM BBC",
+      "id": "97c8f6d7829d",
+      "title": "Far-right party takes power in a German state for the first time since World War II",
+      "summary": "Far-right party takes power in a German state for the first time since World War II AP News",
       "image": "",
-      "category": "Middle East",
+      "category": "Europe/UK",
       "importance": "Notable",
       "background_only": false,
-      "score": 38.6,
-      "published_at": "2026-12-07T09:34:52+00:00",
+      "score": 39.7,
+      "published_at": "2026-12-08T16:56:50+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -909,26 +677,58 @@
       ],
       "sources": [
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVzNtZ3AteEFjWHJkMERQX2ZVbHR3UHlYNTFVSU1yUlQ0dHM1RHNjZzdQYVE3TGg4V2dQQ3VuZmFUNzJzTVFCQzc3SUVrbmdPR200RG5FVk1XUEZlOGdrazNtMHBzdWZPSzk2Y0dPWXJMdEtDZ3hMcnRyc3VGOW5ycnI0UGZvVHlWYlR2ZnA5d1ZuUUM5MHAyVDNnaHU1RlBfbVJRdVlpTzBzdTZwd29fVEtIV2pSb3M?oc=5",
-          "published_at": "2026-12-06T19:23:02+00:00",
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZks0b3JXOUY4QzZyMHNfZTB2RTBiQlBnWHA1dDBzeVVjT2NINHVzWkdaNmYtdnN0VnBSd0lrb3hTclZsYlkxR0xvWVlEdHdqalRjWDhJTTZXRTg4bjlnRjhkYnNFN0FXV1J5aGZLdkR0bUZPQTJPLXV4ejBpektGb1B2RExCWjBHcEpha19kdjhWX2hRTlo4Q2ludUFxS2tkaGtUX2ZXX1I?oc=5",
+          "published_at": "2026-12-08T04:06:58+00:00",
           "paywalled": false
         },
         {
           "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfX29BUFJaZWhDaEczLU5kYVFJY3dPbFF3YUZxckhLNnJVd3pjQnF1WEtVUXkxMG5XSFpuSklUX0FjRjhOMlA2ZHMtbjJ4WWhYN1M1c1RNWFNhU0U?oc=5",
-          "published_at": "2026-12-07T09:34:52+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mQnZXTnk3bDdtRTZIWE9iU3dqZVpuZHcwbmtiYlQtU1FndEFKWmRMRHhvTW1Mb3ZSTmhvcURCZjJCeGlyWF9Dd3BsemQ1VzQ1VzJ0WUtmZWxZNE0?oc=5",
+          "published_at": "2026-12-08T16:56:50+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfX29BUFJaZWhDaEczLU5kYVFJY3dPbFF3YUZxckhLNnJVd3pjQnF1WEtVUXkxMG5XSFpuSklUX0FjRjhOMlA2ZHMtbjJ4WWhYN1M1c1RNWFNhU0U?oc=5",
-      "first_reported_at": "2026-12-07T09:34:52+00:00",
-      "update_count": 0,
+      "lead_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZks0b3JXOUY4QzZyMHNfZTB2RTBiQlBnWHA1dDBzeVVjT2NINHVzWkdaNmYtdnN0VnBSd0lrb3hTclZsYlkxR0xvWVlEdHdqalRjWDhJTTZXRTg4bjlnRjhkYnNFN0FXV1J5aGZLdkR0bUZPQTJPLXV4ejBpektGb1B2RExCWjBHcEpha19kdjhWX2hRTlo4Q2ludUFxS2tkaGtUX2ZXX1I?oc=5",
+      "first_reported_at": "2026-12-08T16:56:50+00:00",
+      "update_count": 4,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-09T17:12:22.203794+00:00",
+          "at": "2026-12-09T09:52:05.064423+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-09T10:47:08.579697+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-09T11:42:40.626599+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-09T12:37:01.776580+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-09T13:32:10.761976+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-09T14:27:34.268077+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-09T15:22:08.975014+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-09T16:17:21.316725+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-09T17:12:22.203794+00:00",
+          "source_count": 3
         },
         {
           "at": "2026-12-09T18:07:28.602256+00:00",
@@ -936,46 +736,74 @@
         },
         {
           "at": "2026-12-09T19:02:28.554613+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-09T19:57:21.503305+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "german ii war",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "0e75513e3094",
+      "title": "Carney’s Liberals expand majority in Canadian special elections but face setback from left",
+      "summary": "Carney’s Liberals expand majority in Canadian special elections but face setback from left AP News",
+      "image": "",
+      "category": "US/Canada",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 38.6,
+      "published_at": "2026-12-08T18:07:00+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTVI0a0h0Rk5TVFdHbU4zdmlNN2hBa0M0d0JJYXFOVHJIUVlnQzkwaG9RTW92RzVXRlFoSkdXNTFFSFVGaktpNjhPWHZyWUFyRDJEN2FKYmRKZ0F4WnhiODdRYnFFMkFveHVHdTVrTFFfckhsVnllLXhHTTA3aTk0eS15Tll1b2pHV1dlM1NSRVlIMzNXbkE?oc=5",
+          "published_at": "2026-12-08T18:07:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxWW9CTnNaMl9jdW11amFHbnRscEZMQ0oxT0F5dzY2Qk5EV0N5UXgtelFCZURmbmtXZnpvUlpQcTJuQlJBdS1WS2kyMUlDRjJ0SkZzajU1SHg0cTA?oc=5",
+          "published_at": "2026-12-08T11:43:07+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTVI0a0h0Rk5TVFdHbU4zdmlNN2hBa0M0d0JJYXFOVHJIUVlnQzkwaG9RTW92RzVXRlFoSkdXNTFFSFVGaktpNjhPWHZyWUFyRDJEN2FKYmRKZ0F4WnhiODdRYnFFMkFveHVHdTVrTFFfckhsVnllLXhHTTA3aTk0eS15Tll1b2pHV1dlM1NSRVlIMzNXbkE?oc=5",
+      "first_reported_at": "2026-12-08T18:07:00+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-09T19:57:21.503305+00:00",
           "source_count": 2
         }
       ],
       "context": {
         "earlier_reporting": [
           {
-            "title": "Eisenkot open to Netanyahu joining Israel’s next government",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSWJndTBjVU90M3NvOURyOEE4V2NBeW5qbi1ONnF1S2ZpWjE1dE9QTEtnc2lfZmxCX0phZC1aWkw4WXhpNV95d0otelVhTkIxcEtQYTFleTVCaWkxWVNFWXZpU0p0cTdUZ0hMSGIzUHlIVGh6cjI2cnVncEMxM0xTTW5NY05ISndQNjYwR2VlOVJxWVlJWUsyaUxvQVl6WUVMSFU2aktoRzQ1QdIBrwFBVV95cUxQem95MVBFMy1naHV2QVZDMWJmZ25pZ0FVMTljSzFSaTlxN2F2RWJZcWFBMnozWXdLLTZIdzVHV05FaDN5T1B3djdRNElIQTVOYWFYanpPcmZzYVpuZkQzVlpZNV9MNi1EcFZTQ1VEQzMzVm9VRUdaNlZPbkRVbElGZTlVczJHdFMxNkNSekdnNENCQWJoNzVKdFlxQ0Rhank3X21jTVhSX245WTJYZjJz?oc=5",
-            "published_at": "2026-11-08T08:00:00+00:00"
-          },
-          {
-            "title": "Can Netanyahu and Eisenkot form a ‘unity’ government in Israel?",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdkRfYkd0am5DQXFqYVNqQkRQemNTZTJFeThMYlpHUDBGNW4wQUJHQnhPUWpqMy1hS0lKQVJSanJQTHdyaV8xNnZ0M0ZBVVpJaEpOVjNyMWdMYTlDaHBjTE1sVGlVc2tNUW5SbXdJcUlUUTd6NHJvcmpXWmJuNVlCQ3g1QlM4WFJKWjllaUpvcFZRdDE4ak1CM0tXMmlySDY0QkxJX9IBqgFBVV95cUxQNDdzTVBIYW02R3ZNLTMtRVNsdjM0OU1jUFVDT1ZTT2VnaUhFV1dPMFdCRjdZOFJsXzVDTEYycDhJbWhrZXJKdGdXOHExcFBfNGVnWkhaS3NVR0JrRWYyWkFrZWduZ0NzWDEyOV9KWm01RmVkTHp5VkZsaVEtVnc3NEkzdzFqaVdvV3REUWliclJMMzRiendQaFgxS0tBMWpqWXN4MzUzUlhFdw?oc=5",
-            "published_at": "2026-11-15T08:00:00+00:00"
-          },
-          {
-            "title": "Can Israel's Gadi Eisenkot form a government?",
+            "title": "Carney's Liberals win 3 special elections to keep majority as Canada confronts Trump threats",
             "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb0Q4V3ZES0lXLWxnaHJIdlNhbHBjcXo2VnRBSVhtVnlIc1ZUbXJ5QjhiaVBmYTcwekxabVhqTGtRYWRPeVpBaTMzQncwSU5nNHhnSC1pSXltamZnYmZNdHU4RklpNlF1alpMeXNXdllfZVc2ZTM0Y1RuM2tfdWVxeUlBblltRmpPNlNXSzEzMnh4djhVU1NvWEZ0OGxOWlU?oc=5",
-            "published_at": "2026-12-02T10:24:03+00:00"
-          },
-          {
-            "title": "Israel’s Eisenkot says he has formed a new government for parliament approval",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5",
-            "published_at": "2026-12-06T12:08:10+00:00"
-          },
-          {
-            "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbW9FOVFxQ2VMdUdXMDMxbXlIWTMzWm53SEh2UElLblp2c0RsaEZaYzA0R3FHQzJoVUYwSUdfSy1leVNXNjhLb2F1OS1OZGwtVERwRXRZbERuNllNNS1GUUpTcjlkWFZKR3JDZERVYi05c2VNZTVfQkxKbDF2clRBYlo1bV93TXFKeTFreDRwSVBBR1lxSlJPamdIalbSAaIBQVVfeXFMTkowOG5sNkxzQVBtbTNHRmNjblBGQW5jWDl5b2xfV0hQeW5sUGdCV3JtTVNrcTE5ZnR5RW9JWmJYYjlmVE9NZ05rV0xoLUVRcXVWd00tYXZLcGI1dG9waGhyaWlrYm16NGg1ZndvbFZtYV9ieGxkSDFwRE81TG1sTElJN2xYa0cxRENGdzBnRExfR283a0VxUTRaemVuSjZUaDVn?oc=5",
-            "published_at": "2026-12-07T00:24:21+00:00"
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ0ZPdGMtNk9lcEMyeGVHeVpjcWJSTzhQVW9FTm9ZUnlDbTV6a0hMdHFwSnJKRG4wRzF6RnhmaEtwek5vODdaTEVOY0tlQW5XMHZZa0xTaVNTNmtENlJkWWZjRUZ1LWVzelJ1XzlCdURjX1hDVkFTQVE5b0tISDA0MGtzRGRONmZtbXlMbnI1MkJFakRkMWVNTDQyeWRUc05KQnBBUm1pTVItc3ExTVVxVW56R3RtaGlkNXNRRFdlbUxIYkxLUFYw?oc=5",
+            "published_at": "2026-09-01T07:00:00+00:00"
           }
         ],
-        "coverage_from": "2026-11-08T08:00:00+00:00",
-        "search_query": "israel eisenkot netanyahu election",
+        "coverage_from": "2026-09-01T07:00:00+00:00",
+        "search_query": "carney liberals canadian election",
         "search_days": 730,
-        "searched_days": null,
+        "searched_days": 730,
         "search_status": "matched"
       }
     },
@@ -1014,10 +842,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-09T08:57:06.092792+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-09T09:52:05.064423+00:00",
           "source_count": 3
         },
@@ -1059,6 +883,10 @@
         },
         {
           "at": "2026-12-09T19:02:28.554613+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-09T19:57:21.503305+00:00",
           "source_count": 2
         }
       ],
@@ -1175,6 +1003,10 @@
         {
           "at": "2026-12-09T19:02:28.554613+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-09T19:57:21.503305+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1227,34 +1059,10 @@
       "published_at": "2026-12-03T16:00:00+00:00"
     },
     {
-      "title": "Eisenkot open to Netanyahu joining Israel’s next government",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSWJndTBjVU90M3NvOURyOEE4V2NBeW5qbi1ONnF1S2ZpWjE1dE9QTEtnc2lfZmxCX0phZC1aWkw4WXhpNV95d0otelVhTkIxcEtQYTFleTVCaWkxWVNFWXZpU0p0cTdUZ0hMSGIzUHlIVGh6cjI2cnVncEMxM0xTTW5NY05ISndQNjYwR2VlOVJxWVlJWUsyaUxvQVl6WUVMSFU2aktoRzQ1QdIBrwFBVV95cUxQem95MVBFMy1naHV2QVZDMWJmZ25pZ0FVMTljSzFSaTlxN2F2RWJZcWFBMnozWXdLLTZIdzVHV05FaDN5T1B3djdRNElIQTVOYWFYanpPcmZzYVpuZkQzVlpZNV9MNi1EcFZTQ1VEQzMzVm9VRUdaNlZPbkRVbElGZTlVczJHdFMxNkNSekdnNENCQWJoNzVKdFlxQ0Rhank3X21jTVhSX245WTJYZjJz?oc=5",
-      "published_at": "2026-11-08T08:00:00+00:00"
-    },
-    {
-      "title": "Can Netanyahu and Eisenkot form a ‘unity’ government in Israel?",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdkRfYkd0am5DQXFqYVNqQkRQemNTZTJFeThMYlpHUDBGNW4wQUJHQnhPUWpqMy1hS0lKQVJSanJQTHdyaV8xNnZ0M0ZBVVpJaEpOVjNyMWdMYTlDaHBjTE1sVGlVc2tNUW5SbXdJcUlUUTd6NHJvcmpXWmJuNVlCQ3g1QlM4WFJKWjllaUpvcFZRdDE4ak1CM0tXMmlySDY0QkxJX9IBqgFBVV95cUxQNDdzTVBIYW02R3ZNLTMtRVNsdjM0OU1jUFVDT1ZTT2VnaUhFV1dPMFdCRjdZOFJsXzVDTEYycDhJbWhrZXJKdGdXOHExcFBfNGVnWkhaS3NVR0JrRWYyWkFrZWduZ0NzWDEyOV9KWm01RmVkTHp5VkZsaVEtVnc3NEkzdzFqaVdvV3REUWliclJMMzRiendQaFgxS0tBMWpqWXN4MzUzUlhFdw?oc=5",
-      "published_at": "2026-11-15T08:00:00+00:00"
-    },
-    {
-      "title": "Can Israel's Gadi Eisenkot form a government?",
+      "title": "Carney's Liberals win 3 special elections to keep majority as Canada confronts Trump threats",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb0Q4V3ZES0lXLWxnaHJIdlNhbHBjcXo2VnRBSVhtVnlIc1ZUbXJ5QjhiaVBmYTcwekxabVhqTGtRYWRPeVpBaTMzQncwSU5nNHhnSC1pSXltamZnYmZNdHU4RklpNlF1alpMeXNXdllfZVc2ZTM0Y1RuM2tfdWVxeUlBblltRmpPNlNXSzEzMnh4djhVU1NvWEZ0OGxOWlU?oc=5",
-      "published_at": "2026-12-02T10:24:03+00:00"
-    },
-    {
-      "title": "Israel’s Eisenkot says he has formed a new government for parliament approval",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5",
-      "published_at": "2026-12-06T12:08:10+00:00"
-    },
-    {
-      "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbW9FOVFxQ2VMdUdXMDMxbXlIWTMzWm53SEh2UElLblp2c0RsaEZaYzA0R3FHQzJoVUYwSUdfSy1leVNXNjhLb2F1OS1OZGwtVERwRXRZbERuNllNNS1GUUpTcjlkWFZKR3JDZERVYi05c2VNZTVfQkxKbDF2clRBYlo1bV93TXFKeTFreDRwSVBBR1lxSlJPamdIalbSAaIBQVVfeXFMTkowOG5sNkxzQVBtbTNHRmNjblBGQW5jWDl5b2xfV0hQeW5sUGdCV3JtTVNrcTE5ZnR5RW9JWmJYYjlmVE9NZ05rV0xoLUVRcXVWd00tYXZLcGI1dG9waGhyaWlrYm16NGg1ZndvbFZtYV9ieGxkSDFwRE81TG1sTElJN2xYa0cxRENGdzBnRExfR283a0VxUTRaemVuSjZUaDVn?oc=5",
-      "published_at": "2026-12-07T00:24:21+00:00"
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ0ZPdGMtNk9lcEMyeGVHeVpjcWJSTzhQVW9FTm9ZUnlDbTV6a0hMdHFwSnJKRG4wRzF6RnhmaEtwek5vODdaTEVOY0tlQW5XMHZZa0xTaVNTNmtENlJkWWZjRUZ1LWVzelJ1XzlCdURjX1hDVkFTQVE5b0tISDA0MGtzRGRONmZtbXlMbnI1MkJFakRkMWVNTDQyeWRUc05KQnBBUm1pTVItc3ExTVVxVW56R3RtaGlkNXNRRFdlbUxIYkxLUFYw?oc=5",
+      "published_at": "2026-09-01T07:00:00+00:00"
     },
     {
       "title": "Gambia clears Barrow to run for third presidential term, approves eight other candidates",
@@ -1395,12 +1203,6 @@
       "published_at": "2026-12-08T20:34:21+00:00"
     },
     {
-      "title": "Far-right party takes power in a German state for the first time since World War II",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZks0b3JXOUY4QzZyMHNfZTB2RTBiQlBnWHA1dDBzeVVjT2NINHVzWkdaNmYtdnN0VnBSd0lrb3hTclZsYlkxR0xvWVlEdHdqalRjWDhJTTZXRTg4bjlnRjhkYnNFN0FXV1J5aGZLdkR0bUZPQTJPLXV4ejBpektGb1B2RExCWjBHcEpha19kdjhWX2hRTlo4Q2ludUFxS2tkaGtUX2ZXX1I?oc=5",
-      "published_at": "2026-12-08T20:29:00+00:00"
-    },
-    {
       "title": "Ocasio-Cortez announces 2028 US Senate bid after Schumer’s retirement",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNk04RTdlaHBkZ19ZV2VXZjM0Q09scWI5WHk4Wm9QVzJwOW1WVTBMZ2twcXI4YklpTmV4bUdQRm9PQnlxV0F1Vmd3eWhEZTNpMWlOMEtFbk43eUpTdmE2U2FSMXQ3QVllSWJTX1FIdGQ3anQ1UVdEdWdyeW1uN18wNktXbFJ2cVN2UXRLNi1COE1jeWhrV2syWlZhTTVKNnBZUVc2bGpHZ9IBrAFBVV95cUxOOWNUWUVaTEpxOGJ5ZDdDeGZIZ2J6UlRxSW9mbE5KckZITVNMaDByLWQ4cTVxeWZ4aVQ3NDFVS2plTXM5Q0IwbHpQRjR5bTNqNzU4SmxTbEtjTGpxbTlSemNDMG9vU1Q3TlZmemxJN1VDNzJSbldsY241M2lZV21oUTdlV21haGVNTHF5VDg0NzhmemFGYTZlcTg5aXF1T013T2ZITS1zMFZ6SENl?oc=5",
@@ -1519,6 +1321,12 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTmQzaTEtcnVJQm1YUGpNVjVoVGpicFk1OXM5Y3Aya05CTFZuY29qNTFEOWFnWXpWVlV5RmVWbEdfczB1WXI2UmJWSlhyWTA3YmlSdGw4dTJwN19oVW80V2MtMXJiYkxPb2pfV1VnV29QaFJ2T3JzeWJTNjVyT0I0UU5QOXA1UFZEc3pZS2xFYjJzUjI2STRuLWZTMzhVOWNHNDJYQnphdVlWLWpSZkZOa3RXMGVMUERtOHVzcGozUkhRakZtVEx6S3RGeFhOWW50?oc=5",
       "published_at": "2026-12-08T04:54:22+00:00"
+    },
+    {
+      "title": "Far-right party takes power in a German state for the first time since World War II",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZks0b3JXOUY4QzZyMHNfZTB2RTBiQlBnWHA1dDBzeVVjT2NINHVzWkdaNmYtdnN0VnBSd0lrb3hTclZsYlkxR0xvWVlEdHdqalRjWDhJTTZXRTg4bjlnRjhkYnNFN0FXV1J5aGZLdkR0bUZPQTJPLXV4ejBpektGb1B2RExCWjBHcEpha19kdjhWX2hRTlo4Q2ludUFxS2tkaGtUX2ZXX1I?oc=5",
+      "published_at": "2026-12-08T04:06:58+00:00"
     },
     {
       "title": "California wildfire arsonist gets 34 years to life in prison",
@@ -1731,6 +1539,12 @@
       "published_at": "2026-12-07T02:00:00+00:00"
     },
     {
+      "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbW9FOVFxQ2VMdUdXMDMxbXlIWTMzWm53SEh2UElLblp2c0RsaEZaYzA0R3FHQzJoVUYwSUdfSy1leVNXNjhLb2F1OS1OZGwtVERwRXRZbERuNllNNS1GUUpTcjlkWFZKR3JDZERVYi05c2VNZTVfQkxKbDF2clRBYlo1bV93TXFKeTFreDRwSVBBR1lxSlJPamdIalbSAaIBQVVfeXFMTkowOG5sNkxzQVBtbTNHRmNjblBGQW5jWDl5b2xfV0hQeW5sUGdCV3JtTVNrcTE5ZnR5RW9JWmJYYjlmVE9NZ05rV0xoLUVRcXVWd00tYXZLcGI1dG9waGhyaWlrYm16NGg1ZndvbFZtYV9ieGxkSDFwRE81TG1sTElJN2xYa0cxRENGdzBnRExfR283a0VxUTRaemVuSjZUaDVn?oc=5",
+      "published_at": "2026-12-07T00:24:21+00:00"
+    },
+    {
       "title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
@@ -1825,6 +1639,12 @@
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/videos/c9143m34epz2o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-06T12:09:25+00:00"
+    },
+    {
+      "title": "Israel’s Eisenkot says he has formed a new government for parliament approval",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5",
+      "published_at": "2026-12-06T12:08:10+00:00"
     },
     {
       "title": "Chuck Schumer will not seek reelection in 2028 after bid to oust him as Senate Democratic leader",
@@ -2365,6 +2185,12 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWDF3S2c3dmR2c05xOWxWa3JJNEtrR1Q1aTdLamstRkFpWmY3Y1JDUHBITUE2ZFVucm10SzBPSGl5bVp3TUNsYUhObDliVUpwanVVSHdvU1N4U1ljUWwyMExVLUVVakxHTHQ5Y2dDV29yUDZMdF9mX3hKbTRqdXA3VWMzOTAySWxsZ0o2d0Q5VGNzWTdpdkt5SEI0bHdVUF9HeHdJYVYwQi1uNC04clJCdlZZTXZfZGpuVUFwWm43Q2RpcUFvSWg4?oc=5",
       "published_at": "2026-12-02T10:54:40+00:00"
+    },
+    {
+      "title": "Can Israel's Gadi Eisenkot form a government?",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb0Q4V3ZES0lXLWxnaHJIdlNhbHBjcXo2VnRBSVhtVnlIc1ZUbXJ5QjhiaVBmYTcwekxabVhqTGtRYWRPeVpBaTMzQncwSU5nNHhnSC1pSXltamZnYmZNdHU4RklpNlF1alpMeXNXdllfZVc2ZTM0Y1RuM2tfdWVxeUlBblltRmpPNlNXSzEzMnh4djhVU1NvWEZ0OGxOWlU?oc=5",
+      "published_at": "2026-12-02T10:24:03+00:00"
     },
     {
       "title": "Iran says tanker catches fire after hitting sea mine in Strait of Hormuz",
@@ -4113,6 +3939,12 @@
       "published_at": "2026-11-17T08:00:00+00:00"
     },
     {
+      "title": "Can Netanyahu and Eisenkot form a ‘unity’ government in Israel?",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdkRfYkd0am5DQXFqYVNqQkRQemNTZTJFeThMYlpHUDBGNW4wQUJHQnhPUWpqMy1hS0lKQVJSanJQTHdyaV8xNnZ0M0ZBVVpJaEpOVjNyMWdMYTlDaHBjTE1sVGlVc2tNUW5SbXdJcUlUUTd6NHJvcmpXWmJuNVlCQ3g1QlM4WFJKWjllaUpvcFZRdDE4ak1CM0tXMmlySDY0QkxJX9IBqgFBVV95cUxQNDdzTVBIYW02R3ZNLTMtRVNsdjM0OU1jUFVDT1ZTT2VnaUhFV1dPMFdCRjdZOFJsXzVDTEYycDhJbWhrZXJKdGdXOHExcFBfNGVnWkhaS3NVR0JrRWYyWkFrZWduZ0NzWDEyOV9KWm01RmVkTHp5VkZsaVEtVnc3NEkzdzFqaVdvV3REUWliclJMMzRiendQaFgxS0tBMWpqWXN4MzUzUlhFdw?oc=5",
+      "published_at": "2026-11-15T08:00:00+00:00"
+    },
+    {
       "title": "Iran's navy says three tankers on fire after hitting mines in Hormuz",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZWt1cHFualJEVktnTTVvd21uVnljc0FqR2dRaWpaRnYwZ3luZ2t1dUlJNVUtLTVlWHJFOS1ocDBlaVZsTFNZdjRMeldFVFE1Q0Jqem9FbU9fMmp1YTBUTUhqTmYzR3FJN1Z1Y1dHY2d0Yjlzb2lBR0JvNllyT3pScjI2SEpkbkhiYzZSWW9Tb3dwemdWaVVmMjBPbXZqd0hOZzdpRDVSZlVlbzBnV1BjMQ?oc=5",
@@ -4167,6 +3999,12 @@
       "published_at": "2026-11-09T08:00:00+00:00"
     },
     {
+      "title": "Eisenkot open to Netanyahu joining Israel’s next government",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSWJndTBjVU90M3NvOURyOEE4V2NBeW5qbi1ONnF1S2ZpWjE1dE9QTEtnc2lfZmxCX0phZC1aWkw4WXhpNV95d0otelVhTkIxcEtQYTFleTVCaWkxWVNFWXZpU0p0cTdUZ0hMSGIzUHlIVGh6cjI2cnVncEMxM0xTTW5NY05ISndQNjYwR2VlOVJxWVlJWUsyaUxvQVl6WUVMSFU2aktoRzQ1QdIBrwFBVV95cUxQem95MVBFMy1naHV2QVZDMWJmZ25pZ0FVMTljSzFSaTlxN2F2RWJZcWFBMnozWXdLLTZIdzVHV05FaDN5T1B3djdRNElIQTVOYWFYanpPcmZzYVpuZkQzVlpZNV9MNi1EcFZTQ1VEQzMzVm9VRUdaNlZPbkRVbElGZTlVczJHdFMxNkNSekdnNENCQWJoNzVKdFlxQ0Rhank3X21jTVhSX245WTJYZjJz?oc=5",
+      "published_at": "2026-11-08T08:00:00+00:00"
+    },
+    {
       "title": "Rains flood 70,000 displaced families’ tents in Gaza",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONDhsZ2ZPZ01aTXFuaHVfeFktOENETTgzUWRBT0pYdmxwbF9lNER5dlhfV0RNYWI5c2VNbmxnZXBRX2JiZVFEaWlidXpNSHVnZHp5VGNRelBsMHV1Z1c0WUQyak82VGxGbzUxT0N1SmtHeG1kdWZKV3lnQnduS3ZuNDJIeEM4UdIBiwFBVV95cUxQdktWVHk2ZkNMX1pBbS1BaGY1TDcxV2ExWHBFTmJZeERVYWwtTGhEb2JxSWh4QThIOWxncldXOUFXU0phaGZjVE5pU21vVlM5b2RuT2haWGNKT1BYaWdvYnZsSFJ1NjBIVWhFamt1TlZGNFhHMkJnaDdSaVpnVTlacUdZLU1zei1Rc3pF?oc=5",
@@ -4185,12 +4023,6 @@
       "published_at": "2026-11-07T08:00:00+00:00"
     },
     {
-      "title": "Carney's Liberals win 3 special elections to keep majority as Canada confronts Trump threats",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ0ZPdGMtNk9lcEMyeGVHeVpjcWJSTzhQVW9FTm9ZUnlDbTV6a0hMdHFwSnJKRG4wRzF6RnhmaEtwek5vODdaTEVOY0tlQW5XMHZZa0xTaVNTNmtENlJkWWZjRUZ1LWVzelJ1XzlCdURjX1hDVkFTQVE5b0tISDA0MGtzRGRONmZtbXlMbnI1MkJFakRkMWVNTDQyeWRUc05KQnBBUm1pTVItc3ExTVVxVW56R3RtaGlkNXNRRFdlbUxIYkxLUFYw?oc=5",
-      "published_at": "2026-09-01T07:00:00+00:00"
-    },
-    {
       "title": "Indigenous deaths in custody hit record high in Australia",
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42NEZhZmJianlGZlVGeHJkaElEc1ItSTJ1VmNXOVZRRFhNczN0cVBlUmFKd0NYZjgxdjJJNDBBN3NGajcyU2cwZjItQkF4YUlzd0U4Rl9meWR6Zw?oc=5",
@@ -4198,6 +4030,15 @@
     }
   ],
   "context_checks": {
+    "e89cacf78e1d": {
+      "version": 4,
+      "query": "ccc atco awarded military",
+      "at": "2026-12-09T19:57:21.503305+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
     "48b83e71d184": {
       "version": 4,
       "query": "uk iranian july cyberattack",
@@ -4547,15 +4388,6 @@
       "stage": 3,
       "matched": true,
       "exhausted": false,
-      "searched_days": 730
-    },
-    "e89cacf78e1d": {
-      "version": 4,
-      "query": "ccc atco awarded military",
-      "at": "2026-12-08T19:57:09.882287+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
       "searched_days": 730
     },
     "583e2f87754a": {
