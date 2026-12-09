@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T04:47:09.010378+00:00",
+  "generated_at": "2026-12-09T05:42:08.063623+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -34,12 +34,8 @@
       "lead_url": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss",
       "first_reported_at": "2026-12-08T13:34:42+00:00",
       "update_count": 10,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-08T19:02:22.550694+00:00",
-          "source_count": 3
-        },
         {
           "at": "2026-12-08T19:57:09.882287+00:00",
           "source_count": 3
@@ -83,6 +79,10 @@
         {
           "at": "2026-12-09T04:47:09.010378+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-09T05:42:08.063623+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -97,7 +97,7 @@
         "coverage_from": "2026-12-08T17:47:05+00:00",
         "search_query": "ai microsoft slipping",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "matched"
       }
     },
@@ -137,6 +137,10 @@
       "coverage_history": [
         {
           "at": "2026-12-09T04:47:09.010378+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-09T05:42:08.063623+00:00",
           "source_count": 2
         }
       ],
@@ -180,6 +184,10 @@
         {
           "at": "2026-12-09T04:47:09.010378+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-09T05:42:08.063623+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -187,7 +195,7 @@
         "coverage_from": null,
         "search_query": "congress ai microsoft safety",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -199,26 +207,32 @@
       "category": "Middle East",
       "importance": "Major",
       "background_only": false,
-      "score": 52.5,
-      "published_at": "2026-12-09T03:18:53+00:00",
-      "source_count": 3,
+      "score": 55.5,
+      "published_at": "2026-12-09T05:10:08+00:00",
+      "source_count": 4,
       "reasons": [
         "high-impact event",
-        "3 trusted sources",
+        "4 trusted sources",
         "rapid cross-source coverage"
       ],
       "sources": [
         {
           "name": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5",
-          "published_at": "2026-12-09T03:18:53+00:00",
+          "published_at": "2026-12-09T05:10:08+00:00",
           "paywalled": false
         },
         {
           "name": "Financial Times",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTmF3bFd6UTJPdHVmRGpwRFBRUUU5NjJWcXFWUzJfTDVPYTVleWRZbHB4bVEwa2R2Ujl4bFUwcjRROG9TZmJyVzlZUll2LV9TbF9hY2R5M2ZiX2hYcDJaMm5JVmQwY1ZzY3J3Um9SV2NBdERzZXdYNUU3TGtpUmcydWVoMHo?oc=5",
-          "published_at": "2026-12-09T02:01:55+00:00",
+          "published_at": "2026-12-09T02:00:27+00:00",
           "paywalled": true
+        },
+        {
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TckY3VTZqYjRrek8wV0ZpYUZnRFRqUWdIWTJOcWMwa3gzTl9fN25XdHFISHl6dE9FLUp2QmJaUENLMGYxTmY5SF9jRmpQQ2Nsbzl0ZExRb21oX0U?oc=5",
+          "published_at": "2026-12-09T02:56:05+00:00",
+          "paywalled": false
         },
         {
           "name": "Al Jazeera",
@@ -229,12 +243,16 @@
       ],
       "lead_url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
       "first_reported_at": "2026-12-09T03:18:53+00:00",
-      "update_count": 0,
-      "updated": false,
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-09T04:47:09.010378+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-09T05:42:08.063623+00:00",
+          "source_count": 4
         }
       ],
       "context": {
@@ -272,77 +290,146 @@
       }
     },
     {
-      "id": "daa5d7d057cb",
-      "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run",
-      "summary": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run AP News",
+      "id": "7b568fef2a71",
+      "title": "[Defense Alliances] South Korean Defense Orders Fall Despite European Rearmament; Joint Production and Security Cooperation Offer a Way Forward",
+      "summary": "[Defense Alliances] South Korean Defense Orders Fall Despite European Rearmament; Joint Production and Security Cooperation Offer a Way Forward Economy.ac",
       "image": "",
-      "category": "World",
+      "category": "Europe/UK",
       "importance": "Major",
       "background_only": false,
-      "score": 49.1,
-      "published_at": "2026-12-09T03:04:00+00:00",
-      "source_count": 3,
+      "score": 55.2,
+      "published_at": "2026-12-07T07:14:57+00:00",
+      "source_count": 1,
       "reasons": [
         "high-impact event",
-        "3 trusted sources",
-        "rapid cross-source coverage"
+        "defence industrial agreement"
       ],
       "sources": [
         {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOS1keEJkR3lrMzAtWEFLMkZDUlZ3VDBSZTVSV3E5Vy1aV0tlbWZ3MTVraXhWbXBXRnBpdjgwS3VJdVBUMk83Y2NRYklvcnY2YjJFclBsTGR3LWxweHJkMVR1dTJPdmUxWTBQZ2xTVEpxQ1dhRHBnb0M2LUhMS3QyQkU0eGFFZnJmTW9nM3dZYnV1Y20tWTlWdGVkY01oeEJ4VzNuNDBkQklCbUtiQ1hvUk4yc1l5N2ZmVElv?oc=5",
-          "published_at": "2026-12-09T03:04:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLTBycWQxcmw4cmdRZXdqM2pNSUlGbzcxVE0wSnFBSE5ZOWRFRFQ3Qi1RbkRHei04VXF3NnROSExEMUxVTk15VWtoY1A3ZVMxX1RVM19zNkppMWptbXAwb0U4Umh0U3JPWlVQcFhYUHJTaHZWOVFBdVNKMGN3cWVmUE9FVHZRVnZjNUpKcnZXR2E5UFU3eFE?oc=5",
-          "published_at": "2026-12-08T21:29:13+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-09T02:54:35+00:00",
+          "name": "Economy.ac",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oSGU3aGpuTURUUmNyWWFPWU53Y1BZTjlzRXB0clp1dGhZNUdwU1lKSDZWN1RBTmppQ1RIc1AwdXhwMkw4bkR6RXVKQlJTandqdVM1NjZqTQ?oc=5",
+          "published_at": "2026-12-07T07:14:57+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOS1keEJkR3lrMzAtWEFLMkZDUlZ3VDBSZTVSV3E5Vy1aV0tlbWZ3MTVraXhWbXBXRnBpdjgwS3VJdVBUMk83Y2NRYklvcnY2YjJFclBsTGR3LWxweHJkMVR1dTJPdmUxWTBQZ2xTVEpxQ1dhRHBnb0M2LUhMS3QyQkU0eGFFZnJmTW9nM3dZYnV1Y20tWTlWdGVkY01oeEJ4VzNuNDBkQklCbUtiQ1hvUk4yc1l5N2ZmVElv?oc=5",
-      "first_reported_at": "2026-12-09T03:04:00+00:00",
+      "lead_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oSGU3aGpuTURUUmNyWWFPWU53Y1BZTjlzRXB0clp1dGhZNUdwU1lKSDZWN1RBTmppQ1RIc1AwdXhwMkw4bkR6RXVKQlJTandqdVM1NjZqTQ?oc=5",
+      "first_reported_at": "2026-12-07T07:14:57+00:00",
       "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
+          "at": "2026-12-09T05:42:08.063623+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "defense alliances south",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "9c6a54356376",
+      "title": "DIRKS Defence awarded build deal for German CAVS programme",
+      "summary": "DIRKS Defence awarded build deal for German CAVS programme Army Technology",
+      "image": "",
+      "category": "Europe/UK",
+      "importance": "Major",
+      "background_only": false,
+      "score": 53.0,
+      "published_at": "2026-12-08T19:18:54+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "defence industrial agreement"
+      ],
+      "sources": [
+        {
+          "name": "Army Technology",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc0Rnc181ZEhlTndUMWU5NlhwbWFwRGJRdkdzWGFCcXhmc190dkJHODNEVjRIeGlQYXNheVRFZjFfWk5JZ0o5N2FuQ1VSYWRTZjNLMG02dG9nVjdueXRlSll4Qm03RGw1THZDOG55SkYtalJYVFRnRkpGQ3NfSy02bFlabC1lelBmN3A1bDB5S0RjNkRCclE0anpzV3Q?oc=5",
+          "published_at": "2026-12-08T19:18:54+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc0Rnc181ZEhlTndUMWU5NlhwbWFwRGJRdkdzWGFCcXhmc190dkJHODNEVjRIeGlQYXNheVRFZjFfWk5JZ0o5N2FuQ1VSYWRTZjNLMG02dG9nVjdueXRlSll4Qm03RGw1THZDOG55SkYtalJYVFRnRkpGQ3NfSy02bFlabC1lelBmN3A1bDB5S0RjNkRCclE0anpzV3Q?oc=5",
+      "first_reported_at": "2026-12-08T19:18:54+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-09T05:42:08.063623+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "dirks defence german",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "97c8f6d7829d",
+      "title": "Far-right party takes power in a German state for the first time since World War II",
+      "summary": "Far-right party takes power in a German state for the first time since World War II AP News",
+      "image": "",
+      "category": "Europe/UK",
+      "importance": "Major",
+      "background_only": false,
+      "score": 48.7,
+      "published_at": "2026-12-08T20:29:00+00:00",
+      "source_count": 3,
+      "reasons": [
+        "high-impact event",
+        "3 trusted sources",
+        "broad recent coverage"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZks0b3JXOUY4QzZyMHNfZTB2RTBiQlBnWHA1dDBzeVVjT2NINHVzWkdaNmYtdnN0VnBSd0lrb3hTclZsYlkxR0xvWVlEdHdqalRjWDhJTTZXRTg4bjlnRjhkYnNFN0FXV1J5aGZLdkR0bUZPQTJPLXV4ejBpektGb1B2RExCWjBHcEpha19kdjhWX2hRTlo4Q2ludUFxS2tkaGtUX2ZXX1I?oc=5",
+          "published_at": "2026-12-08T20:29:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcXU5ZHRibjhMOGkyMmk5RnhuNVhMbVlCMmljcG5yNjdzUzgyTk5wTGJ6NXFHY1ljRFF0RTV3Skh6M0JfUnZGcmZ4MEQzVU51Q1Mybkx0UjRrcERiZnUzQnBrQ1BqNldINmxmVjFQNGtzX1Fia0FaT2pZVzBjMDJDalJRYXA?oc=5",
+          "published_at": "2026-12-08T11:34:45+00:00",
+          "paywalled": true
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-08T16:56:50+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZks0b3JXOUY4QzZyMHNfZTB2RTBiQlBnWHA1dDBzeVVjT2NINHVzWkdaNmYtdnN0VnBSd0lrb3hTclZsYlkxR0xvWVlEdHdqalRjWDhJTTZXRTg4bjlnRjhkYnNFN0FXV1J5aGZLdkR0bUZPQTJPLXV4ejBpektGb1B2RExCWjBHcEpha19kdjhWX2hRTlo4Q2ludUFxS2tkaGtUX2ZXX1I?oc=5",
+      "first_reported_at": "2026-12-08T16:56:50+00:00",
+      "update_count": 1,
+      "updated": true,
+      "coverage_history": [
+        {
           "at": "2026-12-09T04:47:09.010378+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-09T05:42:08.063623+00:00",
           "source_count": 3
         }
       ],
       "context": {
-        "earlier_reporting": [
-          {
-            "title": "Ocasio-Cortez Announces Run for Schumer’s NY Senate Seat in 2028",
-            "source": "Bloomberg Government News",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSkcwT1VkQzZseW5oeE8wM3ZPM0RZSmhzSFcybk9GNjFsMEdhVXdac1NYcFAtd0xtZEFXelNzYjMxeFpOZEwxcUpvYVZCMmpMQmFfQW9Kc3dGbzJza1pkbU5JUi1pS050N1JmVkZ5R3hQc2otZ0hSaTFITTN2ZWxnZjhUMmRidGotR21vbklGY0RzbXNkbEV5cFl1TW43NUw1a2lLcm5iOFlhdw?oc=5",
-            "published_at": "2026-12-08T13:23:00+00:00"
-          },
-          {
-            "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZR21mVzZ4ZE9mRXREZDlzdzJuV0RvNHRIcmN4TnU5SHRKQUI3R0Z6UUZDVDhoWTVJejFpRlRnaTJHUzA2eEFNOU10Tm8wTnR4bW8wRkJaOG5oSHM?oc=5",
-            "published_at": "2026-12-08T19:31:06+00:00"
-          },
-          {
-            "title": "Ocasio-Cortez announces 2028 US Senate bid after Schumer’s retirement",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNk04RTdlaHBkZ19ZV2VXZjM0Q09scWI5WHk4Wm9QVzJwOW1WVTBMZ2twcXI4YklpTmV4bUdQRm9PQnlxV0F1Vmd3eWhEZTNpMWlOMEtFbk43eUpTdmE2U2FSMXQ3QVllSWJTX1FIdGQ3anQ1UVdEdWdyeW1uN18wNktXbFJ2cVN2UXRLNi1COE1jeWhrV2syWlZhTTVKNnBZUVc2bGpHZ9IBrAFBVV95cUxOOWNUWUVaTEpxOGJ5ZDdDeGZIZ2J6UlRxSW9mbE5KckZITVNMaDByLWQ4cTVxeWZ4aVQ3NDFVS2plTXM5Q0IwbHpQRjR5bTNqNzU4SmxTbEtjTGpxbTlSemNDMG9vU1Q3TlZmemxJN1VDNzJSbldsY241M2lZV21oUTdlV21haGVNTHF5VDg0NzhmemFGYTZlcTg5aXF1T013T2ZITS1zMFZ6SENl?oc=5",
-            "published_at": "2026-12-08T19:38:28+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-08T13:23:00+00:00",
-        "search_query": "senate schumer ocasio",
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "german ii war",
         "search_days": 730,
-        "searched_days": 180,
-        "search_status": "matched"
+        "searched_days": 365,
+        "search_status": "searched"
       }
     },
     {
@@ -376,6 +463,10 @@
         {
           "at": "2026-12-09T04:47:09.010378+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-09T05:42:08.063623+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -383,7 +474,7 @@
         "coverage_from": null,
         "search_query": "virginia beach driver crash",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -417,6 +508,10 @@
       "coverage_history": [
         {
           "at": "2026-12-09T04:47:09.010378+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-09T05:42:08.063623+00:00",
           "source_count": 1
         }
       ],
@@ -460,6 +555,10 @@
         {
           "at": "2026-12-09T04:47:09.010378+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-09T05:42:08.063623+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -501,6 +600,10 @@
       "coverage_history": [
         {
           "at": "2026-12-09T04:47:09.010378+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-09T05:42:08.063623+00:00",
           "source_count": 1
         }
       ],
@@ -544,6 +647,10 @@
         {
           "at": "2026-12-09T04:47:09.010378+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-09T05:42:08.063623+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -552,60 +659,6 @@
         "search_query": "brooklyn york dead",
         "search_days": 730,
         "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "97c8f6d7829d",
-      "title": "Far-right party takes power in a German state for the first time since World War II",
-      "summary": "Far-right party takes power in a German state for the first time since World War II AP News",
-      "image": "",
-      "category": "Europe/UK",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 43.7,
-      "published_at": "2026-12-08T16:56:50+00:00",
-      "source_count": 3,
-      "reasons": [
-        "high-impact event",
-        "3 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZks0b3JXOUY4QzZyMHNfZTB2RTBiQlBnWHA1dDBzeVVjT2NINHVzWkdaNmYtdnN0VnBSd0lrb3hTclZsYlkxR0xvWVlEdHdqalRjWDhJTTZXRTg4bjlnRjhkYnNFN0FXV1J5aGZLdkR0bUZPQTJPLXV4ejBpektGb1B2RExCWjBHcEpha19kdjhWX2hRTlo4Q2ludUFxS2tkaGtUX2ZXX1I?oc=5",
-          "published_at": "2026-12-08T04:26:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcXU5ZHRibjhMOGkyMmk5RnhuNVhMbVlCMmljcG5yNjdzUzgyTk5wTGJ6NXFHY1ljRFF0RTV3Skh6M0JfUnZGcmZ4MEQzVU51Q1Mybkx0UjRrcERiZnUzQnBrQ1BqNldINmxmVjFQNGtzX1Fia0FaT2pZVzBjMDJDalJRYXA?oc=5",
-          "published_at": "2026-12-08T11:34:45+00:00",
-          "paywalled": true
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-08T16:56:50+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZks0b3JXOUY4QzZyMHNfZTB2RTBiQlBnWHA1dDBzeVVjT2NINHVzWkdaNmYtdnN0VnBSd0lrb3hTclZsYlkxR0xvWVlEdHdqalRjWDhJTTZXRTg4bjlnRjhkYnNFN0FXV1J5aGZLdkR0bUZPQTJPLXV4ejBpektGb1B2RExCWjBHcEpha19kdjhWX2hRTlo4Q2ludUFxS2tkaGtUX2ZXX1I?oc=5",
-      "first_reported_at": "2026-12-08T16:56:50+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-09T04:47:09.010378+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "german ii war",
-        "search_days": 730,
-        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -651,6 +704,10 @@
       "coverage_history": [
         {
           "at": "2026-12-09T04:47:09.010378+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-09T05:42:08.063623+00:00",
           "source_count": 3
         }
       ],
@@ -737,6 +794,10 @@
         {
           "at": "2026-12-09T04:47:09.010378+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-09T05:42:08.063623+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -810,6 +871,10 @@
         {
           "at": "2026-12-09T04:47:09.010378+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-09T05:42:08.063623+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -830,13 +895,13 @@
     },
     {
       "id": "09b272b767f5",
-      "title": "Kenya-US health deal: Court rules Trump's $2.5bn health agreement unconstitutional",
-      "summary": "Kenya-US health deal: Court rules Trump's $2.5bn health agreement unconstitutional BBC",
+      "title": "Kenya court declares $2.5bn US health deal unconstitutional",
+      "summary": "The court found the Kenyan government in breach of public participation and data protection rules.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2da/live/39ac9400-f2e5-11f1-9540-23dedee026a3.jpg",
       "category": "World",
       "importance": "Notable",
       "background_only": false,
-      "score": 40.4,
+      "score": 40.0,
       "published_at": "2026-12-08T09:21:13+00:00",
       "source_count": 1,
       "reasons": [
@@ -851,15 +916,11 @@
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQYXRVZElOZkVzMlowR1U3MkhBU2tidnlCUnJmeGNFSkhiTHhPV2stMzk5bDctaXcya09hWHNHbFRKQ1drTkJwT1ZlYzJja3JSUGpveUFJWmN6Q1E?oc=5",
+      "lead_url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
       "first_reported_at": "2026-12-08T09:21:13+00:00",
-      "update_count": 3,
+      "update_count": 4,
       "updated": true,
       "coverage_history": [
-        {
-          "at": "2026-12-08T19:02:22.550694+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-08T19:57:09.882287+00:00",
           "source_count": 1
@@ -903,116 +964,18 @@
         {
           "at": "2026-12-09T04:47:09.010378+00:00",
           "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "court trump kenya",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "414afa047b70",
-      "title": "Indigenous deaths in custody jump to record level in Australia",
-      "summary": "Overall deaths in custody jumped by 30 per cent to 147, the highest number since records began in 1979-80.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5404/live/12f746b0-f2af-11f1-b68f-dbee3135a29e.jpg",
-      "category": "World",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 40.4,
-      "published_at": "2026-12-08T02:28:45+00:00",
-      "source_count": 1,
-      "reasons": [
-        "record institutional or health trend"
-      ],
-      "sources": [
+        },
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-08T02:28:45+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
-      "first_reported_at": "2026-12-08T02:28:45+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-09T04:47:09.010378+00:00",
+          "at": "2026-12-09T05:42:08.063623+00:00",
           "source_count": 1
         }
       ],
       "context": {
-        "earlier_reporting": [
-          {
-            "title": "Indigenous deaths in custody hit record high in Australia",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42NEZhZmJianlGZlVGeHJkaElEc1ItSTJ1VmNXOVZRRFhNczN0cVBlUmFKd0NYZjgxdjJJNDBBN3NGajcyU2cwZjItQkF4YUlzd0U4Rl9meWR6Zw?oc=5",
-            "published_at": "2025-12-11T08:00:00+00:00"
-          }
-        ],
-        "coverage_from": "2025-12-11T08:00:00+00:00",
-        "search_query": "indigenous australia custody",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "matched"
-      }
-    },
-    {
-      "id": "7f42a701a621",
-      "title": "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal",
-      "summary": "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal Reuters",
-      "image": "",
-      "category": "Middle East",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 40.2,
-      "published_at": "2026-12-09T01:28:00+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNm96YnZqbVR2dTA2STZGYUJhZGxXMk4zU0FOeTExcHBsZ1hWUk9NUlZFNXFnbWlYOGsyQnhJdjVGSmFqaU5MRnJWcjRyNThTSlhFTTFOdjJGUVMtZjV6ajNNYjh5RDJvYnlZT1NhdWJXQlAxZ1JnNUtFb3J0RXVUZlRqVVNNdDJRVWlENWZVOG40SEI1NmZXd0tTQkc?oc=5",
-          "published_at": "2026-12-09T01:28:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkZHY0VBTjIzZVlvNG83WUItWnd3VGNScFpNbWhRZmVaTDY0T1ZjamRfVVgzeXprLVhxNV9RR1dtaU9JLTVBdXVDc0hoMUx3aGl1TENuMnkzeXlUVldLUTRnemRaMHBrY2lsZzJZc2VPOHNRUUlHdmVRa3pkME5FV1ptNl8zODZxTVNNbXE5T1B1WkVIcmxuZkk4bGg?oc=5",
-          "published_at": "2026-12-09T00:35:53+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal?traffic_source=rss",
-          "published_at": "2026-12-08T23:49:34+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkZHY0VBTjIzZVlvNG83WUItWnd3VGNScFpNbWhRZmVaTDY0T1ZjamRfVVgzeXprLVhxNV9RR1dtaU9JLTVBdXVDc0hoMUx3aGl1TENuMnkzeXlUVldLUTRnemRaMHBrY2lsZzJZc2VPOHNRUUlHdmVRa3pkME5FV1ptNl8zODZxTVNNbXE5T1B1WkVIcmxuZkk4bGg?oc=5",
-      "first_reported_at": "2026-12-09T01:28:00+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-09T04:47:09.010378+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "us senate trump",
+        "search_query": "kenya us court",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -1025,7 +988,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 38.6,
-      "published_at": "2026-12-08T11:43:07+00:00",
+      "published_at": "2026-12-08T18:07:00+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -1035,7 +998,7 @@
         {
           "name": "AP News",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTVI0a0h0Rk5TVFdHbU4zdmlNN2hBa0M0d0JJYXFOVHJIUVlnQzkwaG9RTW92RzVXRlFoSkdXNTFFSFVGaktpNjhPWHZyWUFyRDJEN2FKYmRKZ0F4WnhiODdRYnFFMkFveHVHdTVrTFFfckhsVnllLXhHTTA3aTk0eS15Tll1b2pHV1dlM1NSRVlIMzNXbkE?oc=5",
-          "published_at": "2026-12-08T10:01:01+00:00",
+          "published_at": "2026-12-08T18:07:00+00:00",
           "paywalled": false
         },
         {
@@ -1047,11 +1010,15 @@
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTVI0a0h0Rk5TVFdHbU4zdmlNN2hBa0M0d0JJYXFOVHJIUVlnQzkwaG9RTW92RzVXRlFoSkdXNTFFSFVGaktpNjhPWHZyWUFyRDJEN2FKYmRKZ0F4WnhiODdRYnFFMkFveHVHdTVrTFFfckhsVnllLXhHTTA3aTk0eS15Tll1b2pHV1dlM1NSRVlIMzNXbkE?oc=5",
       "first_reported_at": "2026-12-08T11:43:07+00:00",
-      "update_count": 0,
-      "updated": false,
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-09T04:47:09.010378+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-09T05:42:08.063623+00:00",
           "source_count": 2
         }
       ],
@@ -1068,61 +1035,6 @@
         "search_query": "carney liberals canadian election",
         "search_days": 730,
         "searched_days": 730,
-        "search_status": "matched"
-      }
-    },
-    {
-      "id": "aaea0cbc22b5",
-      "title": "Samsung to buy Modexus for $14.5 billion, its biggest bet yet on data centre cooling",
-      "summary": "Samsung to buy Modexus for $14.5 billion, its biggest bet yet on data centre cooling Reuters",
-      "image": "",
-      "category": "Tech",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 38.2,
-      "published_at": "2026-12-09T03:08:36+00:00",
-      "source_count": 2,
-      "reasons": [
-        "major transaction",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMW9GTThRcjN1WUxKd0hqbk1Bb0c4TUR4Z1dpWUJ3aGZXNm5lYzk5V3RpdGpRYjZMbXJsUWdQR2NndS1TbWdBYUo1Zi10Y3haUEExM3FYb3RzSzJ2UEVMemNhc3ZoVlo0LTRKNEozdXNVMmQ3akRkb09CMFdyNmFuUU1sWnZReVZ3RFJ4Wm91UUdoV2NCOFgtNFhLSnBPZm1pOTJLazJ1ZlNMVGlmSEE?oc=5",
-          "published_at": "2026-12-09T03:08:36+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOG1rOWo5ZGR2c3BDbDJnYnV2X1kteVFOamlzMUxLWUhMUm1FTm5sajlqZzZRWWpnODhYYmg0MWRVOTFnVzNqREhXeVdBRUlfRkFRMzdCWmFiNlFWVnctejQ1M1pkQTJuZTU5MGp3Sk5ZNGxRRGwwMUtMcXViU0xIOC02aVowREZ6clVOd0FFM0xNT3VzSjUzdzNyVVNRcFVSblZNbjJfRllZTHF4RWp3?oc=5",
-          "published_at": "2026-12-09T02:47:00+00:00",
-          "paywalled": true
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMW9GTThRcjN1WUxKd0hqbk1Bb0c4TUR4Z1dpWUJ3aGZXNm5lYzk5V3RpdGpRYjZMbXJsUWdQR2NndS1TbWdBYUo1Zi10Y3haUEExM3FYb3RzSzJ2UEVMemNhc3ZoVlo0LTRKNEozdXNVMmQ3akRkb09CMFdyNmFuUU1sWnZReVZ3RFJ4Wm91UUdoV2NCOFgtNFhLSnBPZm1pOTJLazJ1ZlNMVGlmSEE?oc=5",
-      "first_reported_at": "2026-12-09T03:08:36+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-09T04:47:09.010378+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Samsung Nears $15 Billion Deal for Modexus Solutions",
-            "source": "Bloomberg.com",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZHhaSXdBQWRwLU1aZjYyVGhfdWNrbXgxNFRndmlaWks1NjIzaVhoUTJKYkJXd2lfeEpyVmhZRGxwVzZJVHJGN1lPa09pWWJ2NTFHaE5pOFlDUVRHSGt5dTkyeFB0blhuU2h0RmQwak0wcmpiUkVLRVptYzZFT2QtRzAwRGpybDdqNUs4aWExR2lkMGY4dV9zY24xRGNDdk9SdHprNUtzNkZkMGxrZ1FVV1VR?oc=5",
-            "published_at": "2026-12-04T21:33:09+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-04T21:33:09+00:00",
-        "search_query": "samsung modexus buy",
-        "search_days": 730,
-        "searched_days": 30,
         "search_status": "matched"
       }
     }
@@ -1158,24 +1070,6 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWxDTzZ2V0FTbUVXbktHTUZsRmpKc1BPcHVDMHVGdGNmZUs0aXNzSzJVdGlJeUJaQjBqZVVIYllBMkFfbWNpTzdvWEsxMEtPVy1kdlEzOFo2YWlzM2duTmxEZDYyRGpIWmktSjBKMUw4WGgyTU5tZ05aQ2xKMUlNYXN4MTMzSlNU0gGOAUFVX3lxTFA0emkxV3JOM0J5QzhFUTV3TmhaLXAtNnJsMEQ5LUprUlhHM3JFa2haWUxUZVhwbDBjUk4xYnBXMFhLZWhFeXFlNWU4RlhvVHNpMk1sY2p5VllFN0Iyd2ZWci1GZ1UyVWVjakNqRWUyMDhkdzBrSE5GclJkcjc2M0NGTUplVV9RQzdlVUJwVXc?oc=5",
       "published_at": "2026-12-07T02:40:56+00:00"
-    },
-    {
-      "title": "Ocasio-Cortez Announces Run for Schumer’s NY Senate Seat in 2028",
-      "source": "Bloomberg Government News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSkcwT1VkQzZseW5oeE8wM3ZPM0RZSmhzSFcybk9GNjFsMEdhVXdac1NYcFAtd0xtZEFXelNzYjMxeFpOZEwxcUpvYVZCMmpMQmFfQW9Kc3dGbzJza1pkbU5JUi1pS050N1JmVkZ5R3hQc2otZ0hSaTFITTN2ZWxnZjhUMmRidGotR21vbklGY0RzbXNkbEV5cFl1TW43NUw1a2lLcm5iOFlhdw?oc=5",
-      "published_at": "2026-12-08T13:23:00+00:00"
-    },
-    {
-      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZR21mVzZ4ZE9mRXREZDlzdzJuV0RvNHRIcmN4TnU5SHRKQUI3R0Z6UUZDVDhoWTVJejFpRlRnaTJHUzA2eEFNOU10Tm8wTnR4bW8wRkJaOG5oSHM?oc=5",
-      "published_at": "2026-12-08T19:31:06+00:00"
-    },
-    {
-      "title": "Ocasio-Cortez announces 2028 US Senate bid after Schumer’s retirement",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNk04RTdlaHBkZ19ZV2VXZjM0Q09scWI5WHk4Wm9QVzJwOW1WVTBMZ2twcXI4YklpTmV4bUdQRm9PQnlxV0F1Vmd3eWhEZTNpMWlOMEtFbk43eUpTdmE2U2FSMXQ3QVllSWJTX1FIdGQ3anQ1UVdEdWdyeW1uN18wNktXbFJ2cVN2UXRLNi1COE1jeWhrV2syWlZhTTVKNnBZUVc2bGpHZ9IBrAFBVV95cUxOOWNUWUVaTEpxOGJ5ZDdDeGZIZ2J6UlRxSW9mbE5KckZITVNMaDByLWQ4cTVxeWZ4aVQ3NDFVS2plTXM5Q0IwbHpQRjR5bTNqNzU4SmxTbEtjTGpxbTlSemNDMG9vU1Q3TlZmemxJN1VDNzJSbldsY241M2lZV21oUTdlV21haGVNTHF5VDg0NzhmemFGYTZlcTg5aXF1T013T2ZITS1zMFZ6SENl?oc=5",
-      "published_at": "2026-12-08T19:38:28+00:00"
     },
     {
       "title": "Gambia clears Barrow to run for third presidential term, approves eight other candidates",
@@ -1238,22 +1132,10 @@
       "published_at": "2026-12-07T07:15:00+00:00"
     },
     {
-      "title": "Indigenous deaths in custody hit record high in Australia",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42NEZhZmJianlGZlVGeHJkaElEc1ItSTJ1VmNXOVZRRFhNczN0cVBlUmFKd0NYZjgxdjJJNDBBN3NGajcyU2cwZjItQkF4YUlzd0U4Rl9meWR6Zw?oc=5",
-      "published_at": "2025-12-11T08:00:00+00:00"
-    },
-    {
       "title": "Carney's Liberals win 3 special elections to keep majority as Canada confronts Trump threats",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ0ZPdGMtNk9lcEMyeGVHeVpjcWJSTzhQVW9FTm9ZUnlDbTV6a0hMdHFwSnJKRG4wRzF6RnhmaEtwek5vODdaTEVOY0tlQW5XMHZZa0xTaVNTNmtENlJkWWZjRUZ1LWVzelJ1XzlCdURjX1hDVkFTQVE5b0tISDA0MGtzRGRONmZtbXlMbnI1MkJFakRkMWVNTDQyeWRUc05KQnBBUm1pTVItc3ExTVVxVW56R3RtaGlkNXNRRFdlbUxIYkxLUFYw?oc=5",
       "published_at": "2026-09-01T07:00:00+00:00"
-    },
-    {
-      "title": "Samsung Nears $15 Billion Deal for Modexus Solutions",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZHhaSXdBQWRwLU1aZjYyVGhfdWNrbXgxNFRndmlaWks1NjIzaVhoUTJKYkJXd2lfeEpyVmhZRGxwVzZJVHJGN1lPa09pWWJ2NTFHaE5pOFlDUVRHSGt5dTkyeFB0blhuU2h0RmQwak0wcmpiUkVLRVptYzZFT2QtRzAwRGpybDdqNUs4aWExR2lkMGY4dV9zY24xRGNDdk9SdHprNUtzNkZkMGxrZ1FVV1VR?oc=5",
-      "published_at": "2026-12-04T21:33:09+00:00"
     },
     {
       "title": "Samsung to buy Modexus for $14.5 billion, its biggest bet yet on data centre cooling",
@@ -1298,10 +1180,34 @@
       "published_at": "2026-12-08T20:34:21+00:00"
     },
     {
+      "title": "Far-right party takes power in a German state for the first time since World War II",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZks0b3JXOUY4QzZyMHNfZTB2RTBiQlBnWHA1dDBzeVVjT2NINHVzWkdaNmYtdnN0VnBSd0lrb3hTclZsYlkxR0xvWVlEdHdqalRjWDhJTTZXRTg4bjlnRjhkYnNFN0FXV1J5aGZLdkR0bUZPQTJPLXV4ejBpektGb1B2RExCWjBHcEpha19kdjhWX2hRTlo4Q2ludUFxS2tkaGtUX2ZXX1I?oc=5",
+      "published_at": "2026-12-08T20:29:00+00:00"
+    },
+    {
+      "title": "Ocasio-Cortez announces 2028 US Senate bid after Schumer’s retirement",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNk04RTdlaHBkZ19ZV2VXZjM0Q09scWI5WHk4Wm9QVzJwOW1WVTBMZ2twcXI4YklpTmV4bUdQRm9PQnlxV0F1Vmd3eWhEZTNpMWlOMEtFbk43eUpTdmE2U2FSMXQ3QVllSWJTX1FIdGQ3anQ1UVdEdWdyeW1uN18wNktXbFJ2cVN2UXRLNi1COE1jeWhrV2syWlZhTTVKNnBZUVc2bGpHZ9IBrAFBVV95cUxOOWNUWUVaTEpxOGJ5ZDdDeGZIZ2J6UlRxSW9mbE5KckZITVNMaDByLWQ4cTVxeWZ4aVQ3NDFVS2plTXM5Q0IwbHpQRjR5bTNqNzU4SmxTbEtjTGpxbTlSemNDMG9vU1Q3TlZmemxJN1VDNzJSbldsY241M2lZV21oUTdlV21haGVNTHF5VDg0NzhmemFGYTZlcTg5aXF1T013T2ZITS1zMFZ6SENl?oc=5",
+      "published_at": "2026-12-08T19:38:28+00:00"
+    },
+    {
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZR21mVzZ4ZE9mRXREZDlzdzJuV0RvNHRIcmN4TnU5SHRKQUI3R0Z6UUZDVDhoWTVJejFpRlRnaTJHUzA2eEFNOU10Tm8wTnR4bW8wRkJaOG5oSHM?oc=5",
+      "published_at": "2026-12-08T19:31:06+00:00"
+    },
+    {
       "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanN1LWF4TzltU0tsRW1LaG5OcHNrOXN2dVlMcG8ta2JRS3NjalVSTk1Bc0xFS09sTVRPSVAyYUc5X2xxZkxaTGlfZzY5VndRZzlSYWVsOU1XeVVBRnhfUDFkekRtclVmSlJLTzN0YVZKaS1XeDFnWHBKZnUzS3JGTHNSRmxCM0V2Yzh3UDZVSkdfR2VyeE5UR3Vya1NhN1JJNFRRSmk2MExXWDg?oc=5",
       "published_at": "2026-12-08T18:22:00+00:00"
+    },
+    {
+      "title": "Carney’s Liberals expand majority in Canadian special elections but face setback from left",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTVI0a0h0Rk5TVFdHbU4zdmlNN2hBa0M0d0JJYXFOVHJIUVlnQzkwaG9RTW92RzVXRlFoSkdXNTFFSFVGaktpNjhPWHZyWUFyRDJEN2FKYmRKZ0F4WnhiODdRYnFFMkFveHVHdTVrTFFfckhsVnllLXhHTTA3aTk0eS15Tll1b2pHV1dlM1NSRVlIMzNXbkE?oc=5",
+      "published_at": "2026-12-08T18:07:00+00:00"
     },
     {
       "title": "Macron announces eight more French nuclear reactors despite cost, climate concerns",
@@ -1358,10 +1264,10 @@
       "published_at": "2026-12-08T13:35:53+00:00"
     },
     {
-      "title": "Carney’s Liberals expand majority in Canadian special elections but face setback from left",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTVI0a0h0Rk5TVFdHbU4zdmlNN2hBa0M0d0JJYXFOVHJIUVlnQzkwaG9RTW92RzVXRlFoSkdXNTFFSFVGaktpNjhPWHZyWUFyRDJEN2FKYmRKZ0F4WnhiODdRYnFFMkFveHVHdTVrTFFfckhsVnllLXhHTTA3aTk0eS15Tll1b2pHV1dlM1NSRVlIMzNXbkE?oc=5",
-      "published_at": "2026-12-08T10:01:01+00:00"
+      "title": "Ocasio-Cortez Announces Run for Schumer’s NY Senate Seat in 2028",
+      "source": "Bloomberg Government News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSkcwT1VkQzZseW5oeE8wM3ZPM0RZSmhzSFcybk9GNjFsMEdhVXdac1NYcFAtd0xtZEFXelNzYjMxeFpOZEwxcUpvYVZCMmpMQmFfQW9Kc3dGbzJza1pkbU5JUi1pS050N1JmVkZ5R3hQc2otZ0hSaTFITTN2ZWxnZjhUMmRidGotR21vbklGY0RzbXNkbEV5cFl1TW43NUw1a2lLcm5iOFlhdw?oc=5",
+      "published_at": "2026-12-08T13:23:00+00:00"
     },
     {
       "title": "Kenya court declares $2.5bn US health deal unconstitutional",
@@ -1398,12 +1304,6 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTmQzaTEtcnVJQm1YUGpNVjVoVGpicFk1OXM5Y3Aya05CTFZuY29qNTFEOWFnWXpWVlV5RmVWbEdfczB1WXI2UmJWSlhyWTA3YmlSdGw4dTJwN19oVW80V2MtMXJiYkxPb2pfV1VnV29QaFJ2T3JzeWJTNjVyT0I0UU5QOXA1UFZEc3pZS2xFYjJzUjI2STRuLWZTMzhVOWNHNDJYQnphdVlWLWpSZkZOa3RXMGVMUERtOHVzcGozUkhRakZtVEx6S3RGeFhOWW50?oc=5",
       "published_at": "2026-12-08T04:54:22+00:00"
-    },
-    {
-      "title": "Far-right party takes power in a German state for the first time since World War II",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZks0b3JXOUY4QzZyMHNfZTB2RTBiQlBnWHA1dDBzeVVjT2NINHVzWkdaNmYtdnN0VnBSd0lrb3hTclZsYlkxR0xvWVlEdHdqalRjWDhJTTZXRTg4bjlnRjhkYnNFN0FXV1J5aGZLdkR0bUZPQTJPLXV4ejBpektGb1B2RExCWjBHcEpha19kdjhWX2hRTlo4Q2ludUFxS2tkaGtUX2ZXX1I?oc=5",
-      "published_at": "2026-12-08T04:26:00+00:00"
     },
     {
       "title": "California wildfire arsonist gets 34 years to life in prison",
@@ -1866,6 +1766,12 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcEZ3QzkzZ1oyYUd3RExjUnJFYkk3RFR1WkR5M1IyclJRbUR2OHZRdFBTYUEyUFg0b3hTZkZfYndjTVFPbDhxZ2xvTGhDeTJud1Rmb0VnVlF1TTNZa2NESEJJQXBvODg1OHR4ZWVBeklhcnNkRUU1T0tibDNiR1hqME9wYWhIYWk4MEh0QU9IenQyR1dJT2lsMmJidzFkb3dZVi11U1ZfeE40TTlwSTAxXzhxNA?oc=5",
       "published_at": "2026-12-04T21:45:17+00:00"
+    },
+    {
+      "title": "Samsung Nears $15 Billion Deal for Modexus Solutions",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZHhaSXdBQWRwLU1aZjYyVGhfdWNrbXgxNFRndmlaWks1NjIzaVhoUTJKYkJXd2lfeEpyVmhZRGxwVzZJVHJGN1lPa09pWWJ2NTFHaE5pOFlDUVRHSGt5dTkyeFB0blhuU2h0RmQwak0wcmpiUkVLRVptYzZFT2QtRzAwRGpybDdqNUs4aWExR2lkMGY4dV9zY24xRGNDdk9SdHprNUtzNkZkMGxrZ1FVV1VR?oc=5",
+      "published_at": "2026-12-04T21:33:09+00:00"
     },
     {
       "title": "Two men sentenced after A361 crash that killed 62-year-old",
@@ -4128,13 +4034,19 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOVRWaEh3VUw5X3h4aU9PVG9XZVlYdU5ac1JkV2dCLXQ1dk1PN3BJZ2JGVU02c2RaaUk5ZGJ6NmVKaXZRLWo1Wl9waVZxSUQ3TWJqcFJEX1pYbV9fa2l0Q3I1ZnIxX3d2aHE4S3ZPVjBQMnhIVS1aWWJ3MWpENEpjWTJWQ1BVWUxGYnlhcGhzdy1IYXptSlNnQ3JFZVkwbjNkaDFmd1JhcUF6SjB4bHQwdWRn0gG3AUFVX3lxTE40RjZnMUtWcVV5aTN1dEVVY1RVMXFoZzBUSGxWdy1MSUJzbE5vTDRVcGhKcE50UXJPRVNTdW94QUM0Q2E3WkdENnppQWlOZ29KRUpHTjNLd1lJRzV1SDlvRU16QzhheVo3cXoxSEhPVk1ZY0pfbC12YzlrcUpCX2JJX0NickVjUUhScVV0dERFR2dlRTFKcC0xOGRwNGtFT3RGc1Y2dGJUSFZKcXp3R0RYV3RTb0VROA?oc=5",
       "published_at": "2026-09-20T07:00:00+00:00"
+    },
+    {
+      "title": "Indigenous deaths in custody hit record high in Australia",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42NEZhZmJianlGZlVGeHJkaElEc1ItSTJ1VmNXOVZRRFhNczN0cVBlUmFKd0NYZjgxdjJJNDBBN3NGajcyU2cwZjItQkF4YUlzd0U4Rl9meWR6Zw?oc=5",
+      "published_at": "2025-12-11T08:00:00+00:00"
     }
   ],
   "context_checks": {
     "09b272b767f5": {
       "version": 4,
-      "query": "court trump kenya",
-      "at": "2026-12-09T04:47:09.010378+00:00",
+      "query": "kenya us court",
+      "at": "2026-12-09T05:42:08.063623+00:00",
       "stage": 1,
       "matched": false,
       "exhausted": false,
@@ -4143,7 +4055,34 @@
     "97c8f6d7829d": {
       "version": 4,
       "query": "german ii war",
-      "at": "2026-12-09T04:47:09.010378+00:00",
+      "at": "2026-12-09T05:42:08.063623+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "e60a4bb2cfbb": {
+      "version": 4,
+      "query": "ai microsoft slipping",
+      "at": "2026-12-09T05:42:08.063623+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "e64c8e06d9a3": {
+      "version": 4,
+      "query": "congress ai microsoft safety",
+      "at": "2026-12-09T05:42:08.063623+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "af5592a14046": {
+      "version": 4,
+      "query": "virginia beach driver crash",
+      "at": "2026-12-09T05:42:08.063623+00:00",
       "stage": 2,
       "matched": false,
       "exhausted": false,
@@ -4157,33 +4096,6 @@
       "matched": false,
       "exhausted": false,
       "searched_days": 180
-    },
-    "e60a4bb2cfbb": {
-      "version": 4,
-      "query": "ai microsoft slipping",
-      "at": "2026-12-09T04:47:09.010378+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "e64c8e06d9a3": {
-      "version": 4,
-      "query": "congress ai microsoft safety",
-      "at": "2026-12-09T04:47:09.010378+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "af5592a14046": {
-      "version": 4,
-      "query": "virginia beach driver crash",
-      "at": "2026-12-09T04:47:09.010378+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
     },
     "aaea0cbc22b5": {
       "version": 4,
