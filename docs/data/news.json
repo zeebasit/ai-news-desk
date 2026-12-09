@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T23:17:20.567394+00:00",
+  "generated_at": "2026-12-09T00:12:10.808919+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
       "id": "e60a4bb2cfbb",
       "title": "World on borrowed time with AI safety, Microsoft warns",
       "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/989c/live/af69aea0-f32e-11f1-99b6-a35a62fa4264.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad6f/live/c5c01b70-f32f-11f1-99b6-a35a62fa4264.jpg",
       "category": "Tech",
       "importance": "Major",
       "background_only": false,
@@ -19,7 +19,7 @@
       ],
       "sources": [
         {
-          "name": "BBC World",
+          "name": "BBC Technology",
           "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-08T17:47:05+00:00",
           "paywalled": false
@@ -40,7 +40,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wbS1sUUhPbTduclBFVmw1TV81REZFYlVza1AzbVlab2haa1JTSHE1S1RjVlN4VlIzMWkzZDQ3WDBrVEU4ckYyc2J3Wk0yOEtpSnRBWGVNVVpaZ2c?oc=5",
       "first_reported_at": "2026-12-08T13:34:42+00:00",
       "update_count": 8,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-08T14:27:13.956811+00:00",
@@ -84,6 +84,10 @@
         },
         {
           "at": "2026-12-08T23:17:20.567394+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-09T00:12:10.808919+00:00",
           "source_count": 3
         }
       ],
@@ -131,10 +135,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-08T13:32:01.563351+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-08T14:27:13.956811+00:00",
           "source_count": 2
         },
@@ -176,6 +176,10 @@
         },
         {
           "at": "2026-12-08T23:17:20.567394+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-09T00:12:10.808919+00:00",
           "source_count": 2
         }
       ],
@@ -244,6 +248,10 @@
         {
           "at": "2026-12-08T23:17:20.567394+00:00",
           "source_count": 5
+        },
+        {
+          "at": "2026-12-09T00:12:10.808919+00:00",
+          "source_count": 5
         }
       ],
       "context": {
@@ -251,7 +259,91 @@
         "coverage_from": null,
         "search_query": "without us ocasio",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "7b568fef2a71",
+      "title": "[Defense Alliances] South Korean Defense Orders Fall Despite European Rearmament; Joint Production and Security Cooperation Offer a Way Forward",
+      "summary": "[Defense Alliances] South Korean Defense Orders Fall Despite European Rearmament; Joint Production and Security Cooperation Offer a Way Forward Economy.ac",
+      "image": "",
+      "category": "Europe/UK",
+      "importance": "Major",
+      "background_only": false,
+      "score": 55.2,
+      "published_at": "2026-12-07T07:14:57+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "defence industrial agreement"
+      ],
+      "sources": [
+        {
+          "name": "Economy.ac",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oSGU3aGpuTURUUmNyWWFPWU53Y1BZTjlzRXB0clp1dGhZNUdwU1lKSDZWN1RBTmppQ1RIc1AwdXhwMkw4bkR6RXVKQlJTandqdVM1NjZqTQ?oc=5",
+          "published_at": "2026-12-07T07:14:57+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oSGU3aGpuTURUUmNyWWFPWU53Y1BZTjlzRXB0clp1dGhZNUdwU1lKSDZWN1RBTmppQ1RIc1AwdXhwMkw4bkR6RXVKQlJTandqdVM1NjZqTQ?oc=5",
+      "first_reported_at": "2026-12-07T07:14:57+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-09T00:12:10.808919+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "defense alliances south",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "9c6a54356376",
+      "title": "DIRKS Defence awarded build deal for German CAVS programme",
+      "summary": "DIRKS Defence awarded build deal for German CAVS programme Army Technology",
+      "image": "",
+      "category": "Europe/UK",
+      "importance": "Major",
+      "background_only": false,
+      "score": 53.0,
+      "published_at": "2026-12-08T19:17:48+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "defence industrial agreement"
+      ],
+      "sources": [
+        {
+          "name": "Army Technology",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc0Rnc181ZEhlTndUMWU5NlhwbWFwRGJRdkdzWGFCcXhmc190dkJHODNEVjRIeGlQYXNheVRFZjFfWk5JZ0o5N2FuQ1VSYWRTZjNLMG02dG9nVjdueXRlSll4Qm03RGw1THZDOG55SkYtalJYVFRnRkpGQ3NfSy02bFlabC1lelBmN3A1bDB5S0RjNkRCclE0anpzV3Q?oc=5",
+          "published_at": "2026-12-08T19:17:48+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc0Rnc181ZEhlTndUMWU5NlhwbWFwRGJRdkdzWGFCcXhmc190dkJHODNEVjRIeGlQYXNheVRFZjFfWk5JZ0o5N2FuQ1VSYWRTZjNLMG02dG9nVjdueXRlSll4Qm03RGw1THZDOG55SkYtalJYVFRnRkpGQ3NfSy02bFlabC1lelBmN3A1bDB5S0RjNkRCclE0anpzV3Q?oc=5",
+      "first_reported_at": "2026-12-08T19:17:48+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-09T00:12:10.808919+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "dirks defence german",
+        "search_days": 730,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -263,19 +355,18 @@
       "category": "Europe/UK",
       "importance": "Major",
       "background_only": false,
-      "score": 55.4,
-      "published_at": "2026-12-08T20:29:00+00:00",
+      "score": 50.4,
+      "published_at": "2026-12-08T19:22:37+00:00",
       "source_count": 5,
       "reasons": [
         "high-impact event",
-        "5 trusted sources",
-        "broad recent coverage"
+        "5 trusted sources"
       ],
       "sources": [
         {
           "name": "AP News",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZks0b3JXOUY4QzZyMHNfZTB2RTBiQlBnWHA1dDBzeVVjT2NINHVzWkdaNmYtdnN0VnBSd0lrb3hTclZsYlkxR0xvWVlEdHdqalRjWDhJTTZXRTg4bjlnRjhkYnNFN0FXV1J5aGZLdkR0bUZPQTJPLXV4ejBpektGb1B2RExCWjBHcEpha19kdjhWX2hRTlo4Q2ludUFxS2tkaGtUX2ZXX1I?oc=5",
-          "published_at": "2026-12-08T20:29:00+00:00",
+          "published_at": "2026-12-08T04:06:58+00:00",
           "paywalled": false
         },
         {
@@ -306,12 +397,8 @@
       "lead_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZks0b3JXOUY4QzZyMHNfZTB2RTBiQlBnWHA1dDBzeVVjT2NINHVzWkdaNmYtdnN0VnBSd0lrb3hTclZsYlkxR0xvWVlEdHdqalRjWDhJTTZXRTg4bjlnRjhkYnNFN0FXV1J5aGZLdkR0bUZPQTJPLXV4ejBpektGb1B2RExCWjBHcEpha19kdjhWX2hRTlo4Q2ludUFxS2tkaGtUX2ZXX1I?oc=5",
       "first_reported_at": "2026-12-08T12:29:47+00:00",
       "update_count": 9,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-08T13:32:01.563351+00:00",
-          "source_count": 3
-        },
         {
           "at": "2026-12-08T14:27:13.956811+00:00",
           "source_count": 3
@@ -354,6 +441,10 @@
         },
         {
           "at": "2026-12-08T23:17:20.567394+00:00",
+          "source_count": 5
+        },
+        {
+          "at": "2026-12-09T00:12:10.808919+00:00",
           "source_count": 5
         }
       ],
@@ -433,6 +524,10 @@
         {
           "at": "2026-12-08T23:17:20.567394+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-09T00:12:10.808919+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -482,6 +577,10 @@
         },
         {
           "at": "2026-12-08T23:17:20.567394+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-09T00:12:10.808919+00:00",
           "source_count": 1
         }
       ],
@@ -541,6 +640,10 @@
         {
           "at": "2026-12-08T23:17:20.567394+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-09T00:12:10.808919+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -578,7 +681,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQXMxbzA0a1lhR0tMc0stUkJZUlpPaTRoUlZDY1hkRng1cHQ0dzBkMlNPWkFleGFEeXlJN00zM3VmYVQwTVMybUI1Y2h3RHJRd0s3emdYVXVyZkhZMUEyMnVFdjk1bGRYZ3NXckFQLUFiQ2lQS1ZyVWdfcmZiUDBhajJVNVJRelBsYmlFcm1fU2tDVFpOOTBMb1pUSEdmN1lVcVh1dWw5V2ZjRFlLM1dVU1I0akJmUdIBvgFBVV95cUxQZGxENmt4Rmk1b2prNl8tSTRPVk9ZZ0RGU2pTMTdZY1IwMVh2dGNJem1JT1A5YXlpREtwTGdRUDg0cjRkVXptNjRLYXpsbFpFUVMzNjMtUmkwek12SUd3dVNfWk1YVXNxdklpdnhrLVdxRTgwaU54cFRjejVxaXB1ZndjeGtJUzYtZWtmZmViNWYwLXFMSlVGVnNjTWVybFdJMkh2cUtuNEhIcGRxNTNZQkVHQnZxVzVzYzdKdnJn?oc=5",
       "first_reported_at": "2026-12-08T19:05:49+00:00",
       "update_count": 2,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-08T19:57:09.882287+00:00",
@@ -599,6 +702,10 @@
         {
           "at": "2026-12-08T23:17:20.567394+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-09T00:12:10.808919+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -606,7 +713,7 @@
         "coverage_from": null,
         "search_query": "driver west philly crash",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -636,7 +743,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVTVfV0NDaXhXTDdXMC1jdm9uR2ZSWnZOWlVzQzlNUm5uSDAxMGlmOUo5cDVqWkVfVkVIeGw0Wk4yc0c4eEJTTEduNFJGRDhJZ3JtdU10QzVlQnBKZDJaWDEyX3VPN3QwSmV6OFp5cFJjWUpjNmFvbUwwNjJZRXFVZFhpYmdOd25LZTlCeEREVjBRU0o00gGaAUFVX3lxTFBLdzNIV1poRlN1V1ZfSlhEeHNtdkFqNFZ5ZEF1NkZ4YnpaeWRCRlV1YjROYzZqWXRrSXZObHZBMEJKdk9YenprSGZxVmdvX0txaC1kNmZ0WVdyanpvM2ZzaHl6eGRBRFlmYnpJVWUxQ0MtQzF5TnBOZWtNV01GLUhpd3hRODZ4MGI1Y2hGTWM2Tk1mRDhrYlJjU2c?oc=5",
       "first_reported_at": "2026-12-08T19:05:49+00:00",
       "update_count": 2,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-08T19:57:09.882287+00:00",
@@ -657,6 +764,10 @@
         {
           "at": "2026-12-08T23:17:20.567394+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-09T00:12:10.808919+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -664,7 +775,7 @@
         "coverage_from": null,
         "search_query": "alpha jalloh west crash",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -727,6 +838,10 @@
         {
           "at": "2026-12-08T23:17:20.567394+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-09T00:12:10.808919+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -779,10 +894,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-08T13:32:01.563351+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-08T14:27:13.956811+00:00",
           "source_count": 3
         },
@@ -824,6 +935,10 @@
         },
         {
           "at": "2026-12-08T23:17:20.567394+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-09T00:12:10.808919+00:00",
           "source_count": 3
         }
       ],
@@ -908,10 +1023,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-08T13:32:01.563351+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-08T14:27:13.956811+00:00",
           "source_count": 3
         },
@@ -953,6 +1064,10 @@
         },
         {
           "at": "2026-12-08T23:17:20.567394+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-09T00:12:10.808919+00:00",
           "source_count": 3
         }
       ],
@@ -1039,6 +1154,10 @@
         {
           "at": "2026-12-08T23:17:20.567394+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-09T00:12:10.808919+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1086,10 +1205,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-08T13:32:01.563351+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-08T14:27:13.956811+00:00",
           "source_count": 1
         },
@@ -1132,6 +1247,10 @@
         {
           "at": "2026-12-08T23:17:20.567394+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-09T00:12:10.808919+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1144,6 +1263,85 @@
       }
     },
     {
+      "id": "713c117604e7",
+      "title": "Houthi drone strikes iconic Riyadh tower",
+      "summary": "Houthi drone strikes iconic Riyadh tower Al Jazeera",
+      "image": "",
+      "category": "Middle East",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 40.2,
+      "published_at": "2026-12-08T19:55:02+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNejRITmZwaG9jWFF3aV9rOEdhOHBFb3k1OEMyYkRaeDk2Y3RwbHRSU1ZGWHl4YXZkQjFtOUh4VnN1N0I1dU1YNnhCNHFuMkJRS3ZQcjExMTI2eFN1QVdwRmRGR09sRUdvazBIU1dnZk10SzN5bWN1czFxMGFHWU9WQzBDYndPVl9PLTRnLTZyNmRPVWdmQTRQQkhqZkJUekxRS0cySDBMeDZqb0xqUEFkZTd0dGlDQkU2V2tpakJZNWhyemhzcjVITHAtZw?oc=5",
+          "published_at": "2026-12-08T19:55:02+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWxDTzZ2V0FTbUVXbktHTUZsRmpKc1BPcHVDMHVGdGNmZUs0aXNzSzJVdGlJeUJaQjBqZVVIYllBMkFfbWNpTzdvWEsxMEtPVy1kdlEzOFo2YWlzM2duTmxEZDYyRGpIWmktSjBKMUw4WGgyTU5tZ05aQ2xKMUlNYXN4MTMzSlNU0gGOAUFVX3lxTFA0emkxV3JOM0J5QzhFUTV3TmhaLXAtNnJsMEQ5LUprUlhHM3JFa2haWUxUZVhwbDBjUk4xYnBXMFhLZWhFeXFlNWU4RlhvVHNpMk1sY2p5VllFN0Iyd2ZWci1GZ1UyVWVjakNqRWUyMDhkdzBrSE5GclJkcjc2M0NGTUplVV9RQzdlVUJwVXc?oc=5",
+          "published_at": "2026-12-07T02:40:56+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWxDTzZ2V0FTbUVXbktHTUZsRmpKc1BPcHVDMHVGdGNmZUs0aXNzSzJVdGlJeUJaQjBqZVVIYllBMkFfbWNpTzdvWEsxMEtPVy1kdlEzOFo2YWlzM2duTmxEZDYyRGpIWmktSjBKMUw4WGgyTU5tZ05aQ2xKMUlNYXN4MTMzSlNU0gGOAUFVX3lxTFA0emkxV3JOM0J5QzhFUTV3TmhaLXAtNnJsMEQ5LUprUlhHM3JFa2haWUxUZVhwbDBjUk4xYnBXMFhLZWhFeXFlNWU4RlhvVHNpMk1sY2p5VllFN0Iyd2ZWci1GZ1UyVWVjakNqRWUyMDhkdzBrSE5GclJkcjc2M0NGTUplVV9RQzdlVUJwVXc?oc=5",
+      "first_reported_at": "2026-12-08T19:55:02+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-09T00:12:10.808919+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Houthi attack on Riyadh’s PIF Tower injures 11",
+            "source": "Financial Times",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRUoyYnRtNnd0OXpFV2M3VjdGZ0dqdnk0dFp0NmVFMkoxTnAxU28wWXdKZVRRREJEN1Zra1ZpaUE1NmR5eXVjT1hTMTR1SDhNbnpDU0lPMHg2a2c4SjZHUmVrQjRzcE9YTHFfYS0xZ3dwcVdQQno1UHNmb0FUWEs2UjdGQUw?oc=5",
+            "published_at": "2026-11-24T08:00:00+00:00"
+          },
+          {
+            "title": "Saudi civil defence says 11 injured in Houthi drone attack on Riyadh tower",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT3JsaU96a05ySk9rVHZIazNjQmt6Z2ZCZF9nRWFSVHVqa0s1LVhhRXhVc1VSMjNfWHhQTVZyZU9GZEtsZHRRVU5yVGVUYmVwZkRDNC1iSmYyWDc0UTdhV2pOenhuWDFkQ0ZWWkhwcTFoN2tsU3JjcllUWWJkcDBvUHU4MTAzSi0zX05oM0NLQVpua1VFNmJfcWE3cmh1al82V29SdDhCSkc4d9IBrwFBVV95cUxPQ1M5eHo1Rk9NaE5DM2hNbGF1akUxczVaekNKRWRUN3JxZ0ZJd05TYno2b2o2bVU0ZWJxWE5GWE5kT19lRHR6Z3k0TVpkaXFuY2dBMXNmaFE2YWpubno0VGZFUFlEbEJqY2NKODVWX09BVUpEUGZTXzRrY3RZWi1YUFdtaUN2amFOSm1sNXJRRzA3TW84Sk0wcUJYN1NCSEpKbV9ZZk8zNUtZSzJVdjFV?oc=5",
+            "published_at": "2026-11-24T08:00:00+00:00"
+          },
+          {
+            "title": "Watch Houthi Drone Hits Riyadh Financial District, Injuring 11 Amid Near-Daily Saudi Attacks",
+            "source": "Bloomberg.com",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcmk2VFhRckNUeVduam5iX2xWOWVFR2Fkbmx3S2J2WktrSm1zTzA1eUxFR3A2QzlnRmZOS1E0VGh2RmFqcWI1V0hwelptWTNfOG9RZHJEWG5NOFZwTnE5NEI2UVhsR1hkMTUwNjdBQVlnbkpLWld4cWZnYWdqLThhNmRrdnZ1bDRRVTlHY01zWjduenhnTTlB?oc=5",
+            "published_at": "2026-11-25T08:00:00+00:00"
+          },
+          {
+            "title": "Four injured as shrapnel from intercepted Houthi missile hits Riyadh office tower",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMHNOZ2huOU5LSDN2dkdNTG1MVmRieFhfOFNOLWtUMFlnRHFIYlE4eEpobVZ5dG9ZZkZmUGFsZXRkeUdPakJFTDFUTFZmUXBjcnN0UGdZdGxCcmp5aWt5ZGU0YXpVUldRVUFlVVlPVWp6eEdyLWlXeWZ4dG9HWWNVd0JCT0ZUbndVaWlTMlV4LVVOb0JoYllrZFJ1VEdMSEFi?oc=5",
+            "published_at": "2026-12-02T23:29:00+00:00"
+          },
+          {
+            "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORy1nUXVuY3FRenVkclFPampWUFdqY096dXNkTUtORGthR2EtV1lOZl90WWNRQnVKSS1ZYUNFVkhtTjRyYVdnbVl2LW9HVnI5cnZlVzJzZUM2MEN0WDlldTQ0SVhxZjVpXzNKRXg1clFTQWRDbEVGVlp6WXowQVBzV3lLYXoxZ1FpbjJYZVBLeFFMZnE0bDdreENFVjNodkdJNWZuc3A3M3E4TEx6MzJIV0x0Yk7SAboBQVVfeXFMTjNQTWlLY21iNkFjaVpLZk8zSnRYS2p2cXAyUUJ3QzVNaVhXejhmMzl6VllUWlhjNWxWVEEtUFdNSENqWXlVOFNqMnFmQ3lmQ2lRY2J3TDMwM0FlelBBdDhNU2x3Z1Y3X2dURzRKOXZacjNlVEd1SmJpQWtkcEpydWxNMGxtcHVwazJ6MVE5SzQ1bGU1WDRQcFhrQTNmb1N3TTdKTHVQalM5S25IcFBHamxldXdLSlFCLTdR?oc=5",
+            "published_at": "2026-12-03T20:05:22+00:00"
+          }
+        ],
+        "coverage_from": "2026-11-24T08:00:00+00:00",
+        "search_query": "houthi riyadh drone",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
+      }
+    },
+    {
       "id": "414afa047b70",
       "title": "Indigenous deaths in custody jump to record level in Australia",
       "summary": "Overall deaths in custody jumped by 30 per cent to 147, the highest number since records began in 1979-80.",
@@ -1151,8 +1349,8 @@
       "category": "World",
       "importance": "Notable",
       "background_only": false,
-      "score": 40.4,
-      "published_at": "2026-12-08T02:28:45+00:00",
+      "score": 40.2,
+      "published_at": "2026-12-08T06:05:00+00:00",
       "source_count": 1,
       "reasons": [
         "record institutional or health trend"
@@ -1167,13 +1365,9 @@
       ],
       "lead_url": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
       "first_reported_at": "2026-12-08T06:05:00+00:00",
-      "update_count": 5,
-      "updated": false,
+      "update_count": 6,
+      "updated": true,
       "coverage_history": [
-        {
-          "at": "2026-12-08T13:32:01.563351+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-08T14:27:13.956811+00:00",
           "source_count": 1
@@ -1216,6 +1410,10 @@
         },
         {
           "at": "2026-12-08T23:17:20.567394+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-09T00:12:10.808919+00:00",
           "source_count": 1
         }
       ],
@@ -1236,48 +1434,6 @@
       }
     },
     {
-      "id": "3c170dde3060",
-      "title": "Hezbollah urges nationwide strike in Lebanon over explosives case",
-      "summary": "Hezbollah urges nationwide strike in Lebanon over explosives case Al Jazeera",
-      "image": "",
-      "category": "Middle East",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 40.0,
-      "published_at": "2026-12-08T20:34:21+00:00",
-      "source_count": 1,
-      "reasons": [
-        "significant public impact",
-        "large scale"
-      ],
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS2syMTZrRVBaeDJ6eldMT180eGdIQ0Q4MWdTOWo1cWtZN0pYQVBERkQ4NGcwZzZYcVlFNXRJQXlfRktkVS1sLTBVZU9CZnhjRE11Q285b0txS0w1Rk44ZG10WXU2VXM2b3h2ZFRtbFBtMFFqZ0xxMmdKSFlEZm9fMzV6Zk9kdGFPWlgyWmZHdUh4d3k5cml4c250d1pYN3poRjhCOEJyZXRiZ9IBrwFBVV95cUxPWjdKdUVZdndXa2tpcnI5eFlINWNBSFFwaU5LeGwwemxES0FyZzByR0pPaXRfam9Hc29pcVJMZ1EzbE5wYkhPVkNuNFZFb200QTBPM2tnQjYzckdZaWVWS1JFcFBNdTlXM1lDR1dMMTJ0LUNrYzc5dmpQVm1oSjRrUkljdm5fTVBub2cwTFlJaUpDVXNMaVBJX0cyQ3Y5RENLZURaNFZmOXhDOGlpd29r?oc=5",
-          "published_at": "2026-12-08T20:34:21+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS2syMTZrRVBaeDJ6eldMT180eGdIQ0Q4MWdTOWo1cWtZN0pYQVBERkQ4NGcwZzZYcVlFNXRJQXlfRktkVS1sLTBVZU9CZnhjRE11Q285b0txS0w1Rk44ZG10WXU2VXM2b3h2ZFRtbFBtMFFqZ0xxMmdKSFlEZm9fMzV6Zk9kdGFPWlgyWmZHdUh4d3k5cml4c250d1pYN3poRjhCOEJyZXRiZ9IBrwFBVV95cUxPWjdKdUVZdndXa2tpcnI5eFlINWNBSFFwaU5LeGwwemxES0FyZzByR0pPaXRfam9Hc29pcVJMZ1EzbE5wYkhPVkNuNFZFb200QTBPM2tnQjYzckdZaWVWS1JFcFBNdTlXM1lDR1dMMTJ0LUNrYzc5dmpQVm1oSjRrUkljdm5fTVBub2cwTFlJaUpDVXNMaVBJX0cyQ3Y5RENLZURaNFZmOXhDOGlpd29r?oc=5",
-      "first_reported_at": "2026-12-08T20:34:21+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-08T23:17:20.567394+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "hezbollah lebanon strike",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "searched"
-      }
-    },
-    {
       "id": "1ae94164b54c",
       "title": "War and unrest",
       "summary": "War and unrest AP News",
@@ -1286,7 +1442,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 39.2,
-      "published_at": "2026-12-08T12:39:38+00:00",
+      "published_at": "2026-12-08T14:14:19+00:00",
       "source_count": 1,
       "reasons": [
         "high-impact event"
@@ -1295,14 +1451,14 @@
         {
           "name": "AP News",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE94eVJmcTBnSmc5NTlBQzFob1I2a1lOS0RNWU1lbmo5UllLMUh5eFBxdEJ1Z1ltbnFHdEtjLVNEUjNZazllTTFIeUdWcDlxZw?oc=5",
-          "published_at": "2026-12-08T12:39:38+00:00",
+          "published_at": "2026-12-08T14:14:19+00:00",
           "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE94eVJmcTBnSmc5NTlBQzFob1I2a1lOS0RNWU1lbmo5UllLMUh5eFBxdEJ1Z1ltbnFHdEtjLVNEUjNZazllTTFIeUdWcDlxZw?oc=5",
       "first_reported_at": "2026-12-08T12:39:38+00:00",
-      "update_count": 0,
-      "updated": false,
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-08T22:20:59.401568+00:00",
@@ -1311,6 +1467,10 @@
         {
           "at": "2026-12-08T23:17:20.567394+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-09T00:12:10.808919+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1318,7 +1478,7 @@
         "coverage_from": null,
         "search_query": "war unrest",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -1383,6 +1543,10 @@
         {
           "at": "2026-12-08T23:17:20.567394+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-09T00:12:10.808919+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1399,83 +1563,6 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "matched"
-      }
-    },
-    {
-      "id": "135f68a65c03",
-      "title": "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead",
-      "summary": "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead AP News",
-      "image": "",
-      "category": "Tech",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 38.4,
-      "published_at": "2026-12-05T23:52:00+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkV2eGE0TnpHZWYyS0pZbzJUcWRWRlJuY3Y5eUwxSjFRemplekE0QWpwQmF4cFRGdDZaQk1KVDZPYVNnVU9rWDU5VkRGNDlrMGxSaHhOREJVeWRFOE9uX0hpbXRnLWVmbnV5Vm1MUXkxcEpGYVJYXzFzWjJiSG43X2k4a25WVkRRYW1wTTlKdEJCNFgyQlpGNw?oc=5",
-          "published_at": "2026-12-05T23:52:00+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkV2eGE0TnpHZWYyS0pZbzJUcWRWRlJuY3Y5eUwxSjFRemplekE0QWpwQmF4cFRGdDZaQk1KVDZPYVNnVU9rWDU5VkRGNDlrMGxSaHhOREJVeWRFOE9uX0hpbXRnLWVmbnV5Vm1MUXkxcEpGYVJYXzFzWjJiSG43X2k4a25WVkRRYW1wTTlKdEJCNFgyQlpGNw?oc=5",
-      "first_reported_at": "2026-12-05T23:52:00+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-08T15:22:27.602687+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T16:17:05.653008+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T17:12:11.532590+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T18:07:12.528750+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T19:02:22.550694+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T19:57:09.882287+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T20:52:03.239199+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T21:47:25.328506+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T22:20:59.401568+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-08T23:17:20.567394+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "british ai spy",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
       }
     },
     {
@@ -1539,6 +1626,10 @@
         },
         {
           "at": "2026-12-08T23:17:20.567394+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-09T00:12:10.808919+00:00",
           "source_count": 1
         }
       ],
@@ -1615,6 +1706,36 @@
       "published_at": "2026-12-07T07:18:20+00:00"
     },
     {
+      "title": "Houthi attack on Riyadh’s PIF Tower injures 11",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRUoyYnRtNnd0OXpFV2M3VjdGZ0dqdnk0dFp0NmVFMkoxTnAxU28wWXdKZVRRREJEN1Zra1ZpaUE1NmR5eXVjT1hTMTR1SDhNbnpDU0lPMHg2a2c4SjZHUmVrQjRzcE9YTHFfYS0xZ3dwcVdQQno1UHNmb0FUWEs2UjdGQUw?oc=5",
+      "published_at": "2026-11-24T08:00:00+00:00"
+    },
+    {
+      "title": "Saudi civil defence says 11 injured in Houthi drone attack on Riyadh tower",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT3JsaU96a05ySk9rVHZIazNjQmt6Z2ZCZF9nRWFSVHVqa0s1LVhhRXhVc1VSMjNfWHhQTVZyZU9GZEtsZHRRVU5yVGVUYmVwZkRDNC1iSmYyWDc0UTdhV2pOenhuWDFkQ0ZWWkhwcTFoN2tsU3JjcllUWWJkcDBvUHU4MTAzSi0zX05oM0NLQVpua1VFNmJfcWE3cmh1al82V29SdDhCSkc4d9IBrwFBVV95cUxPQ1M5eHo1Rk9NaE5DM2hNbGF1akUxczVaekNKRWRUN3JxZ0ZJd05TYno2b2o2bVU0ZWJxWE5GWE5kT19lRHR6Z3k0TVpkaXFuY2dBMXNmaFE2YWpubno0VGZFUFlEbEJqY2NKODVWX09BVUpEUGZTXzRrY3RZWi1YUFdtaUN2amFOSm1sNXJRRzA3TW84Sk0wcUJYN1NCSEpKbV9ZZk8zNUtZSzJVdjFV?oc=5",
+      "published_at": "2026-11-24T08:00:00+00:00"
+    },
+    {
+      "title": "Watch Houthi Drone Hits Riyadh Financial District, Injuring 11 Amid Near-Daily Saudi Attacks",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcmk2VFhRckNUeVduam5iX2xWOWVFR2Fkbmx3S2J2WktrSm1zTzA1eUxFR3A2QzlnRmZOS1E0VGh2RmFqcWI1V0hwelptWTNfOG9RZHJEWG5NOFZwTnE5NEI2UVhsR1hkMTUwNjdBQVlnbkpLWld4cWZnYWdqLThhNmRrdnZ1bDRRVTlHY01zWjduenhnTTlB?oc=5",
+      "published_at": "2026-11-25T08:00:00+00:00"
+    },
+    {
+      "title": "Four injured as shrapnel from intercepted Houthi missile hits Riyadh office tower",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMHNOZ2huOU5LSDN2dkdNTG1MVmRieFhfOFNOLWtUMFlnRHFIYlE4eEpobVZ5dG9ZZkZmUGFsZXRkeUdPakJFTDFUTFZmUXBjcnN0UGdZdGxCcmp5aWt5ZGU0YXpVUldRVUFlVVlPVWp6eEdyLWlXeWZ4dG9HWWNVd0JCT0ZUbndVaWlTMlV4LVVOb0JoYllrZFJ1VEdMSEFi?oc=5",
+      "published_at": "2026-12-02T23:29:00+00:00"
+    },
+    {
+      "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORy1nUXVuY3FRenVkclFPampWUFdqY096dXNkTUtORGthR2EtV1lOZl90WWNRQnVKSS1ZYUNFVkhtTjRyYVdnbVl2LW9HVnI5cnZlVzJzZUM2MEN0WDlldTQ0SVhxZjVpXzNKRXg1clFTQWRDbEVGVlp6WXowQVBzV3lLYXoxZ1FpbjJYZVBLeFFMZnE0bDdreENFVjNodkdJNWZuc3A3M3E4TEx6MzJIV0x0Yk7SAboBQVVfeXFMTjNQTWlLY21iNkFjaVpLZk8zSnRYS2p2cXAyUUJ3QzVNaVhXejhmMzl6VllUWlhjNWxWVEEtUFdNSENqWXlVOFNqMnFmQ3lmQ2lRY2J3TDMwM0FlelBBdDhNU2x3Z1Y3X2dURzRKOXZacjNlVEd1SmJpQWtkcEpydWxNMGxtcHVwazJ6MVE5SzQ1bGU1WDRQcFhrQTNmb1N3TTdKTHVQalM5S25IcFBHamxldXdLSlFCLTdR?oc=5",
+      "published_at": "2026-12-03T20:05:22+00:00"
+    },
+    {
       "title": "Indigenous deaths in custody hit record high in Australia",
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42NEZhZmJianlGZlVGeHJkaElEc1ItSTJ1VmNXOVZRRFhNczN0cVBlUmFKd0NYZjgxdjJJNDBBN3NGajcyU2cwZjItQkF4YUlzd0U4Rl9meWR6Zw?oc=5",
@@ -1631,12 +1752,6 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS2syMTZrRVBaeDJ6eldMT180eGdIQ0Q4MWdTOWo1cWtZN0pYQVBERkQ4NGcwZzZYcVlFNXRJQXlfRktkVS1sLTBVZU9CZnhjRE11Q285b0txS0w1Rk44ZG10WXU2VXM2b3h2ZFRtbFBtMFFqZ0xxMmdKSFlEZm9fMzV6Zk9kdGFPWlgyWmZHdUh4d3k5cml4c250d1pYN3poRjhCOEJyZXRiZ9IBrwFBVV95cUxPWjdKdUVZdndXa2tpcnI5eFlINWNBSFFwaU5LeGwwemxES0FyZzByR0pPaXRfam9Hc29pcVJMZ1EzbE5wYkhPVkNuNFZFb200QTBPM2tnQjYzckdZaWVWS1JFcFBNdTlXM1lDR1dMMTJ0LUNrYzc5dmpQVm1oSjRrUkljdm5fTVBub2cwTFlJaUpDVXNMaVBJX0cyQ3Y5RENLZURaNFZmOXhDOGlpd29r?oc=5",
       "published_at": "2026-12-08T20:34:21+00:00"
-    },
-    {
-      "title": "Far-right party takes power in a German state for the first time since World War II",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZks0b3JXOUY4QzZyMHNfZTB2RTBiQlBnWHA1dDBzeVVjT2NINHVzWkdaNmYtdnN0VnBSd0lrb3hTclZsYlkxR0xvWVlEdHdqalRjWDhJTTZXRTg4bjlnRjhkYnNFN0FXV1J5aGZLdkR0bUZPQTJPLXV4ejBpektGb1B2RExCWjBHcEpha19kdjhWX2hRTlo4Q2ludUFxS2tkaGtUX2ZXX1I?oc=5",
-      "published_at": "2026-12-08T20:29:00+00:00"
     },
     {
       "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run",
@@ -1699,6 +1814,12 @@
       "published_at": "2026-12-08T14:40:37+00:00"
     },
     {
+      "title": "War and unrest",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE94eVJmcTBnSmc5NTlBQzFob1I2a1lOS0RNWU1lbmo5UllLMUh5eFBxdEJ1Z1ltbnFHdEtjLVNEUjNZazllTTFIeUdWcDlxZw?oc=5",
+      "published_at": "2026-12-08T14:14:19+00:00"
+    },
+    {
       "title": "AfD to lead Germany's first far-right state government since World War Two",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUFpbnozb2JZY1hHSDVrRHVzMTVDYWhMMDRVckp5Znp1bkZnRF9udklzQW1jZE9iM0YxVlpYZG8yMlRHcXpYQkpOY2x5SzRIZ0g4WVhxZHFVaFdoSDctVWt2RGV0TWVIX2JtbFkxd0NjQnpsd1plcTlyOXh4TERKTXFMUjd4YmtsUnVRRF9KamJkV1VMcjZwNzd4LTlnbk9w?oc=5",
@@ -1709,12 +1830,6 @@
       "source": "Bloomberg Government News",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSkcwT1VkQzZseW5oeE8wM3ZPM0RZSmhzSFcybk9GNjFsMEdhVXdac1NYcFAtd0xtZEFXelNzYjMxeFpOZEwxcUpvYVZCMmpMQmFfQW9Kc3dGbzJza1pkbU5JUi1pS050N1JmVkZ5R3hQc2otZ0hSaTFITTN2ZWxnZjhUMmRidGotR21vbklGY0RzbXNkbEV5cFl1TW43NUw1a2lLcm5iOFlhdw?oc=5",
       "published_at": "2026-12-08T13:23:00+00:00"
-    },
-    {
-      "title": "War and unrest",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE94eVJmcTBnSmc5NTlBQzFob1I2a1lOS0RNWU1lbmo5UllLMUh5eFBxdEJ1Z1ltbnFHdEtjLVNEUjNZazllTTFIeUdWcDlxZw?oc=5",
-      "published_at": "2026-12-08T12:39:38+00:00"
     },
     {
       "title": "Kenya court declares $2.5bn US health deal unconstitutional",
@@ -1751,6 +1866,12 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTmQzaTEtcnVJQm1YUGpNVjVoVGpicFk1OXM5Y3Aya05CTFZuY29qNTFEOWFnWXpWVlV5RmVWbEdfczB1WXI2UmJWSlhyWTA3YmlSdGw4dTJwN19oVW80V2MtMXJiYkxPb2pfV1VnV29QaFJ2T3JzeWJTNjVyT0I0UU5QOXA1UFZEc3pZS2xFYjJzUjI2STRuLWZTMzhVOWNHNDJYQnphdVlWLWpSZkZOa3RXMGVMUERtOHVzcGozUkhRakZtVEx6S3RGeFhOWW50?oc=5",
       "published_at": "2026-12-08T04:54:22+00:00"
+    },
+    {
+      "title": "Far-right party takes power in a German state for the first time since World War II",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZks0b3JXOUY4QzZyMHNfZTB2RTBiQlBnWHA1dDBzeVVjT2NINHVzWkdaNmYtdnN0VnBSd0lrb3hTclZsYlkxR0xvWVlEdHdqalRjWDhJTTZXRTg4bjlnRjhkYnNFN0FXV1J5aGZLdkR0bUZPQTJPLXV4ejBpektGb1B2RExCWjBHcEpha19kdjhWX2hRTlo4Q2ludUFxS2tkaGtUX2ZXX1I?oc=5",
+      "published_at": "2026-12-08T04:06:58+00:00"
     },
     {
       "title": "California wildfire arsonist gets 34 years to life in prison",
@@ -2359,12 +2480,6 @@
       "published_at": "2026-12-03T21:22:22+00:00"
     },
     {
-      "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORy1nUXVuY3FRenVkclFPampWUFdqY096dXNkTUtORGthR2EtV1lOZl90WWNRQnVKSS1ZYUNFVkhtTjRyYVdnbVl2LW9HVnI5cnZlVzJzZUM2MEN0WDlldTQ0SVhxZjVpXzNKRXg1clFTQWRDbEVGVlp6WXowQVBzV3lLYXoxZ1FpbjJYZVBLeFFMZnE0bDdreENFVjNodkdJNWZuc3A3M3E4TEx6MzJIV0x0Yk7SAboBQVVfeXFMTjNQTWlLY21iNkFjaVpLZk8zSnRYS2p2cXAyUUJ3QzVNaVhXejhmMzl6VllUWlhjNWxWVEEtUFdNSENqWXlVOFNqMnFmQ3lmQ2lRY2J3TDMwM0FlelBBdDhNU2x3Z1Y3X2dURzRKOXZacjNlVEd1SmJpQWtkcEpydWxNMGxtcHVwazJ6MVE5SzQ1bGU1WDRQcFhrQTNmb1N3TTdKTHVQalM5S25IcFBHamxldXdLSlFCLTdR?oc=5",
-      "published_at": "2026-12-03T20:05:22+00:00"
-    },
-    {
       "title": "Protesterte mot Viking – trakk seg fra turnering",
       "source": "Stavanger Aftenblad",
       "url": "https://www.aftenbladet.no/sport/i/xJ39Ll/protesterte-mot-viking-trakk-seg-fra-turnering?utm_medium=rss",
@@ -2501,12 +2616,6 @@
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-02T23:41:16+00:00"
-    },
-    {
-      "title": "Four injured as shrapnel from intercepted Houthi missile hits Riyadh office tower",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMHNOZ2huOU5LSDN2dkdNTG1MVmRieFhfOFNOLWtUMFlnRHFIYlE4eEpobVZ5dG9ZZkZmUGFsZXRkeUdPakJFTDFUTFZmUXBjcnN0UGdZdGxCcmp5aWt5ZGU0YXpVUldRVUFlVVlPVWp6eEdyLWlXeWZ4dG9HWWNVd0JCT0ZUbndVaWlTMlV4LVVOb0JoYllrZFJ1VEdMSEFi?oc=5",
-      "published_at": "2026-12-02T23:29:00+00:00"
     },
     {
       "title": "Trump clears Syria to receive US military assistance in latest step towards normalising ties",
@@ -3847,12 +3956,6 @@
       "published_at": "2026-11-25T08:14:44+00:00"
     },
     {
-      "title": "Watch Houthi Drone Hits Riyadh Financial District, Injuring 11 Amid Near-Daily Saudi Attacks",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcmk2VFhRckNUeVduam5iX2xWOWVFR2Fkbmx3S2J2WktrSm1zTzA1eUxFR3A2QzlnRmZOS1E0VGh2RmFqcWI1V0hwelptWTNfOG9RZHJEWG5NOFZwTnE5NEI2UVhsR1hkMTUwNjdBQVlnbkpLWld4cWZnYWdqLThhNmRrdnZ1bDRRVTlHY01zWjduenhnTTlB?oc=5",
-      "published_at": "2026-11-25T08:00:00+00:00"
-    },
-    {
       "title": "Israeli strike kills senior Hamas security official and family in Gaza City",
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSWlhxUzE2OGZrcWhJQVYyUDYxTHFwbXJRdmFiUTdXSzdzVTFzdXlxSC03RndEVktlX3hhRmhwQ25VNk1SdWpvTzN0NzNkb0J0bzY3WExVVXhYWHc?oc=5",
@@ -4090,18 +4193,6 @@
       "title": "Israeli air strike kills Hamas internal security chief in Gaza",
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aWXBtVV9ybjU2N1lialNXc0EtYlJQU1NpRWdtcURtY3ZaMVZJcklRNVdpQ0xhcUUzOUhSMzJtUTY3d0FueUpTWEVKVE5QUDVlUTVVeFZNbVFHMWc?oc=5",
-      "published_at": "2026-11-24T08:00:00+00:00"
-    },
-    {
-      "title": "Houthi attack on Riyadh’s PIF Tower injures 11",
-      "source": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRUoyYnRtNnd0OXpFV2M3VjdGZ0dqdnk0dFp0NmVFMkoxTnAxU28wWXdKZVRRREJEN1Zra1ZpaUE1NmR5eXVjT1hTMTR1SDhNbnpDU0lPMHg2a2c4SjZHUmVrQjRzcE9YTHFfYS0xZ3dwcVdQQno1UHNmb0FUWEs2UjdGQUw?oc=5",
-      "published_at": "2026-11-24T08:00:00+00:00"
-    },
-    {
-      "title": "Saudi civil defence says 11 injured in Houthi drone attack on Riyadh tower",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT3JsaU96a05ySk9rVHZIazNjQmt6Z2ZCZF9nRWFSVHVqa0s1LVhhRXhVc1VSMjNfWHhQTVZyZU9GZEtsZHRRVU5yVGVUYmVwZkRDNC1iSmYyWDc0UTdhV2pOenhuWDFkQ0ZWWkhwcTFoN2tsU3JjcllUWWJkcDBvUHU4MTAzSi0zX05oM0NLQVpua1VFNmJfcWE3cmh1al82V29SdDhCSkc4d9IBrwFBVV95cUxPQ1M5eHo1Rk9NaE5DM2hNbGF1akUxczVaekNKRWRUN3JxZ0ZJd05TYno2b2o2bVU0ZWJxWE5GWE5kT19lRHR6Z3k0TVpkaXFuY2dBMXNmaFE2YWpubno0VGZFUFlEbEJqY2NKODVWX09BVUpEUGZTXzRrY3RZWi1YUFdtaUN2amFOSm1sNXJRRzA3TW84Sk0wcUJYN1NCSEpKbV9ZZk8zNUtZSzJVdjFV?oc=5",
       "published_at": "2026-11-24T08:00:00+00:00"
     },
     {
@@ -4559,29 +4650,38 @@
     "dadfac332f5f": {
       "version": 4,
       "query": "alpha jalloh west crash",
-      "at": "2026-12-08T23:17:20.567394+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "1ae94164b54c": {
-      "version": 4,
-      "query": "war unrest",
-      "at": "2026-12-08T23:17:20.567394+00:00",
+      "at": "2026-12-09T00:12:10.808919+00:00",
       "stage": 2,
       "matched": false,
       "exhausted": false,
       "searched_days": 180
     },
+    "1ae94164b54c": {
+      "version": 4,
+      "query": "war unrest",
+      "at": "2026-12-09T00:12:10.808919+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
     "594de5c8c044": {
       "version": 4,
       "query": "without us ocasio",
-      "at": "2026-12-08T23:17:20.567394+00:00",
-      "stage": 1,
+      "at": "2026-12-09T00:12:10.808919+00:00",
+      "stage": 2,
       "matched": false,
       "exhausted": false,
-      "searched_days": 30
+      "searched_days": 180
+    },
+    "9c6a54356376": {
+      "version": 4,
+      "query": "dirks defence german",
+      "at": "2026-12-09T00:12:10.808919+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
     },
     "3c170dde3060": {
       "version": 4,
@@ -4600,15 +4700,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "9c6a54356376": {
-      "version": 4,
-      "query": "dirks defence german",
-      "at": "2026-12-08T22:20:59.401568+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
     },
     "292db3c7b49b": {
       "version": 4,
