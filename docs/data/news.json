@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T05:42:26.831345+00:00",
+  "generated_at": "2026-12-10T06:37:20.737376+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -36,10 +36,6 @@
       "update_count": 13,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-09T19:57:21.503305+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-12-09T20:52:06.441751+00:00",
           "source_count": 2
@@ -82,6 +78,10 @@
         },
         {
           "at": "2026-12-10T05:42:26.831345+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-10T06:37:20.737376+00:00",
           "source_count": 2
         }
       ],
@@ -136,10 +136,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-09T19:57:21.503305+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-09T20:52:06.441751+00:00",
           "source_count": 2
         },
@@ -182,6 +178,10 @@
         {
           "at": "2026-12-10T05:42:26.831345+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-10T06:37:20.737376+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -223,7 +223,7 @@
           "paywalled": true
         },
         {
-          "name": "BBC Technology",
+          "name": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-10T03:59:52+00:00",
           "paywalled": false
@@ -266,6 +266,10 @@
         },
         {
           "at": "2026-12-10T05:42:26.831345+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-10T06:37:20.737376+00:00",
           "source_count": 4
         }
       ],
@@ -328,6 +332,10 @@
         {
           "at": "2026-12-10T05:42:26.831345+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-10T06:37:20.737376+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -367,10 +375,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-09T19:57:21.503305+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-09T20:52:06.441751+00:00",
           "source_count": 1
@@ -414,6 +418,10 @@
         {
           "at": "2026-12-10T05:42:26.831345+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-10T06:37:20.737376+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -456,6 +464,10 @@
         {
           "at": "2026-12-10T05:42:26.831345+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-10T06:37:20.737376+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -497,6 +509,10 @@
       "coverage_history": [
         {
           "at": "2026-12-10T05:42:26.831345+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-10T06:37:20.737376+00:00",
           "source_count": 1
         }
       ],
@@ -553,12 +569,8 @@
       "lead_url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
       "first_reported_at": "2026-12-09T03:18:53+00:00",
       "update_count": 14,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-09T19:57:21.503305+00:00",
-          "source_count": 4
-        },
         {
           "at": "2026-12-09T20:52:06.441751+00:00",
           "source_count": 4
@@ -602,6 +614,10 @@
         {
           "at": "2026-12-10T05:42:26.831345+00:00",
           "source_count": 4
+        },
+        {
+          "at": "2026-12-10T06:37:20.737376+00:00",
+          "source_count": 4
         }
       ],
       "context": {
@@ -630,6 +646,97 @@
         "search_days": 730,
         "searched_days": 30,
         "search_status": "matched"
+      }
+    },
+    {
+      "id": "65f8ee4e0a61",
+      "title": "Astronaut Victor Glover Reflects on Historic Artemis II Mission: ‘Worthy of Human Awe’",
+      "summary": "Astronaut Victor Glover Reflects on Historic Artemis II Mission: ‘Worthy of Human Awe’ Time Magazine",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 46.0,
+      "published_at": "2026-12-10T04:40:00+00:00",
+      "source_count": 1,
+      "reasons": [
+        "significant public impact",
+        "historic space milestone"
+      ],
+      "sources": [
+        {
+          "name": "Time Magazine",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjZ18yRzVqTGxfQ2k1UzlCRzI0VEhGVWpNb1FaV0Jici1RWGRuTzZGWlVkTGh1Zm1TVHp4Z3Rrd1JqQ2ROMHVuYWpyRmRvZldMLXFPOUdEbTVncnhKYlljYWZYOVhTZTNpR2xwc1NfZnctWVE?oc=5",
+          "published_at": "2026-12-10T04:40:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjZ18yRzVqTGxfQ2k1UzlCRzI0VEhGVWpNb1FaV0Jici1RWGRuTzZGWlVkTGh1Zm1TVHp4Z3Rrd1JqQ2ROMHVuYWpyRmRvZldMLXFPOUdEbTVncnhKYlljYWZYOVhTZTNpR2xwc1NfZnctWVE?oc=5",
+      "first_reported_at": "2026-12-10T04:40:00+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-10T06:37:20.737376+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "victor glover reflects astronaut",
+        "search_days": 730,
+        "searched_days": 180,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "1c1c9f0cc744",
+      "title": "Melrose in talks over £8.8bn private equity takeover",
+      "summary": "Melrose in talks over £8.8bn private equity takeover Financial Times",
+      "image": "",
+      "category": "World",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 45.3,
+      "published_at": "2026-12-09T16:26:01+00:00",
+      "source_count": 2,
+      "reasons": [
+        "large company market move",
+        "major transaction",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS09va3cycGsxcnItUEJ5OGx1R1V6NXlyS25wZTBnZDlmcU9JZ3UtSF9vRldTNlJCRk5zZ3YwejQyTkRJM3pjaXdjeVZJVFdHZ1A0Slpscm4yY0gwLU9GRWtxQ1pTeERrdkR2ODBJeE9yeG80NDNuY3RMOElvWEE5OWYxbEw?oc=5",
+          "published_at": "2026-12-09T09:24:52+00:00",
+          "paywalled": true
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOEtJbGJwcFJ4ZFM3UTgtLTF2TURDanBaTVhmZ0hKMVVuWDV5ZTgxVTgyallTbFJOUWo1aEJ0clhCSmNlZ3dKbnZyMUNSenNrbjRpTmZWSkJvV0hhdjkwVE5NaHNSNll3VkQ5dGlVbFB5TTE1M2RUaHA0UXBKYndoelQyV0FjVllNYUliWEQzMnJPNXFSQjVKM2xxRjU0Y3I4NHBlTkcwU0xmcG8?oc=5",
+          "published_at": "2026-12-09T16:26:01+00:00",
+          "paywalled": true
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS09va3cycGsxcnItUEJ5OGx1R1V6NXlyS25wZTBnZDlmcU9JZ3UtSF9vRldTNlJCRk5zZ3YwejQyTkRJM3pjaXdjeVZJVFdHZ1A0Slpscm4yY0gwLU9GRWtxQ1pTeERrdkR2ODBJeE9yeG80NDNuY3RMOElvWEE5OWYxbEw?oc=5",
+      "first_reported_at": "2026-12-09T16:26:01+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-10T06:37:20.737376+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "melrose takeover negotiation",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
       }
     },
     {
@@ -668,10 +775,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-09T19:57:21.503305+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-09T20:52:06.441751+00:00",
           "source_count": 2
         },
@@ -714,6 +817,10 @@
         {
           "at": "2026-12-10T05:42:26.831345+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-10T06:37:20.737376+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -730,140 +837,6 @@
         "search_days": 730,
         "searched_days": 30,
         "search_status": "matched"
-      }
-    },
-    {
-      "id": "414afa047b70",
-      "title": "Indigenous deaths in custody jump to record level in Australia",
-      "summary": "Overall deaths in custody jumped by 30 per cent to 147, the highest number since records began in 1979-80.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5404/live/12f746b0-f2af-11f1-b68f-dbee3135a29e.jpg",
-      "category": "World",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 40.4,
-      "published_at": "2026-12-08T03:48:23+00:00",
-      "source_count": 1,
-      "reasons": [
-        "record institutional or health trend"
-      ],
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-08T02:28:45+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
-      "first_reported_at": "2026-12-08T03:48:23+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-10T05:42:26.831345+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Indigenous deaths in custody hit record high in Australia",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42NEZhZmJianlGZlVGeHJkaElEc1ItSTJ1VmNXOVZRRFhNczN0cVBlUmFKd0NYZjgxdjJJNDBBN3NGajcyU2cwZjItQkF4YUlzd0U4Rl9meWR6Zw?oc=5",
-            "published_at": "2025-12-11T08:00:00+00:00"
-          }
-        ],
-        "coverage_from": "2025-12-11T08:00:00+00:00",
-        "search_query": "indigenous australia custody",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "matched"
-      }
-    },
-    {
-      "id": "09b272b767f5",
-      "title": "Kenya court declares $2.5bn US health deal unconstitutional",
-      "summary": "The court found the Kenyan government in breach of public participation and data protection rules.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2da/live/39ac9400-f2e5-11f1-9540-23dedee026a3.jpg",
-      "category": "World",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 40.0,
-      "published_at": "2026-12-08T09:21:13+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event",
-        "significant transaction"
-      ],
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-08T09:21:13+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
-      "first_reported_at": "2026-12-08T09:21:13+00:00",
-      "update_count": 4,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-09T19:57:21.503305+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-09T20:52:06.441751+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-09T21:47:36.129777+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-09T22:23:46.193255+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-09T23:17:27.686849+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-10T00:12:20.859661+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-10T01:07:21.398637+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-10T02:02:14.226097+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-10T02:57:04.422946+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-10T03:52:20.591266+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-10T04:47:10.609096+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-10T05:42:26.831345+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "kenya us court",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
       }
     },
     {
@@ -931,6 +904,10 @@
         {
           "at": "2026-12-10T05:42:26.831345+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-10T06:37:20.737376+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -990,10 +967,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-09T19:57:21.503305+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-09T20:52:06.441751+00:00",
           "source_count": 3
         },
@@ -1035,6 +1008,10 @@
         },
         {
           "at": "2026-12-10T05:42:26.831345+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-10T06:37:20.737376+00:00",
           "source_count": 2
         }
       ],
@@ -1082,10 +1059,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-09T19:57:21.503305+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-09T20:52:06.441751+00:00",
           "source_count": 2
         },
@@ -1127,6 +1100,10 @@
         },
         {
           "at": "2026-12-10T05:42:26.831345+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-10T06:37:20.737376+00:00",
           "source_count": 2
         }
       ],
@@ -1184,12 +1161,6 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVTJfZzZlcHJGa1NPUFNGZWxmTHRrRzhKaUU4bkFJbVpmeGVoTjh3ZmRFSWVzb0VCbXN5VTh6bF9HY3dTWmI4MEx2WlpxV05Vdng2UUlTeTZJbmhVbG5leWRTaXQ1SzNLMTZrd0hzMmZBVUJFY1NCSmppWTJhN0dZMlIxaU95dVEyb0ZlNUJqMjZ2TUFkY1pydHVNRnZDbmVwZ2h4RWFzbzJHNlFV?oc=5",
       "published_at": "2026-12-03T16:00:00+00:00"
-    },
-    {
-      "title": "Indigenous deaths in custody hit record high in Australia",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42NEZhZmJianlGZlVGeHJkaElEc1ItSTJ1VmNXOVZRRFhNczN0cVBlUmFKd0NYZjgxdjJJNDBBN3NGajcyU2cwZjItQkF4YUlzd0U4Rl9meWR6Zw?oc=5",
-      "published_at": "2025-12-11T08:00:00+00:00"
     },
     {
       "title": "Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers",
@@ -1274,6 +1245,12 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTk5HNC1yMGlxRXVhS3FnYS13N0RRQTdid1VLZUozNmxzanl1WmRVNjVzRU5iNE5aV2FrXzBmUmI0TVdjdDhFZVNLNWVOTkFRTmZhbU45RzdqTWhuczI0azNXR2laNG02bjh6Q29MZG5xTDlwcTVDYjh0SjdITldZMEt0R2t2d0l2UWZ6QTE2aUhUQWcyZDdOcU9ZeU9qWHk3ZUx0X29VWEJCNFNIWHlEa25kUVVnSExHWFZoSW1qck1GZ2h3ek1ZTkJNelI?oc=5",
       "published_at": "2026-12-09T09:47:41+00:00"
+    },
+    {
+      "title": "Melrose in talks over £8.8bn private equity takeover",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS09va3cycGsxcnItUEJ5OGx1R1V6NXlyS25wZTBnZDlmcU9JZ3UtSF9vRldTNlJCRk5zZ3YwejQyTkRJM3pjaXdjeVZJVFdHZ1A0Slpscm4yY0gwLU9GRWtxQ1pTeERrdkR2ODBJeE9yeG80NDNuY3RMOElvWEE5OWYxbEw?oc=5",
+      "published_at": "2026-12-09T09:24:52+00:00"
     },
     {
       "title": "Samsung to buy Modexus in record $14.5 billion deal, its latest bet on data centre cooling",
@@ -4151,6 +4128,33 @@
     }
   ],
   "context_checks": {
+    "65f8ee4e0a61": {
+      "version": 4,
+      "query": "victor glover reflects astronaut",
+      "at": "2026-12-10T06:37:20.737376+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "97c8f6d7829d": {
+      "version": 4,
+      "query": "german ii war",
+      "at": "2026-12-10T06:37:20.737376+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "1c1c9f0cc744": {
+      "version": 4,
+      "query": "melrose takeover negotiation",
+      "at": "2026-12-10T06:37:20.737376+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
     "bf66926f16a1": {
       "version": 4,
       "query": "poland faces awards",
@@ -4168,15 +4172,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "65f8ee4e0a61": {
-      "version": 4,
-      "query": "victor glover reflects astronaut",
-      "at": "2026-12-10T04:47:10.609096+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
     },
     "ee0d19906f21": {
       "version": 4,
@@ -4420,15 +4415,6 @@
       "matched": true,
       "exhausted": false,
       "searched_days": 30
-    },
-    "97c8f6d7829d": {
-      "version": 4,
-      "query": "german ii war",
-      "at": "2026-12-09T06:36:58.614245+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
     },
     "594de5c8c044": {
       "version": 4,
