@@ -1,12 +1,68 @@
 {
-  "generated_at": "2026-12-10T10:46:42.131349+00:00",
+  "generated_at": "2026-12-11T03:51:59.118005+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
+    {
+      "id": "6ebb923d022c",
+      "title": "US CDC reports 13 measles-related deaths in 2026 as nationwide outbreak surges",
+      "summary": "US CDC reports 13 measles-related deaths in 2026 as nationwide outbreak surges Reuters",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 62.5,
+      "published_at": "2026-12-11T02:58:42+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "large scale",
+        "record institutional or health trend"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQTR4S1JGVXhYSjNfOXMxZ2V6TUdSQVlmYUdtUXpPMEQxWl9BUFlqMXo0NGZ6ZVJzc3lMMmEybUtZREJtMlp2T3c5UXRXRG5BQ1VZeS1udFNXOFJpbVlMSEE2VUpoNzVKTXdfQlYyT2hobkppZEx2QjE4QmxwWXdVeHV3WkRpSnpZUzlsWWZxSHIyZnYyQWtUVFFOZkVnZ3p6LXhzckZOUmIyZnJwTHpKVGlRam5vRUhPY09PWktqNFNkUXBLa19BbHAtU1gzUGNOUWdIR1ZVX3RYZnpz?oc=5",
+          "published_at": "2026-12-11T02:58:42+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQTR4S1JGVXhYSjNfOXMxZ2V6TUdSQVlmYUdtUXpPMEQxWl9BUFlqMXo0NGZ6ZVJzc3lMMmEybUtZREJtMlp2T3c5UXRXRG5BQ1VZeS1udFNXOFJpbVlMSEE2VUpoNzVKTXdfQlYyT2hobkppZEx2QjE4QmxwWXdVeHV3WkRpSnpZUzlsWWZxSHIyZnYyQWtUVFFOZkVnZ3p6LXhzckZOUmIyZnJwTHpKVGlRam5vRUhPY09PWktqNFNkUXBLa19BbHAtU1gzUGNOUWdIR1ZVX3RYZnpz?oc=5",
+      "first_reported_at": "2026-12-11T02:58:42+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-11T03:51:59.118005+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "US CDC reports nine measles-related deaths in 2026",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPakJaWWtRa3lfWHZ5ZDlLNlV2cWtCNWVXa3NUQzFCOTI1UnRwWUlpd0J2TkJONkN1eUdzdmR3aE55emlOX2hrYjluVmF2bkFZWTlMZFFZc2pXdmVvbTNELU9fMGQtcDdHLVN0dnZjc1dwUExxbF85T3oyZjlvS29NQ1JjSUtVZFA3Wkxxd1Z3TDRoZ29CdTY1UDNqSzczcGxGbENsQUh3Y1poTG9BeW5XRmpjT0padVpCQUdN?oc=5",
+            "published_at": "2026-11-25T08:00:00+00:00"
+          },
+          {
+            "title": "US CDC reports 12 measles-related deaths in 2026, Wisconsin records fourth fatality",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbk9LcGp2WkNEUVp3TlkyX2cyZ3RYZXdCdVBWaGpYV2xtTzVFblc3M1ZXY1hDQ1psSnhjaGJvWUJBT3ptVW1Pdk5ZLWNmN0tiNmhlcmVYQlRrYmFDeFk3QVN4MEJaQVVtWjVsTS1iX2V6S0Y0ZHA1MU9UNXFsZjhGdHlwSEE4dk54TVR0OE9hUGdaZHUxMjB1LXcyYW9kR1lSM1RIWmM0RjlZUXdXMTR4YkdOV1lxTnBR?oc=5",
+            "published_at": "2026-12-01T23:34:09+00:00"
+          }
+        ],
+        "coverage_from": "2026-11-25T08:00:00+00:00",
+        "search_query": "us cdc outbreak",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
+      }
+    },
     {
       "id": "e60a4bb2cfbb",
       "title": "AI is ‘slipping beyond our control’, top Microsoft executive warns",
       "summary": "AI is ‘slipping beyond our control’, top Microsoft executive warns Al Jazeera",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad6f/live/c5c01b70-f32f-11f1-99b6-a35a62fa4264.jpg",
+      "image": "",
       "category": "Tech",
       "importance": "Major",
       "background_only": false,
@@ -25,8 +81,8 @@
           "paywalled": false
         },
         {
-          "name": "BBC Technology",
-          "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wbS1sUUhPbTduclBFVmw1TV81REZFYlVza1AzbVlab2haa1JTSHE1S1RjVlN4VlIzMWkzZDQ3WDBrVEU4ckYyc2J3Wk0yOEtpSnRBWGVNVVpaZ2c?oc=5",
           "published_at": "2026-12-08T17:47:05+00:00",
           "paywalled": false
         }
@@ -37,47 +93,11 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-09T23:17:27.686849+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T00:12:20.859661+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T01:07:21.398637+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T02:02:14.226097+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T02:57:04.422946+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T03:52:20.591266+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T04:47:10.609096+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T05:42:26.831345+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T06:37:20.737376+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T10:37:34.519394+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-10T10:46:42.131349+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-11T03:51:59.118005+00:00",
           "source_count": 2
         }
       ],
@@ -85,8 +105,8 @@
         "earlier_reporting": [
           {
             "title": "World on borrowed time with AI safety, Microsoft warns",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wbS1sUUhPbTduclBFVmw1TV81REZFYlVza1AzbVlab2haa1JTSHE1S1RjVlN4VlIzMWkzZDQ3WDBrVEU4ckYyc2J3Wk0yOEtpSnRBWGVNVVpaZ2c?oc=5",
+            "source": "BBC World",
+            "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
             "published_at": "2026-12-08T17:47:05+00:00"
           }
         ],
@@ -106,19 +126,13 @@
       "importance": "Major",
       "background_only": false,
       "score": 57.4,
-      "published_at": "2026-12-08T06:41:35+00:00",
-      "source_count": 2,
+      "published_at": "2026-12-08T05:40:14+00:00",
+      "source_count": 1,
       "reasons": [
         "high-impact event",
         "significant accident with human impact"
       ],
       "sources": [
-        {
-          "name": "Cityairnews",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdGVBYW9keVQwajRRN2VOUGNvSlpIZXY0N0hXSVlJeTg3emtJVkhIM3pOWk9MTWtWOEJoLVByYnR5WWR3WWdfbXdvcm5nR2NablhndEhEbHdSS2JpYVJydU5uSC1lUTQ0ZDZWWWhqejFtNmdrdUc3am9aNFZKb3RnODZmc1dQUHlqVFN1djhkMzlQZ2k0dmVoNUhLcGtQNlpjaEtEdXIxUzA?oc=5",
-          "published_at": "2026-12-08T06:41:35+00:00",
-          "paywalled": false
-        },
         {
           "name": "The Avenue Mail",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9VZjJkd0R5REVpTmRxTmZQNWJIeHRodXdacDd3bGRqTlhZTDhzcWxYX2U3LWotYnFXb1BxOU5XN2ZhVG9kUjRGRDhsV0FFQUxNZlFvZHhSUFdsX2tDTFdsMHktV0h4bTY2WTlubjZlR24yNW54Z2NUT0F6RQ?oc=5",
@@ -132,48 +146,12 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-09T23:17:27.686849+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T00:12:20.859661+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T01:07:21.398637+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T02:02:14.226097+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T02:57:04.422946+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T03:52:20.591266+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T04:47:10.609096+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T05:42:26.831345+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T06:37:20.737376+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T10:37:34.519394+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-10T10:46:42.131349+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-11T03:51:59.118005+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -183,6 +161,103 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
+      }
+    },
+    {
+      "id": "f7daa888b259",
+      "title": "AI companies are in a 'race to the bottom' over model safety, researchers warn",
+      "summary": "AI companies are in a 'race to the bottom' over model safety, researchers warn Mashable",
+      "image": "",
+      "category": "Tech",
+      "importance": "Major",
+      "background_only": false,
+      "score": 55.3,
+      "published_at": "2026-12-10T11:07:44+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "frontier AI safety development"
+      ],
+      "sources": [
+        {
+          "name": "Mashable",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90aE9xN08zNUlFcmdKYXlBS1BYNzFHNk9DbDg4MnZvbnFaSndEb2hiNTg5d05WNEZWSHMwUHFEcHJVTWNvcDhmVzZUSlRqZmJFd2U0dEdzbkg1X3ZVOHZBaHZXcklhYnM0SXBmYTU5UQ?oc=5",
+          "published_at": "2026-12-10T11:07:44+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90aE9xN08zNUlFcmdKYXlBS1BYNzFHNk9DbDg4MnZvbnFaSndEb2hiNTg5d05WNEZWSHMwUHFEcHJVTWNvcDhmVzZUSlRqZmJFd2U0dEdzbkg1X3ZVOHZBaHZXcklhYnM0SXBmYTU5UQ?oc=5",
+      "first_reported_at": "2026-12-10T11:07:44+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-11T03:51:59.118005+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "ai safety companies",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "6b9bc687d14c",
+      "title": "Microsoft Lays Out AI Safety Guidelines and Warns That Agents Are Now Able to Communicate with Each Other in a Language Humans Can’t Understand",
+      "summary": "Microsoft Lays Out AI Safety Guidelines and Warns That Agents Are Now Able to Communicate with Each Other in a Language Humans Can’t Understand The FPS Review",
+      "image": "",
+      "category": "Tech",
+      "importance": "Major",
+      "background_only": false,
+      "score": 54.9,
+      "published_at": "2026-12-10T12:47:23+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "frontier AI safety development"
+      ],
+      "sources": [
+        {
+          "name": "The FPS Review",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOMV9GVmhxTzBhSThqbzl4cG5SVXNsdGRUbGtZcTZzekJlSm5kR3dqWjc5Z0N6dTJ5RUFZOWFGOWZwcHVoZlVYT3FLYWZnLVVrWTcyaXVWTnR0NTR2dnB5MnUwUW5Gd0VadThUNnd6LWNCTFNobnpqNGdWWnlKUllJODN1NDdMeHRLU05hTzNhVEJzcHI4Q3JjSHJzdUVZZmV5RWZCMGw2dmQ3WmNlS0lUQlltTkpsNHIyUXFYanlPVHNNS1MwcFlrMXZiaE13ZGExRE1xMDBYcjM4bVp1dmNveE1MYm5zUGJtNmdVd3RmdjdGaVQzZHc4NHhXU2hQWkc3cm9ocFRfVEswSkl3enNqRg?oc=5",
+          "published_at": "2026-12-10T12:47:23+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOMV9GVmhxTzBhSThqbzl4cG5SVXNsdGRUbGtZcTZzekJlSm5kR3dqWjc5Z0N6dTJ5RUFZOWFGOWZwcHVoZlVYT3FLYWZnLVVrWTcyaXVWTnR0NTR2dnB5MnUwUW5Gd0VadThUNnd6LWNCTFNobnpqNGdWWnlKUllJODN1NDdMeHRLU05hTzNhVEJzcHI4Q3JjSHJzdUVZZmV5RWZCMGw2dmQ3WmNlS0lUQlltTkpsNHIyUXFYanlPVHNNS1MwcFlrMXZiaE13ZGExRE1xMDBYcjM4bVp1dmNveE1MYm5zUGJtNmdVd3RmdjdGaVQzZHc4NHhXU2hQWkc3cm9ocFRfVEswSkl3enNqRg?oc=5",
+      "first_reported_at": "2026-12-10T12:47:23+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-11T03:51:59.118005+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "World on borrowed time with AI safety, Microsoft warns",
+            "source": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wbS1sUUhPbTduclBFVmw1TV81REZFYlVza1AzbVlab2haa1JTSHE1S1RjVlN4VlIzMWkzZDQ3WDBrVEU4ckYyc2J3Wk0yOEtpSnRBWGVNVVpaZ2c?oc=5",
+            "published_at": "2026-12-08T17:47:05+00:00"
+          },
+          {
+            "title": "What is neuralese, the AI ‘language’ Microsoft is warning about?",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSG5EZms1S0NZOGxOQlFNdkpVV2o1bUtVTUd2dHlsM3ZDMng3TTBJSDNFVExNeG1qdEhKMVYxV0x0MWhCYmlvb21kWDdhaDh4eVpjS2ZObkFoUFkyelgzZF9yLUdNdXRSa1RBVzBDbjljN0c3VF93NjBfUTJpUzRtZW96OGlXWDJ4MnVGNU9ZeHJiSnpNTUVKRW1lbGR6ZVNOZWFz0gGoAUFVX3lxTE4tMzI1R0w4Z0hVdW5yblM0b0VaMm5NQlUwM0k1SG9rRjRiYnIzRDJ1Q0l1a240VzAzaWhwc0tTQzdNZzJCNU16QllnSXBVX3lWM0RTZ20zQm4zNWl3aEQ0VlBnYlhXRlBUMTg2MU1WRjBFSHQ2X0FZbTZvOGtrNnc0LW1GbEtESlYxWGFMb2xRbHhtMjNDbzA3N0pPdkZTWHNCZDlyZ3ZvVg?oc=5",
+            "published_at": "2026-12-09T09:41:23+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-08T17:47:05+00:00",
+        "search_query": "microsoft lays out safety",
+        "search_days": 730,
+        "searched_days": null,
+        "search_status": "matched"
       }
     },
     {
@@ -214,31 +289,11 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-10T02:57:04.422946+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-10T03:52:20.591266+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-10T04:47:10.609096+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-10T05:42:26.831345+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-10T06:37:20.737376+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-10T10:37:34.519394+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-10T10:46:42.131349+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-11T03:51:59.118005+00:00",
           "source_count": 1
         }
       ],
@@ -280,47 +335,11 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-09T23:17:27.686849+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-10T00:12:20.859661+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-10T01:07:21.398637+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-10T02:02:14.226097+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-10T02:57:04.422946+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-10T03:52:20.591266+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-10T04:47:10.609096+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-10T05:42:26.831345+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-10T06:37:20.737376+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-10T10:37:34.519394+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-10T10:46:42.131349+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-11T03:51:59.118005+00:00",
           "source_count": 1
         }
       ],
@@ -334,220 +353,113 @@
       }
     },
     {
-      "id": "1601e7317f8b",
-      "title": "Nvidia Cuts Huang’s Salary to $1 With No Awards Through 2028",
-      "summary": "Nvidia Cuts Huang’s Salary to $1 With No Awards Through 2028 Bloomberg.com",
+      "id": "8b79d9131986",
+      "title": "The Latest: Gadi Eisenkot unseats Netanyahu to become Israel’s prime minister",
+      "summary": "The Latest: Gadi Eisenkot unseats Netanyahu to become Israel’s prime minister AP News",
       "image": "",
-      "category": "Tech",
+      "category": "Middle East",
       "importance": "Major",
       "background_only": false,
-      "score": 48.7,
-      "published_at": "2026-12-10T10:10:25+00:00",
-      "source_count": 3,
+      "score": 53.0,
+      "published_at": "2026-12-11T01:41:00+00:00",
+      "source_count": 4,
       "reasons": [
         "high-impact event",
-        "3 trusted sources",
-        "broad recent coverage"
+        "4 trusted sources",
+        "rapid cross-source coverage"
       ],
       "sources": [
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5",
-          "published_at": "2026-12-10T09:28:58+00:00",
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNFZkRTJYSXYyNEV4SGVxNmZQblZ2SlNRUFNmMlFZQThnWWI1aDhWN0trN3ZnSlA0aDdxTDRVMHNxUXpmM2p5MTZ1bVZ2bGJvaVRUN0ROU25leVptRkpCNzRPQlBPUmVuSWhhSlJiWmdOMG1fWTJwek4xQkNsbjZlUkZ5N0FHdkNJS0hqWTFfdWJsV01wN1R1d2drRmRBZnU5VDR2MDNRMHo3Nlk1X2c?oc=5",
+          "published_at": "2026-12-11T01:41:00+00:00",
           "paywalled": false
         },
         {
           "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEhfQXRuMkxFTnpsVUcwd1ZtVDBuSllLbFZKZmprY2luRm5seTZidzVUVVFCbklwNDJXbTZmZWN1cGlTamx3WTR3d0Z0ejdMYklGRGwwNDUxeXlYOUlTSDJlaVJ1SHgwajI1b2JDRmx5NFRjU3p0Mzh3S3pPcGZ3WmQ2aU9KS293em1fWVNPcFQzRi1ha3FmdG93blJSWEFhZUJXQ0oxVGk2YWtlanVz?oc=5",
-          "published_at": "2026-12-09T22:31:04+00:00",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUXFxdWYybFFKbGtSYTlWX09KV3p3cUpnSmtKUlBZV2lJN25wMVBkeEMyMFZnZFQ1dGY4UkptYlF4MFNtaGQxSFVqMS1NdFhvMlprd0pJTlJIaDRqRjBWczl6WDhORWd5Z2JadWRaYW9tVHF5REVKX1U1OFJOQW5raE8zNVJIMlhRcVNBbFRUek9vM0JiN1c1N1hPa3RhQ3B1d1RxdWlMNXdXS2lOanc?oc=5",
+          "published_at": "2026-12-11T01:04:00+00:00",
           "paywalled": true
         },
         {
-          "name": "BBC Technology",
-          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-10T10:10:25+00:00",
+          "name": "Axios",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Cem0wdlFIbmFLWEtCNlNHemEzeGtNejRJaU5qanlvM0JCcVRNZm41RzFlcHN6YmtkcEhFeFVBOVR1eU9rVmtIV1kzWTNxWUxsWjhaUUZPZHhDRXlITy1sQXBpUGlSam1scmZqMEJiZU16N2hIaWYxZkc4MW8?oc=5",
+          "published_at": "2026-12-10T22:46:02+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
+          "published_at": "2026-12-10T21:08:34+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEhfQXRuMkxFTnpsVUcwd1ZtVDBuSllLbFZKZmprY2luRm5seTZidzVUVVFCbklwNDJXbTZmZWN1cGlTamx3WTR3d0Z0ejdMYklGRGwwNDUxeXlYOUlTSDJlaVJ1SHgwajI1b2JDRmx5NFRjU3p0Mzh3S3pPcGZ3WmQ2aU9KS293em1fWVNPcFQzRi1ha3FmdG93blJSWEFhZUJXQ0oxVGk2YWtlanVz?oc=5",
-      "first_reported_at": "2026-12-09T23:48:03+00:00",
-      "update_count": 6,
+      "lead_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa1FMVXdUeVpteFBZYlFSc3hnbUlfU2JVdXVoc3VQZEM0cFA2eE55Sjl1dWozXzJQd0RuaGZyengyR0R6b3kybzUtQTIteEQ3LXd2UTEwX1FWSVJJMjhZb3NYTXp6VmVBM255c2k5RWx0ZTNOckxWMXE1VzNFVUNkeGh5VHlBWlZlOElXSkFiUFRqTlBVSkF4cER2TWFyaXpOYkVETW1Qcm10aGhRdFE?oc=5",
+      "first_reported_at": "2026-12-11T01:41:00+00:00",
+      "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-10T00:12:20.859661+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-10T01:07:21.398637+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-10T02:02:14.226097+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-10T02:57:04.422946+00:00",
+          "at": "2026-12-11T03:51:59.118005+00:00",
           "source_count": 4
-        },
-        {
-          "at": "2026-12-10T03:52:20.591266+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-10T04:47:10.609096+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-10T05:42:26.831345+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-10T06:37:20.737376+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-10T10:37:34.519394+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-10T10:46:42.131349+00:00",
-          "source_count": 3
         }
       ],
       "context": {
         "earlier_reporting": [
           {
-            "title": "Watch Dan Ives Cuts Nvidia Price Target, But Stays Bullish Post-Huang",
-            "source": "Bloomberg.com",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdVNHSExLNTVNd0UwbEI1YjJ6d0hSdmFDc2lKY1c5azhteTA4WkFmUWd4VkdCeXFVSXBFM1c0UFNNcElRLTY4OFJNTEZ2TkVnOGp1ZUNreGVvaG5nNEcwWW5GcGxrbnJEd01CNXdRR2NwTGZWc2FkdnNYZGlzLTF0WGtJWW4xeFhQRkRJcWlxZGlrS3dfTjF6R1NVYmtwU1ZMNGJ3eGhhYURYWkdkelE?oc=5",
-            "published_at": "2026-11-13T08:00:00+00:00"
+            "title": "Israel’s Gadi Eisenkot strikes deal with ultra-Orthodox party, boosting bid to become prime minister",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS0k2b2o1eEpSanJ0OGpmSnltVHZxVHdzUWtyX0d2ZmZXbnZNNFZ6TEphRWxUZkpXU2EybjFwYmdFSXRvdUFuTUZrN3N3NUU3QjBBa3ViX1Jjd1l1dTVXaXBFbUNmUHJqdEhEZ3l1WDRSc0ZIVTE3RC0xYzk4YUt1di1ya0lWTDlDb1BlUFYwVmEzekwyRmY5d0x4YTZaQUdvMHpXQkQ2d3VfbWdFUi0zajF5LWdhSmg4aXF2TTlB?oc=5",
+            "published_at": "2026-12-09T20:09:00+00:00"
           }
         ],
-        "coverage_from": "2026-11-13T08:00:00+00:00",
-        "search_query": "nvidia cuts huang",
+        "coverage_from": "2026-12-09T20:09:00+00:00",
+        "search_query": "gadi eisenkot netanyahu",
         "search_days": 730,
         "searched_days": 30,
         "search_status": "matched"
       }
     },
     {
-      "id": "523187d22d66",
-      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-      "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de4a/live/d97abd90-f3c6-11f1-8195-9b194497d3ab.jpg",
-      "category": "Middle East",
+      "id": "e89cacf78e1d",
+      "title": "CCC, ATCO Awarded G2G Contract To Upgrade Military Personnel Facility In Latvia",
+      "summary": "CCC, ATCO Awarded G2G Contract To Upgrade Military Personnel Facility In Latvia Canadian Manufacturing",
+      "image": "",
+      "category": "US/Canada",
       "importance": "Major",
       "background_only": false,
-      "score": 47.7,
-      "published_at": "2026-12-09T10:59:03+00:00",
-      "source_count": 4,
+      "score": 53.0,
+      "published_at": "2026-12-08T15:39:46+00:00",
+      "source_count": 1,
       "reasons": [
         "high-impact event",
-        "4 trusted sources"
+        "defence industrial agreement"
       ],
       "sources": [
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5",
-          "published_at": "2026-12-08T23:30:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTmF3bFd6UTJPdHVmRGpwRFBRUUU5NjJWcXFWUzJfTDVPYTVleWRZbHB4bVEwa2R2Ujl4bFUwcjRROG9TZmJyVzlZUll2LV9TbF9hY2R5M2ZiX2hYcDJaMm5JVmQwY1ZzY3J3Um9SV2NBdERzZXdYNUU3TGtpUmcydWVoMHo?oc=5",
-          "published_at": "2026-12-09T10:59:03+00:00",
-          "paywalled": true
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-09T10:33:42+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUWtHQkctc0VYVlZ5emJsd0R2cUpxaWpDTGRVUHh0TFdqTE53UDZjbTk5c3dhd0pKWUNrdkZwZUY3eVdVbndiRmhSdjUtbFhTMkhmYmVEODN0MURXU0lzWWUyNlZoQjRlUUllSmJkT3p5N2p2c3FCOEY3ejZHcnl4dVAxS1VXaWs0VUtXRkhLUWxTVl9QSWNwQV9FT3o2cHpuZHI5ZFZmcW9PWmw2X25JSnc0VdIBuAFBVV95cUxOdW9DYktVN0dVTzRNTFBGWDl0ZFNCMGVGWHNVY1JCMGI2WDJxdV9oaGhpLVo0YmgxOW1acHZvYTFlVHRXb2FBN0xvd3pzdm5XLTZ0ZWVqNmpURUhiR0NIMUtOLTIzSU1sdkVKa3lEcEdXU21ORWt1OHdibFdPakRZQ2xhV2dyVkRHS1NQRElWclI3MWwxZ0Z4RVYwY1VpMFhiR05mQ1ZXeFFLdXpsekozQncweWJRY0NY?oc=5",
-          "published_at": "2026-12-09T10:34:00+00:00",
+          "name": "Canadian Manufacturing",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeXhmTWpNaFpCRWpGMHlBbnZxMTVrU2hPSk1vc3A3UURvaXBrZ2IyR0FRQU9BbWRWbzY1bXQwWFN5NU5wa18zam1iYmpUN0J5RFdUMUlXcEhRQ3VyZGx3a2lteFNTNVRIWm1QbWdXWEVkUm1jVkhLcDhNWWQxUHl6enZZVTZ2MW1Sc2hjSDRmWmdSTS1zWXZud2pCeGtKZlIySXF2Wlc1Wkp1Ukp2UkxJOHZpejBoOVZhclVwbnVQeTlwa1BDLWJNSXBfM0lBVV8yYmc4Z1lBWmpIbFFaZ1Rr?oc=5",
+          "published_at": "2026-12-08T15:39:46+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-      "first_reported_at": "2026-12-09T03:18:53+00:00",
-      "update_count": 15,
+      "lead_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeXhmTWpNaFpCRWpGMHlBbnZxMTVrU2hPSk1vc3A3UURvaXBrZ2IyR0FRQU9BbWRWbzY1bXQwWFN5NU5wa18zam1iYmpUN0J5RFdUMUlXcEhRQ3VyZGx3a2lteFNTNVRIWm1QbWdXWEVkUm1jVkhLcDhNWWQxUHl6enZZVTZ2MW1Sc2hjSDRmWmdSTS1zWXZud2pCeGtKZlIySXF2Wlc1Wkp1Ukp2UkxJOHZpejBoOVZhclVwbnVQeTlwa1BDLWJNSXBfM0lBVV8yYmc4Z1lBWmpIbFFaZ1Rr?oc=5",
+      "first_reported_at": "2026-12-08T15:39:46+00:00",
+      "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-09T23:17:27.686849+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-10T00:12:20.859661+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-10T01:07:21.398637+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-10T02:02:14.226097+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-10T02:57:04.422946+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-10T03:52:20.591266+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-10T04:47:10.609096+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-10T05:42:26.831345+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-10T06:37:20.737376+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-10T10:37:34.519394+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-10T10:46:42.131349+00:00",
-          "source_count": 4
+          "at": "2026-12-11T03:51:59.118005+00:00",
+          "source_count": 1
         }
       ],
       "context": {
-        "earlier_reporting": [
-          {
-            "title": "Riyadh’s tallest skyscraper hit in Houthi strike on Saudi wealth fund HQ",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUUVVMURmUjNxMHVQNThNQkRiUElQbkhnNVJNdkdVejBqLVVIRU1hUl9DWDhpYlFVWUtFZlo5dGNOSnFqTFU5VE93bXdGY3NaOEVmSERoWlJNOWhQN25NN3E1bGF1MEprczBsWFlkOHBDTUVLM21CSFJydjFzUFFaM2ozQU8wSTdnSENadVQ2UTNmSWhOMFBHNE1ZaDB5MURkMFM0cHZuU1BySDl0ZlQ2aDBEUEdmNUE5MnNzTnl2T2VBaV9sWUQ2Zg?oc=5",
-            "published_at": "2026-11-20T08:00:00+00:00"
-          },
-          {
-            "title": "Watch Houthi Drone Hits Riyadh Financial District, Injuring 11 Amid Near-Daily Saudi Attacks",
-            "source": "Bloomberg.com",
-            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcmk2VFhRckNUeVduam5iX2xWOWVFR2Fkbmx3S2J2WktrSm1zTzA1eUxFR3A2QzlnRmZOS1E0VGh2RmFqcWI1V0hwelptWTNfOG9RZHJEWG5NOFZwTnE5NEI2UVhsR1hkMTUwNjdBQVlnbkpLWld4cWZnYWdqLThhNmRrdnZ1bDRRVTlHY01zWjduenhnTTlB?oc=5",
-            "published_at": "2026-11-25T08:00:00+00:00"
-          },
-          {
-            "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORy1nUXVuY3FRenVkclFPampWUFdqY096dXNkTUtORGthR2EtV1lOZl90WWNRQnVKSS1ZYUNFVkhtTjRyYVdnbVl2LW9HVnI5cnZlVzJzZUM2MEN0WDlldTQ0SVhxZjVpXzNKRXg1clFTQWRDbEVGVlp6WXowQVBzV3lLYXoxZ1FpbjJYZVBLeFFMZnE0bDdreENFVjNodkdJNWZuc3A3M3E4TEx6MzJIV0x0Yk7SAboBQVVfeXFMTjNQTWlLY21iNkFjaVpLZk8zSnRYS2p2cXAyUUJ3QzVNaVhXejhmMzl6VllUWlhjNWxWVEEtUFdNSENqWXlVOFNqMnFmQ3lmQ2lRY2J3TDMwM0FlelBBdDhNU2x3Z1Y3X2dURzRKOXZacjNlVEd1SmJpQWtkcEpydWxNMGxtcHVwazJ6MVE5SzQ1bGU1WDRQcFhrQTNmb1N3TTdKTHVQalM5S25IcFBHamxldXdLSlFCLTdR?oc=5",
-            "published_at": "2026-12-03T20:05:22+00:00"
-          }
-        ],
-        "coverage_from": "2026-11-20T08:00:00+00:00",
-        "search_query": "houthi riyadh saudi",
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "ccc atco awarded military",
         "search_days": 730,
-        "searched_days": 30,
-        "search_status": "matched"
+        "searched_days": 730,
+        "search_status": "searched"
       }
     },
     {
@@ -579,15 +491,11 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-10T06:37:20.737376+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-10T10:37:34.519394+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-10T10:46:42.131349+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-11T03:51:59.118005+00:00",
           "source_count": 1
         }
       ],
@@ -601,168 +509,271 @@
       }
     },
     {
-      "id": "1c1c9f0cc744",
-      "title": "Melrose in talks over £8.8bn private equity takeover",
-      "summary": "Melrose in talks over £8.8bn private equity takeover Financial Times",
+      "id": "dc894c9d67f6",
+      "title": "Women in Yemen face growing hardship as war rages on",
+      "summary": "Millions of people in Yemen are enduring a humanitarian crisis as fighting escalates.",
       "image": "",
-      "category": "World",
+      "category": "Middle East",
       "importance": "Notable",
       "background_only": false,
-      "score": 45.3,
-      "published_at": "2026-12-10T07:48:12+00:00",
+      "score": 42.8,
+      "published_at": "2026-12-10T20:12:28+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "large scale"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
+          "published_at": "2026-12-10T20:12:28+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
+      "first_reported_at": "2026-12-10T20:12:28+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-11T03:51:59.118005+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "women yemen war",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "e9f23a1df080",
+      "title": "Anthropic says catastrophic risk from automated AI research now 'uncertain'",
+      "summary": "Anthropic says catastrophic risk from automated AI research now 'uncertain' Reuters",
+      "image": "",
+      "category": "Tech",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 42.4,
+      "published_at": "2026-12-11T01:53:49+00:00",
+      "source_count": 1,
+      "reasons": [
+        "frontier AI safety development"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5",
+          "published_at": "2026-12-11T01:53:49+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5",
+      "first_reported_at": "2026-12-11T01:53:49+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-11T03:51:59.118005+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "anthropic ai catastrophic",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "4cee33a237fd",
+      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+      "summary": "The airport is now warning passengers to be on alert for scam calls or emails.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e63/live/2f511dc0-f48c-11f1-82ed-d7a9ea026b70.jpg",
+      "category": "Tech",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 41.8,
+      "published_at": "2026-12-10T12:00:00+00:00",
       "source_count": 2,
       "reasons": [
-        "large company market move",
-        "major transaction",
+        "high-impact event",
         "2 trusted sources"
       ],
       "sources": [
         {
-          "name": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS09va3cycGsxcnItUEJ5OGx1R1V6NXlyS25wZTBnZDlmcU9JZ3UtSF9vRldTNlJCRk5zZ3YwejQyTkRJM3pjaXdjeVZJVFdHZ1A0Slpscm4yY0gwLU9GRWtxQ1pTeERrdkR2ODBJeE9yeG80NDNuY3RMOElvWEE5OWYxbEw?oc=5",
-          "published_at": "2026-12-09T09:24:52+00:00",
-          "paywalled": true
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQa2R4X091ajkxYTM4ZW5pZmhreVowYWxMSWY0STlsNVZyVG5MY0hXYUI2bE40Vjg2R0ZpSXRBeF9XczluN1BRcWpRUDBGUmNWUHQ3dVY5bFcwOC1obHNybkRRYktXRC1CMGJMQS1ER0NDRm1kam1IUUpWdlBGbHgzX2ppZEtxVVYxcDFrbWRUNjFmMk04NVVtQXhNUUk4VGRxaUw5ME1lOGR6RzJYWTl5ZVZZRGxBVFB3cmF3?oc=5",
+          "published_at": "2026-12-10T12:00:00+00:00",
+          "paywalled": false
         },
         {
-          "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOEtJbGJwcFJ4ZFM3UTgtLTF2TURDanBaTVhmZ0hKMVVuWDV5ZTgxVTgyallTbFJOUWo1aEJ0clhCSmNlZ3dKbnZyMUNSenNrbjRpTmZWSkJvV0hhdjkwVE5NaHNSNll3VkQ5dGlVbFB5TTE1M2RUaHA0UXBKYndoelQyV0FjVllNYUliWEQzMnJPNXFSQjVKM2xxRjU0Y3I4NHBlTkcwU0xmcG8?oc=5",
-          "published_at": "2026-12-09T16:26:01+00:00",
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-10T11:25:53+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS09va3cycGsxcnItUEJ5OGx1R1V6NXlyS25wZTBnZDlmcU9JZ3UtSF9vRldTNlJCRk5zZ3YwejQyTkRJM3pjaXdjeVZJVFdHZ1A0Slpscm4yY0gwLU9GRWtxQ1pTeERrdkR2ODBJeE9yeG80NDNuY3RMOElvWEE5OWYxbEw?oc=5",
-      "first_reported_at": "2026-12-09T16:26:01+00:00",
-      "update_count": 1,
+      "lead_url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
+      "first_reported_at": "2026-12-10T12:00:00+00:00",
+      "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-10T06:37:20.737376+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T10:37:34.519394+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T10:46:42.131349+00:00",
+          "at": "2026-12-11T03:51:59.118005+00:00",
           "source_count": 2
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "melrose takeover negotiation",
+        "search_query": "data singapore changi",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
     {
-      "id": "39aef941fa47",
-      "title": "Tesla and SpaceX call off potentially biggest merger ever after failing to agree on a price",
-      "summary": "Tesla and SpaceX call off potentially biggest merger ever after failing to agree on a price AP News",
+      "id": "913995bbbfda",
+      "title": "Law firms Hogan Lovells Cadwalader and Cahill set to merge as hiring wars roil legal industry",
+      "summary": "Law firms Hogan Lovells Cadwalader and Cahill set to merge as hiring wars roil legal industry Financial Times",
       "image": "",
       "category": "World",
       "importance": "Notable",
       "background_only": false,
-      "score": 45.0,
-      "published_at": "2026-12-09T23:37:26+00:00",
+      "score": 41.1,
+      "published_at": "2026-12-10T23:36:08+00:00",
       "source_count": 2,
       "reasons": [
-        "significant public impact",
-        "company market move",
+        "high-impact event",
         "2 trusted sources"
       ],
       "sources": [
         {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYTdyV29hZkd4dllIMVR5bEJ0XzNrNjFDNUVUTWJ4U21fb0txbk1DSF9qMW83ZnFKREtaZzZDd0dYSThUR1BpdWxURlRjb0huY1l2TDlia3M2ZjNJMXJxWjYzWndoMDlSLV9IaG1QVDdEOEFSaFI3OE14em9VdGd5T1dmQTByMjY5dVRmWGloUVNJLXYtb0Fn?oc=5",
-          "published_at": "2026-12-07T19:46:00+00:00",
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ0I1ak9sT2IydXg5ejRPeFNlSTNQVjFxN2RqQ2VhVEJlNlh1SEhmbllOR0hUanc5QVBzaEdMdjZHbDFyVEgxNTVKTWdRS2tZZjdCd2ZVMGR3enNKcXVnYUhvckVNanJobFZodzRPTXc4Q2RMWUJLN3RYOTFQOHhHUVFTOTJtVkt0WVhFS01RNEVlLW9oOFlhZy1ZRWk4ZlJmcGNiTQ?oc=5",
+          "published_at": "2026-12-10T23:36:08+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWkRXdWRHM2ZWMFNzdnBvU0pQQ1B1NkNLcG5OTU1KTTNMdHh4UFUyQWk5SGdwdk9UNVpVaDFyLWd0dXN3UzlwWmNLUlBTaXdtTkV4MEFzU1Zld1FjWGFPcWZnUHcwNmVXV0RPT1ptNld6T1JIckNIY294OGFoTkJwY0g1T0E?oc=5",
+          "published_at": "2026-12-10T21:29:46+00:00",
+          "paywalled": true
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWkRXdWRHM2ZWMFNzdnBvU0pQQ1B1NkNLcG5OTU1KTTNMdHh4UFUyQWk5SGdwdk9UNVpVaDFyLWd0dXN3UzlwWmNLUlBTaXdtTkV4MEFzU1Zld1FjWGFPcWZnUHcwNmVXV0RPT1ptNld6T1JIckNIY294OGFoTkJwY0g1T0E?oc=5",
+      "first_reported_at": "2026-12-10T23:36:08+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-11T03:51:59.118005+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "law hogan lovells war",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "523187d22d66",
+      "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
+      "summary": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13 Al Jazeera",
+      "image": "",
+      "category": "Middle East",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 40.7,
+      "published_at": "2026-12-09T14:15:00+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5",
+          "published_at": "2026-12-09T14:15:00+00:00",
           "paywalled": false
         },
         {
           "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSkxfR0RMaUVOZnpKOGltYUVsTEhfdC1CSUliNTB6aEM3SVVyd0FPQjU5OC1xMi1weWdBUW9IS05ubXdlbTU5aXByVk9zV3JsajUwZmUtcWt2ME1wMV9uS2ZINFRLako3U213U1FUaC1odWwyTEdoRElLTGxMMjRDV3ZKMzZMZno3UHVfZ3JtVXhJdHBRUThsOHJxQmJTZFdGU3JNRFZsSFVlUdIBrwFBVV95cUxQNld4dzl0eGtiY3ljbmkyUTFDSmlCaUsxSjR3YXZmTWZmQWFxREJ1cGFSRGxITnpxMFFIOTlLLTNrcjJiQlpxY3VINVR4MHMyOG54dlVTV1ctYXVSX1lqWDJMcmY2N3RmS3d3cEtkSmg1RHZ0akJmdGt0Uzh6S1Y3aWlpcC1Qc0NfQlJIeUtOVzVuTFNHQXU1V0tzbEZlT2NlaFNvTExSbG5rNXc3S0FV?oc=5",
-          "published_at": "2026-12-07T17:13:20+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUWtHQkctc0VYVlZ5emJsd0R2cUpxaWpDTGRVUHh0TFdqTE53UDZjbTk5c3dhd0pKWUNrdkZwZUY3eVdVbndiRmhSdjUtbFhTMkhmYmVEODN0MURXU0lzWWUyNlZoQjRlUUllSmJkT3p5N2p2c3FCOEY3ejZHcnl4dVAxS1VXaWs0VUtXRkhLUWxTVl9QSWNwQV9FT3o2cHpuZHI5ZFZmcW9PWmw2X25JSnc0VdIBuAFBVV95cUxOdW9DYktVN0dVTzRNTFBGWDl0ZFNCMGVGWHNVY1JCMGI2WDJxdV9oaGhpLVo0YmgxOW1acHZvYTFlVHRXb2FBN0xvd3pzdm5XLTZ0ZWVqNmpURUhiR0NIMUtOLTIzSU1sdkVKa3lEcEdXU21ORWt1OHdibFdPakRZQ2xhV2dyVkRHS1NQRElWclI3MWwxZ0Z4RVYwY1VpMFhiR05mQ1ZXeFFLdXpsekozQncweWJRY0NY?oc=5",
+          "published_at": "2026-12-09T10:34:00+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYTdyV29hZkd4dllIMVR5bEJ0XzNrNjFDNUVUTWJ4U21fb0txbk1DSF9qMW83ZnFKREtaZzZDd0dYSThUR1BpdWxURlRjb0huY1l2TDlia3M2ZjNJMXJxWjYzWndoMDlSLV9IaG1QVDdEOEFSaFI3OE14em9VdGd5T1dmQTByMjY5dVRmWGloUVNJLXYtb0Fn?oc=5",
-      "first_reported_at": "2026-12-09T18:37:17+00:00",
-      "update_count": 1,
-      "updated": false,
+      "lead_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX2NKeURHOTlsU0dXOEFCOUV3NlpudXlqNzAzSmM3Vk1vYS04U1N3Nkt6enNRZzhIaDctSUFIR0dUVk5OR0RzWWhGeE9qb1lyeHhjWXlXWXh3RktraWNnNGpsN3RhTUdQVnJOYnJTVzMyQ1FZTXQ5Y05BZjZyYnFTdS1RVmJtLVZuUXhERjlkTklla1RPVnhXZkdCNWNrSmZOX2pnREdB0gGrAUFVX3lxTFBiTGJYeXF3M2VZWFRCOFlwNzdGVDBheDdWQm5FVkh1djJldk16alI1c3BBNmNwUnMtR1c1dy1hb3JzUVNwbVctRWR4LXRPOTNLbVBpZXVxeWI0S1dTTHZlb3JJVFlUU1ZESnc1azhjdDZSOVVzN2lRN3FOaVRrcVBabmJYOHJJR0xLUTZxLXZwWktyWTFPaVhBTUJsVm1mU2VOOV9oWGhLblM1NA?oc=5",
+      "first_reported_at": "2026-12-09T03:18:53+00:00",
+      "update_count": 16,
+      "updated": true,
       "coverage_history": [
         {
-          "at": "2026-12-09T23:17:27.686849+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T00:12:20.859661+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-10T01:07:21.398637+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T02:02:14.226097+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T02:57:04.422946+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T03:52:20.591266+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T04:47:10.609096+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T05:42:26.831345+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T06:37:20.737376+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T10:37:34.519394+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-10T10:46:42.131349+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-11T03:51:59.118005+00:00",
           "source_count": 2
         }
       ],
       "context": {
         "earlier_reporting": [
           {
-            "title": "Tesla, SpaceX yet to agree on mega merger",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVTJfZzZlcHJGa1NPUFNGZWxmTHRrRzhKaUU4bkFJbVpmeGVoTjh3ZmRFSWVzb0VCbXN5VTh6bF9HY3dTWmI4MEx2WlpxV05Vdng2UUlTeTZJbmhVbG5leWRTaXQ1SzNLMTZrd0hzMmZBVUJFY1NCSmppWTJhN0dZMlIxaU95dVEyb0ZlNUJqMjZ2TUFkY1pydHVNRnZDbmVwZ2h4RWFzbzJHNlFV?oc=5",
-            "published_at": "2026-12-03T16:00:00+00:00"
+            "title": "Houthi attack on Riyadh’s PIF Tower injures 11",
+            "source": "Financial Times",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRUoyYnRtNnd0OXpFV2M3VjdGZ0dqdnk0dFp0NmVFMkoxTnAxU28wWXdKZVRRREJEN1Zra1ZpaUE1NmR5eXVjT1hTMTR1SDhNbnpDU0lPMHg2a2c4SjZHUmVrQjRzcE9YTHFfYS0xZ3dwcVdQQno1UHNmb0FUWEs2UjdGQUw?oc=5",
+            "published_at": "2026-11-24T08:00:00+00:00"
+          },
+          {
+            "title": "Saudi civil defence says 11 injured in Houthi drone attack on Riyadh tower",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT3JsaU96a05ySk9rVHZIazNjQmt6Z2ZCZF9nRWFSVHVqa0s1LVhhRXhVc1VSMjNfWHhQTVZyZU9GZEtsZHRRVU5yVGVUYmVwZkRDNC1iSmYyWDc0UTdhV2pOenhuWDFkQ0ZWWkhwcTFoN2tsU3JjcllUWWJkcDBvUHU4MTAzSi0zX05oM0NLQVpua1VFNmJfcWE3cmh1al82V29SdDhCSkc4d9IBrwFBVV95cUxPQ1M5eHo1Rk9NaE5DM2hNbGF1akUxczVaekNKRWRUN3JxZ0ZJd05TYno2b2o2bVU0ZWJxWE5GWE5kT19lRHR6Z3k0TVpkaXFuY2dBMXNmaFE2YWpubno0VGZFUFlEbEJqY2NKODVWX09BVUpEUGZTXzRrY3RZWi1YUFdtaUN2amFOSm1sNXJRRzA3TW84Sk0wcUJYN1NCSEpKbV9ZZk8zNUtZSzJVdjFV?oc=5",
+            "published_at": "2026-11-24T08:00:00+00:00"
+          },
+          {
+            "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORy1nUXVuY3FRenVkclFPampWUFdqY096dXNkTUtORGthR2EtV1lOZl90WWNRQnVKSS1ZYUNFVkhtTjRyYVdnbVl2LW9HVnI5cnZlVzJzZUM2MEN0WDlldTQ0SVhxZjVpXzNKRXg1clFTQWRDbEVGVlp6WXowQVBzV3lLYXoxZ1FpbjJYZVBLeFFMZnE0bDdreENFVjNodkdJNWZuc3A3M3E4TEx6MzJIV0x0Yk7SAboBQVVfeXFMTjNQTWlLY21iNkFjaVpLZk8zSnRYS2p2cXAyUUJ3QzVNaVhXejhmMzl6VllUWlhjNWxWVEEtUFdNSENqWXlVOFNqMnFmQ3lmQ2lRY2J3TDMwM0FlelBBdDhNU2x3Z1Y3X2dURzRKOXZacjNlVEd1SmJpQWtkcEpydWxNMGxtcHVwazJ6MVE5SzQ1bGU1WDRQcFhrQTNmb1N3TTdKTHVQalM5S25IcFBHamxldXdLSlFCLTdR?oc=5",
+            "published_at": "2026-12-03T20:05:22+00:00"
+          },
+          {
+            "title": "Houthi drone strikes iconic Riyadh tower",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWxDTzZ2V0FTbUVXbktHTUZsRmpKc1BPcHVDMHVGdGNmZUs0aXNzSzJVdGlJeUJaQjBqZVVIYllBMkFfbWNpTzdvWEsxMEtPVy1kdlEzOFo2YWlzM2duTmxEZDYyRGpIWmktSjBKMUw4WGgyTU5tZ05aQ2xKMUlNYXN4MTMzSlNU0gGOAUFVX3lxTFA0emkxV3JOM0J5QzhFUTV3TmhaLXAtNnJsMEQ5LUprUlhHM3JFa2haWUxUZVhwbDBjUk4xYnBXMFhLZWhFeXFlNWU4RlhvVHNpMk1sY2p5VllFN0Iyd2ZWci1GZ1UyVWVjakNqRWUyMDhkdzBrSE5GclJkcjc2M0NGTUplVV9RQzdlVUJwVXc?oc=5",
+            "published_at": "2026-12-07T02:40:56+00:00"
           }
         ],
-        "coverage_from": "2026-12-03T16:00:00+00:00",
-        "search_query": "tesla spacex merger",
+        "coverage_from": "2026-11-24T08:00:00+00:00",
+        "search_query": "houthi riyadh kingdom",
         "search_days": 730,
         "searched_days": 30,
         "search_status": "matched"
       }
     },
     {
-      "id": "48b83e71d184",
-      "title": "UK says Iranian state actors likely carried out July cyberattack that disrupted a British company",
-      "summary": "UK says Iranian state actors likely carried out July cyberattack that disrupted a British company AP News",
+      "id": "148a2a606c4c",
+      "title": "Fed's Warsh doesn't want to take on his board, Trump says",
+      "summary": "Fed's Warsh doesn't want to take on his board, Trump says Reuters",
       "image": "",
-      "category": "Tech",
+      "category": "World",
       "importance": "Notable",
       "background_only": false,
-      "score": 41.8,
-      "published_at": "2026-12-09T11:57:00+00:00",
+      "score": 39.9,
+      "published_at": "2026-12-10T20:39:01+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -770,51 +781,89 @@
       ],
       "sources": [
         {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdGZNQWRZUGdlX0pWNS1sMjNiWExKWU5zaWkxYUw3RjZyNktlaW9ZNkFBOHEzYWhFOGQ2NDR5NVJqSENsQTA1aGRqVy1NTEhvWlBKM1diSk91ZjhXWGVRNEtvMDFqRjlqdmN4TTdSM3pNUnFtV2U0WUZCekFvWFpUeFdJbmFFVG11VTBsbmxkbU96c2FPR1R4YnVTc0VwazF4QXhqVkZkd0NfUG1kQ1REaQ?oc=5",
-          "published_at": "2026-12-09T11:57:00+00:00",
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS0VCVVNCdWtJdTE2VlBwVmF1c1dxMjJWSGY4NkVuLUVSMkw0N3lNVEYzSGdzUExwaU5QZDVFOVdXOUVJcktZVXVfQWtkTXVsaHlOem1nV1JjeGhrWGtLRThYV2hsRFh0Q1lnazh4NzRaMEZGYnZYdUdleEZjQWJvSUROX2xsRFFFeGxqNTl2UUQ3NXVNbktucQ?oc=5",
+          "published_at": "2026-12-10T20:39:01+00:00",
           "paywalled": false
         },
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU29NeUlpaVpDb2JoS0k4Qmg4T21GYW1yWlI3VmV6dkZlRjRyUDhmZmVrZHkyMDE2MjRHU2EwNEFtcjZ4amRGbDVWbTlkeG1wdW9ubDhrWWxWOHZnb3JOZVU3cWRLTmJQTzlKSVlyaDFZWGEteDlOVjVHZm5lM3Vna0wtYnRCaUNLMzVNVmFhNzk4VHR5dGpmTkkxU21qOGNqMTRVMTc2NExrUmFCcUlLMmNOOUpNWEdF?oc=5",
-          "published_at": "2026-12-09T11:38:03+00:00",
-          "paywalled": false
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMVpRdFVJVTkxR2VfTG5WQXFWUFl3aXlUbjhIUndfRmV4aXV3VkxWRDl0Q3pjQ0tDRHFmUDYzb1o2Nzh4SzUyX0JuMTFGQmZOVkR4RFo2UGdVX29qT0MwdUJhSUE4cHpORkdjNWNqcVhfX0FCVE5VLTNFWk5DTEVaU2RkaXhXMmFTRTRuNXZ4RXltRGxXLTAweXU1YlFVMVFKV0tDX3FMZllzOEVVaWxqbUJ3?oc=5",
+          "published_at": "2026-12-10T19:43:18+00:00",
+          "paywalled": true
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdGZNQWRZUGdlX0pWNS1sMjNiWExKWU5zaWkxYUw3RjZyNktlaW9ZNkFBOHEzYWhFOGQ2NDR5NVJqSENsQTA1aGRqVy1NTEhvWlBKM1diSk91ZjhXWGVRNEtvMDFqRjlqdmN4TTdSM3pNUnFtV2U0WUZCekFvWFpUeFdJbmFFVG11VTBsbmxkbU96c2FPR1R4YnVTc0VwazF4QXhqVkZkd0NfUG1kQ1REaQ?oc=5",
-      "first_reported_at": "2026-12-09T11:57:00+00:00",
+      "lead_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS0VCVVNCdWtJdTE2VlBwVmF1c1dxMjJWSGY4NkVuLUVSMkw0N3lNVEYzSGdzUExwaU5QZDVFOVdXOUVJcktZVXVfQWtkTXVsaHlOem1nV1JjeGhrWGtLRThYV2hsRFh0Q1lnazh4NzRaMEZGYnZYdUdleEZjQWJvSUROX2xsRFFFeGxqNTl2UUQ3NXVNbktucQ?oc=5",
+      "first_reported_at": "2026-12-10T20:39:01+00:00",
       "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-10T10:37:34.519394+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T10:46:42.131349+00:00",
+          "at": "2026-12-11T03:51:59.118005+00:00",
           "source_count": 2
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "uk iranian july cyberattack",
+        "search_query": "fed warsh trump",
         "search_days": 730,
-        "searched_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
     {
-      "id": "23c9b86e1d96",
-      "title": "Battery maker LG Energy Solution resumes operations at all plants after cyberattack",
-      "summary": "Battery maker LG Energy Solution resumes operations at all plants after cyberattack Reuters",
+      "id": "c711d974d2aa",
+      "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+      "summary": "Nine people were still missing following the attack on Wednesday, local authorities said.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3b3/live/efecbb40-f4d0-11f1-9160-45f9eb3457b6.jpg",
+      "category": "Europe/UK",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 39.9,
+      "published_at": "2026-12-10T19:23:11+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "mass-casualty attack"
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-10T19:23:11+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+      "first_reported_at": "2026-12-10T19:23:11+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-11T03:51:59.118005+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "ukrainian russian taganrog strike",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "1601e7317f8b",
+      "title": "Nvidia Cuts Huang’s Salary to $1 With No Awards Through 2028",
+      "summary": "Nvidia Cuts Huang’s Salary to $1 With No Awards Through 2028 Bloomberg.com",
       "image": "",
       "category": "Tech",
       "importance": "Notable",
       "background_only": false,
-      "score": 41.0,
-      "published_at": "2026-12-09T14:28:20+00:00",
+      "score": 39.7,
+      "published_at": "2026-12-09T23:22:00+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -823,60 +872,42 @@
       "sources": [
         {
           "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcVFBTE1rRjFjV2pTVVNyNzA4LXR1SDlCTnE0QnFxLXZ6c1VvMUZ5OVMyNE42NENEa3JWR2Jxa2p4VTV6bDdJU1pEaHoyX2tzbDhhaG5CaW01ck92QjJ6eUozOHN4QzVCd3U0QnhpbnlHcE5pNjRuZk41TUl3c0dST2ppRHEtY29UcnR3eE04U2dsSWRNLUlsSkYxT0h3NjFTendFVjJjWHlYbmlPN2E3a2xXczhRVVRiTlk4eVcxVXpSRXFWdEw3aHJRR1I?oc=5",
-          "published_at": "2026-12-09T14:28:20+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRU1tVEpPUXRJdUV1NU1kc1d5WWN6dlozYUdXcnNxblJ5X2ozLTJ3R0xmbXJoWHdnWWJVNGVVR1gyNUtqQ01wWmhTd043Q2kwU3VFb3loa3dSYVUyVVphaW40WnpWRDQ3QmVjc3JOWGlxakNBTXY4TGZiSnNYUHZZanJITGItTWJyZWc?oc=5",
+          "published_at": "2026-12-09T23:22:00+00:00",
           "paywalled": false
         },
         {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSUhXZWNPckVKTnU3TzJ0UGtzOUVHQkRWa2llTXc1R2hZbFFrUTBNNmhPa2xESk9zUDYtSDB1RXF5N2RWU192STlwSmZDS25UbW9VclFxcTUxMEdCMjdpT21vSUtvcDU0U2x0cVBxQVBCbzhRY3BZcV9CeEpwUmNuRXNBRUY5blV0MkhjdmQ5bHY1b1l1Rko1TA?oc=5",
-          "published_at": "2026-12-07T14:47:00+00:00",
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEhfQXRuMkxFTnpsVUcwd1ZtVDBuSllLbFZKZmprY2luRm5seTZidzVUVVFCbklwNDJXbTZmZWN1cGlTamx3WTR3d0Z0ejdMYklGRGwwNDUxeXlYOUlTSDJlaVJ1SHgwajI1b2JDRmx5NFRjU3p0Mzh3S3pPcGZ3WmQ2aU9KS293em1fWVNPcFQzRi1ha3FmdG93blJSWEFhZUJXQ0oxVGk2YWtlanVz?oc=5",
+          "published_at": "2026-12-09T22:31:04+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcVFBTE1rRjFjV2pTVVNyNzA4LXR1SDlCTnE0QnFxLXZ6c1VvMUZ5OVMyNE42NENEa3JWR2Jxa2p4VTV6bDdJU1pEaHoyX2tzbDhhaG5CaW01ck92QjJ6eUozOHN4QzVCd3U0QnhpbnlHcE5pNjRuZk41TUl3c0dST2ppRHEtY29UcnR3eE04U2dsSWRNLUlsSkYxT0h3NjFTendFVjJjWHlYbmlPN2E3a2xXczhRVVRiTlk4eVcxVXpSRXFWdEw3aHJRR1I?oc=5",
-      "first_reported_at": "2026-12-09T14:28:20+00:00",
-      "update_count": 0,
+      "lead_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEhfQXRuMkxFTnpsVUcwd1ZtVDBuSllLbFZKZmprY2luRm5seTZidzVUVVFCbklwNDJXbTZmZWN1cGlTamx3WTR3d0Z0ejdMYklGRGwwNDUxeXlYOUlTSDJlaVJ1SHgwajI1b2JDRmx5NFRjU3p0Mzh3S3pPcGZ3WmQ2aU9KS293em1fWVNPcFQzRi1ha3FmdG93blJSWEFhZUJXQ0oxVGk2YWtlanVz?oc=5",
+      "first_reported_at": "2026-12-09T23:48:03+00:00",
+      "update_count": 6,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-10T10:37:34.519394+00:00",
-          "source_count": 2
+          "at": "2026-12-10T10:46:42.131349+00:00",
+          "source_count": 3
         },
         {
-          "at": "2026-12-10T10:46:42.131349+00:00",
+          "at": "2026-12-11T03:51:59.118005+00:00",
           "source_count": 2
         }
       ],
       "context": {
         "earlier_reporting": [
           {
-            "title": "LG Energy Solution says it resumes operations at seven plants after cyberattack",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSldBT1VKODZidnh3NFNvVWRzbUdfNFNNZlQ4Y2kzUjNMTGhuWFpmQ1V3ZVZFQ2RQbVdYQzJDN3lhZlJYbmZBT0VEQUhCbmRoMmYtc1dhT1pDSDFxcEc3WnBnMENGNGN1R2RHaC1kYkc1Sjc3b3JRQW5ldVNFV19nbEd4NUtmVzl5RWloYUJ3SWV0eTNKdnpoeGt3WWtHYTVwclZ3SWJJX1N1QXozVDVlOC1zX1oxWWFQUUlRb0VQTFJiVGxSSmFqZThYcw?oc=5",
-            "published_at": "2026-12-07T07:15:00+00:00"
-          },
-          {
-            "title": "Battery Maker LG Energy Halts Global Output After Cyberattack",
+            "title": "Watch Dan Ives Cuts Nvidia Price Target, But Stays Bullish Post-Huang",
             "source": "Bloomberg.com",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVXRZNWhmZmV1ci1URkhmV3cwRkNXRG1qbnZuTWhqbE1SU2pVRFRkMi1zQ3VIdjlzTUllY1BHcmNNWHJweHlUWHpmUWJGQkRZZXNqcHk1ZWpkUExqamhmTkZYby04eEN1ZndueFdNYzVRM2lnZHYxU0JheVVYY1JLRjlhN3lfSHR4X2hQLXJjeTlMbC02ck03c0JhVGRqZERLNmx1cnFNX3BJbEs4dHBHV2NxTG0?oc=5",
-            "published_at": "2026-12-07T13:51:06+00:00"
-          },
-          {
-            "title": "LG Energy Solution resumes operations at 13 of its 15 plants after cyberattack",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcFlhZ01aWUY1MjBIZjIwN2FLQUdoaDc3OHgzWWg2MFh5d3dpUmxjWEdQT2VreHBXbEJaaU9xSFVaaUd6emk3ZE1wOWt6ejFVRFVtZ2FHQjI2Z2NrWkUzUDliLW1EZU5yZ01aYUlZOWtlVUU5OWxyeTM5OWtGandrZFRLLWoxS2o5YndtSUpqR0NZUHlhQkszMWc3N2dmWE0tb3pfR2drWFdXN2pQdGJ2aUZlQVI0Y2Q2dzVoTF80NE11Zw?oc=5",
-            "published_at": "2026-12-07T23:59:39+00:00"
-          },
-          {
-            "title": "LG Energy Expects to Restart All Battery Plants by Wednesday",
-            "source": "Bloomberg.com",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNM1pWTVlTSFBsa1ZxRV9yc1l0ZDEtblI3djFFU3ZGOTdQb0x3MmpaMms1ZlQ2Wm1KdkY1WGpsMVZoZUFvWEFOcG5ZRmlpcTFZVDl1X3pjczJ3N1Rva3lxN2RJNmNtZ2ZJNXB1MWRkeGdmMXB1MmFMa2lTTjc3RERyeWNYVkIxQTZxWDAtYW9TUTFFNU15N0xrWnNmUVBmTHViQUZlUXdScmxKOC1oVVI3Tg?oc=5",
-            "published_at": "2026-12-08T06:28:00+00:00"
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdVNHSExLNTVNd0UwbEI1YjJ6d0hSdmFDc2lKY1c5azhteTA4WkFmUWd4VkdCeXFVSXBFM1c0UFNNcElRLTY4OFJNTEZ2TkVnOGp1ZUNreGVvaG5nNEcwWW5GcGxrbnJEd01CNXdRR2NwTGZWc2FkdnNYZGlzLTF0WGtJWW4xeFhQRkRJcWlxZGlrS3dfTjF6R1NVYmtwU1ZMNGJ3eGhhYURYWkdkelE?oc=5",
+            "published_at": "2026-11-13T08:00:00+00:00"
           }
         ],
-        "coverage_from": "2026-12-07T07:15:00+00:00",
-        "search_query": "battery lg energy cyberattack",
+        "coverage_from": "2026-11-13T08:00:00+00:00",
+        "search_query": "nvidia cuts huang",
         "search_days": 730,
         "searched_days": 30,
         "search_status": "matched"
@@ -917,47 +948,11 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-09T23:17:27.686849+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-10T00:12:20.859661+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-10T01:07:21.398637+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-10T02:02:14.226097+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-10T02:57:04.422946+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T03:52:20.591266+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T04:47:10.609096+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T05:42:26.831345+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T06:37:20.737376+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T10:37:34.519394+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-10T10:46:42.131349+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-11T03:51:59.118005+00:00",
           "source_count": 2
         }
       ],
@@ -979,7 +974,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 38.6,
-      "published_at": "2026-12-08T18:07:00+00:00",
+      "published_at": "2026-12-08T11:43:07+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -989,7 +984,7 @@
         {
           "name": "AP News",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTVI0a0h0Rk5TVFdHbU4zdmlNN2hBa0M0d0JJYXFOVHJIUVlnQzkwaG9RTW92RzVXRlFoSkdXNTFFSFVGaktpNjhPWHZyWUFyRDJEN2FKYmRKZ0F4WnhiODdRYnFFMkFveHVHdTVrTFFfckhsVnllLXhHTTA3aTk0eS15Tll1b2pHV1dlM1NSRVlIMzNXbkE?oc=5",
-          "published_at": "2026-12-08T18:07:00+00:00",
+          "published_at": "2026-12-08T10:01:01+00:00",
           "paywalled": false
         },
         {
@@ -1005,47 +1000,11 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-09T23:17:27.686849+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T00:12:20.859661+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T01:07:21.398637+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T02:02:14.226097+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T02:57:04.422946+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T03:52:20.591266+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T04:47:10.609096+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T05:42:26.831345+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T06:37:20.737376+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-10T10:37:34.519394+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-10T10:46:42.131349+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-11T03:51:59.118005+00:00",
           "source_count": 2
         }
       ],
@@ -1064,10 +1023,117 @@
         "searched_days": 730,
         "search_status": "matched"
       }
+    },
+    {
+      "id": "d4b9ad879889",
+      "title": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
+      "summary": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states AP News",
+      "image": "",
+      "category": "Tech",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 38.4,
+      "published_at": "2026-12-11T00:53:00+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbU1uRFgtclhVam5GTUZqbXZFMWtNaWFBWVdLYm5FZ0RHcDdsczM3WERoeE5zcmVrbi14ckYzeGVYak9neWh6U29NLXItamExU2g3ZlM0RVRYN09XeUxkZGM1STktUEpWMk5tU0k1cDdpMG5jVENxTUpZRDhBS3FSck15NlVoRF94elBnNDFoUXdoMTlFUkprVFNBOWhZOUxWNmZSdV9HelVKZ3ZmR2I1Ug?oc=5",
+          "published_at": "2026-12-11T00:53:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbU1uRFgtclhVam5GTUZqbXZFMWtNaWFBWVdLYm5FZ0RHcDdsczM3WERoeE5zcmVrbi14ckYzeGVYak9neWh6U29NLXItamExU2g3ZlM0RVRYN09XeUxkZGM1STktUEpWMk5tU0k1cDdpMG5jVENxTUpZRDhBS3FSck15NlVoRF94elBnNDFoUXdoMTlFUkprVFNBOWhZOUxWNmZSdV9HelVKZ3ZmR2I1Ug?oc=5",
+      "first_reported_at": "2026-12-11T00:53:00+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-11T03:51:59.118005+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "cyberattacks affecting unemployment",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "34d3ed2aace8",
+      "title": "South Korean parliament impeaches Supreme Court chief justice, intensifying political divide",
+      "summary": "South Korean parliament impeaches Supreme Court chief justice, intensifying political divide AP News",
+      "image": "",
+      "category": "US/Canada",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 38.3,
+      "published_at": "2026-12-10T15:30:00+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZV9ZVGs5dEwzWVJ4REJNQ25BUW1hTkpEaUJheG9vbWNxTHFTQzRPUUs2cXFrVTAyRGFYVHc5bDRqTnJicHlrWkE4eEZRN1g2S09tWXRRUmpJb0FCWF90aWdBcC1OSi1IZlFhdERBOGtveE83bWZZWHlCMkNlc3BpS2tTbVBRRDBWZGtiTXlwZmNSV1BHUWlNZVJ4R2pRM0pFcXFxX1RySWdBUjA?oc=5",
+          "published_at": "2026-12-10T15:30:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOamxadEJoVDFfeWdIVnJWWTE5bERMcXNXd2hxZldXb19Gak5iOU5TSkloeDVtWnEyU3RRdjlCbFBEa0w3VnRfbmF6b1diOFRfdU0ybkRKcjdTMzVxNmpnNmxTN3ZGaWhMY05vcVNjd25qSjc5OU9GWm1qeldZd1dmX3pzVU16cGtweWlrNEtZQk91SVFDczA0WXFCQzNLRGhxdFJ3ZWRzZzBvRnpuQVHSAbMBQVVfeXFMTjg1TXVWS0ZzME04ZGdnamlMVnlpWTE2d2xPYUNXVGtVUklZYUVvN1lGMldrM3hPVmFnZjJidDhVTzc3UEoyV1c5dXVwZWxvZEVrTExoZEtLeW0wMzhRVklJRzN5VWlOLS04LXl3WkRNRDBjX0RqemNXVXNsUUdqWXJuQ0ZoQVFyaEx2ZEtUMk93TDQwZFc3bVY3dEptZ0ltZnR3QVZNbWZzYXdxUUNNb2dMTXc?oc=5",
+          "published_at": "2026-12-10T12:49:09+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZV9ZVGs5dEwzWVJ4REJNQ25BUW1hTkpEaUJheG9vbWNxTHFTQzRPUUs2cXFrVTAyRGFYVHc5bDRqTnJicHlrWkE4eEZRN1g2S09tWXRRUmpJb0FCWF90aWdBcC1OSi1IZlFhdERBOGtveE83bWZZWHlCMkNlc3BpS2tTbVBRRDBWZGtiTXlwZmNSV1BHUWlNZVJ4R2pRM0pFcXFxX1RySWdBUjA?oc=5",
+      "first_reported_at": "2026-12-10T15:30:00+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-11T03:51:59.118005+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "south korean supreme",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
+      }
     }
   ],
   "watchlist": [],
   "context_archive": [
+    {
+      "title": "US CDC reports nine measles-related deaths in 2026",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPakJaWWtRa3lfWHZ5ZDlLNlV2cWtCNWVXa3NUQzFCOTI1UnRwWUlpd0J2TkJONkN1eUdzdmR3aE55emlOX2hrYjluVmF2bkFZWTlMZFFZc2pXdmVvbTNELU9fMGQtcDdHLVN0dnZjc1dwUExxbF85T3oyZjlvS29NQ1JjSUtVZFA3Wkxxd1Z3TDRoZ29CdTY1UDNqSzczcGxGbENsQUh3Y1poTG9BeW5XRmpjT0padVpCQUdN?oc=5",
+      "published_at": "2026-11-25T08:00:00+00:00"
+    },
+    {
+      "title": "US CDC reports 12 measles-related deaths in 2026, Wisconsin records fourth fatality",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbk9LcGp2WkNEUVp3TlkyX2cyZ3RYZXdCdVBWaGpYV2xtTzVFblc3M1ZXY1hDQ1psSnhjaGJvWUJBT3ptVW1Pdk5ZLWNmN0tiNmhlcmVYQlRrYmFDeFk3QVN4MEJaQVVtWjVsTS1iX2V6S0Y0ZHA1MU9UNXFsZjhGdHlwSEE4dk54TVR0OE9hUGdaZHUxMjB1LXcyYW9kR1lSM1RIWmM0RjlZUXdXMTR4YkdOV1lxTnBR?oc=5",
+      "published_at": "2026-12-01T23:34:09+00:00"
+    },
+    {
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-08T17:47:05+00:00"
+    },
     {
       "title": "World on borrowed time with AI safety, Microsoft warns",
       "source": "BBC",
@@ -1075,22 +1141,28 @@
       "published_at": "2026-12-08T17:47:05+00:00"
     },
     {
-      "title": "Watch Dan Ives Cuts Nvidia Price Target, But Stays Bullish Post-Huang",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdVNHSExLNTVNd0UwbEI1YjJ6d0hSdmFDc2lKY1c5azhteTA4WkFmUWd4VkdCeXFVSXBFM1c0UFNNcElRLTY4OFJNTEZ2TkVnOGp1ZUNreGVvaG5nNEcwWW5GcGxrbnJEd01CNXdRR2NwTGZWc2FkdnNYZGlzLTF0WGtJWW4xeFhQRkRJcWlxZGlrS3dfTjF6R1NVYmtwU1ZMNGJ3eGhhYURYWkdkelE?oc=5",
-      "published_at": "2026-11-13T08:00:00+00:00"
+      "title": "What is neuralese, the AI ‘language’ Microsoft is warning about?",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSG5EZms1S0NZOGxOQlFNdkpVV2o1bUtVTUd2dHlsM3ZDMng3TTBJSDNFVExNeG1qdEhKMVYxV0x0MWhCYmlvb21kWDdhaDh4eVpjS2ZObkFoUFkyelgzZF9yLUdNdXRSa1RBVzBDbjljN0c3VF93NjBfUTJpUzRtZW96OGlXWDJ4MnVGNU9ZeHJiSnpNTUVKRW1lbGR6ZVNOZWFz0gGoAUFVX3lxTE4tMzI1R0w4Z0hVdW5yblM0b0VaMm5NQlUwM0k1SG9rRjRiYnIzRDJ1Q0l1a240VzAzaWhwc0tTQzdNZzJCNU16QllnSXBVX3lWM0RTZ20zQm4zNWl3aEQ0VlBnYlhXRlBUMTg2MU1WRjBFSHQ2X0FZbTZvOGtrNnc0LW1GbEtESlYxWGFMb2xRbHhtMjNDbzA3N0pPdkZTWHNCZDlyZ3ZvVg?oc=5",
+      "published_at": "2026-12-09T09:41:23+00:00"
     },
     {
-      "title": "Riyadh’s tallest skyscraper hit in Houthi strike on Saudi wealth fund HQ",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUUVVMURmUjNxMHVQNThNQkRiUElQbkhnNVJNdkdVejBqLVVIRU1hUl9DWDhpYlFVWUtFZlo5dGNOSnFqTFU5VE93bXdGY3NaOEVmSERoWlJNOWhQN25NN3E1bGF1MEprczBsWFlkOHBDTUVLM21CSFJydjFzUFFaM2ozQU8wSTdnSENadVQ2UTNmSWhOMFBHNE1ZaDB5MURkMFM0cHZuU1BySDl0ZlQ2aDBEUEdmNUE5MnNzTnl2T2VBaV9sWUQ2Zg?oc=5",
-      "published_at": "2026-11-20T08:00:00+00:00"
+      "title": "Israel’s Gadi Eisenkot strikes deal with ultra-Orthodox party, boosting bid to become prime minister",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS0k2b2o1eEpSanJ0OGpmSnltVHZxVHdzUWtyX0d2ZmZXbnZNNFZ6TEphRWxUZkpXU2EybjFwYmdFSXRvdUFuTUZrN3N3NUU3QjBBa3ViX1Jjd1l1dTVXaXBFbUNmUHJqdEhEZ3l1WDRSc0ZIVTE3RC0xYzk4YUt1di1ya0lWTDlDb1BlUFYwVmEzekwyRmY5d0x4YTZaQUdvMHpXQkQ2d3VfbWdFUi0zajF5LWdhSmg4aXF2TTlB?oc=5",
+      "published_at": "2026-12-09T20:09:00+00:00"
     },
     {
-      "title": "Watch Houthi Drone Hits Riyadh Financial District, Injuring 11 Amid Near-Daily Saudi Attacks",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcmk2VFhRckNUeVduam5iX2xWOWVFR2Fkbmx3S2J2WktrSm1zTzA1eUxFR3A2QzlnRmZOS1E0VGh2RmFqcWI1V0hwelptWTNfOG9RZHJEWG5NOFZwTnE5NEI2UVhsR1hkMTUwNjdBQVlnbkpLWld4cWZnYWdqLThhNmRrdnZ1bDRRVTlHY01zWjduenhnTTlB?oc=5",
-      "published_at": "2026-11-25T08:00:00+00:00"
+      "title": "Houthi attack on Riyadh’s PIF Tower injures 11",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRUoyYnRtNnd0OXpFV2M3VjdGZ0dqdnk0dFp0NmVFMkoxTnAxU28wWXdKZVRRREJEN1Zra1ZpaUE1NmR5eXVjT1hTMTR1SDhNbnpDU0lPMHg2a2c4SjZHUmVrQjRzcE9YTHFfYS0xZ3dwcVdQQno1UHNmb0FUWEs2UjdGQUw?oc=5",
+      "published_at": "2026-11-24T08:00:00+00:00"
+    },
+    {
+      "title": "Saudi civil defence says 11 injured in Houthi drone attack on Riyadh tower",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT3JsaU96a05ySk9rVHZIazNjQmt6Z2ZCZF9nRWFSVHVqa0s1LVhhRXhVc1VSMjNfWHhQTVZyZU9GZEtsZHRRVU5yVGVUYmVwZkRDNC1iSmYyWDc0UTdhV2pOenhuWDFkQ0ZWWkhwcTFoN2tsU3JjcllUWWJkcDBvUHU4MTAzSi0zX05oM0NLQVpua1VFNmJfcWE3cmh1al82V29SdDhCSkc4d9IBrwFBVV95cUxPQ1M5eHo1Rk9NaE5DM2hNbGF1akUxczVaekNKRWRUN3JxZ0ZJd05TYno2b2o2bVU0ZWJxWE5GWE5kT19lRHR6Z3k0TVpkaXFuY2dBMXNmaFE2YWpubno0VGZFUFlEbEJqY2NKODVWX09BVUpEUGZTXzRrY3RZWi1YUFdtaUN2amFOSm1sNXJRRzA3TW84Sk0wcUJYN1NCSEpKbV9ZZk8zNUtZSzJVdjFV?oc=5",
+      "published_at": "2026-11-24T08:00:00+00:00"
     },
     {
       "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
@@ -1099,40 +1171,76 @@
       "published_at": "2026-12-03T20:05:22+00:00"
     },
     {
-      "title": "Tesla, SpaceX yet to agree on mega merger",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVTJfZzZlcHJGa1NPUFNGZWxmTHRrRzhKaUU4bkFJbVpmeGVoTjh3ZmRFSWVzb0VCbXN5VTh6bF9HY3dTWmI4MEx2WlpxV05Vdng2UUlTeTZJbmhVbG5leWRTaXQ1SzNLMTZrd0hzMmZBVUJFY1NCSmppWTJhN0dZMlIxaU95dVEyb0ZlNUJqMjZ2TUFkY1pydHVNRnZDbmVwZ2h4RWFzbzJHNlFV?oc=5",
-      "published_at": "2026-12-03T16:00:00+00:00"
+      "title": "Houthi drone strikes iconic Riyadh tower",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWxDTzZ2V0FTbUVXbktHTUZsRmpKc1BPcHVDMHVGdGNmZUs0aXNzSzJVdGlJeUJaQjBqZVVIYllBMkFfbWNpTzdvWEsxMEtPVy1kdlEzOFo2YWlzM2duTmxEZDYyRGpIWmktSjBKMUw4WGgyTU5tZ05aQ2xKMUlNYXN4MTMzSlNU0gGOAUFVX3lxTFA0emkxV3JOM0J5QzhFUTV3TmhaLXAtNnJsMEQ5LUprUlhHM3JFa2haWUxUZVhwbDBjUk4xYnBXMFhLZWhFeXFlNWU4RlhvVHNpMk1sY2p5VllFN0Iyd2ZWci1GZ1UyVWVjakNqRWUyMDhkdzBrSE5GclJkcjc2M0NGTUplVV9RQzdlVUJwVXc?oc=5",
+      "published_at": "2026-12-07T02:40:56+00:00"
     },
     {
-      "title": "LG Energy Solution says it resumes operations at seven plants after cyberattack",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSldBT1VKODZidnh3NFNvVWRzbUdfNFNNZlQ4Y2kzUjNMTGhuWFpmQ1V3ZVZFQ2RQbVdYQzJDN3lhZlJYbmZBT0VEQUhCbmRoMmYtc1dhT1pDSDFxcEc3WnBnMENGNGN1R2RHaC1kYkc1Sjc3b3JRQW5ldVNFV19nbEd4NUtmVzl5RWloYUJ3SWV0eTNKdnpoeGt3WWtHYTVwclZ3SWJJX1N1QXozVDVlOC1zX1oxWWFQUUlRb0VQTFJiVGxSSmFqZThYcw?oc=5",
-      "published_at": "2026-12-07T07:15:00+00:00"
-    },
-    {
-      "title": "Battery Maker LG Energy Halts Global Output After Cyberattack",
+      "title": "Watch Dan Ives Cuts Nvidia Price Target, But Stays Bullish Post-Huang",
       "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVXRZNWhmZmV1ci1URkhmV3cwRkNXRG1qbnZuTWhqbE1SU2pVRFRkMi1zQ3VIdjlzTUllY1BHcmNNWHJweHlUWHpmUWJGQkRZZXNqcHk1ZWpkUExqamhmTkZYby04eEN1ZndueFdNYzVRM2lnZHYxU0JheVVYY1JLRjlhN3lfSHR4X2hQLXJjeTlMbC02ck03c0JhVGRqZERLNmx1cnFNX3BJbEs4dHBHV2NxTG0?oc=5",
-      "published_at": "2026-12-07T13:51:06+00:00"
-    },
-    {
-      "title": "LG Energy Solution resumes operations at 13 of its 15 plants after cyberattack",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcFlhZ01aWUY1MjBIZjIwN2FLQUdoaDc3OHgzWWg2MFh5d3dpUmxjWEdQT2VreHBXbEJaaU9xSFVaaUd6emk3ZE1wOWt6ejFVRFVtZ2FHQjI2Z2NrWkUzUDliLW1EZU5yZ01aYUlZOWtlVUU5OWxyeTM5OWtGandrZFRLLWoxS2o5YndtSUpqR0NZUHlhQkszMWc3N2dmWE0tb3pfR2drWFdXN2pQdGJ2aUZlQVI0Y2Q2dzVoTF80NE11Zw?oc=5",
-      "published_at": "2026-12-07T23:59:39+00:00"
-    },
-    {
-      "title": "LG Energy Expects to Restart All Battery Plants by Wednesday",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNM1pWTVlTSFBsa1ZxRV9yc1l0ZDEtblI3djFFU3ZGOTdQb0x3MmpaMms1ZlQ2Wm1KdkY1WGpsMVZoZUFvWEFOcG5ZRmlpcTFZVDl1X3pjczJ3N1Rva3lxN2RJNmNtZ2ZJNXB1MWRkeGdmMXB1MmFMa2lTTjc3RERyeWNYVkIxQTZxWDAtYW9TUTFFNU15N0xrWnNmUVBmTHViQUZlUXdScmxKOC1oVVI3Tg?oc=5",
-      "published_at": "2026-12-08T06:28:00+00:00"
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdVNHSExLNTVNd0UwbEI1YjJ6d0hSdmFDc2lKY1c5azhteTA4WkFmUWd4VkdCeXFVSXBFM1c0UFNNcElRLTY4OFJNTEZ2TkVnOGp1ZUNreGVvaG5nNEcwWW5GcGxrbnJEd01CNXdRR2NwTGZWc2FkdnNYZGlzLTF0WGtJWW4xeFhQRkRJcWlxZGlrS3dfTjF6R1NVYmtwU1ZMNGJ3eGhhYURYWkdkelE?oc=5",
+      "published_at": "2026-11-13T08:00:00+00:00"
     },
     {
       "title": "Carney's Liberals win 3 special elections to keep majority as Canada confronts Trump threats",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ0ZPdGMtNk9lcEMyeGVHeVpjcWJSTzhQVW9FTm9ZUnlDbTV6a0hMdHFwSnJKRG4wRzF6RnhmaEtwek5vODdaTEVOY0tlQW5XMHZZa0xTaVNTNmtENlJkWWZjRUZ1LWVzelJ1XzlCdURjX1hDVkFTQVE5b0tISDA0MGtzRGRONmZtbXlMbnI1MkJFakRkMWVNTDQyeWRUc05KQnBBUm1pTVItc3ExTVVxVW56R3RtaGlkNXNRRFdlbUxIYkxLUFYw?oc=5",
       "published_at": "2026-09-01T07:00:00+00:00"
+    },
+    {
+      "title": "US CDC reports 13 measles-related deaths in 2026 as nationwide outbreak surges",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQTR4S1JGVXhYSjNfOXMxZ2V6TUdSQVlmYUdtUXpPMEQxWl9BUFlqMXo0NGZ6ZVJzc3lMMmEybUtZREJtMlp2T3c5UXRXRG5BQ1VZeS1udFNXOFJpbVlMSEE2VUpoNzVKTXdfQlYyT2hobkppZEx2QjE4QmxwWXdVeHV3WkRpSnpZUzlsWWZxSHIyZnYyQWtUVFFOZkVnZ3p6LXhzckZOUmIyZnJwTHpKVGlRam5vRUhPY09PWktqNFNkUXBLa19BbHAtU1gzUGNOUWdIR1ZVX3RYZnpz?oc=5",
+      "published_at": "2026-12-11T02:58:42+00:00"
+    },
+    {
+      "title": "Anthropic says catastrophic risk from automated AI research now 'uncertain'",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5",
+      "published_at": "2026-12-11T01:53:49+00:00"
+    },
+    {
+      "title": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbU1uRFgtclhVam5GTUZqbXZFMWtNaWFBWVdLYm5FZ0RHcDdsczM3WERoeE5zcmVrbi14ckYzeGVYak9neWh6U29NLXItamExU2g3ZlM0RVRYN09XeUxkZGM1STktUEpWMk5tU0k1cDdpMG5jVENxTUpZRDhBS3FSck15NlVoRF94elBnNDFoUXdoMTlFUkprVFNBOWhZOUxWNmZSdV9HelVKZ3ZmR2I1Ug?oc=5",
+      "published_at": "2026-12-11T00:53:00+00:00"
+    },
+    {
+      "title": "Law firms Hogan Lovells Cadwalader and Cahill set to merge as hiring wars roil legal industry",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWkRXdWRHM2ZWMFNzdnBvU0pQQ1B1NkNLcG5OTU1KTTNMdHh4UFUyQWk5SGdwdk9UNVpVaDFyLWd0dXN3UzlwWmNLUlBTaXdtTkV4MEFzU1Zld1FjWGFPcWZnUHcwNmVXV0RPT1ptNld6T1JIckNIY294OGFoTkJwY0g1T0E?oc=5",
+      "published_at": "2026-12-10T21:29:46+00:00"
+    },
+    {
+      "title": "Fed's Warsh doesn't want to take on his board, Trump says",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS0VCVVNCdWtJdTE2VlBwVmF1c1dxMjJWSGY4NkVuLUVSMkw0N3lNVEYzSGdzUExwaU5QZDVFOVdXOUVJcktZVXVfQWtkTXVsaHlOem1nV1JjeGhrWGtLRThYV2hsRFh0Q1lnazh4NzRaMEZGYnZYdUdleEZjQWJvSUROX2xsRFFFeGxqNTl2UUQ3NXVNbktucQ?oc=5",
+      "published_at": "2026-12-10T20:39:01+00:00"
+    },
+    {
+      "title": "Women in Yemen face growing hardship as war rages on",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
+      "published_at": "2026-12-10T20:12:28+00:00"
+    },
+    {
+      "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-10T19:23:11+00:00"
+    },
+    {
+      "title": "South Korean parliament impeaches Supreme Court chief justice, intensifying political divide",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZV9ZVGs5dEwzWVJ4REJNQ25BUW1hTkpEaUJheG9vbWNxTHFTQzRPUUs2cXFrVTAyRGFYVHc5bDRqTnJicHlrWkE4eEZRN1g2S09tWXRRUmpJb0FCWF90aWdBcC1OSi1IZlFhdERBOGtveE83bWZZWHlCMkNlc3BpS2tTbVBRRDBWZGtiTXlwZmNSV1BHUWlNZVJ4R2pRM0pFcXFxX1RySWdBUjA?oc=5",
+      "published_at": "2026-12-10T15:30:00+00:00"
+    },
+    {
+      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-10T11:25:53+00:00"
     },
     {
       "title": "House Passes Shutdown Stopgap While Iran War Fight Stalls Senate",
@@ -1291,22 +1399,10 @@
       "published_at": "2026-12-08T18:22:00+00:00"
     },
     {
-      "title": "Carney’s Liberals expand majority in Canadian special elections but face setback from left",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTVI0a0h0Rk5TVFdHbU4zdmlNN2hBa0M0d0JJYXFOVHJIUVlnQzkwaG9RTW92RzVXRlFoSkdXNTFFSFVGaktpNjhPWHZyWUFyRDJEN2FKYmRKZ0F4WnhiODdRYnFFMkFveHVHdTVrTFFfckhsVnllLXhHTTA3aTk0eS15Tll1b2pHV1dlM1NSRVlIMzNXbkE?oc=5",
-      "published_at": "2026-12-08T18:07:00+00:00"
-    },
-    {
       "title": "Macron announces eight more French nuclear reactors despite cost, climate concerns",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEVaaTU2QmJWR2xnYm1BNzNtc0xTWGladWhuRzZJV3ZEV0JyZ1FManFabzg0N1oxUzJzZEQzUUJkSHJOTU1zUlM1enh5WDVfWXJLZ2kzVTdxM2V3VWNCVEExeDJJNjFPeFpxblVBVlBRQU1KSnJqY3d1VWh0Z3JJckpEenJKSWtBOEFKUmRHTzJ0dWNZbFZFSVhMVVlRM0t5QmFQV196dDdhakVNbDRGNE9IaWxSdw?oc=5",
       "published_at": "2026-12-08T17:57:26+00:00"
-    },
-    {
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-08T17:47:05+00:00"
     },
     {
       "title": "Saudi consortium eyes potential $10 billion takeover of Manchester United, reports say",
@@ -1357,6 +1453,12 @@
       "published_at": "2026-12-08T13:23:00+00:00"
     },
     {
+      "title": "Carney’s Liberals expand majority in Canadian special elections but face setback from left",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTVI0a0h0Rk5TVFdHbU4zdmlNN2hBa0M0d0JJYXFOVHJIUVlnQzkwaG9RTW92RzVXRlFoSkdXNTFFSFVGaktpNjhPWHZyWUFyRDJEN2FKYmRKZ0F4WnhiODdRYnFFMkFveHVHdTVrTFFfckhsVnllLXhHTTA3aTk0eS15Tll1b2pHV1dlM1NSRVlIMzNXbkE?oc=5",
+      "published_at": "2026-12-08T10:01:01+00:00"
+    },
+    {
       "title": "Kenya court declares $2.5bn US health deal unconstitutional",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
@@ -1373,6 +1475,12 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcUg2ZER0VV9kQk1PSUJ6VmFLSlNoWmhlVk5ORzFaUjBPSUQwRW9JWkowN1BEdUVhNTBFcmstU1o4RTJGUWNJS0tHQW1UcEhzSG1YcFRxSnFjSkUwb0c4SXFuYWdhemMtTm9hZ1RQYXBFZXBNZWY5Zy1ZR0tyX1F3eUpnbWg1cW9EWTVLdjBLZXl4WHlLYmwtZ1EtVXY0d0Fua3NFb1BR0gGrAUFVX3lxTE5rOVRrTnJET1Q4TGNRdDhpdmVxUl9acFhkX3MydjFiV195aHdfMWFHUVhCU2V4WU1QVUFxVG85SU1jUU1MZUstbzBHOWJvNVVEbV9WMnJWWks4SUNXbWRidnZJTkxtUUFKb3lYdFg0SzRkTENqOE1hb1kyVmoxNEFwZ3BtWTFGZm5kT0w1UVNpZ3hZa0RWZGlrNW9BbkFvMnRlU2lqa0NWdnlFZw?oc=5",
       "published_at": "2026-12-08T08:29:05+00:00"
+    },
+    {
+      "title": "LG Energy Expects to Restart All Battery Plants by Wednesday",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNM1pWTVlTSFBsa1ZxRV9yc1l0ZDEtblI3djFFU3ZGOTdQb0x3MmpaMms1ZlQ2Wm1KdkY1WGpsMVZoZUFvWEFOcG5ZRmlpcTFZVDl1X3pjczJ3N1Rva3lxN2RJNmNtZ2ZJNXB1MWRkeGdmMXB1MmFMa2lTTjc3RERyeWNYVkIxQTZxWDAtYW9TUTFFNU15N0xrWnNmUVBmTHViQUZlUXdScmxKOC1oVVI3Tg?oc=5",
+      "published_at": "2026-12-08T06:28:00+00:00"
     },
     {
       "title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua, military says",
@@ -1403,6 +1511,12 @@
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-08T02:28:45+00:00"
+    },
+    {
+      "title": "LG Energy Solution resumes operations at 13 of its 15 plants after cyberattack",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcFlhZ01aWUY1MjBIZjIwN2FLQUdoaDc3OHgzWWg2MFh5d3dpUmxjWEdQT2VreHBXbEJaaU9xSFVaaUd6emk3ZE1wOWt6ejFVRFVtZ2FHQjI2Z2NrWkUzUDliLW1EZU5yZ01aYUlZOWtlVUU5OWxyeTM5OWtGandrZFRLLWoxS2o5YndtSUpqR0NZUHlhQkszMWc3N2dmWE0tb3pfR2drWFdXN2pQdGJ2aUZlQVI0Y2Q2dzVoTF80NE11Zw?oc=5",
+      "published_at": "2026-12-07T23:59:39+00:00"
     },
     {
       "title": "Wall Street extends the trading day, faces test of overnight liquidity",
@@ -1495,6 +1609,12 @@
       "published_at": "2026-12-07T14:23:52+00:00"
     },
     {
+      "title": "Battery Maker LG Energy Halts Global Output After Cyberattack",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVXRZNWhmZmV1ci1URkhmV3cwRkNXRG1qbnZuTWhqbE1SU2pVRFRkMi1zQ3VIdjlzTUllY1BHcmNNWHJweHlUWHpmUWJGQkRZZXNqcHk1ZWpkUExqamhmTkZYby04eEN1ZndueFdNYzVRM2lnZHYxU0JheVVYY1JLRjlhN3lfSHR4X2hQLXJjeTlMbC02ck03c0JhVGRqZERLNmx1cnFNX3BJbEs4dHBHV2NxTG0?oc=5",
+      "published_at": "2026-12-07T13:51:06+00:00"
+    },
+    {
       "title": "Thomas Begay, one of the last surviving Navajo Code Talkers from World War II, has died",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVldJTE45VUFYbFJoZ2ozLVVsb2s2U05ZTzY0bWdyeUdkU0JPT1N3SUNKRmFkZnE3SlhrQTctSEYwOFRfR3JqWTAtOUlyREFwb2tKT0lFbEZnMmp6UFdmOVcyWngtczF5OFk5WVg4OWNtU2p4ODBOemxXd1JBWDNQZGluRW1mbVdXeXd1TzJhNDhHLWc2c1FpLTczOG5xWV9Ya0w1Wng3TUU2VEV3YlhRdjhkbmRwakpTY2xhVjMyLUFFTUJhbDNTbmZXZmlsczR4Tlc5RjlLMGdHVWc?oc=5",
@@ -1573,6 +1693,12 @@
       "published_at": "2026-12-07T08:12:55+00:00"
     },
     {
+      "title": "LG Energy Solution says it resumes operations at seven plants after cyberattack",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSldBT1VKODZidnh3NFNvVWRzbUdfNFNNZlQ4Y2kzUjNMTGhuWFpmQ1V3ZVZFQ2RQbVdYQzJDN3lhZlJYbmZBT0VEQUhCbmRoMmYtc1dhT1pDSDFxcEc3WnBnMENGNGN1R2RHaC1kYkc1Sjc3b3JRQW5ldVNFV19nbEd4NUtmVzl5RWloYUJ3SWV0eTNKdnpoeGt3WWtHYTVwclZ3SWJJX1N1QXozVDVlOC1zX1oxWWFQUUlRb0VQTFJiVGxSSmFqZThYcw?oc=5",
+      "published_at": "2026-12-07T07:15:00+00:00"
+    },
+    {
       "title": "Cyber attack derails Japan’s biggest IPO this year",
       "source": "Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOenFaYjJhbHVfWmloVzVOSGQzQmVjZF9FTWk3TURSemdBZ3A4X2x1MmtBdmdQNEsxeTlLZEJKZ0V0NnBYckJyTlY1Tkp5YnVqcHRuTWFzT1AzNWR6R0dZb2owWDRYc01zSmVkRWNkVGZUYWlhS0x6Nks2REhqUlN0cXVWN3U?oc=5",
@@ -1583,12 +1709,6 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNXFkNHJGVnNOWlVIb3c3dFVwUHZxNTFNdV9KWHNLV0ZCZkhDRThEWFp6Z0tTTE1NVkJPeWM3WWx0OWlfSWJTcHplRmFkZFNiOXFOSTRhMDhQLWo1MUx1c212aHI3ZUpIckVVMFllY1kzdnZialNNYkZsR0I0RGZ3X24yVFJXME5ldm85dkk3bGhKNmRWUlRXdWJtd0VMcFR6NTU0X1EyT3c3M2RHU3pSWjNTVVNOemdhQ3FzT1E3VmhGczVxeENYNm83RQ?oc=5",
       "published_at": "2026-12-07T05:16:33+00:00"
-    },
-    {
-      "title": "Houthi drone strikes iconic Riyadh tower",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWxDTzZ2V0FTbUVXbktHTUZsRmpKc1BPcHVDMHVGdGNmZUs0aXNzSzJVdGlJeUJaQjBqZVVIYllBMkFfbWNpTzdvWEsxMEtPVy1kdlEzOFo2YWlzM2duTmxEZDYyRGpIWmktSjBKMUw4WGgyTU5tZ05aQ2xKMUlNYXN4MTMzSlNU0gGOAUFVX3lxTFA0emkxV3JOM0J5QzhFUTV3TmhaLXAtNnJsMEQ5LUprUlhHM3JFa2haWUxUZVhwbDBjUk4xYnBXMFhLZWhFeXFlNWU4RlhvVHNpMk1sY2p5VllFN0Iyd2ZWci1GZ1UyVWVjakNqRWUyMDhkdzBrSE5GclJkcjc2M0NGTUplVV9RQzdlVUJwVXc?oc=5",
-      "published_at": "2026-12-07T02:40:56+00:00"
     },
     {
       "title": "Hurt by the Iran war, Bangladesh’s colossal clothing industry pushes for solar energy",
@@ -2045,6 +2165,12 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQczR3UmZWUnROUElreFBUOWZLbEZ2RE85Ty1PSVFkMDlDTTFPTlpPVl9fVG9MVjVpcWd4NWZlTU94RG9LTENZMG4zSnJPRldtcmZ4OVdtUW5EcUF1RkFBT2FyM2ZmZ0pMU0dtVmZiWDNmcDUxZGM5Q1YtVy1hYjhBVjJTdjFpWjRCZjBpMXpHY3E1a3RpNW9ZOGZhTHkteU9LOEVj?oc=5",
       "published_at": "2026-12-03T16:22:23+00:00"
+    },
+    {
+      "title": "Tesla, SpaceX yet to agree on mega merger",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVTJfZzZlcHJGa1NPUFNGZWxmTHRrRzhKaUU4bkFJbVpmeGVoTjh3ZmRFSWVzb0VCbXN5VTh6bF9HY3dTWmI4MEx2WlpxV05Vdng2UUlTeTZJbmhVbG5leWRTaXQ1SzNLMTZrd0hzMmZBVUJFY1NCSmppWTJhN0dZMlIxaU95dVEyb0ZlNUJqMjZ2TUFkY1pydHVNRnZDbmVwZ2h4RWFzbzJHNlFV?oc=5",
+      "published_at": "2026-12-03T16:00:00+00:00"
     },
     {
       "title": "Apollo Funds and CPP Investments to acquire Capital Power",
@@ -3541,6 +3667,12 @@
       "published_at": "2026-11-25T08:14:44+00:00"
     },
     {
+      "title": "Watch Houthi Drone Hits Riyadh Financial District, Injuring 11 Amid Near-Daily Saudi Attacks",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcmk2VFhRckNUeVduam5iX2xWOWVFR2Fkbmx3S2J2WktrSm1zTzA1eUxFR3A2QzlnRmZOS1E0VGh2RmFqcWI1V0hwelptWTNfOG9RZHJEWG5NOFZwTnE5NEI2UVhsR1hkMTUwNjdBQVlnbkpLWld4cWZnYWdqLThhNmRrdnZ1bDRRVTlHY01zWjduenhnTTlB?oc=5",
+      "published_at": "2026-11-25T08:00:00+00:00"
+    },
+    {
       "title": "Israeli strike kills senior Hamas security official and family in Gaza City",
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSWlhxUzE2OGZrcWhJQVYyUDYxTHFwbXJRdmFiUTdXSzdzVTFzdXlxSC03RndEVktlX3hhRmhwQ25VNk1SdWpvTzN0NzNkb0J0bzY3WExVVXhYWHc?oc=5",
@@ -3775,18 +3907,6 @@
       "published_at": "2026-11-24T08:09:31+00:00"
     },
     {
-      "title": "Houthi attack on Riyadh’s PIF Tower injures 11",
-      "source": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRUoyYnRtNnd0OXpFV2M3VjdGZ0dqdnk0dFp0NmVFMkoxTnAxU28wWXdKZVRRREJEN1Zra1ZpaUE1NmR5eXVjT1hTMTR1SDhNbnpDU0lPMHg2a2c4SjZHUmVrQjRzcE9YTHFfYS0xZ3dwcVdQQno1UHNmb0FUWEs2UjdGQUw?oc=5",
-      "published_at": "2026-11-24T08:00:00+00:00"
-    },
-    {
-      "title": "Saudi civil defence says 11 injured in Houthi drone attack on Riyadh tower",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT3JsaU96a05ySk9rVHZIazNjQmt6Z2ZCZF9nRWFSVHVqa0s1LVhhRXhVc1VSMjNfWHhQTVZyZU9GZEtsZHRRVU5yVGVUYmVwZkRDNC1iSmYyWDc0UTdhV2pOenhuWDFkQ0ZWWkhwcTFoN2tsU3JjcllUWWJkcDBvUHU4MTAzSi0zX05oM0NLQVpua1VFNmJfcWE3cmh1al82V29SdDhCSkc4d9IBrwFBVV95cUxPQ1M5eHo1Rk9NaE5DM2hNbGF1akUxczVaekNKRWRUN3JxZ0ZJd05TYno2b2o2bVU0ZWJxWE5GWE5kT19lRHR6Z3k0TVpkaXFuY2dBMXNmaFE2YWpubno0VGZFUFlEbEJqY2NKODVWX09BVUpEUGZTXzRrY3RZWi1YUFdtaUN2amFOSm1sNXJRRzA3TW84Sk0wcUJYN1NCSEpKbV9ZZk8zNUtZSzJVdjFV?oc=5",
-      "published_at": "2026-11-24T08:00:00+00:00"
-    },
-    {
       "title": "Israeli air strike kills Hamas internal security chief in Gaza",
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aWXBtVV9ybjU2N1lialNXc0EtYlJQU1NpRWdtcURtY3ZaMVZJcklRNVdpQ0xhcUUzOUhSMzJtUTY3d0FueUpTWEVKVE5QUDVlUTVVeFZNbVFHMWc?oc=5",
@@ -3995,81 +4115,117 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV0s5elZpRk5PMWVjdWJna2RmUTBNNUVMWTA0dURwcUJIWEVRRUVDYWZYT2dNb1ZNc21taTVIZ0lKa2VGR3IyTk5oZG9HczJpc3ByX0Zra3p3NEMwM0ZGSlg4TnQyd1p0SUtEUWtwTjQyeUUtSWkwN0hmY0dacmJiOTlBSlNTVTRpeUZCcnRfckhHRWpqN05YVHhreTItaGhEVXlGTVdhMXM2TVFTY3kwVTFSN3VTNDDSAbwBQVVfeXFMTVNzaWs0TnJNaXpZYWV2T21kNUtCMEZaNFVEcFQxcFFXQnVMX3ZEY3lhRnJwY3R6bE9LLWgxVnotNEE4RXdnRlBZMzZMVkhrTjl0LUVYSk5Qc1l1b3FseHJOaFRJUkNMYjNwXzdWQlc4V0pxUTUyR0ZidFo5UWFZU1NwZnA2cXk0bkhXWWY0X2tsNDNHVW15a0c0cF9mdVRKa3VCVGRLczZBSk9MZDVHMFdIcGlZRlZtejVIQVY?oc=5",
       "published_at": "2026-11-21T08:00:00+00:00"
-    },
-    {
-      "title": "CrowdStrike in talks to acquire Zscaler, sources say",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQelZkLVhGN0lQVWs3SVJrWU00RjF6LV9tUEUyaDlySnhaQ29EVW1mUWFBajFfMmpTckxRUHY3aUxDTHRYV3kxSm1zbDNUdTQ3UnFuRVVULVk1bXlOaDNRc3hrM3k4dDQ2OVBtTHRNR1dlSzQweG1Ya2RjTVNGNk0xLVlKTzBHQjRtTHhhQVBUeW5ZMm1YZ3lUWUNfbGUtNk0?oc=5",
-      "published_at": "2026-11-20T22:31:25+00:00"
-    },
-    {
-      "title": "CrowdStrike Is in Talks to Buy Cybersecurity Firm Zscaler",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUDlYenRVSVVSdEFHTkNYUnI1YlVBSHJzbzB2XzFTWXRLNXYwcHp2SjRidXN0UFpQRndNUzR0d2lYS2NfczV2cTRudS13azRKV0dVdWZJbF9hcllhMVVOWVRKcHRxN1AyUm5DSzFhRHFMMW5YYzFyMllyTVVER1VTcTlsMXJydGNvTkxaT3FaX2hyZDJJUnMtMG5UTGFKUjhDS1lyVHlwSGJScWVB?oc=5",
-      "published_at": "2026-11-20T21:41:24+00:00"
-    },
-    {
-      "title": "US targets Iran’s ship-to-ship transfers: Can Tehran break the blockade?",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQUpfdWFVN1RtcXA2YUJqWXhOUGRsdnY3VGR1SnJBX20zUExFTnA5c3RYVWhudXktd1RmQm95c2dpUE04QXdiU2dIb3YxakQzeVctc1c5cDZRZlZWLThzSmFQVnZXelBjaF9BZU1tZUJScGdXWGZXdS05aHFoZHdBbzhMZVpncDgyeTFvUm1NRWxoYkRONHhjVVJ5NjZIeEZuZHFtREVtSHVuTllranJBY9IBtgFBVV95cUxQUDQwdHJ3VzRYcEZhNjNkdGM2X1VtRy10R1RRVmR1NEt1dFU5bzRvZGJiZXo5bjVENmdjUlgzLTJyVm1ZdUdORF82d0hSRTVvcURLeTA1UGJiUFRrbFJUWmliOUNzRXdCb3hpNDNvMm1RWF82ZWg1LW5WeFZVbzlGQm4zRmp1UWJWQzZFNzNVS2haaGpnQWsteXNqTHRaQ1ZLNGRXMWh5WUhVOVNPQzV1RnNyaTJ2Zw?oc=5",
-      "published_at": "2026-11-20T13:27:05+00:00"
-    },
-    {
-      "title": "‘Too early’ to determine impact of US blockade on Iran, with Tehran defiant",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR0tDOEoxcE1oTWlVYnFZX2w3SXQ4UHY5ZGM5NUhiOVNiblhqMm1ZblFiWFF4YTVPM0RaZURuMjFkNjNFOHRiaDExTGtFZEJrN0tMR0EycjdieDZCRHRPTFdvVDlqSE4wMnYzbl83TkJvRE11bWRtdVU3a1RWLXdwdzhyRXhmVndmU0ZHZ3NJLWowdWh1QVA3TkJyS0RfdnV1SFRRQlNCR3lGSnplWXVmUWgzMWfSAboBQVVfeXFMTU1hWUtoLVAyQ3VmUW1hVDJRRUxjYXRyODAzY2RrdWR0SnE2a09VMDROQjRfdUc3azJSU0R2djhtdTAyb0hwTHREMFZjcURxTDlyMHVKZjBlcDdYbzNtOTFCdzNadnZhZ3VjUV9tVmlDcUJvWVJNNU1xa3puRzVXVVZHNmhiSmhBai14WWQzbWpIVHJQVXIyVWlBaDVIWElzeDNmUVdDMTRuYmFNTzdUMVBSNDBXRkxaX0Jn?oc=5",
-      "published_at": "2026-11-19T08:00:00+00:00"
-    },
-    {
-      "title": "Vessels on fire after naval mine hit in Hormuz Strait, Iran says",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWHF6MEt6NlBHaGVNVEtHeXBTNUtJUUN1ZUlmcXNwQ2Z4MG1wZGJwMks4RzVJdEJtS3Z2SjBxY0hwdVJXZGkza3VVUEVTQ1Y1aDZtQUNveFlzWm5zVkxrVXIzTXBqeFhkLTVLcFlhNG4zRmh3VUtGQTRaaUxKTWZMZFhQUXRlVjh5am1MUzJUblV2S3I0bDVGVU9hZEdQc2piOEpnU3ZFQi1jR2ZuVzZ5dEJTMHY5Z9IBuwFBVV95cUxOZjA4VVFDWlBDN3BWZmVzRi1RblJhdUdnOE9EUWZBT2lNYzVrc2NxTTBCRXBpWjhuTUE2V2RIOFZkUElvVmxTZldZN01tWlJVNG45Rm1EVFNORWM1NmZvN3JWWGxIS3paZU5yTUt5LWNGbmRIMG9xRDFBcl84ODhkTFMtbnpOX2oyc0J1U0lhUTlBbWdtaURKd0U2bE9FRF9NWDhzVHAxRHVBdVcyRHpGYTZwT2FfWnpkU3lB?oc=5",
-      "published_at": "2026-11-17T08:00:00+00:00"
-    },
-    {
-      "title": "Saudi-backed forces in Yemen bolster defenses near Aden to deter Houthis, and other Mideast news",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR2l1bWc4eTF3NXJ2NktEbGZGWnRzeUJyYzBaQmxBdnpnblVHeEVzaDVZR01ndG1UQVAzTkdtVGxaYlRZcEJ6S3BHRTJuVkRXVjFkZkpOb3lYcGlsc25UVW41QjA1QmgxY1hBaUp0ZWYxQjFZYXhyWklaZFdLMEVEcnFoOWRSR1poMEh4ZWN0ZXlETnlJWU5JdXUycEMtdkszeXAxZEtPa2gwS3MwcDQ0eDRFNUQ?oc=5",
-      "published_at": "2026-11-17T08:00:00+00:00"
-    },
-    {
-      "title": "Gambia clears Barrow to run for third presidential term, approves eight other candidates",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWXg3LVk3YnM1ZUhIYmZ5SldUWk1wUVJ5Vm56T2YydTFnd2VLWmFCR2NFT2dTNTV4MzRRNDdGWWlLa1FhbDBNeUEyNUIzWG1nWWpLNlJBa1AzSXkzc1pnZ0JEM09HTm5BWUxHUk1ZQTlNY1NBVEJyWVNfSVd1VEdvWU83ZGFmSXFhMDNDS1V5NnJuUkxGOHRoSk5DaTJzRm44c3N2NUl1ekthVkRscUMtUHlCNFhydG53ZFJwQkZfemUzYnJ4Q2FDdw?oc=5",
-      "published_at": "2026-11-16T08:00:00+00:00"
-    },
-    {
-      "title": "Can Netanyahu and Eisenkot form a ‘unity’ government in Israel?",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdkRfYkd0am5DQXFqYVNqQkRQemNTZTJFeThMYlpHUDBGNW4wQUJHQnhPUWpqMy1hS0lKQVJSanJQTHdyaV8xNnZ0M0ZBVVpJaEpOVjNyMWdMYTlDaHBjTE1sVGlVc2tNUW5SbXdJcUlUUTd6NHJvcmpXWmJuNVlCQ3g1QlM4WFJKWjllaUpvcFZRdDE4ak1CM0tXMmlySDY0QkxJX9IBqgFBVV95cUxQNDdzTVBIYW02R3ZNLTMtRVNsdjM0OU1jUFVDT1ZTT2VnaUhFV1dPMFdCRjdZOFJsXzVDTEYycDhJbWhrZXJKdGdXOHExcFBfNGVnWkhaS3NVR0JrRWYyWkFrZWduZ0NzWDEyOV9KWm01RmVkTHp5VkZsaVEtVnc3NEkzdzFqaVdvV3REUWliclJMMzRiendQaFgxS0tBMWpqWXN4MzUzUlhFdw?oc=5",
-      "published_at": "2026-11-15T08:00:00+00:00"
-    },
-    {
-      "title": "Iran's navy says three tankers on fire after hitting mines in Hormuz",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZWt1cHFualJEVktnTTVvd21uVnljc0FqR2dRaWpaRnYwZ3luZ2t1dUlJNVUtLTVlWHJFOS1ocDBlaVZsTFNZdjRMeldFVFE1Q0Jqem9FbU9fMmp1YTBUTUhqTmYzR3FJN1Z1Y1dHY2d0Yjlzb2lBR0JvNllyT3pScjI2SEpkbkhiYzZSWW9Tb3dwemdWaVVmMjBPbXZqd0hOZzdpRDVSZlVlbzBnV1BjMQ?oc=5",
-      "published_at": "2026-11-14T08:00:00+00:00"
-    },
-    {
-      "title": "UN says 25 seafarers killed in, around Hormuz since US-Israel war on Iran",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdjB0S19BOXR1ZW1EU3dLRnNLUmYzb3YwZmFiQ0s2U25IdHZlQ1hTX1FYSTB2TjU3Q0h0UzBpTkRkMHdOUm5yRGhQVHdzTWJEdXNfWlMzc2RwRzRQMVk3MVdFMG5nLXd4MS04TWFkZTJocW9rVGdXMXEtelN6M3lMRjhUYVhHT290VkdQVkxObnpSTnFWNXNjS1FPc29aR25BM0lz0gGoAUFVX3lxTFBuVVc1SlJVcngxX0pBcGcwMnR3T0hOREcxVkdDSWVjb3JRdzZ1LURoVlVZRW5zblpialpwSEx1MFBGaWQ2T09WVGRMY1cySWdDc0Q2MVNDX0tlM1JtLUppbEZmcm9LaEg1VDVTdFV6a0VTYXV4eGFmX09GeGVWbWJSZlREY09kUXN4VEJKaDM5NXhNamQ3eVQxdjREam9Fc0lVZWlUSDJ6Uw?oc=5",
-      "published_at": "2026-11-14T08:00:00+00:00"
-    },
-    {
-      "title": "IRGC says tanker caught fire after hitting mines in Strait of Hormuz",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGxvcXBWUENpeHd3bVZCZFpRS3BRYlZ4VHlSTmFfYXZldHk3eG9GbFhtYTlWRHUtT1dqcnliMVNTVDJuWFlwbnZoZUcxQ2EtTVptVnl2Mld0NUxNZlEyVHVLTVNXaEFERTl0TVJ5bG05RkR2X1hyeW45RUNRa1hUMzNIQWU5UlFBUG1BY3c4Wi12WmRUcVNMSUNTdngzaTRzR0t1bEZxX1NMX181NmtBUGg5enc1bXE3YXJEMtIBwgFBVV95cUxQZnNHWWlFZVl0SU93c0Z5dWkycUtFNlNQMm1KNHBDb3ZzQ1F0cHBoU0lZM3dNT3h6bXBQNmFDQXUyb3JrMW1JaE9BWnVmNUh6am1XWWZFNHU3eWMyRHNGU3VFMmJNaDVub08zNGJTT1RoRjEtNmRsaXIyZGI4ZlZldTFXYl9rSkNXZXl3Q2hxY1Utb2RpZzNxQktqalVjaE14a3ZZMXhjSGl3VGFQYlg5NDljSmdOUHlSX0tXN0RlOVJ5UQ?oc=5",
-      "published_at": "2026-11-13T08:00:00+00:00"
-    },
-    {
-      "title": "Israeli strike on Gaza hospital kills six Palestinians, health ministry says",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wMjBISTdTSzZGQzZGVHJWUE1aQUIxaXlyRkhWei1yVi02UmJoNEJSdjRIQWxjYlo4MldUV19vOG9OanNWVWNIelY1cFlhOUJDQUJLTl9GVjNaT2s?oc=5",
-      "published_at": "2026-11-12T08:00:00+00:00"
     }
   ],
   "context_checks": {
+    "d78b2825d9ed": {
+      "version": 4,
+      "query": "reporter notebook jeju suicide",
+      "at": "2026-12-11T03:51:59.118005+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "6ebb923d022c": {
+      "version": 4,
+      "query": "us cdc outbreak",
+      "at": "2026-12-11T03:51:59.118005+00:00",
+      "stage": 0,
+      "matched": true,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "f7daa888b259": {
+      "version": 4,
+      "query": "ai safety companies",
+      "at": "2026-12-11T03:51:59.118005+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "dc894c9d67f6": {
+      "version": 4,
+      "query": "women yemen war",
+      "at": "2026-12-11T03:51:59.118005+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "e9f23a1df080": {
+      "version": 4,
+      "query": "anthropic ai catastrophic",
+      "at": "2026-12-11T03:51:59.118005+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "4cee33a237fd": {
+      "version": 4,
+      "query": "data singapore changi",
+      "at": "2026-12-11T03:51:59.118005+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "913995bbbfda": {
+      "version": 4,
+      "query": "law hogan lovells war",
+      "at": "2026-12-11T03:51:59.118005+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "148a2a606c4c": {
+      "version": 4,
+      "query": "fed warsh trump",
+      "at": "2026-12-11T03:51:59.118005+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "c711d974d2aa": {
+      "version": 4,
+      "query": "ukrainian russian taganrog strike",
+      "at": "2026-12-11T03:51:59.118005+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "d4b9ad879889": {
+      "version": 4,
+      "query": "cyberattacks affecting unemployment",
+      "at": "2026-12-11T03:51:59.118005+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "34d3ed2aace8": {
+      "version": 4,
+      "query": "south korean supreme",
+      "at": "2026-12-11T03:51:59.118005+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "8b79d9131986": {
+      "version": 4,
+      "query": "gadi eisenkot netanyahu",
+      "at": "2026-12-11T03:51:59.118005+00:00",
+      "stage": 0,
+      "matched": true,
+      "exhausted": false,
+      "searched_days": 30
+    },
     "65f8ee4e0a61": {
       "version": 4,
       "query": "victor glover reflects astronaut",
@@ -4253,15 +4409,6 @@
     "e60a4bb2cfbb": {
       "version": 4,
       "query": "ai microsoft slipping",
-      "at": "2026-12-09T11:42:40.626599+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "d78b2825d9ed": {
-      "version": 4,
-      "query": "reporter notebook jeju suicide",
       "at": "2026-12-09T11:42:40.626599+00:00",
       "stage": 3,
       "matched": false,
