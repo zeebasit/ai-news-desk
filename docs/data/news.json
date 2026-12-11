@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:51:59.118005+00:00",
+  "generated_at": "2026-12-11T04:21:09.855519+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -33,6 +33,10 @@
       "coverage_history": [
         {
           "at": "2026-12-11T03:51:59.118005+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-11T04:21:09.855519+00:00",
           "source_count": 1
         }
       ],
@@ -93,11 +97,11 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-10T10:46:42.131349+00:00",
+          "at": "2026-12-11T03:51:59.118005+00:00",
           "source_count": 2
         },
         {
-          "at": "2026-12-11T03:51:59.118005+00:00",
+          "at": "2026-12-11T04:21:09.855519+00:00",
           "source_count": 2
         }
       ],
@@ -146,11 +150,11 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-10T10:46:42.131349+00:00",
-          "source_count": 2
+          "at": "2026-12-11T03:51:59.118005+00:00",
+          "source_count": 1
         },
         {
-          "at": "2026-12-11T03:51:59.118005+00:00",
+          "at": "2026-12-11T04:21:09.855519+00:00",
           "source_count": 1
         }
       ],
@@ -194,6 +198,10 @@
         {
           "at": "2026-12-11T03:51:59.118005+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-11T04:21:09.855519+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -236,14 +244,18 @@
         {
           "at": "2026-12-11T03:51:59.118005+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-11T04:21:09.855519+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [
           {
             "title": "World on borrowed time with AI safety, Microsoft warns",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wbS1sUUhPbTduclBFVmw1TV81REZFYlVza1AzbVlab2haa1JTSHE1S1RjVlN4VlIzMWkzZDQ3WDBrVEU4ckYyc2J3Wk0yOEtpSnRBWGVNVVpaZ2c?oc=5",
+            "source": "BBC World",
+            "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
             "published_at": "2026-12-08T17:47:05+00:00"
           },
           {
@@ -289,11 +301,11 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-10T10:46:42.131349+00:00",
+          "at": "2026-12-11T03:51:59.118005+00:00",
           "source_count": 1
         },
         {
-          "at": "2026-12-11T03:51:59.118005+00:00",
+          "at": "2026-12-11T04:21:09.855519+00:00",
           "source_count": 1
         }
       ],
@@ -335,11 +347,11 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-10T10:46:42.131349+00:00",
+          "at": "2026-12-11T03:51:59.118005+00:00",
           "source_count": 1
         },
         {
-          "at": "2026-12-11T03:51:59.118005+00:00",
+          "at": "2026-12-11T04:21:09.855519+00:00",
           "source_count": 1
         }
       ],
@@ -360,19 +372,19 @@
       "category": "Middle East",
       "importance": "Major",
       "background_only": false,
-      "score": 53.0,
-      "published_at": "2026-12-11T01:41:00+00:00",
+      "score": 50.0,
+      "published_at": "2026-12-11T04:13:00+00:00",
       "source_count": 4,
       "reasons": [
         "high-impact event",
         "4 trusted sources",
-        "rapid cross-source coverage"
+        "broad recent coverage"
       ],
       "sources": [
         {
           "name": "AP News",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNFZkRTJYSXYyNEV4SGVxNmZQblZ2SlNRUFNmMlFZQThnWWI1aDhWN0trN3ZnSlA0aDdxTDRVMHNxUXpmM2p5MTZ1bVZ2bGJvaVRUN0ROU25leVptRkpCNzRPQlBPUmVuSWhhSlJiWmdOMG1fWTJwek4xQkNsbjZlUkZ5N0FHdkNJS0hqWTFfdWJsV01wN1R1d2drRmRBZnU5VDR2MDNRMHo3Nlk1X2c?oc=5",
-          "published_at": "2026-12-11T01:41:00+00:00",
+          "published_at": "2026-12-11T04:13:00+00:00",
           "paywalled": false
         },
         {
@@ -382,25 +394,29 @@
           "paywalled": true
         },
         {
-          "name": "Axios",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Cem0wdlFIbmFLWEtCNlNHemEzeGtNejRJaU5qanlvM0JCcVRNZm41RzFlcHN6YmtkcEhFeFVBOVR1eU9rVmtIV1kzWTNxWUxsWjhaUUZPZHhDRXlITy1sQXBpUGlSam1scmZqMEJiZU16N2hIaWYxZkc4MW8?oc=5",
-          "published_at": "2026-12-10T22:46:02+00:00",
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vSEFCdjRyNGVUQ0UyQ2EtZTBPTVNvWThiYXRaYWxadVN5STAtem1pT1M5MV81VmU5SnlLMVpNUVZ6S19LcEYybVZvWElHZDkwREZrVGJmSm9Qdnc?oc=5",
+          "published_at": "2026-12-11T00:11:25+00:00",
           "paywalled": false
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
-          "published_at": "2026-12-10T21:08:34+00:00",
+          "name": "Axios",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Cem0wdlFIbmFLWEtCNlNHemEzeGtNejRJaU5qanlvM0JCcVRNZm41RzFlcHN6YmtkcEhFeFVBOVR1eU9rVmtIV1kzWTNxWUxsWjhaUUZPZHhDRXlITy1sQXBpUGlSam1scmZqMEJiZU16N2hIaWYxZkc4MW8?oc=5",
+          "published_at": "2026-12-11T01:46:02+00:00",
           "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa1FMVXdUeVpteFBZYlFSc3hnbUlfU2JVdXVoc3VQZEM0cFA2eE55Sjl1dWozXzJQd0RuaGZyengyR0R6b3kybzUtQTIteEQ3LXd2UTEwX1FWSVJJMjhZb3NYTXp6VmVBM255c2k5RWx0ZTNOckxWMXE1VzNFVUNkeGh5VHlBWlZlOElXSkFiUFRqTlBVSkF4cER2TWFyaXpOYkVETW1Qcm10aGhRdFE?oc=5",
       "first_reported_at": "2026-12-11T01:41:00+00:00",
-      "update_count": 0,
-      "updated": false,
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-11T03:51:59.118005+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-11T04:21:09.855519+00:00",
           "source_count": 4
         }
       ],
@@ -411,6 +427,30 @@
             "source": "AP News",
             "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS0k2b2o1eEpSanJ0OGpmSnltVHZxVHdzUWtyX0d2ZmZXbnZNNFZ6TEphRWxUZkpXU2EybjFwYmdFSXRvdUFuTUZrN3N3NUU3QjBBa3ViX1Jjd1l1dTVXaXBFbUNmUHJqdEhEZ3l1WDRSc0ZIVTE3RC0xYzk4YUt1di1ya0lWTDlDb1BlUFYwVmEzekwyRmY5d0x4YTZaQUdvMHpXQkQ2d3VfbWdFUi0zajF5LWdhSmg4aXF2TTlB?oc=5",
             "published_at": "2026-12-09T20:09:00+00:00"
+          },
+          {
+            "title": "Who is Israel’s new prime minister, Gadi Eisenkot?",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss",
+            "published_at": "2026-12-10T20:22:42+00:00"
+          },
+          {
+            "title": "Israel’s new prime minister promises change after toppling Netanyahu",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc3dkRzc5MTZad3JwdzM0Z2lrZ1plN0lmTUNTRmlWajRQaHdzTXMwUF8zXzU0MHZ4UTM3cm5INTNrV3ZMRjFqVEc5UjN3LWVDZkR1ZnU3ckttVG1vTlBSNDYtbkU1LUdaS0RJT0RHOWtRamdrM3c5akxPcWNvRUo0WTV3eERUS1R2ejd5blR4MDRObzE3VFVQQU1TR0tzYlRGNkRFSWtqQQ?oc=5",
+            "published_at": "2026-12-10T20:48:00+00:00"
+          },
+          {
+            "title": "Gadi Eisenkot wins vote to become new prime minister of Israel",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
+            "published_at": "2026-12-10T21:08:34+00:00"
+          },
+          {
+            "title": "Gadi Eisenkot sworn in as Israel’s next prime minister",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
+            "published_at": "2026-12-10T21:44:43+00:00"
           }
         ],
         "coverage_from": "2026-12-09T20:09:00+00:00",
@@ -418,48 +458,6 @@
         "search_days": 730,
         "searched_days": 30,
         "search_status": "matched"
-      }
-    },
-    {
-      "id": "e89cacf78e1d",
-      "title": "CCC, ATCO Awarded G2G Contract To Upgrade Military Personnel Facility In Latvia",
-      "summary": "CCC, ATCO Awarded G2G Contract To Upgrade Military Personnel Facility In Latvia Canadian Manufacturing",
-      "image": "",
-      "category": "US/Canada",
-      "importance": "Major",
-      "background_only": false,
-      "score": 53.0,
-      "published_at": "2026-12-08T15:39:46+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event",
-        "defence industrial agreement"
-      ],
-      "sources": [
-        {
-          "name": "Canadian Manufacturing",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeXhmTWpNaFpCRWpGMHlBbnZxMTVrU2hPSk1vc3A3UURvaXBrZ2IyR0FRQU9BbWRWbzY1bXQwWFN5NU5wa18zam1iYmpUN0J5RFdUMUlXcEhRQ3VyZGx3a2lteFNTNVRIWm1QbWdXWEVkUm1jVkhLcDhNWWQxUHl6enZZVTZ2MW1Sc2hjSDRmWmdSTS1zWXZud2pCeGtKZlIySXF2Wlc1Wkp1Ukp2UkxJOHZpejBoOVZhclVwbnVQeTlwa1BDLWJNSXBfM0lBVV8yYmc4Z1lBWmpIbFFaZ1Rr?oc=5",
-          "published_at": "2026-12-08T15:39:46+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeXhmTWpNaFpCRWpGMHlBbnZxMTVrU2hPSk1vc3A3UURvaXBrZ2IyR0FRQU9BbWRWbzY1bXQwWFN5NU5wa18zam1iYmpUN0J5RFdUMUlXcEhRQ3VyZGx3a2lteFNTNVRIWm1QbWdXWEVkUm1jVkhLcDhNWWQxUHl6enZZVTZ2MW1Sc2hjSDRmWmdSTS1zWXZud2pCeGtKZlIySXF2Wlc1Wkp1Ukp2UkxJOHZpejBoOVZhclVwbnVQeTlwa1BDLWJNSXBfM0lBVV8yYmc4Z1lBWmpIbFFaZ1Rr?oc=5",
-      "first_reported_at": "2026-12-08T15:39:46+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-11T03:51:59.118005+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "ccc atco awarded military",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
       }
     },
     {
@@ -491,11 +489,11 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-10T10:46:42.131349+00:00",
+          "at": "2026-12-11T03:51:59.118005+00:00",
           "source_count": 1
         },
         {
-          "at": "2026-12-11T03:51:59.118005+00:00",
+          "at": "2026-12-11T04:21:09.855519+00:00",
           "source_count": 1
         }
       ],
@@ -504,7 +502,7 @@
         "coverage_from": null,
         "search_query": "victor glover reflects astronaut",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -539,53 +537,16 @@
         {
           "at": "2026-12-11T03:51:59.118005+00:00",
           "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "women yemen war",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "e9f23a1df080",
-      "title": "Anthropic says catastrophic risk from automated AI research now 'uncertain'",
-      "summary": "Anthropic says catastrophic risk from automated AI research now 'uncertain' Reuters",
-      "image": "",
-      "category": "Tech",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 42.4,
-      "published_at": "2026-12-11T01:53:49+00:00",
-      "source_count": 1,
-      "reasons": [
-        "frontier AI safety development"
-      ],
-      "sources": [
+        },
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5",
-          "published_at": "2026-12-11T01:53:49+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5",
-      "first_reported_at": "2026-12-11T01:53:49+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-11T03:51:59.118005+00:00",
+          "at": "2026-12-11T04:21:09.855519+00:00",
           "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "anthropic ai catastrophic",
+        "search_query": "women yemen war",
         "search_days": 730,
         "searched_days": 30,
         "search_status": "searched"
@@ -599,8 +560,8 @@
       "category": "Tech",
       "importance": "Notable",
       "background_only": false,
-      "score": 41.8,
-      "published_at": "2026-12-10T12:00:00+00:00",
+      "score": 42.2,
+      "published_at": "2026-12-10T17:13:09+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -622,11 +583,15 @@
       ],
       "lead_url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
       "first_reported_at": "2026-12-10T12:00:00+00:00",
-      "update_count": 0,
-      "updated": false,
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-11T03:51:59.118005+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-11T04:21:09.855519+00:00",
           "source_count": 2
         }
       ],
@@ -676,6 +641,10 @@
         {
           "at": "2026-12-11T03:51:59.118005+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-11T04:21:09.855519+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -719,14 +688,14 @@
       "lead_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX2NKeURHOTlsU0dXOEFCOUV3NlpudXlqNzAzSmM3Vk1vYS04U1N3Nkt6enNRZzhIaDctSUFIR0dUVk5OR0RzWWhGeE9qb1lyeHhjWXlXWXh3RktraWNnNGpsN3RhTUdQVnJOYnJTVzMyQ1FZTXQ5Y05BZjZyYnFTdS1RVmJtLVZuUXhERjlkTklla1RPVnhXZkdCNWNrSmZOX2pnREdB0gGrAUFVX3lxTFBiTGJYeXF3M2VZWFRCOFlwNzdGVDBheDdWQm5FVkh1djJldk16alI1c3BBNmNwUnMtR1c1dy1hb3JzUVNwbVctRWR4LXRPOTNLbVBpZXVxeWI0S1dTTHZlb3JJVFlUU1ZESnc1azhjdDZSOVVzN2lRN3FOaVRrcVBabmJYOHJJR0xLUTZxLXZwWktyWTFPaVhBTUJsVm1mU2VOOV9oWGhLblM1NA?oc=5",
       "first_reported_at": "2026-12-09T03:18:53+00:00",
       "update_count": 16,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-10T10:46:42.131349+00:00",
-          "source_count": 4
+          "at": "2026-12-11T03:51:59.118005+00:00",
+          "source_count": 2
         },
         {
-          "at": "2026-12-11T03:51:59.118005+00:00",
+          "at": "2026-12-11T04:21:09.855519+00:00",
           "source_count": 2
         }
       ],
@@ -765,54 +734,6 @@
       }
     },
     {
-      "id": "148a2a606c4c",
-      "title": "Fed's Warsh doesn't want to take on his board, Trump says",
-      "summary": "Fed's Warsh doesn't want to take on his board, Trump says Reuters",
-      "image": "",
-      "category": "World",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 39.9,
-      "published_at": "2026-12-10T20:39:01+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS0VCVVNCdWtJdTE2VlBwVmF1c1dxMjJWSGY4NkVuLUVSMkw0N3lNVEYzSGdzUExwaU5QZDVFOVdXOUVJcktZVXVfQWtkTXVsaHlOem1nV1JjeGhrWGtLRThYV2hsRFh0Q1lnazh4NzRaMEZGYnZYdUdleEZjQWJvSUROX2xsRFFFeGxqNTl2UUQ3NXVNbktucQ?oc=5",
-          "published_at": "2026-12-10T20:39:01+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMVpRdFVJVTkxR2VfTG5WQXFWUFl3aXlUbjhIUndfRmV4aXV3VkxWRDl0Q3pjQ0tDRHFmUDYzb1o2Nzh4SzUyX0JuMTFGQmZOVkR4RFo2UGdVX29qT0MwdUJhSUE4cHpORkdjNWNqcVhfX0FCVE5VLTNFWk5DTEVaU2RkaXhXMmFTRTRuNXZ4RXltRGxXLTAweXU1YlFVMVFKV0tDX3FMZllzOEVVaWxqbUJ3?oc=5",
-          "published_at": "2026-12-10T19:43:18+00:00",
-          "paywalled": true
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS0VCVVNCdWtJdTE2VlBwVmF1c1dxMjJWSGY4NkVuLUVSMkw0N3lNVEYzSGdzUExwaU5QZDVFOVdXOUVJcktZVXVfQWtkTXVsaHlOem1nV1JjeGhrWGtLRThYV2hsRFh0Q1lnazh4NzRaMEZGYnZYdUdleEZjQWJvSUROX2xsRFFFeGxqNTl2UUQ3NXVNbktucQ?oc=5",
-      "first_reported_at": "2026-12-10T20:39:01+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-11T03:51:59.118005+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "fed warsh trump",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "searched"
-      }
-    },
-    {
       "id": "c711d974d2aa",
       "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
       "summary": "Nine people were still missing following the attack on Wednesday, local authorities said.",
@@ -842,6 +763,10 @@
       "coverage_history": [
         {
           "at": "2026-12-11T03:51:59.118005+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-11T04:21:09.855519+00:00",
           "source_count": 1
         }
       ],
@@ -889,11 +814,11 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-10T10:46:42.131349+00:00",
-          "source_count": 3
+          "at": "2026-12-11T03:51:59.118005+00:00",
+          "source_count": 2
         },
         {
-          "at": "2026-12-11T03:51:59.118005+00:00",
+          "at": "2026-12-11T04:21:09.855519+00:00",
           "source_count": 2
         }
       ],
@@ -948,11 +873,11 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-10T10:46:42.131349+00:00",
+          "at": "2026-12-11T03:51:59.118005+00:00",
           "source_count": 2
         },
         {
-          "at": "2026-12-11T03:51:59.118005+00:00",
+          "at": "2026-12-11T04:21:09.855519+00:00",
           "source_count": 2
         }
       ],
@@ -963,6 +888,60 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
+      }
+    },
+    {
+      "id": "00943e86cef9",
+      "title": "El Nino rains flood coastal Ecuador, causing deaths, heavy property losses",
+      "summary": "El Nino rains flood coastal Ecuador, causing deaths, heavy property losses Reuters",
+      "image": "",
+      "category": "World",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 38.8,
+      "published_at": "2026-12-10T21:25:43+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOLXZib1FxZmNhLUtQREJITE42bkl0MERsTXJIa2xudjdiWTNXbFdJMUllVnQwY09RQjRsOGdyREZmX3RMMUJBVFZlOXpIdkNMTTdMekYxLTYwMjh6a3NtWDMzci03aUdwSWtPY0JDcGltb2p4UW9hX3dYTkhKSm5fa3dIY0JqdnhpcTdBVk5MVnEyLXBicXhlZWNsTFY4YUswS3BTR1FYdG9HM2FxM2kyWG5lS2hPa09XNDRpcEtfNGVlZjJVb1l6QQ?oc=5",
+          "published_at": "2026-12-10T21:25:43+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOLXZib1FxZmNhLUtQREJITE42bkl0MERsTXJIa2xudjdiWTNXbFdJMUllVnQwY09RQjRsOGdyREZmX3RMMUJBVFZlOXpIdkNMTTdMekYxLTYwMjh6a3NtWDMzci03aUdwSWtPY0JDcGltb2p4UW9hX3dYTkhKSm5fa3dIY0JqdnhpcTdBVk5MVnEyLXBicXhlZWNsTFY4YUswS3BTR1FYdG9HM2FxM2kyWG5lS2hPa09XNDRpcEtfNGVlZjJVb1l6QQ?oc=5",
+      "first_reported_at": "2026-12-10T21:25:43+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-11T04:21:09.855519+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "El Nino-linked deluges flood cities in Peru, Ecuador",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador?traffic_source=rss",
+            "published_at": "2026-11-28T04:57:32+00:00"
+          },
+          {
+            "title": "Heavy rains trigger floods and landslides in Ecuador as El Nino intensifies",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX0NyM1pmTmtQRURoSDZ1QlZqV194MzZnTjNESXpobF9Xb1Z4LW93cUJqeU8ybnJ2TU5Da0Y0RTM4Y0VpSFduaS1VZjhYcE1nNm13SXdHbjBRejE1WURFY1JucktxZDhaX3dGdHNzTnFHM2Q3ZXdtaGRlU0JUcm02OGxNM1JjY1h2MnVhVlBDV0NwWVk4WUFuS05RcmtyazZiaktkWnZMaWJoMkdTckI1ZEw4TURYUWfSAbwBQVVfeXFMT055SHFnMVZSSHVRaEVIYkYzM1BKMkduWm5vWWotTzQ3bEhJUUVkMFUtbnBtd0I1ZXdkS3JSUnJvVGxjNXJfRWt0N2tIdHNGbWpCTjRRcFFIdjdBX3ZrSW1jdXpuQjVGTUhfQ1pjMzNHb0prMWtkNFRIZTQzTDBFN2puU0dzTjg1a3lwdlJHZElCMTFTS0w3NzBXNmkxcWpWNEdUZGNTRFBFREhKZTFvcTlzU3o5dkdiTkhhYng?oc=5",
+            "published_at": "2026-12-06T06:05:30+00:00"
+          }
+        ],
+        "coverage_from": "2026-11-28T04:57:32+00:00",
+        "search_query": "el nino ecuador flood",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
       }
     },
     {
@@ -1000,11 +979,11 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-10T10:46:42.131349+00:00",
+          "at": "2026-12-11T03:51:59.118005+00:00",
           "source_count": 2
         },
         {
-          "at": "2026-12-11T03:51:59.118005+00:00",
+          "at": "2026-12-11T04:21:09.855519+00:00",
           "source_count": 2
         }
       ],
@@ -1054,6 +1033,10 @@
         {
           "at": "2026-12-11T03:51:59.118005+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-11T04:21:09.855519+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1102,6 +1085,10 @@
         {
           "at": "2026-12-11T03:51:59.118005+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-11T04:21:09.855519+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1135,12 +1122,6 @@
       "published_at": "2026-12-08T17:47:05+00:00"
     },
     {
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wbS1sUUhPbTduclBFVmw1TV81REZFYlVza1AzbVlab2haa1JTSHE1S1RjVlN4VlIzMWkzZDQ3WDBrVEU4ckYyc2J3Wk0yOEtpSnRBWGVNVVpaZ2c?oc=5",
-      "published_at": "2026-12-08T17:47:05+00:00"
-    },
-    {
       "title": "What is neuralese, the AI ‘language’ Microsoft is warning about?",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSG5EZms1S0NZOGxOQlFNdkpVV2o1bUtVTUd2dHlsM3ZDMng3TTBJSDNFVExNeG1qdEhKMVYxV0x0MWhCYmlvb21kWDdhaDh4eVpjS2ZObkFoUFkyelgzZF9yLUdNdXRSa1RBVzBDbjljN0c3VF93NjBfUTJpUzRtZW96OGlXWDJ4MnVGNU9ZeHJiSnpNTUVKRW1lbGR6ZVNOZWFz0gGoAUFVX3lxTE4tMzI1R0w4Z0hVdW5yblM0b0VaMm5NQlUwM0k1SG9rRjRiYnIzRDJ1Q0l1a240VzAzaWhwc0tTQzdNZzJCNU16QllnSXBVX3lWM0RTZ20zQm4zNWl3aEQ0VlBnYlhXRlBUMTg2MU1WRjBFSHQ2X0FZbTZvOGtrNnc0LW1GbEtESlYxWGFMb2xRbHhtMjNDbzA3N0pPdkZTWHNCZDlyZ3ZvVg?oc=5",
@@ -1151,6 +1132,30 @@
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS0k2b2o1eEpSanJ0OGpmSnltVHZxVHdzUWtyX0d2ZmZXbnZNNFZ6TEphRWxUZkpXU2EybjFwYmdFSXRvdUFuTUZrN3N3NUU3QjBBa3ViX1Jjd1l1dTVXaXBFbUNmUHJqdEhEZ3l1WDRSc0ZIVTE3RC0xYzk4YUt1di1ya0lWTDlDb1BlUFYwVmEzekwyRmY5d0x4YTZaQUdvMHpXQkQ2d3VfbWdFUi0zajF5LWdhSmg4aXF2TTlB?oc=5",
       "published_at": "2026-12-09T20:09:00+00:00"
+    },
+    {
+      "title": "Who is Israel’s new prime minister, Gadi Eisenkot?",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss",
+      "published_at": "2026-12-10T20:22:42+00:00"
+    },
+    {
+      "title": "Israel’s new prime minister promises change after toppling Netanyahu",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc3dkRzc5MTZad3JwdzM0Z2lrZ1plN0lmTUNTRmlWajRQaHdzTXMwUF8zXzU0MHZ4UTM3cm5INTNrV3ZMRjFqVEc5UjN3LWVDZkR1ZnU3ckttVG1vTlBSNDYtbkU1LUdaS0RJT0RHOWtRamdrM3c5akxPcWNvRUo0WTV3eERUS1R2ejd5blR4MDRObzE3VFVQQU1TR0tzYlRGNkRFSWtqQQ?oc=5",
+      "published_at": "2026-12-10T20:48:00+00:00"
+    },
+    {
+      "title": "Gadi Eisenkot wins vote to become new prime minister of Israel",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
+      "published_at": "2026-12-10T21:08:34+00:00"
+    },
+    {
+      "title": "Gadi Eisenkot sworn in as Israel’s next prime minister",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
+      "published_at": "2026-12-10T21:44:43+00:00"
     },
     {
       "title": "Houthi attack on Riyadh’s PIF Tower injures 11",
@@ -1183,6 +1188,18 @@
       "published_at": "2026-11-13T08:00:00+00:00"
     },
     {
+      "title": "El Nino-linked deluges flood cities in Peru, Ecuador",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador?traffic_source=rss",
+      "published_at": "2026-11-28T04:57:32+00:00"
+    },
+    {
+      "title": "Heavy rains trigger floods and landslides in Ecuador as El Nino intensifies",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX0NyM1pmTmtQRURoSDZ1QlZqV194MzZnTjNESXpobF9Xb1Z4LW93cUJqeU8ybnJ2TU5Da0Y0RTM4Y0VpSFduaS1VZjhYcE1nNm13SXdHbjBRejE1WURFY1JucktxZDhaX3dGdHNzTnFHM2Q3ZXdtaGRlU0JUcm02OGxNM1JjY1h2MnVhVlBDV0NwWVk4WUFuS05RcmtyazZiaktkWnZMaWJoMkdTckI1ZEw4TURYUWfSAbwBQVVfeXFMT055SHFnMVZSSHVRaEVIYkYzM1BKMkduWm5vWWotTzQ3bEhJUUVkMFUtbnBtd0I1ZXdkS3JSUnJvVGxjNXJfRWt0N2tIdHNGbWpCTjRRcFFIdjdBX3ZrSW1jdXpuQjVGTUhfQ1pjMzNHb0prMWtkNFRIZTQzTDBFN2puU0dzTjg1a3lwdlJHZElCMTFTS0w3NzBXNmkxcWpWNEdUZGNTRFBFREhKZTFvcTlzU3o5dkdiTkhhYng?oc=5",
+      "published_at": "2026-12-06T06:05:30+00:00"
+    },
+    {
       "title": "Carney's Liberals win 3 special elections to keep majority as Canada confronts Trump threats",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ0ZPdGMtNk9lcEMyeGVHeVpjcWJSTzhQVW9FTm9ZUnlDbTV6a0hMdHFwSnJKRG4wRzF6RnhmaEtwek5vODdaTEVOY0tlQW5XMHZZa0xTaVNTNmtENlJkWWZjRUZ1LWVzelJ1XzlCdURjX1hDVkFTQVE5b0tISDA0MGtzRGRONmZtbXlMbnI1MkJFakRkMWVNTDQyeWRUc05KQnBBUm1pTVItc3ExTVVxVW56R3RtaGlkNXNRRFdlbUxIYkxLUFYw?oc=5",
@@ -1211,6 +1228,12 @@
       "source": "Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWkRXdWRHM2ZWMFNzdnBvU0pQQ1B1NkNLcG5OTU1KTTNMdHh4UFUyQWk5SGdwdk9UNVpVaDFyLWd0dXN3UzlwWmNLUlBTaXdtTkV4MEFzU1Zld1FjWGFPcWZnUHcwNmVXV0RPT1ptNld6T1JIckNIY294OGFoTkJwY0g1T0E?oc=5",
       "published_at": "2026-12-10T21:29:46+00:00"
+    },
+    {
+      "title": "El Nino rains flood coastal Ecuador, causing deaths, heavy property losses",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOLXZib1FxZmNhLUtQREJITE42bkl0MERsTXJIa2xudjdiWTNXbFdJMUllVnQwY09RQjRsOGdyREZmX3RMMUJBVFZlOXpIdkNMTTdMekYxLTYwMjh6a3NtWDMzci03aUdwSWtPY0JDcGltb2p4UW9hX3dYTkhKSm5fa3dIY0JqdnhpcTdBVk5MVnEyLXBicXhlZWNsTFY4YUswS3BTR1FYdG9HM2FxM2kyWG5lS2hPa09XNDRpcEtfNGVlZjJVb1l6QQ?oc=5",
+      "published_at": "2026-12-10T21:25:43+00:00"
     },
     {
       "title": "Fed's Warsh doesn't want to take on his board, Trump says",
@@ -1403,6 +1426,12 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEVaaTU2QmJWR2xnYm1BNzNtc0xTWGladWhuRzZJV3ZEV0JyZ1FManFabzg0N1oxUzJzZEQzUUJkSHJOTU1zUlM1enh5WDVfWXJLZ2kzVTdxM2V3VWNCVEExeDJJNjFPeFpxblVBVlBRQU1KSnJqY3d1VWh0Z3JJckpEenJKSWtBOEFKUmRHTzJ0dWNZbFZFSVhMVVlRM0t5QmFQV196dDdhakVNbDRGNE9IaWxSdw?oc=5",
       "published_at": "2026-12-08T17:57:26+00:00"
+    },
+    {
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wbS1sUUhPbTduclBFVmw1TV81REZFYlVza1AzbVlab2haa1JTSHE1S1RjVlN4VlIzMWkzZDQ3WDBrVEU4ckYyc2J3Wk0yOEtpSnRBWGVNVVpaZ2c?oc=5",
+      "published_at": "2026-12-08T17:47:05+00:00"
     },
     {
       "title": "Saudi consortium eyes potential $10 billion takeover of Manchester United, reports say",
@@ -3127,12 +3156,6 @@
       "published_at": "2026-11-28T10:05:26+00:00"
     },
     {
-      "title": "El Nino-linked deluges flood cities in Peru, Ecuador",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador?traffic_source=rss",
-      "published_at": "2026-11-28T04:57:32+00:00"
-    },
-    {
       "title": "Eight killed in Peruvian military helicopter crash",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
@@ -4079,45 +4102,54 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaF9QVUplYkNRSkhhV19adWpudklsdXcxV0dodVVtYzc1WHJUWTNRMkduX1UxaURycVZTREc4RGpzOURZcFhvSTN3MUxwYUhuNWluQzVfSFAydjZ1bnVFR3VYaXpFY05XVW5OOUR2R0E3VkYwZzJHajh6MndCYUtsNnBxOGhib0dUUFlvRlNIRnp2TGl2Mml3emx5emcyQWFMajdNWGhRNnRkbW5fTk1ZUlV2VURvcHgwcndHN0Z1eDE5S19IS0FTZm43NmVZbUk?oc=5",
       "published_at": "2026-11-23T03:57:40+00:00"
-    },
-    {
-      "title": "More remains recovered in the search for 34 workers missing after an Indonesian candy factory fire",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN0J5Zy1JLXlBTWc5d0o3OEg0dVBLMXQ0TktFb0ZHT196VEgzYVNfOFhlamNLVjdEMUlOWVFldmsxeUN1MUk0VGFDMlkxWmpCSTFIQzVaZndyeFZjanNQajh2Y2I0c3duUllpOWRTRWdPYzFXeFZRdmJJUndoSDlYUFlQZHV2bU02YWZzdm1vclMwenNYbmZpZkk1UGg?oc=5",
-      "published_at": "2026-11-23T01:23:00+00:00"
-    },
-    {
-      "title": "WHO chief says fighting near Congo Ebola outbreak area disrupts response efforts",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVnZjcE50YXJiLWxXZE5OQldXSndtUVlUbnNJckNPY1lQM1ZpdlExMlNJX08zNFJQbnFYd3FKT3ZZbzBqY2s4a3c0RVg0M2dELVZrLUx5R0tobENIQWk2QUdNZG9YRl95STZFUlVOVTlVcThuRG90VndEZEZhaE5jbTRVYkN1SUxoYmlteUhlempZSVNGRjJNWjhZdXlSNzMtM1Q3VExpZmFqZHJKbVdjT3lpekdsb0dXQXg0NHdsUkZwdlNzQW9CaGVhblM2b0VHSWRZTGlFVUJBSnd3LXA2SXJoUlVmV1E?oc=5",
-      "published_at": "2026-11-22T20:17:43+00:00"
-    },
-    {
-      "title": "Suspected Ukrainian sea drones hit Russian warship at Benghazi naval base, Libyan officials say",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOEJrLWtkTl9ZY1lGN3JPaUNjSjVabFVGcnlERXpyYVdRNGN4OEtMOTVkczkzVDlhaWQxQ2xQdXdEak5oNkhBOWdrd01QV2hBYXlOZXV4Zl8weXpVNmxuMUlMM21sT2YwQjFqcjZIRlk4UmxQMUxPcTFRVjRQNFpqdzl4NjNodnZicldRLWRlV2R1allIR1BpM2x3?oc=5",
-      "published_at": "2026-11-22T19:40:00+00:00"
-    },
-    {
-      "title": "Civilians killed in RSF drone strikes in Sudan",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQd2twanBDZGZqWURQRTFDcHF5VTdfTmJjU1dYNTh0WENNZ2Izb1VTem1nZ2NGSm00MEVUZlVCUmNITjY4Zl9oMWxfZVBmVjhaMThJUS1OTHVJNmFJU3pOV0trTFhHVlJPNXFqYmt4bVUyVGxPVHdlVEtYZlNlMnh6RGJVbWV0aHYtdS1iZkJoVmpwTERkbUw3VzEwbkozLU3SAaQBQVVfeXFMTk0xOG5wbU5Ncl9qQmhRV3pFbTdTRU5mMUl0N3ZyZ2MxQ0VOclU0Z1BFeWZMdFVrV3AzNFRQU2Q4c2F0VUJ2SFNwWm9TZURWMHUzZHVfZ00tZi11akU4Y080TVBfbHU0UWNNZEh3STFabnV2US1ZdUY1NjhyN3EtWmVaUTEtdEZ2N2NoWWd0eXNXWFc2UjNldks3NjVsdWtCZ2ZQT2o?oc=5",
-      "published_at": "2026-11-22T18:26:51+00:00"
-    },
-    {
-      "title": "Three killed and dozens missing after fire at Indonesian factory",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuMGkzUWVjU3BUZmhJME96bFlDWHhReTVmSUVKNmtSZ2p5cm1KWlZTM2l1Z3pFRlBPdmhlV0tTVG9fQl91dzhLWHhMN2FFdjlhS2F5N3NLeDdOLWc?oc=5",
-      "published_at": "2026-11-22T14:05:20+00:00"
-    },
-    {
-      "title": "Iran says it downed US drones over Hormuz as bid to end war remains stalled",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV0s5elZpRk5PMWVjdWJna2RmUTBNNUVMWTA0dURwcUJIWEVRRUVDYWZYT2dNb1ZNc21taTVIZ0lKa2VGR3IyTk5oZG9HczJpc3ByX0Zra3p3NEMwM0ZGSlg4TnQyd1p0SUtEUWtwTjQyeUUtSWkwN0hmY0dacmJiOTlBSlNTVTRpeUZCcnRfckhHRWpqN05YVHhreTItaGhEVXlGTVdhMXM2TVFTY3kwVTFSN3VTNDDSAbwBQVVfeXFMTVNzaWs0TnJNaXpZYWV2T21kNUtCMEZaNFVEcFQxcFFXQnVMX3ZEY3lhRnJwY3R6bE9LLWgxVnotNEE4RXdnRlBZMzZMVkhrTjl0LUVYSk5Qc1l1b3FseHJOaFRJUkNMYjNwXzdWQlc4V0pxUTUyR0ZidFo5UWFZU1NwZnA2cXk0bkhXWWY0X2tsNDNHVW15a0c0cF9mdVRKa3VCVGRLczZBSk9MZDVHMFdIcGlZRlZtejVIQVY?oc=5",
-      "published_at": "2026-11-21T08:00:00+00:00"
     }
   ],
   "context_checks": {
+    "65f8ee4e0a61": {
+      "version": 4,
+      "query": "victor glover reflects astronaut",
+      "at": "2026-12-11T04:21:09.855519+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "1601e7317f8b": {
+      "version": 4,
+      "query": "nvidia cuts huang",
+      "at": "2026-12-11T04:21:09.855519+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "0e75513e3094": {
+      "version": 4,
+      "query": "carney liberals canadian election",
+      "at": "2026-12-11T04:21:09.855519+00:00",
+      "stage": 3,
+      "matched": true,
+      "exhausted": false,
+      "searched_days": 730
+    },
+    "e60a4bb2cfbb": {
+      "version": 4,
+      "query": "ai microsoft slipping",
+      "at": "2026-12-11T04:21:09.855519+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "00943e86cef9": {
+      "version": 4,
+      "query": "el nino ecuador flood",
+      "at": "2026-12-11T04:21:09.855519+00:00",
+      "stage": 0,
+      "matched": true,
+      "exhausted": false,
+      "searched_days": 30
+    },
     "d78b2825d9ed": {
       "version": 4,
       "query": "reporter notebook jeju suicide",
@@ -4226,15 +4258,6 @@
       "exhausted": false,
       "searched_days": 30
     },
-    "65f8ee4e0a61": {
-      "version": 4,
-      "query": "victor glover reflects astronaut",
-      "at": "2026-12-10T10:37:34.519394+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 365
-    },
     "1c1c9f0cc744": {
       "version": 4,
       "query": "melrose takeover negotiation",
@@ -4298,15 +4321,6 @@
       "exhausted": true,
       "searched_days": 730
     },
-    "1601e7317f8b": {
-      "version": 4,
-      "query": "nvidia cuts huang",
-      "at": "2026-12-10T00:12:20.859661+00:00",
-      "stage": 0,
-      "matched": true,
-      "exhausted": false,
-      "searched_days": 30
-    },
     "c06e14aec143": {
       "version": 4,
       "query": "house passes shutdown war",
@@ -4324,15 +4338,6 @@
       "matched": true,
       "exhausted": false,
       "searched_days": 30
-    },
-    "0e75513e3094": {
-      "version": 4,
-      "query": "carney liberals canadian election",
-      "at": "2026-12-09T20:52:06.441751+00:00",
-      "stage": 3,
-      "matched": true,
-      "exhausted": false,
-      "searched_days": 730
     },
     "e89cacf78e1d": {
       "version": 4,
@@ -4405,15 +4410,6 @@
       "matched": true,
       "exhausted": false,
       "searched_days": 30
-    },
-    "e60a4bb2cfbb": {
-      "version": 4,
-      "query": "ai microsoft slipping",
-      "at": "2026-12-09T11:42:40.626599+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
     },
     "032fe6adc039": {
       "version": 4,
