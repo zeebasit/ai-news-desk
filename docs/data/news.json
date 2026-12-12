@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T10:40:50.818045+00:00",
+  "generated_at": "2026-12-12T11:30:08.196082+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -53,6 +53,10 @@
         {
           "at": "2026-12-12T10:40:50.818045+00:00",
           "source_count": 4
+        },
+        {
+          "at": "2026-12-12T11:30:08.196082+00:00",
+          "source_count": 4
         }
       ],
       "context": {
@@ -60,7 +64,7 @@
         "coverage_from": null,
         "search_query": "maryland governor declares",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -95,6 +99,10 @@
         {
           "at": "2026-12-12T10:40:50.818045+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-12T11:30:08.196082+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -102,7 +110,7 @@
         "coverage_from": null,
         "search_query": "mp barwani fire explosion",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -135,11 +143,11 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-11T21:22:59.176878+00:00",
+          "at": "2026-12-12T10:40:50.818045+00:00",
           "source_count": 1
         },
         {
-          "at": "2026-12-12T10:40:50.818045+00:00",
+          "at": "2026-12-12T11:30:08.196082+00:00",
           "source_count": 1
         }
       ],
@@ -178,14 +186,14 @@
       "lead_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPanU1M093TmM0T0NOazB4RU4zM2NlVlRyOS1OV2swZ2pOaXBWdEdxWVg3MnZLenJEUjlZMF9rSXJwT1ctQmhCdjhNcm5sU2I3OTFSOWpScllxVVVZRktwM2RxSk02LW1RbFEwMnFUQ0RrVUI2ZnNaUTVQRFlHVGFsR2o2OXNwSFd0Q0JTSlFiRG90RXUtTlVRLUNtdmVHOVky?oc=5",
       "first_reported_at": "2026-12-11T11:10:40+00:00",
       "update_count": 1,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-11T21:22:59.176878+00:00",
+          "at": "2026-12-12T10:40:50.818045+00:00",
           "source_count": 1
         },
         {
-          "at": "2026-12-12T10:40:50.818045+00:00",
+          "at": "2026-12-12T11:30:08.196082+00:00",
           "source_count": 1
         }
       ],
@@ -194,7 +202,7 @@
         "coverage_from": null,
         "search_query": "anthropic ai warning safety",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -227,11 +235,11 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-11T21:22:59.176878+00:00",
+          "at": "2026-12-12T10:40:50.818045+00:00",
           "source_count": 1
         },
         {
-          "at": "2026-12-12T10:40:50.818045+00:00",
+          "at": "2026-12-12T11:30:08.196082+00:00",
           "source_count": 1
         }
       ],
@@ -286,11 +294,11 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-11T21:22:59.176878+00:00",
+          "at": "2026-12-12T10:40:50.818045+00:00",
           "source_count": 1
         },
         {
-          "at": "2026-12-12T10:40:50.818045+00:00",
+          "at": "2026-12-12T11:30:08.196082+00:00",
           "source_count": 1
         }
       ],
@@ -347,10 +355,20 @@
         {
           "at": "2026-12-12T10:40:50.818045+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-12T11:30:08.196082+00:00",
+          "source_count": 3
         }
       ],
       "context": {
         "earlier_reporting": [
+          {
+            "title": "Senate Passes Bill to Ban Bets on War, Death, Assassinations",
+            "source": "Bloomberg Law News",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTk92VGx2bks0YWI3STBydzU2VEE4LWtsclZZNDZkZ1ExakQ3OUVNZ1ZSZUU4c2Fsa0xNRTl1SE1pbWpabUFUUXNBMGhvRG9nSE9OQnQ1TzlqSWlqR0hnamEyM1FINGFxdmJHSFJNZGx4cjdIWFVMRjVrdVB6eUdLSGJXMm5LVzdSaGc2SUI1Y3luS0JTYnRQeERFYUY2eWhMMGc?oc=5",
+            "published_at": "2026-11-19T08:00:00+00:00"
+          },
           {
             "title": "House GOP Offers Stopgap to Avert Shutdown, Omits Iran War Limit",
             "source": "Bloomberg",
@@ -364,10 +382,10 @@
             "published_at": "2026-12-10T00:48:00+00:00"
           }
         ],
-        "coverage_from": "2026-12-09T04:06:00+00:00",
+        "coverage_from": "2026-11-19T08:00:00+00:00",
         "search_query": "senate passes bill war",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "matched"
       }
     },
@@ -410,14 +428,14 @@
       "lead_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZXhRZjd3U29KTHlxVnpLVXpTXzFwT1JhN1pDQlJjTmdLRWlKd1JKQnREaDZVWTNBN21mcHZBYUpreDdsYlVjeXp3RTNzeWZnMTZJVWtsZnBtS0haMWFrNE1paGNDTUsyc0lKVmRtVEU5TWE0bHM1a3JscHBlcUhKRk5HNHdqNHFtdXFZU3ZoLTdZUQ?oc=5",
       "first_reported_at": "2026-12-11T18:01:27+00:00",
       "update_count": 2,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-11T21:22:59.176878+00:00",
+          "at": "2026-12-12T10:40:50.818045+00:00",
           "source_count": 3
         },
         {
-          "at": "2026-12-12T10:40:50.818045+00:00",
+          "at": "2026-12-12T11:30:08.196082+00:00",
           "source_count": 3
         }
       ],
@@ -426,20 +444,20 @@
         "coverage_from": null,
         "search_query": "trump putin ukraine",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
     {
-      "id": "c4778981a789",
-      "title": "Explosion at Serbia defence facility injures 700, official says",
-      "summary": "Explosion at Serbia defence facility injures 700, official says Reuters",
+      "id": "ea71bb51c8ba",
+      "title": "Several dead, hundreds injured, in Serbian explosives factory blast",
+      "summary": "Serbian Interior Ministry official confirms deaths, including a firefighter; says about 700 injured.",
       "image": "",
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 49.0,
-      "published_at": "2026-12-12T09:52:06+00:00",
+      "score": 49.7,
+      "published_at": "2026-12-12T10:23:41+00:00",
       "source_count": 2,
       "reasons": [
         "significant accident with human impact",
@@ -447,9 +465,9 @@
       ],
       "sources": [
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ3lDZ3EybG4zT2g0NEFVWmlqdkQ0YjVfY0swOGxyQ3Y5ZTVaZndwbXdHQy1aQ1VURlNZOFVPdnVJblJsQTBpczlIY2dPVGpwUktwc05UcFB1NXJLRkItWnozbVNpc2FudGRWaUZKYWlza2I4X0ptdV9EZHZfUEswbVpxa2Zkblg1RWUtYWlTTktYdnlRWGotd2VzZks?oc=5",
-          "published_at": "2026-12-12T09:52:06+00:00",
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT1NENlJnc0t2U2tLYVdERmcyMVBMblFMSWxkS2Z6cTZNT1RTaktBazNDVzFTUzJlS0JiaVd1aEstZUpfcXh6d1hGNDVNYU5zMEVXb0gwaEJQcENFM09QSW9tam5qNU1MdlI5U2pLRHRzb2VrR2s1SWxINkM4ejAtMTdoX2F1cmNRbG9ycnpCdy14YlBhUDhkSEJqRQ?oc=5",
+          "published_at": "2026-12-12T09:03:00+00:00",
           "paywalled": false
         },
         {
@@ -459,20 +477,20 @@
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMDgyYmtzcmZhOUoyd2FrWDRHRmRJX25iZzlCZzNib3Z4OWM3U0ROemtWOUM0SW1XSk0yMGJJVU9wVF9pLXhpZnhFLW9EVWdQbDBadVF4Y0JVM0hNMElwOTJGTDMwbjdrNnAwalI2dHFjUE1PLWdWWVZUWkE2ZThXUS1jeVBIRUNOMk52MWRkWjgxZVF1WldGaHRSeHQ2RzFvSmFhck11YzdPaTNw?oc=5",
-      "first_reported_at": "2026-12-12T09:52:06+00:00",
+      "lead_url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
+      "first_reported_at": "2026-12-12T10:23:41+00:00",
       "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-12T10:40:50.818045+00:00",
+          "at": "2026-12-12T11:30:08.196082+00:00",
           "source_count": 2
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "serbia explosion defence",
+        "search_query": "several serbian explosion",
         "search_days": 730,
         "searched_days": 30,
         "search_status": "searched"
@@ -507,11 +525,11 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-11T21:22:59.176878+00:00",
+          "at": "2026-12-12T10:40:50.818045+00:00",
           "source_count": 1
         },
         {
-          "at": "2026-12-12T10:40:50.818045+00:00",
+          "at": "2026-12-12T11:30:08.196082+00:00",
           "source_count": 1
         }
       ],
@@ -525,88 +543,48 @@
       }
     },
     {
-      "id": "8b79d9131986",
-      "title": "The Latest: Gadi Eisenkot unseats Netanyahu to become Israel’s prime minister",
-      "summary": "The Latest: Gadi Eisenkot unseats Netanyahu to become Israel’s prime minister AP News",
+      "id": "c4778981a789",
+      "title": "Explosion at Serbia defence facility injures 700, official says",
+      "summary": "Explosion at Serbia defence facility injures 700, official says Reuters",
       "image": "",
-      "category": "Middle East",
+      "category": "World",
       "importance": "Notable",
       "background_only": false,
-      "score": 42.0,
-      "published_at": "2026-12-11T04:13:00+00:00",
-      "source_count": 3,
+      "score": 44.0,
+      "published_at": "2026-12-12T11:15:43+00:00",
+      "source_count": 1,
       "reasons": [
-        "high-impact event",
-        "3 trusted sources"
+        "significant accident with human impact"
       ],
       "sources": [
         {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNFZkRTJYSXYyNEV4SGVxNmZQblZ2SlNRUFNmMlFZQThnWWI1aDhWN0trN3ZnSlA0aDdxTDRVMHNxUXpmM2p5MTZ1bVZ2bGJvaVRUN0ROU25leVptRkpCNzRPQlBPUmVuSWhhSlJiWmdOMG1fWTJwek4xQkNsbjZlUkZ5N0FHdkNJS0hqWTFfdWJsV01wN1R1d2drRmRBZnU5VDR2MDNRMHo3Nlk1X2c?oc=5",
-          "published_at": "2026-12-11T04:13:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdmtxaHVVb2xReEpFV3BYcWhlUkxNNUN1aHpjU0x5bUtiT2FPRW9fSHhpRDgzbi1saGN0OU4wd3dqRFdGeTk5Y244OXRRZjV5cGhxdllUWm1NQjJYNmdtR0ppdGVLdU44REoyRE5zS2lYVGxrRHo2RU5FeGVLelJaUDdnQ1M?oc=5",
-          "published_at": "2026-12-10T20:21:50+00:00",
-          "paywalled": true
-        },
-        {
-          "name": "Axios",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Cem0wdlFIbmFLWEtCNlNHemEzeGtNejRJaU5qanlvM0JCcVRNZm41RzFlcHN6YmtkcEhFeFVBOVR1eU9rVmtIV1kzWTNxWUxsWjhaUUZPZHhDRXlITy1sQXBpUGlSam1scmZqMEJiZU16N2hIaWYxZkc4MW8?oc=5",
-          "published_at": "2026-12-11T00:19:33+00:00",
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ3lDZ3EybG4zT2g0NEFVWmlqdkQ0YjVfY0swOGxyQ3Y5ZTVaZndwbXdHQy1aQ1VURlNZOFVPdnVJblJsQTBpczlIY2dPVGpwUktwc05UcFB1NXJLRkItWnozbVNpc2FudGRWaUZKYWlza2I4X0ptdV9EZHZfUEswbVpxa2Zkblg1RWUtYWlTTktYdnlRWGotd2VzZks?oc=5",
+          "published_at": "2026-12-12T11:15:43+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa1FMVXdUeVpteFBZYlFSc3hnbUlfU2JVdXVoc3VQZEM0cFA2eE55Sjl1dWozXzJQd0RuaGZyengyR0R6b3kybzUtQTIteEQ3LXd2UTEwX1FWSVJJMjhZb3NYTXp6VmVBM255c2k5RWx0ZTNOckxWMXE1VzNFVUNkeGh5VHlBWlZlOElXSkFiUFRqTlBVSkF4cER2TWFyaXpOYkVETW1Qcm10aGhRdFE?oc=5",
-      "first_reported_at": "2026-12-11T04:13:00+00:00",
-      "update_count": 0,
-      "updated": false,
+      "lead_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMDgyYmtzcmZhOUoyd2FrWDRHRmRJX25iZzlCZzNib3Z4OWM3U0ROemtWOUM0SW1XSk0yMGJJVU9wVF9pLXhpZnhFLW9EVWdQbDBadVF4Y0JVM0hNMElwOTJGTDMwbjdrNnAwalI2dHFjUE1PLWdWWVZUWkE2ZThXUS1jeVBIRUNOMk52MWRkWjgxZVF1WldGaHRSeHQ2RzFvSmFhck11YzdPaTNw?oc=5",
+      "first_reported_at": "2026-12-12T09:52:06+00:00",
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-12T10:40:50.818045+00:00",
-          "source_count": 3
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-12T11:30:08.196082+00:00",
+          "source_count": 1
         }
       ],
       "context": {
-        "earlier_reporting": [
-          {
-            "title": "Israel’s Gadi Eisenkot strikes deal with ultra-Orthodox party, boosting bid to become prime minister",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS0k2b2o1eEpSanJ0OGpmSnltVHZxVHdzUWtyX0d2ZmZXbnZNNFZ6TEphRWxUZkpXU2EybjFwYmdFSXRvdUFuTUZrN3N3NUU3QjBBa3ViX1Jjd1l1dTVXaXBFbUNmUHJqdEhEZ3l1WDRSc0ZIVTE3RC0xYzk4YUt1di1ya0lWTDlDb1BlUFYwVmEzekwyRmY5d0x4YTZaQUdvMHpXQkQ2d3VfbWdFUi0zajF5LWdhSmg4aXF2TTlB?oc=5",
-            "published_at": "2026-12-09T20:09:00+00:00"
-          },
-          {
-            "title": "Who is Israel’s new prime minister, Gadi Eisenkot?",
-            "source": "Al Jazeera",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss",
-            "published_at": "2026-12-10T20:22:42+00:00"
-          },
-          {
-            "title": "Israel’s new prime minister promises change after toppling Netanyahu",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc3dkRzc5MTZad3JwdzM0Z2lrZ1plN0lmTUNTRmlWajRQaHdzTXMwUF8zXzU0MHZ4UTM3cm5INTNrV3ZMRjFqVEc5UjN3LWVDZkR1ZnU3ckttVG1vTlBSNDYtbkU1LUdaS0RJT0RHOWtRamdrM3c5akxPcWNvRUo0WTV3eERUS1R2ejd5blR4MDRObzE3VFVQQU1TR0tzYlRGNkRFSWtqQQ?oc=5",
-            "published_at": "2026-12-10T20:48:00+00:00"
-          },
-          {
-            "title": "Gadi Eisenkot wins vote to become new prime minister of Israel",
-            "source": "Al Jazeera",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
-            "published_at": "2026-12-10T21:08:34+00:00"
-          },
-          {
-            "title": "Gadi Eisenkot sworn in as Israel’s next prime minister",
-            "source": "Al Jazeera",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
-            "published_at": "2026-12-10T21:44:43+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-09T20:09:00+00:00",
-        "search_query": "gadi eisenkot netanyahu",
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "serbia explosion defence",
         "search_days": 730,
-        "searched_days": 30,
-        "search_status": "matched"
+        "searched_days": 180,
+        "search_status": "searched"
       }
     },
     {
@@ -646,6 +624,10 @@
         {
           "at": "2026-12-12T10:40:50.818045+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-12T11:30:08.196082+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -653,7 +635,7 @@
         "coverage_from": null,
         "search_query": "data singapore changi",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -692,11 +674,11 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-11T21:22:59.176878+00:00",
+          "at": "2026-12-12T10:40:50.818045+00:00",
           "source_count": 2
         },
         {
-          "at": "2026-12-12T10:40:50.818045+00:00",
+          "at": "2026-12-12T11:30:08.196082+00:00",
           "source_count": 2
         }
       ],
@@ -751,11 +733,11 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-11T21:22:59.176878+00:00",
+          "at": "2026-12-12T10:40:50.818045+00:00",
           "source_count": 2
         },
         {
-          "at": "2026-12-12T10:40:50.818045+00:00",
+          "at": "2026-12-12T11:30:08.196082+00:00",
           "source_count": 2
         }
       ],
@@ -771,56 +753,8 @@
         "coverage_from": "2026-11-13T08:00:00+00:00",
         "search_query": "nvidia cuts huang",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "matched"
-      }
-    },
-    {
-      "id": "f68f8e4ff7ce",
-      "title": "Ryanair confirms data breach affecting 500,000 customers",
-      "summary": "Irish airline claims no payment details exposed, as other businesses report similar cyberattack incidents.",
-      "image": "",
-      "category": "World",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 39.1,
-      "published_at": "2026-12-12T07:37:42+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-12T07:37:42+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss",
-          "published_at": "2026-12-12T02:05:27+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss",
-      "first_reported_at": "2026-12-12T07:37:42+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-12T10:40:50.818045+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "ryanair breach confirms",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "searched"
       }
     },
     {
@@ -851,11 +785,11 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-11T21:22:59.176878+00:00",
+          "at": "2026-12-12T10:40:50.818045+00:00",
           "source_count": 1
         },
         {
-          "at": "2026-12-12T10:40:50.818045+00:00",
+          "at": "2026-12-12T11:30:08.196082+00:00",
           "source_count": 1
         }
       ],
@@ -900,14 +834,14 @@
       "lead_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZV9ZVGs5dEwzWVJ4REJNQ25BUW1hTkpEaUJheG9vbWNxTHFTQzRPUUs2cXFrVTAyRGFYVHc5bDRqTnJicHlrWkE4eEZRN1g2S09tWXRRUmpJb0FCWF90aWdBcC1OSi1IZlFhdERBOGtveE83bWZZWHlCMkNlc3BpS2tTbVBRRDBWZGtiTXlwZmNSV1BHUWlNZVJ4R2pRM0pFcXFxX1RySWdBUjA?oc=5",
       "first_reported_at": "2026-12-10T15:30:00+00:00",
       "update_count": 1,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-11T21:22:59.176878+00:00",
+          "at": "2026-12-12T10:40:50.818045+00:00",
           "source_count": 2
         },
         {
-          "at": "2026-12-12T10:40:50.818045+00:00",
+          "at": "2026-12-12T11:30:08.196082+00:00",
           "source_count": 2
         }
       ],
@@ -916,7 +850,7 @@
         "coverage_from": null,
         "search_query": "south korean supreme",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -949,11 +883,11 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-11T21:22:59.176878+00:00",
+          "at": "2026-12-12T10:40:50.818045+00:00",
           "source_count": 1
         },
         {
-          "at": "2026-12-12T10:40:50.818045+00:00",
+          "at": "2026-12-12T11:30:08.196082+00:00",
           "source_count": 1
         }
       ],
@@ -962,7 +896,7 @@
         "coverage_from": null,
         "search_query": "grants norwegian international",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     }
@@ -982,6 +916,12 @@
       "published_at": "2026-12-09T09:41:23+00:00"
     },
     {
+      "title": "Senate Passes Bill to Ban Bets on War, Death, Assassinations",
+      "source": "Bloomberg Law News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTk92VGx2bks0YWI3STBydzU2VEE4LWtsclZZNDZkZ1ExakQ3OUVNZ1ZSZUU4c2Fsa0xNRTl1SE1pbWpabUFUUXNBMGhvRG9nSE9OQnQ1TzlqSWlqR0hnamEyM1FINGFxdmJHSFJNZGx4cjdIWFVMRjVrdVB6eUdLSGJXMm5LVzdSaGc2SUI1Y3luS0JTYnRQeERFYUY2eWhMMGc?oc=5",
+      "published_at": "2026-11-19T08:00:00+00:00"
+    },
+    {
       "title": "House GOP Offers Stopgap to Avert Shutdown, Omits Iran War Limit",
       "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOWdWNDBEY1p0NW03U0wyX1FLUXozTkdDMzhnN3JMSmNKbjcwSnhZUWJzeVV6YWJtUFBJa2U1Y2hIXzBXM3NNdEE2T245cjVxYVdUWUJuS0wwUEFSZlktdEtkdDVvLVBoR2xrclkycDk0LUJBR254S1BiNHkwd21PN0JRYlFHd1ZMOVcySGpzcnI3T0JUa3pEZW1HZkNMSE1fRGRUM2ZaQ0dDSDUtZV9JZ3pQU0M?oc=5",
@@ -994,36 +934,6 @@
       "published_at": "2026-12-10T00:48:00+00:00"
     },
     {
-      "title": "Israel’s Gadi Eisenkot strikes deal with ultra-Orthodox party, boosting bid to become prime minister",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS0k2b2o1eEpSanJ0OGpmSnltVHZxVHdzUWtyX0d2ZmZXbnZNNFZ6TEphRWxUZkpXU2EybjFwYmdFSXRvdUFuTUZrN3N3NUU3QjBBa3ViX1Jjd1l1dTVXaXBFbUNmUHJqdEhEZ3l1WDRSc0ZIVTE3RC0xYzk4YUt1di1ya0lWTDlDb1BlUFYwVmEzekwyRmY5d0x4YTZaQUdvMHpXQkQ2d3VfbWdFUi0zajF5LWdhSmg4aXF2TTlB?oc=5",
-      "published_at": "2026-12-09T20:09:00+00:00"
-    },
-    {
-      "title": "Who is Israel’s new prime minister, Gadi Eisenkot?",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss",
-      "published_at": "2026-12-10T20:22:42+00:00"
-    },
-    {
-      "title": "Israel’s new prime minister promises change after toppling Netanyahu",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc3dkRzc5MTZad3JwdzM0Z2lrZ1plN0lmTUNTRmlWajRQaHdzTXMwUF8zXzU0MHZ4UTM3cm5INTNrV3ZMRjFqVEc5UjN3LWVDZkR1ZnU3ckttVG1vTlBSNDYtbkU1LUdaS0RJT0RHOWtRamdrM3c5akxPcWNvRUo0WTV3eERUS1R2ejd5blR4MDRObzE3VFVQQU1TR0tzYlRGNkRFSWtqQQ?oc=5",
-      "published_at": "2026-12-10T20:48:00+00:00"
-    },
-    {
-      "title": "Gadi Eisenkot wins vote to become new prime minister of Israel",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
-      "published_at": "2026-12-10T21:08:34+00:00"
-    },
-    {
-      "title": "Gadi Eisenkot sworn in as Israel’s next prime minister",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
-      "published_at": "2026-12-10T21:44:43+00:00"
-    },
-    {
       "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41WXVEcGlHb1FWbTY2YjdqRWFDOHBNdnlneVY0RTdJeHFUUlhnSkx0UUhRaUlSNkV0cThqNHEyVXM4SUFhUi1tSjcxbUtfclVfNGI3N1F3OHd4S28?oc=5",
@@ -1034,6 +944,12 @@
       "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdVNHSExLNTVNd0UwbEI1YjJ6d0hSdmFDc2lKY1c5azhteTA4WkFmUWd4VkdCeXFVSXBFM1c0UFNNcElRLTY4OFJNTEZ2TkVnOGp1ZUNreGVvaG5nNEcwWW5GcGxrbnJEd01CNXdRR2NwTGZWc2FkdnNYZGlzLTF0WGtJWW4xeFhQRkRJcWlxZGlrS3dfTjF6R1NVYmtwU1ZMNGJ3eGhhYURYWkdkelE?oc=5",
       "published_at": "2026-11-13T08:00:00+00:00"
+    },
+    {
+      "title": "Several dead, hundreds injured, in Serbian explosives factory blast",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
+      "published_at": "2026-12-12T06:51:55+00:00"
     },
     {
       "title": "Ryanair confirms data breach affecting 500,000 customers",
@@ -1120,6 +1036,12 @@
       "published_at": "2026-12-11T00:53:00+00:00"
     },
     {
+      "title": "Gadi Eisenkot sworn in as Israel’s next prime minister",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
+      "published_at": "2026-12-10T21:44:43+00:00"
+    },
+    {
       "title": "Law firms Hogan Lovells Cadwalader and Cahill set to merge as hiring wars roil legal industry",
       "source": "Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWkRXdWRHM2ZWMFNzdnBvU0pQQ1B1NkNLcG5OTU1KTTNMdHh4UFUyQWk5SGdwdk9UNVpVaDFyLWd0dXN3UzlwWmNLUlBTaXdtTkV4MEFzU1Zld1FjWGFPcWZnUHcwNmVXV0RPT1ptNld6T1JIckNIY294OGFoTkJwY0g1T0E?oc=5",
@@ -1132,10 +1054,28 @@
       "published_at": "2026-12-10T21:25:43+00:00"
     },
     {
+      "title": "Gadi Eisenkot wins vote to become new prime minister of Israel",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
+      "published_at": "2026-12-10T21:08:34+00:00"
+    },
+    {
+      "title": "Israel’s new prime minister promises change after toppling Netanyahu",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc3dkRzc5MTZad3JwdzM0Z2lrZ1plN0lmTUNTRmlWajRQaHdzTXMwUF8zXzU0MHZ4UTM3cm5INTNrV3ZMRjFqVEc5UjN3LWVDZkR1ZnU3ckttVG1vTlBSNDYtbkU1LUdaS0RJT0RHOWtRamdrM3c5akxPcWNvRUo0WTV3eERUS1R2ejd5blR4MDRObzE3VFVQQU1TR0tzYlRGNkRFSWtqQQ?oc=5",
+      "published_at": "2026-12-10T20:48:00+00:00"
+    },
+    {
       "title": "Fed's Warsh doesn't want to take on his board, Trump says",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS0VCVVNCdWtJdTE2VlBwVmF1c1dxMjJWSGY4NkVuLUVSMkw0N3lNVEYzSGdzUExwaU5QZDVFOVdXOUVJcktZVXVfQWtkTXVsaHlOem1nV1JjeGhrWGtLRThYV2hsRFh0Q1lnazh4NzRaMEZGYnZYdUdleEZjQWJvSUROX2xsRFFFeGxqNTl2UUQ3NXVNbktucQ?oc=5",
       "published_at": "2026-12-10T20:39:01+00:00"
+    },
+    {
+      "title": "Who is Israel’s new prime minister, Gadi Eisenkot?",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss",
+      "published_at": "2026-12-10T20:22:42+00:00"
     },
     {
       "title": "Gadi Eisenkot replaces Benjamin Netanyahu as Israel’s prime minister",
@@ -1178,6 +1118,12 @@
       "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEhfQXRuMkxFTnpsVUcwd1ZtVDBuSllLbFZKZmprY2luRm5seTZidzVUVVFCbklwNDJXbTZmZWN1cGlTamx3WTR3d0Z0ejdMYklGRGwwNDUxeXlYOUlTSDJlaVJ1SHgwajI1b2JDRmx5NFRjU3p0Mzh3S3pPcGZ3WmQ2aU9KS293em1fWVNPcFQzRi1ha3FmdG93blJSWEFhZUJXQ0oxVGk2YWtlanVz?oc=5",
       "published_at": "2026-12-09T22:31:04+00:00"
+    },
+    {
+      "title": "Israel’s Gadi Eisenkot strikes deal with ultra-Orthodox party, boosting bid to become prime minister",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS0k2b2o1eEpSanJ0OGpmSnltVHZxVHdzUWtyX0d2ZmZXbnZNNFZ6TEphRWxUZkpXU2EybjFwYmdFSXRvdUFuTUZrN3N3NUU3QjBBa3ViX1Jjd1l1dTVXaXBFbUNmUHJqdEhEZ3l1WDRSc0ZIVTE3RC0xYzk4YUt1di1ya0lWTDlDb1BlUFYwVmEzekwyRmY5d0x4YTZaQUdvMHpXQkQ2d3VfbWdFUi0zajF5LWdhSmg4aXF2TTlB?oc=5",
+      "published_at": "2026-12-09T20:09:00+00:00"
     },
     {
       "title": "Cyclone Kaani affects 23,000 Sri Lankans, with over 2,400 evacuated",
@@ -3956,21 +3902,108 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcUdmOUFLaEppLU9uMl80V2x1RTg4YWg3VUc5cWZsVzNfUWJBN2pFY3BhTndKanI0U2gzZHMzZVdpeWlkVkdBMkxGZkEtNFYyYmhteTQ5MHM0NnhkN2lfVk1WcDRxZDluQzVXNll2OWhodnVmaG9qNm15SWdweEM4YmxSWXVKd21mNW9uWW82MHUyWlJLTEE?oc=5",
       "published_at": "2026-11-23T18:31:10+00:00"
-    },
-    {
-      "title": "Nigeria's SEC approves Dangote refinery's IPO share distribution plan, sources say",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTEIwNEtiZmRzUElhSzJQTUNtNXJDTGZRelZmcWl3MG43RmdaTGdsWU15ODNLbm9yQkZlM1RwcTJFMENCNWdWRVJodnR6aHZreGZnZzVhLVJ1U0lXanBjUXhfb0JsU3Yzb29kLXhibEk1OUxGRzl4QTNDU3RkVUlfd2xHU1NZTkhRNWlfd0tXSDd4dVp5bXNPZnBJcWVvS2FJS0lheWZHUmJZVnFnM1BiT1ZRclJmX3EzM3VONVJ3SFFOblQwellPdDJmYw?oc=5",
-      "published_at": "2026-11-23T17:53:43+00:00"
-    },
-    {
-      "title": "Zelenskyy hails Ukraine’s attack on a Russian warship docked at a naval base in Libya",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR1VjenRaWHFSYy04RXNZOGtGZ21ldWg3a1B4WVp3dk1OY2pPZ2pRcXFCLTk0YnJjalVEMnBqV2M2UnpCSENVWVNPVDhEZXhNQTdPZnlPWDJhNXR5VThOTVdKT2JRYmJfOW9hTzdqRUdMakNOUEFHVmdwWnNNOEx6ZmFiRVc5Z1JyZE5nNHFwODlkTkp5aHRVNUZxZVo2aDR0TnN6U2VRTlE?oc=5",
-      "published_at": "2026-11-23T17:49:00+00:00"
     }
   ],
   "context_checks": {
+    "8cb606cd4324": {
+      "version": 4,
+      "query": "trump putin ukraine",
+      "at": "2026-12-12T11:30:08.196082+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "5b897e756c09": {
+      "version": 4,
+      "query": "anthropic ai warning safety",
+      "at": "2026-12-12T11:30:08.196082+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "34d3ed2aace8": {
+      "version": 4,
+      "query": "south korean supreme",
+      "at": "2026-12-12T11:30:08.196082+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "4cee33a237fd": {
+      "version": 4,
+      "query": "data singapore changi",
+      "at": "2026-12-12T11:30:08.196082+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "05c9a73e06a7": {
+      "version": 4,
+      "query": "maryland governor declares",
+      "at": "2026-12-12T11:30:08.196082+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "9d848535f3db": {
+      "version": 4,
+      "query": "mp barwani fire explosion",
+      "at": "2026-12-12T11:30:08.196082+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "c4778981a789": {
+      "version": 4,
+      "query": "serbia explosion defence",
+      "at": "2026-12-12T11:30:08.196082+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "3b2e2a0c177e": {
+      "version": 4,
+      "query": "senate passes bill war",
+      "at": "2026-12-12T11:30:08.196082+00:00",
+      "stage": 1,
+      "matched": true,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "c084d9f2b483": {
+      "version": 4,
+      "query": "grants norwegian international",
+      "at": "2026-12-12T11:30:08.196082+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "1601e7317f8b": {
+      "version": 4,
+      "query": "nvidia cuts huang",
+      "at": "2026-12-12T11:30:08.196082+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "ea71bb51c8ba": {
+      "version": 4,
+      "query": "several serbian explosion",
+      "at": "2026-12-12T11:30:08.196082+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
     "f7daa888b259": {
       "version": 4,
       "query": "ai safety companies",
@@ -3989,33 +4022,6 @@
       "exhausted": true,
       "searched_days": 730
     },
-    "8cb606cd4324": {
-      "version": 4,
-      "query": "trump putin ukraine",
-      "at": "2026-12-12T10:40:50.818045+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 365
-    },
-    "5b897e756c09": {
-      "version": 4,
-      "query": "anthropic ai warning safety",
-      "at": "2026-12-12T10:40:50.818045+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 365
-    },
-    "34d3ed2aace8": {
-      "version": 4,
-      "query": "south korean supreme",
-      "at": "2026-12-12T10:40:50.818045+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 365
-    },
     "65f8ee4e0a61": {
       "version": 4,
       "query": "victor glover reflects astronaut",
@@ -4025,54 +4031,9 @@
       "exhausted": true,
       "searched_days": 730
     },
-    "4cee33a237fd": {
-      "version": 4,
-      "query": "data singapore changi",
-      "at": "2026-12-12T10:40:50.818045+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
-    },
-    "05c9a73e06a7": {
-      "version": 4,
-      "query": "maryland governor declares",
-      "at": "2026-12-12T10:40:50.818045+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "9d848535f3db": {
-      "version": 4,
-      "query": "mp barwani fire explosion",
-      "at": "2026-12-12T10:40:50.818045+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "c4778981a789": {
-      "version": 4,
-      "query": "serbia explosion defence",
-      "at": "2026-12-12T10:40:50.818045+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
     "f68f8e4ff7ce": {
       "version": 4,
       "query": "ryanair breach confirms",
-      "at": "2026-12-12T10:40:50.818045+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "3b2e2a0c177e": {
-      "version": 4,
-      "query": "senate passes bill war",
       "at": "2026-12-12T10:40:50.818045+00:00",
       "stage": 1,
       "matched": false,
@@ -4091,24 +4052,6 @@
     "6df61638bf45": {
       "version": 4,
       "query": "maryland becomes state",
-      "at": "2026-12-11T21:22:59.176878+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
-    },
-    "c084d9f2b483": {
-      "version": 4,
-      "query": "grants norwegian international",
-      "at": "2026-12-11T21:22:59.176878+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
-    },
-    "1601e7317f8b": {
-      "version": 4,
-      "query": "nvidia cuts huang",
       "at": "2026-12-11T21:22:59.176878+00:00",
       "stage": 2,
       "matched": false,
