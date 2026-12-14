@@ -1,23 +1,73 @@
 {
-  "generated_at": "2026-12-13T18:24:00.505796+00:00",
+  "generated_at": "2026-12-14T06:36:34.791023+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
+    {
+      "id": "bc7c6c5feaed",
+      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+      "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a046/live/463ab3f0-f72c-11f1-9e95-1bf3157f852a.jpg",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 75.2,
+      "published_at": "2026-12-13T20:59:41+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-13T20:59:41+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+      "first_reported_at": "2026-12-13T20:59:41+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-14T06:36:34.791023+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Serbia mourns as factory explosions death toll rises to 13",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
+            "published_at": "2026-12-13T12:25:50+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-13T12:25:50+00:00",
+        "search_query": "serbia explosion toll",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
+      }
+    },
     {
       "id": "52a4cf3b0280",
       "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
       "summary": "Blast at Serbia explosives factory kills 11 and injures more than 1,700 BBC",
       "image": "",
       "category": "World",
-      "importance": "Major",
+      "importance": "Critical",
       "background_only": false,
-      "score": 67.6,
-      "published_at": "2026-12-13T16:18:05+00:00",
-      "source_count": 2,
+      "score": 71.0,
+      "published_at": "2026-12-13T03:01:32+00:00",
+      "source_count": 5,
       "reasons": [
         "reported fatalities",
         "large human impact",
         "significant accident with human impact",
-        "2 trusted sources"
+        "3 trusted sources"
       ],
       "sources": [
         {
@@ -31,20 +81,38 @@
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xLUxmdTdVel9nMk1vTWhsVGJQOXVFRG45T0RLTzN1WFd0SzBfSENmSTFIVk1oclZRaVJqbXdndEEzWm0xNUowQ1JpX2c0d1NNWGFHbm9TbkhpTDA?oc=5",
           "published_at": "2026-12-13T02:09:38+00:00",
           "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUklrb19XazJfQW9jWXN3QXM2S2E1UHVxczA3RTN1dlVGYThRQVB2MkpyU2ExR3BMTVhXVng3RjFoWGdkZks1WmNzV0NiZzNrZ19Cb0dlZ2pYRGlDclA3MFZYT0ZuRXVPRVV2QmhhendiRFByU2NHQm5LWVhrRzNqSTlzdkZsYWJrNFVkQXZVN1lVcnYxenJNY1l4WVZBN3hGUHfSAacBQVVfeXFMTWloTVl3blZzd2JXazg2b3QwWC0ycUk0YnpodFpDdENTOWpSZVFVMWt3VF90eVllQU12eWNEMERlc2ZzMmVtVVkxNmQ5Z0NMVWhNRUdrRWxUOFZZeHFMN3YwTldtV2VDSXp6RzZkQUlpLWVVa0JFendMclZ5UWVjeXhxc09zNlAyWWQ1QjZLZmRHV1RLdUM3ZXVtYUJyVWpta1doVk9KaUE?oc=5",
+          "published_at": "2026-12-12T08:38:50+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Bangkok Post",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZlVtNkZTSVkzSTZNRU9QdUlIZnk1T2JiSkxsa2l1YVVFQ3J0bWppcFQ4MUlkVkcyY3BsYTVBNmlsWVRMeExaUm1fVHl6b28wRzQxRUIyQUNmcXhFazloUmhNMm5MOHdYYk1Gc2p2cnJLcmdhQmR4Y2FjRXJNckw4MHdzTlFzN2hkVVE0a1ln?oc=5",
+          "published_at": "2026-12-12T07:30:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "The Kyiv Independent",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObkUtNUR0UUFqOGdPbE5jWVVwdEZacUVveHJVS0lfNGh1X19HR1BUazBHU2g1SWYtTllzOVJTb3U1cUtOa2FUMTFUdUVuTC0zSXh6QUEwNVFhc0pVekxCVDJrdVdxMlJmcWNoVWUzYTJSLXdPSDVNWDBxSUxqT1ZrSUR5SjlNVFVFTDcwTy10N0lVY2hRSS1wMExTUQ?oc=5",
+          "published_at": "2026-12-12T05:14:46+00:00",
+          "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xLUxmdTdVel9nMk1vTWhsVGJQOXVFRG45T0RLTzN1WFd0SzBfSENmSTFIVk1oclZRaVJqbXdndEEzWm0xNUowQ1JpX2c0d1NNWGFHbm9TbkhpTDA?oc=5",
       "first_reported_at": "2026-12-13T02:09:38+00:00",
-      "update_count": 1,
+      "update_count": 2,
       "updated": true,
       "coverage_history": [
         {
-          "at": "2026-12-13T16:19:55.543974+00:00",
+          "at": "2026-12-13T18:24:00.505796+00:00",
           "source_count": 2
         },
         {
-          "at": "2026-12-13T18:24:00.505796+00:00",
-          "source_count": 2
+          "at": "2026-12-14T06:36:34.791023+00:00",
+          "source_count": 5
         }
       ],
       "context": {
@@ -70,15 +138,15 @@
       }
     },
     {
-      "id": "5b897e756c09",
-      "title": "Anthropic: The AI Safety Warning Is Getting Harder to Ignore",
-      "summary": "Anthropic: The AI Safety Warning Is Getting Harder to Ignore Yahoo Finance",
+      "id": "8d805055b2a0",
+      "title": "Anthropic’s first major investor says AI labs are ‘walking off the cliff’",
+      "summary": "Anthropic’s first major investor says AI labs are ‘walking off the cliff’ Financial Times",
       "image": "",
       "category": "Tech",
       "importance": "Major",
       "background_only": false,
-      "score": 54.9,
-      "published_at": "2026-12-11T11:10:40+00:00",
+      "score": 60.0,
+      "published_at": "2026-12-12T10:24:26+00:00",
       "source_count": 1,
       "reasons": [
         "high-impact event",
@@ -86,24 +154,72 @@
       ],
       "sources": [
         {
+          "name": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUXowMDlOUHZ4Q1BKS29neEk2Yk1wd3hfOU5EOUhPRlJISFdLbkJJQkpFVmRUaXhkcnMxdUtwa0lhb2JIdlZYVzZ0SDZEZ3lab1ktOXZIREZXSlRQczd1SU5pWnBKZFFsRDZVNHRkcS0xRERpc3M2aWlKZWtwWkpPdTdFYks?oc=5",
+          "published_at": "2026-12-12T05:01:34+00:00",
+          "paywalled": true
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUXowMDlOUHZ4Q1BKS29neEk2Yk1wd3hfOU5EOUhPRlJISFdLbkJJQkpFVmRUaXhkcnMxdUtwa0lhb2JIdlZYVzZ0SDZEZ3lab1ktOXZIREZXSlRQczd1SU5pWnBKZFFsRDZVNHRkcS0xRERpc3M2aWlKZWtwWkpPdTdFYks?oc=5",
+      "first_reported_at": "2026-12-12T10:24:26+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-14T06:36:34.791023+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "anthropic ai major",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "5b897e756c09",
+      "title": "Anthropic: The AI Safety Warning Is Getting Harder to Ignore",
+      "summary": "Anthropic: The AI Safety Warning Is Getting Harder to Ignore GuruFocus",
+      "image": "",
+      "category": "Tech",
+      "importance": "Major",
+      "background_only": false,
+      "score": 56.1,
+      "published_at": "2026-12-11T12:34:04+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "frontier AI safety development"
+      ],
+      "sources": [
+        {
+          "name": "GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQODRUQ1ZBOHlQeWFWUGJWSFVPTDBzQ0NJWExTNGhkd3d3U3ZIZGdlenM4cE5vUUtPMjVQTE85OFY1UXBQblY3Vks3YXN4WVdKMmdHMTVHNS1SbmhCZHBYVFNoaU1tMzUwdDZET2tFa0Yzc0EzU3V5Y3Jldk5fdDdIM21yY0RzMjlUNHcw?oc=5",
+          "published_at": "2026-12-11T12:34:04+00:00",
+          "paywalled": false
+        },
+        {
           "name": "Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPanU1M093TmM0T0NOazB4RU4zM2NlVlRyOS1OV2swZ2pOaXBWdEdxWVg3MnZLenJEUjlZMF9rSXJwT1ctQmhCdjhNcm5sU2I3OTFSOWpScllxVVVZRktwM2RxSk02LW1RbFEwMnFUQ0RrVUI2ZnNaUTVQRFlHVGFsR2o2OXNwSFd0Q0JTSlFiRG90RXUtTlVRLUNtdmVHOVky?oc=5",
           "published_at": "2026-12-11T11:10:40+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPanU1M093TmM0T0NOazB4RU4zM2NlVlRyOS1OV2swZ2pOaXBWdEdxWVg3MnZLenJEUjlZMF9rSXJwT1ctQmhCdjhNcm5sU2I3OTFSOWpScllxVVVZRktwM2RxSk02LW1RbFEwMnFUQ0RrVUI2ZnNaUTVQRFlHVGFsR2o2OXNwSFd0Q0JTSlFiRG90RXUtTlVRLUNtdmVHOVky?oc=5",
+      "lead_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVzBFdi1rV3JpcTVjd3RFcTlWYVp6THhEQ3BJQmZKZ25aWEJRX2lBYW84cUxycmQzOTlhU2JkMHVVSUg2azc0RXRBUmVXMXI0UV9uaE9NVmx5Ui1ZYkNPclo2ejAteHFRRkh1cFB6YmR5Qk0yeERKcmpzMVEweDhxUkhXLXVqNm9qbG0xaUt4dTRXXzNnbnZMWk5kMzMwZE0?oc=5",
       "first_reported_at": "2026-12-11T11:10:40+00:00",
-      "update_count": 1,
-      "updated": false,
+      "update_count": 2,
+      "updated": true,
       "coverage_history": [
-        {
-          "at": "2026-12-13T16:19:55.543974+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-13T18:24:00.505796+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-14T06:36:34.791023+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -112,6 +228,68 @@
         "search_query": "anthropic ai warning safety",
         "search_days": 730,
         "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "2ae078fbc997",
+      "title": "Earthquake in northwest China kills at least 61, damages thousands of houses",
+      "summary": "Earthquake in northwest China kills at least 61, damages thousands of houses Reuters",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 55.0,
+      "published_at": "2026-12-14T06:11:15+00:00",
+      "source_count": 4,
+      "reasons": [
+        "high-impact event",
+        "3 trusted sources",
+        "rapid cross-source coverage",
+        "reported fatalities"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2c5MFV1QzhIektpejJhSUhwNEdXUjdfcDJqaDNLcHZvbkNKczR1Q3hzbWRyUGI3SFM3THpsczZiamt4QXdVUGJPbXBEeUVkclBZaHFLdUJjMFR0d3BSRlItdkdHNFVjUEtUZVdCajFCbm5IMnAzV3htRVEzLVVIVGRqTVFueF9xSksyc3BJeXJIWHFYcVNDYkRNeGg5MWdiSU9jMnNrSlNjWlZSdVdWZ2F3?oc=5",
+          "published_at": "2026-12-14T05:34:19+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUW9TYWhnLU5JSF9KVXZFY3c4VTJNUm1qY3M4b19tRnNrcThDQlI2ZHZ5NmFEM3Vid3hEaTNJdkFMcXB5a1NpdmRLbjR0Y3NheGIzLVV4TnBwdDIxM25lNldFdWw0Y3NjVG1mLTZtZ2djSXJDd085OTN4MHFzS3FOeXZOd1o3WGRxQlE?oc=5",
+          "published_at": "2026-12-14T05:27:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVU82QmNqX1FVeDg1VDIwdlZHUEhCbmRtTmtMVzlFV1dqM2NBRHlKcWhJdXhKWGc1bFZHdmRzT05leTNvd2FlNXpsYmFIcmtRbWJrZVVjcEZyMU5ITjJjQ0dsbDBnb19PdzFWa0g5azU5eVI1QmQ5ZHRtZmdiQlpQeVAzTXZscThXelBvZUhYWFREb1nSAZgBQVVfeXFMUFlTMmNnWUxocnFON0Q1RTNxaU9YRXBHV0ZRbDExSlJIcXdDUTlUeUN5YTVoQ0sxRGpCY09PNUMybUN4QlI4OEdmSjFHd2p0Z3pHdklBLTF5MDI4QWUxdUZ2RGxRQzg0bGtoYk9SZEVBM0xjN21UakZ1MV9tMEdIYzhVTVBiU0lQYjdNUkdldTN0ZjZpQ0dpX2g?oc=5",
+          "published_at": "2026-12-14T06:11:15+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00YjhhZzNsMVg4eTdZMGVhandvVzItOXJkeGRlYTJsX3Bpc1JlU3JVZW5ZZy1VeDFOempZLUt5cEZnVXB0RnkxM2RRemhZV1J6SlQ3NXJKUlh4ajA?oc=5",
+          "published_at": "2026-12-14T02:39:43+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2c5MFV1QzhIektpejJhSUhwNEdXUjdfcDJqaDNLcHZvbkNKczR1Q3hzbWRyUGI3SFM3THpsczZiamt4QXdVUGJPbXBEeUVkclBZaHFLdUJjMFR0d3BSRlItdkdHNFVjUEtUZVdCajFCbm5IMnAzV3htRVEzLVVIVGRqTVFueF9xSksyc3BJeXJIWHFYcVNDYkRNeGg5MWdiSU9jMnNrSlNjWlZSdVdWZ2F3?oc=5",
+      "first_reported_at": "2026-12-14T06:11:15+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-14T06:36:34.791023+00:00",
+          "source_count": 4
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "china earthquake northwest",
+        "search_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -144,11 +322,11 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-13T16:19:55.543974+00:00",
+          "at": "2026-12-13T18:24:00.505796+00:00",
           "source_count": 1
         },
         {
-          "at": "2026-12-13T18:24:00.505796+00:00",
+          "at": "2026-12-14T06:36:34.791023+00:00",
           "source_count": 1
         }
       ],
@@ -162,107 +340,63 @@
       }
     },
     {
-      "id": "8cb3c6b0c500",
-      "title": "US Awards $5.35 Billion Contract for Abrams Tank Production",
-      "summary": "US Awards $5.35 Billion Contract for Abrams Tank Production Israel Defense",
+      "id": "72462ba636a3",
+      "title": "Former Canadian Prime Minister Paul Martin dies at 88",
+      "summary": "Former Canadian Prime Minister Paul Martin dies at 88 Reuters",
       "image": "",
-      "category": "Middle East",
+      "category": "US/Canada",
       "importance": "Major",
       "background_only": false,
-      "score": 53.5,
-      "published_at": "2026-12-13T10:16:15+00:00",
-      "source_count": 2,
+      "score": 53.2,
+      "published_at": "2026-12-14T01:56:00+00:00",
+      "source_count": 4,
       "reasons": [
         "high-impact event",
-        "defence industrial agreement"
+        "4 trusted sources",
+        "rapid cross-source coverage"
       ],
       "sources": [
         {
-          "name": "Israel Defense",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MQ1JHZU84bDN2QXU5a1JBX2NlcV85UG5oX2NWWndzdVBDYkhXYlNlSHZ4SFg5UzVHTk5MT1lqX2tPTUNfeXZ0Y0ZhTzQ0WGFFUFNEWHQwVjU?oc=5",
-          "published_at": "2026-12-13T10:16:15+00:00",
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONVpVR2xRNF9SWU91LWhhZlhpVE1jOGM2R0xkU3pHTGJZS0h3QlJFWF9FOVVtbDMtMXNLYnpzT0F6OFVYU0lQQ0NEcmpRbnZLdE05UUZZcWN2T1E5ZDVxdGEtcUdOLVh4ZXROb1RnbG4tck0yWHFaT2tpUFpDV3Y0TG9GTWdjSDRQYlJSVEJEX0JKc0pOYWRaSA?oc=5",
+          "published_at": "2026-12-14T01:56:00+00:00",
           "paywalled": false
         },
         {
-          "name": "defensearabia.com",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUm9xcGZBQkJOdHVJTHpBVF96TjNDamtyb05ZYzE0QnBwcV9vdlhabHRJeExUSklwa3VrZERUb1g0ZFI2bTRNWHp3S1JpYUo4NVRQVGtjTEhTOG1rU3Y0ekNXRm9wdzdwdTNsQTE4eG1GRTdJS3lMazlOT2ZVVmZkUWhTSHU1ZDBNQlEwQm5oanZDMGoyMGVoLWxZdjJyS3VQTHVhdzlGMGRNWjdDRXZieEFQd0RpMEJzOXkwc2VrSQ?oc=5",
-          "published_at": "2026-12-13T08:08:06+00:00",
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWI2NEExMWV0V0czOVI5cGsxMTRDU1MyREZGS1BPVFFJRTdkTTh3X2cwRUQ3ajd5cklnWm9mNWNlc0JFWVg3eGdJSEdFSVR6ck1pdmJLR3hTc0pfOUZYS0JEUG9sZV9vYUY1MnJqTFhtQk9zNDM4LUJaVGhCQ0RTXzBockNaSXctbjlkOUxoeHJuY1JOM1RLOE1MOURid1E?oc=5",
+          "published_at": "2026-12-14T00:48:44+00:00",
           "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MQ1JHZU84bDN2QXU5a1JBX2NlcV85UG5oX2NWWndzdVBDYkhXYlNlSHZ4SFg5UzVHTk5MT1lqX2tPTUNfeXZ0Y0ZhTzQ0WGFFUFNEWHQwVjU?oc=5",
-      "first_reported_at": "2026-12-13T08:08:06+00:00",
-      "update_count": 1,
-      "updated": true,
-      "coverage_history": [
-        {
-          "at": "2026-12-13T16:19:55.543974+00:00",
-          "source_count": 1
         },
         {
-          "at": "2026-12-13T18:24:00.505796+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "us awards billion",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "8cde21cbb853",
-      "title": "Eleven dead and over 1,700 injured in Serbian arms factory explosions",
-      "summary": "Eleven dead and over 1,700 injured in Serbian arms factory explosions Financial Times",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 52.6,
-      "published_at": "2026-12-12T18:45:09+00:00",
-      "source_count": 2,
-      "reasons": [
-        "large human impact",
-        "significant accident with human impact",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV2ZkUU0xWlVENFdQaFMtRFNEQUl0WC1vSHVKS3JYT3lXbEhVX3RPWlNRWmlRTC1LTjU4RkFMUy1acUhqTnhwa3lEZVRRYmotaEo3eHl4MUgwUXhTVHd1VDNvMmxRbk5Eb1JrWlNYblBzeDJiRUN0eHA2UWdTZGtvM0ZEUWw?oc=5",
-          "published_at": "2026-12-12T10:10:20+00:00",
-          "paywalled": true
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-14T01:08:02+00:00",
+          "paywalled": false
         },
         {
           "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTC1UcDU0Y2hnRXdxRzdFdGtkbEg1SmQyTURyT1hvN2w3bzRxSmVtbUpQeXc1WXNPRHlEbEhwMXBtNnp4NmRBVEFybHlIbmd6TkNtd1VMVXgzTjVuN3lDZGhRcWtWdV9QMjUtYmwtRktWMklJSXJ3Tk1CcVRfNmhuTEhQNlB0am95RGRWZnZKVFpPdWZjSUhscThSREN1S0xRdFhnak9FdGNqb0dUM3JGZXNPUdIBuAFBVV95cUxNczZnVUdoRXJmV0QxMDRNaWtTX0lCYmV4NldJdEh3b0xIcUk1dHhHT2t6aUdSRXVqSHBUSWZqUlNpY3VHb1BYYVU5bzFpZkpQWGI0aDljWkxyUl9UQnI0MUpGWHdXcjZPclY4cGRRalFMYk15TFRpQ29mcnVTQzFvQ1FWU19LZkNEUzNhUWhxbHNuMWVEbHIxcXhCY0xUUmZ3WHhjbllfYUsyLVhTMXNJUjZ5YTh3elo5?oc=5",
-          "published_at": "2026-12-12T18:45:09+00:00",
+          "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss",
+          "published_at": "2026-12-14T01:27:34+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV2ZkUU0xWlVENFdQaFMtRFNEQUl0WC1vSHVKS3JYT3lXbEhVX3RPWlNRWmlRTC1LTjU4RkFMUy1acUhqTnhwa3lEZVRRYmotaEo3eHl4MUgwUXhTVHd1VDNvMmxRbk5Eb1JrWlNYblBzeDJiRUN0eHA2UWdTZGtvM0ZEUWw?oc=5",
-      "first_reported_at": "2026-12-12T18:07:11+00:00",
-      "update_count": 1,
+      "lead_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWI2NEExMWV0V0czOVI5cGsxMTRDU1MyREZGS1BPVFFJRTdkTTh3X2cwRUQ3ajd5cklnWm9mNWNlc0JFWVg3eGdJSEdFSVR6ck1pdmJLR3hTc0pfOUZYS0JEUG9sZV9vYUY1MnJqTFhtQk9zNDM4LUJaVGhCQ0RTXzBockNaSXctbjlkOUxoeHJuY1JOM1RLOE1MOURid1E?oc=5",
+      "first_reported_at": "2026-12-14T01:56:00+00:00",
+      "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-13T16:19:55.543974+00:00",
+          "at": "2026-12-14T06:36:34.791023+00:00",
           "source_count": 4
-        },
-        {
-          "at": "2026-12-13T18:24:00.505796+00:00",
-          "source_count": 2
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "eleven serbian explosion",
+        "search_query": "former canadian prime",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -302,11 +436,11 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-13T16:19:55.543974+00:00",
+          "at": "2026-12-13T18:24:00.505796+00:00",
           "source_count": 2
         },
         {
-          "at": "2026-12-13T18:24:00.505796+00:00",
+          "at": "2026-12-14T06:36:34.791023+00:00",
           "source_count": 2
         }
       ],
@@ -317,6 +451,55 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
+      }
+    },
+    {
+      "id": "be7f134aa875",
+      "title": "WATCH: Eyewitness video captured a large mushroom cloud over an industrial area in Belgrade following a series of deadly blasts on Saturday, Dec. 12. Serbian authorities said on Sunday that they had tightened security at key defense facilities after the series of blasts at an explosives factory killed 13 people, injured more than 1,700, and severely damaged hundreds of homes in a Belgrade suburb. Courtesy: @aleksandrasindjelic via Instagram/Reuters Read related article: https://www.gmanetwork.com/news/topstories/world/1012520/death-toll-from-serbian-blasts-rises-to-13-government-seeks-cause/story/",
+      "summary": "WATCH: Eyewitness video captured a large mushroom cloud over an industrial area in Belgrade following a series of deadly blasts on Saturday, Dec. 12. Serbian authorities said on Sunday that they had tightened security at key defense facilities after the series of blasts at an explosives factory killed 13 people, injured more than 1,700, and severely damaged ",
+      "image": "",
+      "category": "Tech",
+      "importance": "Major",
+      "background_only": false,
+      "score": 48.7,
+      "published_at": "2026-12-13T19:55:03+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPc3BBOWxPTWEwVWVuRE9Db2dTQkFVTEtWMUZ3WTJtcjdNdEpBWktSLXZmSFV1NjlVSEYwYm81bHRFVTBzLVREN0RXUEJEZWh2cUI3aThTUU8wbW8xckhobWN0cDhUU3dYVG5EUmhsRW4tWHdJQ3NYOTliRFFrT0ZTNkoyUTU3d1ZrOXNjc3oxaGt3ekJjYi11UXRZUUxmeGptcjJSV214S1I4YjFxNjhVSEZoVFRkN2QxUzd6dW15WmZMeFRrUnVwTFA3RXFkZk9WeGcxdg?oc=5",
+          "published_at": "2026-12-13T19:55:03+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPc3BBOWxPTWEwVWVuRE9Db2dTQkFVTEtWMUZ3WTJtcjdNdEpBWktSLXZmSFV1NjlVSEYwYm81bHRFVTBzLVREN0RXUEJEZWh2cUI3aThTUU8wbW8xckhobWN0cDhUU3dYVG5EUmhsRW4tWHdJQ3NYOTliRFFrT0ZTNkoyUTU3d1ZrOXNjc3oxaGt3ekJjYi11UXRZUUxmeGptcjJSV214S1I4YjFxNjhVSEZoVFRkN2QxUzd6dW15WmZMeFRrUnVwTFA3RXFkZk9WeGcxdg?oc=5",
+      "first_reported_at": "2026-12-13T19:55:03+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-14T06:36:34.791023+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Large blasts in explosives factory near Belgrade",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUklrb19XazJfQW9jWXN3QXM2S2E1UHVxczA3RTN1dlVGYThRQVB2MkpyU2ExR3BMTVhXVng3RjFoWGdkZks1WmNzV0NiZzNrZ19Cb0dlZ2pYRGlDclA3MFZYT0ZuRXVPRVV2QmhhendiRFByU2NHQm5LWVhrRzNqSTlzdkZsYWJrNFVkQXZVN1lVcnYxenJNY1l4WVZBN3hGUHfSAacBQVVfeXFMTWloTVl3blZzd2JXazg2b3QwWC0ycUk0YnpodFpDdENTOWpSZVFVMWt3VF90eVllQU12eWNEMERlc2ZzMmVtVVkxNmQ5Z0NMVWhNRUdrRWxUOFZZeHFMN3YwTldtV2VDSXp6RzZkQUlpLWVVa0JFendMclZ5UWVjeXhxc09zNlAyWWQ1QjZLZmRHV1RLdUM3ZXVtYUJyVWpta1doVk9KaUE?oc=5",
+            "published_at": "2026-12-12T08:38:50+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-12T08:38:50+00:00",
+        "search_query": "watch eyewitness belgrade",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
       }
     },
     {
@@ -350,6 +533,10 @@
         {
           "at": "2026-12-13T18:24:00.505796+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-14T06:36:34.791023+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -362,190 +549,322 @@
       }
     },
     {
-      "id": "db1c7bcaa121",
-      "title": "8 dead, including 2 children, after building collapses in Brooklyn, New York - ABC News",
-      "summary": "8 dead, including 2 children, after building collapses in Brooklyn, New York ABC News - Breaking News, Latest News and Videos",
-      "image": "",
-      "category": "US/Canada",
-      "importance": "Major",
-      "background_only": false,
-      "score": 46.4,
-      "published_at": "2026-12-11T12:46:44+00:00",
-      "source_count": 1,
-      "reasons": [
-        "reported fatalities",
-        "significant accident with human impact"
-      ],
-      "sources": [
-        {
-          "name": "ABC News - Breaking News, Latest News and Videos",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdEhCWmZSQ1V3UmRDMV8yRG40V2RuQXAzZThVS3Z5OTFTdjNzMEpISW40Z20yT3hqZ1M1c05OUTZNTVpkV1Ywd2d1eGo2aWlvM3lhRHotNk1SRnZvU0VlUGNjNmQwNTYzM1RPVnVaTDUtYk1NZUVISmVKSDhaMzBPYnFSSWo1UDZ1Y29wd3NUSlNQMWtMZGF2eGZIQWxqN3Awb2c5YlR3WEsxQdIBrwFBVV95cUxOSFhfOVd3aXI3WW1pSnRJdkI1WUtpNzljTFFIWlhOODByS3BXZGFJbHFHSHlpdDh6eVZlZFJsdkNuWUw2NHNOR2VRUVZwV21UQUd5ZnYybWRjWTREVUdqRkZNRk9Pc0xVLWp2dG5Tb21paUlSQUpHbTIzZ3QxaEQ5WGc5dkJlODFxaGNoem9OUzBrNzVIMzJYSmdHN0pBYlpPOXdvLWU5bkdmcnFfWlVz?oc=5",
-          "published_at": "2026-12-11T12:46:44+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdEhCWmZSQ1V3UmRDMV8yRG40V2RuQXAzZThVS3Z5OTFTdjNzMEpISW40Z20yT3hqZ1M1c05OUTZNTVpkV1Ywd2d1eGo2aWlvM3lhRHotNk1SRnZvU0VlUGNjNmQwNTYzM1RPVnVaTDUtYk1NZUVISmVKSDhaMzBPYnFSSWo1UDZ1Y29wd3NUSlNQMWtMZGF2eGZIQWxqN3Awb2c5YlR3WEsxQdIBrwFBVV95cUxOSFhfOVd3aXI3WW1pSnRJdkI1WUtpNzljTFFIWlhOODByS3BXZGFJbHFHSHlpdDh6eVZlZFJsdkNuWUw2NHNOR2VRUVZwV21UQUd5ZnYybWRjWTREVUdqRkZNRk9Pc0xVLWp2dG5Tb21paUlSQUpHbTIzZ3QxaEQ5WGc5dkJlODFxaGNoem9OUzBrNzVIMzJYSmdHN0pBYlpPOXdvLWU5bkdmcnFfWlVz?oc=5",
-      "first_reported_at": "2026-12-11T12:46:44+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-13T16:19:55.543974+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-13T18:24:00.505796+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "brooklyn york dead",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "5a63ee3f2088",
-      "title": "Britain's Burnham heads to G20 with ambitious AI aims",
-      "summary": "Britain's Burnham heads to G20 with ambitious AI aims Reuters",
+      "id": "10e7d895ce9e",
+      "title": "Australia’s Albanese calls for human oversight as AI cyberattacks escalate",
+      "summary": "Opposition says Australia is 'under cyber siege' as data of millions exposed in tsunami of hacks.",
       "image": "",
       "category": "Tech",
       "importance": "Notable",
       "background_only": false,
-      "score": 41.1,
-      "published_at": "2026-12-13T12:52:44+00:00",
+      "score": 45.4,
+      "published_at": "2026-12-14T03:41:08+00:00",
       "source_count": 1,
       "reasons": [
-        "frontier AI safety development"
+        "high-impact event",
+        "large scale"
       ],
       "sources": [
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUlpTRnc2RXZkeGcxd25WYVZYRGxQYTBkQkZLMVRaSm1sRl9ycUhQcXpodmtUVGI1Wk9TU3J0bG9yWWE4RS1CdG5rYUkzdnVGcEFHQ1lTaXhtQU1jSk5xWkVJQ2RUZ0ZlYjBIRkpYcmFmNzBRXzFfeEFDOWNOOWhjd3Z4ZC1GZ0Y3Z185ZUIyeWRGQ1BTbTRQQ2xtUTVISms?oc=5",
-          "published_at": "2026-12-13T12:52:44+00:00",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
+          "published_at": "2026-12-14T03:41:08+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUlpTRnc2RXZkeGcxd25WYVZYRGxQYTBkQkZLMVRaSm1sRl9ycUhQcXpodmtUVGI1Wk9TU3J0bG9yWWE4RS1CdG5rYUkzdnVGcEFHQ1lTaXhtQU1jSk5xWkVJQ2RUZ0ZlYjBIRkpYcmFmNzBRXzFfeEFDOWNOOWhjd3Z4ZC1GZ0Y3Z185ZUIyeWRGQ1BTbTRQQ2xtUTVISms?oc=5",
-      "first_reported_at": "2026-12-13T02:15:00+00:00",
-      "update_count": 1,
+      "lead_url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
+      "first_reported_at": "2026-12-14T03:41:08+00:00",
+      "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-13T16:19:55.543974+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-13T18:24:00.505796+00:00",
+          "at": "2026-12-14T06:36:34.791023+00:00",
           "source_count": 1
         }
       ],
       "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "britain burnham ai",
+        "earlier_reporting": [
+          {
+            "title": "Australia’s Albanese to Discuss Cyberattacks With AI Leaders",
+            "source": "Bloomberg.com",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUjJOZGFqQ2tyc0JIckhqWW9USWhOcUxTdXV2ZXBpLUw0cDdmTm0xWk10Z1VMc0xEY3RLWDdITDhUM3NNQzVBN0Y3bG40UmJhLTRaZDdTSHpSYkczT3lUNXdXeGRYWXdUOU1FemFad3NfR3JMcXlPbGVhRVpCaGRQR3pyTUVnek4wVnFJR3g0Y2Nocng4bVByTHpKV21RWkV2SUxIcEJ4Z2ZFSHVrMFNNWA?oc=5",
+            "published_at": "2026-12-13T00:07:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-13T00:07:00+00:00",
+        "search_query": "australia albanese ai",
         "search_days": 730,
-        "searched_days": 365,
-        "search_status": "searched"
+        "searched_days": 30,
+        "search_status": "matched"
       }
     },
     {
-      "id": "09437e015e75",
-      "title": "AstraZeneca nears $10bn deal to buy rare disease biotech Rhythm",
-      "summary": "AstraZeneca nears $10bn deal to buy rare disease biotech Rhythm Financial Times",
-      "image": "",
+      "id": "52a4cf3b0280",
+      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "summary": "'It's a catastrophe': Moment blast rips through Serbia explosives factory BBC",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c57/live/a1d117d0-f61f-11f1-a11e-7d1d67700488.jpg",
       "category": "World",
       "importance": "Notable",
       "background_only": false,
-      "score": 38.4,
-      "published_at": "2026-12-13T12:03:16+00:00",
+      "score": 43.4,
+      "published_at": "2026-12-13T05:38:40+00:00",
+      "source_count": 1,
+      "reasons": [
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-12T11:33:13+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zbkg1ejV0cXFLSGxjSFY1YjB4YWVjUzIzV2x3RWJpRm11Q1l6NUFWLUdGaS1KcWtjSDhaUUxaYXlBblZDTDZCc19ISDQ2MHZWYTJVSjBzbWk?oc=5",
+      "first_reported_at": "2026-12-13T02:09:38+00:00",
+      "update_count": 2,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-12-13T18:24:00.505796+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-14T06:36:34.791023+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Moment blast rips through Serbia explosives factory",
+            "source": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fdjBJNnlnNHBZVURuMl9jd2RaVzUxcGc0V3ZwTEM0V0M3bFhiY0hFSEZFMi1JdDZ4ZEFKWUY0eFh0SFlCdVo0MUxWRVdLVW1vNTRxdEgyMWI?oc=5",
+            "published_at": "2026-12-12T10:16:08+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-12T10:16:08+00:00",
+        "search_query": "it moment serbia explosion",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "2e7d9b57e4b5",
+      "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+      "summary": "IRGC claims attack on Kuwait airbase, says it targeted a US drone centre supporting 'oil smuggling' in Hormuz Strait.",
+      "image": "",
+      "category": "Middle East",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 41.9,
+      "published_at": "2026-12-14T03:42:21+00:00",
       "source_count": 2,
       "reasons": [
-        "major transaction",
+        "high-impact event",
         "2 trusted sources"
       ],
       "sources": [
         {
           "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaGpTaDZNRXFhZmhoSmJxWkxZMngtSHM3a3UtR19XQkZmNGZ6dENRV0ZLVF9WdnhkODRVaWhUZlBwLUpIdWVUMExWcHJzVV9jMk0zTXNoYVBMdlJjUHp6SGo4VU81NGpaZmpNQXlKVW5NWnhndHJqZFFfWXFnc0lvc1VtbHhDVGpQYjFEVk1EOXNMQ2ZqaHdtUGZuQ0FrdjJmZ3ZfTVk3dXpPMUVCSDRXbjh5YVFjLVBCbENRb212TGdScnVNLWVON2ptSG8?oc=5",
-          "published_at": "2026-12-13T06:05:08+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPanNGdkxxV3laZkpBZDRXalhJNFJwRHdkRnlNZlJlTUdKdVNMbjg3WGh6VmJmTWpKSTRpU3BneU1mWHVxV1JsMjBPTjllNGVlX2hYWjFXZDdJUmU4NHZsSXh2ZnFHbUZrYW1DVE1PTm53LUs0eEVtMjQ3RGtKeVVlWWR1Q0U1ZjU1X0ZtU2pldFZiUVY0a0tMT2Vma2FhZWU5bUNNbWx3Q1Y2V0N0SFQ3M2otaW1Kb2lVZVE?oc=5",
+          "published_at": "2026-12-14T03:42:21+00:00",
           "paywalled": false
         },
         {
-          "name": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQXBDME1nRWkwb2N3RE0ySGZFMFl3ZUgzNDVSVXlQUUN6N1hBUU1CZENRTU8wVlBCX2JYV2JxVjFlVTBHZEFYVHhMQkZCVWFkT2paQnNkSURJMDM3TWN4VXNqNzZ4YVFMNmpQUWRjUWFlMElnR3dMeWN0LVR6dl9PTFZwZy0?oc=5",
-          "published_at": "2026-12-13T05:12:17+00:00",
-          "paywalled": true
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+          "published_at": "2026-12-14T00:00:00+00:00",
+          "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQXBDME1nRWkwb2N3RE0ySGZFMFl3ZUgzNDVSVXlQUUN6N1hBUU1CZENRTU8wVlBCX2JYV2JxVjFlVTBHZEFYVHhMQkZCVWFkT2paQnNkSURJMDM3TWN4VXNqNzZ4YVFMNmpQUWRjUWFlMElnR3dMeWN0LVR6dl9PTFZwZy0?oc=5",
-      "first_reported_at": "2026-12-13T12:03:16+00:00",
+      "lead_url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+      "first_reported_at": "2026-12-14T03:42:21+00:00",
       "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-13T16:19:55.543974+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-13T18:24:00.505796+00:00",
+          "at": "2026-12-14T06:36:34.791023+00:00",
           "source_count": 2
         }
       ],
       "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "astrazeneca rhythm nears",
+        "earlier_reporting": [
+          {
+            "title": "US Strikes IRGC Site on Qeshm Island as Iran War Flares Anew",
+            "source": "Bloomberg.com",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMy04aVlmWEc4cksxcmFWZTdRek9UOGtuZXRQT3VCYUZuNDZwYjFjTEhDRzNDSEM3LTY5dUF3YlpKOExncVR1aFZ3Z2dlM0c1ajN2ZHJUSFdNOW1mZmZiNXc4V0Jqa1BQc3ItYmxOamIxX3FieWc4QldOTFUxRER6bnc1YnVESzhnUXV2VUcwVkstcmdGNkhGRDYtcTNGX29maFV3MmZZR3piZmxDVm9DSVd5M3FoQQ?oc=5",
+            "published_at": "2026-11-17T08:00:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-11-17T08:00:00+00:00",
+        "search_query": "iran irgc kuwait war",
         "search_days": 730,
-        "searched_days": 180,
-        "search_status": "searched"
+        "searched_days": 30,
+        "search_status": "matched"
       }
     },
     {
-      "id": "d4b9ad879889",
-      "title": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
-      "summary": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states AP News",
-      "image": "",
-      "category": "Tech",
+      "id": "19b8703eff85",
+      "title": "Watch: Bondi surf lifesavers reflect on first anniversary of shooting",
+      "summary": "The attack on 14 December 2025, which was Australia's worst mass shooting in almost three decades, killed 15 people. A 16th person died from her injuries last month.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f93/live/0ff27de0-f75f-11f1-8195-9b194497d3ab.jpg",
+      "category": "World",
       "importance": "Notable",
       "background_only": false,
-      "score": 38.4,
-      "published_at": "2026-12-11T00:53:00+00:00",
+      "score": 41.5,
+      "published_at": "2026-12-14T01:45:17+00:00",
       "source_count": 1,
       "reasons": [
-        "high-impact event"
+        "reported fatalities",
+        "mass-casualty attack"
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-14T01:45:17+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
+      "first_reported_at": "2026-12-14T01:45:17+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-14T06:36:34.791023+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Watch: BBC at the scene of Bondi Beach shooting",
+            "source": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE14VFE1dkdkVXowd202dE9jNG0wYnBOTldKUXh3a010dE9yZWJMcF85Q0cwclE0ZktRbG1wRjhOa3lESlJETzVDQjBLUnB5czN3b3p0VEpzbw?oc=5",
+            "published_at": "2025-12-15T08:00:00+00:00"
+          }
+        ],
+        "coverage_from": "2025-12-15T08:00:00+00:00",
+        "search_query": "watch bondi shooting",
+        "search_days": 876,
+        "searched_days": 438,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "704eafe08f1f",
+      "title": "Ebola outbreak in Congo tops 13,000 confirmed cases",
+      "summary": "Ebola outbreak in Congo tops 13,000 confirmed cases AP News",
+      "image": "",
+      "category": "World",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 40.7,
+      "published_at": "2026-12-11T20:46:49+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
       ],
       "sources": [
         {
           "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbU1uRFgtclhVam5GTUZqbXZFMWtNaWFBWVdLYm5FZ0RHcDdsczM3WERoeE5zcmVrbi14ckYzeGVYak9neWh6U29NLXItamExU2g3ZlM0RVRYN09XeUxkZGM1STktUEpWMk5tU0k1cDdpMG5jVENxTUpZRDhBS3FSck15NlVoRF94elBnNDFoUXdoMTlFUkprVFNBOWhZOUxWNmZSdV9HelVKZ3ZmR2I1Ug?oc=5",
-          "published_at": "2026-12-11T00:53:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONWY0YzVUWnZDUTlrM3R2QVAyZU8xaUp0c0ZqYWNkWUVhT24wSE1RQlJncHJwaEtRSEVpMUZFRmU4NXBLa1VKOVktY0dHWFNhVjZjYTZ3X3IxQnd5VWI2YTE4UkhkcjFEaHhMa0xiMDBYQ0RyTTRrbFFaRWo0bk5aOTFMTWFHbld1QUdTVWFsdFZjcURINUE?oc=5",
+          "published_at": "2026-12-11T12:46:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX3R1ZGlZR21vZmxtTmlrM2x1YlVxMEg1UklBZjdPZDlxNUJwRXJocDZvQ1haSld6Nm9iYU9HeGNfbVh6Tm1fTFQ1YjFtMXV6NE9TNW5lZEw0cUZzRE5VSnBEZzBNZTZoaDNQQ0RtSF9ZYjZBSWNDbXdJTUdKcjg2VmJueFVVTXliaVczSzF2aEJkZHVsOXVsM3Y1OUp4eFRNaDJpMnF2LXA5bzd2VnfSAbMBQVVfeXFMTzV2R0l3TkwzdVM0N1Z0RDJENWJKZ2x1bXBFRGV3aTNmSG9DSXJaNDJoOUZNLU52VXlWX2VhTFZEVHdERlRpbzZZRjQtMHo0Z1QtVVBFMm9adEl6aGxTMkpUWEVqNGRpNi1QWGZZVEd3N0lkQWdXYl9VSGMwVkNJQWdBSEo2VFFaTVN2N1Back1JcGhTZTZpdDVYTC1Xc24weU9Fa20yVEZtbUpjellXOEswUUk?oc=5",
+          "published_at": "2026-12-11T15:06:17+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbU1uRFgtclhVam5GTUZqbXZFMWtNaWFBWVdLYm5FZ0RHcDdsczM3WERoeE5zcmVrbi14ckYzeGVYak9neWh6U29NLXItamExU2g3ZlM0RVRYN09XeUxkZGM1STktUEpWMk5tU0k1cDdpMG5jVENxTUpZRDhBS3FSck15NlVoRF94elBnNDFoUXdoMTlFUkprVFNBOWhZOUxWNmZSdV9HelVKZ3ZmR2I1Ug?oc=5",
-      "first_reported_at": "2026-12-11T00:53:00+00:00",
+      "lead_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONWY0YzVUWnZDUTlrM3R2QVAyZU8xaUp0c0ZqYWNkWUVhT24wSE1RQlJncHJwaEtRSEVpMUZFRmU4NXBLa1VKOVktY0dHWFNhVjZjYTZ3X3IxQnd5VWI2YTE4UkhkcjFEaHhMa0xiMDBYQ0RyTTRrbFFaRWo0bk5aOTFMTWFHbld1QUdTVWFsdFZjcURINUE?oc=5",
+      "first_reported_at": "2026-12-11T20:46:49+00:00",
       "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-13T16:19:55.543974+00:00",
-          "source_count": 1
+          "at": "2026-12-14T06:36:34.791023+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Congo's Ebola cases exceed 12,000 as responders struggle to contain outbreak",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUkt4SEJRQUV2dDAxRi1DbDRsOXlhVWhfNVZvRTRzbDhTYzN0R1JiN0tUbFVpMGF1LTlweUtaRTVySVphaDVRdTBJNmZhdzRMVUt0cTc0c0FPOTJuc3RMYTEyOTJZM3B0bnBJdm9PRGtIMk9LUHk4dXhrRnV0OE1zSDRtRTNlWXFOanJlQnNYbHBERUNfdDhMc2c0SGFFX1JnSnNIWWNvTjQwSUpRWVdlTE1DOElDVXhKRTROUUhOM0lxbVozZ01PN1F3eDZldXQ3dUtNVXhlMA?oc=5",
+            "published_at": "2026-11-25T08:00:00+00:00"
+          },
+          {
+            "title": "DR Congo Ebola cases surpass 12,000 as fighting disrupts response in east",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVzFQakZZX0tuY3NBTmY5c2ZxUVMtalhoRWEzMkx1YjFFb0luaHJYSzRpSFF5RExpX3ZqTmd6TjZOb0UyaWt0UVcwLXhZYm42ZUZrZkV1MTZvM0hweGZHX1NvN0RyeE0tdm5DdFhDUHZKQWxyN3MzYUowUnJpNXNobEVfdnN1OFZKMW5Hd1VTMEVsMnROb0ZZVEkyRWx0VF9ac25pQjg0Sl9OdnFBSHBBY2JNbnjSAboBQVVfeXFMTnNqSlM3NkdSazIteU1tVDJBNDkwYTVEV3NsYU1ScEJHWWgyS25WWGdGcWk1YTdxaGp1QVJDeGJJS09ZNlpaemJXVnZRckM1Y3pmRlI3bUFoVjJWODdIT0h0cHVpcHVUcno5UnRPc1N3OTFGWlVKaFVpQ3lYZkpOWEgyZmNYeW5xM3lINkhaVXRRaExjWlBWWGFLRkVRUzUxWTQ0YTdkb1FNcXBGdl9KWTJQdF8yb1pOQ25R?oc=5",
+            "published_at": "2026-11-26T08:00:00+00:00"
+          },
+          {
+            "title": "Ebola outbreak in Congo reaches 12,000 cases as violence forces some responders to evacuate",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOODk5TW1rbDA5Ml84Vzh3OWVzdW12UkFLbXJzQlZSbG9rNTQxZGl1bjBPQ1FsNURnQ21MU3FFX1RqZFVDdzJrSXR5YkRTTndHcERGWUpyaklFeWxlQ2l4aXhKT1ctM1cwMDdtOHg5RHQ3ZmhqVTIyWFVHUWdHSG40WExZWkJSM1lZNndDSFBlbEdNNnM?oc=5",
+            "published_at": "2026-11-26T09:22:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-11-25T08:00:00+00:00",
+        "search_query": "ebola congo outbreak",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "43317af1c03b",
+      "title": "Burnham will call out Putin if he joins G20 via video",
+      "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44e5/live/e4bd47c0-f76a-11f1-a177-cdd300155b36.jpg",
+      "category": "Europe/UK",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 40.4,
+      "published_at": "2026-12-14T04:21:45+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYUZsU0ZfM0ViWkNOVDhKUmw5Um5MODU5TEU0em9wV0pzZ3BvQzlzMkp4aC1YTU00Rl9ueElNSU90NDFlb1hNYU5iWFBuSmVSQkNRelkxNUF0aUpLSTRudmxIaUFnNGpkV2pMNDdvQndGbUhhX0xCdFpRQ2lueEJfVkUwdnFsSHVNUFpRSFpUSlU1LWktX05NaQ?oc=5",
+          "published_at": "2026-12-14T04:21:45+00:00",
+          "paywalled": false
         },
         {
-          "at": "2026-12-13T18:24:00.505796+00:00",
-          "source_count": 1
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-14T01:18:38+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+      "first_reported_at": "2026-12-14T04:21:45+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-14T06:36:34.791023+00:00",
+          "source_count": 2
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "cyberattacks affecting unemployment",
+        "search_query": "burnham putin call",
         "search_days": 730,
-        "searched_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -578,11 +897,11 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-13T16:19:55.543974+00:00",
+          "at": "2026-12-13T18:24:00.505796+00:00",
           "source_count": 1
         },
         {
-          "at": "2026-12-13T18:24:00.505796+00:00",
+          "at": "2026-12-14T06:36:34.791023+00:00",
           "source_count": 1
         }
       ],
@@ -599,6 +918,12 @@
   "watchlist": [],
   "context_archive": [
     {
+      "title": "Serbia mourns as factory explosions death toll rises to 13",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
+      "published_at": "2026-12-13T12:25:50+00:00"
+    },
+    {
       "title": "Moment blast rips through Serbia explosives factory",
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fdjBJNnlnNHBZVURuMl9jd2RaVzUxcGc0V3ZwTEM0V0M3bFhiY0hFSEZFMi1JdDZ4ZEFKWUY0eFh0SFlCdVo0MUxWRVdLVW1vNTRxdEgyMWI?oc=5",
@@ -611,16 +936,94 @@
       "published_at": "2026-12-12T11:33:13+00:00"
     },
     {
+      "title": "Large blasts in explosives factory near Belgrade",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUklrb19XazJfQW9jWXN3QXM2S2E1UHVxczA3RTN1dlVGYThRQVB2MkpyU2ExR3BMTVhXVng3RjFoWGdkZks1WmNzV0NiZzNrZ19Cb0dlZ2pYRGlDclA3MFZYT0ZuRXVPRVV2QmhhendiRFByU2NHQm5LWVhrRzNqSTlzdkZsYWJrNFVkQXZVN1lVcnYxenJNY1l4WVZBN3hGUHfSAacBQVVfeXFMTWloTVl3blZzd2JXazg2b3QwWC0ycUk0YnpodFpDdENTOWpSZVFVMWt3VF90eVllQU12eWNEMERlc2ZzMmVtVVkxNmQ5Z0NMVWhNRUdrRWxUOFZZeHFMN3YwTldtV2VDSXp6RzZkQUlpLWVVa0JFendMclZ5UWVjeXhxc09zNlAyWWQ1QjZLZmRHV1RLdUM3ZXVtYUJyVWpta1doVk9KaUE?oc=5",
+      "published_at": "2026-12-12T08:38:50+00:00"
+    },
+    {
+      "title": "Australia’s Albanese to Discuss Cyberattacks With AI Leaders",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUjJOZGFqQ2tyc0JIckhqWW9USWhOcUxTdXV2ZXBpLUw0cDdmTm0xWk10Z1VMc0xEY3RLWDdITDhUM3NNQzVBN0Y3bG40UmJhLTRaZDdTSHpSYkczT3lUNXdXeGRYWXdUOU1FemFad3NfR3JMcXlPbGVhRVpCaGRQR3pyTUVnek4wVnFJR3g0Y2Nocng4bVByTHpKV21RWkV2SUxIcEJ4Z2ZFSHVrMFNNWA?oc=5",
+      "published_at": "2026-12-13T00:07:00+00:00"
+    },
+    {
+      "title": "US Strikes IRGC Site on Qeshm Island as Iran War Flares Anew",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMy04aVlmWEc4cksxcmFWZTdRek9UOGtuZXRQT3VCYUZuNDZwYjFjTEhDRzNDSEM3LTY5dUF3YlpKOExncVR1aFZ3Z2dlM0c1ajN2ZHJUSFdNOW1mZmZiNXc4V0Jqa1BQc3ItYmxOamIxX3FieWc4QldOTFUxRER6bnc1YnVESzhnUXV2VUcwVkstcmdGNkhGRDYtcTNGX29maFV3MmZZR3piZmxDVm9DSVd5M3FoQQ?oc=5",
+      "published_at": "2026-11-17T08:00:00+00:00"
+    },
+    {
+      "title": "Watch: BBC at the scene of Bondi Beach shooting",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE14VFE1dkdkVXowd202dE9jNG0wYnBOTldKUXh3a010dE9yZWJMcF85Q0cwclE0ZktRbG1wRjhOa3lESlJETzVDQjBLUnB5czN3b3p0VEpzbw?oc=5",
+      "published_at": "2025-12-15T08:00:00+00:00"
+    },
+    {
+      "title": "Congo's Ebola cases exceed 12,000 as responders struggle to contain outbreak",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUkt4SEJRQUV2dDAxRi1DbDRsOXlhVWhfNVZvRTRzbDhTYzN0R1JiN0tUbFVpMGF1LTlweUtaRTVySVphaDVRdTBJNmZhdzRMVUt0cTc0c0FPOTJuc3RMYTEyOTJZM3B0bnBJdm9PRGtIMk9LUHk4dXhrRnV0OE1zSDRtRTNlWXFOanJlQnNYbHBERUNfdDhMc2c0SGFFX1JnSnNIWWNvTjQwSUpRWVdlTE1DOElDVXhKRTROUUhOM0lxbVozZ01PN1F3eDZldXQ3dUtNVXhlMA?oc=5",
+      "published_at": "2026-11-25T08:00:00+00:00"
+    },
+    {
+      "title": "DR Congo Ebola cases surpass 12,000 as fighting disrupts response in east",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVzFQakZZX0tuY3NBTmY5c2ZxUVMtalhoRWEzMkx1YjFFb0luaHJYSzRpSFF5RExpX3ZqTmd6TjZOb0UyaWt0UVcwLXhZYm42ZUZrZkV1MTZvM0hweGZHX1NvN0RyeE0tdm5DdFhDUHZKQWxyN3MzYUowUnJpNXNobEVfdnN1OFZKMW5Hd1VTMEVsMnROb0ZZVEkyRWx0VF9ac25pQjg0Sl9OdnFBSHBBY2JNbnjSAboBQVVfeXFMTnNqSlM3NkdSazIteU1tVDJBNDkwYTVEV3NsYU1ScEJHWWgyS25WWGdGcWk1YTdxaGp1QVJDeGJJS09ZNlpaemJXVnZRckM1Y3pmRlI3bUFoVjJWODdIT0h0cHVpcHVUcno5UnRPc1N3OTFGWlVKaFVpQ3lYZkpOWEgyZmNYeW5xM3lINkhaVXRRaExjWlBWWGFLRkVRUzUxWTQ0YTdkb1FNcXBGdl9KWTJQdF8yb1pOQ25R?oc=5",
+      "published_at": "2026-11-26T08:00:00+00:00"
+    },
+    {
+      "title": "Ebola outbreak in Congo reaches 12,000 cases as violence forces some responders to evacuate",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOODk5TW1rbDA5Ml84Vzh3OWVzdW12UkFLbXJzQlZSbG9rNTQxZGl1bjBPQ1FsNURnQ21MU3FFX1RqZFVDdzJrSXR5YkRTTndHcERGWUpyaklFeWxlQ2l4aXhKT1ctM1cwMDdtOHg5RHQ3ZmhqVTIyWFVHUWdHSG40WExZWkJSM1lZNndDSFBlbEdNNnM?oc=5",
+      "published_at": "2026-11-26T09:22:00+00:00"
+    },
+    {
+      "title": "Earthquake in northwest China kills at least 61, damages thousands of houses",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2c5MFV1QzhIektpejJhSUhwNEdXUjdfcDJqaDNLcHZvbkNKczR1Q3hzbWRyUGI3SFM3THpsczZiamt4QXdVUGJPbXBEeUVkclBZaHFLdUJjMFR0d3BSRlItdkdHNFVjUEtUZVdCajFCbm5IMnAzV3htRVEzLVVIVGRqTVFueF9xSksyc3BJeXJIWHFYcVNDYkRNeGg5MWdiSU9jMnNrSlNjWlZSdVdWZ2F3?oc=5",
+      "published_at": "2026-12-14T05:34:19+00:00"
+    },
+    {
+      "title": "Australia’s Albanese calls for human oversight as AI cyberattacks escalate",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
+      "published_at": "2026-12-14T03:41:08+00:00"
+    },
+    {
+      "title": "Watch: Bondi surf lifesavers reflect on first anniversary of shooting",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-14T01:45:17+00:00"
+    },
+    {
+      "title": "Burnham will call out Putin if he joins G20 via video",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-14T01:18:38+00:00"
+    },
+    {
+      "title": "Former Canadian Prime Minister Paul Martin dies at 88",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWI2NEExMWV0V0czOVI5cGsxMTRDU1MyREZGS1BPVFFJRTdkTTh3X2cwRUQ3ajd5cklnWm9mNWNlc0JFWVg3eGdJSEdFSVR6ck1pdmJLR3hTc0pfOUZYS0JEUG9sZV9vYUY1MnJqTFhtQk9zNDM4LUJaVGhCQ0RTXzBockNaSXctbjlkOUxoeHJuY1JOM1RLOE1MOURid1E?oc=5",
+      "published_at": "2026-12-14T00:48:44+00:00"
+    },
+    {
+      "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+      "published_at": "2026-12-14T00:00:00+00:00"
+    },
+    {
+      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-13T20:59:41+00:00"
+    },
+    {
       "title": "Britain's Burnham heads to G20 with ambitious AI aims",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUlpTRnc2RXZkeGcxd25WYVZYRGxQYTBkQkZLMVRaSm1sRl9ycUhQcXpodmtUVGI1Wk9TU3J0bG9yWWE4RS1CdG5rYUkzdnVGcEFHQ1lTaXhtQU1jSk5xWkVJQ2RUZ0ZlYjBIRkpYcmFmNzBRXzFfeEFDOWNOOWhjd3Z4ZC1GZ0Y3Z185ZUIyeWRGQ1BTbTRQQ2xtUTVISms?oc=5",
       "published_at": "2026-12-13T12:52:44+00:00"
-    },
-    {
-      "title": "Serbia mourns as factory explosions death toll rises to 13",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
-      "published_at": "2026-12-13T12:25:50+00:00"
     },
     {
       "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
@@ -687,6 +1090,12 @@
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
       "published_at": "2026-12-12T06:51:55+00:00"
+    },
+    {
+      "title": "Anthropic’s first major investor says AI labs are ‘walking off the cliff’",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUXowMDlOUHZ4Q1BKS29neEk2Yk1wd3hfOU5EOUhPRlJISFdLbkJJQkpFVmRUaXhkcnMxdUtwa0lhb2JIdlZYVzZ0SDZEZ3lab1ktOXZIREZXSlRQczd1SU5pWnBKZFFsRDZVNHRkcS0xRERpc3M2aWlKZWtwWkpPdTdFYks?oc=5",
+      "published_at": "2026-12-12T05:01:34+00:00"
     },
     {
       "title": "Ryanair confirms data breach affecting 500,000 customers",
@@ -3131,22 +3540,10 @@
       "published_at": "2026-11-26T10:31:19+00:00"
     },
     {
-      "title": "Ebola outbreak in Congo reaches 12,000 cases as violence forces some responders to evacuate",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOODk5TW1rbDA5Ml84Vzh3OWVzdW12UkFLbXJzQlZSbG9rNTQxZGl1bjBPQ1FsNURnQ21MU3FFX1RqZFVDdzJrSXR5YkRTTndHcERGWUpyaklFeWxlQ2l4aXhKT1ctM1cwMDdtOHg5RHQ3ZmhqVTIyWFVHUWdHSG40WExZWkJSM1lZNndDSFBlbEdNNnM?oc=5",
-      "published_at": "2026-11-26T09:22:00+00:00"
-    },
-    {
       "title": "At least 13 dead in Indonesia gold mine flood as rescue efforts intensify",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWkJ4Z1dXNWRXTmQ5emI0VEF4b2FsMkcxNUNpRjB6N2tFNmNKUzZzbmhORHhTQ1hsNS1BT2JFTzJrQ01aQjk3dS1vVWZaQ3pMV3A2WUFRODJsNFBBN1c4a25VbHZkY2dqVzJMTWp2ZVRxbmZNQnNodWlnTjMxWG1jQWJjMWlZd2h4Tm14QTNJQ3VSNkJPbTF2aUNvdmlENzExR1kwSnFHRHdfOUoxakZTOERmRGl6d9IBuwFBVV95cUxPV051MjYwaUJXZ2pzLW90aTJ0enhCSDdWbTd4eGZaWU4xWTBhMTFsZGxnbUZveHF3b3JIbDZPU284ZXNKZXJWek5vVVlidlQyQlBVOEJ6NDcyRlNPSkF4cG02dE9Vbm1Bb0Z3MGxaUmp0MlJNVVhmZm9iaE1vM3UyQzhUYkUydzFuSWVLNk81WXhKdlpudnJLakNIc29uQWNHS0diUTQ4czJZZF9FTDFTdG5LdkxGeEJtVUJF?oc=5",
       "published_at": "2026-11-26T08:07:42+00:00"
-    },
-    {
-      "title": "DR Congo Ebola cases surpass 12,000 as fighting disrupts response in east",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVzFQakZZX0tuY3NBTmY5c2ZxUVMtalhoRWEzMkx1YjFFb0luaHJYSzRpSFF5RExpX3ZqTmd6TjZOb0UyaWt0UVcwLXhZYm42ZUZrZkV1MTZvM0hweGZHX1NvN0RyeE0tdm5DdFhDUHZKQWxyN3MzYUowUnJpNXNobEVfdnN1OFZKMW5Hd1VTMEVsMnROb0ZZVEkyRWx0VF9ac25pQjg0Sl9OdnFBSHBBY2JNbnjSAboBQVVfeXFMTnNqSlM3NkdSazIteU1tVDJBNDkwYTVEV3NsYU1ScEJHWWgyS25WWGdGcWk1YTdxaGp1QVJDeGJJS09ZNlpaemJXVnZRckM1Y3pmRlI3bUFoVjJWODdIT0h0cHVpcHVUcno5UnRPc1N3OTFGWlVKaFVpQ3lYZkpOWEgyZmNYeW5xM3lINkhaVXRRaExjWlBWWGFLRkVRUzUxWTQ0YTdkb1FNcXBGdl9KWTJQdF8yb1pOQ25R?oc=5",
-      "published_at": "2026-11-26T08:00:00+00:00"
     },
     {
       "title": "Israel's Eisenkot reaches deal with left-wing faction as coalition talks gain steam",
@@ -3341,12 +3738,6 @@
       "published_at": "2026-11-25T08:14:44+00:00"
     },
     {
-      "title": "Congo's Ebola cases exceed 12,000 as responders struggle to contain outbreak",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUkt4SEJRQUV2dDAxRi1DbDRsOXlhVWhfNVZvRTRzbDhTYzN0R1JiN0tUbFVpMGF1LTlweUtaRTVySVphaDVRdTBJNmZhdzRMVUt0cTc0c0FPOTJuc3RMYTEyOTJZM3B0bnBJdm9PRGtIMk9LUHk4dXhrRnV0OE1zSDRtRTNlWXFOanJlQnNYbHBERUNfdDhMc2c0SGFFX1JnSnNIWWNvTjQwSUpRWVdlTE1DOElDVXhKRTROUUhOM0lxbVozZ01PN1F3eDZldXQ3dUtNVXhlMA?oc=5",
-      "published_at": "2026-11-25T08:00:00+00:00"
-    },
-    {
       "title": "US CDC reports nine measles-related deaths in 2026",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPakJaWWtRa3lfWHZ5ZDlLNlV2cWtCNWVXa3NUQzFCOTI1UnRwWUlpd0J2TkJONkN1eUdzdmR3aE55emlOX2hrYjluVmF2bkFZWTlMZFFZc2pXdmVvbTNELU9fMGQtcDdHLVN0dnZjc1dwUExxbF85T3oyZjlvS29NQ1JjSUtVZFA3Wkxxd1Z3TDRoZ29CdTY1UDNqSzczcGxGbENsQUh3Y1poTG9BeW5XRmpjT0padVpCQUdN?oc=5",
@@ -3525,81 +3916,117 @@
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wXzdpOVA0UVlxdHhLU21aLXpLSXhxMXkwRHpqMkJWUHVzTm1VcVUwUk5iVzhyYl9BelFCVlFZbmpYZWtOR0FtZF9hbWM1OGl6UVpVWmV6ck9FQkU?oc=5",
       "published_at": "2026-11-24T16:22:16+00:00"
-    },
-    {
-      "title": "Why Trump wanted Jensen Huang back as Nvidia CEO",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZHQxVDJnTmhseUozTDFmb0FkSVhDOWhXLTZRcHhoUHdmakJYbmM0RmFobFlYTzBINC0tczQ1UklLNnQwVUY4Z0RFaE9Wd1RuVFRYT3hmUXgzQjR2VG9lc2xfdzN1WG9fVUE1Q0Fka20wX3NPSVNvNjE5ZDdOZ0NQa3lobWVXS05NR2V0ZlVuTmVOaFR2UEJIN25Ublp3TGhIMW9UMjc0YjNyUQ?oc=5",
-      "published_at": "2026-11-24T16:22:00+00:00"
-    },
-    {
-      "title": "Sanofi’s $41 Billion Insmed Deal Shows Cost of a Patent Cliff",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcFF3eGlyR1o4aXEtbTBrN2c2a2k5NUg5NUxkc0MwV0M2bEJxNmgwWHVUMWREMWxnS21tT3RFTG9raEdIYnduY3daOEl6RzNjMzdTSkpxazhzZHNkN0ZSMFNWSmRGNzFUdXZWdks2V2oyUXJTNU9TTE9jdS1qc0RnSDZHRFdmSTVKOEJmQWY1cFNjMTBDM2JfNndnQmI1T3pjSS1IcGJabnNxNnQyTGNOQw?oc=5",
-      "published_at": "2026-11-24T14:52:50+00:00"
-    },
-    {
-      "title": "PM Shehbaz thanks President Xi as Pakistani astronaut prepares to fly to Tiangong aboard Shenzhou-24",
-      "source": "| Associated Press Of Pakistan",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTndCQVdVdlFYcEo0SUNESlZPZ0VIWVA1WmtoeHMyNHp4Q003TmxVVXNnaXNNS19uV0U4X29aS19YZWpBSnU3SHZ1a3Y2QmFuT2ZkdTNUaEI1VmpEQS14NGRVQ3BYcld3U202NXU1dk9kY0wxNVNLTEFJYl9UZ0QtcXJsdURxVG1raXBqYk1PNE0xOFIxTFZtRmZDbnNRd2p3bGFwenlCX0wyTERTeWZQUnc2Mm1FUS1DaU9ld2JmWUdyeWI0Y0FLb0JydTE3Zw?oc=5",
-      "published_at": "2026-11-24T14:33:00+00:00"
-    },
-    {
-      "title": "MI5 warns UK companies supplying Ukraine military about Russian sabotage risk",
-      "source": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdEE2TjdOdHFaSjBic0FSeTAyMXlENTdkS3ZkaTVadlhvLWtLcHVhaEdqa1lsRnJzNldoZjVNU0N2LU5PdTEyWFhtN3RhTXJCb0t2aWpZZEYyQms1eVZtY2ZpY3QwTWh6RllHUGxPOU5VS3RCOWZMMXJUc3BRamlYQVVzcXQ?oc=5",
-      "published_at": "2026-11-24T14:30:21+00:00"
-    },
-    {
-      "title": "China unveils new space mission crew, with a Pakistani astronaut set to board its space station",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTno4Y1I0UnZqSU1JaG15VG5qTm1HNjhQbUpab2ZIbDQ4YTY1YTdxMkxWenVxOUFOMWhXQUlTT1NIVGZYUGJrRUdkXzdxLXZEMzFmLVlxelhRRXlWbFVQQ1JuVTlBZDhjS09RS1JuTUs1Q3RrWTRHTzBOUFNEQmZha0FXNndUY25NY2ozbTlqSEc0TFVUSUFJ?oc=5",
-      "published_at": "2026-11-24T13:47:00+00:00"
-    },
-    {
-      "title": "Heat deaths reach record high in UK in 2026",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/24/heat-deaths-reach-record-high-in-uk-in-2026?traffic_source=rss",
-      "published_at": "2026-11-24T13:11:25+00:00"
-    },
-    {
-      "title": "Car bomb tears through Colombian city wounding more than 20",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cjqlq2n4np7do?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-24T11:45:52+00:00"
-    },
-    {
-      "title": "Moscow accuses Estonia of hostile actions on 'verge of triggering open war'",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS3hoekpkTmwxcjE1NnNid3RFSXVsVGtob3A3dFNKVjRNZzVnaXMxRnV6N3pIellLeVdQRHNjUVpMR0R3aUpWaFV1MHBWRWljclZQbTdKakEzcUZ5cTBFNE5xVTlWSFNzTXlWN2tqRlpvbnk1M2RuUWRxclZMNmw2a01laUM0c09QNHRSY0c4amtsQS1XeV8zV3JCb2VFUzMwRUNqYVhrTHVIQQ?oc=5",
-      "published_at": "2026-11-24T10:17:51+00:00"
-    },
-    {
-      "title": "A blast at a hot pot eatery in Vietnam’s capital Hanoi kills 6 and injures more than a dozen",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSE9ZWEhqNHBLUzMzYXVpOGd4S1N0cVlCWUFPV2Yyblh2dE11Q2VVUjIwZEFfWUxyLUIzWElhdFRDNlZmdldqVWU0NG5WU3RfeFQyQTU3YnVsQlR6OC1TeUZvWUYzbEU0NnhNZ2tNc3h6TWJBRFdpZ2xOamY0anBaVWNhSnh2SlVvX3V2VmJ0alRocEFOS3VPM0tHZUttNUJ4TTRmdXBoZ21nMVdfTkE?oc=5",
-      "published_at": "2026-11-24T10:12:00+00:00"
-    },
-    {
-      "title": "Huang returns as Nvidia CEO after Trump intervention in abrupt board reversal",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd19EYmc4X2wzaW5zXzZ5VXZ1cUFJbS1OYzJsZ2VSTVRnMkQteWdiN3Z0dTBlNmltdll6Vy1RWnpxVUthOF9XX3g0YmVvNWdXODJUMGpSeXdldVdYQWE3N2hCQXU3RExXSDViSWI3S2xHNVZFc0NUVmh5bGRhem5aUzdDa29xb1hH?oc=5",
-      "published_at": "2026-11-24T09:39:56+00:00"
-    },
-    {
-      "title": "China Space Program to Fly Pakistan Pilot as its First Foreigner",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaEdLdW51bWxKbUxtdm1hbFdFQVlJbkFHdHdjaS1CQ25tMGFITEhialNKS213aC1lOFpnaU9ORVZOcDMzbURwX1FYWjExNmNpbE9Xc2k1R2tJSEpqNGJSX1lMMzdxYWhETkw1ZVZmajJWaF9mdWtqcVR1bnYtUk94dDI0bWY0d1VBVFVDRE5uYWV2c2E1dXVwcFNFcXUwWC1zRHN6VUJNRW5TN2ltSUpmTU1uaEV1dw?oc=5",
-      "published_at": "2026-11-24T08:09:31+00:00"
-    },
-    {
-      "title": "Israeli air strike kills Hamas internal security chief in Gaza",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aWXBtVV9ybjU2N1lialNXc0EtYlJQU1NpRWdtcURtY3ZaMVZJcklRNVdpQ0xhcUUzOUhSMzJtUTY3d0FueUpTWEVKVE5QUDVlUTVVeFZNbVFHMWc?oc=5",
-      "published_at": "2026-11-24T08:00:00+00:00"
     }
   ],
   "context_checks": {
+    "05c9a73e06a7": {
+      "version": 4,
+      "query": "maryland governor declares",
+      "at": "2026-12-14T06:36:34.791023+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "c084d9f2b483": {
+      "version": 4,
+      "query": "grants norwegian international",
+      "at": "2026-12-14T06:36:34.791023+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "52a4cf3b0280": {
+      "version": 4,
+      "query": "it moment serbia explosion",
+      "at": "2026-12-14T06:36:34.791023+00:00",
+      "stage": 0,
+      "matched": true,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "19b8703eff85": {
+      "version": 4,
+      "query": "watch bondi shooting",
+      "at": "2026-12-14T06:36:34.791023+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 438
+    },
+    "8d805055b2a0": {
+      "version": 4,
+      "query": "anthropic ai major",
+      "at": "2026-12-14T06:36:34.791023+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "2ae078fbc997": {
+      "version": 4,
+      "query": "china earthquake northwest",
+      "at": "2026-12-14T06:36:34.791023+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "72462ba636a3": {
+      "version": 4,
+      "query": "former canadian prime",
+      "at": "2026-12-14T06:36:34.791023+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "10e7d895ce9e": {
+      "version": 4,
+      "query": "australia albanese ai",
+      "at": "2026-12-14T06:36:34.791023+00:00",
+      "stage": 0,
+      "matched": true,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "2e7d9b57e4b5": {
+      "version": 4,
+      "query": "iran irgc kuwait war",
+      "at": "2026-12-14T06:36:34.791023+00:00",
+      "stage": 0,
+      "matched": true,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "43317af1c03b": {
+      "version": 4,
+      "query": "burnham putin call",
+      "at": "2026-12-14T06:36:34.791023+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "bc7c6c5feaed": {
+      "version": 4,
+      "query": "serbia explosion toll",
+      "at": "2026-12-14T06:36:34.791023+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "be7f134aa875": {
+      "version": 4,
+      "query": "watch eyewitness belgrade",
+      "at": "2026-12-14T06:36:34.791023+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
     "8cde21cbb853": {
       "version": 4,
       "query": "eleven serbian explosion",
@@ -3708,15 +4135,6 @@
       "exhausted": false,
       "searched_days": 30
     },
-    "05c9a73e06a7": {
-      "version": 4,
-      "query": "maryland governor declares",
-      "at": "2026-12-13T03:16:27.887145+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
     "9d848535f3db": {
       "version": 4,
       "query": "mp barwani fire explosion",
@@ -3753,15 +4171,6 @@
       "exhausted": false,
       "searched_days": 180
     },
-    "c084d9f2b483": {
-      "version": 4,
-      "query": "grants norwegian international",
-      "at": "2026-12-13T02:21:48.920922+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
     "bf66926f16a1": {
       "version": 4,
       "query": "poland faces awards",
@@ -3770,15 +4179,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "52a4cf3b0280": {
-      "version": 4,
-      "query": "serbia explosion explosives",
-      "at": "2026-12-13T02:21:48.920922+00:00",
-      "stage": 0,
-      "matched": true,
-      "exhausted": false,
-      "searched_days": 30
     },
     "c3a9df297f9f": {
       "version": 4,
