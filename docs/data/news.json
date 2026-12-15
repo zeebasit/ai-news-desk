@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T03:37:08.120995+00:00",
+  "generated_at": "2026-12-15T04:32:08.003500+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -42,7 +42,7 @@
       "lead_url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
       "first_reported_at": "2026-12-14T06:58:00+00:00",
       "update_count": 2,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-15T02:41:48.965522+00:00",
@@ -51,6 +51,10 @@
         {
           "at": "2026-12-15T03:37:08.120995+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-15T04:32:08.003500+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -58,7 +62,7 @@
         "coverage_from": null,
         "search_query": "china earthquake rescuers",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -98,6 +102,10 @@
         {
           "at": "2026-12-15T03:37:08.120995+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-15T04:32:08.003500+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -112,7 +120,7 @@
         "coverage_from": "2026-12-13T12:25:50+00:00",
         "search_query": "serbia explosion toll",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "matched"
       }
     },
@@ -156,7 +164,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EcldOX1R4LVFWamtfblVJdXlrc0ZnV2RZQ3N5RkRSTlJoMjZIa2lhSEkyczRWcnNGQjRNNnpvNnZvT29lUmVzbUdoeFJfYl9qT1RIcm9OR1VQaHM?oc=5",
       "first_reported_at": "2026-12-15T00:00:00+00:00",
       "update_count": 1,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-15T02:41:48.965522+00:00",
@@ -164,6 +172,10 @@
         },
         {
           "at": "2026-12-15T03:37:08.120995+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-15T04:32:08.003500+00:00",
           "source_count": 3
         }
       ],
@@ -231,6 +243,10 @@
         {
           "at": "2026-12-15T03:37:08.120995+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-15T04:32:08.003500+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -253,6 +269,49 @@
         "search_days": 730,
         "searched_days": 30,
         "search_status": "matched"
+      }
+    },
+    {
+      "id": "9c71bcffba09",
+      "title": "Israel kills 29 Palestinians under new PM; Democrats punt on war funding; Saudi strike on hospital in Yemen kills 7",
+      "summary": "Israel kills 29 Palestinians under new PM; Democrats punt on war funding; Saudi strike on hospital in Yemen kills 7 Drop Site News",
+      "image": "",
+      "category": "Middle East",
+      "importance": "Major",
+      "background_only": false,
+      "score": 59.8,
+      "published_at": "2026-12-14T15:10:15+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "reported fatalities",
+        "mass-casualty attack"
+      ],
+      "sources": [
+        {
+          "name": "Drop Site News",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdmZybGM1TFFzeUFnbGRaSlFkZHZQTnNxLW9RcjlhOEpYLS1fS1o1MzhCNUVjY0JRUWRXb0VMOEllSUg2cXV6bUlaWG5KdGliWXFpUTdFX0ttOEpaZVhZOE12ZFpvWXNmWUxiNGQ2YXZESVBrR3dBMUdfVThLQWQxb2wwRHI2OWxOYWhSY2ZETU10WVRrMXloUVF6Z3p2dUhBdjZHRUVFdU8tbEctY1A2Rk1RVXNiSWJhdkE?oc=5",
+          "published_at": "2026-12-14T15:10:15+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdmZybGM1TFFzeUFnbGRaSlFkZHZQTnNxLW9RcjlhOEpYLS1fS1o1MzhCNUVjY0JRUWRXb0VMOEllSUg2cXV6bUlaWG5KdGliWXFpUTdFX0ttOEpaZVhZOE12ZFpvWXNmWUxiNGQ2YXZESVBrR3dBMUdfVThLQWQxb2wwRHI2OWxOYWhSY2ZETU10WVRrMXloUVF6Z3p2dUhBdjZHRUVFdU8tbEctY1A2Rk1RVXNiSWJhdkE?oc=5",
+      "first_reported_at": "2026-12-14T15:10:15+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-15T04:32:08.003500+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "israel palestinians pm war strike",
+        "search_days": 730,
+        "searched_days": 180,
+        "search_status": "searched"
       }
     },
     {
@@ -298,6 +357,10 @@
         {
           "at": "2026-12-15T03:37:08.120995+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-15T04:32:08.003500+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -305,7 +368,7 @@
         "coverage_from": null,
         "search_query": "delhi indian morth",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -344,6 +407,10 @@
         {
           "at": "2026-12-15T03:37:08.120995+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-15T04:32:08.003500+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -351,7 +418,7 @@
         "coverage_from": null,
         "search_query": "ai safety leaders",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -390,6 +457,10 @@
         {
           "at": "2026-12-15T03:37:08.120995+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-15T04:32:08.003500+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -397,7 +468,7 @@
         "coverage_from": null,
         "search_query": "wareham development sees safety",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -436,6 +507,10 @@
         {
           "at": "2026-12-15T03:37:08.120995+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-15T04:32:08.003500+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -450,7 +525,7 @@
         "coverage_from": "2026-12-12T05:01:34+00:00",
         "search_query": "anthropic investor reportedly safety",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "matched"
       }
     },
@@ -488,6 +563,10 @@
         },
         {
           "at": "2026-12-15T03:37:08.120995+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-15T04:32:08.003500+00:00",
           "source_count": 1
         }
       ],
@@ -535,6 +614,10 @@
         {
           "at": "2026-12-15T03:37:08.120995+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-15T04:32:08.003500+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -549,7 +632,7 @@
         "coverage_from": "2026-12-13T20:59:41+00:00",
         "search_query": "serbia explosion mourns",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "matched"
       }
     },
@@ -601,6 +684,10 @@
         {
           "at": "2026-12-15T03:37:08.120995+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-15T04:32:08.003500+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -626,59 +713,6 @@
       }
     },
     {
-      "id": "68b3cff5ac20",
-      "title": "At least 13 killed in armed attack in Colombia, president says",
-      "summary": "No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1a0/live/f7707480-f7cb-11f1-a177-cdd300155b36.jpg",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 47.9,
-      "published_at": "2026-12-14T20:43:00+00:00",
-      "source_count": 2,
-      "reasons": [
-        "reported fatalities",
-        "mass-casualty attack",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZjNOUkRra3FsQVFZUURjSUc1dFNmWnNLVUxZekMycHNieXN1MHZHa2tQdm9fU2F6Z3ZhY1lDa204TlVWRERkb3BTdlV5Z1VjOUs3eWZUSExPZkR3VlNWTGdjUE81bHRINWxWWkZzaEJxVUszVWxnd05yellla3V6bXkyNkFCSnNlVEFiNUlZWEdCeWJhY1hOU2c1RFp0UFl0dUpCZGIyYXBPVEFEZGNvQnoyNA?oc=5",
-          "published_at": "2026-12-14T20:43:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-14T18:16:02+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
-      "first_reported_at": "2026-12-14T20:43:00+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-15T02:41:48.965522+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-15T03:37:08.120995+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "colombia armed attack",
-        "search_days": 730,
-        "searched_days": 180,
-        "search_status": "searched"
-      }
-    },
-    {
       "id": "1b10f3b4ff28",
       "title": "Iran issues orders aimed at breaking the US naval blockade, top security official says",
       "summary": "Iran issues orders aimed at breaking the US naval blockade, top security official says Reuters",
@@ -687,7 +721,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 43.1,
-      "published_at": "2026-12-15T02:33:55+00:00",
+      "published_at": "2026-12-15T02:03:41+00:00",
       "source_count": 1,
       "reasons": [
         "high-impact event",
@@ -704,7 +738,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYm9BWEJoNEhTQncxWWlHMVFXSjVobWphMzRIbkZ1YnptWHpuM0VqQ1BFaDAtQUFnWllzRTdDdmlFUEwtSWhfM2JheVhSMmRDNG9HYnZQTHZVUlFDLVg0NWQwQ2hTam9kQnVyMXlvRFF6S1pGbWdzREllZFR2Y3AwS3g4YjNhNWY3QUtLUEZ1SkszLUo5dE5wTWpsYnlnVm81TVBSXy1uMnlrOWxWM29RaUhJSWRfVHRnWVk2WEIzXzVKcU5mNTZyRDVEM1A?oc=5",
       "first_reported_at": "2026-12-14T23:40:26+00:00",
       "update_count": 1,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-15T02:41:48.965522+00:00",
@@ -712,6 +746,10 @@
         },
         {
           "at": "2026-12-15T03:37:08.120995+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-15T04:32:08.003500+00:00",
           "source_count": 1
         }
       ],
@@ -772,6 +810,10 @@
         {
           "at": "2026-12-15T03:37:08.120995+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-15T04:32:08.003500+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -785,6 +827,73 @@
         ],
         "coverage_from": "2026-12-09T11:00:00+00:00",
         "search_query": "trump media merger",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "2bc51ca83534",
+      "title": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
+      "summary": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week Al Jazeera",
+      "image": "",
+      "category": "Middle East",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 41.9,
+      "published_at": "2026-12-14T05:17:58+00:00",
+      "source_count": 3,
+      "reasons": [
+        "high-impact event",
+        "3 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR01xaUJkai1Vc3Z6dF9tMy1yZG5BUEhrRkZLUjdWbnZ4ZG55d25taE5lN1hBcWZzbFpJUW9VQzZVTmVQRmUzNmFxZXBZY2J4VFVGUF85dTlFczBLVVloRTNlY29PLU9wbnVwZW5iMVJIcjJNaDByX1NLM0VHdV9VWktUMGVLMVdOTEtrOEVsQjdzcmlxUjVxcHRjb2tZdw?oc=5",
+          "published_at": "2026-12-13T20:58:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-14T05:17:58+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSFlRR0FpejZKNlo3dklZbWFwVno1QS12YkVQS1c5dG1jb3NhY3lwckJvcmh1VWs3b3pzWFZnZWw0M0NyajdncjdGRzVabHhUY0dheHZ5N09QbnFTZE1VdlNIcTUwZzA1MWYydnd3bDYtMU4tQTg4LUdlRHduVFZBRjRIR2R4TVM5bWhvSTZHdTFNeHNuV0t6YXhIZEF1cWx0dG1QSzg0Z1lQRWEzek55U250NFpLb2vSAbwBQVVfeXFMTk1BVjE0YTJ4bl9xc3VxVTdIdnJ0cElOcWRiZDkyUmlhUTFxc0tyWWFoUlpwaFBWLVBxM1A3U3dkWmRRdGZkbUIyUWRDa09wM1Z3bGlmUF8zZXRYVTFFT2todTY1NHRfdmJtTGMyU0gxa1FRZ0JWdEx5bkdoWmFDbk1seUQ1VGlGeWJXRnUxSzFqa011ODViMFgtQ1ZXZFB3MnplSG5oUktjczRTYWszTll6WnFzQnRKcjYwaUQ?oc=5",
+          "published_at": "2026-12-14T00:10:43+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSFlRR0FpejZKNlo3dklZbWFwVno1QS12YkVQS1c5dG1jb3NhY3lwckJvcmh1VWs3b3pzWFZnZWw0M0NyajdncjdGRzVabHhUY0dheHZ5N09QbnFTZE1VdlNIcTUwZzA1MWYydnd3bDYtMU4tQTg4LUdlRHduVFZBRjRIR2R4TVM5bWhvSTZHdTFNeHNuV0t6YXhIZEF1cWx0dG1QSzg0Z1lQRWEzek55U250NFpLb2vSAbwBQVVfeXFMTk1BVjE0YTJ4bl9xc3VxVTdIdnJ0cElOcWRiZDkyUmlhUTFxc0tyWWFoUlpwaFBWLVBxM1A3U3dkWmRRdGZkbUIyUWRDa09wM1Z3bGlmUF8zZXRYVTFFT2todTY1NHRfdmJtTGMyU0gxa1FRZ0JWdEx5bkdoWmFDbk1seUQ1VGlGeWJXRnUxSzFqa011ODViMFgtQ1ZXZFB3MnplSG5oUktjczRTYWszTll6WnFzQnRKcjYwaUQ?oc=5",
+      "first_reported_at": "2026-12-14T05:17:58+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-15T04:32:08.003500+00:00",
+          "source_count": 3
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Who is Israel’s new prime minister, Gadi Eisenkot?",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss",
+            "published_at": "2026-12-10T20:22:42+00:00"
+          },
+          {
+            "title": "Gadi Eisenkot sworn in as Israel’s next prime minister",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
+            "published_at": "2026-12-10T21:44:43+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-10T20:22:42+00:00",
+        "search_query": "trump israeli prime",
         "search_days": 730,
         "searched_days": 30,
         "search_status": "matched"
@@ -824,6 +933,10 @@
         },
         {
           "at": "2026-12-15T03:37:08.120995+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-15T04:32:08.003500+00:00",
           "source_count": 1
         }
       ],
@@ -884,6 +997,10 @@
         {
           "at": "2026-12-15T03:37:08.120995+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-15T04:32:08.003500+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -903,50 +1020,52 @@
       }
     },
     {
-      "id": "6a299ebb696a",
-      "title": "Turkey Offloads Russian Missiles, Winning F-35 Pledge From Trump",
-      "summary": "Turkey Offloads Russian Missiles, Winning F-35 Pledge From Trump Bloomberg",
-      "image": "",
-      "category": "Europe/UK",
+      "id": "68b3cff5ac20",
+      "title": "At least 13 killed in armed attack in Colombia, president says",
+      "summary": "No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1a0/live/f7707480-f7cb-11f1-a177-cdd300155b36.jpg",
+      "category": "World",
       "importance": "Notable",
       "background_only": false,
-      "score": 40.2,
-      "published_at": "2026-12-14T23:13:48+00:00",
-      "source_count": 2,
+      "score": 40.3,
+      "published_at": "2026-12-14T18:16:02+00:00",
+      "source_count": 1,
       "reasons": [
-        "high-impact event",
-        "2 trusted sources"
+        "reported fatalities",
+        "mass-casualty attack"
       ],
       "sources": [
         {
-          "name": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLUxYQ0h4emlkSjc0ek5HNU1TanBud1NsNF9aWWloSEhDNzV4NXp3YzRjTy03WnFfUGNQX1l0bzZsU3pKYnFMRmNYeWc1ZnlmaHA1MXFfN0gwRVJGaE1WYk5vYW94cEcwa2pvYXpnWXNLaXp0em1UZlZ2OGgtYW82VlRTei0?oc=5",
-          "published_at": "2026-12-14T23:13:48+00:00",
-          "paywalled": true
-        },
-        {
-          "name": "Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY19DdWU1ZXRjWG01bzgxZFYwZEVOcHV3dUtzcGEybkpzU2MzYTg1UkptS2pFNDNORUlHakZvTGxSbENvTHRmUVdTcFZwNGVBRmlIS210TFljV2VidUlLZF9McnVfWHRhTjFHMFRqZlJUM2RobjBvMHlQT2g3NzhZVF9QS1kxdlV2S0x3Z2lMZVQ3eFkyWE1HU0FnMnVMeUstZnZ2azM5RlF2VTAxcVE?oc=5",
-          "published_at": "2026-12-14T21:47:55+00:00",
-          "paywalled": true
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-14T18:16:02+00:00",
+          "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY19DdWU1ZXRjWG01bzgxZFYwZEVOcHV3dUtzcGEybkpzU2MzYTg1UkptS2pFNDNORUlHakZvTGxSbENvTHRmUVdTcFZwNGVBRmlIS210TFljV2VidUlLZF9McnVfWHRhTjFHMFRqZlJUM2RobjBvMHlQT2g3NzhZVF9QS1kxdlV2S0x3Z2lMZVQ3eFkyWE1HU0FnMnVMeUstZnZ2azM5RlF2VTAxcVE?oc=5",
-      "first_reported_at": "2026-12-14T23:13:48+00:00",
+      "lead_url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+      "first_reported_at": "2026-12-14T20:43:00+00:00",
       "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
+          "at": "2026-12-15T02:41:48.965522+00:00",
+          "source_count": 2
+        },
+        {
           "at": "2026-12-15T03:37:08.120995+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-15T04:32:08.003500+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "turkey offloads russian",
+        "search_query": "colombia armed attack",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -991,6 +1110,10 @@
         {
           "at": "2026-12-15T03:37:08.120995+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-15T04:32:08.003500+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -998,7 +1121,7 @@
         "coverage_from": null,
         "search_query": "aj bell hit",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     }
@@ -1070,6 +1193,18 @@
       "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdmF1cHdnLUVTUUJUWHZjSVdWRTJrbnJ2RVJhUWtxVllwZm5tMGRBdlpfSDd2NlowMWZrbDcweU9uYkJ5dV9mUGp2ZTg4aUp0VzNoLXFMcE5CeGNvaWRhd0szVl80cklZeUpyRl9KNVptckJxZWhYWk41ckxoaG5UU29PY1llOVY3Y0dsbngzRk5XbGM2WGNscF9xeVlxQjV3aVNhV1BDSnloMnFWUV95QTgyb29wZw?oc=5",
       "published_at": "2026-12-09T11:00:00+00:00"
+    },
+    {
+      "title": "Who is Israel’s new prime minister, Gadi Eisenkot?",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss",
+      "published_at": "2026-12-10T20:22:42+00:00"
+    },
+    {
+      "title": "Gadi Eisenkot sworn in as Israel’s next prime minister",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
+      "published_at": "2026-12-10T21:44:43+00:00"
     },
     {
       "title": "Watch: BBC at the scene of Bondi Beach shooting",
@@ -1184,6 +1319,12 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWI2NEExMWV0V0czOVI5cGsxMTRDU1MyREZGS1BPVFFJRTdkTTh3X2cwRUQ3ajd5cklnWm9mNWNlc0JFWVg3eGdJSEdFSVR6ck1pdmJLR3hTc0pfOUZYS0JEUG9sZV9vYUY1MnJqTFhtQk9zNDM4LUJaVGhCQ0RTXzBockNaSXctbjlkOUxoeHJuY1JOM1RLOE1MOURid1E?oc=5",
       "published_at": "2026-12-14T00:48:44+00:00"
+    },
+    {
+      "title": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSFlRR0FpejZKNlo3dklZbWFwVno1QS12YkVQS1c5dG1jb3NhY3lwckJvcmh1VWs3b3pzWFZnZWw0M0NyajdncjdGRzVabHhUY0dheHZ5N09QbnFTZE1VdlNIcTUwZzA1MWYydnd3bDYtMU4tQTg4LUdlRHduVFZBRjRIR2R4TVM5bWhvSTZHdTFNeHNuV0t6YXhIZEF1cWx0dG1QSzg0Z1lQRWEzek55U250NFpLb2vSAbwBQVVfeXFMTk1BVjE0YTJ4bl9xc3VxVTdIdnJ0cElOcWRiZDkyUmlhUTFxc0tyWWFoUlpwaFBWLVBxM1A3U3dkWmRRdGZkbUIyUWRDa09wM1Z3bGlmUF8zZXRYVTFFT2todTY1NHRfdmJtTGMyU0gxa1FRZ0JWdEx5bkdoWmFDbk1seUQ1VGlGeWJXRnUxSzFqa011ODViMFgtQ1ZXZFB3MnplSG5oUktjczRTYWszTll6WnFzQnRKcjYwaUQ?oc=5",
+      "published_at": "2026-12-14T00:10:43+00:00"
     },
     {
       "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
@@ -1366,12 +1507,6 @@
       "published_at": "2026-12-11T00:53:00+00:00"
     },
     {
-      "title": "Gadi Eisenkot sworn in as Israel’s next prime minister",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
-      "published_at": "2026-12-10T21:44:43+00:00"
-    },
-    {
       "title": "Law firms Hogan Lovells Cadwalader and Cahill set to merge as hiring wars roil legal industry",
       "source": "Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWkRXdWRHM2ZWMFNzdnBvU0pQQ1B1NkNLcG5OTU1KTTNMdHh4UFUyQWk5SGdwdk9UNVpVaDFyLWd0dXN3UzlwWmNLUlBTaXdtTkV4MEFzU1Zld1FjWGFPcWZnUHcwNmVXV0RPT1ptNld6T1JIckNIY294OGFoTkJwY0g1T0E?oc=5",
@@ -1400,12 +1535,6 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS0VCVVNCdWtJdTE2VlBwVmF1c1dxMjJWSGY4NkVuLUVSMkw0N3lNVEYzSGdzUExwaU5QZDVFOVdXOUVJcktZVXVfQWtkTXVsaHlOem1nV1JjeGhrWGtLRThYV2hsRFh0Q1lnazh4NzRaMEZGYnZYdUdleEZjQWJvSUROX2xsRFFFeGxqNTl2UUQ3NXVNbktucQ?oc=5",
       "published_at": "2026-12-10T20:39:01+00:00"
-    },
-    {
-      "title": "Who is Israel’s new prime minister, Gadi Eisenkot?",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss",
-      "published_at": "2026-12-10T20:22:42+00:00"
     },
     {
       "title": "Gadi Eisenkot replaces Benjamin Netanyahu as Israel’s prime minister",
@@ -3998,41 +4127,116 @@
       "source": "Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRC1pbmw0S04yVGtzUkRuLUhnWGl1ejJHWW9DZXRoZW5ueC1pNFRVMTZOaXlGaDNkQUNjeFh6d1hUbm9hcVhGUEhfRVBIX3BHS1JtdUQ1REQ0YlRzZVVBRHJYVFBxT19WeEdGQXZKdFdpeTNDR2FHel93ZC1iZ1RPX3NmSlU?oc=5",
       "published_at": "2026-11-25T03:29:39+00:00"
-    },
-    {
-      "title": "Moment Chinese space mission lifts off with first Pakistan astronaut aboard",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/cmz74l0yzzvyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-25T03:28:37+00:00"
     }
   ],
   "context_checks": {
     "d994a9ffdbf8": {
       "version": 4,
       "query": "ai safety leaders",
-      "at": "2026-12-15T03:37:08.120995+00:00",
-      "stage": 2,
+      "at": "2026-12-15T04:32:08.003500+00:00",
+      "stage": 3,
       "matched": false,
       "exhausted": false,
-      "searched_days": 180
+      "searched_days": 365
     },
     "eba2cd0ed584": {
       "version": 4,
       "query": "wareham development sees safety",
-      "at": "2026-12-15T03:37:08.120995+00:00",
+      "at": "2026-12-15T04:32:08.003500+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "68b3cff5ac20": {
+      "version": 4,
+      "query": "colombia armed attack",
+      "at": "2026-12-15T04:32:08.003500+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "8d805055b2a0": {
+      "version": 4,
+      "query": "anthropic investor reportedly safety",
+      "at": "2026-12-15T04:32:08.003500+00:00",
       "stage": 2,
       "matched": false,
       "exhausted": false,
       "searched_days": 180
     },
-    "68b3cff5ac20": {
+    "bc7c6c5feaed": {
       "version": 4,
-      "query": "colombia armed attack",
-      "at": "2026-12-15T03:37:08.120995+00:00",
+      "query": "serbia explosion toll",
+      "at": "2026-12-15T04:32:08.003500+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "34cd873b402a": {
+      "version": 4,
+      "query": "china earthquake rescuers",
+      "at": "2026-12-15T04:32:08.003500+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "476d0bd2f451": {
+      "version": 4,
+      "query": "delhi indian morth",
+      "at": "2026-12-15T04:32:08.003500+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "abfd04f9a726": {
+      "version": 4,
+      "query": "serbia explosion mourns",
+      "at": "2026-12-15T04:32:08.003500+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "19b8703eff85": {
+      "version": 4,
+      "query": "bondi shooting surf",
+      "at": "2026-12-15T04:32:08.003500+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 438
+    },
+    "9c71bcffba09": {
+      "version": 4,
+      "query": "israel palestinians pm war strike",
+      "at": "2026-12-15T04:32:08.003500+00:00",
       "stage": 2,
       "matched": false,
       "exhausted": false,
       "searched_days": 180
+    },
+    "193c8f532a53": {
+      "version": 4,
+      "query": "aj bell hit",
+      "at": "2026-12-15T04:32:08.003500+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "2bc51ca83534": {
+      "version": 4,
+      "query": "trump israeli prime",
+      "at": "2026-12-15T04:32:08.003500+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
     },
     "0c2db2174a01": {
       "version": 4,
@@ -4043,24 +4247,6 @@
       "exhausted": false,
       "searched_days": 180
     },
-    "8d805055b2a0": {
-      "version": 4,
-      "query": "anthropic investor reportedly safety",
-      "at": "2026-12-15T03:37:08.120995+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "bc7c6c5feaed": {
-      "version": 4,
-      "query": "serbia explosion toll",
-      "at": "2026-12-15T03:37:08.120995+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 365
-    },
     "78828ce8b972": {
       "version": 4,
       "query": "smoke serbia explosion",
@@ -4069,33 +4255,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "34cd873b402a": {
-      "version": 4,
-      "query": "china earthquake rescuers",
-      "at": "2026-12-15T03:37:08.120995+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
-    },
-    "476d0bd2f451": {
-      "version": 4,
-      "query": "delhi indian morth",
-      "at": "2026-12-15T03:37:08.120995+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
-    },
-    "abfd04f9a726": {
-      "version": 4,
-      "query": "serbia explosion mourns",
-      "at": "2026-12-15T03:37:08.120995+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
     },
     "6a299ebb696a": {
       "version": 4,
@@ -4115,15 +4274,6 @@
       "exhausted": false,
       "searched_days": 30
     },
-    "19b8703eff85": {
-      "version": 4,
-      "query": "bondi shooting surf",
-      "at": "2026-12-15T02:41:48.965522+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 438
-    },
     "b9fa67410366": {
       "version": 4,
       "query": "peru el outbreak",
@@ -4139,15 +4289,6 @@
       "at": "2026-12-15T02:41:48.965522+00:00",
       "stage": 0,
       "matched": true,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "9c71bcffba09": {
-      "version": 4,
-      "query": "israel palestinians pm war strike",
-      "at": "2026-12-15T02:41:48.965522+00:00",
-      "stage": 1,
-      "matched": false,
       "exhausted": false,
       "searched_days": 30
     },
@@ -4175,15 +4316,6 @@
       "at": "2026-12-15T02:41:48.965522+00:00",
       "stage": 0,
       "matched": true,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "193c8f532a53": {
-      "version": 4,
-      "query": "aj bell hit",
-      "at": "2026-12-15T02:41:48.965522+00:00",
-      "stage": 1,
-      "matched": false,
       "exhausted": false,
       "searched_days": 30
     },
@@ -8497,15 +8629,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "d856f87c14b5": {
-      "version": 4,
-      "query": "indonesia flood dead",
-      "at": "2026-11-25T12:57:08.856806+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
     }
   }
 }
