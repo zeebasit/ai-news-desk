@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T21:17:13.357791+00:00",
+  "generated_at": "2026-12-15T22:12:08.214531+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -31,10 +31,6 @@
       "update_count": 6,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-15T11:07:05.572547+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-15T12:02:12.687187+00:00",
           "source_count": 1
@@ -77,6 +73,10 @@
         },
         {
           "at": "2026-12-15T21:17:13.357791+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-15T22:12:08.214531+00:00",
           "source_count": 1
         }
       ],
@@ -174,6 +174,10 @@
         {
           "at": "2026-12-15T21:17:13.357791+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-15T22:12:08.214531+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -182,6 +186,110 @@
         "search_query": "israel palestinians pm war strike",
         "search_days": 730,
         "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "a6d352055fd3",
+      "title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report",
+      "summary": "Anthropic rejects UK Parliament's second request for unredacted AI safety report The Decoder",
+      "image": "",
+      "category": "Tech",
+      "importance": "Major",
+      "background_only": false,
+      "score": 59.5,
+      "published_at": "2026-12-15T21:25:04+00:00",
+      "source_count": 3,
+      "reasons": [
+        "high-impact event",
+        "frontier AI safety development",
+        "rapid coverage growth"
+      ],
+      "sources": [
+        {
+          "name": "KarloBag.eu",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQkxBM3FRVzRTdjZTYzJoTVNhdmVGcEdpbUx2MlZuYk9DNUtjaVdMQ3pKcFJDSEJVQmh1eWMxdHppX29JbEJpdnh5T0JHcjNkY0pVVllEVDFfZFRKQXdMRWhzRnhRc1RONmN3LXRKVXp3T19OV0E5d3QwU1lqcnhPVGhhOXJBUkdyRTVBX2JEVUw2Tjd5c1N0MzYwQk1FUHBiVjRpRGlxV2JzMEh1SzFYdnlqcWJMZ2IycEdNMQ?oc=5",
+          "published_at": "2026-12-15T21:25:04+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZVVjcjdlSnFQSlFFR0lBX1g4cHBoNERWYklacmdiNldiTjRJQjVCOTVfakFka0llUzJoMFU3MnV2VVJVMWlzR2dwNXdOMVNvQ3hMVDlESUZfbGpwZno3SnhFLXdxOEQ1dzFBTlh6QjFLc1FFWURZMW5FS0doWlVlc2FFRE9yX0tPbkcybFN3bzdsRHk1ZUwyYndmSHdoSkdmUFJCQzl2WQ?oc=5",
+          "published_at": "2026-12-15T19:56:35+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeXpCY3NNdmt2M3ZoWjVQWnJneG4zU2R6S3ZUbVNyamZFOEJlUXpfRFBiQThQUnhQVmtBNEFVbkNaR3ZacS1UZ2pXa0JaekNhdzE5b1pWSHN0dmFtUDhIUWQtN2NzRzFzbFF6TzJBRERpdHJpSWhxek45RlotV0xvV3ExS015UUhzNmJCdVhNYnR2STFxazR2bXZVcUhKZWs5NkctdnVuZnFaQlZzb3dNMmxiQWdMWm1nRThOTTJuWE1xU28?oc=5",
+          "published_at": "2026-12-15T05:07:46+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZVVjcjdlSnFQSlFFR0lBX1g4cHBoNERWYklacmdiNldiTjRJQjVCOTVfakFka0llUzJoMFU3MnV2VVJVMWlzR2dwNXdOMVNvQ3hMVDlESUZfbGpwZno3SnhFLXdxOEQ1dzFBTlh6QjFLc1FFWURZMW5FS0doWlVlc2FFRE9yX0tPbkcybFN3bzdsRHk1ZUwyYndmSHdoSkdmUFJCQzl2WQ?oc=5",
+      "first_reported_at": "2026-12-15T05:07:46+00:00",
+      "update_count": 2,
+      "updated": true,
+      "coverage_momentum": {
+        "new_sources": 2,
+        "hours": 2.74,
+        "bonus": 6.0
+      },
+      "coverage_history": [
+        {
+          "at": "2026-12-15T12:02:12.687187+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-15T12:57:04.317792+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-15T13:52:14.734019+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-15T14:47:12.408368+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-15T15:42:29.374970+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-15T16:37:40.577487+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-15T17:32:18.535109+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-15T18:34:36.995994+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-15T19:27:37.882716+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-15T20:22:38.118503+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-15T21:17:13.357791+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-15T22:12:08.214531+00:00",
+          "source_count": 3
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "anthropic uk parliament safety",
+        "search_days": 730,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -224,7 +332,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbUFUWVhRTXJIRHZwZnNqUm1fV3dab3BSQmZzVU1HOC0tSHdiNVdjTnJzb0phM1ZGTmU1dDB6aS1UcXVTeHZTOFVZenhjWGRBLVJfdFhXS3hyeTVJcXhhN1JjWWQ3czlWX19FUXctUUxBZENqcTZpelM5d1FDOFQzRFdyRkJveVFwcTExYzRwbDdwenlfTXlkZlN0V3ZpZWZlSHl6R1VRenltWlJBeE13cGE2UG0xXzZMUG1V?oc=5",
       "first_reported_at": "2026-12-15T14:35:00+00:00",
       "update_count": 3,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-15T14:47:12.408368+00:00",
@@ -257,6 +365,10 @@
         {
           "at": "2026-12-15T21:17:13.357791+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-15T22:12:08.214531+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -264,7 +376,7 @@
         "coverage_from": null,
         "search_query": "nato patriot rtx",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -344,6 +456,10 @@
         {
           "at": "2026-12-15T21:17:13.357791+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-15T22:12:08.214531+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -413,6 +529,10 @@
         },
         {
           "at": "2026-12-15T21:17:13.357791+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-15T22:12:08.214531+00:00",
           "source_count": 1
         }
       ],
@@ -488,6 +608,10 @@
         {
           "at": "2026-12-15T21:17:13.357791+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-15T22:12:08.214531+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -528,10 +652,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-15T11:07:05.572547+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-15T12:02:12.687187+00:00",
           "source_count": 1
         },
@@ -573,6 +693,10 @@
         },
         {
           "at": "2026-12-15T21:17:13.357791+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-15T22:12:08.214531+00:00",
           "source_count": 1
         }
       ],
@@ -582,98 +706,6 @@
         "search_query": "wareham development sees safety",
         "search_days": 730,
         "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "a6d352055fd3",
-      "title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report",
-      "summary": "Anthropic rejects UK Parliament's second request for unredacted AI safety report The Decoder",
-      "image": "",
-      "category": "Tech",
-      "importance": "Major",
-      "background_only": false,
-      "score": 51.5,
-      "published_at": "2026-12-15T19:56:35+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "frontier AI safety development"
-      ],
-      "sources": [
-        {
-          "name": "The Decoder",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZVVjcjdlSnFQSlFFR0lBX1g4cHBoNERWYklacmdiNldiTjRJQjVCOTVfakFka0llUzJoMFU3MnV2VVJVMWlzR2dwNXdOMVNvQ3hMVDlESUZfbGpwZno3SnhFLXdxOEQ1dzFBTlh6QjFLc1FFWURZMW5FS0doWlVlc2FFRE9yX0tPbkcybFN3bzdsRHk1ZUwyYndmSHdoSkdmUFJCQzl2WQ?oc=5",
-          "published_at": "2026-12-15T19:56:35+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeXpCY3NNdmt2M3ZoWjVQWnJneG4zU2R6S3ZUbVNyamZFOEJlUXpfRFBiQThQUnhQVmtBNEFVbkNaR3ZacS1UZ2pXa0JaekNhdzE5b1pWSHN0dmFtUDhIUWQtN2NzRzFzbFF6TzJBRERpdHJpSWhxek45RlotV0xvV3ExS015UUhzNmJCdVhNYnR2STFxazR2bXZVcUhKZWs5NkctdnVuZnFaQlZzb3dNMmxiQWdMWm1nRThOTTJuWE1xU28?oc=5",
-          "published_at": "2026-12-15T05:07:46+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZVVjcjdlSnFQSlFFR0lBX1g4cHBoNERWYklacmdiNldiTjRJQjVCOTVfakFka0llUzJoMFU3MnV2VVJVMWlzR2dwNXdOMVNvQ3hMVDlESUZfbGpwZno3SnhFLXdxOEQ1dzFBTlh6QjFLc1FFWURZMW5FS0doWlVlc2FFRE9yX0tPbkcybFN3bzdsRHk1ZUwyYndmSHdoSkdmUFJCQzl2WQ?oc=5",
-      "first_reported_at": "2026-12-15T05:07:46+00:00",
-      "update_count": 1,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-15T11:07:05.572547+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-15T12:02:12.687187+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-15T12:57:04.317792+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-15T13:52:14.734019+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-15T14:47:12.408368+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-15T15:42:29.374970+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-15T16:37:40.577487+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-15T17:32:18.535109+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-15T18:34:36.995994+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-15T19:27:37.882716+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-15T20:22:38.118503+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-15T21:17:13.357791+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "anthropic uk parliament safety",
-        "search_days": 730,
-        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -711,6 +743,10 @@
         },
         {
           "at": "2026-12-15T21:17:13.357791+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-15T22:12:08.214531+00:00",
           "source_count": 1
         }
       ],
@@ -759,10 +795,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-15T11:07:05.572547+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-15T12:02:12.687187+00:00",
           "source_count": 1
         },
@@ -804,6 +836,10 @@
         },
         {
           "at": "2026-12-15T21:17:13.357791+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-15T22:12:08.214531+00:00",
           "source_count": 1
         }
       ],
@@ -851,10 +887,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-15T11:07:05.572547+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-15T12:02:12.687187+00:00",
           "source_count": 2
         },
@@ -896,6 +928,10 @@
         },
         {
           "at": "2026-12-15T21:17:13.357791+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-15T22:12:08.214531+00:00",
           "source_count": 2
         }
       ],
@@ -949,10 +985,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-15T11:07:05.572547+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-15T12:02:12.687187+00:00",
           "source_count": 2
         },
@@ -994,6 +1026,10 @@
         },
         {
           "at": "2026-12-15T21:17:13.357791+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-15T22:12:08.214531+00:00",
           "source_count": 3
         }
       ],
@@ -1054,10 +1090,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-15T11:07:05.572547+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-15T12:02:12.687187+00:00",
           "source_count": 2
         },
@@ -1099,6 +1131,10 @@
         },
         {
           "at": "2026-12-15T21:17:13.357791+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-15T22:12:08.214531+00:00",
           "source_count": 2
         }
       ],
@@ -1170,6 +1206,10 @@
         },
         {
           "at": "2026-12-15T21:17:13.357791+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-15T22:12:08.214531+00:00",
           "source_count": 2
         }
       ],
@@ -1251,6 +1291,10 @@
         {
           "at": "2026-12-15T21:17:13.357791+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-15T22:12:08.214531+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1315,6 +1359,10 @@
         {
           "at": "2026-12-15T21:17:13.357791+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-15T22:12:08.214531+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1322,7 +1370,7 @@
         "coverage_from": null,
         "search_query": "colombia explosion than",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -1335,7 +1383,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 38.9,
-      "published_at": "2026-12-15T17:38:11+00:00",
+      "published_at": "2026-12-15T21:32:38+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -1345,7 +1393,7 @@
         {
           "name": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-15T17:38:11+00:00",
+          "published_at": "2026-12-15T21:32:38+00:00",
           "paywalled": false
         },
         {
@@ -1357,8 +1405,8 @@
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80RzRsRGZjUlIzSk53MVRaSVc0eVc1ZEZsN2NtLUxJWG1ud0ZUZ1NtcHZCOFFIUWI2QTBCRlBEeHlESV9Jb0NTSFZ4cFhnTnZ6SVNybk9xckVuLVE?oc=5",
       "first_reported_at": "2026-12-15T16:33:17+00:00",
-      "update_count": 1,
-      "updated": false,
+      "update_count": 2,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-15T17:32:18.535109+00:00",
@@ -1378,6 +1426,10 @@
         },
         {
           "at": "2026-12-15T21:17:13.357791+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-15T22:12:08.214531+00:00",
           "source_count": 2
         }
       ],
@@ -1420,6 +1472,10 @@
       "coverage_history": [
         {
           "at": "2026-12-15T21:17:13.357791+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-15T22:12:08.214531+00:00",
           "source_count": 1
         }
       ],
@@ -4440,29 +4496,29 @@
     "a52652351170": {
       "version": 4,
       "query": "nato patriot rtx",
-      "at": "2026-12-15T21:17:13.357791+00:00",
-      "stage": 1,
+      "at": "2026-12-15T22:12:08.214531+00:00",
+      "stage": 2,
       "matched": false,
       "exhausted": false,
-      "searched_days": 30
+      "searched_days": 180
     },
     "a6d352055fd3": {
       "version": 4,
       "query": "anthropic uk parliament safety",
-      "at": "2026-12-15T21:17:13.357791+00:00",
-      "stage": 2,
+      "at": "2026-12-15T22:12:08.214531+00:00",
+      "stage": 3,
       "matched": false,
       "exhausted": false,
-      "searched_days": 180
+      "searched_days": 365
     },
     "f09188ae713b": {
       "version": 4,
       "query": "colombia explosion than",
-      "at": "2026-12-15T21:17:13.357791+00:00",
-      "stage": 2,
+      "at": "2026-12-15T22:12:08.214531+00:00",
+      "stage": 3,
       "matched": false,
       "exhausted": false,
-      "searched_days": 180
+      "searched_days": 365
     },
     "7a1e1b862265": {
       "version": 4,
