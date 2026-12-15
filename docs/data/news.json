@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T11:07:05.572547+00:00",
+  "generated_at": "2026-12-15T12:02:12.687187+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -74,6 +74,10 @@
         {
           "at": "2026-12-15T11:07:05.572547+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-15T12:02:12.687187+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -99,6 +103,49 @@
       }
     },
     {
+      "id": "9c71bcffba09",
+      "title": "Israel kills 29 Palestinians under new PM; Democrats punt on war funding; Saudi strike on hospital in Yemen kills 7",
+      "summary": "Israel kills 29 Palestinians under new PM; Democrats punt on war funding; Saudi strike on hospital in Yemen kills 7 Drop Site News",
+      "image": "",
+      "category": "Middle East",
+      "importance": "Major",
+      "background_only": false,
+      "score": 59.8,
+      "published_at": "2026-12-14T15:10:15+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "reported fatalities",
+        "mass-casualty attack"
+      ],
+      "sources": [
+        {
+          "name": "Drop Site News",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdmZybGM1TFFzeUFnbGRaSlFkZHZQTnNxLW9RcjlhOEpYLS1fS1o1MzhCNUVjY0JRUWRXb0VMOEllSUg2cXV6bUlaWG5KdGliWXFpUTdFX0ttOEpaZVhZOE12ZFpvWXNmWUxiNGQ2YXZESVBrR3dBMUdfVThLQWQxb2wwRHI2OWxOYWhSY2ZETU10WVRrMXloUVF6Z3p2dUhBdjZHRUVFdU8tbEctY1A2Rk1RVXNiSWJhdkE?oc=5",
+          "published_at": "2026-12-14T15:10:15+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdmZybGM1TFFzeUFnbGRaSlFkZHZQTnNxLW9RcjlhOEpYLS1fS1o1MzhCNUVjY0JRUWRXb0VMOEllSUg2cXV6bUlaWG5KdGliWXFpUTdFX0ttOEpaZVhZOE12ZFpvWXNmWUxiNGQ2YXZESVBrR3dBMUdfVThLQWQxb2wwRHI2OWxOYWhSY2ZETU10WVRrMXloUVF6Z3p2dUhBdjZHRUVFdU8tbEctY1A2Rk1RVXNiSWJhdkE?oc=5",
+      "first_reported_at": "2026-12-14T15:10:15+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-15T12:02:12.687187+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "israel palestinians pm war strike",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
       "id": "b1a694f19c5c",
       "title": "China: 61 dead in earthquake in Gansu, state media report",
       "summary": "China: 61 dead in earthquake in Gansu, state media report BBC",
@@ -107,12 +154,13 @@
       "importance": "Major",
       "background_only": false,
       "score": 58.1,
-      "published_at": "2026-12-15T09:26:29+00:00",
-      "source_count": 3,
+      "published_at": "2026-12-15T11:48:45+00:00",
+      "source_count": 4,
       "reasons": [
         "high-impact event",
         "reported fatalities",
-        "2 trusted sources"
+        "2 trusted sources",
+        "3 trusted sources"
       ],
       "sources": [
         {
@@ -129,19 +177,29 @@
         },
         {
           "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWEhsQ1dSbkdYOE1GV0ZnVTZVcDUyd2RjcUsza3ZmMWJ5dG9Kd3N5c0FmdFdRNFBLV2NKbldXT3FBQ2lKWEgwaXVyazhtVDB1RDJJUTcxTTlPUE1yTzMwc25QR1Rra3drOGpLd2U2Nm56UUM0YW5EUkp4eEhzRkIyMm42MkNKVFZtcDNrT0RwT2tBZUZJ?oc=5",
-          "published_at": "2026-12-15T07:18:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUW9TYWhnLU5JSF9KVXZFY3c4VTJNUm1qY3M4b19tRnNrcThDQlI2ZHZ5NmFEM3Vid3hEaTNJdkFMcXB5a1NpdmRLbjR0Y3NheGIzLVV4TnBwdDIxM25lNldFdWw0Y3NjVG1mLTZtZ2djSXJDd085OTN4MHFzS3FOeXZOd1o3WGRxQlE?oc=5",
+          "published_at": "2026-12-15T02:40:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2c5MFV1QzhIektpejJhSUhwNEdXUjdfcDJqaDNLcHZvbkNKczR1Q3hzbWRyUGI3SFM3THpsczZiamt4QXdVUGJPbXBEeUVkclBZaHFLdUJjMFR0d3BSRlItdkdHNFVjUEtUZVdCajFCbm5IMnAzV3htRVEzLVVIVGRqTVFueF9xSksyc3BJeXJIWHFYcVNDYkRNeGg5MWdiSU9jMnNrSlNjWlZSdVdWZ2F3?oc=5",
+          "published_at": "2026-12-15T00:46:21+00:00",
           "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00YjhhZzNsMVg4eTdZMGVhandvVzItOXJkeGRlYTJsX3Bpc1JlU3JVZW5ZZy1VeDFOempZLUt5cEZnVXB0RnkxM2RRemhZV1J6SlQ3NXJKUlh4ajA?oc=5",
       "first_reported_at": "2026-12-15T09:26:29+00:00",
-      "update_count": 0,
-      "updated": false,
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-15T11:07:05.572547+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-15T12:02:12.687187+00:00",
+          "source_count": 4
         }
       ],
       "context": {
@@ -149,50 +207,81 @@
         "coverage_from": null,
         "search_query": "china gansu earthquake",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
     {
-      "id": "d994a9ffdbf8",
-      "title": "World leaders raise AI safety concerns at G20, warn of cyber threats, potential \"catastrophe\"",
-      "summary": "World leaders raise AI safety concerns at G20, warn of cyber threats, potential \"catastrophe\" ANI News",
+      "id": "6b95c6ab653e",
+      "title": "AstraZeneca strikes $11 billion deal for obesity drugmaker Rhythm",
+      "summary": "AstraZeneca strikes $11 billion deal for obesity drugmaker Rhythm Reuters",
       "image": "",
-      "category": "Tech",
+      "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 55.9,
-      "published_at": "2026-12-14T20:15:00+00:00",
-      "source_count": 1,
+      "score": 55.1,
+      "published_at": "2026-12-15T11:38:42+00:00",
+      "source_count": 3,
       "reasons": [
-        "high-impact event",
-        "frontier AI safety development"
+        "major transaction",
+        "3 trusted sources",
+        "rapid cross-source coverage",
+        "corroborated transaction impact"
       ],
       "sources": [
         {
-          "name": "ANI News",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNDVNVkFyNWVwSzZaNG5kcGJXZFRhLUw1QUJDS1l6cGRSQUI1TGVPOWtLWXhJSll3YVBZTENzczRzbjNNY2FlaWZsemtoWHhIbFoxN09GUEIya0I2cTN2VVJtUk9IT1FWVWk2bmV2TXpVeEdFVFFvdHg0X1pxZGRhNU1CclozcVJ3ekpjanVQaENLODBzZzZydVhoLUpTNTVDU1NBS1piWWl1OTA3XzdWVUxWbEVnVWgzRkZBRFQ5dHpVUTNNR1ppTEhTWWFwV2s4cndFVWtHdng?oc=5",
-          "published_at": "2026-12-14T20:15:00+00:00",
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV3UzRDE4UjUzeWcyVzBhcDQ5QWhLcXFjV2s2cTAwWDdIakhjenV2clJ4YjBtX3FobDViX1VwZE1LSGtGR3hPSU1PcDhyZjdadHJuc0ZSOU5RdXRHSGhTODhRcm1xMVZzb0toSW4tbmF3WmxVVi1Ib1hvZFBxSU92aHUxMUI3N1BhQ3JzNEFoTVRIdENWSEd4LU9pbzdKVEw4T05aS2dWaGN5bmg0dHE1ZVpoVk94WnM?oc=5",
+          "published_at": "2026-12-15T11:38:42+00:00",
           "paywalled": false
+        },
+        {
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORjBYSmRKQmpzS3NTQWJrOFhyREU5RFVIUXlQSXpTQ2UwR2U3YnVLVDRPMHVBa0ducDFJc3lKVmZYZXoxMGJpeEl5QVZ5R1hzaWlhSnU2Zi1FRlZISkJQRldycU5LYm9nM0RGUHhuSm10ODhXLVVjS3VnVjhtRTk4YnpxM0FENDRMdm9FT2Qydm05UFZKUXV1OWs5RU1SSlRfR1JUQnRWQ01xbzkwNE5J?oc=5",
+          "published_at": "2026-12-15T10:14:06+00:00",
+          "paywalled": true
+        },
+        {
+          "name": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORmRtbkpLazNVZnNVbG9QS2huUE9KMjVXdnVTY2MwVF9yZkh6QmNHWDNqZlAxT2NnWEY5OUVGR3N6MC1OUEtIdm5XdHBlOFpySm0tTlNneTFRaFZoTTlTbk54bmVRN1VWWnUyRlFmTXJNNmYxSmF4Ykhoc1IzMlNhTEZFbmg?oc=5",
+          "published_at": "2026-12-15T07:19:04+00:00",
+          "paywalled": true
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNDVNVkFyNWVwSzZaNG5kcGJXZFRhLUw1QUJDS1l6cGRSQUI1TGVPOWtLWXhJSll3YVBZTENzczRzbjNNY2FlaWZsemtoWHhIbFoxN09GUEIya0I2cTN2VVJtUk9IT1FWVWk2bmV2TXpVeEdFVFFvdHg0X1pxZGRhNU1CclozcVJ3ekpjanVQaENLODBzZzZydVhoLUpTNTVDU1NBS1piWWl1OTA3XzdWVUxWbEVnVWgzRkZBRFQ5dHpVUTNNR1ppTEhTWWFwV2s4cndFVWtHdng?oc=5",
-      "first_reported_at": "2026-12-14T20:15:00+00:00",
-      "update_count": 0,
-      "updated": false,
+      "lead_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV3UzRDE4UjUzeWcyVzBhcDQ5QWhLcXFjV2s2cTAwWDdIakhjenV2clJ4YjBtX3FobDViX1VwZE1LSGtGR3hPSU1PcDhyZjdadHJuc0ZSOU5RdXRHSGhTODhRcm1xMVZzb0toSW4tbmF3WmxVVi1Ib1hvZFBxSU92aHUxMUI3N1BhQ3JzNEFoTVRIdENWSEd4LU9pbzdKVEw4T05aS2dWaGN5bmg0dHE1ZVpoVk94WnM?oc=5",
+      "first_reported_at": "2026-12-15T10:24:44+00:00",
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-15T11:07:05.572547+00:00",
-          "source_count": 1
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-15T12:02:12.687187+00:00",
+          "source_count": 3
         }
       ],
       "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "ai safety leaders",
+        "earlier_reporting": [
+          {
+            "title": "AstraZeneca nears $10bn deal to buy rare disease biotech Rhythm",
+            "source": "Financial Times",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQXBDME1nRWkwb2N3RE0ySGZFMFl3ZUgzNDVSVXlQUUN6N1hBUU1CZENRTU8wVlBCX2JYV2JxVjFlVTBHZEFYVHhMQkZCVWFkT2paQnNkSURJMDM3TWN4VXNqNzZ4YVFMNmpQUWRjUWFlMElnR3dMeWN0LVR6dl9PTFZwZy0?oc=5",
+            "published_at": "2026-12-13T05:12:17+00:00"
+          },
+          {
+            "title": "AstraZeneca Nears $10.5 Billion Deal for Obesity Drugmaker Rhythm, Report Says",
+            "source": "Bloomberg",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdFFFMUNoRlJ3YkoxRUQ3dlBCalNUcDZQdVhTbk4zU0E1RmZfWmdZb2ZYYTVLNndaZ1NNTlJoX0xWSXJpbm16OE1TQTJ3MkR3YjlEWm5aLWZmX25XbjA2RGJJbVdqQ084eHFjZ3BxbmVxckNlMVlQblJFVmFKSjNiTjVWNTkzd0E1aHR0dXA3VDBoa3hpRzhpUTI3bU9KaU1FcmxleEcyOXdfTjJUYnc?oc=5",
+            "published_at": "2026-12-14T09:04:33+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-13T05:12:17+00:00",
+        "search_query": "astrazeneca rhythm strikes",
         "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
+        "searched_days": 30,
+        "search_status": "matched"
       }
     },
     {
@@ -266,6 +355,10 @@
         {
           "at": "2026-12-15T11:07:05.572547+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-15T12:02:12.687187+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -275,75 +368,6 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
-      }
-    },
-    {
-      "id": "6b95c6ab653e",
-      "title": "AstraZeneca to buy obesity drugmaker Rhythm in $11.2 billion deal",
-      "summary": "AstraZeneca to buy obesity drugmaker Rhythm in $11.2 billion deal Reuters",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 54.9,
-      "published_at": "2026-12-15T10:24:44+00:00",
-      "source_count": 3,
-      "reasons": [
-        "major transaction",
-        "3 trusted sources",
-        "rapid cross-source coverage",
-        "corroborated transaction impact"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV3UzRDE4UjUzeWcyVzBhcDQ5QWhLcXFjV2s2cTAwWDdIakhjenV2clJ4YjBtX3FobDViX1VwZE1LSGtGR3hPSU1PcDhyZjdadHJuc0ZSOU5RdXRHSGhTODhRcm1xMVZzb0toSW4tbmF3WmxVVi1Ib1hvZFBxSU92aHUxMUI3N1BhQ3JzNEFoTVRIdENWSEd4LU9pbzdKVEw4T05aS2dWaGN5bmg0dHE1ZVpoVk94WnM?oc=5",
-          "published_at": "2026-12-15T10:24:44+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORjBYSmRKQmpzS3NTQWJrOFhyREU5RFVIUXlQSXpTQ2UwR2U3YnVLVDRPMHVBa0ducDFJc3lKVmZYZXoxMGJpeEl5QVZ5R1hzaWlhSnU2Zi1FRlZISkJQRldycU5LYm9nM0RGUHhuSm10ODhXLVVjS3VnVjhtRTk4YnpxM0FENDRMdm9FT2Qydm05UFZKUXV1OWs5RU1SSlRfR1JUQnRWQ01xbzkwNE5J?oc=5",
-          "published_at": "2026-12-15T10:14:06+00:00",
-          "paywalled": true
-        },
-        {
-          "name": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORmRtbkpLazNVZnNVbG9QS2huUE9KMjVXdnVTY2MwVF9yZkh6QmNHWDNqZlAxT2NnWEY5OUVGR3N6MC1OUEtIdm5XdHBlOFpySm0tTlNneTFRaFZoTTlTbk54bmVRN1VWWnUyRlFmTXJNNmYxSmF4Ykhoc1IzMlNhTEZFbmg?oc=5",
-          "published_at": "2026-12-15T07:19:04+00:00",
-          "paywalled": true
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV3UzRDE4UjUzeWcyVzBhcDQ5QWhLcXFjV2s2cTAwWDdIakhjenV2clJ4YjBtX3FobDViX1VwZE1LSGtGR3hPSU1PcDhyZjdadHJuc0ZSOU5RdXRHSGhTODhRcm1xMVZzb0toSW4tbmF3WmxVVi1Ib1hvZFBxSU92aHUxMUI3N1BhQ3JzNEFoTVRIdENWSEd4LU9pbzdKVEw4T05aS2dWaGN5bmg0dHE1ZVpoVk94WnM?oc=5",
-      "first_reported_at": "2026-12-15T10:24:44+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-15T11:07:05.572547+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "AstraZeneca nears $10bn deal to buy rare disease biotech Rhythm",
-            "source": "Financial Times",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQXBDME1nRWkwb2N3RE0ySGZFMFl3ZUgzNDVSVXlQUUN6N1hBUU1CZENRTU8wVlBCX2JYV2JxVjFlVTBHZEFYVHhMQkZCVWFkT2paQnNkSURJMDM3TWN4VXNqNzZ4YVFMNmpQUWRjUWFlMElnR3dMeWN0LVR6dl9PTFZwZy0?oc=5",
-            "published_at": "2026-12-13T05:12:17+00:00"
-          },
-          {
-            "title": "AstraZeneca Nears $10.5 Billion Deal for Obesity Drugmaker Rhythm, Report Says",
-            "source": "Bloomberg",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdFFFMUNoRlJ3YkoxRUQ3dlBCalNUcDZQdVhTbk4zU0E1RmZfWmdZb2ZYYTVLNndaZ1NNTlJoX0xWSXJpbm16OE1TQTJ3MkR3YjlEWm5aLWZmX25XbjA2RGJJbVdqQ084eHFjZ3BxbmVxckNlMVlQblJFVmFKSjNiTjVWNTkzd0E1aHR0dXA3VDBoa3hpRzhpUTI3bU9KaU1FcmxleEcyOXdfTjJUYnc?oc=5",
-            "published_at": "2026-12-14T09:04:33+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-13T05:12:17+00:00",
-        "search_query": "astrazeneca rhythm buy",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "matched"
       }
     },
     {
@@ -378,6 +402,10 @@
         {
           "at": "2026-12-15T11:07:05.572547+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-15T12:02:12.687187+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -392,7 +420,7 @@
         "coverage_from": "2026-12-12T06:51:55+00:00",
         "search_query": "serbian explosion injured",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "matched"
       }
     },
@@ -467,6 +495,10 @@
         {
           "at": "2026-12-15T11:07:05.572547+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-15T12:02:12.687187+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -494,7 +526,7 @@
       "importance": "Major",
       "background_only": false,
       "score": 52.2,
-      "published_at": "2026-12-15T07:15:00+00:00",
+      "published_at": "2026-12-15T10:42:52+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -517,8 +549,8 @@
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNV3JGZzdlbW1DcDVkUU5yVGE2OW9ZZEQwRGVTYmNlTUNaR3FjZ2wxWThGRld6UDZCRGYxdm0wbFZkelpJLXdrcTIyeDNDWmVxc09nNkZkOWo4VnUzWnFwMFFoeEZDaUswZXNVVDdUc2lrNXVrQzkwSnFLUThwYld6ZEN5RmFralBTRnhHcFNFemVMRVIxa2t0SW5hOTdXX3FTY0kzcWlnNDV6UVVBUjJBUm1SSGxjYmttemlZa2o1ODNxNndvRnY4NUJZNDdDT1li?oc=5",
       "first_reported_at": "2026-12-15T07:15:00+00:00",
-      "update_count": 1,
-      "updated": false,
+      "update_count": 2,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-15T07:27:17.656313+00:00",
@@ -538,6 +570,10 @@
         },
         {
           "at": "2026-12-15T11:07:05.572547+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-15T12:02:12.687187+00:00",
           "source_count": 2
         }
       ],
@@ -628,6 +664,10 @@
         {
           "at": "2026-12-15T11:07:05.572547+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-15T12:02:12.687187+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -711,6 +751,10 @@
         {
           "at": "2026-12-15T11:07:05.572547+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-15T12:02:12.687187+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -764,6 +808,10 @@
         },
         {
           "at": "2026-12-15T11:07:05.572547+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-15T12:02:12.687187+00:00",
           "source_count": 1
         }
       ],
@@ -825,6 +873,10 @@
         },
         {
           "at": "2026-12-15T11:07:05.572547+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-15T12:02:12.687187+00:00",
           "source_count": 1
         }
       ],
@@ -914,6 +966,10 @@
         {
           "at": "2026-12-15T11:07:05.572547+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-15T12:02:12.687187+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -929,101 +985,6 @@
         "search_query": "trump media merger",
         "search_days": 730,
         "searched_days": 30,
-        "search_status": "matched"
-      }
-    },
-    {
-      "id": "0c2db2174a01",
-      "title": "Russia announces 3 holiday ceasefires in Ukraine, warning it will respond if Kyiv fights on",
-      "summary": "Russia announces 3 holiday ceasefires in Ukraine, warning it will respond if Kyiv fights on AP News",
-      "image": "",
-      "category": "Europe/UK",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 41.2,
-      "published_at": "2026-12-14T18:55:00+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSVdpRzFIWFd4ZGZKNDFaeE10WGR2djlvZDYyWlhEdkVnT2hhdTF3RG5uMFJnMDA0YU1QZ1k4cXNKU0xYVTAxbHIzZEJzeTFJQV9qVFAxSk1ad21xREpvNjFBejVHZXhFNUtJaGktRWY1eDFMV3ZXQjJ4OHFOak1FbHc2MHBqUHZTX29FdTlfQzFka0pvczFPS3VLa2F6ZXVvZmI2elExWDY?oc=5",
-          "published_at": "2026-12-14T18:55:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-14T16:23:19+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSVdpRzFIWFd4ZGZKNDFaeE10WGR2djlvZDYyWlhEdkVnT2hhdTF3RG5uMFJnMDA0YU1QZ1k4cXNKU0xYVTAxbHIzZEJzeTFJQV9qVFAxSk1ad21xREpvNjFBejVHZXhFNUtJaGktRWY1eDFMV3ZXQjJ4OHFOak1FbHc2MHBqUHZTX29FdTlfQzFka0pvczFPS3VLa2F6ZXVvZmI2elExWDY?oc=5",
-      "first_reported_at": "2026-12-14T18:55:00+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-15T02:41:48.965522+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-15T03:37:08.120995+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-15T04:32:08.003500+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-15T05:27:08.908952+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-15T05:38:03.918277+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-15T06:32:14.152038+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-15T07:27:17.656313+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-15T08:22:12.991764+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-15T09:17:18.195134+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-15T10:12:12.257908+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-15T11:07:05.572547+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRVJKcTJpWW5nSkFWaGpIOThTSTVQZm9WNDdneDNGLXh4dHp6T2VmNGQyT2JnR096dEFkc3Rva1pQdVYwMWxDNkk5dHBKd0RGS1ZRRVBvZEVsbFhqcUg1aGFMWkVUbzZzZW12WFBPbGlwYVpFM1VQbFczV3RFYW9rZFQxa3IxdzJZNDdGRm93dFpPcG9tY2Q0TNIBngFBVV95cUxNOERtbWRmU19yM0FFckhTakYzb2FXV0VMcFhmNl84djVIUkJod2xDOG9kYjBUc01FWlQ2Zl83YWpJRzdYSGp6dUNBZXh0c2JqVE9YZE9VOHhfMTJmM2RaSXhGb3Y2VXFyWnRiWnNNNXlyenFsaWFFcVBrQndwV1RlZVBrSlVtS2JIUzBGSTViclhiTEJGZUVhblJqY2VGZw?oc=5",
-            "published_at": "2026-12-12T12:17:15+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-12T12:17:15+00:00",
-        "search_query": "russia ukraine kyiv",
-        "search_days": 730,
-        "searched_days": 180,
         "search_status": "matched"
       }
     },
@@ -1104,6 +1065,10 @@
         {
           "at": "2026-12-15T11:07:05.572547+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-15T12:02:12.687187+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1125,152 +1090,6 @@
         "search_query": "uk russia june cyberattack",
         "search_days": 730,
         "searched_days": 730,
-        "search_status": "matched"
-      }
-    },
-    {
-      "id": "65706d9155d8",
-      "title": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza",
-      "summary": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza Reuters",
-      "image": "",
-      "category": "Middle East",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 40.2,
-      "published_at": "2026-12-12T11:33:08+00:00",
-      "source_count": 1,
-      "reasons": [
-        "reported fatalities",
-        "mass-casualty attack"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPejM5ZXEweEVCZTQtQXhlZ2o0ZmpjeUhSUlZWeGh6aGtjLVJKTldZeWdWZE9yTGE3T0lVOE54UC00WlkwbThzRFhyNENnb29kODFuT1NraXJUZzkyRGtxZGNTbHZlWmdhZ3djN1dmWkxKQ2pod0M0d0tuWUZoYVB1NndPck1nNlctQWpPcGtNU2hMLUZSNDE1NTE1Rmdnb0Mwb29lb0cxU1hwb2xjZWRwTXF0RkY0Y0J3LTVORw?oc=5",
-          "published_at": "2026-12-12T11:33:08+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPejM5ZXEweEVCZTQtQXhlZ2o0ZmpjeUhSUlZWeGh6aGtjLVJKTldZeWdWZE9yTGE3T0lVOE54UC00WlkwbThzRFhyNENnb29kODFuT1NraXJUZzkyRGtxZGNTbHZlWmdhZ3djN1dmWkxKQ2pod0M0d0tuWUZoYVB1NndPck1nNlctQWpPcGtNU2hMLUZSNDE1NTE1Rmdnb0Mwb29lb0cxU1hwb2xjZWRwTXF0RkY0Y0J3LTVORw?oc=5",
-      "first_reported_at": "2026-12-12T11:33:08+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-15T09:17:18.195134+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-15T10:12:12.257908+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-15T11:07:05.572547+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Hamas political official and wife among eight Palestinians killed in Israeli strikes on Gaza",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBReW0xZTZRMzhzVFBvZjVTZW40b2hRZTJOb1ZTLVByTGVMMlZQTHhVYkw1LU5oYThyd0RnTUg1RHJ1V3dlOC1ncEhvSkNQcU84WlBfS21kU25UX0E?oc=5",
-            "published_at": "2026-11-26T08:00:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-11-26T08:00:00+00:00",
-        "search_query": "palestinian israeli gaza",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "matched"
-      }
-    },
-    {
-      "id": "efd69aa979f4",
-      "title": "India and US sign $500bn trade deal",
-      "summary": "Donald Trump and Narendra Modi have overseen the signing of a major trade deal.",
-      "image": "",
-      "category": "World",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 39.2,
-      "published_at": "2026-12-15T04:58:19+00:00",
-      "source_count": 2,
-      "reasons": [
-        "major transaction",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3dWdrb3dxQzBHLTlvNlh5MW1DbFRURS0xRTVCWlRsTWRaNDhkb0ZnOWZZQU5KMHdiTEZOVk1LSHBQSWFnTS1NSHlENVNtcHpKWmJlX2piSWVtWTFCaDdTWnB1WmxtMks1UTF5Ul8wdjJhbUJxQ2RJa3ZIamU?oc=5",
-          "published_at": "2026-12-14T22:44:15+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss",
-          "published_at": "2026-12-15T04:58:19+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss",
-      "first_reported_at": "2026-12-15T04:58:19+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-15T05:27:08.908952+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-15T05:38:03.918277+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-15T06:32:14.152038+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-15T07:27:17.656313+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-15T08:22:12.991764+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-15T09:17:18.195134+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-15T10:12:12.257908+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-15T11:07:05.572547+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Watch US Signs $500 Billion Trade Deal With India at G20",
-            "source": "Bloomberg",
-            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcFhCOXYzWkNHQXIwMzMzOHBIVGNwS3pUMnRJeUU4RjJiSHJuYlFWakVlbTBIU2RGa2NRY3JZSDBSSldtNFVXcEJXM1hHZmxZZUp1bGFBdnpQY1BlWUZaVG9SdzBJQkVPc0hyZDkyQVo0TUp0d0IwMXJ1eXd3YnBOSTJEc0NqeXlXejNwU0xVQjU2THpHOTUxbG5hZlFoa0Z5MXNDa01aZw?oc=5",
-            "published_at": "2026-12-14T00:00:00+00:00"
-          },
-          {
-            "title": "Trump says he will sign trade deal with India at G20",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNE13Y3JFN2pJUzRfNUVUa2lpazNWT0RGTmVWZnV5Y3ZuQ21qeEdfS1MybXhrNjM0WU1CT2Z6RXVJQmVGbExocks2RXFGOER6SkxSd1R0aXhJdlNQTEhWVmFlNjFIaVVib1hDbHh1TWx0ekVFMGJ2UEdPMUxVc0Yxb0FkOUwzeGhua1pzNHNYcHdPektHcUFFaGE3aXBkQQ?oc=5",
-            "published_at": "2026-12-14T19:44:20+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-14T00:00:00+00:00",
-        "search_query": "india us sign",
-        "search_days": 730,
-        "searched_days": 30,
         "search_status": "matched"
       }
     },
@@ -1322,6 +1141,10 @@
         },
         {
           "at": "2026-12-15T11:07:05.572547+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-15T12:02:12.687187+00:00",
           "source_count": 2
         }
       ],
@@ -1398,12 +1221,6 @@
       "published_at": "2026-12-09T11:00:00+00:00"
     },
     {
-      "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRVJKcTJpWW5nSkFWaGpIOThTSTVQZm9WNDdneDNGLXh4dHp6T2VmNGQyT2JnR096dEFkc3Rva1pQdVYwMWxDNkk5dHBKd0RGS1ZRRVBvZEVsbFhqcUg1aGFMWkVUbzZzZW12WFBPbGlwYVpFM1VQbFczV3RFYW9rZFQxa3IxdzJZNDdGRm93dFpPcG9tY2Q0TNIBngFBVV95cUxNOERtbWRmU19yM0FFckhTakYzb2FXV0VMcFhmNl84djVIUkJod2xDOG9kYjBUc01FWlQ2Zl83YWpJRzdYSGp6dUNBZXh0c2JqVE9YZE9VOHhfMTJmM2RaSXhGb3Y2VXFyWnRiWnNNNXlyenFsaWFFcVBrQndwV1RlZVBrSlVtS2JIUzBGSTViclhiTEJGZUVhblJqY2VGZw?oc=5",
-      "published_at": "2026-12-12T12:17:15+00:00"
-    },
-    {
       "title": "UK Accuses Russia’s FSB of Cyberattack on Energy Sector",
       "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdWpfZHQzOHdLdXNCcG13al9vWXc4QUk5bGg5d1hDck5YRU81ZXFJV1NBUkRWVVJiaTNLRThpYTNvRWNOVFY4VTV4OTg0ZnZiandDSWJhYldYZkVTZHFyMm9QSVU3SEhqS25ReUkyOFpha3pmNHNqTU1OYWZCb3JWelg0QkNrRVlGVEdvLXlXYUxETWR2RXdpTTUydy1ucVRFeFFwTVd2UHEtUQ?oc=5",
@@ -1416,28 +1233,10 @@
       "published_at": "2026-12-14T09:59:57+00:00"
     },
     {
-      "title": "Hamas political official and wife among eight Palestinians killed in Israeli strikes on Gaza",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBReW0xZTZRMzhzVFBvZjVTZW40b2hRZTJOb1ZTLVByTGVMMlZQTHhVYkw1LU5oYThyd0RnTUg1RHJ1V3dlOC1ncEhvSkNQcU84WlBfS21kU25UX0E?oc=5",
-      "published_at": "2026-11-26T08:00:00+00:00"
-    },
-    {
-      "title": "Watch US Signs $500 Billion Trade Deal With India at G20",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcFhCOXYzWkNHQXIwMzMzOHBIVGNwS3pUMnRJeUU4RjJiSHJuYlFWakVlbTBIU2RGa2NRY3JZSDBSSldtNFVXcEJXM1hHZmxZZUp1bGFBdnpQY1BlWUZaVG9SdzBJQkVPc0hyZDkyQVo0TUp0d0IwMXJ1eXd3YnBOSTJEc0NqeXlXejNwU0xVQjU2THpHOTUxbG5hZlFoa0Z5MXNDa01aZw?oc=5",
-      "published_at": "2026-12-14T00:00:00+00:00"
-    },
-    {
-      "title": "Trump says he will sign trade deal with India at G20",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNE13Y3JFN2pJUzRfNUVUa2lpazNWT0RGTmVWZnV5Y3ZuQ21qeEdfS1MybXhrNjM0WU1CT2Z6RXVJQmVGbExocks2RXFGOER6SkxSd1R0aXhJdlNQTEhWVmFlNjFIaVVib1hDbHh1TWx0ekVFMGJ2UEdPMUxVc0Yxb0FkOUwzeGhua1pzNHNYcHdPektHcUFFaGE3aXBkQQ?oc=5",
-      "published_at": "2026-12-14T19:44:20+00:00"
-    },
-    {
-      "title": "AstraZeneca to buy obesity drugmaker Rhythm in $11.2 billion deal",
+      "title": "AstraZeneca strikes $11 billion deal for obesity drugmaker Rhythm",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV3UzRDE4UjUzeWcyVzBhcDQ5QWhLcXFjV2s2cTAwWDdIakhjenV2clJ4YjBtX3FobDViX1VwZE1LSGtGR3hPSU1PcDhyZjdadHJuc0ZSOU5RdXRHSGhTODhRcm1xMVZzb0toSW4tbmF3WmxVVi1Ib1hvZFBxSU92aHUxMUI3N1BhQ3JzNEFoTVRIdENWSEd4LU9pbzdKVEw4T05aS2dWaGN5bmg0dHE1ZVpoVk94WnM?oc=5",
-      "published_at": "2026-12-15T10:24:44+00:00"
+      "published_at": "2026-12-15T11:38:42+00:00"
     },
     {
       "title": "Norway provides NOK 200 million to strengthen nuclear safety and security in Ukraine",
@@ -1486,6 +1285,12 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYm9BWEJoNEhTQncxWWlHMVFXSjVobWphMzRIbkZ1YnptWHpuM0VqQ1BFaDAtQUFnWllzRTdDdmlFUEwtSWhfM2JheVhSMmRDNG9HYnZQTHZVUlFDLVg0NWQwQ2hTam9kQnVyMXlvRFF6S1pGbWdzREllZFR2Y3AwS3g4YjNhNWY3QUtLUEZ1SkszLUo5dE5wTWpsYnlnVm81TVBSXy1uMnlrOWxWM29RaUhJSWRfVHRnWVk2WEIzXzVKcU5mNTZyRDVEM1A?oc=5",
       "published_at": "2026-12-14T20:17:43+00:00"
+    },
+    {
+      "title": "Trump says he will sign trade deal with India at G20",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNE13Y3JFN2pJUzRfNUVUa2lpazNWT0RGTmVWZnV5Y3ZuQ21qeEdfS1MybXhrNjM0WU1CT2Z6RXVJQmVGbExocks2RXFGOER6SkxSd1R0aXhJdlNQTEhWVmFlNjFIaVVib1hDbHh1TWx0ekVFMGJ2UEdPMUxVc0Yxb0FkOUwzeGhua1pzNHNYcHdPektHcUFFaGE3aXBkQQ?oc=5",
+      "published_at": "2026-12-14T19:44:20+00:00"
     },
     {
       "title": "Russia announces 3 holiday ceasefires in Ukraine, warning it will respond if Kyiv fights on",
@@ -1590,6 +1395,12 @@
       "published_at": "2026-12-14T00:10:43+00:00"
     },
     {
+      "title": "Watch US Signs $500 Billion Trade Deal With India at G20",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcFhCOXYzWkNHQXIwMzMzOHBIVGNwS3pUMnRJeUU4RjJiSHJuYlFWakVlbTBIU2RGa2NRY3JZSDBSSldtNFVXcEJXM1hHZmxZZUp1bGFBdnpQY1BlWUZaVG9SdzBJQkVPc0hyZDkyQVo0TUp0d0IwMXJ1eXd3YnBOSTJEc0NqeXlXejNwU0xVQjU2THpHOTUxbG5hZlFoa0Z5MXNDa01aZw?oc=5",
+      "published_at": "2026-12-14T00:00:00+00:00"
+    },
+    {
       "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
@@ -1660,6 +1471,12 @@
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-12T12:44:39+00:00"
+    },
+    {
+      "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRVJKcTJpWW5nSkFWaGpIOThTSTVQZm9WNDdneDNGLXh4dHp6T2VmNGQyT2JnR096dEFkc3Rva1pQdVYwMWxDNkk5dHBKd0RGS1ZRRVBvZEVsbFhqcUg1aGFMWkVUbzZzZW12WFBPbGlwYVpFM1VQbFczV3RFYW9rZFQxa3IxdzJZNDdGRm93dFpPcG9tY2Q0TNIBngFBVV95cUxNOERtbWRmU19yM0FFckhTakYzb2FXV0VMcFhmNl84djVIUkJod2xDOG9kYjBUc01FWlQ2Zl83YWpJRzdYSGp6dUNBZXh0c2JqVE9YZE9VOHhfMTJmM2RaSXhGb3Y2VXFyWnRiWnNNNXlyenFsaWFFcVBrQndwV1RlZVBrSlVtS2JIUzBGSTViclhiTEJGZUVhblJqY2VGZw?oc=5",
+      "published_at": "2026-12-12T12:17:15+00:00"
     },
     {
       "title": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza",
@@ -4146,6 +3963,12 @@
       "published_at": "2026-11-26T08:07:42+00:00"
     },
     {
+      "title": "Hamas political official and wife among eight Palestinians killed in Israeli strikes on Gaza",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBReW0xZTZRMzhzVFBvZjVTZW40b2hRZTJOb1ZTLVByTGVMMlZQTHhVYkw1LU5oYThyd0RnTUg1RHJ1V3dlOC1ncEhvSkNQcU84WlBfS21kU25UX0E?oc=5",
+      "published_at": "2026-11-26T08:00:00+00:00"
+    },
+    {
       "title": "DR Congo Ebola cases surpass 12,000 as fighting disrupts response in east",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVzFQakZZX0tuY3NBTmY5c2ZxUVMtalhoRWEzMkx1YjFFb0luaHJYSzRpSFF5RExpX3ZqTmd6TjZOb0UyaWt0UVcwLXhZYm42ZUZrZkV1MTZvM0hweGZHX1NvN0RyeE0tdm5DdFhDUHZKQWxyN3MzYUowUnJpNXNobEVfdnN1OFZKMW5Hd1VTMEVsMnROb0ZZVEkyRWx0VF9ac25pQjg0Sl9OdnFBSHBBY2JNbnjSAboBQVVfeXFMTnNqSlM3NkdSazIteU1tVDJBNDkwYTVEV3NsYU1ScEJHWWgyS25WWGdGcWk1YTdxaGp1QVJDeGJJS09ZNlpaemJXVnZRckM1Y3pmRlI3bUFoVjJWODdIT0h0cHVpcHVUcno5UnRPc1N3OTFGWlVKaFVpQ3lYZkpOWEgyZmNYeW5xM3lINkhaVXRRaExjWlBWWGFLRkVRUzUxWTQ0YTdkb1FNcXBGdl9KWTJQdF8yb1pOQ25R?oc=5",
@@ -4339,6 +4162,42 @@
     }
   ],
   "context_checks": {
+    "b1a694f19c5c": {
+      "version": 4,
+      "query": "china gansu earthquake",
+      "at": "2026-12-15T12:02:12.687187+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "6b95c6ab653e": {
+      "version": 4,
+      "query": "astrazeneca rhythm strikes",
+      "at": "2026-12-15T12:02:12.687187+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "2a61509d32ba": {
+      "version": 4,
+      "query": "serbian explosion injured",
+      "at": "2026-12-15T12:02:12.687187+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "52a4cf3b0280": {
+      "version": 4,
+      "query": "serbia explosion explosives",
+      "at": "2026-12-15T12:02:12.687187+00:00",
+      "stage": 0,
+      "matched": true,
+      "exhausted": false,
+      "searched_days": 30
+    },
     "bbc046baa8dc": {
       "version": 4,
       "query": "uk russia june cyberattack",
@@ -4374,33 +4233,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "b1a694f19c5c": {
-      "version": 4,
-      "query": "china gansu earthquake",
-      "at": "2026-12-15T11:07:05.572547+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "6b95c6ab653e": {
-      "version": 4,
-      "query": "astrazeneca rhythm buy",
-      "at": "2026-12-15T11:07:05.572547+00:00",
-      "stage": 0,
-      "matched": true,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "2a61509d32ba": {
-      "version": 4,
-      "query": "serbian explosion injured",
-      "at": "2026-12-15T11:07:05.572547+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
     },
     "edab6856bf83": {
       "version": 4,
@@ -4698,15 +4530,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "52a4cf3b0280": {
-      "version": 4,
-      "query": "it moment serbia explosion",
-      "at": "2026-12-14T06:36:34.791023+00:00",
-      "stage": 0,
-      "matched": true,
-      "exhausted": false,
-      "searched_days": 30
     },
     "2ae078fbc997": {
       "version": 4,
