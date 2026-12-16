@@ -1,61 +1,47 @@
 {
-  "generated_at": "2026-12-16T01:34:09.451767+00:00",
+  "generated_at": "2026-12-16T02:32:23.030239+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
-      "id": "52a4cf3b0280",
-      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-      "summary": "Blast at Serbia explosives factory kills 11 and injures more than 1,700 BBC",
+      "id": "1e8f17597942",
+      "title": "Trump, Xi to Discuss AI Safety as G20 Leaders Warn of Risks",
+      "summary": "Trump, Xi to Discuss AI Safety as G20 Leaders Warn of Risks Bloomberg",
       "image": "",
-      "category": "World",
+      "category": "Tech",
       "importance": "Major",
       "background_only": false,
-      "score": 60.0,
-      "published_at": "2026-12-13T03:01:32+00:00",
+      "score": 61.3,
+      "published_at": "2026-12-15T20:00:27+00:00",
       "source_count": 1,
       "reasons": [
-        "reported fatalities",
-        "large human impact",
-        "significant accident with human impact"
+        "high-impact event",
+        "frontier AI safety development"
       ],
       "sources": [
         {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xLUxmdTdVel9nMk1vTWhsVGJQOXVFRG45T0RLTzN1WFd0SzBfSENmSTFIVk1oclZRaVJqbXdndEEzWm0xNUowQ1JpX2c0d1NNWGFHbm9TbkhpTDA?oc=5",
-          "published_at": "2026-12-13T02:09:38+00:00",
-          "paywalled": false
+          "name": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc1ljRkJqWjZVc1RkWVEyZllMS2FyakphV0hoUnRZTFJXUXdCUHlaRkdDMTRNTFkzYm45d1ZtdjVkRlVmRG0yeU13SmhDY254MUIwLWRsWVpEMm15NXIxc0RTQkRsc3NOaDhibnN2S1pjRkNPR0p3Y1c5SG9PLWJGTnVzQjRUdUpQT0xPV3JaRDM3akdXWER5V0lPS0FMSEEzMlpRODBZQ0lpdzlvaGpkYzFjdw?oc=5",
+          "published_at": "2026-12-15T20:00:27+00:00",
+          "paywalled": true
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xLUxmdTdVel9nMk1vTWhsVGJQOXVFRG45T0RLTzN1WFd0SzBfSENmSTFIVk1oclZRaVJqbXdndEEzWm0xNUowQ1JpX2c0d1NNWGFHbm9TbkhpTDA?oc=5",
-      "first_reported_at": "2026-12-13T03:01:32+00:00",
+      "lead_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc1ljRkJqWjZVc1RkWVEyZllMS2FyakphV0hoUnRZTFJXUXdCUHlaRkdDMTRNTFkzYm45d1ZtdjVkRlVmRG0yeU13SmhDY254MUIwLWRsWVpEMm15NXIxc0RTQkRsc3NOaDhibnN2S1pjRkNPR0p3Y1c5SG9PLWJGTnVzQjRUdUpQT0xPV3JaRDM3akdXWER5V0lPS0FMSEEzMlpRODBZQ0lpdzlvaGpkYzFjdw?oc=5",
+      "first_reported_at": "2026-12-15T20:00:27+00:00",
       "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-16T01:34:09.451767+00:00",
+          "at": "2026-12-16T02:32:23.030239+00:00",
           "source_count": 1
         }
       ],
       "context": {
-        "earlier_reporting": [
-          {
-            "title": "Moment blast rips through Serbia explosives factory",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fdjBJNnlnNHBZVURuMl9jd2RaVzUxcGc0V3ZwTEM0V0M3bFhiY0hFSEZFMi1JdDZ4ZEFKWUY0eFh0SFlCdVo0MUxWRVdLVW1vNTRxdEgyMWI?oc=5",
-            "published_at": "2026-12-12T10:16:08+00:00"
-          },
-          {
-            "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-            "source": "BBC World",
-            "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
-            "published_at": "2026-12-12T11:33:13+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-12T10:16:08+00:00",
-        "search_query": "serbia explosion explosives",
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "trump xi discuss safety",
         "search_days": 730,
         "searched_days": 30,
-        "search_status": "matched"
+        "search_status": "searched"
       }
     },
     {
@@ -90,12 +76,75 @@
         {
           "at": "2026-12-16T01:34:09.451767+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-16T02:32:23.030239+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "israel palestinians pm war strike",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "b1a694f19c5c",
+      "title": "China: 61 dead in earthquake in Gansu, state media report",
+      "summary": "China: 61 dead in earthquake in Gansu, state media report BBC",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 58.1,
+      "published_at": "2026-12-15T12:18:00+00:00",
+      "source_count": 3,
+      "reasons": [
+        "high-impact event",
+        "reported fatalities",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00YjhhZzNsMVg4eTdZMGVhandvVzItOXJkeGRlYTJsX3Bpc1JlU3JVZW5ZZy1VeDFOempZLUt5cEZnVXB0RnkxM2RRemhZV1J6SlQ3NXJKUlh4ajA?oc=5",
+          "published_at": "2026-12-14T15:03:43+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQkdwLVh1RVhkREZuS01EWEFMM3dfT01XUUxCWTFVVmhucG1ETnNVcVB1S3JBU1dlQTJ3NkpDb0tKc09UYTZTa0o1V1ZCSk82MTF0SUF2Y1R3MXYxM3lnVnZnTnlQUUg1S0daa0JUNV9vb012NWo3cXVSX3FQb1N4eVBnVzF2WHc5MU13MkdXT051T0JrZHhBNk5qOGVySEtFLUg5d3VvNHk1UEMtWUM40gG0AUFVX3lxTFBKUnZFeGJHb2xfWk9JaDY0WVl2VFhITTg2UTVNWTRWTGgyZ29lekZGam5UYVY3SnpBeTMycHRYaEUtWnpUcm5CTnRoWUw4SmhSUGhfRlU1blJzTHV0OExseXJ3dDU1bVZoQUF1MUx4aWZ1d3hiMVVKREJybUV3d3BDbnpNZC1mQkxnTDZudGUwX1UzWXVWZ2tQUy1ySjVVUEF1NGIzTWF2Zm8wdlJ0bjUxWGdYaw?oc=5",
+          "published_at": "2026-12-15T04:35:06+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWEhsQ1dSbkdYOE1GV0ZnVTZVcDUyd2RjcUsza3ZmMWJ5dG9Kd3N5c0FmdFdRNFBLV2NKbldXT3FBQ2lKWEgwaXVyazhtVDB1RDJJUTcxTTlPUE1yTzMwc25QR1Rra3drOGpLd2U2Nm56UUM0YW5EUkp4eEhzRkIyMm42MkNKVFZtcDNrT0RwT2tBZUZJ?oc=5",
+          "published_at": "2026-12-15T12:18:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00YjhhZzNsMVg4eTdZMGVhandvVzItOXJkeGRlYTJsX3Bpc1JlU3JVZW5ZZy1VeDFOempZLUt5cEZnVXB0RnkxM2RRemhZV1J6SlQ3NXJKUlh4ajA?oc=5",
+      "first_reported_at": "2026-12-15T12:18:00+00:00",
+      "update_count": 1,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-12-16T01:34:09.451767+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-16T02:32:23.030239+00:00",
+          "source_count": 3
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "china gansu earthquake",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -131,6 +180,10 @@
       "coverage_history": [
         {
           "at": "2026-12-16T01:34:09.451767+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-16T02:32:23.030239+00:00",
           "source_count": 1
         }
       ],
@@ -174,6 +227,10 @@
         {
           "at": "2026-12-16T01:34:09.451767+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-16T02:32:23.030239+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -216,6 +273,10 @@
         {
           "at": "2026-12-16T01:34:09.451767+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-16T02:32:23.030239+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -224,6 +285,49 @@
         "search_query": "wareham development sees safety",
         "search_days": 730,
         "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "7a7a0c641726",
+      "title": "Massive blasts at Serbian explosives factory leave at least 11 dead, 1,770 injured and town evacuated",
+      "summary": "Massive blasts at Serbian explosives factory leave at least 11 dead, 1,770 injured and town evacuated CBC",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 55.0,
+      "published_at": "2026-12-13T18:15:00+00:00",
+      "source_count": 2,
+      "reasons": [
+        "reported fatalities",
+        "large human impact",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRUY5ci13NjVJbkZIRHNSV0RpaVZucDQ0OHBJSXBHcnZ1Y2lMcDRUVEFsdGllc21NN1lOWnR1MWxRN1ZVTERGWFk1XzkySzQ1eE5sUVpSSUFwSkJWU3M2Tkw5Wl9NaHk1QVJZbTFvUl9EOUNMc2xNMWpqX09iTXRSckJ2dXdLYTVqUGUtNmxoU1k4dDdVVnJYbmtFWQ?oc=5",
+          "published_at": "2026-12-13T18:15:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xLXZJdFdGNTQ5N1hQcllvV09rbmtOR1k3VFdWNmFES3NPNzFMLTZXLS1aendDcWJraHFEallSQndxVWhSazhoSmJjRnMxMXE2ZnNmUEVrUlRMSTQyQkVkZkp0R3ZGSkxETU1vcnJCNjRpSHZ2b2c?oc=5",
+      "first_reported_at": "2026-12-13T18:15:00+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-16T02:32:23.030239+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "massive serbian blasts",
+        "search_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -270,6 +374,10 @@
         {
           "at": "2026-12-16T01:34:09.451767+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-16T02:32:23.030239+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -277,55 +385,49 @@
         "coverage_from": null,
         "search_query": "anthropic uk parliament safety",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
     {
-      "id": "b1a694f19c5c",
-      "title": "China: 61 dead in earthquake in Gansu, state media report",
-      "summary": "China: 61 dead in earthquake in Gansu, state media report BBC",
+      "id": "be151f41da5e",
+      "title": "Death Toll Rises to 13 in Serbia Explosions",
+      "summary": "Death Toll Rises to 13 in Serbia Explosions The New York Times",
       "image": "",
-      "category": "World",
+      "category": "US/Canada",
       "importance": "Major",
       "background_only": false,
-      "score": 53.1,
-      "published_at": "2026-12-15T12:18:00+00:00",
-      "source_count": 2,
+      "score": 49.0,
+      "published_at": "2026-12-13T09:56:22+00:00",
+      "source_count": 1,
       "reasons": [
-        "high-impact event",
-        "reported fatalities"
+        "reported fatalities",
+        "significant accident with human impact"
       ],
       "sources": [
         {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00YjhhZzNsMVg4eTdZMGVhandvVzItOXJkeGRlYTJsX3Bpc1JlU3JVZW5ZZy1VeDFOempZLUt5cEZnVXB0RnkxM2RRemhZV1J6SlQ3NXJKUlh4ajA?oc=5",
-          "published_at": "2026-12-14T15:03:43+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWEhsQ1dSbkdYOE1GV0ZnVTZVcDUyd2RjcUsza3ZmMWJ5dG9Kd3N5c0FmdFdRNFBLV2NKbldXT3FBQ2lKWEgwaXVyazhtVDB1RDJJUTcxTTlPUE1yTzMwc25QR1Rra3drOGpLd2U2Nm56UUM0YW5EUkp4eEhzRkIyMm42MkNKVFZtcDNrT0RwT2tBZUZJ?oc=5",
-          "published_at": "2026-12-15T12:18:00+00:00",
+          "name": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaW9RU09iTkoyVjZINkVYcVlSNDNJdlgySUozSWUtYVRpR0hCZWJCVWFvQlVhQzhFcDlSQ0Q2MWVEc3pQeEVraWtkTXcxdnh6SDd5dHJpSVZ0RDRFcFBiQ3pXTTRXaGlpWnZBZW41WUZqOElQSmJDU1hCMzRwZU1qRFlXWVVST1R1Vnc?oc=5",
+          "published_at": "2026-12-13T09:56:22+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00YjhhZzNsMVg4eTdZMGVhandvVzItOXJkeGRlYTJsX3Bpc1JlU3JVZW5ZZy1VeDFOempZLUt5cEZnVXB0RnkxM2RRemhZV1J6SlQ3NXJKUlh4ajA?oc=5",
-      "first_reported_at": "2026-12-15T12:18:00+00:00",
+      "lead_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaW9RU09iTkoyVjZINkVYcVlSNDNJdlgySUozSWUtYVRpR0hCZWJCVWFvQlVhQzhFcDlSQ0Q2MWVEc3pQeEVraWtkTXcxdnh6SDd5dHJpSVZ0RDRFcFBiQ3pXTTRXaGlpWnZBZW41WUZqOElQSmJDU1hCMzRwZU1qRFlXWVVST1R1Vnc?oc=5",
+      "first_reported_at": "2026-12-13T09:56:22+00:00",
       "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-16T01:34:09.451767+00:00",
-          "source_count": 2
+          "at": "2026-12-16T02:32:23.030239+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "china gansu earthquake",
+        "search_query": "toll rises serbia explosion",
         "search_days": 730,
-        "searched_days": 730,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -360,6 +462,10 @@
         {
           "at": "2026-12-16T01:34:09.451767+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-16T02:32:23.030239+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -376,6 +482,48 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "matched"
+      }
+    },
+    {
+      "id": "88f59a16c313",
+      "title": "Serbia ammunition plant blast leaves 13 dead and 1,770 hurt",
+      "summary": "Serbia ammunition plant blast leaves 13 dead and 1,770 hurt UkrMedia News",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 48.4,
+      "published_at": "2026-12-13T17:18:04+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "UkrMedia News",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVWgzS195ZDZFSVJYdmNzTk00QjI1ODFzcnlzS3IxUDBGRkJ1b3NLTUdEVEpsVi1JVkxSSEFsRXBvVTRxYnE1TnlSYUtmSlhtZ09OOHJGSUsyOUpOOWI0SHk4TEZHYUVSbGEtTzBPaE9MdWF1TVNHSjNsZVFkenNGN0hzNURaQQ?oc=5",
+          "published_at": "2026-12-13T17:18:04+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVWgzS195ZDZFSVJYdmNzTk00QjI1ODFzcnlzS3IxUDBGRkJ1b3NLTUdEVEpsVi1JVkxSSEFsRXBvVTRxYnE1TnlSYUtmSlhtZ09OOHJGSUsyOUpOOWI0SHk4TEZHYUVSbGEtTzBPaE9MdWF1TVNHSjNsZVFkenNGN0hzNURaQQ?oc=5",
+      "first_reported_at": "2026-12-13T17:18:04+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-16T02:32:23.030239+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "serbia explosion ammunition",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
       }
     },
     {
@@ -408,6 +556,10 @@
       "coverage_history": [
         {
           "at": "2026-12-16T01:34:09.451767+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-16T02:32:23.030239+00:00",
           "source_count": 1
         }
       ],
@@ -456,6 +608,10 @@
       "coverage_history": [
         {
           "at": "2026-12-16T01:34:09.451767+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-16T02:32:23.030239+00:00",
           "source_count": 2
         }
       ],
@@ -511,6 +667,10 @@
         {
           "at": "2026-12-16T01:34:09.451767+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-16T02:32:23.030239+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -533,6 +693,54 @@
         "search_days": 730,
         "searched_days": 30,
         "search_status": "matched"
+      }
+    },
+    {
+      "id": "eeb3dc4e9f44",
+      "title": "Allstate investigates AI-driven cyberattacks, sees no material financial impact",
+      "summary": "Allstate investigates AI-driven cyberattacks, sees no material financial impact Reuters",
+      "image": "",
+      "category": "Tech",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 42.9,
+      "published_at": "2026-12-16T00:33:13+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaG1IOFpQTmhZS25Nb28zMGJfY24yQ0lFWklZN1A0ZXBxOHVhc05Yem5sSm9iTWhwczlrdFM5MGw0Z2p4cTV0T0ZvNFBYNHJHNTBvb2hhRHlmVjdGa3pIYmdKcHFuR25kOGtvWGlZVjJBSk9PT0F5ZE03cGw3Z1ZtNnpsSmtTeXhFS3J3aFg5bFo4Z3h5QTZjOGF0WG53Um9nVFg0aXp5cWpNV21XT2w4cjhPLTZIM1dEZDFkeDhNd09vUGFGd0lIdHgxbw?oc=5",
+          "published_at": "2026-12-16T00:33:13+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdUNoZ0dfSlZDTkYzOW5PcUJtckxKUnRWVnh5NGFNUnF2SExkQnNOcERBTDdodEhwcVJ1aTRFMGwzVTBBeFpjT2Z3dmdtS08zS3lYUFhOanpWTzR6UXljOUJMTDE1b2daZngxMWlHOWlZVWpITjd6LU1xalFKejdEaU9Eemp4bnFmZXJzekQwbklzenlERjh6VzVXR1JxbGdvclZtWVlnSjlJY2FsWUI4?oc=5",
+          "published_at": "2026-12-15T22:33:36+00:00",
+          "paywalled": true
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaG1IOFpQTmhZS25Nb28zMGJfY24yQ0lFWklZN1A0ZXBxOHVhc05Yem5sSm9iTWhwczlrdFM5MGw0Z2p4cTV0T0ZvNFBYNHJHNTBvb2hhRHlmVjdGa3pIYmdKcHFuR25kOGtvWGlZVjJBSk9PT0F5ZE03cGw3Z1ZtNnpsSmtTeXhFS3J3aFg5bFo4Z3h5QTZjOGF0WG53Um9nVFg0aXp5cWpNV21XT2w4cjhPLTZIM1dEZDFkeDhNd09vUGFGd0lIdHgxbw?oc=5",
+      "first_reported_at": "2026-12-16T00:33:13+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-16T02:32:23.030239+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "allstate investigates ai",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
       }
     },
     {
@@ -572,6 +780,10 @@
         {
           "at": "2026-12-16T01:34:09.451767+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-16T02:32:23.030239+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -592,7 +804,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 41.1,
-      "published_at": "2026-12-15T17:29:00+00:00",
+      "published_at": "2026-12-15T20:58:00+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -602,7 +814,7 @@
         {
           "name": "AP News",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXQyM2dyazNxXzJiVk9lTS1hV3MxV3lrS1RVZ0dKOWJjMW5kekJjanZoOHdCaWk3NFgwQm50SkNuNS1ZY3Z0VTUyTUNPVTZwNV9PZ3ZBTHQyV0RpTS1uQXNJR1RfcGRLaVloRDJSemNYWmhsMXRtZzE0dUZUNEhzQnhjMllyd09rSnpFMWJwYm5IM2ZrOXVLZndpZE5RZjBPNGk3NFBrWGNZYzBnVVFjSVpObnprdWJX?oc=5",
-          "published_at": "2026-12-15T17:29:00+00:00",
+          "published_at": "2026-12-15T20:58:00+00:00",
           "paywalled": false
         },
         {
@@ -614,11 +826,15 @@
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXQyM2dyazNxXzJiVk9lTS1hV3MxV3lrS1RVZ0dKOWJjMW5kekJjanZoOHdCaWk3NFgwQm50SkNuNS1ZY3Z0VTUyTUNPVTZwNV9PZ3ZBTHQyV0RpTS1uQXNJR1RfcGRLaVloRDJSemNYWmhsMXRtZzE0dUZUNEhzQnhjMllyd09rSnpFMWJwYm5IM2ZrOXVLZndpZE5RZjBPNGk3NFBrWGNZYzBnVVFjSVpObnprdWJX?oc=5",
       "first_reported_at": "2026-12-15T17:29:00+00:00",
-      "update_count": 0,
-      "updated": false,
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-16T01:34:09.451767+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-16T02:32:23.030239+00:00",
           "source_count": 2
         }
       ],
@@ -680,6 +896,10 @@
         {
           "at": "2026-12-16T01:34:09.451767+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-16T02:32:23.030239+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -733,6 +953,10 @@
         {
           "at": "2026-12-16T01:34:09.451767+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-16T02:32:23.030239+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -781,6 +1005,10 @@
         {
           "at": "2026-12-16T01:34:09.451767+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-16T02:32:23.030239+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -823,6 +1051,10 @@
         {
           "at": "2026-12-16T01:34:09.451767+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-16T02:32:23.030239+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -837,18 +1069,6 @@
   ],
   "watchlist": [],
   "context_archive": [
-    {
-      "title": "Moment blast rips through Serbia explosives factory",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fdjBJNnlnNHBZVURuMl9jd2RaVzUxcGc0V3ZwTEM0V0M3bFhiY0hFSEZFMi1JdDZ4ZEFKWUY0eFh0SFlCdVo0MUxWRVdLVW1vNTRxdEgyMWI?oc=5",
-      "published_at": "2026-12-12T10:16:08+00:00"
-    },
-    {
-      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-12T11:33:13+00:00"
-    },
     {
       "title": "Large blasts in explosives factory near Belgrade",
       "source": "Al Jazeera",
@@ -886,22 +1106,34 @@
       "published_at": "2026-12-09T02:02:32+00:00"
     },
     {
+      "title": "Allstate investigates AI-driven cyberattacks, sees no material financial impact",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaG1IOFpQTmhZS25Nb28zMGJfY24yQ0lFWklZN1A0ZXBxOHVhc05Yem5sSm9iTWhwczlrdFM5MGw0Z2p4cTV0T0ZvNFBYNHJHNTBvb2hhRHlmVjdGa3pIYmdKcHFuR25kOGtvWGlZVjJBSk9PT0F5ZE03cGw3Z1ZtNnpsSmtTeXhFS3J3aFg5bFo4Z3h5QTZjOGF0WG53Um9nVFg0aXp5cWpNV21XT2w4cjhPLTZIM1dEZDFkeDhNd09vUGFGd0lIdHgxbw?oc=5",
+      "published_at": "2026-12-16T00:33:13+00:00"
+    },
+    {
       "title": "Residents return to wrecked homes after deadly Serbia factory blast",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/residents-return-to-wrecked-homes-after-deadly-serbia-factory-blast?traffic_source=rss",
       "published_at": "2026-12-15T22:00:42+00:00"
     },
     {
+      "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXQyM2dyazNxXzJiVk9lTS1hV3MxV3lrS1RVZ0dKOWJjMW5kekJjanZoOHdCaWk3NFgwQm50SkNuNS1ZY3Z0VTUyTUNPVTZwNV9PZ3ZBTHQyV0RpTS1uQXNJR1RfcGRLaVloRDJSemNYWmhsMXRtZzE0dUZUNEhzQnhjMllyd09rSnpFMWJwYm5IM2ZrOXVLZndpZE5RZjBPNGk3NFBrWGNZYzBnVVFjSVpObnprdWJX?oc=5",
+      "published_at": "2026-12-15T20:58:00+00:00"
+    },
+    {
+      "title": "Trump, Xi to Discuss AI Safety as G20 Leaders Warn of Risks",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc1ljRkJqWjZVc1RkWVEyZllMS2FyakphV0hoUnRZTFJXUXdCUHlaRkdDMTRNTFkzYm45d1ZtdjVkRlVmRG0yeU13SmhDY254MUIwLWRsWVpEMm15NXIxc0RTQkRsc3NOaDhibnN2S1pjRkNPR0p3Y1c5SG9PLWJGTnVzQjRUdUpQT0xPV3JaRDM3akdXWER5V0lPS0FMSEEzMlpRODBZQ0lpdzlvaGpkYzFjdw?oc=5",
+      "published_at": "2026-12-15T20:00:27+00:00"
+    },
+    {
       "title": "Russia and Ukraine begin largest prisoner exchange of the war",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-15T17:38:11+00:00"
-    },
-    {
-      "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXQyM2dyazNxXzJiVk9lTS1hV3MxV3lrS1RVZ0dKOWJjMW5kekJjanZoOHdCaWk3NFgwQm50SkNuNS1ZY3Z0VTUyTUNPVTZwNV9PZ3ZBTHQyV0RpTS1uQXNJR1RfcGRLaVloRDJSemNYWmhsMXRtZzE0dUZUNEhzQnhjMllyd09rSnpFMWJwYm5IM2ZrOXVLZndpZE5RZjBPNGk3NFBrWGNZYzBnVVFjSVpObnprdWJX?oc=5",
-      "published_at": "2026-12-15T17:29:00+00:00"
     },
     {
       "title": "More than 50 injured in explosion at concert in Colombia",
@@ -1222,10 +1454,22 @@
       "published_at": "2026-12-12T12:17:15+00:00"
     },
     {
+      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-12T11:33:13+00:00"
+    },
+    {
       "title": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPejM5ZXEweEVCZTQtQXhlZ2o0ZmpjeUhSUlZWeGh6aGtjLVJKTldZeWdWZE9yTGE3T0lVOE54UC00WlkwbThzRFhyNENnb29kODFuT1NraXJUZzkyRGtxZGNTbHZlWmdhZ3djN1dmWkxKQ2pod0M0d0tuWUZoYVB1NndPck1nNlctQWpPcGtNU2hMLUZSNDE1NTE1Rmdnb0Mwb29lb0cxU1hwb2xjZWRwTXF0RkY0Y0J3LTVORw?oc=5",
       "published_at": "2026-12-12T11:33:08+00:00"
+    },
+    {
+      "title": "Moment blast rips through Serbia explosives factory",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fdjBJNnlnNHBZVURuMl9jd2RaVzUxcGc0V3ZwTEM0V0M3bFhiY0hFSEZFMi1JdDZ4ZEFKWUY0eFh0SFlCdVo0MUxWRVdLVW1vNTRxdEgyMWI?oc=5",
+      "published_at": "2026-12-12T10:16:08+00:00"
     },
     {
       "title": "Eleven dead and over 1,700 injured in Serbian arms factory explosions",
@@ -3824,21 +4068,54 @@
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaEhpcnZZbkFLdDdZb1VrR2laRkJMMUxDYi1FZHZPOUo0LVpBdl9wUUlXMG1Ealh0eHJOU0o3Q0JSOFU4LXVlcWgyUDd6bDVLa2ZNWGY2aWVId0pnYlNNaHkzSkw2YzdEN3dMN0hGUzNZRktJekRLQWZIbmk5d2lrTElCeXZSV1IxUi0yamFWZzJsUQ?oc=5",
       "published_at": "2026-11-25T23:14:00+00:00"
-    },
-    {
-      "title": "Thirty-one killed in massive fire as fuel tanker crashes on Cairo highway",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqy7rn30v314o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-25T22:18:06+00:00"
-    },
-    {
-      "title": "Airline Norse Atlantic says financial situation 'critical,' shares plunge",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUnBxTTlMWW9sR2p0cHd4OXk3enppYzRYOTFkOENpamtod1VHTExCQjRqZ1cxRWRjZ04wZlp4NzR1SVdQaGpPeWNTLVpmN09fc3R0WGxUMUFUQ0tOekxYV3ZSY2w2WTQtUDR6N2pETVotWWRlV1VrRVhXYTFYY19SRXRfZ3Z5bmFnb2xVVjNjRkJPdG9qRE4yRGxMMVNyMjlEdXBvSEw1SjMxYVFvNjVEckszYw?oc=5",
-      "published_at": "2026-11-25T21:29:22+00:00"
     }
   ],
   "context_checks": {
+    "27e6633dbd9b": {
+      "version": 4,
+      "query": "anthropic uk parliament safety",
+      "at": "2026-12-16T02:32:23.030239+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "be151f41da5e": {
+      "version": 4,
+      "query": "toll rises serbia explosion",
+      "at": "2026-12-16T02:32:23.030239+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "1e8f17597942": {
+      "version": 4,
+      "query": "trump xi discuss safety",
+      "at": "2026-12-16T02:32:23.030239+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "7a7a0c641726": {
+      "version": 4,
+      "query": "massive serbian blasts",
+      "at": "2026-12-16T02:32:23.030239+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "eeb3dc4e9f44": {
+      "version": 4,
+      "query": "allstate investigates ai",
+      "at": "2026-12-16T02:32:23.030239+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
     "f530cf5f07dd": {
       "version": 4,
       "query": "residents serbia returns explosion",
@@ -3847,15 +4124,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "27e6633dbd9b": {
-      "version": 4,
-      "query": "anthropic uk parliament safety",
-      "at": "2026-12-16T01:34:09.451767+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
     },
     "a6d352055fd3": {
       "version": 4,
@@ -3964,15 +4232,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "be151f41da5e": {
-      "version": 4,
-      "query": "toll rises serbia explosion",
-      "at": "2026-12-15T17:32:18.535109+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
     },
     "e4d98b519788": {
       "version": 4,
@@ -8311,33 +8570,6 @@
       "matched": true,
       "exhausted": false,
       "searched_days": 30
-    },
-    "b9a8fe3004a6": {
-      "version": 4,
-      "query": "cairo fire crash",
-      "at": "2026-11-25T23:18:17.119740+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 365
-    },
-    "a607439c929a": {
-      "version": 4,
-      "query": "indonesia flood hit",
-      "at": "2026-11-25T22:37:18.712208+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "dd90b597c06c": {
-      "version": 4,
-      "query": "hodeidah yemen renewed",
-      "at": "2026-11-25T22:37:18.712208+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
     }
   }
 }
