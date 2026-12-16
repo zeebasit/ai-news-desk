@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:32:16.241360+00:00",
+  "generated_at": "2026-12-16T17:27:12.339742+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -58,6 +58,10 @@
         {
           "at": "2026-12-16T16:32:16.241360+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-16T17:27:12.339742+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -98,10 +102,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-16T07:07:06.227785+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-16T08:02:10.407576+00:00",
           "source_count": 1
@@ -144,6 +144,10 @@
         },
         {
           "at": "2026-12-16T16:32:16.241360+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-16T17:27:12.339742+00:00",
           "source_count": 1
         }
       ],
@@ -198,10 +202,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-16T07:07:06.227785+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-16T08:02:10.407576+00:00",
           "source_count": 3
         },
@@ -244,12 +244,64 @@
         {
           "at": "2026-12-16T16:32:16.241360+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-16T17:27:12.339742+00:00",
+          "source_count": 3
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "china gansu earthquake",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "038445127f33",
+      "title": "506 deaths a day, India's road fatalities rise 4.3% in 2025; UP, Delhi top list",
+      "summary": "506 deaths a day, India's road fatalities rise 4.3% in 2025; UP, Delhi top list India Today",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 57.9,
+      "published_at": "2026-12-15T15:43:42+00:00",
+      "source_count": 2,
+      "reasons": [
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbC1EWFFFQUE2YWtMRUM3Rk1OeWdQbGNRQjV4bzA1MlBLZnI5ZnhwMGNmLUZlNncwVEUtNHcwNnkzdzBpR2Zndk9fN2swYzE2MC01QlN4d013bVFKT2dYbUdJNGtrZ1ZPOFZjYTNnM2lFLUs1TG1PYzd3OW5wZ0RldzdhOVRWRHp4akg2VlQ3Y0hGemdCMnhldlktMzdxa1RDdHQ3aXhqOG1Rclcxb1Y1M29aejNmRmR3aGxZUmlKVlI0ajgtVUdZYlJDaELSAdIBQVVfeXFMTU9TWTlYVHU5RlZkWDFpSXV3ZFQ0eUQxMlhTZ0thR2VIdlh5a3VlQ1pGZFl2di01S2NxRm10N0UxMENFbnJjU1R5VjJlTDJ6NnVHQV9weEZobXFVRGZRQXRCOWFiQWR1a2VMNURuTG8zN3FXT1c5enlfbk15MW1CU0ZMLXRYYkY4QU1UM0J2WllMZTVHbHZ5eFVLbC1vMlBkS0FxWmZ0cVZBRGNZYzlFU1BrVHRIVzV4SVIteTJwc1J2WHBsN29PNHlfNVZXM0tEb3ZB?oc=5",
+          "published_at": "2026-12-15T15:43:42+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "India Today",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNFJlSVVOSHRKUGc5UUx4WjdoNklKRkY5VGRDcTk4YW1VZ0JVS09kdHlYTGY5MmRwTk9QTFFQbVdnUWdmQVBYSnZkSkxCUFNPejFRd29SUXo4c2dQTVN1VHFfbXU3NXFRVmNJMXdGTjB2cTdiUW9mU2toTGs1NU9JZUtLeWctUnhKQ0VPbWFsbXNQT1MtQ0hXakVPWjBwNllNXzhuTTlJYS1xR2VHYnM1SWItam00U1pLWDV6c0ZIVTU3NFRFbld1TURGWm1JMHFLSExNWFZxT2NxODlPQ1pxOFVGY9IB6AFBVV95cUxOSWdidjlEMU9sR2E0eFNiQWx6aWU4eGRDS3ZhWlpJeGpOUE9oYUhJZ2FiblR5VGh6S2NJdHBrZXY5MHFmaXZWbV9kS19FZEFzVVJvdXJ1bWMzRW9aa3NsSEJBNE9jak1oUWcySHd6WG9xX2l6VElCX0YwdlBwRnRjMzhaNklsRTdaRUQxSWMtVGk5bEdreGlDVEk2STJmMVNCZGlIcVZTcVhsb3ZpT21VUWpxMWNZeS1ULWxic3RpWjdqd2tRR1o1dFZzdThxLUk4Z05PMXB0anE4R3dpV1ctOUVFelBHMXJM?oc=5",
+          "published_at": "2026-12-14T07:13:23+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNFJlSVVOSHRKUGc5UUx4WjdoNklKRkY5VGRDcTk4YW1VZ0JVS09kdHlYTGY5MmRwTk9QTFFQbVdnUWdmQVBYSnZkSkxCUFNPejFRd29SUXo4c2dQTVN1VHFfbXU3NXFRVmNJMXdGTjB2cTdiUW9mU2toTGs1NU9JZUtLeWctUnhKQ0VPbWFsbXNQT1MtQ0hXakVPWjBwNllNXzhuTTlJYS1xR2VHYnM1SWItam00U1pLWDV6c0ZIVTU3NFRFbld1TURGWm1JMHFLSExNWFZxT2NxODlPQ1pxOFVGY9IB6AFBVV95cUxOSWdidjlEMU9sR2E0eFNiQWx6aWU4eGRDS3ZhWlpJeGpOUE9oYUhJZ2FiblR5VGh6S2NJdHBrZXY5MHFmaXZWbV9kS19FZEFzVVJvdXJ1bWMzRW9aa3NsSEJBNE9jak1oUWcySHd6WG9xX2l6VElCX0YwdlBwRnRjMzhaNklsRTdaRUQxSWMtVGk5bEdreGlDVEk2STJmMVNCZGlIcVZTcVhsb3ZpT21VUWpxMWNZeS1ULWxic3RpWjdqd2tRR1o1dFZzdThxLUk4Z05PMXB0anE4R3dpV1ctOUVFelBHMXJM?oc=5",
+      "first_reported_at": "2026-12-15T15:43:42+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-16T17:27:12.339742+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "india up delhi",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -285,6 +337,10 @@
       "coverage_history": [
         {
           "at": "2026-12-16T16:32:16.241360+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-16T17:27:12.339742+00:00",
           "source_count": 1
         }
       ],
@@ -328,6 +384,10 @@
         {
           "at": "2026-12-16T16:32:16.241360+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-16T17:27:12.339742+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -369,6 +429,10 @@
       "coverage_history": [
         {
           "at": "2026-12-16T16:32:16.241360+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-16T17:27:12.339742+00:00",
           "source_count": 1
         }
       ],
@@ -432,6 +496,10 @@
         {
           "at": "2026-12-16T16:32:16.241360+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-16T17:27:12.339742+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -494,6 +562,10 @@
         {
           "at": "2026-12-16T16:32:16.241360+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-16T17:27:12.339742+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -542,6 +614,10 @@
         {
           "at": "2026-12-16T16:32:16.241360+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-16T17:27:12.339742+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -581,10 +657,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-16T07:07:06.227785+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-16T08:02:10.407576+00:00",
           "source_count": 1
@@ -627,6 +699,10 @@
         },
         {
           "at": "2026-12-16T16:32:16.241360+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-16T17:27:12.339742+00:00",
           "source_count": 1
         }
       ],
@@ -675,10 +751,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-16T07:07:06.227785+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-16T08:02:10.407576+00:00",
           "source_count": 1
         },
@@ -720,6 +792,10 @@
         },
         {
           "at": "2026-12-16T16:32:16.241360+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-16T17:27:12.339742+00:00",
           "source_count": 1
         }
       ],
@@ -761,10 +837,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-16T07:07:06.227785+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-16T08:02:10.407576+00:00",
           "source_count": 1
         },
@@ -806,6 +878,10 @@
         },
         {
           "at": "2026-12-16T16:32:16.241360+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-16T17:27:12.339742+00:00",
           "source_count": 1
         }
       ],
@@ -847,10 +923,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-16T07:07:06.227785+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-16T08:02:10.407576+00:00",
           "source_count": 1
         },
@@ -893,6 +965,10 @@
         {
           "at": "2026-12-16T16:32:16.241360+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-16T17:27:12.339742+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -909,48 +985,6 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "matched"
-      }
-    },
-    {
-      "id": "a5db6198dd1a",
-      "title": "Hong Kong astronaut to join Chinese Moon mission for first time",
-      "summary": "Hong Kong astronaut to join Chinese Moon mission for first time New Age BD",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 46.1,
-      "published_at": "2026-12-16T09:20:29+00:00",
-      "source_count": 1,
-      "reasons": [
-        "significant public impact",
-        "historic space milestone"
-      ],
-      "sources": [
-        {
-          "name": "New Age BD",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94Yjd5bVc3UkRmNDFDOWVtRmduOWRScUFkY2N5UFVpRzI4XzJqZlk1WlN4ZTZDNWg4WW1MWVVGVkhKTDlra0R3TnJ3eXg5VmFBd0I4TDJBcHl4ZlAyX09UTGdzVTkzWnNDMFRFaWxLOTM?oc=5",
-          "published_at": "2026-12-16T09:20:29+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94Yjd5bVc3UkRmNDFDOWVtRmduOWRScUFkY2N5UFVpRzI4XzJqZlk1WlN4ZTZDNWg4WW1MWVVGVkhKTDlra0R3TnJ3eXg5VmFBd0I4TDJBcHl4ZlAyX09UTGdzVTkzWnNDMFRFaWxLOTM?oc=5",
-      "first_reported_at": "2026-12-16T09:20:29+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-16T16:32:16.241360+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "hong kong chinese astronaut",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "searched"
       }
     },
     {
@@ -994,10 +1028,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-16T07:07:06.227785+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-16T08:02:10.407576+00:00",
           "source_count": 3
         },
@@ -1039,6 +1069,10 @@
         },
         {
           "at": "2026-12-16T16:32:16.241360+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-16T17:27:12.339742+00:00",
           "source_count": 3
         }
       ],
@@ -1110,6 +1144,10 @@
         {
           "at": "2026-12-16T16:32:16.241360+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-16T17:27:12.339742+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1117,7 +1155,7 @@
         "coverage_from": null,
         "search_query": "us alex pretti shooting",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -1130,7 +1168,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 43.2,
-      "published_at": "2026-12-16T11:20:30+00:00",
+      "published_at": "2026-12-16T16:30:42+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -1146,19 +1184,15 @@
         {
           "name": "Al Jazeera",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTHlqb3VYd1Bpd3hFaW9UQUhGOTVLMXhkaHROWGxUX0NHMmlMd0JRTTNsQnRyNHd1bnNsUDJWaXQxN0I0ZlNYdmx0MnJIVE5FcjhVNy1RUzZCdkRqMUFoSXZNemhhdkVYUVhaUFkyNmZ1Y3FoRXBER1ZjWHRYeTAtU2ViMmRkTGR6VEY1N1hYRXFXZUZlX3Z0amlHRm4yVWNEQ0NDeE43dmo1aVJvc25rSzBPYURBb0h30gG-AUFVX3lxTFB5WUZLd0syVmxEUjI3RkhzUDlZNnpEZFNJcHNZWjNFdmY0aUI2OWNINWpMMDhxX1dXOUJNWENVSVR6TGd1RjU2aUxwQmFLSGIxNExhejBUU3JzTm52ZF96a01jbnZsRmlYUFU2Z2tIS3dzWjhqYTMtNUwyZmp5TkZ4eEExeUk2c2VqWmw1ODRDRHlhSUZPdG5SZDBMN2w1bVRDYWpHV3dGM2J0ckFRQktBb1h0Q3BIdHA1bHRmZ3c?oc=5",
-          "published_at": "2026-12-16T06:56:12+00:00",
+          "published_at": "2026-12-16T16:30:42+00:00",
           "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeTljT3hXSWR4MGtod1lXNG1GSEFpd00xSExmNUxaczJWU3pueWlDbG5aaG85clBBTlRiblFCcHlTUGxtZXZ0bmFDUkRnNWMzQ3A5dHdWVVJ4ZXVxQlFIS3ZTQmFVNFRlNHJEd1VrT215dlZOVGFOZTJtZnk3VVd5V05Oajd1eFJPdDM2TW11T3lDNFVqTWpQVk51TTdKUDgwaU5tZGNNbDZNY0dRbHZSZmcwOE95UEtJZnpaV0VGbnItYW9L?oc=5",
       "first_reported_at": "2026-12-16T04:21:04+00:00",
-      "update_count": 4,
-      "updated": false,
+      "update_count": 5,
+      "updated": true,
       "coverage_history": [
-        {
-          "at": "2026-12-16T07:07:06.227785+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-12-16T08:02:10.407576+00:00",
           "source_count": 2
@@ -1202,6 +1236,10 @@
         {
           "at": "2026-12-16T16:32:16.241360+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-16T17:27:12.339742+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1223,109 +1261,6 @@
         "search_query": "australia albanese ai",
         "search_days": 730,
         "searched_days": 30,
-        "search_status": "matched"
-      }
-    },
-    {
-      "id": "41583414cfcd",
-      "title": "Saudi Arabia intercepts cruise missile launched by Yemen's Houthis towards Riyadh",
-      "summary": "Saudi Arabia intercepts cruise missile launched by Yemen's Houthis towards Riyadh Reuters",
-      "image": "",
-      "category": "Middle East",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 41.6,
-      "published_at": "2026-12-16T07:24:21+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWkhXWXBRdUNNSHVreDV2UjBUaWxpRk9sOHRRRkNHY0FDM1hpcG43VTl3SmV1VFUtaFFBbzlKWDludDhmNldyN1dSMTQ1N0RtWU1XM1ZZa2VZbG5YR2s2ZE9LRWxpYWlOVWNEdVhJZ3hrb2xtaGV0VVl6MlU0QnBLakVqcnUtQXExWndWaUxVQTd1cWQyMm1LVXB3UDRoRGdmeGRPVkZrRW1WQUNVRE4tVzJTSjR2alptZ2Viclk3bUdadnZOS3k5M2JTc2RYVjg?oc=5",
-          "published_at": "2026-12-16T07:24:21+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXQyM2dyazNxXzJiVk9lTS1hV3MxV3lrS1RVZ0dKOWJjMW5kekJjanZoOHdCaWk3NFgwQm50SkNuNS1ZY3Z0VTUyTUNPVTZwNV9PZ3ZBTHQyV0RpTS1uQXNJR1RfcGRLaVloRDJSemNYWmhsMXRtZzE0dUZUNEhzQnhjMllyd09rSnpFMWJwYm5IM2ZrOXVLZndpZE5RZjBPNGk3NFBrWGNZYzBnVVFjSVpObnprdWJX?oc=5",
-          "published_at": "2026-12-15T20:58:00+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWkhXWXBRdUNNSHVreDV2UjBUaWxpRk9sOHRRRkNHY0FDM1hpcG43VTl3SmV1VFUtaFFBbzlKWDludDhmNldyN1dSMTQ1N0RtWU1XM1ZZa2VZbG5YR2s2ZE9LRWxpYWlOVWNEdVhJZ3hrb2xtaGV0VVl6MlU0QnBLakVqcnUtQXExWndWaUxVQTd1cWQyMm1LVXB3UDRoRGdmeGRPVkZrRW1WQUNVRE4tVzJTSjR2alptZ2Viclk3bUdadnZOS3k5M2JTc2RYVjg?oc=5",
-      "first_reported_at": "2026-12-15T20:58:00+00:00",
-      "update_count": 1,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-16T08:57:33.032484+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-16T09:51:36.977856+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-16T10:47:21.955105+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-16T11:42:08.739301+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-16T12:37:13.362716+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-16T12:53:15.447035+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-16T13:47:06.441311+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-16T14:42:45.198395+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-16T15:37:18.074280+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-16T16:32:16.241360+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORy1nUXVuY3FRenVkclFPampWUFdqY096dXNkTUtORGthR2EtV1lOZl90WWNRQnVKSS1ZYUNFVkhtTjRyYVdnbVl2LW9HVnI5cnZlVzJzZUM2MEN0WDlldTQ0SVhxZjVpXzNKRXg1clFTQWRDbEVGVlp6WXowQVBzV3lLYXoxZ1FpbjJYZVBLeFFMZnE0bDdreENFVjNodkdJNWZuc3A3M3E4TEx6MzJIV0x0Yk7SAboBQVVfeXFMTjNQTWlLY21iNkFjaVpLZk8zSnRYS2p2cXAyUUJ3QzVNaVhXejhmMzl6VllUWlhjNWxWVEEtUFdNSENqWXlVOFNqMnFmQ3lmQ2lRY2J3TDMwM0FlelBBdDhNU2x3Z1Y3X2dURzRKOXZacjNlVEd1SmJpQWtkcEpydWxNMGxtcHVwazJ6MVE5SzQ1bGU1WDRQcFhrQTNmb1N3TTdKTHVQalM5S25IcFBHamxldXdLSlFCLTdR?oc=5",
-            "published_at": "2026-12-03T20:05:22+00:00"
-          },
-          {
-            "title": "Houthi drone strikes iconic Riyadh tower",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWxDTzZ2V0FTbUVXbktHTUZsRmpKc1BPcHVDMHVGdGNmZUs0aXNzSzJVdGlJeUJaQjBqZVVIYllBMkFfbWNpTzdvWEsxMEtPVy1kdlEzOFo2YWlzM2duTmxEZDYyRGpIWmktSjBKMUw4WGgyTU5tZ05aQ2xKMUlNYXN4MTMzSlNU0gGOAUFVX3lxTFA0emkxV3JOM0J5QzhFUTV3TmhaLXAtNnJsMEQ5LUprUlhHM3JFa2haWUxUZVhwbDBjUk4xYnBXMFhLZWhFeXFlNWU4RlhvVHNpMk1sY2p5VllFN0Iyd2ZWci1GZ1UyVWVjakNqRWUyMDhkdzBrSE5GclJkcjc2M0NGTUplVV9RQzdlVUJwVXc?oc=5",
-            "published_at": "2026-12-07T02:40:56+00:00"
-          },
-          {
-            "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
-            "source": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
-            "published_at": "2026-12-09T02:02:32+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-03T20:05:22+00:00",
-        "search_query": "saudi arabia yemen",
-        "search_days": 730,
-        "searched_days": null,
         "search_status": "matched"
       }
     },
@@ -1371,6 +1306,10 @@
         {
           "at": "2026-12-16T16:32:16.241360+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-16T17:27:12.339742+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1378,7 +1317,7 @@
         "coverage_from": null,
         "search_query": "australia sold half",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -1414,7 +1353,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS0hNWDFTdkk5MnZwMmJQSzRXNkEzV2tQaG1ldmdrd3p0SHlVNmNlQlN3TTU5SDVYdGNkS3RFZ2RHRGpnNkxHazhER3BndmJuM2FrNXlPX3c3Rm9yWWg0UkJzNmNUWGo4VHhpdUliSklISE9ud0RZOGNrTm4yLXJwVTFhUXA?oc=5",
       "first_reported_at": "2026-12-16T09:36:56+00:00",
       "update_count": 2,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-16T12:37:13.362716+00:00",
@@ -1439,6 +1378,10 @@
         {
           "at": "2026-12-16T16:32:16.241360+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-16T17:27:12.339742+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1453,7 +1396,7 @@
         "coverage_from": "2026-11-30T16:56:00+00:00",
         "search_query": "uk andy burnham",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "matched"
       }
     },
@@ -1484,10 +1427,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-16T07:07:06.227785+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-16T08:02:10.407576+00:00",
           "source_count": 1
@@ -1530,6 +1469,10 @@
         },
         {
           "at": "2026-12-16T16:32:16.241360+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-16T17:27:12.339742+00:00",
           "source_count": 1
         }
       ],
@@ -1574,7 +1517,7 @@
       "lead_url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
       "first_reported_at": "2026-12-16T14:57:55+00:00",
       "update_count": 1,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-16T15:37:18.074280+00:00",
@@ -1583,6 +1526,10 @@
         {
           "at": "2026-12-16T16:32:16.241360+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-16T17:27:12.339742+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1590,7 +1537,7 @@
         "coverage_from": null,
         "search_query": "us kushner witkoff",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -1620,12 +1567,8 @@
       "lead_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdjNqWDlCVHdNYXFMclFiUlBHMmZXTHBZWTVBb1VBQmU4dC1kelF2QVZiV0ttX1ZJR29GSXBteEpHbzNJX3JmNkpHRVk0QjMyUEM0cWF1VHZGbzJOSWcwc3RSY0pXejhKTVFzWDdDa3FtbzBKdk1KdDRXZGFQR2dQR1RfY1NtZS1QSWptUy1VNnJBM3BrbklyY2NVVkN4dlRnLXRkT3FJaGhfRTRq?oc=5",
       "first_reported_at": "2026-12-15T14:40:25+00:00",
       "update_count": 2,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-16T07:07:06.227785+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-16T08:02:10.407576+00:00",
           "source_count": 1
@@ -1669,6 +1612,10 @@
         {
           "at": "2026-12-16T16:32:16.241360+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-16T17:27:12.339742+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1678,54 +1625,6 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
-      }
-    },
-    {
-      "id": "08d74f664481",
-      "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
-      "summary": "Nigeria is world's second-deadliest conflict nation after Ukraine - report BBC",
-      "image": "",
-      "category": "Europe/UK",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 38.8,
-      "published_at": "2026-12-14T18:06:30+00:00",
-      "source_count": 1,
-      "reasons": [
-        "record institutional or health trend"
-      ],
-      "sources": [
-        {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RT2laYUxlRk5xN1ZvWEtGTE94TzV2UWNNXzNyb2c3ZWdxbEpWOW9jMTlfVmhvMzlsaDZiSWFzUTFicERtN2xxNEFDLTZiSGpxblhnWl9HdDJlckE?oc=5",
-          "published_at": "2026-12-14T18:06:30+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RT2laYUxlRk5xN1ZvWEtGTE94TzV2UWNNXzNyb2c3ZWdxbEpWOW9jMTlfVmhvMzlsaDZiSWFzUTFicERtN2xxNEFDLTZiSGpxblhnWl9HdDJlckE?oc=5",
-      "first_reported_at": "2026-12-14T18:06:30+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-16T16:32:16.241360+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "World’s Deadliest Nation After Ukraine is Nigeria, Report Finds",
-            "source": "Bloomberg",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYmtrVGR0aDRzcHpmQ0lTVHYxbmNUenp3Ql8wRldnVk5zejNEdUd2c3o0Z0N5QTR5cHhOWlZ6MmMyOXBFbWUzOFNkVkNkT3BQSnB5ZF9LRlF6bll6WkZfUDU0dWpsT2FvZmJhZEpiWjllR2ZUbkdraEdCN1IzSTFzVzZGOU5DNzAxV2VQQ0Utd2M4UnlYM0VQOEJUbldfa3N3Y1FkWlJwYlpNb0dMMkhsSVFmWQ?oc=5",
-            "published_at": "2026-12-14T11:13:51+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-14T11:13:51+00:00",
-        "search_query": "nigeria ukraine conflict",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "matched"
       }
     }
   ],
@@ -1768,34 +1667,10 @@
       "published_at": "2026-12-14T03:41:08+00:00"
     },
     {
-      "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORy1nUXVuY3FRenVkclFPampWUFdqY096dXNkTUtORGthR2EtV1lOZl90WWNRQnVKSS1ZYUNFVkhtTjRyYVdnbVl2LW9HVnI5cnZlVzJzZUM2MEN0WDlldTQ0SVhxZjVpXzNKRXg1clFTQWRDbEVGVlp6WXowQVBzV3lLYXoxZ1FpbjJYZVBLeFFMZnE0bDdreENFVjNodkdJNWZuc3A3M3E4TEx6MzJIV0x0Yk7SAboBQVVfeXFMTjNQTWlLY21iNkFjaVpLZk8zSnRYS2p2cXAyUUJ3QzVNaVhXejhmMzl6VllUWlhjNWxWVEEtUFdNSENqWXlVOFNqMnFmQ3lmQ2lRY2J3TDMwM0FlelBBdDhNU2x3Z1Y3X2dURzRKOXZacjNlVEd1SmJpQWtkcEpydWxNMGxtcHVwazJ6MVE5SzQ1bGU1WDRQcFhrQTNmb1N3TTdKTHVQalM5S25IcFBHamxldXdLSlFCLTdR?oc=5",
-      "published_at": "2026-12-03T20:05:22+00:00"
-    },
-    {
-      "title": "Houthi drone strikes iconic Riyadh tower",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWxDTzZ2V0FTbUVXbktHTUZsRmpKc1BPcHVDMHVGdGNmZUs0aXNzSzJVdGlJeUJaQjBqZVVIYllBMkFfbWNpTzdvWEsxMEtPVy1kdlEzOFo2YWlzM2duTmxEZDYyRGpIWmktSjBKMUw4WGgyTU5tZ05aQ2xKMUlNYXN4MTMzSlNU0gGOAUFVX3lxTFA0emkxV3JOM0J5QzhFUTV3TmhaLXAtNnJsMEQ5LUprUlhHM3JFa2haWUxUZVhwbDBjUk4xYnBXMFhLZWhFeXFlNWU4RlhvVHNpMk1sY2p5VllFN0Iyd2ZWci1GZ1UyVWVjakNqRWUyMDhkdzBrSE5GclJkcjc2M0NGTUplVV9RQzdlVUJwVXc?oc=5",
-      "published_at": "2026-12-07T02:40:56+00:00"
-    },
-    {
-      "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
-      "published_at": "2026-12-09T02:02:32+00:00"
-    },
-    {
       "title": "UK’s Burnham warns the world is at an AI tipping point and the technology needs guardrails",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWmJab2xCVUtWdk84Mm5fSnBSZzJTdEJ6MDZjWVRiLUNYOGZxRUh2dm9oR0MwRVh3dm5vVGd6ZlJ4OGlCWkNjdEduR2U5bG5CTFBCTGlsN1IxUmJRZjRFREU2QV85cGJPN1ZZTkZ4akZYV2ZabVJVN1R4R0lhQVlBOHQ2OU5kOWJrT1AzU2Z5OHlVa0dPSTBrdmc3ZDM?oc=5",
       "published_at": "2026-11-30T16:56:00+00:00"
-    },
-    {
-      "title": "World’s Deadliest Nation After Ukraine is Nigeria, Report Finds",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYmtrVGR0aDRzcHpmQ0lTVHYxbmNUenp3Ql8wRldnVk5zejNEdUd2c3o0Z0N5QTR5cHhOWlZ6MmMyOXBFbWUzOFNkVkNkT3BQSnB5ZF9LRlF6bll6WkZfUDU0dWpsT2FvZmJhZEpiWjllR2ZUbkdraEdCN1IzSTFzVzZGOU5DNzAxV2VQQ0Utd2M4UnlYM0VQOEJUbldfa3N3Y1FkWlJwYlpNb0dMMkhsSVFmWQ?oc=5",
-      "published_at": "2026-12-14T11:13:51+00:00"
     },
     {
       "title": "Why has Australia sold half of its gold reserves?",
@@ -2084,6 +1959,12 @@
       "source": "Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWUdGR2dFYm9xRUgwbjVQX3ZkaTg2by1iZ0JCeGlhZFd2d1dWbnFfRzFIZEFjNkkxSGxyVU9uVjA0UEdKN1MxYnllTlJWaEtHMjNDTlRxRVlTb1Awc1BHbmNrTzVfWG1VblFYUjZHVktpbHp3aGM5ZVRiSzN0SUVfYnFKcUs?oc=5",
       "published_at": "2026-12-14T12:28:38+00:00"
+    },
+    {
+      "title": "World’s Deadliest Nation After Ukraine is Nigeria, Report Finds",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYmtrVGR0aDRzcHpmQ0lTVHYxbmNUenp3Ql8wRldnVk5zejNEdUd2c3o0Z0N5QTR5cHhOWlZ6MmMyOXBFbWUzOFNkVkNkT3BQSnB5ZF9LRlF6bll6WkZfUDU0dWpsT2FvZmJhZEpiWjllR2ZUbkdraEdCN1IzSTFzVzZGOU5DNzAxV2VQQ0Utd2M4UnlYM0VQOEJUbldfa3N3Y1FkWlJwYlpNb0dMMkhsSVFmWQ?oc=5",
+      "published_at": "2026-12-14T11:13:51+00:00"
     },
     {
       "title": "UK 'almost certain' Russia behind energy cyberattack in June, Burnham says",
@@ -2584,6 +2465,12 @@
       "published_at": "2026-12-09T02:06:10+00:00"
     },
     {
+      "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
+      "published_at": "2026-12-09T02:02:32+00:00"
+    },
+    {
       "title": "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkZHY0VBTjIzZVlvNG83WUItWnd3VGNScFpNbWhRZmVaTDY0T1ZjamRfVVgzeXprLVhxNV9RR1dtaU9JLTVBdXVDc0hoMUx3aGl1TENuMnkzeXlUVldLUTRnemRaMHBrY2lsZzJZc2VPOHNRUUlHdmVRa3pkME5FV1ptNl8zODZxTVNNbXE5T1B1WkVIcmxuZkk4bGg?oc=5",
@@ -2948,6 +2835,12 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNXFkNHJGVnNOWlVIb3c3dFVwUHZxNTFNdV9KWHNLV0ZCZkhDRThEWFp6Z0tTTE1NVkJPeWM3WWx0OWlfSWJTcHplRmFkZFNiOXFOSTRhMDhQLWo1MUx1c212aHI3ZUpIckVVMFllY1kzdnZialNNYkZsR0I0RGZ3X24yVFJXME5ldm85dkk3bGhKNmRWUlRXdWJtd0VMcFR6NTU0X1EyT3c3M2RHU3pSWjNTVVNOemdhQ3FzT1E3VmhGczVxeENYNm83RQ?oc=5",
       "published_at": "2026-12-07T05:16:33+00:00"
+    },
+    {
+      "title": "Houthi drone strikes iconic Riyadh tower",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWxDTzZ2V0FTbUVXbktHTUZsRmpKc1BPcHVDMHVGdGNmZUs0aXNzSzJVdGlJeUJaQjBqZVVIYllBMkFfbWNpTzdvWEsxMEtPVy1kdlEzOFo2YWlzM2duTmxEZDYyRGpIWmktSjBKMUw4WGgyTU5tZ05aQ2xKMUlNYXN4MTMzSlNU0gGOAUFVX3lxTFA0emkxV3JOM0J5QzhFUTV3TmhaLXAtNnJsMEQ5LUprUlhHM3JFa2haWUxUZVhwbDBjUk4xYnBXMFhLZWhFeXFlNWU4RlhvVHNpMk1sY2p5VllFN0Iyd2ZWci1GZ1UyVWVjakNqRWUyMDhkdzBrSE5GclJkcjc2M0NGTUplVV9RQzdlVUJwVXc?oc=5",
+      "published_at": "2026-12-07T02:40:56+00:00"
     },
     {
       "title": "Hurt by the Iran war, Bangladesh’s colossal clothing industry pushes for solar energy",
@@ -3398,6 +3291,12 @@
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/aje-onl-nf_50-vehicle-pile-up-in-northern-italy-injures-twelve-031226?traffic_source=rss",
       "published_at": "2026-12-03T21:22:22+00:00"
+    },
+    {
+      "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORy1nUXVuY3FRenVkclFPampWUFdqY096dXNkTUtORGthR2EtV1lOZl90WWNRQnVKSS1ZYUNFVkhtTjRyYVdnbVl2LW9HVnI5cnZlVzJzZUM2MEN0WDlldTQ0SVhxZjVpXzNKRXg1clFTQWRDbEVGVlp6WXowQVBzV3lLYXoxZ1FpbjJYZVBLeFFMZnE0bDdreENFVjNodkdJNWZuc3A3M3E4TEx6MzJIV0x0Yk7SAboBQVVfeXFMTjNQTWlLY21iNkFjaVpLZk8zSnRYS2p2cXAyUUJ3QzVNaVhXejhmMzl6VllUWlhjNWxWVEEtUFdNSENqWXlVOFNqMnFmQ3lmQ2lRY2J3TDMwM0FlelBBdDhNU2x3Z1Y3X2dURzRKOXZacjNlVEd1SmJpQWtkcEpydWxNMGxtcHVwazJ6MVE5SzQ1bGU1WDRQcFhrQTNmb1N3TTdKTHVQalM5S25IcFBHamxldXdLSlFCLTdR?oc=5",
+      "published_at": "2026-12-03T20:05:22+00:00"
     },
     {
       "title": "Protesterte mot Viking – trakk seg fra turnering",
@@ -4736,38 +4635,65 @@
     "d24a20cb8ac2": {
       "version": 4,
       "query": "us alex pretti shooting",
-      "at": "2026-12-16T16:32:16.241360+00:00",
+      "at": "2026-12-16T17:27:12.339742+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "50365e440263": {
+      "version": 4,
+      "query": "australia sold half",
+      "at": "2026-12-16T17:27:12.339742+00:00",
       "stage": 3,
       "matched": false,
       "exhausted": false,
       "searched_days": 365
     },
-    "50365e440263": {
-      "version": 4,
-      "query": "australia sold half",
-      "at": "2026-12-16T16:32:16.241360+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
-    },
     "b557ef06542d": {
       "version": 4,
       "query": "us kushner witkoff",
-      "at": "2026-12-16T16:32:16.241360+00:00",
-      "stage": 2,
+      "at": "2026-12-16T17:27:12.339742+00:00",
+      "stage": 3,
       "matched": false,
       "exhausted": false,
-      "searched_days": 180
+      "searched_days": 365
     },
     "60438fb5eaf6": {
       "version": 4,
       "query": "uk andy burnham",
-      "at": "2026-12-16T16:32:16.241360+00:00",
-      "stage": 1,
+      "at": "2026-12-16T17:27:12.339742+00:00",
+      "stage": 2,
       "matched": false,
       "exhausted": false,
-      "searched_days": 30
+      "searched_days": 180
+    },
+    "038445127f33": {
+      "version": 4,
+      "query": "india up delhi",
+      "at": "2026-12-16T17:27:12.339742+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "e4d98b519788": {
+      "version": 4,
+      "query": "microsoft just warned safety",
+      "at": "2026-12-16T17:27:12.339742+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "b9fa67410366": {
+      "version": 4,
+      "query": "peru el outbreak",
+      "at": "2026-12-16T17:27:12.339742+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
     },
     "a5db6198dd1a": {
       "version": 4,
@@ -4786,15 +4712,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "038445127f33": {
-      "version": 4,
-      "query": "india up delhi",
-      "at": "2026-12-16T15:37:18.074280+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 365
     },
     "b1a694f19c5c": {
       "version": 4,
@@ -5088,24 +5005,6 @@
       "version": 4,
       "query": "un ai safety",
       "at": "2026-12-15T17:32:18.535109+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "e4d98b519788": {
-      "version": 4,
-      "query": "microsoft just warned safety",
-      "at": "2026-12-15T16:37:40.577487+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "b9fa67410366": {
-      "version": 4,
-      "query": "peru el outbreak",
-      "at": "2026-12-15T16:37:40.577487+00:00",
       "stage": 3,
       "matched": false,
       "exhausted": true,
