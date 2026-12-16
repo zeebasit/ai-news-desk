@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T14:42:45.198395+00:00",
+  "generated_at": "2026-12-16T15:37:18.074280+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -50,6 +50,10 @@
         {
           "at": "2026-12-16T14:42:45.198395+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-16T15:37:18.074280+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -90,10 +94,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-16T05:17:27.404147+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-16T06:12:29.181452+00:00",
           "source_count": 1
@@ -136,6 +136,10 @@
         },
         {
           "at": "2026-12-16T14:42:45.198395+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-16T15:37:18.074280+00:00",
           "source_count": 1
         }
       ],
@@ -190,10 +194,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-16T05:17:27.404147+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-16T06:12:29.181452+00:00",
           "source_count": 3
         },
@@ -235,6 +235,10 @@
         },
         {
           "at": "2026-12-16T14:42:45.198395+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-16T15:37:18.074280+00:00",
           "source_count": 3
         }
       ],
@@ -248,88 +252,50 @@
       }
     },
     {
-      "id": "68e9a7349abe",
-      "title": "UN report warns of AI safety risk to children’s safety",
-      "summary": "UN report warns of AI safety risk to children’s safety Al Jazeera",
+      "id": "038445127f33",
+      "title": "506 deaths a day, India's road fatalities rise 4.3% in 2025; UP, Delhi top list",
+      "summary": "506 deaths a day, India's road fatalities rise 4.3% in 2025; UP, Delhi top list India Today",
       "image": "",
-      "category": "Tech",
+      "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 55.6,
-      "published_at": "2026-12-15T14:35:48+00:00",
-      "source_count": 1,
+      "score": 57.9,
+      "published_at": "2026-12-15T15:43:42+00:00",
+      "source_count": 2,
       "reasons": [
-        "high-impact event",
-        "frontier AI safety development"
+        "reported fatalities",
+        "significant accident with human impact"
       ],
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZGE2R29pZWtCcGMxbkF3QUtadGh6Vkhodi01VkQ2NEdCNFdLOFN6V18xWHFQVlkzUGNYQTkwZU5NTjZBS3BFRlNraFI4QjEtRVNKd1ZuWHJNOG5ybzF4UkpHQzRGN2VGRUNudnpVbTQ5TmhlbFh2a3JwWHo2aXk4SkgzNTgtRWJDclY3eHpYckozMWtEdWRnNGVYTEsxclVHeXJkNkVOSlfSAa4BQVVfeXFMTzVwYUhEZUZDVVZMLTRQYlZ2dWlfT050MUFaUUNnakpTdUpQV09ZYlZvTF9FTE5FMm5vNjVvZ1VQb3JUTmtHVWQ5cllKXzMxVmxPVmZvcTloX1gzWm15c2tXOGhVOGpod1JmMHNnMnlhQnBTT2pHQWVqdHFFV0diRjBMZU5lY2Q1b2xKUjF3RnJEd2liRV8wOTVXMHFwZmdzUU93QVVETDlJaDgyUldn?oc=5",
-          "published_at": "2026-12-15T14:35:48+00:00",
+          "name": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbC1EWFFFQUE2YWtMRUM3Rk1OeWdQbGNRQjV4bzA1MlBLZnI5ZnhwMGNmLUZlNncwVEUtNHcwNnkzdzBpR2Zndk9fN2swYzE2MC01QlN4d013bVFKT2dYbUdJNGtrZ1ZPOFZjYTNnM2lFLUs1TG1PYzd3OW5wZ0RldzdhOVRWRHp4akg2VlQ3Y0hGemdCMnhldlktMzdxa1RDdHQ3aXhqOG1Rclcxb1Y1M29aejNmRmR3aGxZUmlKVlI0ajgtVUdZYlJDaELSAdIBQVVfeXFMTU9TWTlYVHU5RlZkWDFpSXV3ZFQ0eUQxMlhTZ0thR2VIdlh5a3VlQ1pGZFl2di01S2NxRm10N0UxMENFbnJjU1R5VjJlTDJ6NnVHQV9weEZobXFVRGZRQXRCOWFiQWR1a2VMNURuTG8zN3FXT1c5enlfbk15MW1CU0ZMLXRYYkY4QU1UM0J2WllMZTVHbHZ5eFVLbC1vMlBkS0FxWmZ0cVZBRGNZYzlFU1BrVHRIVzV4SVIteTJwc1J2WHBsN29PNHlfNVZXM0tEb3ZB?oc=5",
+          "published_at": "2026-12-15T15:43:42+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "India Today",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNFJlSVVOSHRKUGc5UUx4WjdoNklKRkY5VGRDcTk4YW1VZ0JVS09kdHlYTGY5MmRwTk9QTFFQbVdnUWdmQVBYSnZkSkxCUFNPejFRd29SUXo4c2dQTVN1VHFfbXU3NXFRVmNJMXdGTjB2cTdiUW9mU2toTGs1NU9JZUtLeWctUnhKQ0VPbWFsbXNQT1MtQ0hXakVPWjBwNllNXzhuTTlJYS1xR2VHYnM1SWItam00U1pLWDV6c0ZIVTU3NFRFbld1TURGWm1JMHFLSExNWFZxT2NxODlPQ1pxOFVGY9IB6AFBVV95cUxOSWdidjlEMU9sR2E0eFNiQWx6aWU4eGRDS3ZhWlpJeGpOUE9oYUhJZ2FiblR5VGh6S2NJdHBrZXY5MHFmaXZWbV9kS19FZEFzVVJvdXJ1bWMzRW9aa3NsSEJBNE9jak1oUWcySHd6WG9xX2l6VElCX0YwdlBwRnRjMzhaNklsRTdaRUQxSWMtVGk5bEdreGlDVEk2STJmMVNCZGlIcVZTcVhsb3ZpT21VUWpxMWNZeS1ULWxic3RpWjdqd2tRR1o1dFZzdThxLUk4Z05PMXB0anE4R3dpV1ctOUVFelBHMXJM?oc=5",
+          "published_at": "2026-12-14T07:13:23+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZGE2R29pZWtCcGMxbkF3QUtadGh6Vkhodi01VkQ2NEdCNFdLOFN6V18xWHFQVlkzUGNYQTkwZU5NTjZBS3BFRlNraFI4QjEtRVNKd1ZuWHJNOG5ybzF4UkpHQzRGN2VGRUNudnpVbTQ5TmhlbFh2a3JwWHo2aXk4SkgzNTgtRWJDclY3eHpYckozMWtEdWRnNGVYTEsxclVHeXJkNkVOSlfSAa4BQVVfeXFMTzVwYUhEZUZDVVZMLTRQYlZ2dWlfT050MUFaUUNnakpTdUpQV09ZYlZvTF9FTE5FMm5vNjVvZ1VQb3JUTmtHVWQ5cllKXzMxVmxPVmZvcTloX1gzWm15c2tXOGhVOGpod1JmMHNnMnlhQnBTT2pHQWVqdHFFV0diRjBMZU5lY2Q1b2xKUjF3RnJEd2liRV8wOTVXMHFwZmdzUU93QVVETDlJaDgyUldn?oc=5",
-      "first_reported_at": "2026-12-15T14:35:48+00:00",
+      "lead_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNFJlSVVOSHRKUGc5UUx4WjdoNklKRkY5VGRDcTk4YW1VZ0JVS09kdHlYTGY5MmRwTk9QTFFQbVdnUWdmQVBYSnZkSkxCUFNPejFRd29SUXo4c2dQTVN1VHFfbXU3NXFRVmNJMXdGTjB2cTdiUW9mU2toTGs1NU9JZUtLeWctUnhKQ0VPbWFsbXNQT1MtQ0hXakVPWjBwNllNXzhuTTlJYS1xR2VHYnM1SWItam00U1pLWDV6c0ZIVTU3NFRFbld1TURGWm1JMHFLSExNWFZxT2NxODlPQ1pxOFVGY9IB6AFBVV95cUxOSWdidjlEMU9sR2E0eFNiQWx6aWU4eGRDS3ZhWlpJeGpOUE9oYUhJZ2FiblR5VGh6S2NJdHBrZXY5MHFmaXZWbV9kS19FZEFzVVJvdXJ1bWMzRW9aa3NsSEJBNE9jak1oUWcySHd6WG9xX2l6VElCX0YwdlBwRnRjMzhaNklsRTdaRUQxSWMtVGk5bEdreGlDVEk2STJmMVNCZGlIcVZTcVhsb3ZpT21VUWpxMWNZeS1ULWxic3RpWjdqd2tRR1o1dFZzdThxLUk4Z05PMXB0anE4R3dpV1ctOUVFelBHMXJM?oc=5",
+      "first_reported_at": "2026-12-15T15:43:42+00:00",
       "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-16T05:17:27.404147+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-16T06:12:29.181452+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-16T07:07:06.227785+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-16T08:02:10.407576+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-16T08:57:33.032484+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-16T09:51:36.977856+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-16T10:47:21.955105+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-16T11:42:08.739301+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-16T12:37:13.362716+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-16T12:53:15.447035+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-16T13:47:06.441311+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-16T14:42:45.198395+00:00",
-          "source_count": 1
+          "at": "2026-12-16T15:37:18.074280+00:00",
+          "source_count": 2
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "un ai safety",
+        "search_query": "india up delhi",
         "search_days": 730,
-        "searched_days": 730,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -376,6 +342,10 @@
         {
           "at": "2026-12-16T14:42:45.198395+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-16T15:37:18.074280+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -383,7 +353,7 @@
         "coverage_from": null,
         "search_query": "turkey africa warship military",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -407,7 +377,7 @@
         {
           "name": "Financial Times",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS0hNWDFTdkk5MnZwMmJQSzRXNkEzV2tQaG1ldmdrd3p0SHlVNmNlQlN3TTU5SDVYdGNkS3RFZ2RHRGpnNkxHazhER3BndmJuM2FrNXlPX3c3Rm9yWWg0UkJzNmNUWGo4VHhpdUliSklISE9ud0RZOGNrTm4yLXJwVTFhUXA?oc=5",
-          "published_at": "2026-12-16T09:36:56+00:00",
+          "published_at": "2026-12-16T06:03:27+00:00",
           "paywalled": true
         },
         {
@@ -443,6 +413,10 @@
         {
           "at": "2026-12-16T14:42:45.198395+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-16T15:37:18.074280+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -459,104 +433,6 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "matched"
-      }
-    },
-    {
-      "id": "27e6633dbd9b",
-      "title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report",
-      "summary": "Anthropic rejects UK Parliament's second request for unredacted AI safety report The Decoder",
-      "image": "",
-      "category": "Tech",
-      "importance": "Major",
-      "background_only": false,
-      "score": 53.5,
-      "published_at": "2026-12-15T21:25:04+00:00",
-      "source_count": 3,
-      "reasons": [
-        "high-impact event",
-        "frontier AI safety development"
-      ],
-      "sources": [
-        {
-          "name": "KarloBag.eu",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQkxBM3FRVzRTdjZTYzJoTVNhdmVGcEdpbUx2MlZuYk9DNUtjaVdMQ3pKcFJDSEJVQmh1eWMxdHppX29JbEJpdnh5T0JHcjNkY0pVVllEVDFfZFRKQXdMRWhzRnhRc1RONmN3LXRKVXp3T19OV0E5d3QwU1lqcnhPVGhhOXJBUkdyRTVBX2JEVUw2Tjd5c1N0MzYwQk1FUHBiVjRpRGlxV2JzMEh1SzFYdnlqcWJMZ2IycEdNMQ?oc=5",
-          "published_at": "2026-12-15T21:25:04+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "The Decoder",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZVVjcjdlSnFQSlFFR0lBX1g4cHBoNERWYklacmdiNldiTjRJQjVCOTVfakFka0llUzJoMFU3MnV2VVJVMWlzR2dwNXdOMVNvQ3hMVDlESUZfbGpwZno3SnhFLXdxOEQ1dzFBTlh6QjFLc1FFWURZMW5FS0doWlVlc2FFRE9yX0tPbkcybFN3bzdsRHk1ZUwyYndmSHdoSkdmUFJCQzl2WQ?oc=5",
-          "published_at": "2026-12-15T19:56:35+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeXpCY3NNdmt2M3ZoWjVQWnJneG4zU2R6S3ZUbVNyamZFOEJlUXpfRFBiQThQUnhQVmtBNEFVbkNaR3ZacS1UZ2pXa0JaekNhdzE5b1pWSHN0dmFtUDhIUWQtN2NzRzFzbFF6TzJBRERpdHJpSWhxek45RlotV0xvV3ExS015UUhzNmJCdVhNYnR2STFxazR2bXZVcUhKZWs5NkctdnVuZnFaQlZzb3dNMmxiQWdMWm1nRThOTTJuWE1xU28?oc=5",
-          "published_at": "2026-12-15T05:07:46+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZVVjcjdlSnFQSlFFR0lBX1g4cHBoNERWYklacmdiNldiTjRJQjVCOTVfakFka0llUzJoMFU3MnV2VVJVMWlzR2dwNXdOMVNvQ3hMVDlESUZfbGpwZno3SnhFLXdxOEQ1dzFBTlh6QjFLc1FFWURZMW5FS0doWlVlc2FFRE9yX0tPbkcybFN3bzdsRHk1ZUwyYndmSHdoSkdmUFJCQzl2WQ?oc=5",
-      "first_reported_at": "2026-12-15T21:25:04+00:00",
-      "update_count": 2,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-16T05:17:27.404147+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-16T06:12:29.181452+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-16T07:07:06.227785+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-16T08:02:10.407576+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-16T08:57:33.032484+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-16T09:51:36.977856+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-16T10:47:21.955105+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-16T11:42:08.739301+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-16T12:37:13.362716+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-16T12:53:15.447035+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-16T13:47:06.441311+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-16T14:42:45.198395+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "anthropic uk parliament safety",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
       }
     },
     {
@@ -602,6 +478,10 @@
         {
           "at": "2026-12-16T14:42:45.198395+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-16T15:37:18.074280+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -641,10 +521,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-16T05:17:27.404147+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-16T06:12:29.181452+00:00",
           "source_count": 1
@@ -687,6 +563,10 @@
         },
         {
           "at": "2026-12-16T14:42:45.198395+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-16T15:37:18.074280+00:00",
           "source_count": 1
         }
       ],
@@ -735,10 +615,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-16T05:17:27.404147+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-16T06:12:29.181452+00:00",
           "source_count": 1
         },
@@ -780,6 +656,10 @@
         },
         {
           "at": "2026-12-16T14:42:45.198395+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-16T15:37:18.074280+00:00",
           "source_count": 1
         }
       ],
@@ -821,10 +701,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-16T05:17:27.404147+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-16T06:12:29.181452+00:00",
           "source_count": 1
         },
@@ -866,6 +742,10 @@
         },
         {
           "at": "2026-12-16T14:42:45.198395+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-16T15:37:18.074280+00:00",
           "source_count": 1
         }
       ],
@@ -907,10 +787,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-16T05:17:27.404147+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-16T06:12:29.181452+00:00",
           "source_count": 1
         },
@@ -952,6 +828,10 @@
         },
         {
           "at": "2026-12-16T14:42:45.198395+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-16T15:37:18.074280+00:00",
           "source_count": 1
         }
       ],
@@ -1012,10 +892,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-16T05:17:27.404147+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-16T06:12:29.181452+00:00",
           "source_count": 3
         },
@@ -1058,6 +934,10 @@
         {
           "at": "2026-12-16T14:42:45.198395+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-16T15:37:18.074280+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -1087,7 +967,7 @@
       "title": "US immigration agent charged with murder over Alex Pretti shooting",
       "summary": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1190/live/aa8fc810-f8d8-11f1-8709-8773894d26e4.jpg",
-      "category": "World",
+      "category": "Stavanger/Rogaland",
       "importance": "Notable",
       "background_only": false,
       "score": 45.0,
@@ -1120,6 +1000,10 @@
         {
           "at": "2026-12-16T14:42:45.198395+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-16T15:37:18.074280+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1127,7 +1011,7 @@
         "coverage_from": null,
         "search_query": "us alex pretti shooting",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -1207,6 +1091,10 @@
         },
         {
           "at": "2026-12-16T14:42:45.198395+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-16T15:37:18.074280+00:00",
           "source_count": 2
         }
       ],
@@ -1297,6 +1185,10 @@
         {
           "at": "2026-12-16T14:42:45.198395+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-16T15:37:18.074280+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1328,6 +1220,103 @@
       }
     },
     {
+      "id": "01f870440459",
+      "title": "Turkey's Erdogan says in talks with Indonesia, Russia over S-400 missile systems",
+      "summary": "Turkey's Erdogan says in talks with Indonesia, Russia over S-400 missile systems Reuters",
+      "image": "",
+      "category": "Europe/UK",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 40.9,
+      "published_at": "2026-12-16T14:16:44+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOUVJQlFMX0E4MGZudnB5UV9WRXY5Yk5YSEF4UFVNOE9CaFVJS3RxU0NOOEVBcGFLbnNuenRlTXNsUFJOMGF1elpXaDc1NjJBRjY4eWVZXzVfSk5RMzAzVmo1b3IwTkhGdndPYjhkU2tYdGtfdDBrU2N6Q3dYZVVGb0NvaHFpSEN1ODZ3ZzJkU0ZaVTVBWHpfQ0RjQmdVd3dTMzJnNWQ4ME1VX256ckZSRERNQ05hUDFaWlk3UE5PUTZxSk1NeW1BdTJoNHdPZlFLTVVkMA?oc=5",
+          "published_at": "2026-12-16T14:07:15+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/16/erdogan-says-political-will-growing-for-turkiye-rejoining-f-35-programme?traffic_source=rss",
+          "published_at": "2026-12-16T14:16:44+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOUVJQlFMX0E4MGZudnB5UV9WRXY5Yk5YSEF4UFVNOE9CaFVJS3RxU0NOOEVBcGFLbnNuenRlTXNsUFJOMGF1elpXaDc1NjJBRjY4eWVZXzVfSk5RMzAzVmo1b3IwTkhGdndPYjhkU2tYdGtfdDBrU2N6Q3dYZVVGb0NvaHFpSEN1ODZ3ZzJkU0ZaVTVBWHpfQ0RjQmdVd3dTMzJnNWQ4ME1VX256ckZSRERNQ05hUDFaWlk3UE5PUTZxSk1NeW1BdTJoNHdPZlFLTVVkMA?oc=5",
+      "first_reported_at": "2026-12-16T14:16:44+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-16T15:37:18.074280+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "turkey erdogan indonesia",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "50365e440263",
+      "title": "Why has Australia sold half of its gold reserves?",
+      "summary": "Central bank reallocates $4.67bn from gold sales to strengthen currency reserves.",
+      "image": "",
+      "category": "World",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 40.8,
+      "published_at": "2026-12-16T14:34:41+00:00",
+      "source_count": 2,
+      "reasons": [
+        "significant public impact",
+        "significant transaction",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/16/why-has-australia-sold-half-of-its-gold-reserves?traffic_source=rss",
+          "published_at": "2026-12-16T14:34:41+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeG1WVURVZjYxakZ4SGdhQV9MS082RTl1d3FsT3NIX0pMY3FtdndRRnJGTUJBUWNUY2ctRnJWTl80SHFjdWtSMW5OMTluczVZUlpLa1g3SUozWkRkV0RlRFJNTTZxS2RFN0dOaGhkMkZxM3B4NmhydG9RTG84bDJ1S2FRRHVXV2xxRkJrblNYWmcySFgyQ0dUZ2ZhbHdpVlNiOERaWjZ0QU42dXI4VlNLZ3UwaU95MU9f?oc=5",
+          "published_at": "2026-12-15T22:01:37+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.aljazeera.com/news/2026/12/16/why-has-australia-sold-half-of-its-gold-reserves?traffic_source=rss",
+      "first_reported_at": "2026-12-16T14:34:41+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-16T15:37:18.074280+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "australia sold half",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
+      }
+    },
+    {
       "id": "f09188ae713b",
       "title": "More than 50 injured in explosion at concert in Colombia",
       "summary": "More than 50 injured in explosion at concert in Colombia Al Jazeera",
@@ -1354,10 +1343,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-16T05:17:27.404147+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-16T06:12:29.181452+00:00",
           "source_count": 1
@@ -1401,6 +1386,10 @@
         {
           "at": "2026-12-16T14:42:45.198395+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-16T15:37:18.074280+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1409,6 +1398,54 @@
         "search_query": "colombia explosion than",
         "search_days": 730,
         "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "b557ef06542d",
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
+      "category": "Europe/UK",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 40.5,
+      "published_at": "2026-12-16T14:57:55+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0pLNHhNT2JfUnBucUZNalMyeWRfdU5JUW9xbnVIRjdDV1k1U1RLdFJpRE9vdG9TLXdTNjhieEdEMWZyOENqNjVoMURDb05RRXJ5MmNuYlZhN3F3MlJLY3BqVE1kcXh3dmtJWFE3aGhuazVFeGxJWHFMRjBad29Idzh0Y1lWdDZLaFp6bUY2ZUI3UjdFdzUzc0UzRDN3WjVYdHJ1cjBGdw?oc=5",
+          "published_at": "2026-12-16T14:57:55+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-16T14:22:58+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "first_reported_at": "2026-12-16T14:57:55+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-16T15:37:18.074280+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "us kushner witkoff",
+        "search_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -1440,10 +1477,6 @@
       "update_count": 1,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-16T05:17:27.404147+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-16T06:12:29.181452+00:00",
           "source_count": 1
@@ -1486,6 +1519,10 @@
         },
         {
           "at": "2026-12-16T14:42:45.198395+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-16T15:37:18.074280+00:00",
           "source_count": 1
         }
       ],
@@ -1560,6 +1597,24 @@
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
       "published_at": "2026-12-09T02:02:32+00:00"
+    },
+    {
+      "title": "Why has Australia sold half of its gold reserves?",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/16/why-has-australia-sold-half-of-its-gold-reserves?traffic_source=rss",
+      "published_at": "2026-12-16T14:34:41+00:00"
+    },
+    {
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T14:22:58+00:00"
+    },
+    {
+      "title": "Turkey's Erdogan says in talks with Indonesia, Russia over S-400 missile systems",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOUVJQlFMX0E4MGZudnB5UV9WRXY5Yk5YSEF4UFVNOE9CaFVJS3RxU0NOOEVBcGFLbnNuenRlTXNsUFJOMGF1elpXaDc1NjJBRjY4eWVZXzVfSk5RMzAzVmo1b3IwTkhGdndPYjhkU2tYdGtfdDBrU2N6Q3dYZVVGb0NvaHFpSEN1ODZ3ZzJkU0ZaVTVBWHpfQ0RjQmdVd3dTMzJnNWQ4ME1VX256ckZSRERNQ05hUDFaWlk3UE5PUTZxSk1NeW1BdTJoNHdPZlFLTVVkMA?oc=5",
+      "published_at": "2026-12-16T14:07:15+00:00"
     },
     {
       "title": "Australia probes criminal links to cyberattacks as Albanese urges AI safeguards",
@@ -4482,27 +4537,72 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVzFQakZZX0tuY3NBTmY5c2ZxUVMtalhoRWEzMkx1YjFFb0luaHJYSzRpSFF5RExpX3ZqTmd6TjZOb0UyaWt0UVcwLXhZYm42ZUZrZkV1MTZvM0hweGZHX1NvN0RyeE0tdm5DdFhDUHZKQWxyN3MzYUowUnJpNXNobEVfdnN1OFZKMW5Hd1VTMEVsMnROb0ZZVEkyRWx0VF9ac25pQjg0Sl9OdnFBSHBBY2JNbnjSAboBQVVfeXFMTnNqSlM3NkdSazIteU1tVDJBNDkwYTVEV3NsYU1ScEJHWWgyS25WWGdGcWk1YTdxaGp1QVJDeGJJS09ZNlpaemJXVnZRckM1Y3pmRlI3bUFoVjJWODdIT0h0cHVpcHVUcno5UnRPc1N3OTFGWlVKaFVpQ3lYZkpOWEgyZmNYeW5xM3lINkhaVXRRaExjWlBWWGFLRkVRUzUxWTQ0YTdkb1FNcXBGdl9KWTJQdF8yb1pOQ25R?oc=5",
       "published_at": "2026-11-26T08:00:00+00:00"
-    },
-    {
-      "title": "Israel's Eisenkot reaches deal with left-wing faction as coalition talks gain steam",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQnltOGlBZG16OU1LUGlBS25WVUFhN2VnM0NhWHpzTlVscC1iOE5kdFZnaGhBbmNOdm80b05IQWttZm9MV0liVmZzVE56bXVxSHJXYXBmMktWSVQwZ2hfNmVGdWVJQmp5RkRtS1dXR0wwT0pXX1dFdUM5dDJrUWNTNHVsYjRNWXBWcmx3RTlqQ0ZQNEJWWFVxalA1Z0tkRExSbGJVOWpWX1pMY25aZHB3VnlvTWF0QUNvaElpM0FORVM5a1ZPa05mWDBXQQ?oc=5",
-      "published_at": "2026-11-26T08:00:00+00:00"
-    },
-    {
-      "title": "Thirteen dead as mine disaster highlights illegal hunt for gold",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmde1zr0nlyro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-26T07:31:24+00:00"
-    },
-    {
-      "title": "Rescuers battle wet, dark conditions in flooded Indonesian mine where 16 died and 10 are missing",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2k5ZE4zX1RNVDhlc3RhSzRLNVEzVF9GSm9WaEd1SzFxZllTMUt4a3VwX3M1eG91b1pyLXVNZFpKZ0VoaUVQYnZCYk8zTHZPSFBsdUFuZnZTU1VxLVp1a2JROVdCNVZ3VTB5eTJRVHV3MzhHckZuY1RvWThqR194VDNhbmhqUjQtaTRRRWxubUpFUFRzOWh4MDhDOA?oc=5",
-      "published_at": "2026-11-26T07:13:00+00:00"
     }
   ],
   "context_checks": {
+    "2ca88e9d9d7c": {
+      "version": 4,
+      "query": "turkey africa warship military",
+      "at": "2026-12-16T15:37:18.074280+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "d24a20cb8ac2": {
+      "version": 4,
+      "query": "us alex pretti shooting",
+      "at": "2026-12-16T15:37:18.074280+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "038445127f33": {
+      "version": 4,
+      "query": "india up delhi",
+      "at": "2026-12-16T15:37:18.074280+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "b1a694f19c5c": {
+      "version": 4,
+      "query": "china gansu earthquake",
+      "at": "2026-12-16T15:37:18.074280+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "01f870440459": {
+      "version": 4,
+      "query": "turkey erdogan indonesia",
+      "at": "2026-12-16T15:37:18.074280+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "50365e440263": {
+      "version": 4,
+      "query": "australia sold half",
+      "at": "2026-12-16T15:37:18.074280+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "b557ef06542d": {
+      "version": 4,
+      "query": "us kushner witkoff",
+      "at": "2026-12-16T15:37:18.074280+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
     "e5ccf04dcbb7": {
       "version": 4,
       "query": "chinese warri port",
@@ -4512,30 +4612,12 @@
       "exhausted": true,
       "searched_days": 730
     },
-    "2ca88e9d9d7c": {
-      "version": 4,
-      "query": "turkey africa warship military",
-      "at": "2026-12-16T14:42:45.198395+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 365
-    },
     "bbc046baa8dc": {
       "version": 4,
       "query": "british russia uk cyberattack",
       "at": "2026-12-16T14:42:45.198395+00:00",
       "stage": 0,
       "matched": true,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "d24a20cb8ac2": {
-      "version": 4,
-      "query": "us alex pretti shooting",
-      "at": "2026-12-16T14:42:45.198395+00:00",
-      "stage": 1,
-      "matched": false,
       "exhausted": false,
       "searched_days": 30
     },
@@ -4592,15 +4674,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "038445127f33": {
-      "version": 4,
-      "query": "india up delhi",
-      "at": "2026-12-16T10:47:21.955105+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
     },
     "be7f134aa875": {
       "version": 4,
@@ -4853,15 +4926,6 @@
       "matched": false,
       "exhausted": false,
       "searched_days": 365
-    },
-    "b1a694f19c5c": {
-      "version": 4,
-      "query": "china gansu earthquake",
-      "at": "2026-12-15T14:47:12.408368+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
     },
     "6986b367bdcc": {
       "version": 4,
@@ -8973,33 +9037,6 @@
       "at": "2026-11-26T11:52:04.911049+00:00",
       "stage": 1,
       "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "9e51154d2240": {
-      "version": 4,
-      "query": "bangkok refinery explosion",
-      "at": "2026-11-26T11:52:04.911049+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "da9a0e5b4425": {
-      "version": 4,
-      "query": "sudan war drought",
-      "at": "2026-11-26T10:02:19.467227+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "80dcb20cb4fc": {
-      "version": 4,
-      "query": "ebola congo outbreak",
-      "at": "2026-11-26T10:02:19.467227+00:00",
-      "stage": 0,
-      "matched": true,
       "exhausted": false,
       "searched_days": 30
     }
