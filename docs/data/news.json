@@ -1,29 +1,36 @@
 {
-  "generated_at": "2026-12-16T08:02:10.407576+00:00",
+  "generated_at": "2026-12-16T08:57:33.032484+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
       "id": "be151f41da5e",
-      "title": "India coal mine blast death toll rises to 18, worst possible in two decades",
-      "summary": "India coal mine blast death toll rises to 18, worst possible in two decades Reuters",
+      "title": "India coal mine blast death toll rises to 18, survivors unlikely",
+      "summary": "India coal mine blast death toll rises to 18, survivors unlikely Reuters",
       "image": "",
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 61.6,
-      "published_at": "2026-12-16T06:55:11+00:00",
-      "source_count": 2,
+      "score": 79.7,
+      "published_at": "2026-12-16T07:49:00+00:00",
+      "source_count": 3,
       "reasons": [
         "reported fatalities",
         "significant accident with human impact",
-        "2 trusted sources"
+        "3 trusted sources",
+        "rapid cross-source coverage"
       ],
       "sources": [
         {
           "name": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSUx6LUFhb0FBZGJQbzhsbWRINkQ4VEhCYmlaM05RaEd6UVd6WFBILVRwQW1GYWpkN29DVGQySnBzeVpLelFfSzFTWl9vSUVxRTVZcWZ0YXFsaEsxNFBRVTBqekVZVnB0ZDJrb1J0a2VJb1I3QjNBNF9ncjBISVhSNFpxNGVaaEhRV1kzclhXM0M4bHIyRFVGSDBoVlUyRDR6a0luVmRrSGRUQmNnV1dSR0l0NnpZdEc4UXBDdw?oc=5",
-          "published_at": "2026-12-16T05:53:43+00:00",
+          "published_at": "2026-12-16T07:49:00+00:00",
           "paywalled": false
+        },
+        {
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQckJULWFSX3pKUl9sZE1qelE2bkVrcVZ6NjJ0aV82dzRrTGpVcC1MTWtyajM3QXpuZ2w1ODhQNkpNZVQ1TDhsLVpwOUpxSG5YcVZJaHVObk1HTi1aV1FuX21PcDlLMklCbG1mNDBWaDFIcGR0X1hWcjdLWXBmeHJNc3puUmNwNTY1RFFfWkJoV2pzRDFmS3V5VDl4a0dXdGpoZ3lMVHU3dk04MXpMbm5SbFRLY2o?oc=5",
+          "published_at": "2026-12-16T04:16:00+00:00",
+          "paywalled": true
         },
         {
           "name": "Al Jazeera",
@@ -34,8 +41,13 @@
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSUx6LUFhb0FBZGJQbzhsbWRINkQ4VEhCYmlaM05RaEd6UVd6WFBILVRwQW1GYWpkN29DVGQySnBzeVpLelFfSzFTWl9vSUVxRTVZcWZ0YXFsaEsxNFBRVTBqekVZVnB0ZDJrb1J0a2VJb1I3QjNBNF9ncjBISVhSNFpxNGVaaEhRV1kzclhXM0M4bHIyRFVGSDBoVlUyRDR6a0luVmRrSGRUQmNnV1dSR0l0NnpZdEc4UXBDdw?oc=5",
       "first_reported_at": "2026-12-13T09:56:22+00:00",
-      "update_count": 4,
+      "update_count": 5,
       "updated": true,
+      "coverage_momentum": {
+        "new_sources": 2,
+        "hours": 2.75,
+        "bonus": 6.0
+      },
       "coverage_history": [
         {
           "at": "2026-12-16T02:32:23.030239+00:00",
@@ -64,6 +76,10 @@
         {
           "at": "2026-12-16T08:02:10.407576+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-16T08:57:33.032484+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -71,21 +87,21 @@
         "coverage_from": null,
         "search_query": "india explosion coal",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
     {
       "id": "038445127f33",
-      "title": "506 deaths a day, India's road fatalities rise 4.3% in 2025; UP, Delhi top list",
-      "summary": "506 deaths a day, India's road fatalities rise 4.3% in 2025; UP, Delhi top list India Today",
+      "title": "India records 506 road deaths every day in 2025: Fatalities hit record 1.85 lakh, shows MoRTH report",
+      "summary": "India records 506 road deaths every day in 2025: Fatalities hit record 1.85 lakh, shows MoRTH report CNBC TV18",
       "image": "",
       "category": "World",
       "importance": "Major",
       "background_only": false,
       "score": 59.9,
       "published_at": "2026-12-15T15:43:42+00:00",
-      "source_count": 3,
+      "source_count": 4,
       "reasons": [
         "reported fatalities",
         "record institutional or health trend",
@@ -96,6 +112,12 @@
           "name": "Business Standard",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbC1EWFFFQUE2YWtMRUM3Rk1OeWdQbGNRQjV4bzA1MlBLZnI5ZnhwMGNmLUZlNncwVEUtNHcwNnkzdzBpR2Zndk9fN2swYzE2MC01QlN4d013bVFKT2dYbUdJNGtrZ1ZPOFZjYTNnM2lFLUs1TG1PYzd3OW5wZ0RldzdhOVRWRHp4akg2VlQ3Y0hGemdCMnhldlktMzdxa1RDdHQ3aXhqOG1Rclcxb1Y1M29aejNmRmR3aGxZUmlKVlI0ajgtVUdZYlJDaELSAdIBQVVfeXFMTU9TWTlYVHU5RlZkWDFpSXV3ZFQ0eUQxMlhTZ0thR2VIdlh5a3VlQ1pGZFl2di01S2NxRm10N0UxMENFbnJjU1R5VjJlTDJ6NnVHQV9weEZobXFVRGZRQXRCOWFiQWR1a2VMNURuTG8zN3FXT1c5enlfbk15MW1CU0ZMLXRYYkY4QU1UM0J2WllMZTVHbHZ5eFVLbC1vMlBkS0FxWmZ0cVZBRGNZYzlFU1BrVHRIVzV4SVIteTJwc1J2WHBsN29PNHlfNVZXM0tEb3ZB?oc=5",
           "published_at": "2026-12-15T15:43:42+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "CNBC TV18",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNR3lTQWVMYW1mMWphQlk0UGZyQkhkbDVvZ2lVUnhZS3pBaXc2RUdMZ1lGYVpMeE8xTDMweE5Jc0RfdWRSVGxCZXBYaGJUck1zclY0TUJmbnlmS2xtTGEtRkNncHltOFMyRlFPVmdwaGcxRTlFYV9ETWwzbm5pMDg0MERkZlpVT1J5SGxfc1I0T3VfR1ZaZmE3aF9ISllYUlJDb1lqN3M0cG80OGp0aWhQYnh6ZUljd2tkVGFoRDdLSWY3V0g2QUF3SjE4T2F3YUpHV29OWUt6VVZod9IB3wFBVV95cUxQbVoxRnRNeWZhNFg5cmhKOXNuOTJXRTNqYldYdWk2ZXY5ZHlsLU85RFRpQmxrbUIyd19ILXhHN09DSXZqS3A0V281c0VFNDczX0RzYlhHbzAwVlFZTWpTRXM4THFUYXlGTnZoYWxWVHA3ZFVJMEFMd1A2UEVsNUozYTZyUjVNOE9mRnpHNFl5YWdpdjhxbGhMQTVzY0N5bnZNcjB4d1NBdHJZa0x0ZkhDYURkYjZQYW5mUzMyVHNIWGxfNUNGcEMxQl96T1EzZ3Y2QmZEQ3pjRkIxMW1YaFVF?oc=5",
+          "published_at": "2026-12-14T09:20:22+00:00",
           "paywalled": false
         },
         {
@@ -111,10 +133,10 @@
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNFJlSVVOSHRKUGc5UUx4WjdoNklKRkY5VGRDcTk4YW1VZ0JVS09kdHlYTGY5MmRwTk9QTFFQbVdnUWdmQVBYSnZkSkxCUFNPejFRd29SUXo4c2dQTVN1VHFfbXU3NXFRVmNJMXdGTjB2cTdiUW9mU2toTGs1NU9JZUtLeWctUnhKQ0VPbWFsbXNQT1MtQ0hXakVPWjBwNllNXzhuTTlJYS1xR2VHYnM1SWItam00U1pLWDV6c0ZIVTU3NFRFbld1TURGWm1JMHFLSExNWFZxT2NxODlPQ1pxOFVGY9IB6AFBVV95cUxOSWdidjlEMU9sR2E0eFNiQWx6aWU4eGRDS3ZhWlpJeGpOUE9oYUhJZ2FiblR5VGh6S2NJdHBrZXY5MHFmaXZWbV9kS19FZEFzVVJvdXJ1bWMzRW9aa3NsSEJBNE9jak1oUWcySHd6WG9xX2l6VElCX0YwdlBwRnRjMzhaNklsRTdaRUQxSWMtVGk5bEdreGlDVEk2STJmMVNCZGlIcVZTcVhsb3ZpT21VUWpxMWNZeS1ULWxic3RpWjdqd2tRR1o1dFZzdThxLUk4Z05PMXB0anE4R3dpV1ctOUVFelBHMXJM?oc=5",
+      "lead_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNR3lTQWVMYW1mMWphQlk0UGZyQkhkbDVvZ2lVUnhZS3pBaXc2RUdMZ1lGYVpMeE8xTDMweE5Jc0RfdWRSVGxCZXBYaGJUck1zclY0TUJmbnlmS2xtTGEtRkNncHltOFMyRlFPVmdwaGcxRTlFYV9ETWwzbm5pMDg0MERkZlpVT1J5SGxfc1I0T3VfR1ZaZmE3aF9ISllYUlJDb1lqN3M0cG80OGp0aWhQYnh6ZUljd2tkVGFoRDdLSWY3V0g2QUF3SjE4T2F3YUpHV29OWUt6VVZod9IB3wFBVV95cUxQbVoxRnRNeWZhNFg5cmhKOXNuOTJXRTNqYldYdWk2ZXY5ZHlsLU85RFRpQmxrbUIyd19ILXhHN09DSXZqS3A0V281c0VFNDczX0RzYlhHbzAwVlFZTWpTRXM4THFUYXlGTnZoYWxWVHA3ZFVJMEFMd1A2UEVsNUozYTZyUjVNOE9mRnpHNFl5YWdpdjhxbGhMQTVzY0N5bnZNcjB4d1NBdHJZa0x0ZkhDYURkYjZQYW5mUzMyVHNIWGxfNUNGcEMxQl96T1EzZ3Y2QmZEQ3pjRkIxMW1YaFVF?oc=5",
       "first_reported_at": "2026-12-15T15:43:42+00:00",
-      "update_count": 0,
-      "updated": false,
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-16T03:27:49.544215+00:00",
@@ -139,14 +161,18 @@
         {
           "at": "2026-12-16T08:02:10.407576+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-16T08:57:33.032484+00:00",
+          "source_count": 4
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "india up delhi",
+        "search_query": "india fatalities morth",
         "search_days": 730,
-        "searched_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -210,6 +236,10 @@
         {
           "at": "2026-12-16T08:02:10.407576+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-16T08:57:33.032484+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -222,6 +252,48 @@
       }
     },
     {
+      "id": "b3236317bb4c",
+      "title": "Manslaughter charges filed over 2010 New Zealand mine explosion that killed 29",
+      "summary": "Manslaughter charges filed over 2010 New Zealand mine explosion that killed 29 AP News",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 58.2,
+      "published_at": "2026-12-16T04:33:00+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX3NIek5MNHVVZWEyWWxKVjVRb19tQ2pvZ2pEakZuSkplWXZQcVVpMXFDd3pfZHR0OTA5d0JBN3RMZ0pIYjVTdDEwbkp6UkdXZjlaWE9GQWR4R01KbmlicnlWVzhBd3lQSHQ0Y2t5czRUamY5UlR4WndKZE1rN2w0cFN3QXNDQUt3Zlc4VmRIbHV1WkNNVTlMT0doQXdrMXlkb2pDS0ItcjB4dDQ?oc=5",
+          "published_at": "2026-12-16T04:33:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX3NIek5MNHVVZWEyWWxKVjVRb19tQ2pvZ2pEakZuSkplWXZQcVVpMXFDd3pfZHR0OTA5d0JBN3RMZ0pIYjVTdDEwbkp6UkdXZjlaWE9GQWR4R01KbmlicnlWVzhBd3lQSHQ0Y2t5czRUamY5UlR4WndKZE1rN2w0cFN3QXNDQUt3Zlc4VmRIbHV1WkNNVTlMT0doQXdrMXlkb2pDS0ItcjB4dDQ?oc=5",
+      "first_reported_at": "2026-12-16T04:33:00+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-16T08:57:33.032484+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "manslaughter zealand explosion",
+        "search_days": 730,
+        "searched_days": 180,
+        "search_status": "searched"
+      }
+    },
+    {
       "id": "b1a694f19c5c",
       "title": "China: 61 dead in earthquake in Gansu, state media report",
       "summary": "China: 61 dead in earthquake in Gansu, state media report BBC",
@@ -230,7 +302,7 @@
       "importance": "Major",
       "background_only": false,
       "score": 58.1,
-      "published_at": "2026-12-15T04:35:06+00:00",
+      "published_at": "2026-12-15T12:18:00+00:00",
       "source_count": 3,
       "reasons": [
         "high-impact event",
@@ -252,15 +324,15 @@
         },
         {
           "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUW9TYWhnLU5JSF9KVXZFY3c4VTJNUm1qY3M4b19tRnNrcThDQlI2ZHZ5NmFEM3Vid3hEaTNJdkFMcXB5a1NpdmRLbjR0Y3NheGIzLVV4TnBwdDIxM25lNldFdWw0Y3NjVG1mLTZtZ2djSXJDd085OTN4MHFzS3FOeXZOd1o3WGRxQlE?oc=5",
-          "published_at": "2026-12-15T02:40:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWEhsQ1dSbkdYOE1GV0ZnVTZVcDUyd2RjcUsza3ZmMWJ5dG9Kd3N5c0FmdFdRNFBLV2NKbldXT3FBQ2lKWEgwaXVyazhtVDB1RDJJUTcxTTlPUE1yTzMwc25QR1Rra3drOGpLd2U2Nm56UUM0YW5EUkp4eEhzRkIyMm42MkNKVFZtcDNrT0RwT2tBZUZJ?oc=5",
+          "published_at": "2026-12-15T12:18:00+00:00",
           "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00YjhhZzNsMVg4eTdZMGVhandvVzItOXJkeGRlYTJsX3Bpc1JlU3JVZW5ZZy1VeDFOempZLUt5cEZnVXB0RnkxM2RRemhZV1J6SlQ3NXJKUlh4ajA?oc=5",
       "first_reported_at": "2026-12-15T12:18:00+00:00",
-      "update_count": 1,
-      "updated": false,
+      "update_count": 2,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-16T01:34:09.451767+00:00",
@@ -292,6 +364,10 @@
         },
         {
           "at": "2026-12-16T08:02:10.407576+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-16T08:57:33.032484+00:00",
           "source_count": 3
         }
       ],
@@ -363,6 +439,10 @@
         {
           "at": "2026-12-16T08:02:10.407576+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-16T08:57:33.032484+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -432,6 +512,10 @@
         },
         {
           "at": "2026-12-16T08:02:10.407576+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-16T08:57:33.032484+00:00",
           "source_count": 1
         }
       ],
@@ -503,6 +587,10 @@
         {
           "at": "2026-12-16T08:02:10.407576+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-16T08:57:33.032484+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -511,79 +599,6 @@
         "search_query": "wareham development sees safety",
         "search_days": 730,
         "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "be151f41da5e",
-      "title": "Death Toll Rises to 13 in Serbia Explosions",
-      "summary": "Death Toll Rises to 13 in Serbia Explosions The New York Times",
-      "image": "",
-      "category": "US/Canada",
-      "importance": "Major",
-      "background_only": false,
-      "score": 54.0,
-      "published_at": "2026-12-13T17:18:04+00:00",
-      "source_count": 2,
-      "reasons": [
-        "reported fatalities",
-        "large human impact",
-        "significant accident with human impact"
-      ],
-      "sources": [
-        {
-          "name": "UkrMedia News",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVWgzS195ZDZFSVJYdmNzTk00QjI1ODFzcnlzS3IxUDBGRkJ1b3NLTUdEVEpsVi1JVkxSSEFsRXBvVTRxYnE1TnlSYUtmSlhtZ09OOHJGSUsyOUpOOWI0SHk4TEZHYUVSbGEtTzBPaE9MdWF1TVNHSjNsZVFkenNGN0hzNURaQQ?oc=5",
-          "published_at": "2026-12-13T17:18:04+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaW9RU09iTkoyVjZINkVYcVlSNDNJdlgySUozSWUtYVRpR0hCZWJCVWFvQlVhQzhFcDlSQ0Q2MWVEc3pQeEVraWtkTXcxdnh6SDd5dHJpSVZ0RDRFcFBiQ3pXTTRXaGlpWnZBZW41WUZqOElQSmJDU1hCMzRwZU1qRFlXWVVST1R1Vnc?oc=5",
-          "published_at": "2026-12-13T09:56:22+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaW9RU09iTkoyVjZINkVYcVlSNDNJdlgySUozSWUtYVRpR0hCZWJCVWFvQlVhQzhFcDlSQ0Q2MWVEc3pQeEVraWtkTXcxdnh6SDd5dHJpSVZ0RDRFcFBiQ3pXTTRXaGlpWnZBZW41WUZqOElQSmJDU1hCMzRwZU1qRFlXWVVST1R1Vnc?oc=5",
-      "first_reported_at": "2026-12-13T09:56:22+00:00",
-      "update_count": 1,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-16T02:32:23.030239+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-16T03:27:49.544215+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-16T04:22:16.629379+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-16T05:17:27.404147+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-16T06:12:29.181452+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-16T07:07:06.227785+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-16T08:02:10.407576+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "toll rises serbia explosion",
-        "search_days": 730,
-        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -652,6 +667,10 @@
         {
           "at": "2026-12-16T08:02:10.407576+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-16T08:57:33.032484+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -660,6 +679,76 @@
         "search_query": "anthropic uk parliament safety",
         "search_days": 730,
         "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "be151f41da5e",
+      "title": "Death Toll Rises to 13 in Serbia Explosions",
+      "summary": "Death Toll Rises to 13 in Serbia Explosions The New York Times",
+      "image": "",
+      "category": "US/Canada",
+      "importance": "Major",
+      "background_only": false,
+      "score": 49.0,
+      "published_at": "2026-12-13T09:56:22+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaW9RU09iTkoyVjZINkVYcVlSNDNJdlgySUozSWUtYVRpR0hCZWJCVWFvQlVhQzhFcDlSQ0Q2MWVEc3pQeEVraWtkTXcxdnh6SDd5dHJpSVZ0RDRFcFBiQ3pXTTRXaGlpWnZBZW41WUZqOElQSmJDU1hCMzRwZU1qRFlXWVVST1R1Vnc?oc=5",
+          "published_at": "2026-12-13T09:56:22+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaW9RU09iTkoyVjZINkVYcVlSNDNJdlgySUozSWUtYVRpR0hCZWJCVWFvQlVhQzhFcDlSQ0Q2MWVEc3pQeEVraWtkTXcxdnh6SDd5dHJpSVZ0RDRFcFBiQ3pXTTRXaGlpWnZBZW41WUZqOElQSmJDU1hCMzRwZU1qRFlXWVVST1R1Vnc?oc=5",
+      "first_reported_at": "2026-12-13T09:56:22+00:00",
+      "update_count": 1,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-16T02:32:23.030239+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-16T03:27:49.544215+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-16T04:22:16.629379+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-16T05:17:27.404147+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-16T06:12:29.181452+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-16T07:07:06.227785+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-16T08:02:10.407576+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-16T08:57:33.032484+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "toll rises serbia explosion",
+        "search_days": 730,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -722,6 +811,10 @@
         {
           "at": "2026-12-16T08:02:10.407576+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-16T08:57:33.032484+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -738,6 +831,48 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "matched"
+      }
+    },
+    {
+      "id": "88f59a16c313",
+      "title": "Serbia ammunition plant blast leaves 13 dead and 1,770 hurt",
+      "summary": "Serbia ammunition plant blast leaves 13 dead and 1,770 hurt UkrMedia News",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 48.4,
+      "published_at": "2026-12-13T17:18:04+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "UkrMedia News",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVWgzS195ZDZFSVJYdmNzTk00QjI1ODFzcnlzS3IxUDBGRkJ1b3NLTUdEVEpsVi1JVkxSSEFsRXBvVTRxYnE1TnlSYUtmSlhtZ09OOHJGSUsyOUpOOWI0SHk4TEZHYUVSbGEtTzBPaE9MdWF1TVNHSjNsZVFkenNGN0hzNURaQQ?oc=5",
+          "published_at": "2026-12-13T17:18:04+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVWgzS195ZDZFSVJYdmNzTk00QjI1ODFzcnlzS3IxUDBGRkJ1b3NLTUdEVEpsVi1JVkxSSEFsRXBvVTRxYnE1TnlSYUtmSlhtZ09OOHJGSUsyOUpOOWI0SHk4TEZHYUVSbGEtTzBPaE9MdWF1TVNHSjNsZVFkenNGN0hzNURaQQ?oc=5",
+      "first_reported_at": "2026-12-13T17:18:04+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-16T08:57:33.032484+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "serbia explosion ammunition",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
       }
     },
     {
@@ -798,6 +933,10 @@
         },
         {
           "at": "2026-12-16T08:02:10.407576+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-16T08:57:33.032484+00:00",
           "source_count": 1
         }
       ],
@@ -869,6 +1008,10 @@
         {
           "at": "2026-12-16T08:02:10.407576+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-16T08:57:33.032484+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -922,6 +1065,10 @@
         },
         {
           "at": "2026-12-16T08:02:10.407576+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-16T08:57:33.032484+00:00",
           "source_count": 1
         }
       ],
@@ -1012,6 +1159,10 @@
         {
           "at": "2026-12-16T08:02:10.407576+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-16T08:57:33.032484+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -1068,7 +1219,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeTljT3hXSWR4MGtod1lXNG1GSEFpd00xSExmNUxaczJWU3pueWlDbG5aaG85clBBTlRiblFCcHlTUGxtZXZ0bmFDUkRnNWMzQ3A5dHdWVVJ4ZXVxQlFIS3ZTQmFVNFRlNHJEd1VrT215dlZOVGFOZTJtZnk3VVd5V05Oajd1eFJPdDM2TW11T3lDNFVqTWpQVk51TTdKUDgwaU5tZGNNbDZNY0dRbHZSZmcwOE95UEtJZnpaV0VGbnItYW9L?oc=5",
       "first_reported_at": "2026-12-16T04:21:04+00:00",
       "update_count": 2,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-16T06:12:29.181452+00:00",
@@ -1080,6 +1231,10 @@
         },
         {
           "at": "2026-12-16T08:02:10.407576+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-16T08:57:33.032484+00:00",
           "source_count": 2
         }
       ],
@@ -1102,6 +1257,176 @@
         "search_query": "australia albanese ai",
         "search_days": 730,
         "searched_days": 30,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "eeb3dc4e9f44",
+      "title": "Allstate investigates AI-driven cyberattacks, sees no material financial impact",
+      "summary": "Allstate investigates AI-driven cyberattacks, sees no material financial impact Reuters",
+      "image": "",
+      "category": "Tech",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 42.9,
+      "published_at": "2026-12-16T00:33:13+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaG1IOFpQTmhZS25Nb28zMGJfY24yQ0lFWklZN1A0ZXBxOHVhc05Yem5sSm9iTWhwczlrdFM5MGw0Z2p4cTV0T0ZvNFBYNHJHNTBvb2hhRHlmVjdGa3pIYmdKcHFuR25kOGtvWGlZVjJBSk9PT0F5ZE03cGw3Z1ZtNnpsSmtTeXhFS3J3aFg5bFo4Z3h5QTZjOGF0WG53Um9nVFg0aXp5cWpNV21XT2w4cjhPLTZIM1dEZDFkeDhNd09vUGFGd0lIdHgxbw?oc=5",
+          "published_at": "2026-12-16T00:33:13+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdUNoZ0dfSlZDTkYzOW5PcUJtckxKUnRWVnh5NGFNUnF2SExkQnNOcERBTDdodEhwcVJ1aTRFMGwzVTBBeFpjT2Z3dmdtS08zS3lYUFhOanpWTzR6UXljOUJMTDE1b2daZngxMWlHOWlZVWpITjd6LU1xalFKejdEaU9Eemp4bnFmZXJzekQwbklzenlERjh6VzVXR1JxbGdvclZtWVlnSjlJY2FsWUI4?oc=5",
+          "published_at": "2026-12-15T22:33:36+00:00",
+          "paywalled": true
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaG1IOFpQTmhZS25Nb28zMGJfY24yQ0lFWklZN1A0ZXBxOHVhc05Yem5sSm9iTWhwczlrdFM5MGw0Z2p4cTV0T0ZvNFBYNHJHNTBvb2hhRHlmVjdGa3pIYmdKcHFuR25kOGtvWGlZVjJBSk9PT0F5ZE03cGw3Z1ZtNnpsSmtTeXhFS3J3aFg5bFo4Z3h5QTZjOGF0WG53Um9nVFg0aXp5cWpNV21XT2w4cjhPLTZIM1dEZDFkeDhNd09vUGFGd0lIdHgxbw?oc=5",
+      "first_reported_at": "2026-12-16T00:33:13+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-16T08:57:33.032484+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "allstate investigates ai",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "60438fb5eaf6",
+      "title": "AI Cyberattacks Could Freeze Bank Accounts, UK’s Burnham Warns",
+      "summary": "AI Cyberattacks Could Freeze Bank Accounts, UK’s Burnham Warns Bloomberg.com",
+      "image": "",
+      "category": "Tech",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 41.7,
+      "published_at": "2026-12-16T06:03:27+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS0hNWDFTdkk5MnZwMmJQSzRXNkEzV2tQaG1ldmdrd3p0SHlVNmNlQlN3TTU5SDVYdGNkS3RFZ2RHRGpnNkxHazhER3BndmJuM2FrNXlPX3c3Rm9yWWg0UkJzNmNUWGo4VHhpdUliSklISE9ud0RZOGNrTm4yLXJwVTFhUXA?oc=5",
+          "published_at": "2026-12-16T06:03:27+00:00",
+          "paywalled": true
+        },
+        {
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbmNCVmYzUEg4cUNGU2k0XzdsQzBBSzZSNDhEUVVGMEVHQVlGMnl5cURFbFVITTdoQ1pja05Cc2sxZDdLak9UUDltZ3JCUVhHOUtGWmtreThMajViVGhJT3Zwcm1LZkFtSkptZ1UwWHR4eFFZTFJ3NnpfOXQzYzN5N2Z3OG1GUU55MFFSeDV1NTZISXZVMDg4eEtORUhtTDMzVVB4OUZIc2RBMU5mSkdvLTRB?oc=5",
+          "published_at": "2026-12-16T06:00:00+00:00",
+          "paywalled": true
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbmNCVmYzUEg4cUNGU2k0XzdsQzBBSzZSNDhEUVVGMEVHQVlGMnl5cURFbFVITTdoQ1pja05Cc2sxZDdLak9UUDltZ3JCUVhHOUtGWmtreThMajViVGhJT3Zwcm1LZkFtSkptZ1UwWHR4eFFZTFJ3NnpfOXQzYzN5N2Z3OG1GUU55MFFSeDV1NTZISXZVMDg4eEtORUhtTDMzVVB4OUZIc2RBMU5mSkdvLTRB?oc=5",
+      "first_reported_at": "2026-12-16T06:03:27+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-16T08:57:33.032484+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "UK’s Burnham warns the world is at an AI tipping point and the technology needs guardrails",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWmJab2xCVUtWdk84Mm5fSnBSZzJTdEJ6MDZjWVRiLUNYOGZxRUh2dm9oR0MwRVh3dm5vVGd6ZlJ4OGlCWkNjdEduR2U5bG5CTFBCTGlsN1IxUmJRZjRFREU2QV85cGJPN1ZZTkZ4akZYV2ZabVJVN1R4R0lhQVlBOHQ2OU5kOWJrT1AzU2Z5OHlVa0dPSTBrdmc3ZDM?oc=5",
+            "published_at": "2026-11-30T16:56:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-11-30T16:56:00+00:00",
+        "search_query": "ai cyberattacks freeze",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "41583414cfcd",
+      "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
+      "summary": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news AP News",
+      "image": "",
+      "category": "Middle East",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 41.1,
+      "published_at": "2026-12-15T20:58:00+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXQyM2dyazNxXzJiVk9lTS1hV3MxV3lrS1RVZ0dKOWJjMW5kekJjanZoOHdCaWk3NFgwQm50SkNuNS1ZY3Z0VTUyTUNPVTZwNV9PZ3ZBTHQyV0RpTS1uQXNJR1RfcGRLaVloRDJSemNYWmhsMXRtZzE0dUZUNEhzQnhjMllyd09rSnpFMWJwYm5IM2ZrOXVLZndpZE5RZjBPNGk3NFBrWGNZYzBnVVFjSVpObnprdWJX?oc=5",
+          "published_at": "2026-12-15T20:58:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOY2xfVFBuMTFrSGF3MHdOa0ozYU5PejlxdGFXTlotQl9rX0p2N21iM3dMUXU1TmxFZE5BbG5pNnJOX18wWHJUM044ZHQ0RWpJVXkxUTRsWWFpdUs3YXZqWnJBUnJDRS1ZOWhzOFU4aERXdWVlel9BYjhiT0xpMDNyZG9NS2FKUl9md0tlbTJ3Sko0SUdhNHpMZVFjeDBaZXM3R2tHZnVuU1JoeWR6SHZwOUE0Y2NVNnY1NGF1TExtTDgzd250dF9nNXVVaVk?oc=5",
+          "published_at": "2026-12-15T01:03:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXQyM2dyazNxXzJiVk9lTS1hV3MxV3lrS1RVZ0dKOWJjMW5kekJjanZoOHdCaWk3NFgwQm50SkNuNS1ZY3Z0VTUyTUNPVTZwNV9PZ3ZBTHQyV0RpTS1uQXNJR1RfcGRLaVloRDJSemNYWmhsMXRtZzE0dUZUNEhzQnhjMllyd09rSnpFMWJwYm5IM2ZrOXVLZndpZE5RZjBPNGk3NFBrWGNZYzBnVVFjSVpObnprdWJX?oc=5",
+      "first_reported_at": "2026-12-15T20:58:00+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-16T08:57:33.032484+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORy1nUXVuY3FRenVkclFPampWUFdqY096dXNkTUtORGthR2EtV1lOZl90WWNRQnVKSS1ZYUNFVkhtTjRyYVdnbVl2LW9HVnI5cnZlVzJzZUM2MEN0WDlldTQ0SVhxZjVpXzNKRXg1clFTQWRDbEVGVlp6WXowQVBzV3lLYXoxZ1FpbjJYZVBLeFFMZnE0bDdreENFVjNodkdJNWZuc3A3M3E4TEx6MzJIV0x0Yk7SAboBQVVfeXFMTjNQTWlLY21iNkFjaVpLZk8zSnRYS2p2cXAyUUJ3QzVNaVhXejhmMzl6VllUWlhjNWxWVEEtUFdNSENqWXlVOFNqMnFmQ3lmQ2lRY2J3TDMwM0FlelBBdDhNU2x3Z1Y3X2dURzRKOXZacjNlVEd1SmJpQWtkcEpydWxNMGxtcHVwazJ6MVE5SzQ1bGU1WDRQcFhrQTNmb1N3TTdKTHVQalM5S25IcFBHamxldXdLSlFCLTdR?oc=5",
+            "published_at": "2026-12-03T20:05:22+00:00"
+          },
+          {
+            "title": "Houthi drone strikes iconic Riyadh tower",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWxDTzZ2V0FTbUVXbktHTUZsRmpKc1BPcHVDMHVGdGNmZUs0aXNzSzJVdGlJeUJaQjBqZVVIYllBMkFfbWNpTzdvWEsxMEtPVy1kdlEzOFo2YWlzM2duTmxEZDYyRGpIWmktSjBKMUw4WGgyTU5tZ05aQ2xKMUlNYXN4MTMzSlNU0gGOAUFVX3lxTFA0emkxV3JOM0J5QzhFUTV3TmhaLXAtNnJsMEQ5LUprUlhHM3JFa2haWUxUZVhwbDBjUk4xYnBXMFhLZWhFeXFlNWU4RlhvVHNpMk1sY2p5VllFN0Iyd2ZWci1GZ1UyVWVjakNqRWUyMDhkdzBrSE5GclJkcjc2M0NGTUplVV9RQzdlVUJwVXc?oc=5",
+            "published_at": "2026-12-07T02:40:56+00:00"
+          },
+          {
+            "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
+            "published_at": "2026-12-09T02:02:32+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-03T20:05:22+00:00",
+        "search_query": "saudi arabia houthi",
+        "search_days": 730,
+        "searched_days": null,
         "search_status": "matched"
       }
     },
@@ -1163,6 +1488,10 @@
         {
           "at": "2026-12-16T08:02:10.407576+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-16T08:57:33.032484+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1177,7 +1506,7 @@
     {
       "id": "7a1e1b862265",
       "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "summary": "Russia and Ukraine begin largest prisoner exchange of the war BBC",
+      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg",
       "category": "Europe/UK",
       "importance": "Notable",
@@ -1203,7 +1532,7 @@
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80RzRsRGZjUlIzSk53MVRaSVc0eVc1ZEZsN2NtLUxJWG1ud0ZUZ1NtcHZCOFFIUWI2QTBCRlBEeHlESV9Jb0NTSFZ4cFhnTnZ6SVNybk9xckVuLVE?oc=5",
+      "lead_url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
       "first_reported_at": "2026-12-15T21:32:38+00:00",
       "update_count": 0,
       "updated": false,
@@ -1238,6 +1567,10 @@
         },
         {
           "at": "2026-12-16T08:02:10.407576+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-16T08:57:33.032484+00:00",
           "source_count": 2
         }
       ],
@@ -1309,6 +1642,10 @@
         {
           "at": "2026-12-16T08:02:10.407576+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-16T08:57:33.032484+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1350,6 +1687,10 @@
         {
           "at": "2026-12-16T08:02:10.407576+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-16T08:57:33.032484+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1357,7 +1698,7 @@
         "coverage_from": null,
         "search_query": "metlife breach reveals",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     }
@@ -1401,16 +1742,46 @@
       "published_at": "2026-12-14T03:41:08+00:00"
     },
     {
+      "title": "UK’s Burnham warns the world is at an AI tipping point and the technology needs guardrails",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWmJab2xCVUtWdk84Mm5fSnBSZzJTdEJ6MDZjWVRiLUNYOGZxRUh2dm9oR0MwRVh3dm5vVGd6ZlJ4OGlCWkNjdEduR2U5bG5CTFBCTGlsN1IxUmJRZjRFREU2QV85cGJPN1ZZTkZ4akZYV2ZabVJVN1R4R0lhQVlBOHQ2OU5kOWJrT1AzU2Z5OHlVa0dPSTBrdmc3ZDM?oc=5",
+      "published_at": "2026-11-30T16:56:00+00:00"
+    },
+    {
+      "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORy1nUXVuY3FRenVkclFPampWUFdqY096dXNkTUtORGthR2EtV1lOZl90WWNRQnVKSS1ZYUNFVkhtTjRyYVdnbVl2LW9HVnI5cnZlVzJzZUM2MEN0WDlldTQ0SVhxZjVpXzNKRXg1clFTQWRDbEVGVlp6WXowQVBzV3lLYXoxZ1FpbjJYZVBLeFFMZnE0bDdreENFVjNodkdJNWZuc3A3M3E4TEx6MzJIV0x0Yk7SAboBQVVfeXFMTjNQTWlLY21iNkFjaVpLZk8zSnRYS2p2cXAyUUJ3QzVNaVhXejhmMzl6VllUWlhjNWxWVEEtUFdNSENqWXlVOFNqMnFmQ3lmQ2lRY2J3TDMwM0FlelBBdDhNU2x3Z1Y3X2dURzRKOXZacjNlVEd1SmJpQWtkcEpydWxNMGxtcHVwazJ6MVE5SzQ1bGU1WDRQcFhrQTNmb1N3TTdKTHVQalM5S25IcFBHamxldXdLSlFCLTdR?oc=5",
+      "published_at": "2026-12-03T20:05:22+00:00"
+    },
+    {
+      "title": "Houthi drone strikes iconic Riyadh tower",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWxDTzZ2V0FTbUVXbktHTUZsRmpKc1BPcHVDMHVGdGNmZUs0aXNzSzJVdGlJeUJaQjBqZVVIYllBMkFfbWNpTzdvWEsxMEtPVy1kdlEzOFo2YWlzM2duTmxEZDYyRGpIWmktSjBKMUw4WGgyTU5tZ05aQ2xKMUlNYXN4MTMzSlNU0gGOAUFVX3lxTFA0emkxV3JOM0J5QzhFUTV3TmhaLXAtNnJsMEQ5LUprUlhHM3JFa2haWUxUZVhwbDBjUk4xYnBXMFhLZWhFeXFlNWU4RlhvVHNpMk1sY2p5VllFN0Iyd2ZWci1GZ1UyVWVjakNqRWUyMDhkdzBrSE5GclJkcjc2M0NGTUplVV9RQzdlVUJwVXc?oc=5",
+      "published_at": "2026-12-07T02:40:56+00:00"
+    },
+    {
+      "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
+      "published_at": "2026-12-09T02:02:32+00:00"
+    },
+    {
+      "title": "India coal mine blast death toll rises to 18, survivors unlikely",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSUx6LUFhb0FBZGJQbzhsbWRINkQ4VEhCYmlaM05RaEd6UVd6WFBILVRwQW1GYWpkN29DVGQySnBzeVpLelFfSzFTWl9vSUVxRTVZcWZ0YXFsaEsxNFBRVTBqekVZVnB0ZDJrb1J0a2VJb1I3QjNBNF9ncjBISVhSNFpxNGVaaEhRV1kzclhXM0M4bHIyRFVGSDBoVlUyRDR6a0luVmRrSGRUQmNnV1dSR0l0NnpZdEc4UXBDdw?oc=5",
+      "published_at": "2026-12-16T07:49:00+00:00"
+    },
+    {
       "title": "Australia probes criminal links to cyberattacks as Albanese urges AI safeguards",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeTljT3hXSWR4MGtod1lXNG1GSEFpd00xSExmNUxaczJWU3pueWlDbG5aaG85clBBTlRiblFCcHlTUGxtZXZ0bmFDUkRnNWMzQ3A5dHdWVVJ4ZXVxQlFIS3ZTQmFVNFRlNHJEd1VrT215dlZOVGFOZTJtZnk3VVd5V05Oajd1eFJPdDM2TW11T3lDNFVqTWpQVk51TTdKUDgwaU5tZGNNbDZNY0dRbHZSZmcwOE95UEtJZnpaV0VGbnItYW9L?oc=5",
       "published_at": "2026-12-16T07:44:19+00:00"
     },
     {
-      "title": "India coal mine blast death toll rises to 18, worst possible in two decades",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSUx6LUFhb0FBZGJQbzhsbWRINkQ4VEhCYmlaM05RaEd6UVd6WFBILVRwQW1GYWpkN29DVGQySnBzeVpLelFfSzFTWl9vSUVxRTVZcWZ0YXFsaEsxNFBRVTBqekVZVnB0ZDJrb1J0a2VJb1I3QjNBNF9ncjBISVhSNFpxNGVaaEhRV1kzclhXM0M4bHIyRFVGSDBoVlUyRDR6a0luVmRrSGRUQmNnV1dSR0l0NnpZdEc4UXBDdw?oc=5",
-      "published_at": "2026-12-16T05:53:43+00:00"
+      "title": "AI Cyberattacks Could Freeze Bank Accounts, UK’s Burnham Warns",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbmNCVmYzUEg4cUNGU2k0XzdsQzBBSzZSNDhEUVVGMEVHQVlGMnl5cURFbFVITTdoQ1pja05Cc2sxZDdLak9UUDltZ3JCUVhHOUtGWmtreThMajViVGhJT3Zwcm1LZkFtSkptZ1UwWHR4eFFZTFJ3NnpfOXQzYzN5N2Z3OG1GUU55MFFSeDV1NTZISXZVMDg4eEtORUhtTDMzVVB4OUZIc2RBMU5mSkdvLTRB?oc=5",
+      "published_at": "2026-12-16T06:00:00+00:00"
     },
     {
       "title": "Manslaughter charges filed over 2010 New Zealand mine explosion that killed 29",
@@ -1437,6 +1808,12 @@
       "published_at": "2026-12-15T22:00:42+00:00"
     },
     {
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T21:32:38+00:00"
+    },
+    {
       "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXQyM2dyazNxXzJiVk9lTS1hV3MxV3lrS1RVZ0dKOWJjMW5kekJjanZoOHdCaWk3NFgwQm50SkNuNS1ZY3Z0VTUyTUNPVTZwNV9PZ3ZBTHQyV0RpTS1uQXNJR1RfcGRLaVloRDJSemNYWmhsMXRtZzE0dUZUNEhzQnhjMllyd09rSnpFMWJwYm5IM2ZrOXVLZndpZE5RZjBPNGk3NFBrWGNZYzBnVVFjSVpObnprdWJX?oc=5",
@@ -1453,12 +1830,6 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRnZ3Rkp4UW1rQ0ZCWS1qelFidTBkeGE4cGp1Z1BpM0xvcmRUUXdkOXltcU10Mk5Kc3gxc2ZDelpGcWZzbUhEeTZDN3BRZHFFUGF2QnY4QXlyNThxSFdxMjBRRGoycFE2WE9WWndpTVdsRXk1bzFNT3J4X1Z2WnNZTU1BZUxuZlhsdTQ4Z0FramhfMHRKM0oyeFE4Q1NkYTg?oc=5",
       "published_at": "2026-12-15T18:03:39+00:00"
-    },
-    {
-      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-15T17:38:11+00:00"
     },
     {
       "title": "More than 50 injured in explosion at concert in Colombia",
@@ -2127,12 +2498,6 @@
       "published_at": "2026-12-09T02:06:10+00:00"
     },
     {
-      "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
-      "published_at": "2026-12-09T02:02:32+00:00"
-    },
-    {
       "title": "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkZHY0VBTjIzZVlvNG83WUItWnd3VGNScFpNbWhRZmVaTDY0T1ZjamRfVVgzeXprLVhxNV9RR1dtaU9JLTVBdXVDc0hoMUx3aGl1TENuMnkzeXlUVldLUTRnemRaMHBrY2lsZzJZc2VPOHNRUUlHdmVRa3pkME5FV1ptNl8zODZxTVNNbXE5T1B1WkVIcmxuZkk4bGg?oc=5",
@@ -2497,12 +2862,6 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNXFkNHJGVnNOWlVIb3c3dFVwUHZxNTFNdV9KWHNLV0ZCZkhDRThEWFp6Z0tTTE1NVkJPeWM3WWx0OWlfSWJTcHplRmFkZFNiOXFOSTRhMDhQLWo1MUx1c212aHI3ZUpIckVVMFllY1kzdnZialNNYkZsR0I0RGZ3X24yVFJXME5ldm85dkk3bGhKNmRWUlRXdWJtd0VMcFR6NTU0X1EyT3c3M2RHU3pSWjNTVVNOemdhQ3FzT1E3VmhGczVxeENYNm83RQ?oc=5",
       "published_at": "2026-12-07T05:16:33+00:00"
-    },
-    {
-      "title": "Houthi drone strikes iconic Riyadh tower",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWxDTzZ2V0FTbUVXbktHTUZsRmpKc1BPcHVDMHVGdGNmZUs0aXNzSzJVdGlJeUJaQjBqZVVIYllBMkFfbWNpTzdvWEsxMEtPVy1kdlEzOFo2YWlzM2duTmxEZDYyRGpIWmktSjBKMUw4WGgyTU5tZ05aQ2xKMUlNYXN4MTMzSlNU0gGOAUFVX3lxTFA0emkxV3JOM0J5QzhFUTV3TmhaLXAtNnJsMEQ5LUprUlhHM3JFa2haWUxUZVhwbDBjUk4xYnBXMFhLZWhFeXFlNWU4RlhvVHNpMk1sY2p5VllFN0Iyd2ZWci1GZ1UyVWVjakNqRWUyMDhkdzBrSE5GclJkcjc2M0NGTUplVV9RQzdlVUJwVXc?oc=5",
-      "published_at": "2026-12-07T02:40:56+00:00"
     },
     {
       "title": "Hurt by the Iran war, Bangladesh’s colossal clothing industry pushes for solar energy",
@@ -2953,12 +3312,6 @@
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/aje-onl-nf_50-vehicle-pile-up-in-northern-italy-injures-twelve-031226?traffic_source=rss",
       "published_at": "2026-12-03T21:22:22+00:00"
-    },
-    {
-      "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORy1nUXVuY3FRenVkclFPampWUFdqY096dXNkTUtORGthR2EtV1lOZl90WWNRQnVKSS1ZYUNFVkhtTjRyYVdnbVl2LW9HVnI5cnZlVzJzZUM2MEN0WDlldTQ0SVhxZjVpXzNKRXg1clFTQWRDbEVGVlp6WXowQVBzV3lLYXoxZ1FpbjJYZVBLeFFMZnE0bDdreENFVjNodkdJNWZuc3A3M3E4TEx6MzJIV0x0Yk7SAboBQVVfeXFMTjNQTWlLY21iNkFjaVpLZk8zSnRYS2p2cXAyUUJ3QzVNaVhXejhmMzl6VllUWlhjNWxWVEEtUFdNSENqWXlVOFNqMnFmQ3lmQ2lRY2J3TDMwM0FlelBBdDhNU2x3Z1Y3X2dURzRKOXZacjNlVEd1SmJpQWtkcEpydWxNMGxtcHVwazJ6MVE5SzQ1bGU1WDRQcFhrQTNmb1N3TTdKTHVQalM5S25IcFBHamxldXdLSlFCLTdR?oc=5",
-      "published_at": "2026-12-03T20:05:22+00:00"
     },
     {
       "title": "Protesterte mot Viking – trakk seg fra turnering",
@@ -3577,12 +3930,6 @@
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6S1Y1dnptV1A1aG1SQ2lqaTZKaHExS3FuRzBWN3dKVVJrY3gxTllmNndxbVhyX1VfSkQ0N2hIcXNXSFQzTnhXTE9jVHB5ZmMzanM5VGZ1ejBLNVE?oc=5",
       "published_at": "2026-11-30T17:12:42+00:00"
-    },
-    {
-      "title": "UK’s Burnham warns the world is at an AI tipping point and the technology needs guardrails",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWmJab2xCVUtWdk84Mm5fSnBSZzJTdEJ6MDZjWVRiLUNYOGZxRUh2dm9oR0MwRVh3dm5vVGd6ZlJ4OGlCWkNjdEduR2U5bG5CTFBCTGlsN1IxUmJRZjRFREU2QV85cGJPN1ZZTkZ4akZYV2ZabVJVN1R4R0lhQVlBOHQ2OU5kOWJrT1AzU2Z5OHlVa0dPSTBrdmc3ZDM?oc=5",
-      "published_at": "2026-11-30T16:56:00+00:00"
     },
     {
       "title": "Conservatives win Spanish election; Van Hollen gains on Schumer in Senate; Over 370,000 displaced in Yemen",
@@ -4357,28 +4704,49 @@
       "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSjg1OVFibDU2bFpQd0pYX1NWM3c2N25fN3l6TXVBYWk0SUw5RUdQV1NjUWx1Tm1remRsdWhzYjQzd0ZOei1FTlh4VFl3RzBfeXg2UDFLVmN0UFltWkJpdjJNUXBHRXlST0ttV1YwMFhmU0NSOVZ6aldXVTJXUGVfNzhtSWw0VnZBMmI1NHRMZU5QTUZMRHotMXRHTkRWNGNfWXdMbksxWjNPU2RVMDN1Q0FjSXg?oc=5",
       "published_at": "2026-11-26T04:57:47+00:00"
-    },
-    {
-      "title": "US targets Iran’s ship-to-ship transfers: Can Tehran break the blockade?",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQUpfdWFVN1RtcXA2YUJqWXhOUGRsdnY3VGR1SnJBX20zUExFTnA5c3RYVWhudXktd1RmQm95c2dpUE04QXdiU2dIb3YxakQzeVctc1c5cDZRZlZWLThzSmFQVnZXelBjaF9BZU1tZUJScGdXWGZXdS05aHFoZHdBbzhMZVpncDgyeTFvUm1NRWxoYkRONHhjVVJ5NjZIeEZuZHFtREVtSHVuTllranJBY9IBtgFBVV95cUxQUDQwdHJ3VzRYcEZhNjNkdGM2X1VtRy10R1RRVmR1NEt1dFU5bzRvZGJiZXo5bjVENmdjUlgzLTJyVm1ZdUdORF82d0hSRTVvcURLeTA1UGJiUFRrbFJUWmliOUNzRXdCb3hpNDNvMm1RWF82ZWg1LW5WeFZVbzlGQm4zRmp1UWJWQzZFNzNVS2haaGpnQWsteXNqTHRaQ1ZLNGRXMWh5WUhVOVNPQzV1RnNyaTJ2Zw?oc=5",
-      "published_at": "2026-11-20T08:00:00+00:00"
     }
   ],
   "context_checks": {
     "be151f41da5e": {
       "version": 4,
       "query": "toll rises serbia explosion",
-      "at": "2026-12-16T08:02:10.407576+00:00",
+      "at": "2026-12-16T08:57:33.032484+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "bf1ed19c0c50": {
+      "version": 4,
+      "query": "metlife breach reveals",
+      "at": "2026-12-16T08:57:33.032484+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "b3236317bb4c": {
+      "version": 4,
+      "query": "manslaughter zealand explosion",
+      "at": "2026-12-16T08:57:33.032484+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "038445127f33": {
+      "version": 4,
+      "query": "india fatalities morth",
+      "at": "2026-12-16T08:57:33.032484+00:00",
       "stage": 1,
       "matched": false,
       "exhausted": false,
       "searched_days": 30
     },
-    "bf1ed19c0c50": {
+    "60438fb5eaf6": {
       "version": 4,
-      "query": "metlife breach reveals",
-      "at": "2026-12-16T08:02:10.407576+00:00",
+      "query": "ai cyberattacks freeze",
+      "at": "2026-12-16T08:57:33.032484+00:00",
       "stage": 1,
       "matched": false,
       "exhausted": false,
@@ -4401,15 +4769,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "b3236317bb4c": {
-      "version": 4,
-      "query": "manslaughter zealand explosion",
-      "at": "2026-12-16T07:07:06.227785+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
     },
     "08d74f664481": {
       "version": 4,
@@ -4459,15 +4818,6 @@
     "27e6633dbd9b": {
       "version": 4,
       "query": "anthropic uk parliament safety",
-      "at": "2026-12-16T04:22:16.629379+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "038445127f33": {
-      "version": 4,
-      "query": "india up delhi",
       "at": "2026-12-16T04:22:16.629379+00:00",
       "stage": 3,
       "matched": false,
@@ -8852,15 +9202,6 @@
       "version": 4,
       "query": "uk russian ukraine",
       "at": "2026-11-26T05:26:19.831573+00:00",
-      "stage": 0,
-      "matched": true,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "32d1b1f54df7": {
-      "version": 4,
-      "query": "california king tides flood",
-      "at": "2026-11-26T03:52:30.352934+00:00",
       "stage": 0,
       "matched": true,
       "exhausted": false,
