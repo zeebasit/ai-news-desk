@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:31:43.262073+00:00",
+  "generated_at": "2026-12-17T21:27:39.821227+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -37,6 +37,10 @@
         },
         {
           "at": "2026-12-17T20:31:43.262073+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-17T21:27:39.821227+00:00",
           "source_count": 1
         }
       ],
@@ -101,7 +105,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT2Fxa0YzYTdacEtRRVoybWJ3SWVadWcwcnZGU1U2QVM2XzItcW5XQTU2YTRaWmVsY1gzaUFRNlZsMjItN2M4TmZkRnpRa1BWNm1EZXRsZ2hIMGV1dHkzYVpSc0ZnRFlOaGxqdkkzWGZzZDMtdW1BMzhuS1dCMkkwS3NacWswamNhMTJTejFpYXFJSHVsXzZiMVBHT1ZrdmtzZXdtRXp0LXpVd0g3YjM1b25CelJsMnhVQi1v?oc=5",
       "first_reported_at": "2026-12-17T07:29:00+00:00",
       "update_count": 3,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-17T15:46:53.655227+00:00",
@@ -129,6 +133,10 @@
         },
         {
           "at": "2026-12-17T20:31:43.262073+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-17T21:27:39.821227+00:00",
           "source_count": 4
         }
       ],
@@ -142,15 +150,15 @@
       }
     },
     {
-      "id": "68e9a7349abe",
-      "title": "UN report warns of AI safety risk to children’s safety",
-      "summary": "UN report warns of AI safety risk to children’s safety Al Jazeera",
+      "id": "f7daa888b259",
+      "title": "AI companies are in a 'race to the bottom' over model safety, researchers warn",
+      "summary": "AI companies are in a 'race to the bottom' over model safety, researchers warn Mashable",
       "image": "",
       "category": "Tech",
       "importance": "Major",
       "background_only": false,
-      "score": 55.6,
-      "published_at": "2026-12-15T14:36:24+00:00",
+      "score": 55.3,
+      "published_at": "2026-12-17T19:55:18+00:00",
       "source_count": 1,
       "reasons": [
         "high-impact event",
@@ -158,70 +166,26 @@
       ],
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZGE2R29pZWtCcGMxbkF3QUtadGh6Vkhodi01VkQ2NEdCNFdLOFN6V18xWHFQVlkzUGNYQTkwZU5NTjZBS3BFRlNraFI4QjEtRVNKd1ZuWHJNOG5ybzF4UkpHQzRGN2VGRUNudnpVbTQ5TmhlbFh2a3JwWHo2aXk4SkgzNTgtRWJDclY3eHpYckozMWtEdWRnNGVYTEsxclVHeXJkNkVOSlfSAa4BQVVfeXFMTzVwYUhEZUZDVVZMLTRQYlZ2dWlfT050MUFaUUNnakpTdUpQV09ZYlZvTF9FTE5FMm5vNjVvZ1VQb3JUTmtHVWQ5cllKXzMxVmxPVmZvcTloX1gzWm15c2tXOGhVOGpod1JmMHNnMnlhQnBTT2pHQWVqdHFFV0diRjBMZU5lY2Q1b2xKUjF3RnJEd2liRV8wOTVXMHFwZmdzUU93QVVETDlJaDgyUldn?oc=5",
-          "published_at": "2026-12-15T14:36:24+00:00",
+          "name": "Mashable",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90aE9xN08zNUlFcmdKYXlBS1BYNzFHNk9DbDg4MnZvbnFaSndEb2hiNTg5d05WNEZWSHMwUHFEcHJVTWNvcDhmVzZUSlRqZmJFd2U0dEdzbkg1X3ZVOHZBaHZXcklhYnM0SXBmYTU5UQ?oc=5",
+          "published_at": "2026-12-17T19:55:18+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZGE2R29pZWtCcGMxbkF3QUtadGh6Vkhodi01VkQ2NEdCNFdLOFN6V18xWHFQVlkzUGNYQTkwZU5NTjZBS3BFRlNraFI4QjEtRVNKd1ZuWHJNOG5ybzF4UkpHQzRGN2VGRUNudnpVbTQ5TmhlbFh2a3JwWHo2aXk4SkgzNTgtRWJDclY3eHpYckozMWtEdWRnNGVYTEsxclVHeXJkNkVOSlfSAa4BQVVfeXFMTzVwYUhEZUZDVVZMLTRQYlZ2dWlfT050MUFaUUNnakpTdUpQV09ZYlZvTF9FTE5FMm5vNjVvZ1VQb3JUTmtHVWQ5cllKXzMxVmxPVmZvcTloX1gzWm15c2tXOGhVOGpod1JmMHNnMnlhQnBTT2pHQWVqdHFFV0diRjBMZU5lY2Q1b2xKUjF3RnJEd2liRV8wOTVXMHFwZmdzUU93QVVETDlJaDgyUldn?oc=5",
-      "first_reported_at": "2026-12-15T14:35:48+00:00",
+      "lead_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90aE9xN08zNUlFcmdKYXlBS1BYNzFHNk9DbDg4MnZvbnFaSndEb2hiNTg5d05WNEZWSHMwUHFEcHJVTWNvcDhmVzZUSlRqZmJFd2U0dEdzbkg1X3ZVOHZBaHZXcklhYnM0SXBmYTU5UQ?oc=5",
+      "first_reported_at": "2026-12-17T19:55:18+00:00",
       "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-17T11:32:10.866954+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-17T12:27:35.650482+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-17T13:22:13.076331+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-17T14:17:12.017518+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-17T15:12:18.127759+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-17T15:46:53.655227+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-17T16:42:51.520831+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-17T17:37:21.858321+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-17T18:32:09.920485+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-17T19:27:32.628208+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-17T20:22:07.146014+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-17T20:31:43.262073+00:00",
+          "at": "2026-12-17T21:27:39.821227+00:00",
           "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "un ai safety",
+        "search_query": "ai safety companies",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -235,7 +199,7 @@
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 55.3,
+      "score": 55.0,
       "published_at": "2026-12-17T17:32:13+00:00",
       "source_count": 3,
       "reasons": [
@@ -312,6 +276,10 @@
         {
           "at": "2026-12-17T20:31:43.262073+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-17T21:27:39.821227+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -340,6 +308,92 @@
         "search_days": 730,
         "searched_days": 30,
         "search_status": "matched"
+      }
+    },
+    {
+      "id": "68e9a7349abe",
+      "title": "UN report warns of AI safety risk to children’s safety",
+      "summary": "UN report warns of AI safety risk to children’s safety Al Jazeera",
+      "image": "",
+      "category": "Tech",
+      "importance": "Major",
+      "background_only": false,
+      "score": 55.0,
+      "published_at": "2026-12-15T14:36:24+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "frontier AI safety development"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZGE2R29pZWtCcGMxbkF3QUtadGh6Vkhodi01VkQ2NEdCNFdLOFN6V18xWHFQVlkzUGNYQTkwZU5NTjZBS3BFRlNraFI4QjEtRVNKd1ZuWHJNOG5ybzF4UkpHQzRGN2VGRUNudnpVbTQ5TmhlbFh2a3JwWHo2aXk4SkgzNTgtRWJDclY3eHpYckozMWtEdWRnNGVYTEsxclVHeXJkNkVOSlfSAa4BQVVfeXFMTzVwYUhEZUZDVVZMLTRQYlZ2dWlfT050MUFaUUNnakpTdUpQV09ZYlZvTF9FTE5FMm5vNjVvZ1VQb3JUTmtHVWQ5cllKXzMxVmxPVmZvcTloX1gzWm15c2tXOGhVOGpod1JmMHNnMnlhQnBTT2pHQWVqdHFFV0diRjBMZU5lY2Q1b2xKUjF3RnJEd2liRV8wOTVXMHFwZmdzUU93QVVETDlJaDgyUldn?oc=5",
+          "published_at": "2026-12-15T14:36:24+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZGE2R29pZWtCcGMxbkF3QUtadGh6Vkhodi01VkQ2NEdCNFdLOFN6V18xWHFQVlkzUGNYQTkwZU5NTjZBS3BFRlNraFI4QjEtRVNKd1ZuWHJNOG5ybzF4UkpHQzRGN2VGRUNudnpVbTQ5TmhlbFh2a3JwWHo2aXk4SkgzNTgtRWJDclY3eHpYckozMWtEdWRnNGVYTEsxclVHeXJkNkVOSlfSAa4BQVVfeXFMTzVwYUhEZUZDVVZMLTRQYlZ2dWlfT050MUFaUUNnakpTdUpQV09ZYlZvTF9FTE5FMm5vNjVvZ1VQb3JUTmtHVWQ5cllKXzMxVmxPVmZvcTloX1gzWm15c2tXOGhVOGpod1JmMHNnMnlhQnBTT2pHQWVqdHFFV0diRjBMZU5lY2Q1b2xKUjF3RnJEd2liRV8wOTVXMHFwZmdzUU93QVVETDlJaDgyUldn?oc=5",
+      "first_reported_at": "2026-12-15T14:35:48+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-17T12:27:35.650482+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-17T13:22:13.076331+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-17T14:17:12.017518+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-17T15:12:18.127759+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-17T15:46:53.655227+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-17T16:42:51.520831+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-17T17:37:21.858321+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-17T18:32:09.920485+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-17T19:27:32.628208+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-17T20:22:07.146014+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-17T20:31:43.262073+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-17T21:27:39.821227+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "un ai safety",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
       }
     },
     {
@@ -396,6 +450,10 @@
         },
         {
           "at": "2026-12-17T20:31:43.262073+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-17T21:27:39.821227+00:00",
           "source_count": 1
         }
       ],
@@ -463,6 +521,10 @@
         {
           "at": "2026-12-17T20:31:43.262073+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-17T21:27:39.821227+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -472,6 +534,87 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
+      }
+    },
+    {
+      "id": "fa93afc5436d",
+      "title": "Imperial Brands rejects latest $37 billion takeover bid",
+      "summary": "Imperial Brands rejects latest $37 billion takeover bid Reuters",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 52.9,
+      "published_at": "2026-12-17T19:20:06+00:00",
+      "source_count": 3,
+      "reasons": [
+        "major transaction",
+        "3 trusted sources",
+        "broad recent coverage",
+        "corroborated transaction impact"
+      ],
+      "sources": [
+        {
+          "name": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMENkaHhYczZDalh5QUVpZWZNMGdQbXVjTkRYLVpweWdSSkg2NkZ1MWVLcl96WFptNHZEbE9aWl9HRTY3SXMtV0lHbWRlQjJibHFmSG9HR3NLeDhEQzh6RzExdW0xQnBKTVhzOVZUNWN1LWo2U2FKMWtCangwY2t1cm1RWEw?oc=5",
+          "published_at": "2026-12-17T07:22:09+00:00",
+          "paywalled": true
+        },
+        {
+          "name": "Axios",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUEFVTjV2dGpHU21QSHR2TjJFTjh4a1IzN1Zfay1mQ28tXzdCOFprZ3N1c1pXZF9sTmpPaUVYbUt0R1puY0RZQlJ4Y3NRN194em50X3NIMXpCbTJSQm9ralBvSmdLa2VxcFRIS0lYQ1JPbmFUeGRYSUxJejRSWHpUNGxuWkZnODF6M3Q0ZnNxTE1vOGlFNE85eHdsVmVLU3hj?oc=5",
+          "published_at": "2026-12-17T19:20:06+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRm9LRS1oR1paam1wNDZPRTNCWVFNdjJiamZvRTFWUHg0SmZjbzR2T1hzdEgwbjNKcTNsMGhhYjFlRndGVVZveWVCWU43d2pLRjhCNXN4ZzVvbGJwY2ltS3hkTDNEZVdSaU5ZZ3Q5LS1qX3dNNGI3YWRjRko3Ql9tYkR5S1hVU2s2dDFCYy1VUmJETFl6RUlycXBQUHBrZUd4SVlyaVhoc2Y4bjBoS21TUS03dm9OZDAtSV9OV2Z4NC1uWXl6U1BCem54dw?oc=5",
+          "published_at": "2026-12-17T17:18:59+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRm9LRS1oR1paam1wNDZPRTNCWVFNdjJiamZvRTFWUHg0SmZjbzR2T1hzdEgwbjNKcTNsMGhhYjFlRndGVVZveWVCWU43d2pLRjhCNXN4ZzVvbGJwY2ltS3hkTDNEZVdSaU5ZZ3Q5LS1qX3dNNGI3YWRjRko3Ql9tYkR5S1hVU2s2dDFCYy1VUmJETFl6RUlycXBQUHBrZUd4SVlyaVhoc2Y4bjBoS21TUS03dm9OZDAtSV9OV2Z4NC1uWXl6U1BCem54dw?oc=5",
+      "first_reported_at": "2026-12-17T19:20:06+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-17T21:27:39.821227+00:00",
+          "source_count": 3
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Altria explores takeover bid for Imperial Brands",
+            "source": "Financial Times",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORDB6MFYwMEJCMzYwVkJ6SUN1M0xlOVdKajZtaUx5MllIY3p0R3FmRUdpTUR2UndNUkNqZEN2WmhZamlSajBNRHNvNE83TTg3ejRCZFVIOEdpWmZoQV9LS2dGRjZHNmJjVENZOE9JVEM4VlhSbERFbXJvUFhOOUI0aXIyYTA?oc=5",
+            "published_at": "2026-11-26T08:00:00+00:00"
+          },
+          {
+            "title": "Altria, Japan Tobacco plan joint takeover bid for UK's Imperial Brands, Nikkei Asia reports",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcFNseGRmWnoyZjBIaWFnZkhUdG5BZVBXOHM5VnNRZlhRdVl5TUFjcF8tMDY5Q0JQbjhraDllR0xrbkt5LXNpVU5aSEZyTzF1VHVNUmVHMzBkZndFQjdibW9hbVBVQy1GekJPUVFDSzJwcjV4RU85ZU42dVVOYmZvUVBVOGppNWVLbkpRUzkwTnBFa1FtaVM1WExZSDBJbHhRSV9jVU5XSmp4TWM0N0ptRVUxTGhSbVpkRlo4eUFKYUltdjVNa1RWRG9Zcmc?oc=5",
+            "published_at": "2026-12-11T13:02:33+00:00"
+          },
+          {
+            "title": "Imperial Brands rejects takeover bid from Altria and Japan Tobacco",
+            "source": "Financial Times",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSFJMYWxtWFBWUTZDcjlyNE1YN1UyWGQxZFZLTVBvWXNsTGYta1dSZjZOaWRTdjRfLWtONnA3MGo3STh2clhnUEd5NTNCLXJySENTRUpGazNtdHRsSnFQWjFOaDFYdVhBcmJyZlA4ZGpFYnpBa0UwcHRpVXBHOXgtMjZkbmc?oc=5",
+            "published_at": "2026-12-15T17:11:47+00:00"
+          },
+          {
+            "title": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQW9UM0ZBRWZaS3MyN0lHWkliVmpRRGJ6TlZlTGg3WktOd1R3bDlBM04xb1lieW1FV3I1cHJ2MTN3SXZQc3N5clJ1V2JFTXJfR2Q3aVhsMmRtQXBwanBic3BhVmZKYkNrS1I4V1JZTmpRalBYS29Ib205TUk3Yi1QMU5pUkxBMTZObkxCVmtvZ3dvNUMtRDM2eEs2M0lWSERXZVZpNzZzNHRQVUVoY2lNckhTTFVNT0hT?oc=5",
+            "published_at": "2026-12-15T21:55:02+00:00"
+          }
+        ],
+        "coverage_from": "2026-11-26T08:00:00+00:00",
+        "search_query": "imperial brands takeover",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
       }
     },
     {
@@ -517,10 +660,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-17T11:32:10.866954+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-17T12:27:35.650482+00:00",
           "source_count": 1
         },
@@ -562,6 +701,10 @@
         },
         {
           "at": "2026-12-17T20:31:43.262073+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-17T21:27:39.821227+00:00",
           "source_count": 3
         }
       ],
@@ -610,10 +753,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-17T11:32:10.866954+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-17T12:27:35.650482+00:00",
           "source_count": 1
         },
@@ -655,6 +794,10 @@
         },
         {
           "at": "2026-12-17T20:31:43.262073+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-17T21:27:39.821227+00:00",
           "source_count": 1
         }
       ],
@@ -703,10 +846,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-17T11:32:10.866954+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-17T12:27:35.650482+00:00",
           "source_count": 2
         },
@@ -748,6 +887,10 @@
         },
         {
           "at": "2026-12-17T20:31:43.262073+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-17T21:27:39.821227+00:00",
           "source_count": 2
         }
       ],
@@ -789,10 +932,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-17T11:32:10.866954+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-17T12:27:35.650482+00:00",
           "source_count": 1
         },
@@ -835,6 +974,10 @@
         {
           "at": "2026-12-17T20:31:43.262073+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-17T21:27:39.821227+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -847,141 +990,268 @@
       }
     },
     {
-      "id": "720068e5e537",
-      "title": "EU fines TikTok $2 billion over ‘harmful impact’ on users",
-      "summary": "TikTok has been fined a record 1.9 billion euros ($2.1bn) by the European Commission over its “addictive” features.",
+      "id": "646ab8e427b6",
+      "title": "Pakistan’s First Astronaut Set to Join Chinese Mission to Tiangong Space Station",
+      "summary": "Pakistan’s First Astronaut Set to Join Chinese Mission to Tiangong Space Station thekabultribune.com",
       "image": "",
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 46.2,
-      "published_at": "2026-12-17T19:21:43+00:00",
-      "source_count": 4,
+      "score": 46.5,
+      "published_at": "2026-12-15T12:21:20+00:00",
+      "source_count": 1,
       "reasons": [
         "significant public impact",
-        "4 trusted sources",
-        "rapid cross-source coverage"
+        "historic space milestone"
       ],
       "sources": [
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZG5iS0ZlVGkzLUtxRHdFS1MxRl9MVG1MTFZob2JrM0xNUnl4QW9ESXpNRDZCUjF6a183REp0MkVFNHBXZFd0WmdodWVEQ2ljTEVicXh6dWlkdXpnWVdHRFRPbzZjT2tGUHdUWGhwc0htck5OUm5LdlhTUmtDOFR0Qi04QWRPdkMwaXpGRnprVGs3N3R6ZTNlR2xUX2FQMTQzN1h6THlB?oc=5",
-          "published_at": "2026-12-17T19:21:43+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQXdoa3ZvOHlPSmtVV1JkUUdPNkdFQUlaTlAwVzQ3WkMwV3JkZXdaWVlYTlhySTg5Q1ExYjhEV3lVY1AydFNRamQ2akRPcW9QcjlOTnhycDktd1BZLWduTXBldllXWktXM2VpbjFxT0k5T0tPZG12cE1Fd2lEOUYzLU9pdGJhb1ppN3dlOENkQkdkbTNha2pZZ1lucWZMTkFJRXRQdWZwM1VULXNzeW5V?oc=5",
-          "published_at": "2026-12-17T15:07:37+00:00",
-          "paywalled": true
-        },
-        {
-          "name": "BBC Technology",
-          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-17T14:03:48+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss",
-          "published_at": "2026-12-17T14:57:21+00:00",
+          "name": "thekabultribune.com",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkdEZnSTlMWVhVaURHWk5xNHY1LUZBbU9HVkhZWXduMHFMTjd4SHl3Z3JTZm9rVE1YTHVxXzlmZllRb0tBbk1UNTJWSTJjZ2M?oc=5",
+          "published_at": "2026-12-15T12:21:20+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss",
-      "first_reported_at": "2026-12-17T14:57:21+00:00",
-      "update_count": 5,
+      "lead_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkdEZnSTlMWVhVaURHWk5xNHY1LUZBbU9HVkhZWXduMHFMTjd4SHl3Z3JTZm9rVE1YTHVxXzlmZllRb0tBbk1UNTJWSTJjZ2M?oc=5",
+      "first_reported_at": "2026-12-15T12:21:20+00:00",
+      "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-17T15:12:18.127759+00:00",
-          "source_count": 4
-        },
+          "at": "2026-12-17T21:27:39.821227+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Pakistan's first astronaut returns from China's space station",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2azZ5QXJkdDdUVnN2ZHZtQXFqOWRWWXhrRGNaLWJiTGdPcEdIMTR3TXVmaEtzNTJDMnJ3V3lZZnVJdllRYkRkQ3VJUXpPei1Sa2tJY1JJTHFyXzVuZ0k0SmZKY29xazA?oc=5",
+            "published_at": "2026-11-30T08:16:44+00:00"
+          }
+        ],
+        "coverage_from": "2026-11-30T08:16:44+00:00",
+        "search_query": "pakistan set join astronaut",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "a5db6198dd1a",
+      "title": "Hong Kong astronaut to join Chinese Moon mission for first time",
+      "summary": "Hong Kong astronaut to join Chinese Moon mission for first time New Age BD",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 46.1,
+      "published_at": "2026-12-16T09:20:29+00:00",
+      "source_count": 1,
+      "reasons": [
+        "significant public impact",
+        "historic space milestone"
+      ],
+      "sources": [
         {
-          "at": "2026-12-17T15:46:53.655227+00:00",
-          "source_count": 4
-        },
+          "name": "New Age BD",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94Yjd5bVc3UkRmNDFDOWVtRmduOWRScUFkY2N5UFVpRzI4XzJqZlk1WlN4ZTZDNWg4WW1MWVVGVkhKTDlra0R3TnJ3eXg5VmFBd0I4TDJBcHl4ZlAyX09UTGdzVTkzWnNDMFRFaWxLOTM?oc=5",
+          "published_at": "2026-12-16T09:20:29+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94Yjd5bVc3UkRmNDFDOWVtRmduOWRScUFkY2N5UFVpRzI4XzJqZlk1WlN4ZTZDNWg4WW1MWVVGVkhKTDlra0R3TnJ3eXg5VmFBd0I4TDJBcHl4ZlAyX09UTGdzVTkzWnNDMFRFaWxLOTM?oc=5",
+      "first_reported_at": "2026-12-16T09:20:29+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
         {
-          "at": "2026-12-17T16:42:51.520831+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-17T17:37:21.858321+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-17T18:32:09.920485+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-17T19:27:32.628208+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-17T20:22:07.146014+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-17T20:31:43.262073+00:00",
-          "source_count": 4
+          "at": "2026-12-17T21:27:39.821227+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "eu tiktok fines",
+        "search_query": "hong kong chinese astronaut",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
       }
     },
     {
-      "id": "9dfc490ffd2d",
-      "title": "Nvidia shares jump as Lutnick defends China chip controls",
-      "summary": "Nvidia shares jump as Lutnick defends China chip controls Reuters",
-      "image": "",
+      "id": "310fa02ba4d6",
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
       "category": "Tech",
       "importance": "Notable",
       "background_only": false,
-      "score": 40.6,
-      "published_at": "2026-12-17T19:11:30+00:00",
-      "source_count": 1,
+      "score": 44.8,
+      "published_at": "2026-12-17T20:41:57+00:00",
+      "source_count": 3,
       "reasons": [
         "high-impact event",
+        "3 trusted sources",
         "company market move"
       ],
       "sources": [
         {
           "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONmJLemlPaE03SzVpaGVvSWNBaGZ3SDZ4MXZMa09fc2pjVW9FZ292WGl5aEZlQ3hQNHVOSTB6REdoNUl3MGIwMFNXN2diZG16eFM0WHdMV3ZMWGhMd3FydU9VWTJlR3VUTVA1SVhHSmVfOHRCYWJyRUloWHgwdE5ZSkQ1T0NhRk16RzgtZEJvNlhaZFpzYmlWM0RkcXZzOFE2N2dBb2xfSVQ?oc=5",
-          "published_at": "2026-12-17T19:11:30+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMjgzZE03NmFIYUtfSlVEWXNhaGtaTm1iejItVGtNaGp6aW1LUGVVMUtndXVtYTdQTmljamRINmVZZ1JCb1JmbmZJUXE5Nkd4aTc5RVh4aFJoTmxHa2ZlTzJlekdybUdjX2VCcnV0Y1VlVjh3b0Fid2VSbHltS3NLYjh4bkpEdlZOYU5xYzdsQzdmRm9FOUx6Vkk4cmdLdlNXZGh2c3d1QjN0VjNiTzVKZVFGZw?oc=5",
+          "published_at": "2026-12-17T20:41:57+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw?oc=5",
+          "published_at": "2026-12-17T20:35:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-17T02:23:09+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONmJLemlPaE03SzVpaGVvSWNBaGZ3SDZ4MXZMa09fc2pjVW9FZ292WGl5aEZlQ3hQNHVOSTB6REdoNUl3MGIwMFNXN2diZG16eFM0WHdMV3ZMWGhMd3FydU9VWTJlR3VUTVA1SVhHSmVfOHRCYWJyRUloWHgwdE5ZSkQ1T0NhRk16RzgtZEJvNlhaZFpzYmlWM0RkcXZzOFE2N2dBb2xfSVQ?oc=5",
-      "first_reported_at": "2026-12-17T18:51:00+00:00",
-      "update_count": 1,
+      "lead_url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "first_reported_at": "2026-12-17T20:41:57+00:00",
+      "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-17T19:27:32.628208+00:00",
+          "at": "2026-12-17T21:27:39.821227+00:00",
           "source_count": 3
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "us commerce secretary",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "41cbbcd76fcc",
+      "title": "Thousands face freezing temperatures after deadly earthquake devastates villages in northwest China",
+      "summary": "Thousands face freezing temperatures after deadly earthquake devastates villages in northwest China AP News",
+      "image": "",
+      "category": "World",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 43.0,
+      "published_at": "2026-12-15T12:18:00+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWEhsQ1dSbkdYOE1GV0ZnVTZVcDUyd2RjcUsza3ZmMWJ5dG9Kd3N5c0FmdFdRNFBLV2NKbldXT3FBQ2lKWEgwaXVyazhtVDB1RDJJUTcxTTlPUE1yTzMwc25QR1Rra3drOGpLd2U2Nm56UUM0YW5EUkp4eEhzRkIyMm42MkNKVFZtcDNrT0RwT2tBZUZJ?oc=5",
+          "published_at": "2026-12-15T12:18:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONklsb3JiNHptRHpnUFZ3WTM5MnZOTExqWVlRdnNLQ2tOTjlsai1EX1oyQzlEai1PemJwZ3UzazRNLTlLdGdnaTZMWVFEVjRYTWlfR3hkbWJ3SzR2TEJ6TmtaRWZBazZDNFJfeFhPYk5zWF9EZHJvUjlSa0NCOUhhZUY1TFY1VExXbEs5M2NZWGVBYjVrNTJXaUNVQS1EQkNlaUxPaTBvbU51ZjJ4cUswRzJB0gG3AUFVX3lxTFBhUEdhbnhDMEx4UjdxUTEzVlpZZFFrZjctLWctcVJJVzhnZzhPcHdVb19FbDE2N0g3dXluUDZLdkttcm43bWwzb2JlTEpDel92UmZMQVZ0bTd5cmU4LUxySGdZR1RvLWVoV2pLZlpGVDdjSEUwbU5hcTd5TjhmdjRRN2gwZU1EMDJWNUpyTFlTblNqN0JZQzdxemVCV1pBSmtOVkVla3cxallzQTMwY0NpdXdoelFJZw?oc=5",
+          "published_at": "2026-12-15T09:26:29+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWEhsQ1dSbkdYOE1GV0ZnVTZVcDUyd2RjcUsza3ZmMWJ5dG9Kd3N5c0FmdFdRNFBLV2NKbldXT3FBQ2lKWEgwaXVyazhtVDB1RDJJUTcxTTlPUE1yTzMwc25QR1Rra3drOGpLd2U2Nm56UUM0YW5EUkp4eEhzRkIyMm42MkNKVFZtcDNrT0RwT2tBZUZJ?oc=5",
+      "first_reported_at": "2026-12-15T12:18:00+00:00",
+      "update_count": 1,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-12-17T16:42:51.520831+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-17T17:37:21.858321+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-17T18:32:09.920485+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-17T19:27:32.628208+00:00",
+          "source_count": 2
         },
         {
           "at": "2026-12-17T20:22:07.146014+00:00",
-          "source_count": 1
+          "source_count": 2
         },
         {
           "at": "2026-12-17T20:31:43.262073+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-17T21:27:39.821227+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Earthquake in northwest China kills at least 62, damages thousands of houses",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2c5MFV1QzhIektpejJhSUhwNEdXUjdfcDJqaDNLcHZvbkNKczR1Q3hzbWRyUGI3SFM3THpsczZiamt4QXdVUGJPbXBEeUVkclBZaHFLdUJjMFR0d3BSRlItdkdHNFVjUEtUZVdCajFCbm5IMnAzV3htRVEzLVVIVGRqTVFueF9xSksyc3BJeXJIWHFYcVNDYkRNeGg5MWdiSU9jMnNrSlNjWlZSdVdWZ2F3?oc=5",
+            "published_at": "2026-12-14T01:11:31+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-14T01:11:31+00:00",
+        "search_query": "thousands china earthquake",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "f09188ae713b",
+      "title": "More than 50 injured in explosion at concert in Colombia",
+      "summary": "More than 50 injured in explosion at concert in Colombia Al Jazeera",
+      "image": "",
+      "category": "World",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 40.6,
+      "published_at": "2026-12-15T16:48:51+00:00",
+      "source_count": 1,
+      "reasons": [
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTzQtbXNnMm5LbFl0VFlISXBXNUlncGNUQThoSG9nMVk1WlQyYXhyelJMQUJDbUl0QkY2eVAtYk5lcmVPQjNxZmdjdkhKdkFRVllRTVZMcDFud0NtZTJqUFJ5UGdEZ2l0SERudDk1N2xPejhzQXJLdmxQNE55eEhoQVpLdVJyTkJyOXgzUV9FRjhFNlBHTzlMc2g0a0JyRHPSAaQBQVVfeXFMT01ac0dJbUxmMXRicThlcmtyVVdLd2tnWDRUZENCVXhkaGh2TlBSQzNOdVE5Z2M4bUVIYmpZOXhYcktfVEl2Mk10eUt1S1RzSWh5VnJwQ2JSd3RaSzVraVdsTDNMUzRYeThmTDNEWFFOdUZ1azFWbzU1TG9XdE9WSV9YbzVwMkpnczlCU3Jtcm0tREQ1MUJpbVpaYjIyZldxajNMQnE?oc=5",
+          "published_at": "2026-12-15T16:48:51+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTzQtbXNnMm5LbFl0VFlISXBXNUlncGNUQThoSG9nMVk1WlQyYXhyelJMQUJDbUl0QkY2eVAtYk5lcmVPQjNxZmdjdkhKdkFRVllRTVZMcDFud0NtZTJqUFJ5UGdEZ2l0SERudDk1N2xPejhzQXJLdmxQNE55eEhoQVpLdVJyTkJyOXgzUV9FRjhFNlBHTzlMc2g0a0JyRHPSAaQBQVVfeXFMT01ac0dJbUxmMXRicThlcmtyVVdLd2tnWDRUZENCVXhkaGh2TlBSQzNOdVE5Z2M4bUVIYmpZOXhYcktfVEl2Mk10eUt1S1RzSWh5VnJwQ2JSd3RaSzVraVdsTDNMUzRYeThmTDNEWFFOdUZ1azFWbzU1TG9XdE9WSV9YbzVwMkpnczlCU3Jtcm0tREQ1MUJpbVpaYjIyZldxajNMQnE?oc=5",
+      "first_reported_at": "2026-12-15T16:48:51+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-17T21:27:39.821227+00:00",
           "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "nvidia lutnick china shares",
+        "search_query": "colombia explosion than",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -1020,10 +1290,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-17T11:32:10.866954+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-17T12:27:35.650482+00:00",
           "source_count": 2
         },
@@ -1065,6 +1331,10 @@
         },
         {
           "at": "2026-12-17T20:31:43.262073+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-17T21:27:39.821227+00:00",
           "source_count": 2
         }
       ],
@@ -1105,10 +1375,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-17T11:32:10.866954+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-17T12:27:35.650482+00:00",
           "source_count": 1
         },
@@ -1150,6 +1416,10 @@
         },
         {
           "at": "2026-12-17T20:31:43.262073+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-17T21:27:39.821227+00:00",
           "source_count": 1
         }
       ],
@@ -1204,10 +1474,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-17T11:32:10.866954+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-17T12:27:35.650482+00:00",
           "source_count": 1
         },
@@ -1250,6 +1516,10 @@
         {
           "at": "2026-12-17T20:31:43.262073+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-17T21:27:39.821227+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1259,74 +1529,6 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
-      }
-    },
-    {
-      "id": "41cbbcd76fcc",
-      "title": "Thousands face freezing temperatures after deadly earthquake devastates villages in northwest China",
-      "summary": "Thousands face freezing temperatures after deadly earthquake devastates villages in northwest China AP News",
-      "image": "",
-      "category": "World",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 38.0,
-      "published_at": "2026-12-15T12:18:00+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWEhsQ1dSbkdYOE1GV0ZnVTZVcDUyd2RjcUsza3ZmMWJ5dG9Kd3N5c0FmdFdRNFBLV2NKbldXT3FBQ2lKWEgwaXVyazhtVDB1RDJJUTcxTTlPUE1yTzMwc25QR1Rra3drOGpLd2U2Nm56UUM0YW5EUkp4eEhzRkIyMm42MkNKVFZtcDNrT0RwT2tBZUZJ?oc=5",
-          "published_at": "2026-12-15T12:18:00+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWEhsQ1dSbkdYOE1GV0ZnVTZVcDUyd2RjcUsza3ZmMWJ5dG9Kd3N5c0FmdFdRNFBLV2NKbldXT3FBQ2lKWEgwaXVyazhtVDB1RDJJUTcxTTlPUE1yTzMwc25QR1Rra3drOGpLd2U2Nm56UUM0YW5EUkp4eEhzRkIyMm42MkNKVFZtcDNrT0RwT2tBZUZJ?oc=5",
-      "first_reported_at": "2026-12-15T12:18:00+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-17T16:42:51.520831+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-17T17:37:21.858321+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-17T18:32:09.920485+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-17T19:27:32.628208+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-17T20:22:07.146014+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-17T20:31:43.262073+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Earthquake in northwest China kills at least 62, damages thousands of houses",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2c5MFV1QzhIektpejJhSUhwNEdXUjdfcDJqaDNLcHZvbkNKczR1Q3hzbWRyUGI3SFM3THpsczZiamt4QXdVUGJPbXBEeUVkclBZaHFLdUJjMFR0d3BSRlItdkdHNFVjUEtUZVdCajFCbm5IMnAzV3htRVEzLVVIVGRqTVFueF9xSksyc3BJeXJIWHFYcVNDYkRNeGg5MWdiSU9jMnNrSlNjWlZSdVdWZ2F3?oc=5",
-            "published_at": "2026-12-14T01:11:31+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-14T01:11:31+00:00",
-        "search_query": "thousands china earthquake",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "matched"
       }
     },
     {
@@ -1358,10 +1560,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-17T11:32:10.866954+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-17T12:27:35.650482+00:00",
           "source_count": 1
         },
@@ -1403,6 +1601,10 @@
         },
         {
           "at": "2026-12-17T20:31:43.262073+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-17T21:27:39.821227+00:00",
           "source_count": 1
         }
       ],
@@ -1443,10 +1645,46 @@
       "published_at": "2026-12-17T02:02:00+00:00"
     },
     {
+      "title": "Altria explores takeover bid for Imperial Brands",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORDB6MFYwMEJCMzYwVkJ6SUN1M0xlOVdKajZtaUx5MllIY3p0R3FmRUdpTUR2UndNUkNqZEN2WmhZamlSajBNRHNvNE83TTg3ejRCZFVIOEdpWmZoQV9LS2dGRjZHNmJjVENZOE9JVEM4VlhSbERFbXJvUFhOOUI0aXIyYTA?oc=5",
+      "published_at": "2026-11-26T08:00:00+00:00"
+    },
+    {
+      "title": "Altria, Japan Tobacco plan joint takeover bid for UK's Imperial Brands, Nikkei Asia reports",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcFNseGRmWnoyZjBIaWFnZkhUdG5BZVBXOHM5VnNRZlhRdVl5TUFjcF8tMDY5Q0JQbjhraDllR0xrbkt5LXNpVU5aSEZyTzF1VHVNUmVHMzBkZndFQjdibW9hbVBVQy1GekJPUVFDSzJwcjV4RU85ZU42dVVOYmZvUVBVOGppNWVLbkpRUzkwTnBFa1FtaVM1WExZSDBJbHhRSV9jVU5XSmp4TWM0N0ptRVUxTGhSbVpkRlo4eUFKYUltdjVNa1RWRG9Zcmc?oc=5",
+      "published_at": "2026-12-11T13:02:33+00:00"
+    },
+    {
+      "title": "Imperial Brands rejects takeover bid from Altria and Japan Tobacco",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSFJMYWxtWFBWUTZDcjlyNE1YN1UyWGQxZFZLTVBvWXNsTGYta1dSZjZOaWRTdjRfLWtONnA3MGo3STh2clhnUEd5NTNCLXJySENTRUpGazNtdHRsSnFQWjFOaDFYdVhBcmJyZlA4ZGpFYnpBa0UwcHRpVXBHOXgtMjZkbmc?oc=5",
+      "published_at": "2026-12-15T17:11:47+00:00"
+    },
+    {
+      "title": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQW9UM0ZBRWZaS3MyN0lHWkliVmpRRGJ6TlZlTGg3WktOd1R3bDlBM04xb1lieW1FV3I1cHJ2MTN3SXZQc3N5clJ1V2JFTXJfR2Q3aVhsMmRtQXBwanBic3BhVmZKYkNrS1I4V1JZTmpRalBYS29Ib205TUk3Yi1QMU5pUkxBMTZObkxCVmtvZ3dvNUMtRDM2eEs2M0lWSERXZVZpNzZzNHRQVUVoY2lNckhTTFVNT0hT?oc=5",
+      "published_at": "2026-12-15T21:55:02+00:00"
+    },
+    {
       "title": "Nigeria blackout: National grid collapse leaves millions without power",
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmRzB4SVpmSTNoRG8wcWVCcHc5OFo1d2dzWVFzRGZ2N1M2VmFCMm1xR05CU0xsdm5sdUp1UUFWY3gtWmhvWDYzYVZrQldHMXVza0s3OHpwLUs5bWc?oc=5",
       "published_at": "2026-12-17T09:33:39+00:00"
+    },
+    {
+      "title": "Pakistan's first astronaut returns from China's space station",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2azZ5QXJkdDdUVnN2ZHZtQXFqOWRWWXhrRGNaLWJiTGdPcEdIMTR3TXVmaEtzNTJDMnJ3V3lZZnVJdllRYkRkQ3VJUXpPei1Sa2tJY1JJTHFyXzVuZ0k0SmZKY29xazA?oc=5",
+      "published_at": "2026-11-30T08:16:44+00:00"
+    },
+    {
+      "title": "Earthquake in northwest China kills at least 62, damages thousands of houses",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2c5MFV1QzhIektpejJhSUhwNEdXUjdfcDJqaDNLcHZvbkNKczR1Q3hzbWRyUGI3SFM3THpsczZiamt4QXdVUGJPbXBEeUVkclBZaHFLdUJjMFR0d3BSRlItdkdHNFVjUEtUZVdCajFCbm5IMnAzV3htRVEzLVVIVGRqTVFueF9xSksyc3BJeXJIWHFYcVNDYkRNeGg5MWdiSU9jMnNrSlNjWlZSdVdWZ2F3?oc=5",
+      "published_at": "2026-12-14T01:11:31+00:00"
     },
     {
       "title": "Australia’s Albanese to Discuss Cyberattacks With AI Leaders",
@@ -1459,12 +1697,6 @@
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
       "published_at": "2026-12-14T03:41:08+00:00"
-    },
-    {
-      "title": "Earthquake in northwest China kills at least 62, damages thousands of houses",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2c5MFV1QzhIektpejJhSUhwNEdXUjdfcDJqaDNLcHZvbkNKczR1Q3hzbWRyUGI3SFM3THpsczZiamt4QXdVUGJPbXBEeUVkclBZaHFLdUJjMFR0d3BSRlItdkdHNFVjUEtUZVdCajFCbm5IMnAzV3htRVEzLVVIVGRqTVFueF9xSksyc3BJeXJIWHFYcVNDYkRNeGg5MWdiSU9jMnNrSlNjWlZSdVdWZ2F3?oc=5",
-      "published_at": "2026-12-14T01:11:31+00:00"
     },
     {
       "title": "Nvidia shares jump as Lutnick defends China chip controls",
@@ -1483,6 +1715,12 @@
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T17:46:04+00:00"
+    },
+    {
+      "title": "Imperial Brands rejects latest $37 billion takeover bid",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRm9LRS1oR1paam1wNDZPRTNCWVFNdjJiamZvRTFWUHg0SmZjbzR2T1hzdEgwbjNKcTNsMGhhYjFlRndGVVZveWVCWU43d2pLRjhCNXN4ZzVvbGJwY2ltS3hkTDNEZVdSaU5ZZ3Q5LS1qX3dNNGI3YWRjRko3Ql9tYkR5S1hVU2s2dDFCYy1VUmJETFl6RUlycXBQUHBrZUd4SVlyaVhoc2Y4bjBoS21TUS03dm9OZDAtSV9OV2Z4NC1uWXl6U1BCem54dw?oc=5",
+      "published_at": "2026-12-17T17:18:59+00:00"
     },
     {
       "title": "Heavy rains trigger landslide in Peru's Andes, killing at least 13",
@@ -4089,12 +4327,6 @@
       "published_at": "2026-11-30T08:34:12+00:00"
     },
     {
-      "title": "Pakistan's first astronaut returns from China's space station",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2azZ5QXJkdDdUVnN2ZHZtQXFqOWRWWXhrRGNaLWJiTGdPcEdIMTR3TXVmaEtzNTJDMnJ3V3lZZnVJdllRYkRkQ3VJUXpPei1Sa2tJY1JJTHFyXzVuZ0k0SmZKY29xazA?oc=5",
-      "published_at": "2026-11-30T08:16:44+00:00"
-    },
-    {
       "title": "Pakistan’s first astronaut returns to Earth after historic space mission",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZmd6TVl5amRoTU5XSmIya08wUnB4SWRieUNNWTlfQWstbGF1YTBvU0hiMDRUMnd1czJIY1BJbGVMemRPYWhkemdJVHJwa1EzS3M1R1dWSWFHQjF2amRTd3VZZTEyNHFyLVBJUlBXQU80d3ByMlZqNnI1RmN0a0VDYVd4VEw5UU5oNXQxRkV6R0JwWTV5MU11V2tVcVF6RTFjdEk2Sjg4eDNaOG9CNWhiS0FRWdIBuAFBVV95cUxOczQ4YzVoQUQyYzJXMkdTRVNKNktXbHQ3M3pYUDg5WS1tTTE1RXRnclp1T2h2LW14UXB1VjNJWHY0YjJsNUR2TVRGUlo0d0djWlJ1anNsdjJTc3k4NkZYbUJzZl9xM1IwYnE2RFE3Qmp4MDNNNDBONWhWSFFvTUV3N1cyR3ljUGIxbUZuMWFGQXQ2UGtnX1JsVWVxOGRwd2ZjcTFTbDI2bko0QmhtdUQ2TW5pWW4yWmEt?oc=5",
@@ -4387,39 +4619,36 @@
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObVFvS2xpcXJWVGpPVXF6Ti1QTXkzWVhqNjF0Zy1NZVJ4bUhaRDVPbnB2NjBEcFF0WkwzQmhQMFZDaGtkNmJDandFYkFOUG56al9MQUhoaHdybXNvZ1dHZXhVeDVGaDdPdjlWd0N2OGNQaFhNU2ZoZmlfU1llVVRwY0FtTkhaMTlTUmhnMENnbWJYTGFsYmV6ZmNHNA?oc=5",
       "published_at": "2026-11-28T11:03:00+00:00"
-    },
-    {
-      "title": "Seven students killed and nearly 100 injured in explosion in Afghanistan, official says",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XMk50RGlkOXd3WG1YOW56UHBybHV5TkpQVkN0RjdUR1k1bEdfMUZUeDRPLXBQcVVrTkN6ZUxVQUlkYkJSV1RRVjh3Y01UbkdLVTc0RXJ3aThxV2M?oc=5",
-      "published_at": "2026-11-28T10:14:37+00:00"
-    },
-    {
-      "title": "Several students killed in blast beside Afghan school",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/several-students-killed-in-blast-beside-afghan-school?traffic_source=rss",
-      "published_at": "2026-11-28T10:05:26+00:00"
-    },
-    {
-      "title": "El Nino-linked deluges flood cities in Peru, Ecuador",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador?traffic_source=rss",
-      "published_at": "2026-11-28T04:57:32+00:00"
-    },
-    {
-      "title": "Eight killed in Peruvian military helicopter crash",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-28T04:19:16+00:00"
-    },
-    {
-      "title": "United Fidelity Bank shut in biggest US bank failure in 2 years, First Citizens buys assets",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaTNrOUM2bGxPN1JCeFAyRWhrUlJoQWN3TThQTERfMGp5ZGRXNTRWR3paSlp0NHludEZZN3ZrV0hSeFYtcUNCQlFTSlFPbWVZYTNSdUpDbzYtUXQ4OXFEdFhxeG80THotOF80X0lPNmlyRGhzVnhBMWMwZkU1WXNKa2VJOV9SZUlHUTh0WEJTdUdWNVl3czFab2h0UWV6dGVyMjNYLVdjOWZDNzZuYlJ6YjE3VF9sODRyQk5ndlJNem5xeW5SM3loRV9pcmFDYm9OUFg4R29MS0pIcTZRcURZajE5UVVQdmpP?oc=5",
-      "published_at": "2026-11-28T04:01:00+00:00"
     }
   ],
   "context_checks": {
+    "310fa02ba4d6": {
+      "version": 4,
+      "query": "us commerce secretary",
+      "at": "2026-12-17T21:27:39.821227+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "f7daa888b259": {
+      "version": 4,
+      "query": "ai safety companies",
+      "at": "2026-12-17T21:27:39.821227+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "fa93afc5436d": {
+      "version": 4,
+      "query": "imperial brands takeover",
+      "at": "2026-12-17T21:27:39.821227+00:00",
+      "stage": 0,
+      "matched": true,
+      "exhausted": false,
+      "searched_days": 30
+    },
     "44d07c5f96ee": {
       "version": 4,
       "query": "israel germany signs",
@@ -4545,15 +4774,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "310fa02ba4d6": {
-      "version": 4,
-      "query": "us commerce secretary",
-      "at": "2026-12-17T15:46:53.655227+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 365
     },
     "bb8b25587f01": {
       "version": 4,
@@ -5661,15 +5881,6 @@
       "matched": false,
       "exhausted": false,
       "searched_days": 30
-    },
-    "f7daa888b259": {
-      "version": 4,
-      "query": "ai safety companies",
-      "at": "2026-12-12T10:40:50.818045+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
     },
     "65f8ee4e0a61": {
       "version": 4,
@@ -8905,15 +9116,6 @@
     "1f963f04c690": {
       "version": 4,
       "query": "humanity not see safety",
-      "at": "2026-11-27T21:37:02.626027+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "47e9efef38df": {
-      "version": 4,
-      "query": "bangkok refinery explosion",
       "at": "2026-11-27T21:37:02.626027+00:00",
       "stage": 3,
       "matched": false,
