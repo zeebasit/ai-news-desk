@@ -1,18 +1,68 @@
 {
-  "generated_at": "2026-12-18T14:22:35.517092+00:00",
+  "generated_at": "2026-12-18T15:18:01.561845+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
+      "id": "a3a823b8d744",
+      "title": "18 dead, dozens missing in Indian coal mine explosion after toxic gas warnings",
+      "summary": "18 dead, dozens missing in Indian coal mine explosion after toxic gas warnings NBC News",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 69.9,
+      "published_at": "2026-12-16T10:37:30+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "NBC News",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSTltbW5adjlSV2ZzVjFIYXRoMzFyMi1iY0tYRENPNno5ejJvbHhhOEVzN3l5U2NhQWVYWW1PSVJvc0Z6NDhDdy1Pb0puLUpoOUZUMWRCTkZrX1NudElnNGNDU3hoY1VObWx5LVREbjdRckxscTEwdnhYNjAtSnM2a3Fhb29pSENnY3lBRkpGTDQtYVFvTllDZWxrcEdnOTBiWmpTVGowa1hsMV9xc1c0YmplalNtUQ?oc=5",
+          "published_at": "2026-12-16T10:37:30+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSTltbW5adjlSV2ZzVjFIYXRoMzFyMi1iY0tYRENPNno5ejJvbHhhOEVzN3l5U2NhQWVYWW1PSVJvc0Z6NDhDdy1Pb0puLUpoOUZUMWRCTkZrX1NudElnNGNDU3hoY1VObWx5LVREbjdRckxscTEwdnhYNjAtSnM2a3Fhb29pSENnY3lBRkpGTDQtYVFvTllDZWxrcEdnOTBiWmpTVGowa1hsMV9xc1c0YmplalNtUQ?oc=5",
+      "first_reported_at": "2026-12-16T10:37:30+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-18T15:18:01.561845+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Two killed, dozens trapped after Indian coal mine explosion",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSDlwdGJoNWx0eGw0QThLUXM2dk9zOE1BV1BsZ1VKcG5vMDJQNmU2SDVkY1JqVloxWktLdjg4dWlfVVhkM1dqXzhMYzRaX1pBUmZ5cHJucmZsOHV3VmRGai1QUjczd2c0T0pSdWlLNzhaTlV5bE9KSGxQdlpGcUxIeEg5Z1pDMWM3MlB4ZFZSOHBCT1JNWXA5UHRPemRBVWItWng5Z9IBqgFBVV95cUxPWkdCSTZGeWRzOFlKb2J6M2ZXd1pVZnB1REpoVGRZTDRFZkROR05TU3ZCTlVhWUdMSVEtSFpLbFJYT3d1VWNEXzVjaGRPWXN5NE5FUXlzTWFnNVNReWUydWhCeENPSlVJTHNDZ0ZzbjA3Vmp2dFJVSFBqNEpfakNMUkNxLVhtUFY1NFl1dlhqSGZLREx2QktlcUdNRmpycEhFMi0wbWtJdnZyQQ?oc=5",
+            "published_at": "2026-12-14T07:01:57+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-14T07:01:57+00:00",
+        "search_query": "indian explosion dead",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
+      }
+    },
+    {
       "id": "a0c2a9e40127",
-      "title": "Israel and Germany Sign Nearly $5 Billion Missile Production Deal: how 16 outlets framed it",
-      "summary": "Israel and Germany Sign Nearly $5 Billion Missile Production Deal: how 16 outlets framed it NewsCord",
+      "title": "Israel signs $5B missile deal with Germany, plans joint production facilities",
+      "summary": "Israel signs $5B missile deal with Germany, plans joint production facilities Türkiye Today",
       "image": "",
       "category": "Middle East",
       "importance": "Major",
       "background_only": false,
-      "score": 67.7,
-      "published_at": "2026-12-17T21:59:00+00:00",
-      "source_count": 6,
+      "score": 67.6,
+      "published_at": "2026-12-17T17:11:24+00:00",
+      "source_count": 4,
       "reasons": [
         "high-impact event",
         "large transaction",
@@ -20,21 +70,9 @@
       ],
       "sources": [
         {
-          "name": "Algemeiner.com",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYXNUazFTU3lsYi1keXZ0NnprVC1fSzMxV1lQRXVQYnRLT3VQcEpiQVFXazlDdEItcHNQb0ZCaHVkdE1abVFTS2I5VktxR1ZaZUNveVlxY3BmR1pEcS1lVEpEN3l4ZFdxbXhiWFlnNlptRXF3QTFKMHJnbElZZkZfcDZXR2k0aXo5OVh4VDJqRzRiWVkzWHNXWXFtcGVjeVh3SmVjZm9IbGhudEt4OUtJWUZRdVNQT0ZfUHR1NGtkZkhUZk1fS1Rab1hibWVTamxoUk11NzJxNA?oc=5",
-          "published_at": "2026-12-17T21:59:00+00:00",
-          "paywalled": false
-        },
-        {
           "name": "Türkiye Today",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT2Fxa0YzYTdacEtRRVoybWJ3SWVadWcwcnZGU1U2QVM2XzItcW5XQTU2YTRaWmVsY1gzaUFRNlZsMjItN2M4TmZkRnpRa1BWNm1EZXRsZ2hIMGV1dHkzYVpSc0ZnRFlOaGxqdkkzWGZzZDMtdW1BMzhuS1dCMkkwS3NacWswamNhMTJTejFpYXFJSHVsXzZiMVBHT1ZrdmtzZXdtRXp0LXpVd0g3YjM1b25CelJsMnhVQi1v?oc=5",
           "published_at": "2026-12-17T17:11:24+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "NewsCord",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdmNTV0sydHlDTEdSYUc4R3lWaTJIb2F1VGlRMzh4TkxDUW1Mdnl3NGw4dUtBSjF3a0F1YU5UZi1WSmw0TlpkUmpMQXZFaDRyMG03VjRyVlVEZ05lOURwZnBHSVlGNUNBeE5ISzRxaFByc0hzNTc4Vk1FSDNrbmJmZk5jWHdsUm5TeXRjVlRoRm4ycFhvRWl5ekhSZkxzT2tqZ2Zic1A1X2VaZm1rTVp4UU5kR3JMT1g2aXkyXzhSMFU0OWdFTHpabWhQaXhvNDNxTXJ0aw?oc=5",
-          "published_at": "2026-12-17T16:35:34+00:00",
           "paywalled": false
         },
         {
@@ -44,9 +82,9 @@
           "paywalled": false
         },
         {
-          "name": "Israel Hayom",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSEZPME4ybnZ5b3VmMlA0eVNudE82NXJteUFhSGlTMFFGRXd4RkpJM19KWFFjNU5ObDIxQjV4WG96RlFTN0g4OWRDakR3Ymt5dVZNcGV4eWdCckZlWU5WZjA2UDRsQ1p0LXFGaFJGckxYaExNMTdPMUlvLVFyNUJqbHNLazM4U2xWc0NWaDFNYw?oc=5",
-          "published_at": "2026-12-17T14:00:42+00:00",
+          "name": "The Defence Blog",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTnlad2ZsMUpwTmlmNW1lUl95Z01fcmtlcDZZMnA2dnU0VzhpbVhBaHNnYzdsMGtLdVhHMzBCNndqUGhodFdqb2lwR1NwTmFIQWdMMGRDc1AwTG5RVjg4ZFJJM3hQd0dac0ZzQ2RieFluYzM2SlQwYTNEaG5HYWNRR014cy1nRWpGUE5N0gHfAkFVX3lxTE9KX0JXSFNNXzFod1RHMjB0MHFxaTJvLVNUbDN2RDd0U18teVg4RVZZU0hKUzRVSjZVQV9KVTBBX3dUTTN1XzUyQ1hWR1RXbzdHdXdRdDR6c08ydDlSV1pCTzV1OUljTVZWanJQYUI4aUJfV09DMU1reGpYSFA2cnB4dlFOcHBSNXJaMGxkRkNpZzlYZzBtV3FBYmxoVGNGX1ROQjJucFZNT2o1dUlUT2RGcU55ZW44MEhqNm5FQWktN2hTcjdJVWRHaFpDekxqRUxGYzFvSWZhZ1VCTXhzSzc0N0ZpRTA2U2JZaGsyQUJtY2lvMTdiVjQ3WExrQUtHYlBfTEFlTGdvYlRTRXU3T0lpc1p2Mm9CcVFMelRBUXBTRVl5Z0lvd1F2N2Rpb0NBUWthNEVTYzBKNGluQTByYmI1OGlqRy1UcWE1R253Z3ZNVlpYQlNxT3FTUnpMYWEyOA?oc=5",
+          "published_at": "2026-12-17T13:48:10+00:00",
           "paywalled": false
         },
         {
@@ -56,10 +94,10 @@
           "paywalled": true
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdmNTV0sydHlDTEdSYUc4R3lWaTJIb2F1VGlRMzh4TkxDUW1Mdnl3NGw4dUtBSjF3a0F1YU5UZi1WSmw0TlpkUmpMQXZFaDRyMG03VjRyVlVEZ05lOURwZnBHSVlGNUNBeE5ISzRxaFByc0hzNTc4Vk1FSDNrbmJmZk5jWHdsUm5TeXRjVlRoRm4ycFhvRWl5ekhSZkxzT2tqZ2Zic1A1X2VaZm1rTVp4UU5kR3JMT1g2aXkyXzhSMFU0OWdFTHpabWhQaXhvNDNxTXJ0aw?oc=5",
+      "lead_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT2Fxa0YzYTdacEtRRVoybWJ3SWVadWcwcnZGU1U2QVM2XzItcW5XQTU2YTRaWmVsY1gzaUFRNlZsMjItN2M4TmZkRnpRa1BWNm1EZXRsZ2hIMGV1dHkzYVpSc0ZnRFlOaGxqdkkzWGZzZDMtdW1BMzhuS1dCMkkwS3NacWswamNhMTJTejFpYXFJSHVsXzZiMVBHT1ZrdmtzZXdtRXp0LXpVd0g3YjM1b25CelJsMnhVQi1v?oc=5",
       "first_reported_at": "2026-12-17T21:59:00+00:00",
-      "update_count": 0,
-      "updated": false,
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-18T13:27:11.320166+00:00",
@@ -68,14 +106,18 @@
         {
           "at": "2026-12-18T14:22:35.517092+00:00",
           "source_count": 6
+        },
+        {
+          "at": "2026-12-18T15:18:01.561845+00:00",
+          "source_count": 4
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "israel germany sign",
+        "search_query": "israel germany signs",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -115,6 +157,10 @@
         {
           "at": "2026-12-18T14:22:35.517092+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-18T15:18:01.561845+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -124,6 +170,55 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
+      }
+    },
+    {
+      "id": "17b675e28fa2",
+      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+      "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg",
+      "category": "Tech",
+      "importance": "Major",
+      "background_only": false,
+      "score": 59.5,
+      "published_at": "2026-12-17T17:20:02+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "frontier AI safety development"
+      ],
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-17T03:28:01+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+      "first_reported_at": "2026-12-17T17:20:02+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-18T15:18:01.561845+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "World on borrowed time with AI safety, Microsoft warns",
+            "source": "BBC World",
+            "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-08T17:47:05+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-08T17:47:05+00:00",
+        "search_query": "microsoft amazon trump",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
       }
     },
     {
@@ -152,52 +247,6 @@
       "lead_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90aE9xN08zNUlFcmdKYXlBS1BYNzFHNk9DbDg4MnZvbnFaSndEb2hiNTg5d05WNEZWSHMwUHFEcHJVTWNvcDhmVzZUSlRqZmJFd2U0dEdzbkg1X3ZVOHZBaHZXcklhYnM0SXBmYTU5UQ?oc=5",
       "first_reported_at": "2026-12-17T19:55:18+00:00",
       "update_count": 1,
-      "updated": true,
-      "coverage_history": [
-        {
-          "at": "2026-12-18T13:27:11.320166+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-18T14:22:35.517092+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "ai safety companies",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "68e9a7349abe",
-      "title": "UN report warns of AI safety risk to children’s safety",
-      "summary": "UN report warns of AI safety risk to children’s safety Al Jazeera",
-      "image": "",
-      "category": "Tech",
-      "importance": "Major",
-      "background_only": false,
-      "score": 55.0,
-      "published_at": "2026-12-15T14:36:24+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event",
-        "frontier AI safety development"
-      ],
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZGE2R29pZWtCcGMxbkF3QUtadGh6Vkhodi01VkQ2NEdCNFdLOFN6V18xWHFQVlkzUGNYQTkwZU5NTjZBS3BFRlNraFI4QjEtRVNKd1ZuWHJNOG5ybzF4UkpHQzRGN2VGRUNudnpVbTQ5TmhlbFh2a3JwWHo2aXk4SkgzNTgtRWJDclY3eHpYckozMWtEdWRnNGVYTEsxclVHeXJkNkVOSlfSAa4BQVVfeXFMTzVwYUhEZUZDVVZMLTRQYlZ2dWlfT050MUFaUUNnakpTdUpQV09ZYlZvTF9FTE5FMm5vNjVvZ1VQb3JUTmtHVWQ5cllKXzMxVmxPVmZvcTloX1gzWm15c2tXOGhVOGpod1JmMHNnMnlhQnBTT2pHQWVqdHFFV0diRjBMZU5lY2Q1b2xKUjF3RnJEd2liRV8wOTVXMHFwZmdzUU93QVVETDlJaDgyUldn?oc=5",
-          "published_at": "2026-12-15T14:36:24+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZGE2R29pZWtCcGMxbkF3QUtadGh6Vkhodi01VkQ2NEdCNFdLOFN6V18xWHFQVlkzUGNYQTkwZU5NTjZBS3BFRlNraFI4QjEtRVNKd1ZuWHJNOG5ybzF4UkpHQzRGN2VGRUNudnpVbTQ5TmhlbFh2a3JwWHo2aXk4SkgzNTgtRWJDclY3eHpYckozMWtEdWRnNGVYTEsxclVHeXJkNkVOSlfSAa4BQVVfeXFMTzVwYUhEZUZDVVZMLTRQYlZ2dWlfT050MUFaUUNnakpTdUpQV09ZYlZvTF9FTE5FMm5vNjVvZ1VQb3JUTmtHVWQ5cllKXzMxVmxPVmZvcTloX1gzWm15c2tXOGhVOGpod1JmMHNnMnlhQnBTT2pHQWVqdHFFV0diRjBMZU5lY2Q1b2xKUjF3RnJEd2liRV8wOTVXMHFwZmdzUU93QVVETDlJaDgyUldn?oc=5",
-      "first_reported_at": "2026-12-15T14:36:24+00:00",
-      "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
@@ -207,12 +256,16 @@
         {
           "at": "2026-12-18T14:22:35.517092+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-18T15:18:01.561845+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "un ai safety",
+        "search_query": "ai safety companies",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -269,12 +322,58 @@
         {
           "at": "2026-12-18T14:22:35.517092+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-18T15:18:01.561845+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "families indian want",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "2ca88e9d9d7c",
+      "title": "After deciding to build warships together, Turkey and Africa's strongest military establish a new defence agreement",
+      "summary": "After deciding to build warships together, Turkey and Africa's strongest military establish a new defence agreement Business Insider Africa",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 54.2,
+      "published_at": "2026-12-16T12:30:33+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "defence industrial agreement"
+      ],
+      "sources": [
+        {
+          "name": "Business Insider Africa",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWHIxd2YyRGNjOGNUQ0VOOHN4VEtyUW11NENzY21tMVFEZU9LMk00US1wNF9OYWN0OGFoVnNxczBSWWNaVEFRV09RWVd4anZSWElISWdGNFNaNnpMeEEwbUFiTVJlUXJ5RDNkX2dlODF2ODB0OHZ1TTJvRmlnemE0cjFlUVRUa3hDNkVwTFJzamNiVVVzVy1KcEtaSGRHa2o0RG41b1labEF5MG1TT3VIY2ZVQkw2eHI1M2ZsWW9iR1Z5WWlsazQyMlh1TnUxR3pVQkE?oc=5",
+          "published_at": "2026-12-16T12:30:33+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWHIxd2YyRGNjOGNUQ0VOOHN4VEtyUW11NENzY21tMVFEZU9LMk00US1wNF9OYWN0OGFoVnNxczBSWWNaVEFRV09RWVd4anZSWElISWdGNFNaNnpMeEEwbUFiTVJlUXJ5RDNkX2dlODF2ODB0OHZ1TTJvRmlnemE0cjFlUVRUa3hDNkVwTFJzamNiVVVzVy1KcEtaSGRHa2o0RG41b1labEF5MG1TT3VIY2ZVQkw2eHI1M2ZsWW9iR1Z5WWlsazQyMlh1TnUxR3pVQkE?oc=5",
+      "first_reported_at": "2026-12-16T12:30:33+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-18T15:18:01.561845+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "turkey africa warship military",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -314,6 +413,10 @@
         },
         {
           "at": "2026-12-18T14:22:35.517092+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-18T15:18:01.561845+00:00",
           "source_count": 1
         }
       ],
@@ -379,6 +482,10 @@
         },
         {
           "at": "2026-12-18T14:22:35.517092+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-18T15:18:01.561845+00:00",
           "source_count": 1
         }
       ],
@@ -455,6 +562,10 @@
         {
           "at": "2026-12-18T14:22:35.517092+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-18T15:18:01.561845+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -508,6 +619,10 @@
         {
           "at": "2026-12-18T14:22:35.517092+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-18T15:18:01.561845+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -516,6 +631,97 @@
         "search_query": "anthrax kenya outbreak",
         "search_days": 730,
         "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "88c7064d67e4",
+      "title": "Up to 55 miners feared still trapped after India coal mine blast as death toll rises to 18",
+      "summary": "Up to 55 miners feared still trapped after India coal mine blast as death toll rises to 18 Click2Houston",
+      "image": "",
+      "category": "US/Canada",
+      "importance": "Major",
+      "background_only": false,
+      "score": 48.6,
+      "published_at": "2026-12-16T07:34:11+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "Click2Houston",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQkphdnY4cFFVakRJQW1BSTQtOC1ybzlGWUVjNUtrMk0zaVBfZDloYm84a20yTXI3YUVjLWhFTTF3Nm1aT1MwZDFQd0UyeERfSzFVOGxaZFFPYWVtSGlsUVBYVC1WUFJ4Y1dMY1JvdVRhTUREN0xKS1dBZUUtOWNiNExRS2VMUnloRXdvTUNrZzJlT2FlSTFLRk1mX2w1blFfc0RrSWlQcTl1S09WMTY0cDFjSEdXcUg5UGl5R0JsSmRpOGFwNEJaMS1QdGtFMHJt?oc=5",
+          "published_at": "2026-12-16T07:34:11+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQkphdnY4cFFVakRJQW1BSTQtOC1ybzlGWUVjNUtrMk0zaVBfZDloYm84a20yTXI3YUVjLWhFTTF3Nm1aT1MwZDFQd0UyeERfSzFVOGxaZFFPYWVtSGlsUVBYVC1WUFJ4Y1dMY1JvdVRhTUREN0xKS1dBZUUtOWNiNExRS2VMUnloRXdvTUNrZzJlT2FlSTFLRk1mX2w1blFfc0RrSWlQcTl1S09WMTY0cDFjSEdXcUg5UGl5R0JsSmRpOGFwNEJaMS1QdGtFMHJt?oc=5",
+      "first_reported_at": "2026-12-16T07:34:11+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-18T15:18:01.561845+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "India coal mine explosion kills 2 people and leaves at least 53 workers trapped",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVnJCUUczZXJKZHgxSmpqaTNZMjVheUtHSEp0MGhKMnRXY0xIeDQzZC1VMFVyQzRsWnNCakdyYms1QS03T2E3RTlXWHdBcWx3VDBQaU1PR3laZTJZUWtFUVlhR1hsUHRla0NrQUFRcHRmMlduTF81MElyS1pnbVZxSWlzekkwOHpISGItNFZRaHZBSUMxQjJJM0Fxeldod0pGd3k3TU9kVQ?oc=5",
+            "published_at": "2026-12-15T04:34:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-15T04:34:00+00:00",
+        "search_query": "up india explosion",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "6304a0635277",
+      "title": "This Ukrainian shelter was the pulse of the community. Then a Russian strike killed 72",
+      "summary": "This Ukrainian shelter was the pulse of the community. Then a Russian strike killed 72 AP News",
+      "image": "",
+      "category": "Europe/UK",
+      "importance": "Major",
+      "background_only": false,
+      "score": 48.0,
+      "published_at": "2026-12-18T09:04:12+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "mass-casualty attack"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SSXZMcWhaRVh1VDljX0p5NnpBNVJkdWNFblRzY2cwWnktZFVvd0ZHZk1md0V5cWNyRFpFdGVzRkl3Z1poRC0xYWxRQkp0OTh3TW5HeWJhWkcyc2MxTjB6QnBPejNxOWR6LUZKS1NB?oc=5",
+          "published_at": "2026-12-18T09:04:12+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SSXZMcWhaRVh1VDljX0p5NnpBNVJkdWNFblRzY2cwWnktZFVvd0ZHZk1md0V5cWNyRFpFdGVzRkl3Z1poRC0xYWxRQkp0OTh3TW5HeWJhWkcyc2MxTjB6QnBPejNxOWR6LUZKS1NB?oc=5",
+      "first_reported_at": "2026-12-18T09:04:12+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-18T15:18:01.561845+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "ukrainian then russian strike",
+        "search_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -554,6 +760,10 @@
         {
           "at": "2026-12-18T14:22:35.517092+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-18T15:18:01.561845+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -588,18 +798,16 @@
       "id": "6d033d06efae",
       "title": "Why is Philippines vice-president Sara Duterte facing an impeachment vote?",
       "summary": "Why is Philippines vice-president Sara Duterte facing an impeachment vote? BBC",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3008/live/96aaff20-faa6-11f1-85a8-35c443523bff.jpg",
+      "image": "",
       "category": "World",
       "importance": "Notable",
       "background_only": false,
       "score": 41.8,
-      "published_at": "2026-12-18T08:59:27+00:00",
+      "published_at": "2026-12-17T17:32:13+00:00",
       "source_count": 3,
       "reasons": [
         "high-impact event",
-        "3 trusted sources",
-        "leadership/governance change",
-        "2 trusted sources"
+        "3 trusted sources"
       ],
       "sources": [
         {
@@ -645,6 +853,10 @@
         {
           "at": "2026-12-18T14:22:35.517092+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-18T15:18:01.561845+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -664,15 +876,63 @@
       }
     },
     {
-      "id": "5d4d192b7a76",
-      "title": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire",
-      "summary": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire Reuters",
+      "id": "c5f0130baf4e",
+      "title": "Australian grocery chain Woolworths won't reopen online shopping until 2027 after cyberattacks",
+      "summary": "Australian grocery chain Woolworths won't reopen online shopping until 2027 after cyberattacks AP News",
       "image": "",
-      "category": "Europe/UK",
+      "category": "Tech",
       "importance": "Notable",
       "background_only": false,
-      "score": 41.6,
-      "published_at": "2026-12-18T12:57:16+00:00",
+      "score": 41.3,
+      "published_at": "2026-12-17T05:17:00+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUUU5N0ZtVmQ4b3JlNmFfdHlZcGxCeVQzNG4zWWdUMUxfNm9LOTFZZ1pxeHlfWWdlZlhaNk5TZlNSNmp6aExBZzA2aTBHVGJBS0FIaFBlUm5mVU9MbGM4NmFFOXEydUxJSXFFTnBNcXVkRWx5bXdncGhUYlZtQnZMRnRGX01DYlpkM050bzlZdVFLR2JaeTJRTXhzX0lHbEhyYXFGYUl1cDBESjBMa0F5em4xSWhDUEZRZWYtN3VoUHJkaHRBZ2c?oc=5",
+          "published_at": "2026-12-17T05:17:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQS0xMbmM4bHdiOU9oR0NnS3lYdVJnZzRoVjZMazhyZzJNRVd4UFRkak5LRl9zcGxGeUltMFV5ZHlaYUpBdWV2bWNCTE1KNVJZeEhsWTlnUTE2VmVvbWxXaXBUMFdOTHhDYzg4M2liRktIRTVsWXBmZ1Fsb0M5QkI4N3M2RGhpeTNVTXhyaTdBUDQ5WjRQcjFoWEJtYXdocTUtT29rNkJac3RMWGFtRmNiQUdVTFFxZkU5cFpSU0pIZzVOdw?oc=5",
+          "published_at": "2026-12-16T07:26:36+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUUU5N0ZtVmQ4b3JlNmFfdHlZcGxCeVQzNG4zWWdUMUxfNm9LOTFZZ1pxeHlfWWdlZlhaNk5TZlNSNmp6aExBZzA2aTBHVGJBS0FIaFBlUm5mVU9MbGM4NmFFOXEydUxJSXFFTnBNcXVkRWx5bXdncGhUYlZtQnZMRnRGX01DYlpkM050bzlZdVFLR2JaeTJRTXhzX0lHbEhyYXFGYUl1cDBESjBMa0F5em4xSWhDUEZRZWYtN3VoUHJkaHRBZ2c?oc=5",
+      "first_reported_at": "2026-12-17T05:17:00+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-18T15:18:01.561845+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "australian woolworths grocery",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "7335de04b08c",
+      "title": "North Korea says Japan readying to become 'war state' with nuclear-powered subs",
+      "summary": "North Korea says Japan readying to become 'war state' with nuclear-powered subs Reuters",
+      "image": "",
+      "category": "World",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 40.7,
+      "published_at": "2026-12-18T09:08:51+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -681,37 +941,33 @@
       "sources": [
         {
           "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5",
-          "published_at": "2026-12-18T12:57:16+00:00",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdkVIZUx5STljM0FCM3FWQngxbU9uWndaT0RDbGdnRUM3R21XTkNyMVZYSVBYb01qbWc4YTZrdi15aXNuV0Ywd0lKQWhFaEtnRjREejdVeG15RUltZjd0Vjlia3VIc3AyekJrbmhXVE5wU0VseVZRaG1YNDFyRWc3RG91MU1WWVV0ejg0TGxnZEJMc3hyQjRnTW56RHZzaVMyaVB3dnhvYjZrdXB4VXFpQ0NLMmFHOGI4cUxpUnIyMXd3a2pEUXRFdElsNmswUTh4TTlZ?oc=5",
+          "published_at": "2026-12-18T09:08:51+00:00",
           "paywalled": false
         },
         {
-          "name": "Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQmRKb1VERnFkMHJqYzdyV2l6c2hueVlVaUJQd1JoY0psZGhQanhveFFfMEF6aDdzeUlwVFhqbzloUEtPLWg5bDRUc1VsUUFMXzM5R3pJQk1vLUROSGtqTF9mLXFwUHI2ZjhPQjZtVEJZUWpNVzlsQ2Q5Y290b0xRdEZTd2xpWVR2bGVPMi1LS1MtUVlpcEN3MHdmMEpmUTNyY3J1dXppN1hkWldGMHJDYzRnSWg?oc=5",
-          "published_at": "2026-12-18T11:47:08+00:00",
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcEJrdW1WRGJUWG5GY3VKZDZlbEdWWlBXYmlESW9Udjh6dG0zVXoxVjNrb1owc21Tc3RYQVB6TnBrb01UWjFoQWhlSW1yZ2NXYkYtanA3MnBLVXdOMTFZbEJWN196UGhHSkFlRUpia09MZGJmeXVRbHh2ZUw3QVlDdzlxbzRDRGo4VEw4SERmcGMtWW1oUUp4SnFMdDVydy1DMUhqNlRUWWtZMUR0Q3ZNZmdHVzc1dw?oc=5",
+          "published_at": "2026-12-18T09:07:26+00:00",
           "paywalled": true
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5",
-      "first_reported_at": "2026-12-18T12:57:16+00:00",
+      "lead_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdkVIZUx5STljM0FCM3FWQngxbU9uWndaT0RDbGdnRUM3R21XTkNyMVZYSVBYb01qbWc4YTZrdi15aXNuV0Ywd0lKQWhFaEtnRjREejdVeG15RUltZjd0Vjlia3VIc3AyekJrbmhXVE5wU0VseVZRaG1YNDFyRWc3RG91MU1WWVV0ejg0TGxnZEJMc3hyQjRnTW56RHZzaVMyaVB3dnhvYjZrdXB4VXFpQ0NLMmFHOGI4cUxpUnIyMXd3a2pEUXRFdElsNmswUTh4TTlZ?oc=5",
+      "first_reported_at": "2026-12-18T09:08:51+00:00",
       "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-18T13:27:11.320166+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-18T14:22:35.517092+00:00",
+          "at": "2026-12-18T15:18:01.561845+00:00",
           "source_count": 2
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "ukraine crimean bridge ceasefire",
+        "search_query": "north korea japan war",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -748,6 +1004,10 @@
         },
         {
           "at": "2026-12-18T14:22:35.517092+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-18T15:18:01.561845+00:00",
           "source_count": 1
         }
       ],
@@ -801,6 +1061,10 @@
         {
           "at": "2026-12-18T14:22:35.517092+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-18T15:18:01.561845+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -852,6 +1116,10 @@
         },
         {
           "at": "2026-12-18T14:22:35.517092+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-18T15:18:01.561845+00:00",
           "source_count": 1
         }
       ],
@@ -918,6 +1186,10 @@
         {
           "at": "2026-12-18T14:22:35.517092+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-18T15:18:01.561845+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -925,7 +1197,7 @@
         "coverage_from": null,
         "search_query": "andy burnham uk",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -964,6 +1236,10 @@
         {
           "at": "2026-12-18T14:22:35.517092+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-18T15:18:01.561845+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -971,13 +1247,25 @@
         "coverage_from": null,
         "search_query": "sus kuttar tilsvarande",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     }
   ],
   "watchlist": [],
   "context_archive": [
+    {
+      "title": "Two killed, dozens trapped after Indian coal mine explosion",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSDlwdGJoNWx0eGw0QThLUXM2dk9zOE1BV1BsZ1VKcG5vMDJQNmU2SDVkY1JqVloxWktLdjg4dWlfVVhkM1dqXzhMYzRaX1pBUmZ5cHJucmZsOHV3VmRGai1QUjczd2c0T0pSdWlLNzhaTlV5bE9KSGxQdlpGcUxIeEg5Z1pDMWM3MlB4ZFZSOHBCT1JNWXA5UHRPemRBVWItWng5Z9IBqgFBVV95cUxPWkdCSTZGeWRzOFlKb2J6M2ZXd1pVZnB1REpoVGRZTDRFZkROR05TU3ZCTlVhWUdMSVEtSFpLbFJYT3d1VWNEXzVjaGRPWXN5NE5FUXlzTWFnNVNReWUydWhCeENPSlVJTHNDZ0ZzbjA3Vmp2dFJVSFBqNEpfakNMUkNxLVhtUFY1NFl1dlhqSGZLREx2QktlcUdNRmpycEhFMi0wbWtJdnZyQQ?oc=5",
+      "published_at": "2026-12-14T07:01:57+00:00"
+    },
+    {
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-08T17:47:05+00:00"
+    },
     {
       "title": "India coal mine explosion kills 2 people and leaves at least 53 workers trapped",
       "source": "AP News",
@@ -1061,6 +1349,18 @@
       "source": "NRK Rogaland",
       "url": "https://www.nrk.no/artikkel/sus-kuttar-tilsvarande-250-arsverk-trass-protestar-1536419",
       "published_at": "2026-12-18T09:50:33+00:00"
+    },
+    {
+      "title": "North Korea says Japan readying to become 'war state' with nuclear-powered subs",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdkVIZUx5STljM0FCM3FWQngxbU9uWndaT0RDbGdnRUM3R21XTkNyMVZYSVBYb01qbWc4YTZrdi15aXNuV0Ywd0lKQWhFaEtnRjREejdVeG15RUltZjd0Vjlia3VIc3AyekJrbmhXVE5wU0VseVZRaG1YNDFyRWc3RG91MU1WWVV0ejg0TGxnZEJMc3hyQjRnTW56RHZzaVMyaVB3dnhvYjZrdXB4VXFpQ0NLMmFHOGI4cUxpUnIyMXd3a2pEUXRFdElsNmswUTh4TTlZ?oc=5",
+      "published_at": "2026-12-18T09:08:51+00:00"
+    },
+    {
+      "title": "This Ukrainian shelter was the pulse of the community. Then a Russian strike killed 72",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SSXZMcWhaRVh1VDljX0p5NnpBNVJkdWNFblRzY2cwWnktZFVvd0ZHZk1md0V5cWNyRFpFdGVzRkl3Z1poRC0xYWxRQkp0OTh3TW5HeWJhWkcyc2MxTjB6QnBPejNxOWR6LUZKS1NB?oc=5",
+      "published_at": "2026-12-18T09:04:12+00:00"
     },
     {
       "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
@@ -1247,6 +1547,12 @@
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMzc5M1E5Q3BjNS1HYWdscnFoUnFLTDF3MzgwN2dnRHVZQ2ZpSko1aHZTQkp3cUNfU3FYdm1ZRkhjMlI3SjFsUElwWkZUS0NsZTZiYm9kMms4VzVxMzQ3SkxIcW1PMm5xazNCNGRNQ3YySUg2UkhhVF9jbHZUdW9ma2k4SXZoZHhoeTdDeWJQUElpRFhpMGVyWE5wQmpVOXcycEhIMEJaZG04bWVjSFdsQXNBNlkyQW1MbV9LS1pwTDd1ei01ZDVneFp1djFiWmhC?oc=5",
       "published_at": "2026-12-17T04:48:00+00:00"
+    },
+    {
+      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+      "source": "BBC Technology",
+      "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T03:28:01+00:00"
     },
     {
       "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
@@ -1733,12 +2039,6 @@
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR0JvRUVPY0pqMGg3SGpldHFaTTlsdnZ2NnVtUFBVNEF4VXdzdDNxZEx0NmQ1THRWQjBnXy1FOUtnOGl0MVVxd0pBSzUyS1RaUEZEVTBIckZqNUhGdm9SckZoeDdvOTA5NzJ6RmxrYnY1dnRhaDJKNjMyb0dua1JYV0ZsVVVjTXFNbVhjSjZvSWtnVmRUTlZj?oc=5",
       "published_at": "2026-12-14T07:46:00+00:00"
-    },
-    {
-      "title": "Two killed, dozens trapped after Indian coal mine explosion",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSDlwdGJoNWx0eGw0QThLUXM2dk9zOE1BV1BsZ1VKcG5vMDJQNmU2SDVkY1JqVloxWktLdjg4dWlfVVhkM1dqXzhMYzRaX1pBUmZ5cHJucmZsOHV3VmRGai1QUjczd2c0T0pSdWlLNzhaTlV5bE9KSGxQdlpGcUxIeEg5Z1pDMWM3MlB4ZFZSOHBCT1JNWXA5UHRPemRBVWItWng5Z9IBqgFBVV95cUxPWkdCSTZGeWRzOFlKb2J6M2ZXd1pVZnB1REpoVGRZTDRFZkROR05TU3ZCTlVhWUdMSVEtSFpLbFJYT3d1VWNEXzVjaGRPWXN5NE5FUXlzTWFnNVNReWUydWhCeENPSlVJTHNDZ0ZzbjA3Vmp2dFJVSFBqNEpfakNMUkNxLVhtUFY1NFl1dlhqSGZLREx2QktlcUdNRmpycEhFMi0wbWtJdnZyQQ?oc=5",
-      "published_at": "2026-12-14T07:01:57+00:00"
     },
     {
       "title": "Serbia mourns as factory explosions death toll rises to 14",
@@ -2315,12 +2615,6 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEVaaTU2QmJWR2xnYm1BNzNtc0xTWGladWhuRzZJV3ZEV0JyZ1FManFabzg0N1oxUzJzZEQzUUJkSHJOTU1zUlM1enh5WDVfWXJLZ2kzVTdxM2V3VWNCVEExeDJJNjFPeFpxblVBVlBRQU1KSnJqY3d1VWh0Z3JJckpEenJKSWtBOEFKUmRHTzJ0dWNZbFZFSVhMVVlRM0t5QmFQV196dDdhakVNbDRGNE9IaWxSdw?oc=5",
       "published_at": "2026-12-08T17:57:26+00:00"
-    },
-    {
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-08T17:47:05+00:00"
     },
     {
       "title": "World on borrowed time with AI safety, Microsoft warns",
@@ -3959,27 +4253,81 @@
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeHJTVjN5UTQ5UUVtVVB6Uml5aUVWeDNwQktGY2Niem5wRlpkbVE3RWhGbnNoa2I2VUlTTldsM0tldjdYNXpTOU10dHp5ZEYzb0RkYkhsWHVrREY4R2wwb2NYaFRiYS02S1d1bkZBdzJ5YnNBWGlpYkVIUkJ4eGpqQkxJOXU2VXhDUG55eDJPS1o2RlpDRDNYRFQzV2FvX0JLbnFxUHR1TnJSYXc?oc=5",
       "published_at": "2026-11-29T06:32:00+00:00"
-    },
-    {
-      "title": "Myanmar opposition groups report more than 70 killed in military airstrikes",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUGNpMDNYWjRudUNDZGhkNVEtcFE1UHhZRmFnenJDLW44YU1aMWl5M29nb3RQQjB5LXBMckQ2eG80aEtveHFXX1VJaG1sOEdtUm5ySFVUNksxTnZpck45cWdPY2dCSld3bWhnYXdKMlIxdjNRUlJFdlQ0S05DTlpzQ0tFZXlfbHRmRGN3d09iMGViTzgycmxodVNGWEVWcmFPYk9RREFaQmZIQ3VxcGJNSUNn?oc=5",
-      "published_at": "2026-11-29T06:31:00+00:00"
-    },
-    {
-      "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-29T02:00:28+00:00"
-    },
-    {
-      "title": "China responds to Taiwan local elections with new call for 'reunification'",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY1B3al9sOUk4b18tX1BEcVM0T1VQVndkOFBhdU1YZ2hRQWU2SHJ2SllOaVpDd2YyMm9MTXN5ZzZKemtuV0JFUEZwb3Z2NXdlQ2tXMTJpRTVjaHpOUjlQYnV1ZTluenAycXZSRFBJMDFLN09tb242MXBzSUJ4WFE1MFhKWDhtbzZGREdMVV90SGI3cXJKcEljTVlEYjdyc1BWcXdUTV9ZbDBZTHNXVnhpMkhn?oc=5",
-      "published_at": "2026-11-29T01:15:00+00:00"
     }
   ],
   "context_checks": {
+    "bb8b25587f01": {
+      "version": 4,
+      "query": "andy burnham uk",
+      "at": "2026-12-18T15:18:01.561845+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "a0c2a9e40127": {
+      "version": 4,
+      "query": "israel germany signs",
+      "at": "2026-12-18T15:18:01.561845+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "5a927307257a": {
+      "version": 4,
+      "query": "sus kuttar tilsvarande",
+      "at": "2026-12-18T15:18:01.561845+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "88c7064d67e4": {
+      "version": 4,
+      "query": "up india explosion",
+      "at": "2026-12-18T15:18:01.561845+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "c5f0130baf4e": {
+      "version": 4,
+      "query": "australian woolworths grocery",
+      "at": "2026-12-18T15:18:01.561845+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "6304a0635277": {
+      "version": 4,
+      "query": "ukrainian then russian strike",
+      "at": "2026-12-18T15:18:01.561845+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "7335de04b08c": {
+      "version": 4,
+      "query": "north korea japan war",
+      "at": "2026-12-18T15:18:01.561845+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "17b675e28fa2": {
+      "version": 4,
+      "query": "microsoft amazon trump",
+      "at": "2026-12-18T15:18:01.561845+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
     "6d033d06efae": {
       "version": 4,
       "query": "philippines sara duterte",
@@ -3989,36 +4337,9 @@
       "exhausted": true,
       "searched_days": 730
     },
-    "bb8b25587f01": {
-      "version": 4,
-      "query": "andy burnham uk",
-      "at": "2026-12-18T14:22:35.517092+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
-    },
-    "a0c2a9e40127": {
-      "version": 4,
-      "query": "israel germany sign",
-      "at": "2026-12-18T14:22:35.517092+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
-    },
     "5d4d192b7a76": {
       "version": 4,
       "query": "ukraine crimean bridge ceasefire",
-      "at": "2026-12-18T14:22:35.517092+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
-    },
-    "5a927307257a": {
-      "version": 4,
-      "query": "sus kuttar tilsvarande",
       "at": "2026-12-18T14:22:35.517092+00:00",
       "stage": 2,
       "matched": false,
@@ -4258,15 +4579,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "88c7064d67e4": {
-      "version": 4,
-      "query": "india explosion coal",
-      "at": "2026-12-18T00:47:14.639406+00:00",
-      "stage": 0,
-      "matched": true,
-      "exhausted": false,
-      "searched_days": 30
     },
     "396b09e414c8": {
       "version": 4,
@@ -4533,15 +4845,6 @@
       "version": 4,
       "query": "nigeria collapse hit",
       "at": "2026-12-17T11:32:10.866954+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "c5f0130baf4e": {
-      "version": 4,
-      "query": "australian woolworths grocery",
-      "at": "2026-12-17T09:42:09.514309+00:00",
       "stage": 3,
       "matched": false,
       "exhausted": true,
@@ -8448,33 +8751,6 @@
       "version": 4,
       "query": "united fidelity bank",
       "at": "2026-11-28T13:02:18.794325+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "a804eedbe405": {
-      "version": 4,
-      "query": "afghanistan explosion students",
-      "at": "2026-11-28T13:02:18.794325+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
-    },
-    "0ea0c887027c": {
-      "version": 4,
-      "query": "israeli doctors without",
-      "at": "2026-11-28T12:07:28.730698+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "bbfc20f71a9f": {
-      "version": 4,
-      "query": "peruvian military crash",
-      "at": "2026-11-28T11:12:19.448569+00:00",
       "stage": 3,
       "matched": false,
       "exhausted": true,
