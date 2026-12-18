@@ -1,7 +1,93 @@
 {
-  "generated_at": "2026-12-18T11:32:44.369081+00:00",
+  "generated_at": "2026-12-18T11:36:31.217719+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
+    {
+      "id": "5c17dad2f2f6",
+      "title": "India coal mine blast kills 42, few hopes left for trapped workers",
+      "summary": "India coal mine blast kills 42, few hopes left for trapped workers Reuters",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 71.9,
+      "published_at": "2026-12-18T10:19:38+00:00",
+      "source_count": 1,
+      "reasons": [
+        "significant public impact",
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW5wcWVuT1BMOEFhSnhOYjFSN29ZOG9fTEVMUURRV3lXVEFHOWdnMnh2alM3VC01a1pqLThTdEVxbnRTUjhFZG1XNVVibkFpOVJMV2ZvbDdOVTRsczVLYWlvTUM0Vlp6SU54RER0ekxzMU90SU5hUlpGUnJKY3pCaHdLelozSG9BWDZ2aWluS0k4MllZX1dHa29HbEVlQzVzaWNBdVgzQTVxTlRWaGRLUndlWElIdzV3UW5IUHBB?oc=5",
+          "published_at": "2026-12-18T10:19:38+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW5wcWVuT1BMOEFhSnhOYjFSN29ZOG9fTEVMUURRV3lXVEFHOWdnMnh2alM3VC01a1pqLThTdEVxbnRTUjhFZG1XNVVibkFpOVJMV2ZvbDdOVTRsczVLYWlvTUM0Vlp6SU54RER0ekxzMU90SU5hUlpGUnJKY3pCaHdLelozSG9BWDZ2aWluS0k4MllZX1dHa29HbEVlQzVzaWNBdVgzQTVxTlRWaGRLUndlWElIdzV3UW5IUHBB?oc=5",
+      "first_reported_at": "2026-12-18T06:18:59+00:00",
+      "update_count": 2,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-18T06:57:14.955380+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-18T07:52:42.635105+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-18T08:47:14.280459+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-18T09:42:25.489584+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-18T10:37:26.927584+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-18T11:32:44.369081+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-18T11:36:31.217719+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "India coal mine explosion kills 2 people and leaves at least 53 workers trapped",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVnJCUUczZXJKZHgxSmpqaTNZMjVheUtHSEp0MGhKMnRXY0xIeDQzZC1VMFVyQzRsWnNCakdyYms1QS03T2E3RTlXWHdBcWx3VDBQaU1PR3laZTJZUWtFUVlhR1hsUHRla0NrQUFRcHRmMlduTF81MElyS1pnbVZxSWlzekkwOHpISGItNFZRaHZBSUMxQjJJM0Fxeldod0pGd3k3TU9kVQ?oc=5",
+            "published_at": "2026-12-15T04:34:00+00:00"
+          },
+          {
+            "title": "Rescuers in India race to reach dozens of workers trapped underground after coal mine explosion",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWk1sZmpuLWdMV1BYZk5mTEhWX0Fla2Y1Rk5ySTF1TGdfaEtXQ2h0MmVqZmNoLURZcm9mQzllWmFEX1B5c3MxRnVpazUzU2VHSXc0QWktbERJVURTdDVIZ25KdGk5VHVaMFVPaXVUbnpnVnVHbFQ3QnRwSFFkWkx2dDh3S3U5bS1lbGQzT28yMDRyZTlzb1VyVDg2ZFA4NUJhTElZMWZn?oc=5",
+            "published_at": "2026-12-15T12:08:00+00:00"
+          },
+          {
+            "title": "India coal mine blast death toll rises to 18",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
+            "published_at": "2026-12-16T06:55:11+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-15T04:34:00+00:00",
+        "search_query": "india explosion coal",
+        "search_days": 730,
+        "searched_days": 365,
+        "search_status": "matched"
+      }
+    },
     {
       "id": "a3a823b8d744",
       "title": "18 dead, dozens missing in Indian coal mine explosion after toxic gas warnings",
@@ -45,6 +131,10 @@
         },
         {
           "at": "2026-12-18T11:32:44.369081+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-18T11:36:31.217719+00:00",
           "source_count": 1
         }
       ],
@@ -130,10 +220,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-18T01:42:19.958844+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-18T02:38:02.727005+00:00",
           "source_count": 4
         },
@@ -175,6 +261,10 @@
         },
         {
           "at": "2026-12-18T11:32:44.369081+00:00",
+          "source_count": 7
+        },
+        {
+          "at": "2026-12-18T11:36:31.217719+00:00",
           "source_count": 7
         }
       ],
@@ -231,6 +321,10 @@
         {
           "at": "2026-12-18T11:32:44.369081+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-18T11:36:31.217719+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -240,87 +334,6 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
-      }
-    },
-    {
-      "id": "5c17dad2f2f6",
-      "title": "India coal mine blast kills 42, few hopes left for trapped workers",
-      "summary": "India coal mine blast kills 42, few hopes left for trapped workers Reuters",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 58.6,
-      "published_at": "2026-12-18T10:19:38+00:00",
-      "source_count": 1,
-      "reasons": [
-        "reported fatalities",
-        "significant accident with human impact"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW5wcWVuT1BMOEFhSnhOYjFSN29ZOG9fTEVMUURRV3lXVEFHOWdnMnh2alM3VC01a1pqLThTdEVxbnRTUjhFZG1XNVVibkFpOVJMV2ZvbDdOVTRsczVLYWlvTUM0Vlp6SU54RER0ekxzMU90SU5hUlpGUnJKY3pCaHdLelozSG9BWDZ2aWluS0k4MllZX1dHa29HbEVlQzVzaWNBdVgzQTVxTlRWaGRLUndlWElIdzV3UW5IUHBB?oc=5",
-          "published_at": "2026-12-18T10:19:38+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW5wcWVuT1BMOEFhSnhOYjFSN29ZOG9fTEVMUURRV3lXVEFHOWdnMnh2alM3VC01a1pqLThTdEVxbnRTUjhFZG1XNVVibkFpOVJMV2ZvbDdOVTRsczVLYWlvTUM0Vlp6SU54RER0ekxzMU90SU5hUlpGUnJKY3pCaHdLelozSG9BWDZ2aWluS0k4MllZX1dHa29HbEVlQzVzaWNBdVgzQTVxTlRWaGRLUndlWElIdzV3UW5IUHBB?oc=5",
-      "first_reported_at": "2026-12-18T06:18:59+00:00",
-      "update_count": 2,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-18T06:57:14.955380+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-18T07:52:42.635105+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-18T08:47:14.280459+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-18T09:42:25.489584+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-18T10:37:26.927584+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-18T11:32:44.369081+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "India coal mine explosion kills 2 people and leaves at least 53 workers trapped",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVnJCUUczZXJKZHgxSmpqaTNZMjVheUtHSEp0MGhKMnRXY0xIeDQzZC1VMFVyQzRsWnNCakdyYms1QS03T2E3RTlXWHdBcWx3VDBQaU1PR3laZTJZUWtFUVlhR1hsUHRla0NrQUFRcHRmMlduTF81MElyS1pnbVZxSWlzekkwOHpISGItNFZRaHZBSUMxQjJJM0Fxeldod0pGd3k3TU9kVQ?oc=5",
-            "published_at": "2026-12-15T04:34:00+00:00"
-          },
-          {
-            "title": "Rescuers in India race to reach dozens of workers trapped underground after coal mine explosion",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWk1sZmpuLWdMV1BYZk5mTEhWX0Fla2Y1Rk5ySTF1TGdfaEtXQ2h0MmVqZmNoLURZcm9mQzllWmFEX1B5c3MxRnVpazUzU2VHSXc0QWktbERJVURTdDVIZ25KdGk5VHVaMFVPaXVUbnpnVnVHbFQ3QnRwSFFkWkx2dDh3S3U5bS1lbGQzT28yMDRyZTlzb1VyVDg2ZFA4NUJhTElZMWZn?oc=5",
-            "published_at": "2026-12-15T12:08:00+00:00"
-          },
-          {
-            "title": "India coal mine blast death toll rises to 18",
-            "source": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
-            "published_at": "2026-12-16T06:55:11+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-15T04:34:00+00:00",
-        "search_query": "india explosion coal",
-        "search_days": 730,
-        "searched_days": 365,
-        "search_status": "matched"
       }
     },
     {
@@ -351,10 +364,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-18T01:42:19.958844+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-18T02:38:02.727005+00:00",
           "source_count": 1
@@ -397,6 +406,10 @@
         },
         {
           "at": "2026-12-18T11:32:44.369081+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-18T11:36:31.217719+00:00",
           "source_count": 1
         }
       ],
@@ -438,10 +451,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-18T01:42:19.958844+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-18T02:38:02.727005+00:00",
           "source_count": 1
         },
@@ -483,6 +492,10 @@
         },
         {
           "at": "2026-12-18T11:32:44.369081+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-18T11:36:31.217719+00:00",
           "source_count": 1
         }
       ],
@@ -530,6 +543,10 @@
         {
           "at": "2026-12-18T11:32:44.369081+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-18T11:36:31.217719+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -569,10 +586,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-18T01:42:19.958844+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-18T02:38:02.727005+00:00",
           "source_count": 1
@@ -615,6 +628,10 @@
         },
         {
           "at": "2026-12-18T11:32:44.369081+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-18T11:36:31.217719+00:00",
           "source_count": 1
         }
       ],
@@ -666,7 +683,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQmRKb1VERnFkMHJqYzdyV2l6c2hueVlVaUJQd1JoY0psZGhQanhveFFfMEF6aDdzeUlwVFhqbzloUEtPLWg5bDRUc1VsUUFMXzM5R3pJQk1vLUROSGtqTF9mLXFwUHI2ZjhPQjZtVEJZUWpNVzlsQ2Q5Y290b0xRdEZTd2xpWVR2bGVPMi1LS1MtUVlpcEN3MHdmMEpmUTNyY3J1dXppN1hkWldGMHJDYzRnSWg?oc=5",
       "first_reported_at": "2026-12-18T08:07:32+00:00",
       "update_count": 2,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-18T08:47:14.280459+00:00",
@@ -682,6 +699,10 @@
         },
         {
           "at": "2026-12-18T11:32:44.369081+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-18T11:36:31.217719+00:00",
           "source_count": 3
         }
       ],
@@ -722,10 +743,6 @@
       "update_count": 1,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-18T01:42:19.958844+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-18T02:38:02.727005+00:00",
           "source_count": 1
@@ -768,6 +785,10 @@
         },
         {
           "at": "2026-12-18T11:32:44.369081+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-18T11:36:31.217719+00:00",
           "source_count": 1
         }
       ],
@@ -828,6 +849,10 @@
         {
           "at": "2026-12-18T11:32:44.369081+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-18T11:36:31.217719+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -875,10 +900,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-18T01:42:19.958844+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-18T02:38:02.727005+00:00",
           "source_count": 2
         },
@@ -920,6 +941,10 @@
         },
         {
           "at": "2026-12-18T11:32:44.369081+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-18T11:36:31.217719+00:00",
           "source_count": 2
         }
       ],
@@ -966,6 +991,10 @@
         },
         {
           "at": "2026-12-18T11:32:44.369081+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-18T11:36:31.217719+00:00",
           "source_count": 1
         }
       ],
@@ -1027,6 +1056,10 @@
       "coverage_history": [
         {
           "at": "2026-12-18T11:32:44.369081+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-18T11:36:31.217719+00:00",
           "source_count": 1
         }
       ],
@@ -1091,6 +1124,10 @@
         {
           "at": "2026-12-18T11:32:44.369081+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-18T11:36:31.217719+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -1129,10 +1166,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-18T01:42:19.958844+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-18T02:38:02.727005+00:00",
           "source_count": 1
@@ -1175,6 +1208,10 @@
         },
         {
           "at": "2026-12-18T11:32:44.369081+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-18T11:36:31.217719+00:00",
           "source_count": 1
         }
       ],
@@ -1228,6 +1265,10 @@
         {
           "at": "2026-12-18T11:32:44.369081+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-18T11:36:31.217719+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1274,10 +1315,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-18T01:42:19.958844+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-18T02:38:02.727005+00:00",
           "source_count": 1
         },
@@ -1319,6 +1356,10 @@
         },
         {
           "at": "2026-12-18T11:32:44.369081+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-18T11:36:31.217719+00:00",
           "source_count": 1
         }
       ],
@@ -1372,10 +1413,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-18T01:42:19.958844+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-18T02:38:02.727005+00:00",
           "source_count": 2
         },
@@ -1418,6 +1455,10 @@
         {
           "at": "2026-12-18T11:32:44.369081+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-18T11:36:31.217719+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1440,12 +1481,6 @@
   "watchlist": [],
   "context_archive": [
     {
-      "title": "Two killed, dozens trapped after Indian coal mine explosion",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSDlwdGJoNWx0eGw0QThLUXM2dk9zOE1BV1BsZ1VKcG5vMDJQNmU2SDVkY1JqVloxWktLdjg4dWlfVVhkM1dqXzhMYzRaX1pBUmZ5cHJucmZsOHV3VmRGai1QUjczd2c0T0pSdWlLNzhaTlV5bE9KSGxQdlpGcUxIeEg5Z1pDMWM3MlB4ZFZSOHBCT1JNWXA5UHRPemRBVWItWng5Z9IBqgFBVV95cUxPWkdCSTZGeWRzOFlKb2J6M2ZXd1pVZnB1REpoVGRZTDRFZkROR05TU3ZCTlVhWUdMSVEtSFpLbFJYT3d1VWNEXzVjaGRPWXN5NE5FUXlzTWFnNVNReWUydWhCeENPSlVJTHNDZ0ZzbjA3Vmp2dFJVSFBqNEpfakNMUkNxLVhtUFY1NFl1dlhqSGZLREx2QktlcUdNRmpycEhFMi0wbWtJdnZyQQ?oc=5",
-      "published_at": "2026-12-14T07:01:57+00:00"
-    },
-    {
       "title": "India coal mine explosion kills 2 people and leaves at least 53 workers trapped",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVnJCUUczZXJKZHgxSmpqaTNZMjVheUtHSEp0MGhKMnRXY0xIeDQzZC1VMFVyQzRsWnNCakdyYms1QS03T2E3RTlXWHdBcWx3VDBQaU1PR3laZTJZUWtFUVlhR1hsUHRla0NrQUFRcHRmMlduTF81MElyS1pnbVZxSWlzekkwOHpISGItNFZRaHZBSUMxQjJJM0Fxeldod0pGd3k3TU9kVQ?oc=5",
@@ -1462,6 +1497,12 @@
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
       "published_at": "2026-12-16T06:55:11+00:00"
+    },
+    {
+      "title": "Two killed, dozens trapped after Indian coal mine explosion",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSDlwdGJoNWx0eGw0QThLUXM2dk9zOE1BV1BsZ1VKcG5vMDJQNmU2SDVkY1JqVloxWktLdjg4dWlfVVhkM1dqXzhMYzRaX1pBUmZ5cHJucmZsOHV3VmRGai1QUjczd2c0T0pSdWlLNzhaTlV5bE9KSGxQdlpGcUxIeEg5Z1pDMWM3MlB4ZFZSOHBCT1JNWXA5UHRPemRBVWItWng5Z9IBqgFBVV95cUxPWkdCSTZGeWRzOFlKb2J6M2ZXd1pVZnB1REpoVGRZTDRFZkROR05TU3ZCTlVhWUdMSVEtSFpLbFJYT3d1VWNEXzVjaGRPWXN5NE5FUXlzTWFnNVNReWUydWhCeENPSlVJTHNDZ0ZzbjA3Vmp2dFJVSFBqNEpfakNMUkNxLVhtUFY1NFl1dlhqSGZLREx2QktlcUdNRmpycEhFMi0wbWtJdnZyQQ?oc=5",
+      "published_at": "2026-12-14T07:01:57+00:00"
     },
     {
       "title": "Pakistan celebrates safe return of first Astronaut Zeeshan Ali from historic space mission",
