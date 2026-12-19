@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:27:45.393801+00:00",
+  "generated_at": "2026-12-19T16:56:58.647454+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -10,13 +10,14 @@
       "category": "Middle East",
       "importance": "Major",
       "background_only": false,
-      "score": 68.9,
+      "score": 76.9,
       "published_at": "2026-12-18T17:15:32+00:00",
       "source_count": 4,
       "reasons": [
         "high-impact event",
         "large transaction",
-        "defence industrial agreement"
+        "defence industrial agreement",
+        "rapid coverage growth"
       ],
       "sources": [
         {
@@ -48,11 +49,12 @@
       "first_reported_at": "2026-12-18T17:15:32+00:00",
       "update_count": 6,
       "updated": false,
+      "coverage_momentum": {
+        "new_sources": 3,
+        "hours": 2.33,
+        "bonus": 8.0
+      },
       "coverage_history": [
-        {
-          "at": "2026-12-19T06:37:54.884547+00:00",
-          "source_count": 5
-        },
         {
           "at": "2026-12-19T07:32:37.543321+00:00",
           "source_count": 5
@@ -95,6 +97,10 @@
         },
         {
           "at": "2026-12-19T16:27:45.393801+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-19T16:56:58.647454+00:00",
           "source_count": 4
         }
       ],
@@ -137,10 +143,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-19T06:37:54.884547+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-19T07:32:37.543321+00:00",
           "source_count": 1
         },
@@ -183,6 +185,10 @@
         {
           "at": "2026-12-19T16:27:45.393801+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-19T16:56:58.647454+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -203,7 +209,7 @@
       "importance": "Major",
       "background_only": false,
       "score": 61.9,
-      "published_at": "2026-12-19T10:18:57+00:00",
+      "published_at": "2026-12-19T15:09:10+00:00",
       "source_count": 8,
       "reasons": [
         "high-impact event",
@@ -214,6 +220,18 @@
           "name": "AP News",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
           "published_at": "2026-12-19T07:02:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Pakistan Today",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMEJnZzc4bENtdU9PMVhBbEcwQUhBbkZvb09mcDlfY1JaczBNOXp4V0NtWFRvT1ZyNmJVcV9zWnU4Mmp1RElUZTdORUFFcVo0Sm5vbm45RkVUSnhLTC1tMTRCZnBPWEdfOE8zSDFpdmZUMWNJWGNBVDNZYjBCWERfMTdxNHhkdTB2QWllUDJNYzRnVE5QRXp6RXRYYnBOanFHQlVfaENtRUhBQTBxcmFUbExfZVA4ekE5N3NrRXpyOTh0Y2lNakQ0?oc=5",
+          "published_at": "2026-12-19T15:09:10+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "DT Next",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWjl2UnhIR2FXUFM5elR0SkQybnRMeDZLakU4N3pZcEtHSkI3enlKTXBDQWVEMVBnVXdkN1ctWWNkb19TRWlRV3pwMVY3X2xzXzBGM2ZQODB4YmhvVE5reTJwNklXLURxd2gyN0RleG5hTzlCRzNKV3dDVk40NkxVOGFsT2t1SG5tUDdCZzI4QnZZSVNqVFpkd3VBbXUyWnU2ZURKQXJ4dWRIdU5DYXlKZ3pjYVZZR1doRW1YeTA3Nl92cTFV0gHSAUFVX3lxTE9GN2ZwUmtEbkxIZEZMWmJ2dGRCcXJ3b3lUZUpUQVFzMGtDYjdrZFhjeGRWX05Pd3IwbVpBZldaY2NOT25YOEtZbjlIaUlDeDFEOF9Ua2ZXVENhUlpBVThwZHg3bVJleWNQMmRvZVpqLWpTdjEyeUdxQXF6M2V4dFJ1NWhWTmx1WC0tVUhCaWx0RDJhcVI2eGVmSl9Zd08zdVQ2MUVXNmVnUWt6MTZQNWRLY2F4ZE5XY2ZrUXYxY3FIY2xwdGVVZEJZaGYtU2FGTUdZQQ?oc=5",
+          "published_at": "2026-12-19T10:18:57+00:00",
           "paywalled": false
         },
         {
@@ -245,29 +263,13 @@
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQjRCeHM1VmxiU1JfU0kwNEkzOHIzM09xcWEzWDNVMkpFcTJKN2pGZ0pfM3BaX1F1bWRKWDAxX3dXWDU4UFVUOGtkd05qN3ctRjVhcS1VVG5nRTNiNzZJRnhLcFFFeldTNTFsR2xpcW1GTkltSjVSeEJjTG9hQURfaVpKcEdnQnZrT0lpRXFOR0s1aFRYR0Y2OC1ZTlRXY3ZYNTI1dGRFdFBWZUo3YjlScEZkeXI5Y3NzR2NkaVpzME94RW5fc1VFMy03Y0xLUVlFYy1MWEdyeFdON0RRU3NxczUyVdIB6AFBVV95cUxQYkVCZ0pIWXJHaVlIYlBTYy0xdnN2M3FmSl9IVVFRUXhvdU1RMUNYdTZKVVVzdExuaVR2OFZXc2dsZW04dWs2VGlkNXBhSXZ3aVFOTHBGb0JyaGxCeDFhNmVWd2NSVU9jUy1QVWtGX1JPRHBGeDE2dE5qTW1JVHNONGFCVnlpMERWWUdmam5lazlLNDdfNWUwblRXNVQzZWRKTFFiSHMwelZMVWdzMkRGbUMyRmVqZVV6aEVhQURjc2FoNDRBcWpLRHVuakxmMVdjWHFBVXlBcGRFSUlNc3VVNmFieXB5X0l6?oc=5",
           "published_at": "2026-12-19T02:18:58+00:00",
           "paywalled": false
-        },
-        {
-          "name": "DT Next",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWjl2UnhIR2FXUFM5elR0SkQybnRMeDZLakU4N3pZcEtHSkI3enlKTXBDQWVEMVBnVXdkN1ctWWNkb19TRWlRV3pwMVY3X2xzXzBGM2ZQODB4YmhvVE5reTJwNklXLURxd2gyN0RleG5hTzlCRzNKV3dDVk40NkxVOGFsT2t1SG5tUDdCZzI4QnZZSVNqVFpkd3VBbXUyWnU2ZURKQXJ4dWRIdU5DYXlKZ3pjYVZZR1doRW1YeTA3Nl92cTFV0gHSAUFVX3lxTE9GN2ZwUmtEbkxIZEZMWmJ2dGRCcXJ3b3lUZUpUQVFzMGtDYjdrZFhjeGRWX05Pd3IwbVpBZldaY2NOT25YOEtZbjlIaUlDeDFEOF9Ua2ZXVENhUlpBVThwZHg3bVJleWNQMmRvZVpqLWpTdjEyeUdxQXF6M2V4dFJ1NWhWTmx1WC0tVUhCaWx0RDJhcVI2eGVmSl9Zd08zdVQ2MUVXNmVnUWt6MTZQNWRLY2F4ZE5XY2ZrUXYxY3FIY2xwdGVVZEJZaGYtU2FGTUdZQQ?oc=5",
-          "published_at": "2026-12-19T10:18:57+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Limapagi",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12VS11QWlmVGVqMWhjNVlSZXlEeFJPeThQSWFBZDlOc1BEdXdVLUhEVHJOdU1ZcVktcUp3b0NoYi1yZDdCcUVSaUJYNHBXTkRsRldkMlEtbFhxSEpxSkU1UTNGOWJtX002SFUwcQ?oc=5",
-          "published_at": "2026-12-19T02:27:10+00:00",
-          "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
       "first_reported_at": "2026-12-19T04:16:30+00:00",
-      "update_count": 10,
-      "updated": false,
+      "update_count": 11,
+      "updated": true,
       "coverage_history": [
-        {
-          "at": "2026-12-19T06:37:54.884547+00:00",
-          "source_count": 4
-        },
         {
           "at": "2026-12-19T07:32:37.543321+00:00",
           "source_count": 5
@@ -311,6 +313,10 @@
         {
           "at": "2026-12-19T16:27:45.393801+00:00",
           "source_count": 8
+        },
+        {
+          "at": "2026-12-19T16:56:58.647454+00:00",
+          "source_count": 8
         }
       ],
       "context": {
@@ -320,63 +326,6 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
-      }
-    },
-    {
-      "id": "5d3eb033a965",
-      "title": "Grief and anger mount as death toll rises to 50 in India mine blast",
-      "summary": "Grief and anger mount as death toll rises to 50 in India mine blast Reuters",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 59.2,
-      "published_at": "2026-12-19T13:24:10+00:00",
-      "source_count": 1,
-      "reasons": [
-        "reported fatalities",
-        "significant accident with human impact"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjM5d2pZa2EzMGx0LXdJM3BtUHpJT1A1YkpIMnU3ajNnTWFnOVdtRjVnWXBBbDc0RTRkVHFaR3dqQ21NOVZfUEZ4QkNHeE5WQlMzblVSc1NQMTZlWUJkbDZFbWhHTTN6eGdJX0NLbjdoQmxxQ083SDdBR0Vhc21pTW5xaDBmZFU4MDUxQmJoWHh1a3did3lOWGNiXzZ1T2dLUmpMVjBR?oc=5",
-          "published_at": "2026-12-19T13:24:10+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjM5d2pZa2EzMGx0LXdJM3BtUHpJT1A1YkpIMnU3ajNnTWFnOVdtRjVnWXBBbDc0RTRkVHFaR3dqQ21NOVZfUEZ4QkNHeE5WQlMzblVSc1NQMTZlWUJkbDZFbWhHTTN6eGdJX0NLbjdoQmxxQ083SDdBR0Vhc21pTW5xaDBmZFU4MDUxQmJoWHh1a3did3lOWGNiXzZ1T2dLUmpMVjBR?oc=5",
-      "first_reported_at": "2026-12-19T13:24:10+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-19T14:37:12.632695+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-19T15:32:28.830780+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-19T16:27:45.393801+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "India coal mine blast death toll rises to 18",
-            "source": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
-            "published_at": "2026-12-16T06:55:11+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-16T06:55:11+00:00",
-        "search_query": "grief india explosion",
-        "search_days": 730,
-        "searched_days": null,
-        "search_status": "matched"
       }
     },
     {
@@ -400,7 +349,7 @@
         {
           "name": "AP News",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlFpNzlZTDVJQk5OSlV1VTYzckxXQnhrdmdZV2VUV1RGb2RSRURtcWtuTHlnZTNZVWYta1htLWNkdHU1UVl1U2d5eGY3dFA3QTNIWVhOTW5RblhzeVBNdUU5UzJxaXZiQjlHMGEzSXJjaUF3YndpYmJ3X2gyOEd3ZEJhUmJnVFcwU0g0TDRmNUZ4VHFLNUZDT3VrRUllZFdxcGRNVjVZYmVkVmtMQklQbw?oc=5",
-          "published_at": "2026-12-17T14:30:00+00:00",
+          "published_at": "2026-12-17T07:48:31+00:00",
           "paywalled": false
         },
         {
@@ -421,10 +370,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-19T06:37:54.884547+00:00",
-          "source_count": 3
-        },
         {
           "at": "2026-12-19T07:32:37.543321+00:00",
           "source_count": 3
@@ -467,6 +412,10 @@
         },
         {
           "at": "2026-12-19T16:27:45.393801+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-19T16:56:58.647454+00:00",
           "source_count": 3
         }
       ],
@@ -527,10 +476,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-19T06:37:54.884547+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-19T07:32:37.543321+00:00",
           "source_count": 2
         },
@@ -572,6 +517,10 @@
         },
         {
           "at": "2026-12-19T16:27:45.393801+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-19T16:56:58.647454+00:00",
           "source_count": 2
         }
       ],
@@ -619,10 +568,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-19T06:37:54.884547+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-19T07:32:37.543321+00:00",
           "source_count": 1
         },
@@ -664,6 +609,10 @@
         },
         {
           "at": "2026-12-19T16:27:45.393801+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-19T16:56:58.647454+00:00",
           "source_count": 2
         }
       ],
@@ -705,10 +654,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-19T06:37:54.884547+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-19T07:32:37.543321+00:00",
           "source_count": 1
         },
@@ -750,6 +695,10 @@
         },
         {
           "at": "2026-12-19T16:27:45.393801+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T16:56:58.647454+00:00",
           "source_count": 1
         }
       ],
@@ -803,6 +752,10 @@
         {
           "at": "2026-12-19T16:27:45.393801+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-19T16:56:58.647454+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -829,14 +782,14 @@
     },
     {
       "id": "6268fb9af9d6",
-      "title": "France deploys police nationwide ahead of cost-of-living protests",
-      "summary": "France deploys police nationwide ahead of cost-of-living protests Al Jazeera",
+      "title": "France deploys 70,000 police nationwide ahead of cost-of-living protests",
+      "summary": "Interior Ministry bans protests in key cities following October 17 clashes and looting incidents.",
       "image": "",
       "category": "Europe/UK",
       "importance": "Major",
       "background_only": false,
-      "score": 47.1,
-      "published_at": "2026-12-19T15:52:00+00:00",
+      "score": 48.0,
+      "published_at": "2026-12-19T16:07:19+00:00",
       "source_count": 2,
       "reasons": [
         "significant public impact",
@@ -852,14 +805,14 @@
         },
         {
           "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONGg2YUF1YUhMLTZzWU1Zb05DdTdLZDU0NkJiYkl1NGxnbGVmcGxrb2R0V2FxaUpYelZMTG1jTTBtcFY2QmFoakFSbHpvNHRBcHZKckhxVlc4LUZtS29EYjNPMk1nRVZYQlhMNkpseVJjcVpkNkFMZnZYOF9iV1MyRWZ4RTZkeVRTMHd3REZTUzllY19sUzUyYTE1cVhVcUdhUVBFblh0WDAxNTTSAbABQVVfeXFMTWxsTndGU3o0enYwM0gyRGZyVmIwbURPR0FjMUktbXM1WTFrQzNRQk1LRzFTeDhnZTZKazhJOGl0TUlLdVNTUUxqMG15a2t2SkkxU251MGVUMmZ6RWJqa2wwZjhOVHBRYTBneFJRTVlhU2RESU9OTEMxTU02Vm9xNEVWaUlHV3NQakg0eHhrQUt6WFhjYTZnOXgwQ2lCaXRydGNTcHJ2N3I5eXZwT3BkaXk?oc=5",
-          "published_at": "2026-12-19T13:30:06+00:00",
+          "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
+          "published_at": "2026-12-19T13:26:57+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONGg2YUF1YUhMLTZzWU1Zb05DdTdLZDU0NkJiYkl1NGxnbGVmcGxrb2R0V2FxaUpYelZMTG1jTTBtcFY2QmFoakFSbHpvNHRBcHZKckhxVlc4LUZtS29EYjNPMk1nRVZYQlhMNkpseVJjcVpkNkFMZnZYOF9iV1MyRWZ4RTZkeVRTMHd3REZTUzllY19sUzUyYTE1cVhVcUdhUVBFblh0WDAxNTTSAbABQVVfeXFMTWxsTndGU3o0enYwM0gyRGZyVmIwbURPR0FjMUktbXM1WTFrQzNRQk1LRzFTeDhnZTZKazhJOGl0TUlLdVNTUUxqMG15a2t2SkkxU251MGVUMmZ6RWJqa2wwZjhOVHBRYTBneFJRTVlhU2RESU9OTEMxTU02Vm9xNEVWaUlHV3NQakg0eHhrQUt6WFhjYTZnOXgwQ2lCaXRydGNTcHJ2N3I5eXZwT3BkaXk?oc=5",
+      "lead_url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
       "first_reported_at": "2026-12-19T13:30:00+00:00",
-      "update_count": 1,
+      "update_count": 2,
       "updated": true,
       "coverage_history": [
         {
@@ -876,6 +829,10 @@
         },
         {
           "at": "2026-12-19T16:27:45.393801+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-19T16:56:58.647454+00:00",
           "source_count": 2
         }
       ],
@@ -943,12 +900,113 @@
         {
           "at": "2026-12-19T16:27:45.393801+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-19T16:56:58.647454+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "powerful ecuador floods",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "e94b464ded25",
+      "title": "Pakistan celebrates historic space mission with China",
+      "summary": "Pakistan celebrates historic space mission with China Modern Ghana",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 46.6,
+      "published_at": "2026-12-17T10:38:08+00:00",
+      "source_count": 1,
+      "reasons": [
+        "significant public impact",
+        "historic space milestone"
+      ],
+      "sources": [
+        {
+          "name": "Modern Ghana",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pemVOOURMM0Rwc3hoRXRCeGprWlNXV21FbHFTTkdXSGM5V2FHQnhEOW5ORkd1b3QtbXE3NTJ0NUdhNi14NnM0N25QREdjak1RVUpFUExsclZiTFEtOXY0aNIBXEFVX3lxTE5aaU9yN2tILVBlSEFyU2E0MnAwVFBjYmJGcTdYSkNKNk40MkRYM1QxRmFWMWNTeFVOY3RQbmt4Tk5YSHNMX3ZPa3pWb1ZBeHhRZEdleXNma3llcDkx?oc=5",
+          "published_at": "2026-12-17T10:38:08+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pemVOOURMM0Rwc3hoRXRCeGprWlNXV21FbHFTTkdXSGM5V2FHQnhEOW5ORkd1b3QtbXE3NTJ0NUdhNi14NnM0N25QREdjak1RVUpFUExsclZiTFEtOXY0aNIBXEFVX3lxTE5aaU9yN2tILVBlSEFyU2E0MnAwVFBjYmJGcTdYSkNKNk40MkRYM1QxRmFWMWNTeFVOY3RQbmt4Tk5YSHNMX3ZPa3pWb1ZBeHhRZEdleXNma3llcDkx?oc=5",
+      "first_reported_at": "2026-12-17T10:38:08+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-19T16:56:58.647454+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Pakistan's first astronaut returns from China's space station",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2azZ5QXJkdDdUVnN2ZHZtQXFqOWRWWXhrRGNaLWJiTGdPcEdIMTR3TXVmaEtzNTJDMnJ3V3lZZnVJdllRYkRkQ3VJUXpPei1Sa2tJY1JJTHFyXzVuZ0k0SmZKY29xazA?oc=5",
+            "published_at": "2026-11-29T08:00:00+00:00"
+          },
+          {
+            "title": "Pakistan’s first astronaut returns to Earth after historic space mission",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZmd6TVl5amRoTU5XSmIya08wUnB4SWRieUNNWTlfQWstbGF1YTBvU0hiMDRUMnd1czJIY1BJbGVMemRPYWhkemdJVHJwa1EzS3M1R1dWSWFHQjF2amRTd3VZZTEyNHFyLVBJUlBXQU80d3ByMlZqNnI1RmN0a0VDYVd4VEw5UU5oNXQxRkV6R0JwWTV5MU11V2tVcVF6RTFjdEk2Sjg4eDNaOG9CNWhiS0FRWdIBuAFBVV95cUxOczQ4YzVoQUQyYzJXMkdTRVNKNktXbHQ3M3pYUDg5WS1tTTE1RXRnclp1T2h2LW14UXB1VjNJWHY0YjJsNUR2TVRGUlo0d0djWlJ1anNsdjJTc3k4NkZYbUJzZl9xM1IwYnE2RFE3Qmp4MDNNNDBONWhWSFFvTUV3N1cyR3ljUGIxbUZuMWFGQXQ2UGtnX1JsVWVxOGRwd2ZjcTFTbDI2bko0QmhtdUQ2TW5pWW4yWmEt?oc=5",
+            "published_at": "2026-11-30T08:14:13+00:00"
+          }
+        ],
+        "coverage_from": "2026-11-29T08:00:00+00:00",
+        "search_query": "pakistan china celebrates",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "894e27364288",
+      "title": "ESA names first ‘astronaut’ to fly on the Artemis I lunar mission",
+      "summary": "ESA names first ‘astronaut’ to fly on the Artemis I lunar mission ESA",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 46.5,
+      "published_at": "2026-12-19T01:05:41+00:00",
+      "source_count": 1,
+      "reasons": [
+        "significant public impact",
+        "historic space milestone"
+      ],
+      "sources": [
+        {
+          "name": "ESA",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNc09qS3RvZFkyTURBZ05vVFpoaW5ROW96REJqZXFhR2N3ZG4yUG9Cc0FCblJJdDB3RHBoVUhqN1ZzVGJhUk5QLUhCcjEyakxOcXVrdmV1ZE9HOHl1dUlGcmMzakp2Y3QwUUNUdURoQkFicXluNUExV1l1dnFxakkyS2NvSWtXNkVnbWRCbGR2b1hMLVpDT0dLTzVKNjFMOG9VQmpjRzJvOXY2cTJoSmFDQW01cUlidC1RT19tLUFzRnozb3RCNHJza05vNnE0QVA4YmlZeDhSeC1oSTZkeVhYa0NVT0RRekl4ODdWLTBsYlB2dw?oc=5",
+          "published_at": "2026-12-19T01:05:41+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNc09qS3RvZFkyTURBZ05vVFpoaW5ROW96REJqZXFhR2N3ZG4yUG9Cc0FCblJJdDB3RHBoVUhqN1ZzVGJhUk5QLUhCcjEyakxOcXVrdmV1ZE9HOHl1dUlGcmMzakp2Y3QwUUNUdURoQkFicXluNUExV1l1dnFxakkyS2NvSWtXNkVnbWRCbGR2b1hMLVpDT0dLTzVKNjFMOG9VQmpjRzJvOXY2cTJoSmFDQW01cUlidC1RT19tLUFzRnozb3RCNHJza05vNnE0QVA4YmlZeDhSeC1oSTZkeVhYa0NVT0RRekl4ODdWLTBsYlB2dw?oc=5",
+      "first_reported_at": "2026-12-19T01:05:41+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-19T16:56:58.647454+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "esa artemis astronaut",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -992,6 +1050,10 @@
         },
         {
           "at": "2026-12-19T16:27:45.393801+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T16:56:58.647454+00:00",
           "source_count": 1
         }
       ],
@@ -1042,6 +1104,10 @@
         },
         {
           "at": "2026-12-19T16:27:45.393801+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T16:56:58.647454+00:00",
           "source_count": 1
         }
       ],
@@ -1097,10 +1163,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-19T06:37:54.884547+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-19T07:32:37.543321+00:00",
           "source_count": 3
         },
@@ -1142,6 +1204,10 @@
         },
         {
           "at": "2026-12-19T16:27:45.393801+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-19T16:56:58.647454+00:00",
           "source_count": 2
         }
       ],
@@ -1208,10 +1274,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-19T06:37:54.884547+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-19T07:32:37.543321+00:00",
           "source_count": 2
         },
@@ -1253,6 +1315,10 @@
         },
         {
           "at": "2026-12-19T16:27:45.393801+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-19T16:56:58.647454+00:00",
           "source_count": 2
         }
       ],
@@ -1313,6 +1379,10 @@
         {
           "at": "2026-12-19T16:27:45.393801+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-19T16:56:58.647454+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1366,10 +1436,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-19T06:37:54.884547+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-19T07:32:37.543321+00:00",
           "source_count": 1
         },
@@ -1411,6 +1477,10 @@
         },
         {
           "at": "2026-12-19T16:27:45.393801+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T16:56:58.647454+00:00",
           "source_count": 1
         }
       ],
@@ -1451,10 +1521,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-19T06:37:54.884547+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-19T07:32:37.543321+00:00",
           "source_count": 1
         },
@@ -1496,6 +1562,10 @@
         },
         {
           "at": "2026-12-19T16:27:45.393801+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T16:56:58.647454+00:00",
           "source_count": 1
         }
       ],
@@ -1556,10 +1626,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-19T06:37:54.884547+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-19T07:32:37.543321+00:00",
           "source_count": 1
         },
@@ -1602,6 +1668,10 @@
         {
           "at": "2026-12-19T16:27:45.393801+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-19T16:56:58.647454+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1616,12 +1686,6 @@
   ],
   "watchlist": [],
   "context_archive": [
-    {
-      "title": "India coal mine blast death toll rises to 18",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
-      "published_at": "2026-12-16T06:55:11+00:00"
-    },
     {
       "title": "Sara Duterte impeachment vote: Will she survive?",
       "source": "BBC",
@@ -1645,6 +1709,18 @@
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN0JRTl9TYjlSOUdmLXp0Nmd6N2gyVnpXcllCbndyR3RlRmVtZmhJM3lHS2VWNzlIdURlNkZQVXJWX0lPaTRMajJ5SkVyUjJGQmd1NERiQ2YzZnJFcTlhR0xFMjltTXRhNExFSEV0RFNTaUNMcnY1Z2M4eFFnSVl3OXF5MEJkYkRnR2dFaHAzVXNRRlVsRG1EN1BJQy1fQk9kRF9tdm0zNnNFZ2lORGhB?oc=5",
       "published_at": "2026-12-18T15:21:00+00:00"
+    },
+    {
+      "title": "Pakistan's first astronaut returns from China's space station",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2azZ5QXJkdDdUVnN2ZHZtQXFqOWRWWXhrRGNaLWJiTGdPcEdIMTR3TXVmaEtzNTJDMnJ3V3lZZnVJdllRYkRkQ3VJUXpPei1Sa2tJY1JJTHFyXzVuZ0k0SmZKY29xazA?oc=5",
+      "published_at": "2026-11-29T08:00:00+00:00"
+    },
+    {
+      "title": "Pakistan’s first astronaut returns to Earth after historic space mission",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZmd6TVl5amRoTU5XSmIya08wUnB4SWRieUNNWTlfQWstbGF1YTBvU0hiMDRUMnd1czJIY1BJbGVMemRPYWhkemdJVHJwa1EzS3M1R1dWSWFHQjF2amRTd3VZZTEyNHFyLVBJUlBXQU80d3ByMlZqNnI1RmN0a0VDYVd4VEw5UU5oNXQxRkV6R0JwWTV5MU11V2tVcVF6RTFjdEk2Sjg4eDNaOG9CNWhiS0FRWdIBuAFBVV95cUxOczQ4YzVoQUQyYzJXMkdTRVNKNktXbHQ3M3pYUDg5WS1tTTE1RXRnclp1T2h2LW14UXB1VjNJWHY0YjJsNUR2TVRGUlo0d0djWlJ1anNsdjJTc3k4NkZYbUJzZl9xM1IwYnE2RFE3Qmp4MDNNNDBONWhWSFFvTUV3N1cyR3ljUGIxbUZuMWFGQXQ2UGtnX1JsVWVxOGRwd2ZjcTFTbDI2bko0QmhtdUQ2TW5pWW4yWmEt?oc=5",
+      "published_at": "2026-11-30T08:14:13+00:00"
     },
     {
       "title": "A Houthi official says an airstrike killed 32 prisoners in Yemen, and more Mideast news",
@@ -1705,6 +1781,12 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONGg2YUF1YUhMLTZzWU1Zb05DdTdLZDU0NkJiYkl1NGxnbGVmcGxrb2R0V2FxaUpYelZMTG1jTTBtcFY2QmFoakFSbHpvNHRBcHZKckhxVlc4LUZtS29EYjNPMk1nRVZYQlhMNkpseVJjcVpkNkFMZnZYOF9iV1MyRWZ4RTZkeVRTMHd3REZTUzllY19sUzUyYTE1cVhVcUdhUVBFblh0WDAxNTTSAbABQVVfeXFMTWxsTndGU3o0enYwM0gyRGZyVmIwbURPR0FjMUktbXM1WTFrQzNRQk1LRzFTeDhnZTZKazhJOGl0TUlLdVNTUUxqMG15a2t2SkkxU251MGVUMmZ6RWJqa2wwZjhOVHBRYTBneFJRTVlhU2RESU9OTEMxTU02Vm9xNEVWaUlHV3NQakg0eHhrQUt6WFhjYTZnOXgwQ2lCaXRydGNTcHJ2N3I5eXZwT3BkaXk?oc=5",
       "published_at": "2026-12-19T13:30:06+00:00"
+    },
+    {
+      "title": "France deploys 70,000 police nationwide ahead of cost-of-living protests",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
+      "published_at": "2026-12-19T13:26:57+00:00"
     },
     {
       "title": "Grief and anger mount as death toll rises to 50 in India mine blast",
@@ -2191,6 +2273,12 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWkhXWXBRdUNNSHVreDV2UjBUaWxpRk9sOHRRRkNHY0FDM1hpcG43VTl3SmV1VFUtaFFBbzlKWDludDhmNldyN1dSMTQ1N0RtWU1XM1ZZa2VZbG5YR2s2ZE9LRWxpYWlOVWNEdVhJZ3hrb2xtaGV0VVl6MlU0QnBLakVqcnUtQXExWndWaUxVQTd1cWQyMm1LVXB3UDRoRGdmeGRPVkZrRW1WQUNVRE4tVzJTSjR2alptZ2Viclk3bUdadnZOS3k5M2JTc2RYVjg?oc=5",
       "published_at": "2026-12-16T07:24:21+00:00"
+    },
+    {
+      "title": "India coal mine blast death toll rises to 18",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
+      "published_at": "2026-12-16T06:55:11+00:00"
     },
     {
       "title": "AI Cyberattacks Could Freeze Bank Accounts, UK’s Burnham Warns",
@@ -4597,24 +4685,6 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRUR5UG82TVFNeDBBejQ5b19FMnFVWFhkcF9jbnpjTC1teGxVMk9wX01LdUU2TVpjTkkzTGtuVHZfc19LcTRPZHRyTEo1cjNWQ0RHOVozYWM4LTUzNmk1Z3ZUanlJOU5reHNsa1dRYWJwWHB1MXc3X2RMQWZHV2oyT2xHbkRzWWx1NUhSaFBCUi1hc1Q3Y2tYMzB2SzVKbGlZMlJidjEzQmFXbnFHSWp4U2hkNDREaHVyVkdMSW9uSS1jZw?oc=5",
       "published_at": "2026-11-30T11:45:44+00:00"
-    },
-    {
-      "title": "US judge delays execution of Fort Hood shooter Nidal Hasan",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbS1tbGVBVjB4UFB4R01uVGs0WHRqSXpvdW53OHc3S0RFWlA0aThqN1VreFYwR21rdXNEYk1XN2VFdWowMWtVODhPSmtMaTRVeXowY3dhUXVMTEJOdE91cUJ3dzk5d1d5N1dkZ3hqY1RDUXktc1JPSnpocjZtUkN6ZGFpTC1xT3ptZHl3a3FyblZSMWVGb2ZDZE1nbTllU0hzcnBfbG1sMlNyRE0?oc=5",
-      "published_at": "2026-11-30T11:08:00+00:00"
-    },
-    {
-      "title": "Pakistan’s first astronaut returns to Earth after historic space mission",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZmd6TVl5amRoTU5XSmIya08wUnB4SWRieUNNWTlfQWstbGF1YTBvU0hiMDRUMnd1czJIY1BJbGVMemRPYWhkemdJVHJwa1EzS3M1R1dWSWFHQjF2amRTd3VZZTEyNHFyLVBJUlBXQU80d3ByMlZqNnI1RmN0a0VDYVd4VEw5UU5oNXQxRkV6R0JwWTV5MU11V2tVcVF6RTFjdEk2Sjg4eDNaOG9CNWhiS0FRWdIBuAFBVV95cUxOczQ4YzVoQUQyYzJXMkdTRVNKNktXbHQ3M3pYUDg5WS1tTTE1RXRnclp1T2h2LW14UXB1VjNJWHY0YjJsNUR2TVRGUlo0d0djWlJ1anNsdjJTc3k4NkZYbUJzZl9xM1IwYnE2RFE3Qmp4MDNNNDBONWhWSFFvTUV3N1cyR3ljUGIxbUZuMWFGQXQ2UGtnX1JsVWVxOGRwd2ZjcTFTbDI2bko0QmhtdUQ2TW5pWW4yWmEt?oc=5",
-      "published_at": "2026-11-30T08:14:13+00:00"
-    },
-    {
-      "title": "Pakistan's first astronaut returns from China's space station",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2azZ5QXJkdDdUVnN2ZHZtQXFqOWRWWXhrRGNaLWJiTGdPcEdIMTR3TXVmaEtzNTJDMnJ3V3lZZnVJdllRYkRkQ3VJUXpPei1Sa2tJY1JJTHFyXzVuZ0k0SmZKY29xazA?oc=5",
-      "published_at": "2026-11-29T08:00:00+00:00"
     }
   ],
   "context_checks": {
