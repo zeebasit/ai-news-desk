@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:17:26.303181+00:00",
+  "generated_at": "2026-12-19T02:12:17.984191+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -31,10 +31,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-18T16:55:58.587954+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-18T17:52:33.062848+00:00",
           "source_count": 1
@@ -77,6 +73,10 @@
         },
         {
           "at": "2026-12-19T01:17:26.303181+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T02:12:17.984191+00:00",
           "source_count": 1
         }
       ],
@@ -186,6 +186,10 @@
         {
           "at": "2026-12-19T01:17:26.303181+00:00",
           "source_count": 4
+        },
+        {
+          "at": "2026-12-19T02:12:17.984191+00:00",
+          "source_count": 4
         }
       ],
       "context": {
@@ -261,10 +265,10 @@
       "lead_url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
       "first_reported_at": "2026-12-18T21:43:25+00:00",
       "update_count": 4,
-      "updated": true,
+      "updated": false,
       "coverage_momentum": {
         "new_sources": 2,
-        "hours": 2.32,
+        "hours": 2.33,
         "bonus": 6.0
       },
       "coverage_history": [
@@ -290,6 +294,10 @@
         },
         {
           "at": "2026-12-19T01:17:26.303181+00:00",
+          "source_count": 7
+        },
+        {
+          "at": "2026-12-19T02:12:17.984191+00:00",
           "source_count": 7
         }
       ],
@@ -331,10 +339,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-18T16:55:58.587954+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-18T17:52:33.062848+00:00",
           "source_count": 1
@@ -378,6 +382,10 @@
         {
           "at": "2026-12-19T01:17:26.303181+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-19T02:12:17.984191+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -387,6 +395,68 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
+      }
+    },
+    {
+      "id": "066c521ab69c",
+      "title": "Death toll from Serbia’s explosives factory blasts rises to 16",
+      "summary": "Death toll from Serbia’s explosives factory blasts rises to 16 AP News",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 62.0,
+      "published_at": "2026-12-19T01:41:05+00:00",
+      "source_count": 2,
+      "reasons": [
+        "reported fatalities",
+        "significant accident with human impact",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN0JRTl9TYjlSOUdmLXp0Nmd6N2gyVnpXcllCbndyR3RlRmVtZmhJM3lHS2VWNzlIdURlNkZQVXJWX0lPaTRMajJ5SkVyUjJGQmd1NERiQ2YzZnJFcTlhR0xFMjltTXRhNExFSEV0RFNTaUNMcnY1Z2M4eFFnSVl3OXF5MEJkYkRnR2dFaHAzVXNRRlVsRG1EN1BJQy1fQk9kRF9tdm0zNnNFZ2lORGhB?oc=5",
+          "published_at": "2026-12-18T15:21:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss",
+          "published_at": "2026-12-18T19:47:42+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN0JRTl9TYjlSOUdmLXp0Nmd6N2gyVnpXcllCbndyR3RlRmVtZmhJM3lHS2VWNzlIdURlNkZQVXJWX0lPaTRMajJ5SkVyUjJGQmd1NERiQ2YzZnJFcTlhR0xFMjltTXRhNExFSEV0RFNTaUNMcnY1Z2M4eFFnSVl3OXF5MEJkYkRnR2dFaHAzVXNRRlVsRG1EN1BJQy1fQk9kRF9tdm0zNnNFZ2lORGhB?oc=5",
+      "first_reported_at": "2026-12-19T01:41:05+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-19T02:12:17.984191+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Serbia tightens security as death toll from blasts rises to 14",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX1dkY1Zra0c1WU9IZnRWbDhTMEs5SzhwT3Y2SGZYdEZrQWRaNkhRQ09ycVJ0OGx3aFdXZUp5YmlkWWhLaXF3Vkduam1MdDg1cEN6c0J0ZGRDVzRTSS14c2xpbmJHcll6UFhqOHNuWU01VzFSb2VDRVZmcmEweEs0cHhPbEt3U1BoRmhjSGkyVUZZbkY3a2NYaDM3eVJKZGR5eF84dVZUeXNNMUE0aTIzelctOA?oc=5",
+            "published_at": "2026-12-13T09:00:00+00:00"
+          },
+          {
+            "title": "Serbia mourns as factory explosions death toll rises to 13",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
+            "published_at": "2026-12-13T12:25:50+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-13T09:00:00+00:00",
+        "search_query": "serbia toll explosives",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
       }
     },
     {
@@ -427,6 +497,10 @@
         {
           "at": "2026-12-19T01:17:26.303181+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-19T02:12:17.984191+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -434,7 +508,7 @@
         "coverage_from": null,
         "search_query": "chile firefighters forestry",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -477,6 +551,10 @@
         {
           "at": "2026-12-19T01:17:26.303181+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-19T02:12:17.984191+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -484,7 +562,7 @@
         "coverage_from": null,
         "search_query": "buying google ai safety",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -534,6 +612,10 @@
         },
         {
           "at": "2026-12-19T01:17:26.303181+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T02:12:17.984191+00:00",
           "source_count": 1
         }
       ],
@@ -617,6 +699,10 @@
         {
           "at": "2026-12-19T01:17:26.303181+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-19T02:12:17.984191+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -678,6 +764,10 @@
         },
         {
           "at": "2026-12-19T01:17:26.303181+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T02:12:17.984191+00:00",
           "source_count": 1
         }
       ],
@@ -744,6 +834,10 @@
         {
           "at": "2026-12-19T01:17:26.303181+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-19T02:12:17.984191+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -783,10 +877,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-18T16:55:58.587954+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-18T17:52:33.062848+00:00",
           "source_count": 1
@@ -829,6 +919,10 @@
         },
         {
           "at": "2026-12-19T01:17:26.303181+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T02:12:17.984191+00:00",
           "source_count": 1
         }
       ],
@@ -889,10 +983,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-18T16:55:58.587954+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-18T17:52:33.062848+00:00",
           "source_count": 1
         },
@@ -934,6 +1024,10 @@
         },
         {
           "at": "2026-12-19T01:17:26.303181+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T02:12:17.984191+00:00",
           "source_count": 1
         }
       ],
@@ -995,10 +1089,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-18T16:55:58.587954+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-18T17:52:33.062848+00:00",
           "source_count": 3
         },
@@ -1040,6 +1130,10 @@
         },
         {
           "at": "2026-12-19T01:17:26.303181+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-19T02:12:17.984191+00:00",
           "source_count": 4
         }
       ],
@@ -1146,6 +1240,10 @@
         {
           "at": "2026-12-19T01:17:26.303181+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-19T02:12:17.984191+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1196,6 +1294,10 @@
         {
           "at": "2026-12-19T01:17:26.303181+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-19T02:12:17.984191+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1245,6 +1347,10 @@
         },
         {
           "at": "2026-12-19T01:17:26.303181+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T02:12:17.984191+00:00",
           "source_count": 1
         }
       ],
@@ -1339,6 +1445,10 @@
         {
           "at": "2026-12-19T01:17:26.303181+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-19T02:12:17.984191+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1392,10 +1502,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-18T16:55:58.587954+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-18T17:52:33.062848+00:00",
           "source_count": 2
         },
@@ -1437,6 +1543,10 @@
         },
         {
           "at": "2026-12-19T01:17:26.303181+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-19T02:12:17.984191+00:00",
           "source_count": 2
         }
       ],
@@ -1484,10 +1594,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-18T16:55:58.587954+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-18T17:52:33.062848+00:00",
           "source_count": 1
         },
@@ -1529,6 +1635,10 @@
         },
         {
           "at": "2026-12-19T01:17:26.303181+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T02:12:17.984191+00:00",
           "source_count": 1
         }
       ],
@@ -1589,10 +1699,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-18T16:55:58.587954+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-18T17:52:33.062848+00:00",
           "source_count": 2
         },
@@ -1634,6 +1740,10 @@
         },
         {
           "at": "2026-12-19T01:17:26.303181+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-19T02:12:17.984191+00:00",
           "source_count": 2
         }
       ],
@@ -1675,10 +1785,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-18T16:55:58.587954+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-18T17:52:33.062848+00:00",
           "source_count": 1
         },
@@ -1721,6 +1827,10 @@
         {
           "at": "2026-12-19T01:17:26.303181+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-19T02:12:17.984191+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1740,6 +1850,18 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSDlwdGJoNWx0eGw0QThLUXM2dk9zOE1BV1BsZ1VKcG5vMDJQNmU2SDVkY1JqVloxWktLdjg4dWlfVVhkM1dqXzhMYzRaX1pBUmZ5cHJucmZsOHV3VmRGai1QUjczd2c0T0pSdWlLNzhaTlV5bE9KSGxQdlpGcUxIeEg5Z1pDMWM3MlB4ZFZSOHBCT1JNWXA5UHRPemRBVWItWng5Z9IBqgFBVV95cUxPWkdCSTZGeWRzOFlKb2J6M2ZXd1pVZnB1REpoVGRZTDRFZkROR05TU3ZCTlVhWUdMSVEtSFpLbFJYT3d1VWNEXzVjaGRPWXN5NE5FUXlzTWFnNVNReWUydWhCeENPSlVJTHNDZ0ZzbjA3Vmp2dFJVSFBqNEpfakNMUkNxLVhtUFY1NFl1dlhqSGZLREx2QktlcUdNRmpycEhFMi0wbWtJdnZyQQ?oc=5",
       "published_at": "2026-12-14T07:01:57+00:00"
+    },
+    {
+      "title": "Serbia tightens security as death toll from blasts rises to 14",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX1dkY1Zra0c1WU9IZnRWbDhTMEs5SzhwT3Y2SGZYdEZrQWRaNkhRQ09ycVJ0OGx3aFdXZUp5YmlkWWhLaXF3Vkduam1MdDg1cEN6c0J0ZGRDVzRTSS14c2xpbmJHcll6UFhqOHNuWU01VzFSb2VDRVZmcmEweEs0cHhPbEt3U1BoRmhjSGkyVUZZbkY3a2NYaDM3eVJKZGR5eF84dVZUeXNNMUE0aTIzelctOA?oc=5",
+      "published_at": "2026-12-13T09:00:00+00:00"
+    },
+    {
+      "title": "Serbia mourns as factory explosions death toll rises to 13",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
+      "published_at": "2026-12-13T12:25:50+00:00"
     },
     {
       "title": "Pakistan celebrates safe return of first Astronaut Zeeshan Ali from historic space mission",
@@ -2648,12 +2770,6 @@
       "published_at": "2026-12-13T12:52:44+00:00"
     },
     {
-      "title": "Serbia mourns as factory explosions death toll rises to 13",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
-      "published_at": "2026-12-13T12:25:50+00:00"
-    },
-    {
       "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
@@ -2664,12 +2780,6 @@
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-13T10:38:08+00:00"
-    },
-    {
-      "title": "Serbia tightens security as death toll from blasts rises to 14",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX1dkY1Zra0c1WU9IZnRWbDhTMEs5SzhwT3Y2SGZYdEZrQWRaNkhRQ09ycVJ0OGx3aFdXZUp5YmlkWWhLaXF3Vkduam1MdDg1cEN6c0J0ZGRDVzRTSS14c2xpbmJHcll6UFhqOHNuWU01VzFSb2VDRVZmcmEweEs0cHhPbEt3U1BoRmhjSGkyVUZZbkY3a2NYaDM3eVJKZGR5eF84dVZUeXNNMUE0aTIzelctOA?oc=5",
-      "published_at": "2026-12-13T09:00:00+00:00"
     },
     {
       "title": "AstraZeneca nears $10bn deal to buy rare disease biotech Rhythm",
@@ -4740,20 +4850,29 @@
     "eee3a395da03": {
       "version": 4,
       "query": "buying google ai safety",
-      "at": "2026-12-19T01:17:26.303181+00:00",
+      "at": "2026-12-19T02:12:17.984191+00:00",
       "stage": 3,
       "matched": false,
-      "exhausted": false,
-      "searched_days": 365
+      "exhausted": true,
+      "searched_days": 730
     },
     "a7358b9a6af1": {
       "version": 4,
       "query": "chile firefighters forestry",
-      "at": "2026-12-19T01:17:26.303181+00:00",
-      "stage": 1,
+      "at": "2026-12-19T02:12:17.984191+00:00",
+      "stage": 2,
       "matched": false,
       "exhausted": false,
-      "searched_days": 30
+      "searched_days": 180
+    },
+    "a5db6198dd1a": {
+      "version": 4,
+      "query": "hong kong chinese astronaut",
+      "at": "2026-12-19T02:12:17.984191+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
     },
     "33bbac53e8ea": {
       "version": 4,
@@ -5172,15 +5291,6 @@
     "fe95d783ec57": {
       "version": 4,
       "query": "nvidia lutnick china shares",
-      "at": "2026-12-18T01:42:19.958844+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "a5db6198dd1a": {
-      "version": 4,
-      "query": "hong kong chinese astronaut",
       "at": "2026-12-18T01:42:19.958844+00:00",
       "stage": 3,
       "matched": false,
