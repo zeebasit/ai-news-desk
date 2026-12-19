@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:13:53.802456+00:00",
+  "generated_at": "2026-12-19T21:07:12.390853+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -50,10 +50,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-19T11:12:09.642922+00:00",
-          "source_count": 4
-        },
-        {
           "at": "2026-12-19T11:55:11.775471+00:00",
           "source_count": 4
         },
@@ -95,6 +91,10 @@
         },
         {
           "at": "2026-12-19T20:13:53.802456+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-19T21:07:12.390853+00:00",
           "source_count": 4
         }
       ],
@@ -137,10 +137,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-19T11:12:09.642922+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-19T11:55:11.775471+00:00",
           "source_count": 1
         },
@@ -182,6 +178,10 @@
         },
         {
           "at": "2026-12-19T20:13:53.802456+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T21:07:12.390853+00:00",
           "source_count": 1
         }
       ],
@@ -265,10 +265,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-19T11:12:09.642922+00:00",
-          "source_count": 7
-        },
-        {
           "at": "2026-12-19T11:55:11.775471+00:00",
           "source_count": 7
         },
@@ -310,6 +306,10 @@
         },
         {
           "at": "2026-12-19T20:13:53.802456+00:00",
+          "source_count": 8
+        },
+        {
+          "at": "2026-12-19T21:07:12.390853+00:00",
           "source_count": 8
         }
       ],
@@ -365,6 +365,10 @@
         {
           "at": "2026-12-19T20:13:53.802456+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-19T21:07:12.390853+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -381,6 +385,48 @@
         "search_days": 730,
         "searched_days": null,
         "search_status": "matched"
+      }
+    },
+    {
+      "id": "4b6149be48e7",
+      "title": "5 workers killed in explosion, fire at main Russian nuclear weapons research center",
+      "summary": "5 workers killed in explosion, fire at main Russian nuclear weapons research center ABC7 Bay Area",
+      "image": "",
+      "category": "Europe/UK",
+      "importance": "Major",
+      "background_only": false,
+      "score": 57.6,
+      "published_at": "2026-12-19T19:51:55+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "ABC7 Bay Area",
+          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPa3pyMjFkMDFFeEF1eUUzVU5NOERBNE9qWG9rX1JKNjNtZGRINWV6VGdRV2FBaExDYnJaWXE2aEh5NTdfZnRKc3czYVlELVpSdzhieVN2ajhGVjdhWVlHRGpyLVpRNEZ4bTJ2Q3lEN01EdGFpUFBwZUxhLU1QQTVuZE12LVM0elZnb0Y0NDhKejNmdnh6ekNFc1piVGQwdjZfejlaXy1CaDZSaXZsYWN1dFdSZGt6TFdMVnZ4anIwM0RYZ093ZWN4NEFyNmdVbzdpV1BvZTJZa3RCd001d0RUc0VFZVJvdE5nUGVVRGIyNkRCZHRIV2pDeVRQNkVBSHlfSDVlSkdKNE83ZDZsMGYwWnItRHlJcnBILTJjNHhNdnBFYmUwSmVGS043clV4Q29DbEVQbERXck41WjdxREJvVklMd3lXMlRhZjE2cXFOWDdmZzE3VEtpZnM1TkNKUmFiQzBOSDFHT08wREZaWVBNM0VoOWozems?oc=5",
+          "published_at": "2026-12-19T19:51:55+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPa3pyMjFkMDFFeEF1eUUzVU5NOERBNE9qWG9rX1JKNjNtZGRINWV6VGdRV2FBaExDYnJaWXE2aEh5NTdfZnRKc3czYVlELVpSdzhieVN2ajhGVjdhWVlHRGpyLVpRNEZ4bTJ2Q3lEN01EdGFpUFBwZUxhLU1QQTVuZE12LVM0elZnb0Y0NDhKejNmdnh6ekNFc1piVGQwdjZfejlaXy1CaDZSaXZsYWN1dFdSZGt6TFdMVnZ4anIwM0RYZ093ZWN4NEFyNmdVbzdpV1BvZTJZa3RCd001d0RUc0VFZVJvdE5nUGVVRGIyNkRCZHRIV2pDeVRQNkVBSHlfSDVlSkdKNE83ZDZsMGYwWnItRHlJcnBILTJjNHhNdnBFYmUwSmVGS043clV4Q29DbEVQbERXck41WjdxREJvVklMd3lXMlRhZjE2cXFOWDdmZzE3VEtpZnM1TkNKUmFiQzBOSDFHT08wREZaWVBNM0VoOWozems?oc=5",
+      "first_reported_at": "2026-12-19T19:51:55+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-19T21:07:12.390853+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "russian explosion fire",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
       }
     },
     {
@@ -422,6 +468,10 @@
         {
           "at": "2026-12-19T20:13:53.802456+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-19T21:07:12.390853+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -441,119 +491,6 @@
         ],
         "coverage_from": "2026-12-13T09:00:00+00:00",
         "search_query": "serbia toll explosives",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "matched"
-      }
-    },
-    {
-      "id": "6d033d06efae",
-      "title": "Why is Philippines vice-president Sara Duterte facing an impeachment vote?",
-      "summary": "Why is Philippines vice-president Sara Duterte facing an impeachment vote? BBC",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 55.3,
-      "published_at": "2026-12-17T14:30:55+00:00",
-      "source_count": 3,
-      "reasons": [
-        "high-impact event",
-        "leadership/governance change",
-        "3 trusted sources",
-        "corroborated governance impact"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlFpNzlZTDVJQk5OSlV1VTYzckxXQnhrdmdZV2VUV1RGb2RSRURtcWtuTHlnZTNZVWYta1htLWNkdHU1UVl1U2d5eGY3dFA3QTNIWVhOTW5RblhzeVBNdUU5UzJxaXZiQjlHMGEzSXJjaUF3YndpYmJ3X2gyOEd3ZEJhUmJnVFcwU0g0TDRmNUZ4VHFLNUZDT3VrRUllZFdxcGRNVjVZYmVkVmtMQklQbw?oc=5",
-          "published_at": "2026-12-17T14:30:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kMHhhWkVueHRmR0NLSUV1TUZlQk5LSFhzb1FWRXRSZTNhcHlaaUFlMUtQLW0wTEkxblVsa2lKeWxYT21zdFFZbHc4OWVsMUNhQnE2VERiYXdlV0U?oc=5",
-          "published_at": "2026-12-17T11:20:14+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbkFyYW5SMklaMHRhWUJYTjlOQUNFVzdwMEc1d3NhRlczaTRCbEN0ZnB0YkNXRHFjTzRZT29ZYUxVOVRyX3A4SW03aHRCSTRXekxkOEVBOXNXRWhlelVjeW9kZ0h4cU5nNDBMb1hLeEJ0bGl1bjlVVW4zVzRvS05kT2x0aWIxdmxTT1ZyR1J0OThFWUZRZVJ5StIBngFBVV95cUxOcUJHM3YxbW5zbUp1d1g0cVlMOGZjMWdqaGdDUTJpOUc3c2QyT2Rxak9aMERzWE9pTFFvVVpWeDhpZnRYdnNmVGgxMzlIV0dWaXByLUhEbndrckFFNXJYamRlSVAwSk92YWdoXzR0VVgwZ2JBOVM2bXhoLXBCeExnNXRUelJrWWZoUk03dDhBaTNUZ09KWGVwZmJIZ1FyZw?oc=5",
-          "published_at": "2026-12-17T14:30:55+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56R2p0NmJjS3VXZkhwdmY2azFRZDgtUFFSaFk5R09LdU1iWnQxUjFqaHVWQnZJR2xTSzd4MnJlLWlWeXg2NjVETVpIWGwybkFPOGd1LTcwY2o?oc=5",
-      "first_reported_at": "2026-12-17T14:30:55+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-19T11:12:09.642922+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-19T11:55:11.775471+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-19T12:47:27.151732+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-19T13:42:12.103503+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-19T14:37:12.632695+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-19T15:32:28.830780+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-19T16:27:45.393801+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-19T16:56:58.647454+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-19T17:52:10.094591+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-19T18:47:16.048379+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-19T19:42:26.515566+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-19T20:13:53.802456+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Sara Duterte impeachment vote: Will she survive?",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zUDF3R29RMTQzQ1YwaTZFUDAxZUlHYWVrUFJOcnF1R0p5ZVpNY2VOS09oN2ljVUJZM3VTLXcwMmFrOWpSTUJ5My0zTWhFRk1xMXRMNGZUd3pHNUk?oc=5",
-            "published_at": "2026-12-16T23:02:05+00:00"
-          },
-          {
-            "title": "Why Duterte’s Impeachment Verdict Is Pivotal for the Philippines",
-            "source": "Bloomberg",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUV9xTkVyQ0kyR3RDaGNRdUhUQmZQd1NKOTZyemczUkR1LUJxR2lKdzZZeUd4eWIyVTRJZ0x0bE5mYVdaMnJsbFRsMnp6UjI5SUJSY2VrRjBCOVhRQXlLc2JiZWJsV09UZGRSOXNaN3dtMDFSRFlVVGE0LUJpRlk4VHFIUE10djNPNkVSSWFLR0tTWEN5dkJmN0liSmhSSUItUVJwU3hKX0pYODJXU2JhT29HYWRBY3ZyaXc?oc=5",
-            "published_at": "2026-12-17T02:02:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-16T23:02:05+00:00",
-        "search_query": "philippines sara duterte",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "matched"
@@ -594,10 +531,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-19T11:12:09.642922+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-19T11:55:11.775471+00:00",
           "source_count": 2
         },
@@ -639,6 +572,10 @@
         },
         {
           "at": "2026-12-19T20:13:53.802456+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-19T21:07:12.390853+00:00",
           "source_count": 2
         }
       ],
@@ -686,10 +623,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-19T11:12:09.642922+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-19T11:55:11.775471+00:00",
           "source_count": 1
         },
@@ -732,6 +665,10 @@
         {
           "at": "2026-12-19T20:13:53.802456+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-19T21:07:12.390853+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -741,6 +678,67 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
+      }
+    },
+    {
+      "id": "5c17dad2f2f6",
+      "title": "India coal mine blast kills 42, few hopes left for trapped workers",
+      "summary": "India coal mine blast kills 42, few hopes left for trapped workers WTVB",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 51.7,
+      "published_at": "2026-12-18T07:45:26+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "WTVB",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNGhwNzBZQ09UYWN3US1GN3IyQXowOGZscDVydmlHRWcyRkozRjk0cFRlZ0VfYTFad3dHcElMelQ3NDczTEttUXk4NU54SUFCQ1NaRTBWTk5yaWo5c0JVZmpjRkxyMTlKc05hRVVtQTFjZ0Q5NGtwU3pVckNzOGhuaUtNanZ1aGVHWktBcVRYWTA3WkV6QzZOSS1xNWE1MFkzMzlRMlZFaXdOU1RNV0RF?oc=5",
+          "published_at": "2026-12-18T07:45:26+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNGhwNzBZQ09UYWN3US1GN3IyQXowOGZscDVydmlHRWcyRkozRjk0cFRlZ0VfYTFad3dHcElMelQ3NDczTEttUXk4NU54SUFCQ1NaRTBWTk5yaWo5c0JVZmpjRkxyMTlKc05hRVVtQTFjZ0Q5NGtwU3pVckNzOGhuaUtNanZ1aGVHWktBcVRYWTA3WkV6QzZOSS1xNWE1MFkzMzlRMlZFaXdOU1RNV0RF?oc=5",
+      "first_reported_at": "2026-12-18T07:45:26+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-19T21:07:12.390853+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "India coal mine explosion kills 2 people and leaves at least 53 workers trapped",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVnJCUUczZXJKZHgxSmpqaTNZMjVheUtHSEp0MGhKMnRXY0xIeDQzZC1VMFVyQzRsWnNCakdyYms1QS03T2E3RTlXWHdBcWx3VDBQaU1PR3laZTJZUWtFUVlhR1hsUHRla0NrQUFRcHRmMlduTF81MElyS1pnbVZxSWlzekkwOHpISGItNFZRaHZBSUMxQjJJM0Fxeldod0pGd3k3TU9kVQ?oc=5",
+            "published_at": "2026-12-15T04:34:00+00:00"
+          },
+          {
+            "title": "Rescuers in India race to reach dozens of workers trapped underground after coal mine explosion",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWk1sZmpuLWdMV1BYZk5mTEhWX0Fla2Y1Rk5ySTF1TGdfaEtXQ2h0MmVqZmNoLURZcm9mQzllWmFEX1B5c3MxRnVpazUzU2VHSXc0QWktbERJVURTdDVIZ25KdGk5VHVaMFVPaXVUbnpnVnVHbFQ3QnRwSFFkWkx2dDh3S3U5bS1lbGQzT28yMDRyZTlzb1VyVDg2ZFA4NUJhTElZMWZn?oc=5",
+            "published_at": "2026-12-15T12:08:00+00:00"
+          },
+          {
+            "title": "India coal mine blast death toll rises to 18",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
+            "published_at": "2026-12-16T06:55:11+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-15T04:34:00+00:00",
+        "search_query": "india explosion coal",
+        "search_days": 730,
+        "searched_days": 365,
+        "search_status": "matched"
       }
     },
     {
@@ -772,10 +770,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-19T11:12:09.642922+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-19T11:55:11.775471+00:00",
           "source_count": 1
         },
@@ -818,6 +812,10 @@
         {
           "at": "2026-12-19T20:13:53.802456+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-19T21:07:12.390853+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -826,48 +824,6 @@
         "search_query": "port tampa bay warship",
         "search_days": 730,
         "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "e94b464ded25",
-      "title": "Pakistan celebrates historic space mission with China",
-      "summary": "Pakistan celebrates historic space mission with China Modern Ghana",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 46.6,
-      "published_at": "2026-12-17T10:38:08+00:00",
-      "source_count": 1,
-      "reasons": [
-        "significant public impact",
-        "historic space milestone"
-      ],
-      "sources": [
-        {
-          "name": "Modern Ghana",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pemVOOURMM0Rwc3hoRXRCeGprWlNXV21FbHFTTkdXSGM5V2FHQnhEOW5ORkd1b3QtbXE3NTJ0NUdhNi14NnM0N25QREdjak1RVUpFUExsclZiTFEtOXY0aNIBXEFVX3lxTE5aaU9yN2tILVBlSEFyU2E0MnAwVFBjYmJGcTdYSkNKNk40MkRYM1QxRmFWMWNTeFVOY3RQbmt4Tk5YSHNMX3ZPa3pWb1ZBeHhRZEdleXNma3llcDkx?oc=5",
-          "published_at": "2026-12-17T10:38:08+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pemVOOURMM0Rwc3hoRXRCeGprWlNXV21FbHFTTkdXSGM5V2FHQnhEOW5ORkd1b3QtbXE3NTJ0NUdhNi14NnM0N25QREdjak1RVUpFUExsclZiTFEtOXY0aNIBXEFVX3lxTE5aaU9yN2tILVBlSEFyU2E0MnAwVFBjYmJGcTdYSkNKNk40MkRYM1QxRmFWMWNTeFVOY3RQbmt4Tk5YSHNMX3ZPa3pWb1ZBeHhRZEdleXNma3llcDkx?oc=5",
-      "first_reported_at": "2026-12-17T10:38:08+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-19T20:13:53.802456+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "pakistan china celebrates",
-        "search_days": 730,
-        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -901,6 +857,10 @@
       "coverage_history": [
         {
           "at": "2026-12-19T20:13:53.802456+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T21:07:12.390853+00:00",
           "source_count": 1
         }
       ],
@@ -972,6 +932,10 @@
         {
           "at": "2026-12-19T20:13:53.802456+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-19T21:07:12.390853+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -984,15 +948,15 @@
       }
     },
     {
-      "id": "bc445e5497c1",
-      "title": "Romanian president blames Russia for drone strikes on ships in the Black Sea",
-      "summary": "Romanian president blames Russia for drone strikes on ships in the Black Sea Reuters",
+      "id": "6d033d06efae",
+      "title": "Why is Philippines vice-president Sara Duterte facing an impeachment vote?",
+      "summary": "Why is Philippines vice-president Sara Duterte facing an impeachment vote? BBC",
       "image": "",
-      "category": "Middle East",
+      "category": "World",
       "importance": "Notable",
       "background_only": false,
-      "score": 43.4,
-      "published_at": "2026-12-19T19:23:11+00:00",
+      "score": 41.8,
+      "published_at": "2026-12-17T14:30:55+00:00",
       "source_count": 3,
       "reasons": [
         "high-impact event",
@@ -1001,43 +965,59 @@
       "sources": [
         {
           "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbU1ldGJCSEctbDRfaUo2VEIwcFVpRUFMMVNha0p4ZnhWaU9HRElpdWZoWVN6cDEzaVVYdDhtQzFXektYRmIwUm9TZDdWSXBZNlQ2LW5MZWpiLWlfaFNKQUlIUHFjeFVsdS1lSFVDQWYydmMwdVRTOHhNTHJ5MUxUUWFRN0xTMW5sOG9KNzRtRFNxdmlkSFY3Wm4yU2M0XzlG?oc=5",
-          "published_at": "2026-12-19T16:55:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlFpNzlZTDVJQk5OSlV1VTYzckxXQnhrdmdZV2VUV1RGb2RSRURtcWtuTHlnZTNZVWYta1htLWNkdHU1UVl1U2d5eGY3dFA3QTNIWVhOTW5RblhzeVBNdUU5UzJxaXZiQjlHMGEzSXJjaUF3YndpYmJ3X2gyOEd3ZEJhUmJnVFcwU0g0TDRmNUZ4VHFLNUZDT3VrRUllZFdxcGRNVjVZYmVkVmtMQklQbw?oc=5",
+          "published_at": "2026-12-17T14:30:00+00:00",
           "paywalled": false
         },
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5",
-          "published_at": "2026-12-19T13:12:12+00:00",
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56R2p0NmJjS3VXZkhwdmY2azFRZDgtUFFSaFk5R09LdU1iWnQxUjFqaHVWQnZJR2xTSzd4MnJlLWlWeXg2NjVETVpIWGwybkFPOGd1LTcwY2o?oc=5",
+          "published_at": "2026-12-17T00:00:47+00:00",
           "paywalled": false
         },
         {
           "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcVpjaWhOd3hvN0lVRklOeG5palJiR3B0R0dsYWNqSWE3NmNpaGxoV0xZOUtPOGhQN0pWaWFZN1RBSHFmcE5Ba3RsVjY2eTZsRjVrNHNGSWhXVmstbVJSa1g4Yy11MzBha0pIX0duSVd2eW1xLWQ3eTJyZlR2a0VOTjc4M2lyamVqQmt3cGNKc1lkOUZ6eUNZSm83R3RmQms0bFFJN1ZPc9IBrAFBVV95cUxQc0h6VXY4UmFXN2E1UkVhcGs0RldNQ3Q3T1hLRlVPTWY4dC1idDhYcXhMWV9nZm9zZ2NBZkRLT2RPaXpreW0zdmhObU5jLVRvTnVSVGJWckdkLUVhTUhMbW9UbEZ0NDljeWNrT3RWang1R2J6Y3Y4N21Yd1VQLTcySHhOQklLNk5aM1Rjb214dlFIek1xVnNSU2Y2RElWbVdIZ3h4X1dpUEwzM0VX?oc=5",
-          "published_at": "2026-12-18T23:25:18+00:00",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbkFyYW5SMklaMHRhWUJYTjlOQUNFVzdwMEc1d3NhRlczaTRCbEN0ZnB0YkNXRHFjTzRZT29ZYUxVOVRyX3A4SW03aHRCSTRXekxkOEVBOXNXRWhlelVjeW9kZ0h4cU5nNDBMb1hLeEJ0bGl1bjlVVW4zVzRvS05kT2x0aWIxdmxTT1ZyR1J0OThFWUZRZVJ5StIBngFBVV95cUxOcUJHM3YxbW5zbUp1d1g0cVlMOGZjMWdqaGdDUTJpOUc3c2QyT2Rxak9aMERzWE9pTFFvVVpWeDhpZnRYdnNmVGgxMzlIV0dWaXByLUhEbndrckFFNXJYamRlSVAwSk92YWdoXzR0VVgwZ2JBOVM2bXhoLXBCeExnNXRUelJrWWZoUk03dDhBaTNUZ09KWGVwZmJIZ1FyZw?oc=5",
+          "published_at": "2026-12-17T14:30:55+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5",
-      "first_reported_at": "2026-12-19T14:04:00+00:00",
-      "update_count": 3,
-      "updated": true,
+      "lead_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56R2p0NmJjS3VXZkhwdmY2azFRZDgtUFFSaFk5R09LdU1iWnQxUjFqaHVWQnZJR2xTSzd4MnJlLWlWeXg2NjVETVpIWGwybkFPOGd1LTcwY2o?oc=5",
+      "first_reported_at": "2026-12-17T14:30:55+00:00",
+      "update_count": 0,
+      "updated": false,
       "coverage_history": [
         {
+          "at": "2026-12-19T11:55:11.775471+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-19T12:47:27.151732+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-19T13:42:12.103503+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-19T14:37:12.632695+00:00",
+          "source_count": 3
+        },
+        {
           "at": "2026-12-19T15:32:28.830780+00:00",
-          "source_count": 2
+          "source_count": 3
         },
         {
           "at": "2026-12-19T16:27:45.393801+00:00",
-          "source_count": 2
+          "source_count": 3
         },
         {
           "at": "2026-12-19T16:56:58.647454+00:00",
-          "source_count": 2
+          "source_count": 3
         },
         {
           "at": "2026-12-19T17:52:10.094591+00:00",
-          "source_count": 2
+          "source_count": 3
         },
         {
           "at": "2026-12-19T18:47:16.048379+00:00",
@@ -1050,28 +1030,19 @@
         {
           "at": "2026-12-19T20:13:53.802456+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-19T21:07:12.390853+00:00",
+          "source_count": 3
         }
       ],
       "context": {
-        "earlier_reporting": [
-          {
-            "title": "Three Black Sea ships struck by drones, Romania says",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWhfUGFaU2Fzc1VCZTJNamp1dUlUNWJFVG12OEdJaHZQdkNSN1Y1aWs5OXcxZGt3NlJyWkpYQzM4YzdVc29vRk5kQTB2REZsN0hlRWFwTmNWWG04Z1NZempzUkxCT29lV1ZSN1ZHYjR4SjBJc1gxMGxtYkVEaHNLdVotQlFfWFYwNkhzUHNsTQ?oc=5",
-            "published_at": "2026-12-18T20:28:26+00:00"
-          },
-          {
-            "title": "Romania Says Three Cargo Ships Struck by Drones in Black Sea",
-            "source": "Bloomberg",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYjdseHNjWjhCWmFIYlZiZzN1em4tTHZ0VjZNcE85ZFdPV0x5ZmxjblFjODFZTUR3M1gxaHRNNUVPUGZCUW9Zci05ZV9fMXpCQ2xHRnFtRExjVlhJSm04NGtkTGJRU2REUDJwRDdHNlVlYnhDWHViSFh2SW9FTmZ4aVcyZmpFd052MC1LTDhBR0ZBdVlOUlVJYnFlS0FTYlAtQjdSbjBnU1I3VDNOVlVaQg?oc=5",
-            "published_at": "2026-12-19T01:43:43+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-18T20:28:26+00:00",
-        "search_query": "romanian russia black",
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "philippines sara duterte",
         "search_days": 730,
-        "searched_days": 30,
-        "search_status": "matched"
+        "searched_days": 730,
+        "search_status": "searched"
       }
     },
     {
@@ -1109,10 +1080,6 @@
       "update_count": 2,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-19T11:12:09.642922+00:00",
-          "source_count": 3
-        },
         {
           "at": "2026-12-19T11:55:11.775471+00:00",
           "source_count": 3
@@ -1156,6 +1123,10 @@
         {
           "at": "2026-12-19T20:13:53.802456+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-19T21:07:12.390853+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1187,15 +1158,15 @@
       }
     },
     {
-      "id": "d18b26cb47c9",
-      "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
-      "summary": "Saudi-led airstrikes hit sites in Yemen’s capital, Sanaa, including gas facilities, according to Houthi media.",
+      "id": "bc445e5497c1",
+      "title": "Romanian president blames Russia for drone strikes on ships in the Black Sea",
+      "summary": "Romanian president blames Russia for drone strikes on ships in the Black Sea Reuters",
       "image": "",
       "category": "Middle East",
       "importance": "Notable",
       "background_only": false,
-      "score": 40.2,
-      "published_at": "2026-12-19T17:19:35+00:00",
+      "score": 39.4,
+      "published_at": "2026-12-19T19:23:11+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -1204,50 +1175,72 @@
       "sources": [
         {
           "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o?oc=5",
-          "published_at": "2026-12-19T14:17:35+00:00",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5",
+          "published_at": "2026-12-19T13:12:12+00:00",
           "paywalled": false
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
-          "published_at": "2026-12-19T17:19:35+00:00",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcVpjaWhOd3hvN0lVRklOeG5palJiR3B0R0dsYWNqSWE3NmNpaGxoV0xZOUtPOGhQN0pWaWFZN1RBSHFmcE5Ba3RsVjY2eTZsRjVrNHNGSWhXVmstbVJSa1g4Yy11MzBha0pIX0duSVd2eW1xLWQ3eTJyZlR2a0VOTjc4M2lyamVqQmt3cGNKc1lkOUZ6eUNZSm83R3RmQms0bFFJN1ZPc9IBrAFBVV95cUxQc0h6VXY4UmFXN2E1UkVhcGs0RldNQ3Q3T1hLRlVPTWY4dC1idDhYcXhMWV9nZm9zZ2NBZkRLT2RPaXpreW0zdmhObU5jLVRvTnVSVGJWckdkLUVhTUhMbW9UbEZ0NDljeWNrT3RWang1R2J6Y3Y4N21Yd1VQLTcySHhOQklLNk5aM1Rjb214dlFIek1xVnNSU2Y2RElWbVdIZ3h4X1dpUEwzM0VX?oc=5",
+          "published_at": "2026-12-18T23:25:18+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
-      "first_reported_at": "2026-12-19T17:19:35+00:00",
-      "update_count": 0,
+      "lead_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5",
+      "first_reported_at": "2026-12-19T14:04:00+00:00",
+      "update_count": 3,
       "updated": false,
       "coverage_history": [
+        {
+          "at": "2026-12-19T15:32:28.830780+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-19T16:27:45.393801+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-19T16:56:58.647454+00:00",
+          "source_count": 2
+        },
         {
           "at": "2026-12-19T17:52:10.094591+00:00",
           "source_count": 2
         },
         {
           "at": "2026-12-19T18:47:16.048379+00:00",
-          "source_count": 2
+          "source_count": 3
         },
         {
           "at": "2026-12-19T19:42:26.515566+00:00",
-          "source_count": 2
+          "source_count": 3
         },
         {
           "at": "2026-12-19T20:13:53.802456+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-19T21:07:12.390853+00:00",
           "source_count": 2
         }
       ],
       "context": {
         "earlier_reporting": [
           {
-            "title": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMnlfRVNzY3VNNVRSRU1nUUtiTHVMZndFckN3dmYwOFAtaWhlcmRTSXRSa21jR0FmS0FqSmt6NS0zMjZWOGpnTGJtaWN6RWRkVlQxWWJ3YjZrem1EcTFraFdla0dPaFZIYWtTUmhSMnA4NXo0VVhlT0RYSUhmbmtVRlRhd2JKeHNtVmFYaDl2QWtYajJYOC1QRTFSV0hFMXg2MnJIY3JsV1BXVHRNazYyVW5uSjAydVnSAbwBQVVfeXFMTVpXbjh3ZUJpeV9fd3AtbWJoeDNrYW1xOXBTR09SMzNNR2pYbnNfYTdBY2FzR3VCVUdGVU8tbVIwNmMwVnZzZUhUMEhPV29zaVZ0bG01TjU2VzBMZ1U5WmJ6M0lFbzdjLVJlRlV0ang5ZUVRQ3pNYUotTzY5N091NjdYaFNVbUIxR1o5MjYxMjZ6WHMxSFpnT2dmMEwySC04VDU3X3YwZ09nMWZZR1A3Qlo2aWRXS3o5MmY5TGw?oc=5",
-            "published_at": "2026-12-10T08:00:00+00:00"
+            "title": "Three Black Sea ships struck by drones, Romania says",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWhfUGFaU2Fzc1VCZTJNamp1dUlUNWJFVG12OEdJaHZQdkNSN1Y1aWs5OXcxZGt3NlJyWkpYQzM4YzdVc29vRk5kQTB2REZsN0hlRWFwTmNWWG04Z1NZempzUkxCT29lV1ZSN1ZHYjR4SjBJc1gxMGxtYkVEaHNLdVotQlFfWFYwNkhzUHNsTQ?oc=5",
+            "published_at": "2026-12-18T20:28:26+00:00"
+          },
+          {
+            "title": "Romania Says Three Cargo Ships Struck by Drones in Black Sea",
+            "source": "Bloomberg",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYjdseHNjWjhCWmFIYlZiZzN1em4tTHZ0VjZNcE85ZFdPV0x5ZmxjblFjODFZTUR3M1gxaHRNNUVPUGZCUW9Zci05ZV9fMXpCQ2xHRnFtRExjVlhJSm04NGtkTGJRU2REUDJwRDdHNlVlYnhDWHViSFh2SW9FTmZ4aVcyZmpFd052MC1LTDhBR0ZBdVlOUlVJYnFlS0FTYlAtQjdSbjBnU1I3VDNOVlVaQg?oc=5",
+            "published_at": "2026-12-19T01:43:43+00:00"
           }
         ],
-        "coverage_from": "2026-12-10T08:00:00+00:00",
-        "search_query": "saudi sanaa houthis",
+        "coverage_from": "2026-12-18T20:28:26+00:00",
+        "search_query": "romanian russia black",
         "search_days": 730,
         "searched_days": 30,
         "search_status": "matched"
@@ -1288,10 +1281,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-19T11:12:09.642922+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-19T11:55:11.775471+00:00",
           "source_count": 2
         },
@@ -1333,6 +1322,10 @@
         },
         {
           "at": "2026-12-19T20:13:53.802456+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-19T21:07:12.390853+00:00",
           "source_count": 2
         }
       ],
@@ -1381,10 +1374,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-19T11:12:09.642922+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-19T11:55:11.775471+00:00",
           "source_count": 1
         },
@@ -1426,6 +1415,10 @@
         },
         {
           "at": "2026-12-19T20:13:53.802456+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T21:07:12.390853+00:00",
           "source_count": 1
         }
       ],
@@ -1466,10 +1459,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-19T11:12:09.642922+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-19T11:55:11.775471+00:00",
           "source_count": 1
         },
@@ -1511,6 +1500,10 @@
         },
         {
           "at": "2026-12-19T20:13:53.802456+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T21:07:12.390853+00:00",
           "source_count": 1
         }
       ],
@@ -1571,10 +1564,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-19T11:12:09.642922+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-19T11:55:11.775471+00:00",
           "source_count": 1
         },
@@ -1617,6 +1606,10 @@
         {
           "at": "2026-12-19T20:13:53.802456+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-19T21:07:12.390853+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1650,28 +1643,22 @@
       "published_at": "2026-12-13T12:25:50+00:00"
     },
     {
+      "title": "India coal mine explosion kills 2 people and leaves at least 53 workers trapped",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVnJCUUczZXJKZHgxSmpqaTNZMjVheUtHSEp0MGhKMnRXY0xIeDQzZC1VMFVyQzRsWnNCakdyYms1QS03T2E3RTlXWHdBcWx3VDBQaU1PR3laZTJZUWtFUVlhR1hsUHRla0NrQUFRcHRmMlduTF81MElyS1pnbVZxSWlzekkwOHpISGItNFZRaHZBSUMxQjJJM0Fxeldod0pGd3k3TU9kVQ?oc=5",
+      "published_at": "2026-12-15T04:34:00+00:00"
+    },
+    {
+      "title": "Rescuers in India race to reach dozens of workers trapped underground after coal mine explosion",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWk1sZmpuLWdMV1BYZk5mTEhWX0Fla2Y1Rk5ySTF1TGdfaEtXQ2h0MmVqZmNoLURZcm9mQzllWmFEX1B5c3MxRnVpazUzU2VHSXc0QWktbERJVURTdDVIZ25KdGk5VHVaMFVPaXVUbnpnVnVHbFQ3QnRwSFFkWkx2dDh3S3U5bS1lbGQzT28yMDRyZTlzb1VyVDg2ZFA4NUJhTElZMWZn?oc=5",
+      "published_at": "2026-12-15T12:08:00+00:00"
+    },
+    {
       "title": "Sara Duterte impeachment vote: Will she survive?",
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zUDF3R29RMTQzQ1YwaTZFUDAxZUlHYWVrUFJOcnF1R0p5ZVpNY2VOS09oN2ljVUJZM3VTLXcwMmFrOWpSTUJ5My0zTWhFRk1xMXRMNGZUd3pHNUk?oc=5",
       "published_at": "2026-12-16T23:02:05+00:00"
-    },
-    {
-      "title": "Why Duterte’s Impeachment Verdict Is Pivotal for the Philippines",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUV9xTkVyQ0kyR3RDaGNRdUhUQmZQd1NKOTZyemczUkR1LUJxR2lKdzZZeUd4eWIyVTRJZ0x0bE5mYVdaMnJsbFRsMnp6UjI5SUJSY2VrRjBCOVhRQXlLc2JiZWJsV09UZGRSOXNaN3dtMDFSRFlVVGE0LUJpRlk4VHFIUE10djNPNkVSSWFLR0tTWEN5dkJmN0liSmhSSUItUVJwU3hKX0pYODJXU2JhT29HYWRBY3ZyaXc?oc=5",
-      "published_at": "2026-12-17T02:02:00+00:00"
-    },
-    {
-      "title": "Three Black Sea ships struck by drones, Romania says",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWhfUGFaU2Fzc1VCZTJNamp1dUlUNWJFVG12OEdJaHZQdkNSN1Y1aWs5OXcxZGt3NlJyWkpYQzM4YzdVc29vRk5kQTB2REZsN0hlRWFwTmNWWG04Z1NZempzUkxCT29lV1ZSN1ZHYjR4SjBJc1gxMGxtYkVEaHNLdVotQlFfWFYwNkhzUHNsTQ?oc=5",
-      "published_at": "2026-12-18T20:28:26+00:00"
-    },
-    {
-      "title": "Romania Says Three Cargo Ships Struck by Drones in Black Sea",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYjdseHNjWjhCWmFIYlZiZzN1em4tTHZ0VjZNcE85ZFdPV0x5ZmxjblFjODFZTUR3M1gxaHRNNUVPUGZCUW9Zci05ZV9fMXpCQ2xHRnFtRExjVlhJSm04NGtkTGJRU2REUDJwRDdHNlVlYnhDWHViSFh2SW9FTmZ4aVcyZmpFd052MC1LTDhBR0ZBdVlOUlVJYnFlS0FTYlAtQjdSbjBnU1I3VDNOVlVaQg?oc=5",
-      "published_at": "2026-12-19T01:43:43+00:00"
     },
     {
       "title": "Philippine Senate set to issue verdict in Sara Duterte’s impeachment trial",
@@ -1686,10 +1673,16 @@
       "published_at": "2026-12-17T09:19:00+00:00"
     },
     {
-      "title": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMnlfRVNzY3VNNVRSRU1nUUtiTHVMZndFckN3dmYwOFAtaWhlcmRTSXRSa21jR0FmS0FqSmt6NS0zMjZWOGpnTGJtaWN6RWRkVlQxWWJ3YjZrem1EcTFraFdla0dPaFZIYWtTUmhSMnA4NXo0VVhlT0RYSUhmbmtVRlRhd2JKeHNtVmFYaDl2QWtYajJYOC1QRTFSV0hFMXg2MnJIY3JsV1BXVHRNazYyVW5uSjAydVnSAbwBQVVfeXFMTVpXbjh3ZUJpeV9fd3AtbWJoeDNrYW1xOXBTR09SMzNNR2pYbnNfYTdBY2FzR3VCVUdGVU8tbVIwNmMwVnZzZUhUMEhPV29zaVZ0bG01TjU2VzBMZ1U5WmJ6M0lFbzdjLVJlRlV0ang5ZUVRQ3pNYUotTzY5N091NjdYaFNVbUIxR1o5MjYxMjZ6WHMxSFpnT2dmMEwySC04VDU3X3YwZ09nMWZZR1A3Qlo2aWRXS3o5MmY5TGw?oc=5",
-      "published_at": "2026-12-10T08:00:00+00:00"
+      "title": "Three Black Sea ships struck by drones, Romania says",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWhfUGFaU2Fzc1VCZTJNamp1dUlUNWJFVG12OEdJaHZQdkNSN1Y1aWs5OXcxZGt3NlJyWkpYQzM4YzdVc29vRk5kQTB2REZsN0hlRWFwTmNWWG04Z1NZempzUkxCT29lV1ZSN1ZHYjR4SjBJc1gxMGxtYkVEaHNLdVotQlFfWFYwNkhzUHNsTQ?oc=5",
+      "published_at": "2026-12-18T20:28:26+00:00"
+    },
+    {
+      "title": "Romania Says Three Cargo Ships Struck by Drones in Black Sea",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYjdseHNjWjhCWmFIYlZiZzN1em4tTHZ0VjZNcE85ZFdPV0x5ZmxjblFjODFZTUR3M1gxaHRNNUVPUGZCUW9Zci05ZV9fMXpCQ2xHRnFtRExjVlhJSm04NGtkTGJRU2REUDJwRDdHNlVlYnhDWHViSFh2SW9FTmZ4aVcyZmpFd052MC1LTDhBR0ZBdVlOUlVJYnFlS0FTYlAtQjdSbjBnU1I3VDNOVlVaQg?oc=5",
+      "published_at": "2026-12-19T01:43:43+00:00"
     },
     {
       "title": "Argentina's Congress scraps presidential primaries in win for Milei",
@@ -2082,6 +2075,12 @@
       "published_at": "2026-12-17T02:23:09+00:00"
     },
     {
+      "title": "Why Duterte’s Impeachment Verdict Is Pivotal for the Philippines",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUV9xTkVyQ0kyR3RDaGNRdUhUQmZQd1NKOTZyemczUkR1LUJxR2lKdzZZeUd4eWIyVTRJZ0x0bE5mYVdaMnJsbFRsMnp6UjI5SUJSY2VrRjBCOVhRQXlLc2JiZWJsV09UZGRSOXNaN3dtMDFSRFlVVGE0LUJpRlk4VHFIUE10djNPNkVSSWFLR0tTWEN5dkJmN0liSmhSSUItUVJwU3hKX0pYODJXU2JhT29HYWRBY3ZyaXc?oc=5",
+      "published_at": "2026-12-17T02:02:00+00:00"
+    },
+    {
       "title": "Why is Philippines vice-president Sara Duterte facing an impeachment vote?",
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56R2p0NmJjS3VXZkhwdmY2azFRZDgtUFFSaFk5R09LdU1iWnQxUjFqaHVWQnZJR2xTSzd4MnJlLWlWeXg2NjVETVpIWGwybkFPOGd1LTcwY2o?oc=5",
@@ -2376,12 +2375,6 @@
       "published_at": "2026-12-15T12:18:00+00:00"
     },
     {
-      "title": "Rescuers in India race to reach dozens of workers trapped underground after coal mine explosion",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWk1sZmpuLWdMV1BYZk5mTEhWX0Fla2Y1Rk5ySTF1TGdfaEtXQ2h0MmVqZmNoLURZcm9mQzllWmFEX1B5c3MxRnVpazUzU2VHSXc0QWktbERJVURTdDVIZ25KdGk5VHVaMFVPaXVUbnpnVnVHbFQ3QnRwSFFkWkx2dDh3S3U5bS1lbGQzT28yMDRyZTlzb1VyVDg2ZFA4NUJhTElZMWZn?oc=5",
-      "published_at": "2026-12-15T12:08:00+00:00"
-    },
-    {
       "title": "Tails of two planes collide on ground at New York's JFK airport; three people slightly hurt",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGdvOXJsQ3pnd0g2UzFLRVhmMERkdVNQMUFUTE9Ed1JLc2dSQ0NHc1poWWNLN2FNMmtuZmh4dkV4SGgyMlo5MU9GWkU1RGxjWUd2MUJNWWh5Q2pXVVlpVFJ2T3poMVBQZ2FscXYya09tMk1iSGpBODF2clZZY1VvR2hSa3ZaUHRINU9wT2VhekJwVVE1aDBRWjZ6emVWcTlhQk1Nd2pVcU4wX3M?oc=5",
@@ -2416,12 +2409,6 @@
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss",
       "published_at": "2026-12-15T04:58:19+00:00"
-    },
-    {
-      "title": "India coal mine explosion kills 2 people and leaves at least 53 workers trapped",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVnJCUUczZXJKZHgxSmpqaTNZMjVheUtHSEp0MGhKMnRXY0xIeDQzZC1VMFVyQzRsWnNCakdyYms1QS03T2E3RTlXWHdBcWx3VDBQaU1PR3laZTJZUWtFUVlhR1hsUHRla0NrQUFRcHRmMlduTF81MElyS1pnbVZxSWlzekkwOHpISGItNFZRaHZBSUMxQjJJM0Fxeldod0pGd3k3TU9kVQ?oc=5",
-      "published_at": "2026-12-15T04:34:00+00:00"
     },
     {
       "title": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
@@ -2962,6 +2949,12 @@
       "source": "Bloomberg Government News",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNXpScHRTVlN2ZGZQbHVva3FlM19RZFRjNWlJc1I1QS1xSHNsc0FTTEE5TUstZEVrYnhjeHp1Q05WZjVMR2pNVjVuZ1NieWF4Rzk3WVlnekMtTDBMUy1EWmU1dEdVaFZhQzBWY1Izc3JCTXpBdTVVZXNUQTZab3dVUzB3d1lvaFR5WTNDa1Y5M0JZejVLNTV3MlJhVVN4aXY1N3YteURJRXRYR3g0TFI3bw?oc=5",
       "published_at": "2026-12-10T10:00:00+00:00"
+    },
+    {
+      "title": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMnlfRVNzY3VNNVRSRU1nUUtiTHVMZndFckN3dmYwOFAtaWhlcmRTSXRSa21jR0FmS0FqSmt6NS0zMjZWOGpnTGJtaWN6RWRkVlQxWWJ3YjZrem1EcTFraFdla0dPaFZIYWtTUmhSMnA4NXo0VVhlT0RYSUhmbmtVRlRhd2JKeHNtVmFYaDl2QWtYajJYOC1QRTFSV0hFMXg2MnJIY3JsV1BXVHRNazYyVW5uSjAydVnSAbwBQVVfeXFMTVpXbjh3ZUJpeV9fd3AtbWJoeDNrYW1xOXBTR09SMzNNR2pYbnNfYTdBY2FzR3VCVUdGVU8tbVIwNmMwVnZzZUhUMEhPV29zaVZ0bG01TjU2VzBMZ1U5WmJ6M0lFbzdjLVJlRlV0ang5ZUVRQ3pNYUotTzY5N091NjdYaFNVbUIxR1o5MjYxMjZ6WHMxSFpnT2dmMEwySC04VDU3X3YwZ09nMWZZR1A3Qlo2aWRXS3o5MmY5TGw?oc=5",
+      "published_at": "2026-12-10T08:00:00+00:00"
     },
     {
       "title": "House Passes Shutdown Stopgap While Iran War Fight Stalls Senate",
@@ -4633,6 +4626,15 @@
     }
   ],
   "context_checks": {
+    "4b6149be48e7": {
+      "version": 4,
+      "query": "russian explosion fire",
+      "at": "2026-12-19T21:07:12.390853+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
     "69c5044cd387": {
       "version": 4,
       "query": "general motors raytheon",
@@ -4965,15 +4967,6 @@
       "matched": true,
       "exhausted": false,
       "searched_days": 30
-    },
-    "4b6149be48e7": {
-      "version": 4,
-      "query": "russian explosion fire",
-      "at": "2026-12-18T18:47:18.174839+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
     },
     "6304a0635277": {
       "version": 4,
