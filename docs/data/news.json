@@ -1,91 +1,7 @@
 {
-  "generated_at": "2026-12-19T07:32:37.543321+00:00",
+  "generated_at": "2026-12-19T08:27:20.937301+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
-    {
-      "id": "6c4874129dd4",
-      "title": "Second Google engineer resigns publicly amid AI concerns",
-      "summary": "Second Google engineer resigns publicly amid AI concerns AP News",
-      "image": "",
-      "category": "Tech",
-      "importance": "Major",
-      "background_only": false,
-      "score": 69.9,
-      "published_at": "2026-12-19T06:50:50+00:00",
-      "source_count": 5,
-      "reasons": [
-        "high-impact event",
-        "frontier AI safety development",
-        "rapid coverage growth"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
-          "published_at": "2026-12-19T01:56:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "ETV Bharat",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUVZZamVCX0V1WHVzRFRQcWhXcWwtUElvN2J0VFJmanBPQWdNOFNvQk5zbUJTeXRNekl1ZGx3cGhsT1BqOEZPYnFoRktiOWR3U3I0cHRCYnpZN09HVnQ5NUhnNXo1TEYxLVc5WW5JeFdGZzh0S1RRVDhTY1BvUmxmQTZYeEMxNEViZzN1bmY4VkhLS1BnaS1QUGRfNm5sRW9lTWVwdERDaUZQS3gzSDNCbkFMS2pzTDdaTDdUN0R4Qy0wY0JYcXFhbkVxcXNzRVJSSUJocGFR0gHbAUFVX3lxTFBzQUxhcDdJZUNKT1R5ZlBEWjQyR3d5eGNvYU1mMzJNM1RXSVhVYVdFQ2ptbUZ4UXBIb3VaWldqNWlCQmhWLW90SVJ5QUtnVTltS29nbHQ4RDNfdEpfeEM4bzV1amR2dmNaS3BtdXotMlB2YldyOW5EMXhVVnNna2hOQWFsbldOeTJRaEg4QlNLUFFLbTlGeHFmbWduZ3FSdWhJMEZqWlhwcjhiLVlSVlY0TDE4eFYtZ2NfU2FQM0xyb2NEeV9LUUttTHdzZXJ3bnNMaVZNQzdVRExWUQ?oc=5",
-          "published_at": "2026-12-19T06:50:50+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Deccan Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUFdyQl9OR09pR21EakIzTWsyWTZLM0Q2Zm12YXFyXzN2RmpXUmZWM1NTbnJ6VVJ3MGJ6MnBPd2pBYkZXbWVyaHFBR3dva3ZYUHF1Yllvd2dKWWQ2dXNVUHU5enVpeEdURnZYV3hnRHhXVmhkSlp6d1Z5b1FNUzBldDJQbUx5eGJpaHY1eEFFLW1zckFEMEZHWUUwWUZFR3FJb3J0RzZKNldQZ3VFWnVRNE94WVZoU1ZjX2ZwOS0wSVBiY3E4UEdPMVd3bVRneWlt0gHWAUFVX3lxTFBzTFlzaF9TSDI3SWFOdHd2bmg2b1N1S3EtTHVaR19mUG9JNVIzS3pMNXFHQnk5YjlGYk5UT1U1RFEzNVA4LWVYaGNqcHkxaGZ5T0NpWG56cXNSUVk3YmZBS0c2UTI2aUxvd0xYSUZvOFRNb3JPT3hkVy1vWmI2V0ZlZVFjTWFSaHhXa0VUSm5zdGJfS2w3aTFtS1RPcVducEVpSWZfSDQwVjllbS1EUXo3WWFkbnBrVzl0eFhmaV9JYWhHQmpYN0FZSVhZZUt2QTl4dUcxNmc?oc=5",
-          "published_at": "2026-12-19T06:22:02+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQjRCeHM1VmxiU1JfU0kwNEkzOHIzM09xcWEzWDNVMkpFcTJKN2pGZ0pfM3BaX1F1bWRKWDAxX3dXWDU4UFVUOGtkd05qN3ctRjVhcS1VVG5nRTNiNzZJRnhLcFFFeldTNTFsR2xpcW1GTkltSjVSeEJjTG9hQURfaVpKcEdnQnZrT0lpRXFOR0s1aFRYR0Y2OC1ZTlRXY3ZYNTI1dGRFdFBWZUo3YjlScEZkeXI5Y3NzR2NkaVpzME94RW5fc1VFMy03Y0xLUVlFYy1MWEdyeFdON0RRU3NxczUyVQ?oc=5",
-          "published_at": "2026-12-19T02:18:58+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "KarloBag.eu",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYi13RHFCeUN1LVM0SXFfaW9TTmc4RDkxdkxsOFNMU1lacjJtWEZXc0l6QlUxYmpqcXNNTklJWlktc29jOEN5dW9YVnNBME42NkNZVjJFZDhVYS1FRGtmV1QzS0xJRlZlUzhOMDBXYnVwdUdrdG54cGg5Q0lGU1hxUTVZNS16eENPRzZDVWY5VXlrYnBsUmJPYXFJY1lqTWxFV3FEOEVLSzJjVjd3UzZLVVFNa2FoVHNZc25hZHpR?oc=5",
-          "published_at": "2026-12-18T21:53:50+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
-      "first_reported_at": "2026-12-19T04:16:30+00:00",
-      "update_count": 3,
-      "updated": true,
-      "coverage_momentum": {
-        "new_sources": 4,
-        "hours": 2.58,
-        "bonus": 8.0
-      },
-      "coverage_history": [
-        {
-          "at": "2026-12-19T04:57:52.512321+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-19T05:42:13.757649+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-19T06:37:54.884547+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-19T07:32:37.543321+00:00",
-          "source_count": 5
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "second google ai resignation",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
     {
       "id": "a3a823b8d744",
       "title": "18 dead, dozens missing in Indian coal mine explosion after toxic gas warnings",
@@ -130,6 +46,10 @@
         {
           "at": "2026-12-19T07:32:37.543321+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-19T08:27:20.937301+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -158,7 +78,7 @@
       "background_only": false,
       "score": 68.9,
       "published_at": "2026-12-18T17:15:32+00:00",
-      "source_count": 5,
+      "source_count": 4,
       "reasons": [
         "high-impact event",
         "large transaction",
@@ -181,12 +101,6 @@
           "name": "Türkiye Today",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT2Fxa0YzYTdacEtRRVoybWJ3SWVadWcwcnZGU1U2QVM2XzItcW5XQTU2YTRaWmVsY1gzaUFRNlZsMjItN2M4TmZkRnpRa1BWNm1EZXRsZ2hIMGV1dHkzYVpSc0ZnRFlOaGxqdkkzWGZzZDMtdW1BMzhuS1dCMkkwS3NacWswamNhMTJTejFpYXFJSHVsXzZiMVBHT1ZrdmtzZXdtRXp0LXpVd0g3YjM1b25CelJsMnhVQi1v?oc=5",
           "published_at": "2026-12-17T17:11:24+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "NewsCord",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdmNTV0sydHlDTEdSYUc4R3lWaTJIb2F1VGlRMzh4TkxDUW1Mdnl3NGw4dUtBSjF3a0F1YU5UZi1WSmw0TlpkUmpMQXZFaDRyMG03VjRyVlVEZ05lOURwZnBHSVlGNUNBeE5ISzRxaFByc0hzNTc4Vk1FSDNrbmJmZk5jWHdsUm5TeXRjVlRoRm4ycFhvRWl5ekhSZkxzT2tqZ2Zic1A1X2VaZm1rTVp4UU5kR3JMT1g2aXkyXzhSMFU0OWdFTHpabWhQaXhvNDNxTXJ0aw?oc=5",
-          "published_at": "2026-12-17T16:35:34+00:00",
           "paywalled": false
         },
         {
@@ -216,12 +130,104 @@
         {
           "at": "2026-12-19T07:32:37.543321+00:00",
           "source_count": 5
+        },
+        {
+          "at": "2026-12-19T08:27:20.937301+00:00",
+          "source_count": 4
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "germany israel signs",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "6c4874129dd4",
+      "title": "Second Google engineer resigns publicly amid AI concerns",
+      "summary": "Second Google engineer resigns publicly amid AI concerns AP News",
+      "image": "",
+      "category": "Tech",
+      "importance": "Major",
+      "background_only": false,
+      "score": 67.9,
+      "published_at": "2026-12-19T07:02:00+00:00",
+      "source_count": 5,
+      "reasons": [
+        "high-impact event",
+        "frontier AI safety development",
+        "rapid coverage growth"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
+          "published_at": "2026-12-19T07:02:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "ETV Bharat",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUVZZamVCX0V1WHVzRFRQcWhXcWwtUElvN2J0VFJmanBPQWdNOFNvQk5zbUJTeXRNekl1ZGx3cGhsT1BqOEZPYnFoRktiOWR3U3I0cHRCYnpZN09HVnQ5NUhnNXo1TEYxLVc5WW5JeFdGZzh0S1RRVDhTY1BvUmxmQTZYeEMxNEViZzN1bmY4VkhLS1BnaS1QUGRfNm5sRW9lTWVwdERDaUZQS3gzSDNCbkFMS2pzTDdaTDdUN0R4Qy0wY0JYcXFhbkVxcXNzRVJSSUJocGFR0gHbAUFVX3lxTFBzQUxhcDdJZUNKT1R5ZlBEWjQyR3d5eGNvYU1mMzJNM1RXSVhVYVdFQ2ptbUZ4UXBIb3VaWldqNWlCQmhWLW90SVJ5QUtnVTltS29nbHQ4RDNfdEpfeEM4bzV1amR2dmNaS3BtdXotMlB2YldyOW5EMXhVVnNna2hOQWFsbldOeTJRaEg4QlNLUFFLbTlGeHFmbWduZ3FSdWhJMEZqWlhwcjhiLVlSVlY0TDE4eFYtZ2NfU2FQM0xyb2NEeV9LUUttTHdzZXJ3bnNMaVZNQzdVRExWUQ?oc=5",
+          "published_at": "2026-12-19T06:50:50+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Devdiscourse",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdzhUSDZpbGJDVXhaQUpXNFZOaGFxdjlFdHVSOVdGaEdzOUVOTEsxWFVwazk4WlhhREdSRlpHVEsyc0pkOHFyVF9VOFJxVklCcVRNamxGTXZ6ZHBlR0YwZ1dtcFh1dDBXYllWVWh3YTJva1pKbjlibHhLLVVHRDlkX2NURm9jSU10T2pNSWRKTVgwbUdvcFE4UVhzMlV2MUJtUTBrSkx3YXJuakFRVzl2bVZMOHdnS1diWFdtN3A2VWF3bEotb0sxZnJKRGVtMjRpU1BZd9IB2gFBVV95cUxOSGtJYWlhVFg4Q3NtMTc1c1o2ZVRySUhpNlFzMGNaY0RHSWxuLWF5anNPUzI5QzFCX3BlYjhWZElKQ2hzZnBCcFRjaEtjQ2szZ2lHa2NITE13YVJ4V1J6Y0pwU3ZPbGVvbUQ1b0RuTTYxYUFaQi1sOFloQWNrT043WXhsbmlhYjVhMlJWUzBLcmRCWTctZE4wd1ZOd0d2VkZ0eFZpNzItR3pjQmtFekNvQTI4MGNsUXlka2s5bUQ5V0Z5X2JJcDBUbjhHZUI4V0l5OUJTMXAwRUI5QQ?oc=5",
+          "published_at": "2026-12-19T05:42:57+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQjRCeHM1VmxiU1JfU0kwNEkzOHIzM09xcWEzWDNVMkpFcTJKN2pGZ0pfM3BaX1F1bWRKWDAxX3dXWDU4UFVUOGtkd05qN3ctRjVhcS1VVG5nRTNiNzZJRnhLcFFFeldTNTFsR2xpcW1GTkltSjVSeEJjTG9hQURfaVpKcEdnQnZrT0lpRXFOR0s1aFRYR0Y2OC1ZTlRXY3ZYNTI1dGRFdFBWZUo3YjlScEZkeXI5Y3NzR2NkaVpzME94RW5fc1VFMy03Y0xLUVlFYy1MWEdyeFdON0RRU3NxczUyVQ?oc=5",
+          "published_at": "2026-12-19T02:18:58+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "KarloBag.eu",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYi13RHFCeUN1LVM0SXFfaW9TTmc4RDkxdkxsOFNMU1lacjJtWEZXc0l6QlUxYmpqcXNNTklJWlktc29jOEN5dW9YVnNBME42NkNZVjJFZDhVYS1FRGtmV1QzS0xJRlZlUzhOMDBXYnVwdUdrdG54cGg5Q0lGU1hxUTVZNS16eENPRzZDVWY5VXlrYnBsUmJPYXFJY1lqTWxFV3FEOEVLSzJjVjd3UzZLVVFNa2FoVHNZc25hZHpR?oc=5",
+          "published_at": "2026-12-18T21:53:50+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
+      "first_reported_at": "2026-12-19T04:16:30+00:00",
+      "update_count": 4,
+      "updated": true,
+      "coverage_momentum": {
+        "new_sources": 2,
+        "hours": 2.75,
+        "bonus": 6.0
+      },
+      "coverage_history": [
+        {
+          "at": "2026-12-19T04:57:52.512321+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T05:42:13.757649+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-19T06:37:54.884547+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-19T07:32:37.543321+00:00",
+          "source_count": 5
+        },
+        {
+          "at": "2026-12-19T08:27:20.937301+00:00",
+          "source_count": 5
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "second google ai resignation",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -270,6 +276,10 @@
         },
         {
           "at": "2026-12-19T07:32:37.543321+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T08:27:20.937301+00:00",
           "source_count": 1
         }
       ],
@@ -348,6 +358,10 @@
         {
           "at": "2026-12-19T07:32:37.543321+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-19T08:27:20.937301+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -390,6 +404,10 @@
         {
           "at": "2026-12-19T07:32:37.543321+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-19T08:27:20.937301+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -410,7 +428,7 @@
       "importance": "Major",
       "background_only": false,
       "score": 57.0,
-      "published_at": "2026-12-19T02:46:00+00:00",
+      "published_at": "2026-12-19T08:01:10+00:00",
       "source_count": 1,
       "reasons": [
         "reported fatalities",
@@ -426,8 +444,8 @@
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN0JRTl9TYjlSOUdmLXp0Nmd6N2gyVnpXcllCbndyR3RlRmVtZmhJM3lHS2VWNzlIdURlNkZQVXJWX0lPaTRMajJ5SkVyUjJGQmd1NERiQ2YzZnJFcTlhR0xFMjltTXRhNExFSEV0RFNTaUNMcnY1Z2M4eFFnSVl3OXF5MEJkYkRnR2dFaHAzVXNRRlVsRG1EN1BJQy1fQk9kRF9tdm0zNnNFZ2lORGhB?oc=5",
       "first_reported_at": "2026-12-19T02:46:00+00:00",
-      "update_count": 0,
-      "updated": false,
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-19T04:57:52.512321+00:00",
@@ -443,6 +461,10 @@
         },
         {
           "at": "2026-12-19T07:32:37.543321+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T08:27:20.937301+00:00",
           "source_count": 1
         }
       ],
@@ -517,6 +539,10 @@
         {
           "at": "2026-12-19T07:32:37.543321+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-19T08:27:20.937301+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -524,7 +550,7 @@
         "coverage_from": null,
         "search_query": "google ai chernobyl safety",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -562,6 +588,10 @@
         },
         {
           "at": "2026-12-19T07:32:37.543321+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T08:27:20.937301+00:00",
           "source_count": 1
         }
       ],
@@ -617,6 +647,10 @@
         {
           "at": "2026-12-19T07:32:37.543321+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-19T08:27:20.937301+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -670,6 +704,10 @@
         },
         {
           "at": "2026-12-19T07:32:37.543321+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T08:27:20.937301+00:00",
           "source_count": 1
         }
       ],
@@ -725,6 +763,10 @@
         {
           "at": "2026-12-19T07:32:37.543321+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-19T08:27:20.937301+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -753,6 +795,48 @@
         "search_days": 730,
         "searched_days": 30,
         "search_status": "matched"
+      }
+    },
+    {
+      "id": "db1c7bcaa121",
+      "title": "8 dead, including 2 children, after building collapses in Brooklyn, New York - ABC News",
+      "summary": "8 dead, including 2 children, after building collapses in Brooklyn, New York ABC News - Breaking News, Latest News and Videos",
+      "image": "",
+      "category": "US/Canada",
+      "importance": "Major",
+      "background_only": false,
+      "score": 46.4,
+      "published_at": "2026-12-18T07:02:30+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdEhCWmZSQ1V3UmRDMV8yRG40V2RuQXAzZThVS3Z5OTFTdjNzMEpISW40Z20yT3hqZ1M1c05OUTZNTVpkV1Ywd2d1eGo2aWlvM3lhRHotNk1SRnZvU0VlUGNjNmQwNTYzM1RPVnVaTDUtYk1NZUVISmVKSDhaMzBPYnFSSWo1UDZ1Y29wd3NUSlNQMWtMZGF2eGZIQWxqN3Awb2c5YlR3WEsxQdIBrwFBVV95cUxOSFhfOVd3aXI3WW1pSnRJdkI1WUtpNzljTFFIWlhOODByS3BXZGFJbHFHSHlpdDh6eVZlZFJsdkNuWUw2NHNOR2VRUVZwV21UQUd5ZnYybWRjWTREVUdqRkZNRk9Pc0xVLWp2dG5Tb21paUlSQUpHbTIzZ3QxaEQ5WGc5dkJlODFxaGNoem9OUzBrNzVIMzJYSmdHN0pBYlpPOXdvLWU5bkdmcnFfWlVz?oc=5",
+          "published_at": "2026-12-18T07:02:30+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdEhCWmZSQ1V3UmRDMV8yRG40V2RuQXAzZThVS3Z5OTFTdjNzMEpISW40Z20yT3hqZ1M1c05OUTZNTVpkV1Ywd2d1eGo2aWlvM3lhRHotNk1SRnZvU0VlUGNjNmQwNTYzM1RPVnVaTDUtYk1NZUVISmVKSDhaMzBPYnFSSWo1UDZ1Y29wd3NUSlNQMWtMZGF2eGZIQWxqN3Awb2c5YlR3WEsxQdIBrwFBVV95cUxOSFhfOVd3aXI3WW1pSnRJdkI1WUtpNzljTFFIWlhOODByS3BXZGFJbHFHSHlpdDh6eVZlZFJsdkNuWUw2NHNOR2VRUVZwV21UQUd5ZnYybWRjWTREVUdqRkZNRk9Pc0xVLWp2dG5Tb21paUlSQUpHbTIzZ3QxaEQ5WGc5dkJlODFxaGNoem9OUzBrNzVIMzJYSmdHN0pBYlpPOXdvLWU5bkdmcnFfWlVz?oc=5",
+      "first_reported_at": "2026-12-18T07:02:30+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-19T08:27:20.937301+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "brooklyn york dead",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
       }
     },
     {
@@ -797,6 +881,10 @@
         },
         {
           "at": "2026-12-19T07:32:37.543321+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T08:27:20.937301+00:00",
           "source_count": 1
         }
       ],
@@ -858,6 +946,10 @@
         {
           "at": "2026-12-19T07:32:37.543321+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-19T08:27:20.937301+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -911,6 +1003,10 @@
         },
         {
           "at": "2026-12-19T07:32:37.543321+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T08:27:20.937301+00:00",
           "source_count": 1
         }
       ],
@@ -985,6 +1081,10 @@
         {
           "at": "2026-12-19T07:32:37.543321+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-19T08:27:20.937301+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -1044,6 +1144,10 @@
         },
         {
           "at": "2026-12-19T07:32:37.543321+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-19T08:27:20.937301+00:00",
           "source_count": 2
         }
       ],
@@ -1105,6 +1209,10 @@
         {
           "at": "2026-12-19T07:32:37.543321+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-19T08:27:20.937301+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1160,6 +1268,10 @@
         {
           "at": "2026-12-19T07:32:37.543321+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-19T08:27:20.937301+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1167,7 +1279,7 @@
         "coverage_from": null,
         "search_query": "cambridge investigation chancellor",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -1244,6 +1356,10 @@
         {
           "at": "2026-12-19T07:32:37.543321+00:00",
           "source_count": 6
+        },
+        {
+          "at": "2026-12-19T08:27:20.937301+00:00",
+          "source_count": 6
         }
       ],
       "context": {
@@ -1319,6 +1435,10 @@
         {
           "at": "2026-12-19T07:32:37.543321+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-19T08:27:20.937301+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1371,6 +1491,10 @@
         },
         {
           "at": "2026-12-19T07:32:37.543321+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T08:27:20.937301+00:00",
           "source_count": 1
         }
       ],
@@ -1451,6 +1575,10 @@
         {
           "at": "2026-12-19T07:32:37.543321+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-19T08:27:20.937301+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1490,10 +1618,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-18T22:58:00.749817+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-18T23:00:37.805976+00:00",
           "source_count": 1
@@ -1537,6 +1661,10 @@
         {
           "at": "2026-12-19T07:32:37.543321+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-19T08:27:20.937301+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1545,6 +1673,48 @@
         "search_query": "sus kuttar tilsvarande",
         "search_days": 730,
         "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "410e55958323",
+      "title": "Contact information to all Diplomatic Missions accredited to Norway",
+      "summary": "Contact information to all Diplomatic Missions accredited to Norway Regjeringen.no",
+      "image": "",
+      "category": "Norway",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 36.3,
+      "published_at": "2026-12-16T10:31:49+00:00",
+      "source_count": 1,
+      "reasons": [
+        "significant public impact",
+        "Norway/local relevance"
+      ],
+      "sources": [
+        {
+          "name": "Regjeringen.no",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONThKc1BDSUpFc0w0SndYMTFLQWk5b05OZ01fV0lCMFFzQlE5bW1WbWZaOFI2NFEwYnZZQlNPRTl6VHRlMXNRcHdPU2hIVE9ObFhWREFLWU5BWmttREVIVkNXemlXSDBiczhnaUdDeTdPc0Q2Zk5OV25FMklJbEIzWTIxMU1GVGVMNnZjNElCOTNLOFJvdGk4RElGb3lMQVduMDRzOTZKVGRiTTQ1Q20xU09xUHZMUXNsMWpEMXpFV25id25vTXlZS0dMTndUYUFWOTNjVjl0LUs0RUhZODdJ?oc=5",
+          "published_at": "2026-12-16T10:31:49+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONThKc1BDSUpFc0w0SndYMTFLQWk5b05OZ01fV0lCMFFzQlE5bW1WbWZaOFI2NFEwYnZZQlNPRTl6VHRlMXNRcHdPU2hIVE9ObFhWREFLWU5BWmttREVIVkNXemlXSDBiczhnaUdDeTdPc0Q2Zk5OV25FMklJbEIzWTIxMU1GVGVMNnZjNElCOTNLOFJvdGk4RElGb3lMQVduMDRzOTZKVGRiTTQ1Q20xU09xUHZMUXNsMWpEMXpFV25id25vTXlZS0dMTndUYUFWOTNjVjl0LUs0RUhZODdJ?oc=5",
+      "first_reported_at": "2026-12-16T10:31:49+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-19T08:27:20.937301+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "contact diplomatic missions",
+        "search_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
       }
     }
@@ -1642,6 +1812,12 @@
       "published_at": "2026-12-16T16:30:42+00:00"
     },
     {
+      "title": "Second Google engineer resigns publicly amid AI concerns",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
+      "published_at": "2026-12-19T07:02:00+00:00"
+    },
+    {
       "title": "Hopes fade for survivors of India coal mine blast with 42 dead",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjM5d2pZa2EzMGx0LXdJM3BtUHpJT1A1YkpIMnU3ajNnTWFnOVdtRjVnWXBBbDc0RTRkVHFaR3dqQ21NOVZfUEZ4QkNHeE5WQlMzblVSc1NQMTZlWUJkbDZFbWhHTTN6eGdJX0NLbjdoQmxxQ083SDdBR0Vhc21pTW5xaDBmZFU4MDUxQmJoWHh1a3did3lOWGNiXzZ1T2dLUmpMVjBR?oc=5",
@@ -1664,12 +1840,6 @@
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3Q29Gc2s2ME1maVcwTnNNNkFnOEJiRHJTOUlBTG5HTmtHMWVoeXRKZ3o3SEdub0tfdHhsNU1OYjEzZEM5ajF1Z1VKWjNXVEg3OWVWaE5HUHBkRTQ?oc=5",
       "published_at": "2026-12-19T03:02:12+00:00"
-    },
-    {
-      "title": "Second Google engineer resigns publicly amid AI concerns",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
-      "published_at": "2026-12-19T01:56:00+00:00"
     },
     {
       "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
@@ -2084,6 +2254,12 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOUVJQlFMX0E4MGZudnB5UV9WRXY5Yk5YSEF4UFVNOE9CaFVJS3RxU0NOOEVBcGFLbnNuenRlTXNsUFJOMGF1elpXaDc1NjJBRjY4eWVZXzVfSk5RMzAzVmo1b3IwTkhGdndPYjhkU2tYdGtfdDBrU2N6Q3dYZVVGb0NvaHFpSEN1ODZ3ZzJkU0ZaVTVBWHpfQ0RjQmdVd3dTMzJnNWQ4ME1VX256ckZSRERNQ05hUDFaWlk3UE5PUTZxSk1NeW1BdTJoNHdPZlFLTVVkMA?oc=5",
       "published_at": "2026-12-16T14:07:15+00:00"
+    },
+    {
+      "title": "Contact information to all Diplomatic Missions accredited to Norway",
+      "source": "Regjeringen.no",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONThKc1BDSUpFc0w0SndYMTFLQWk5b05OZ01fV0lCMFFzQlE5bW1WbWZaOFI2NFEwYnZZQlNPRTl6VHRlMXNRcHdPU2hIVE9ObFhWREFLWU5BWmttREVIVkNXemlXSDBiczhnaUdDeTdPc0Q2Zk5OV25FMklJbEIzWTIxMU1GVGVMNnZjNElCOTNLOFJvdGk4RElGb3lMQVduMDRzOTZKVGRiTTQ1Q20xU09xUHZMUXNsMWpEMXpFV25id25vTXlZS0dMTndUYUFWOTNjVjl0LUs0RUhZODdJ?oc=5",
+      "published_at": "2026-12-16T10:31:49+00:00"
     },
     {
       "title": "Allstate investigates AI-driven cyberattacks, sees no material financial impact",
@@ -4544,15 +4720,45 @@
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONXBzOTJtWGpkVjJSZU9oc0JzNmtzcllfWG52RVNWbi1mQXV2MDJmWlY2ZUhtUzNvS1RYSTlIY2lNa1kwQ1AxaUR1M1dUTVBzdTFRRndOUjd6YWp6T3pNQVBDZGpPa2tLZ1B1Q2szeVREd1d1LS1TWHdjRldHUnFSeW9URQ?oc=5",
       "published_at": "2026-11-30T07:19:00+00:00"
-    },
-    {
-      "title": "Nigeria's Dangote oil refinery raises $2 billion in Africa's biggest IPO",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOVZuZVJxSVd4SkhOdEpXTFR6OV9kVDJYOGpmdkxvY2NXVWZrUV9GYy1POTh5RXlxRkRsMGtCaGxLRkEzaXBiV3ZqdEpxOElLMEhzZDBDRElxa3pONF9jV0RYU214QW5CZEo4TnNkNTVpVWZsUkpvQXRFOHpzRUZZdGhDWHdyN0o2SkxkNU9FR0tnWkxvbXNCcm1iQUFaazEtSjhaUlItY1ViOG5mbGJDVDV2RXhJeGFJ?oc=5",
-      "published_at": "2026-11-30T06:45:00+00:00"
     }
   ],
   "context_checks": {
+    "eee3a395da03": {
+      "version": 4,
+      "query": "google ai chernobyl safety",
+      "at": "2026-12-19T08:27:20.937301+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "0696138a46bd": {
+      "version": 4,
+      "query": "cambridge investigation chancellor",
+      "at": "2026-12-19T08:27:20.937301+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "db1c7bcaa121": {
+      "version": 4,
+      "query": "brooklyn york dead",
+      "at": "2026-12-19T08:27:20.937301+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "410e55958323": {
+      "version": 4,
+      "query": "contact diplomatic missions",
+      "at": "2026-12-19T08:27:20.937301+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
     "e51d624e3c7d": {
       "version": 4,
       "query": "un appoint caretaker",
@@ -4561,15 +4767,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "eee3a395da03": {
-      "version": 4,
-      "query": "google ai chernobyl safety",
-      "at": "2026-12-19T07:32:37.543321+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 365
     },
     "49d8c2143849": {
       "version": 4,
@@ -4588,15 +4785,6 @@
       "matched": true,
       "exhausted": false,
       "searched_days": 30
-    },
-    "0696138a46bd": {
-      "version": 4,
-      "query": "cambridge investigation chancellor",
-      "at": "2026-12-19T07:32:37.543321+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
     },
     "6c4874129dd4": {
       "version": 4,
@@ -4993,15 +5181,6 @@
       "matched": true,
       "exhausted": false,
       "searched_days": 30
-    },
-    "db1c7bcaa121": {
-      "version": 4,
-      "query": "brooklyn york dead",
-      "at": "2026-12-18T04:27:22.619692+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
     },
     "ed712448c31b": {
       "version": 4,
@@ -9039,15 +9218,6 @@
       "version": 4,
       "query": "ebola congo outbreak",
       "at": "2026-11-28T23:57:03.973333+00:00",
-      "stage": 0,
-      "matched": true,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "0a08470f8e23": {
-      "version": 4,
-      "query": "giza cairo crash fire",
-      "at": "2026-11-28T23:02:04.467819+00:00",
       "stage": 0,
       "matched": true,
       "exhausted": false,
