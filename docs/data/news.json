@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T02:12:17.984191+00:00",
+  "generated_at": "2026-12-19T03:07:13.407406+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -31,10 +31,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-18T17:52:33.062848+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-18T18:47:18.174839+00:00",
           "source_count": 1
@@ -77,6 +73,10 @@
         },
         {
           "at": "2026-12-19T02:12:17.984191+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T03:07:13.407406+00:00",
           "source_count": 1
         }
       ],
@@ -144,10 +144,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-18T17:52:33.062848+00:00",
-          "source_count": 5
-        },
-        {
           "at": "2026-12-18T18:47:18.174839+00:00",
           "source_count": 5
         },
@@ -190,6 +186,10 @@
         {
           "at": "2026-12-19T02:12:17.984191+00:00",
           "source_count": 4
+        },
+        {
+          "at": "2026-12-19T03:07:13.407406+00:00",
+          "source_count": 4
         }
       ],
       "context": {
@@ -198,115 +198,6 @@
         "search_query": "germany israel signs",
         "search_days": 730,
         "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "059be8ae63f9",
-      "title": "Luigi Mangione sentenced to more than 35 years after health exec killing",
-      "summary": "The case has fuelled a broader debate over public anger towards the US healthcare industry.",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 64.3,
-      "published_at": "2026-12-19T01:11:00+00:00",
-      "source_count": 7,
-      "reasons": [
-        "high-impact event",
-        "7 trusted sources",
-        "rapid cross-source coverage",
-        "rapid coverage growth"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNV9lX3NQZFhmcF9RY1Exa1JTNGNManZvZ1FzTG9QYllNb09LZmFONDNTSnJNcEVTZ0pWY29sekFObF9oUHZtaU5FVTJmZkVKRXVFMlFsUFdIdXFmYVhCQnRCajM4eEkwS2pXNVRxMmF0cUJCb2doblNiQ01oUHJYLU1EbUpoQkU2ZXh1ZEZVN2ZkVVd0ZktPT1llX2xINXM3bm9WSENkalJzdw?oc=5",
-          "published_at": "2026-12-19T01:11:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWtlN1NXWjhtUVFUOUpmamFHSXV5LUpYZVB3RVQ3OFlaZl9JQW9FSnBoVTIwcC1MUVRLbGF3b2d6UDlhakE2bFVuanc0UDJmdjNWSUFTbWZGOTUtaElEYmh3YkNYWjlEb1JNdzVZaVlfMXE2VlpqRnRRaTRQMGNYYTdUZlZCTGctMm9uX0tDLXNlZG5OcjJZaFNaVjdvY1RJWkFlWWVWRFJyMGo4Q0ZN?oc=5",
-          "published_at": "2026-12-18T23:26:31+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcmlLUzM2ZGdQOVJFUU1tOTRyUDJvR0lwbDRHMHNkNVZzRHVucmxGd0ZaRzZjQnhTeE5NdWpTTXhwZVZOZDVoaWR1ZTV1NFNFN0NINlRLcWdOU3lDN2NoVmVSWHRUMkpUWl9ZakwxOHJtSlI3cG1jQjFvcnhYaWh3azVTYVR4NjZqajJzc050dWlqYmNIbk9fdnluX3A3SHlfNHc3T044V1VvNGc5Vm1PX19xWQ?oc=5",
-          "published_at": "2026-12-18T23:11:02+00:00",
-          "paywalled": true
-        },
-        {
-          "name": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPX0c0V0xIdVNFOHNQU1N4R0ZmclZtcUlvSGR6WEJncnhGc1JJT3pIZUsyQTdwM3doN09Iak56M0xMUFZsalcxeG9zZGVjVTktMW1lZFVIdGdxWnM1NUotejk4NnVQTzdZRk9KTm55VVNwMGhfaWpCRm1KWF9iY0xja0NJUXo?oc=5",
-          "published_at": "2026-12-18T21:29:35+00:00",
-          "paywalled": true
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-19T00:16:22+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
-          "published_at": "2026-12-19T00:22:17+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Axios",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5oRlozWjlDSk1KdGVEUHNYdzNXRkFtMENleHJmUmJQam9JNGQ1U2hDTjVySXJRWk9zNUJHaHlXbzZiYWwwdFQybE9TZWxwMkUydGlYTW9uWlZWUkZmNTZtNzJhVkMxdFBzV2dKdmxkNWhSNHJ2M0FzNA?oc=5",
-          "published_at": "2026-12-18T22:49:49+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
-      "first_reported_at": "2026-12-18T21:43:25+00:00",
-      "update_count": 4,
-      "updated": false,
-      "coverage_momentum": {
-        "new_sources": 2,
-        "hours": 2.33,
-        "bonus": 6.0
-      },
-      "coverage_history": [
-        {
-          "at": "2026-12-18T22:02:18.270037+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-18T22:58:00.749817+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-12-18T23:00:37.805976+00:00",
-          "source_count": 6
-        },
-        {
-          "at": "2026-12-18T23:52:18.758831+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-12-19T00:25:36.998212+00:00",
-          "source_count": 6
-        },
-        {
-          "at": "2026-12-19T01:17:26.303181+00:00",
-          "source_count": 7
-        },
-        {
-          "at": "2026-12-19T02:12:17.984191+00:00",
-          "source_count": 7
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "luigi mangione sentenced",
-        "search_days": 7300,
-        "searched_days": 7300,
         "search_status": "searched"
       }
     },
@@ -340,10 +231,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-18T17:52:33.062848+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-18T18:47:18.174839+00:00",
           "source_count": 1
         },
@@ -385,6 +272,10 @@
         },
         {
           "at": "2026-12-19T02:12:17.984191+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T03:07:13.407406+00:00",
           "source_count": 1
         }
       ],
@@ -435,6 +326,10 @@
         {
           "at": "2026-12-19T02:12:17.984191+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-19T03:07:13.407406+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -457,6 +352,48 @@
         "search_days": 730,
         "searched_days": 30,
         "search_status": "matched"
+      }
+    },
+    {
+      "id": "6c4874129dd4",
+      "title": "Second Google engineer resigns publicly amid AI concerns",
+      "summary": "Second Google engineer resigns publicly amid AI concerns AP News",
+      "image": "",
+      "category": "Tech",
+      "importance": "Major",
+      "background_only": false,
+      "score": 59.6,
+      "published_at": "2026-12-19T02:34:35+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "frontier AI safety development"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
+          "published_at": "2026-12-19T01:56:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
+      "first_reported_at": "2026-12-19T02:34:35+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-19T03:07:13.407406+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "second google ai resignation",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
       }
     },
     {
@@ -501,6 +438,10 @@
         {
           "at": "2026-12-19T02:12:17.984191+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-19T03:07:13.407406+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -508,7 +449,114 @@
         "coverage_from": null,
         "search_query": "chile firefighters forestry",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "059be8ae63f9",
+      "title": "Luigi Mangione sentenced to more than 35 years after health exec killing",
+      "summary": "The case has fuelled a broader debate over public anger towards the US healthcare industry.",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 58.3,
+      "published_at": "2026-12-19T02:42:00+00:00",
+      "source_count": 7,
+      "reasons": [
+        "high-impact event",
+        "7 trusted sources",
+        "rapid cross-source coverage"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNV9lX3NQZFhmcF9RY1Exa1JTNGNManZvZ1FzTG9QYllNb09LZmFONDNTSnJNcEVTZ0pWY29sekFObF9oUHZtaU5FVTJmZkVKRXVFMlFsUFdIdXFmYVhCQnRCajM4eEkwS2pXNVRxMmF0cUJCb2doblNiQ01oUHJYLU1EbUpoQkU2ZXh1ZEZVN2ZkVVd0ZktPT1llX2xINXM3bm9WSENkalJzdw?oc=5",
+          "published_at": "2026-12-19T02:42:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWtlN1NXWjhtUVFUOUpmamFHSXV5LUpYZVB3RVQ3OFlaZl9JQW9FSnBoVTIwcC1MUVRLbGF3b2d6UDlhakE2bFVuanc0UDJmdjNWSUFTbWZGOTUtaElEYmh3YkNYWjlEb1JNdzVZaVlfMXE2VlpqRnRRaTRQMGNYYTdUZlZCTGctMm9uX0tDLXNlZG5OcjJZaFNaVjdvY1RJWkFlWWVWRFJyMGo4Q0ZN?oc=5",
+          "published_at": "2026-12-18T23:26:31+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcmlLUzM2ZGdQOVJFUU1tOTRyUDJvR0lwbDRHMHNkNVZzRHVucmxGd0ZaRzZjQnhTeE5NdWpTTXhwZVZOZDVoaWR1ZTV1NFNFN0NINlRLcWdOU3lDN2NoVmVSWHRUMkpUWl9ZakwxOHJtSlI3cG1jQjFvcnhYaWh3azVTYVR4NjZqajJzc050dWlqYmNIbk9fdnluX3A3SHlfNHc3T044V1VvNGc5Vm1PX19xWQ?oc=5",
+          "published_at": "2026-12-18T23:11:02+00:00",
+          "paywalled": true
+        },
+        {
+          "name": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPX0c0V0xIdVNFOHNQU1N4R0ZmclZtcUlvSGR6WEJncnhGc1JJT3pIZUsyQTdwM3doN09Iak56M0xMUFZsalcxeG9zZGVjVTktMW1lZFVIdGdxWnM1NUotejk4NnVQTzdZRk9KTm55VVNwMGhfaWpCRm1KWF9iY0xja0NJUXo?oc=5",
+          "published_at": "2026-12-18T21:29:35+00:00",
+          "paywalled": true
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-19T00:16:22+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
+          "published_at": "2026-12-19T00:22:17+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Axios",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5oRlozWjlDSk1KdGVEUHNYdzNXRkFtMENleHJmUmJQam9JNGQ1U2hDTjVySXJRWk9zNUJHaHlXbzZiYWwwdFQybE9TZWxwMkUydGlYTW9uWlZWUkZmNTZtNzJhVkMxdFBzV2dKdmxkNWhSNHJ2M0FzNA?oc=5",
+          "published_at": "2026-12-18T22:49:49+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
+      "first_reported_at": "2026-12-18T21:43:25+00:00",
+      "update_count": 5,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-12-18T22:02:18.270037+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-18T22:58:00.749817+00:00",
+          "source_count": 5
+        },
+        {
+          "at": "2026-12-18T23:00:37.805976+00:00",
+          "source_count": 6
+        },
+        {
+          "at": "2026-12-18T23:52:18.758831+00:00",
+          "source_count": 5
+        },
+        {
+          "at": "2026-12-19T00:25:36.998212+00:00",
+          "source_count": 6
+        },
+        {
+          "at": "2026-12-19T01:17:26.303181+00:00",
+          "source_count": 7
+        },
+        {
+          "at": "2026-12-19T02:12:17.984191+00:00",
+          "source_count": 7
+        },
+        {
+          "at": "2026-12-19T03:07:13.407406+00:00",
+          "source_count": 7
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "luigi mangione sentenced",
+        "search_days": 7300,
+        "searched_days": 7300,
         "search_status": "searched"
       }
     },
@@ -554,6 +602,10 @@
         },
         {
           "at": "2026-12-19T02:12:17.984191+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T03:07:13.407406+00:00",
           "source_count": 1
         }
       ],
@@ -617,6 +669,10 @@
         {
           "at": "2026-12-19T02:12:17.984191+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-19T03:07:13.407406+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -656,10 +712,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-18T17:52:33.062848+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-12-18T18:47:18.174839+00:00",
           "source_count": 2
@@ -702,6 +754,10 @@
         },
         {
           "at": "2026-12-19T02:12:17.984191+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T03:07:13.407406+00:00",
           "source_count": 1
         }
       ],
@@ -768,6 +824,10 @@
         },
         {
           "at": "2026-12-19T02:12:17.984191+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T03:07:13.407406+00:00",
           "source_count": 1
         }
       ],
@@ -838,6 +898,10 @@
         {
           "at": "2026-12-19T02:12:17.984191+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-19T03:07:13.407406+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -877,10 +941,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-18T17:52:33.062848+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-18T18:47:18.174839+00:00",
           "source_count": 1
@@ -923,6 +983,10 @@
         },
         {
           "at": "2026-12-19T02:12:17.984191+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T03:07:13.407406+00:00",
           "source_count": 1
         }
       ],
@@ -983,10 +1047,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-18T17:52:33.062848+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-18T18:47:18.174839+00:00",
           "source_count": 1
         },
@@ -1029,6 +1089,10 @@
         {
           "at": "2026-12-19T02:12:17.984191+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-19T03:07:13.407406+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1050,12 +1114,11 @@
       "background_only": false,
       "score": 43.1,
       "published_at": "2026-12-18T13:54:10+00:00",
-      "source_count": 4,
+      "source_count": 2,
       "reasons": [
         "high-impact event",
         "leadership/governance change",
-        "2 trusted sources",
-        "3 trusted sources"
+        "2 trusted sources"
       ],
       "sources": [
         {
@@ -1069,18 +1132,6 @@
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MTGp4VGZpeks0d3lYbkt3VEZBODN0MVdBX1dBNGoxbDNxQmlRUDhVWHItNFpEUFlyVzQtVDY2cXFna09jWTNJNGFwSUJWdEJPSkJPWHROV2FHQUk?oc=5",
           "published_at": "2026-12-18T07:05:36+00:00",
           "paywalled": false
-        },
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlFpNzlZTDVJQk5OSlV1VTYzckxXQnhrdmdZV2VUV1RGb2RSRURtcWtuTHlnZTNZVWYta1htLWNkdHU1UVl1U2d5eGY3dFA3QTNIWVhOTW5RblhzeVBNdUU5UzJxaXZiQjlHMGEzSXJjaUF3YndpYmJ3X2gyOEd3ZEJhUmJnVFcwU0g0TDRmNUZ4VHFLNUZDT3VrRUllZFdxcGRNVjVZYmVkVmtMQklQbw?oc=5",
-          "published_at": "2026-12-17T14:30:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbkFyYW5SMklaMHRhWUJYTjlOQUNFVzdwMEc1d3NhRlczaTRCbEN0ZnB0YkNXRHFjTzRZT29ZYUxVOVRyX3A4SW03aHRCSTRXekxkOEVBOXNXRWhlelVjeW9kZ0h4cU5nNDBMb1hLeEJ0bGl1bjlVVW4zVzRvS05kT2x0aWIxdmxTT1ZyR1J0OThFWUZRZVJ5StIBngFBVV95cUxOcUJHM3YxbW5zbUp1d1g0cVlMOGZjMWdqaGdDUTJpOUc3c2QyT2Rxak9aMERzWE9pTFFvVVpWeDhpZnRYdnNmVGgxMzlIV0dWaXByLUhEbndrckFFNXJYamRlSVAwSk92YWdoXzR0VVgwZ2JBOVM2bXhoLXBCeExnNXRUelJrWWZoUk03dDhBaTNUZ09KWGVwZmJIZ1FyZw?oc=5",
-          "published_at": "2026-12-17T14:30:55+00:00",
-          "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MTGp4VGZpeks0d3lYbkt3VEZBODN0MVdBX1dBNGoxbDNxQmlRUDhVWHItNFpEUFlyVzQtVDY2cXFna09jWTNJNGFwSUJWdEJPSkJPWHROV2FHQUk?oc=5",
@@ -1088,10 +1139,6 @@
       "update_count": 6,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-18T17:52:33.062848+00:00",
-          "source_count": 3
-        },
         {
           "at": "2026-12-18T18:47:18.174839+00:00",
           "source_count": 3
@@ -1135,6 +1182,10 @@
         {
           "at": "2026-12-19T02:12:17.984191+00:00",
           "source_count": 4
+        },
+        {
+          "at": "2026-12-19T03:07:13.407406+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1161,6 +1212,12 @@
             "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
             "source": "BBC World",
             "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-17T11:20:14+00:00"
+          },
+          {
+            "title": "Sara Duterte convicted: Impeachment court votes to oust Philippines vice-president",
+            "source": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kMHhhWkVueHRmR0NLSUV1TUZlQk5LSFhzb1FWRXRSZTNhcHlaaUFlMUtQLW0wTEkxblVsa2lKeWxYT21zdFFZbHc4OWVsMUNhQnE2VERiYXdlV0U?oc=5",
             "published_at": "2026-12-17T11:20:14+00:00"
           }
         ],
@@ -1244,6 +1301,10 @@
         {
           "at": "2026-12-19T02:12:17.984191+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-19T03:07:13.407406+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1298,6 +1359,10 @@
         {
           "at": "2026-12-19T02:12:17.984191+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-19T03:07:13.407406+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1351,6 +1416,10 @@
         },
         {
           "at": "2026-12-19T02:12:17.984191+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T03:07:13.407406+00:00",
           "source_count": 1
         }
       ],
@@ -1449,6 +1518,10 @@
         {
           "at": "2026-12-19T02:12:17.984191+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-19T03:07:13.407406+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1502,10 +1575,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-18T17:52:33.062848+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-18T18:47:18.174839+00:00",
           "source_count": 2
         },
@@ -1547,6 +1616,10 @@
         },
         {
           "at": "2026-12-19T02:12:17.984191+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-19T03:07:13.407406+00:00",
           "source_count": 2
         }
       ],
@@ -1594,10 +1667,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-18T17:52:33.062848+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-18T18:47:18.174839+00:00",
           "source_count": 1
         },
@@ -1639,6 +1708,10 @@
         },
         {
           "at": "2026-12-19T02:12:17.984191+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T03:07:13.407406+00:00",
           "source_count": 1
         }
       ],
@@ -1699,10 +1772,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-18T17:52:33.062848+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-18T18:47:18.174839+00:00",
           "source_count": 2
         },
@@ -1744,6 +1813,10 @@
         },
         {
           "at": "2026-12-19T02:12:17.984191+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-19T03:07:13.407406+00:00",
           "source_count": 2
         }
       ],
@@ -1785,10 +1858,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-18T17:52:33.062848+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-18T18:47:18.174839+00:00",
           "source_count": 1
         },
@@ -1830,6 +1899,10 @@
         },
         {
           "at": "2026-12-19T02:12:17.984191+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T03:07:13.407406+00:00",
           "source_count": 1
         }
       ],
@@ -1906,6 +1979,12 @@
       "published_at": "2026-12-17T11:20:14+00:00"
     },
     {
+      "title": "Sara Duterte convicted: Impeachment court votes to oust Philippines vice-president",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kMHhhWkVueHRmR0NLSUV1TUZlQk5LSFhzb1FWRXRSZTNhcHlaaUFlMUtQLW0wTEkxblVsa2lKeWxYT21zdFFZbHc4OWVsMUNhQnE2VERiYXdlV0U?oc=5",
+      "published_at": "2026-12-17T11:20:14+00:00"
+    },
+    {
       "title": "Norway ousts Nobel Peace Prize chair in rare move",
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fZlFBMDA2SU5WQXFsaTVHMzVnT2J2UnRGcGY4Z2hreVVjQ0t2aTU1MjNBQ0tuQ0dSV2JxaHl5S0Z3V1VBOGJWRkVsd2hEWS1MSHF0UkFZOGdfVDg?oc=5",
@@ -1946,6 +2025,12 @@
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
       "published_at": "2026-12-14T03:41:08+00:00"
+    },
+    {
+      "title": "Second Google engineer resigns publicly amid AI concerns",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
+      "published_at": "2026-12-19T01:56:00+00:00"
     },
     {
       "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
@@ -4832,21 +4917,27 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQWFRM1Joa3JqWTMzSXBxMjFLQ3Vad3gzMXZqQ2dyanlMX2toWGJLbGpNTXF1eVRmeDFGd0F2MUc1VUg2TlpKOXpnUnYzcHlLTzlfYWdpZG90ajY3cXhjcUtZQmpXcXVKWDZLeFBkb2prUDlkdG9YN2ZfUnRJSFpGbzBqeU02czNOTGpTMHVVWUV6a25lRHNVT09hMUxHMURPUHpoa1RlcnrSAa4BQVVfeXFMTmdXUGZRX19qR2ZoWXBaTU53MV9KRTlobElBdUxXZ0lsbFMzVjRhQWh5Sk15WEZFN1VoOWJIMDlyREJGWVdsbERrdmxtSzdlZnUyaXlFOXd0VmhtUUFRY20wNDBxaERZOTBLamw2UThiUWVPdnNXb1ZjSjNsQkdmZDJiVWpwc2Ytbm00V01PZmpyYUJpdHF4cUQwTHhSeXFaWE5tSjRVRFVJWDlxQUxB?oc=5",
       "published_at": "2026-11-30T00:25:34+00:00"
-    },
-    {
-      "title": "Pakistani and 2 Chinese astronauts return to Earth after China’s first space mission with foreigner",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ1BGZ1dwa2RrTmNzZ29LczdlY2V3RlhXemh4MVBvOWxDSDZvZVlzMTREOVZPUTBDMmdOeWJkV1FLMHNSZnd0RzF4c3hjSVVRVHZiNllnOGVBcUdRQkFGT0RMZWxpUXlLekV5ODVnUmVqZ2dJTHRXd3QwSWhqQ3JpdU9Hb053MV9kOFNHeDA4a2pWZnhnckdOTg?oc=5",
-      "published_at": "2026-11-30T00:23:00+00:00"
-    },
-    {
-      "title": "Watch Spain's Sánchez Resigns as Socialist Party Leader",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb0NLX0RwMkdFLXZ6bHphMGI4WThFaXpHMEdYbmVoLUtwZkFQSHl6Y1ZTNU1GWl9Mb1AwZzV1V3RwWG9IN1VneTY2X2VnUW9xLTdQeHFRMDBCZkxUTElOSk1PbVFTa1lZZk9ENFBqLUs4UEdHZGN2aElzcUJOSGxzTlo1QnBreUFScDVSVDgzWWE5a1lnNHZwXzUyTTBabk8tcExYYnFUYw?oc=5",
-      "published_at": "2026-11-30T00:00:00+00:00"
     }
   ],
   "context_checks": {
+    "a7358b9a6af1": {
+      "version": 4,
+      "query": "chile firefighters forestry",
+      "at": "2026-12-19T03:07:13.407406+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "6c4874129dd4": {
+      "version": 4,
+      "query": "second google ai resignation",
+      "at": "2026-12-19T03:07:13.407406+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
     "eee3a395da03": {
       "version": 4,
       "query": "buying google ai safety",
@@ -4855,15 +4946,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "a7358b9a6af1": {
-      "version": 4,
-      "query": "chile firefighters forestry",
-      "at": "2026-12-19T02:12:17.984191+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
     },
     "a5db6198dd1a": {
       "version": 4,
@@ -9333,15 +9415,6 @@
       "version": 4,
       "query": "egyptian crash authorities",
       "at": "2026-11-28T21:12:12.694721+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "36b3cc28dbe7": {
-      "version": 4,
-      "query": "egypt cairo fire",
-      "at": "2026-11-28T20:17:17.166543+00:00",
       "stage": 3,
       "matched": false,
       "exhausted": true,
