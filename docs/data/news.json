@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:32:28.830780+00:00",
+  "generated_at": "2026-12-19T16:27:45.393801+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -47,12 +47,8 @@
       "lead_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wTUpfWU5JRE5sSXVqaE5mSnVCNlhYUWU5djgydjNIdW0yMHk5VUYxSXJrOXA4cW82blUzUWZjUFl4cS1lZTRIalpLUE85TTNvdFNDcjN6N19FU1NvQ1haVWJ2NFRURHNKMFpUa2NBMUdPcGM?oc=5",
       "first_reported_at": "2026-12-18T17:15:32+00:00",
       "update_count": 6,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-19T05:42:13.757649+00:00",
-          "source_count": 4
-        },
         {
           "at": "2026-12-19T06:37:54.884547+00:00",
           "source_count": 5
@@ -96,6 +92,10 @@
         {
           "at": "2026-12-19T15:32:28.830780+00:00",
           "source_count": 4
+        },
+        {
+          "at": "2026-12-19T16:27:45.393801+00:00",
+          "source_count": 4
         }
       ],
       "context": {
@@ -103,7 +103,7 @@
         "coverage_from": null,
         "search_query": "germany israel signs",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -137,10 +137,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-19T05:42:13.757649+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-19T06:37:54.884547+00:00",
           "source_count": 1
         },
@@ -182,6 +178,10 @@
         },
         {
           "at": "2026-12-19T15:32:28.830780+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T16:27:45.393801+00:00",
           "source_count": 1
         }
       ],
@@ -265,10 +265,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-19T05:42:13.757649+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-19T06:37:54.884547+00:00",
           "source_count": 4
         },
@@ -310,6 +306,10 @@
         },
         {
           "at": "2026-12-19T15:32:28.830780+00:00",
+          "source_count": 8
+        },
+        {
+          "at": "2026-12-19T16:27:45.393801+00:00",
           "source_count": 8
         }
       ],
@@ -357,6 +357,10 @@
         {
           "at": "2026-12-19T15:32:28.830780+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-19T16:27:45.393801+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -372,6 +376,119 @@
         "search_query": "grief india explosion",
         "search_days": 730,
         "searched_days": null,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "6d033d06efae",
+      "title": "Why is Philippines vice-president Sara Duterte facing an impeachment vote?",
+      "summary": "Why is Philippines vice-president Sara Duterte facing an impeachment vote? BBC",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 55.3,
+      "published_at": "2026-12-17T14:30:55+00:00",
+      "source_count": 3,
+      "reasons": [
+        "high-impact event",
+        "leadership/governance change",
+        "3 trusted sources",
+        "corroborated governance impact"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlFpNzlZTDVJQk5OSlV1VTYzckxXQnhrdmdZV2VUV1RGb2RSRURtcWtuTHlnZTNZVWYta1htLWNkdHU1UVl1U2d5eGY3dFA3QTNIWVhOTW5RblhzeVBNdUU5UzJxaXZiQjlHMGEzSXJjaUF3YndpYmJ3X2gyOEd3ZEJhUmJnVFcwU0g0TDRmNUZ4VHFLNUZDT3VrRUllZFdxcGRNVjVZYmVkVmtMQklQbw?oc=5",
+          "published_at": "2026-12-17T14:30:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kMHhhWkVueHRmR0NLSUV1TUZlQk5LSFhzb1FWRXRSZTNhcHlaaUFlMUtQLW0wTEkxblVsa2lKeWxYT21zdFFZbHc4OWVsMUNhQnE2VERiYXdlV0U?oc=5",
+          "published_at": "2026-12-17T11:20:14+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbkFyYW5SMklaMHRhWUJYTjlOQUNFVzdwMEc1d3NhRlczaTRCbEN0ZnB0YkNXRHFjTzRZT29ZYUxVOVRyX3A4SW03aHRCSTRXekxkOEVBOXNXRWhlelVjeW9kZ0h4cU5nNDBMb1hLeEJ0bGl1bjlVVW4zVzRvS05kT2x0aWIxdmxTT1ZyR1J0OThFWUZRZVJ5StIBngFBVV95cUxOcUJHM3YxbW5zbUp1d1g0cVlMOGZjMWdqaGdDUTJpOUc3c2QyT2Rxak9aMERzWE9pTFFvVVpWeDhpZnRYdnNmVGgxMzlIV0dWaXByLUhEbndrckFFNXJYamRlSVAwSk92YWdoXzR0VVgwZ2JBOVM2bXhoLXBCeExnNXRUelJrWWZoUk03dDhBaTNUZ09KWGVwZmJIZ1FyZw?oc=5",
+          "published_at": "2026-12-17T14:30:55+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56R2p0NmJjS3VXZkhwdmY2azFRZDgtUFFSaFk5R09LdU1iWnQxUjFqaHVWQnZJR2xTSzd4MnJlLWlWeXg2NjVETVpIWGwybkFPOGd1LTcwY2o?oc=5",
+      "first_reported_at": "2026-12-17T14:30:55+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-19T06:37:54.884547+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-19T07:32:37.543321+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-19T08:27:20.937301+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-19T09:22:31.846488+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-19T10:17:40.133370+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-19T11:12:09.642922+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-19T11:55:11.775471+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-19T12:47:27.151732+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-19T13:42:12.103503+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-19T14:37:12.632695+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-19T15:32:28.830780+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-19T16:27:45.393801+00:00",
+          "source_count": 3
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Sara Duterte impeachment vote: Will she survive?",
+            "source": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zUDF3R29RMTQzQ1YwaTZFUDAxZUlHYWVrUFJOcnF1R0p5ZVpNY2VOS09oN2ljVUJZM3VTLXcwMmFrOWpSTUJ5My0zTWhFRk1xMXRMNGZUd3pHNUk?oc=5",
+            "published_at": "2026-12-16T23:02:05+00:00"
+          },
+          {
+            "title": "Why Duterte’s Impeachment Verdict Is Pivotal for the Philippines",
+            "source": "Bloomberg",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUV9xTkVyQ0kyR3RDaGNRdUhUQmZQd1NKOTZyemczUkR1LUJxR2lKdzZZeUd4eWIyVTRJZ0x0bE5mYVdaMnJsbFRsMnp6UjI5SUJSY2VrRjBCOVhRQXlLc2JiZWJsV09UZGRSOXNaN3dtMDFSRFlVVGE0LUJpRlk4VHFIUE10djNPNkVSSWFLR0tTWEN5dkJmN0liSmhSSUItUVJwU3hKX0pYODJXU2JhT29HYWRBY3ZyaXc?oc=5",
+            "published_at": "2026-12-17T02:02:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-16T23:02:05+00:00",
+        "search_query": "philippines sara duterte",
+        "search_days": 730,
+        "searched_days": 730,
         "search_status": "matched"
       }
     },
@@ -409,10 +526,6 @@
       "update_count": 1,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-19T05:42:13.757649+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-12-19T06:37:54.884547+00:00",
           "source_count": 2
@@ -455,6 +568,10 @@
         },
         {
           "at": "2026-12-19T15:32:28.830780+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-19T16:27:45.393801+00:00",
           "source_count": 2
         }
       ],
@@ -502,10 +619,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-19T05:42:13.757649+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-19T06:37:54.884547+00:00",
           "source_count": 1
         },
@@ -547,6 +660,10 @@
         },
         {
           "at": "2026-12-19T15:32:28.830780+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-19T16:27:45.393801+00:00",
           "source_count": 2
         }
       ],
@@ -588,10 +705,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-19T05:42:13.757649+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-19T06:37:54.884547+00:00",
           "source_count": 1
         },
@@ -633,6 +746,10 @@
         },
         {
           "at": "2026-12-19T15:32:28.830780+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T16:27:45.393801+00:00",
           "source_count": 1
         }
       ],
@@ -682,6 +799,10 @@
         {
           "at": "2026-12-19T15:32:28.830780+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-19T16:27:45.393801+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -714,8 +835,8 @@
       "category": "Europe/UK",
       "importance": "Major",
       "background_only": false,
-      "score": 47.4,
-      "published_at": "2026-12-19T13:30:06+00:00",
+      "score": 47.1,
+      "published_at": "2026-12-19T15:52:00+00:00",
       "source_count": 2,
       "reasons": [
         "significant public impact",
@@ -726,7 +847,7 @@
         {
           "name": "AP News",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYUYybFRJUzg0RTVVaTQ4QlpzRl9RTnRNejZYLUNjeDRoVTN2ZmRqUVFSTGNhODVFVlNpVWJyQ3RyUF9MbHVPalFpcHpsZkNhUkxPQkxrQzVTRl94cUpuYzhuSU4xYlp1dUtMQzk3U0tfNjlrWDBoMHlGazZSS1dpbHZCWUpDLTZ4VDlJUWdXRWdQdEVQTnBZ?oc=5",
-          "published_at": "2026-12-19T12:38:00+00:00",
+          "published_at": "2026-12-19T15:52:00+00:00",
           "paywalled": false
         },
         {
@@ -738,8 +859,8 @@
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONGg2YUF1YUhMLTZzWU1Zb05DdTdLZDU0NkJiYkl1NGxnbGVmcGxrb2R0V2FxaUpYelZMTG1jTTBtcFY2QmFoakFSbHpvNHRBcHZKckhxVlc4LUZtS29EYjNPMk1nRVZYQlhMNkpseVJjcVpkNkFMZnZYOF9iV1MyRWZ4RTZkeVRTMHd3REZTUzllY19sUzUyYTE1cVhVcUdhUVBFblh0WDAxNTTSAbABQVVfeXFMTWxsTndGU3o0enYwM0gyRGZyVmIwbURPR0FjMUktbXM1WTFrQzNRQk1LRzFTeDhnZTZKazhJOGl0TUlLdVNTUUxqMG15a2t2SkkxU251MGVUMmZ6RWJqa2wwZjhOVHBRYTBneFJRTVlhU2RESU9OTEMxTU02Vm9xNEVWaUlHV3NQakg0eHhrQUt6WFhjYTZnOXgwQ2lCaXRydGNTcHJ2N3I5eXZwT3BkaXk?oc=5",
       "first_reported_at": "2026-12-19T13:30:00+00:00",
-      "update_count": 0,
-      "updated": false,
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-19T13:42:12.103503+00:00",
@@ -752,6 +873,10 @@
         {
           "at": "2026-12-19T15:32:28.830780+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-19T16:27:45.393801+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -759,7 +884,7 @@
         "coverage_from": null,
         "search_query": "france protest deploys",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -814,137 +939,16 @@
         {
           "at": "2026-12-19T15:32:28.830780+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-19T16:27:45.393801+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "powerful ecuador floods",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "e94b464ded25",
-      "title": "Pakistan celebrates historic space mission with China",
-      "summary": "Pakistan celebrates historic space mission with China Modern Ghana",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 46.6,
-      "published_at": "2026-12-17T10:38:08+00:00",
-      "source_count": 1,
-      "reasons": [
-        "significant public impact",
-        "historic space milestone"
-      ],
-      "sources": [
-        {
-          "name": "Modern Ghana",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pemVOOURMM0Rwc3hoRXRCeGprWlNXV21FbHFTTkdXSGM5V2FHQnhEOW5ORkd1b3QtbXE3NTJ0NUdhNi14NnM0N25QREdjak1RVUpFUExsclZiTFEtOXY0aNIBXEFVX3lxTE5aaU9yN2tILVBlSEFyU2E0MnAwVFBjYmJGcTdYSkNKNk40MkRYM1QxRmFWMWNTeFVOY3RQbmt4Tk5YSHNMX3ZPa3pWb1ZBeHhRZEdleXNma3llcDkx?oc=5",
-          "published_at": "2026-12-17T10:38:08+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pemVOOURMM0Rwc3hoRXRCeGprWlNXV21FbHFTTkdXSGM5V2FHQnhEOW5ORkd1b3QtbXE3NTJ0NUdhNi14NnM0N25QREdjak1RVUpFUExsclZiTFEtOXY0aNIBXEFVX3lxTE5aaU9yN2tILVBlSEFyU2E0MnAwVFBjYmJGcTdYSkNKNk40MkRYM1QxRmFWMWNTeFVOY3RQbmt4Tk5YSHNMX3ZPa3pWb1ZBeHhRZEdleXNma3llcDkx?oc=5",
-      "first_reported_at": "2026-12-17T10:38:08+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-19T14:37:12.632695+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-19T15:32:28.830780+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Pakistan's first astronaut returns from China's space station",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2azZ5QXJkdDdUVnN2ZHZtQXFqOWRWWXhrRGNaLWJiTGdPcEdIMTR3TXVmaEtzNTJDMnJ3V3lZZnVJdllRYkRkQ3VJUXpPei1Sa2tJY1JJTHFyXzVuZ0k0SmZKY29xazA?oc=5",
-            "published_at": "2026-11-29T08:00:00+00:00"
-          },
-          {
-            "title": "Pakistan’s first astronaut returns to Earth after historic space mission",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZmd6TVl5amRoTU5XSmIya08wUnB4SWRieUNNWTlfQWstbGF1YTBvU0hiMDRUMnd1czJIY1BJbGVMemRPYWhkemdJVHJwa1EzS3M1R1dWSWFHQjF2amRTd3VZZTEyNHFyLVBJUlBXQU80d3ByMlZqNnI1RmN0a0VDYVd4VEw5UU5oNXQxRkV6R0JwWTV5MU11V2tVcVF6RTFjdEk2Sjg4eDNaOG9CNWhiS0FRWdIBuAFBVV95cUxOczQ4YzVoQUQyYzJXMkdTRVNKNktXbHQ3M3pYUDg5WS1tTTE1RXRnclp1T2h2LW14UXB1VjNJWHY0YjJsNUR2TVRGUlo0d0djWlJ1anNsdjJTc3k4NkZYbUJzZl9xM1IwYnE2RFE3Qmp4MDNNNDBONWhWSFFvTUV3N1cyR3ljUGIxbUZuMWFGQXQ2UGtnX1JsVWVxOGRwd2ZjcTFTbDI2bko0QmhtdUQ2TW5pWW4yWmEt?oc=5",
-            "published_at": "2026-11-30T08:14:13+00:00"
-          }
-        ],
-        "coverage_from": "2026-11-29T08:00:00+00:00",
-        "search_query": "pakistan china celebrates",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "matched"
-      }
-    },
-    {
-      "id": "894e27364288",
-      "title": "ESA names first ‘astronaut’ to fly on the Artemis I lunar mission",
-      "summary": "ESA names first ‘astronaut’ to fly on the Artemis I lunar mission ESA",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 46.5,
-      "published_at": "2026-12-19T01:05:41+00:00",
-      "source_count": 1,
-      "reasons": [
-        "significant public impact",
-        "historic space milestone"
-      ],
-      "sources": [
-        {
-          "name": "ESA",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNc09qS3RvZFkyTURBZ05vVFpoaW5ROW96REJqZXFhR2N3ZG4yUG9Cc0FCblJJdDB3RHBoVUhqN1ZzVGJhUk5QLUhCcjEyakxOcXVrdmV1ZE9HOHl1dUlGcmMzakp2Y3QwUUNUdURoQkFicXluNUExV1l1dnFxakkyS2NvSWtXNkVnbWRCbGR2b1hMLVpDT0dLTzVKNjFMOG9VQmpjRzJvOXY2cTJoSmFDQW01cUlidC1RT19tLUFzRnozb3RCNHJza05vNnE0QVA4YmlZeDhSeC1oSTZkeVhYa0NVT0RRekl4ODdWLTBsYlB2dw?oc=5",
-          "published_at": "2026-12-19T01:05:41+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNc09qS3RvZFkyTURBZ05vVFpoaW5ROW96REJqZXFhR2N3ZG4yUG9Cc0FCblJJdDB3RHBoVUhqN1ZzVGJhUk5QLUhCcjEyakxOcXVrdmV1ZE9HOHl1dUlGcmMzakp2Y3QwUUNUdURoQkFicXluNUExV1l1dnFxakkyS2NvSWtXNkVnbWRCbGR2b1hMLVpDT0dLTzVKNjFMOG9VQmpjRzJvOXY2cTJoSmFDQW01cUlidC1RT19tLUFzRnozb3RCNHJza05vNnE0QVA4YmlZeDhSeC1oSTZkeVhYa0NVT0RRekl4ODdWLTBsYlB2dw?oc=5",
-      "first_reported_at": "2026-12-19T01:05:41+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-19T10:17:40.133370+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-19T11:12:09.642922+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-19T11:55:11.775471+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-19T12:47:27.151732+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-19T13:42:12.103503+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-19T14:37:12.632695+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-19T15:32:28.830780+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "esa artemis astronaut",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -984,6 +988,10 @@
         },
         {
           "at": "2026-12-19T15:32:28.830780+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T16:27:45.393801+00:00",
           "source_count": 1
         }
       ],
@@ -1031,6 +1039,10 @@
         {
           "at": "2026-12-19T15:32:28.830780+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-19T16:27:45.393801+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1047,104 +1059,6 @@
         "search_days": 730,
         "searched_days": 30,
         "search_status": "matched"
-      }
-    },
-    {
-      "id": "6d033d06efae",
-      "title": "Why is Philippines vice-president Sara Duterte facing an impeachment vote?",
-      "summary": "Why is Philippines vice-president Sara Duterte facing an impeachment vote? BBC",
-      "image": "",
-      "category": "World",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 41.8,
-      "published_at": "2026-12-17T14:30:55+00:00",
-      "source_count": 3,
-      "reasons": [
-        "high-impact event",
-        "3 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlFpNzlZTDVJQk5OSlV1VTYzckxXQnhrdmdZV2VUV1RGb2RSRURtcWtuTHlnZTNZVWYta1htLWNkdHU1UVl1U2d5eGY3dFA3QTNIWVhOTW5RblhzeVBNdUU5UzJxaXZiQjlHMGEzSXJjaUF3YndpYmJ3X2gyOEd3ZEJhUmJnVFcwU0g0TDRmNUZ4VHFLNUZDT3VrRUllZFdxcGRNVjVZYmVkVmtMQklQbw?oc=5",
-          "published_at": "2026-12-17T14:30:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56R2p0NmJjS3VXZkhwdmY2azFRZDgtUFFSaFk5R09LdU1iWnQxUjFqaHVWQnZJR2xTSzd4MnJlLWlWeXg2NjVETVpIWGwybkFPOGd1LTcwY2o?oc=5",
-          "published_at": "2026-12-17T00:00:47+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbkFyYW5SMklaMHRhWUJYTjlOQUNFVzdwMEc1d3NhRlczaTRCbEN0ZnB0YkNXRHFjTzRZT29ZYUxVOVRyX3A4SW03aHRCSTRXekxkOEVBOXNXRWhlelVjeW9kZ0h4cU5nNDBMb1hLeEJ0bGl1bjlVVW4zVzRvS05kT2x0aWIxdmxTT1ZyR1J0OThFWUZRZVJ5StIBngFBVV95cUxOcUJHM3YxbW5zbUp1d1g0cVlMOGZjMWdqaGdDUTJpOUc3c2QyT2Rxak9aMERzWE9pTFFvVVpWeDhpZnRYdnNmVGgxMzlIV0dWaXByLUhEbndrckFFNXJYamRlSVAwSk92YWdoXzR0VVgwZ2JBOVM2bXhoLXBCeExnNXRUelJrWWZoUk03dDhBaTNUZ09KWGVwZmJIZ1FyZw?oc=5",
-          "published_at": "2026-12-17T14:30:55+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56R2p0NmJjS3VXZkhwdmY2azFRZDgtUFFSaFk5R09LdU1iWnQxUjFqaHVWQnZJR2xTSzd4MnJlLWlWeXg2NjVETVpIWGwybkFPOGd1LTcwY2o?oc=5",
-      "first_reported_at": "2026-12-17T14:30:55+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-19T05:42:13.757649+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-19T06:37:54.884547+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-19T07:32:37.543321+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-19T08:27:20.937301+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-19T09:22:31.846488+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-19T10:17:40.133370+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-19T11:12:09.642922+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-19T11:55:11.775471+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-19T12:47:27.151732+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-19T13:42:12.103503+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-19T14:37:12.632695+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-19T15:32:28.830780+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "philippines sara duterte",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
       }
     },
     {
@@ -1183,10 +1097,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-19T05:42:13.757649+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-19T06:37:54.884547+00:00",
           "source_count": 3
         },
@@ -1228,6 +1138,10 @@
         },
         {
           "at": "2026-12-19T15:32:28.830780+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-19T16:27:45.393801+00:00",
           "source_count": 2
         }
       ],
@@ -1294,10 +1208,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-19T05:42:13.757649+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-19T06:37:54.884547+00:00",
           "source_count": 2
         },
@@ -1339,6 +1249,10 @@
         },
         {
           "at": "2026-12-19T15:32:28.830780+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-19T16:27:45.393801+00:00",
           "source_count": 2
         }
       ],
@@ -1395,6 +1309,10 @@
         {
           "at": "2026-12-19T15:32:28.830780+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-19T16:27:45.393801+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1448,10 +1366,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-19T05:42:13.757649+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-19T06:37:54.884547+00:00",
           "source_count": 1
         },
@@ -1493,6 +1407,10 @@
         },
         {
           "at": "2026-12-19T15:32:28.830780+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T16:27:45.393801+00:00",
           "source_count": 1
         }
       ],
@@ -1533,10 +1451,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-19T05:42:13.757649+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-19T06:37:54.884547+00:00",
           "source_count": 1
         },
@@ -1578,6 +1492,10 @@
         },
         {
           "at": "2026-12-19T15:32:28.830780+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-19T16:27:45.393801+00:00",
           "source_count": 1
         }
       ],
@@ -1638,10 +1556,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-19T05:42:13.757649+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-19T06:37:54.884547+00:00",
           "source_count": 1
         },
@@ -1684,6 +1598,10 @@
         {
           "at": "2026-12-19T15:32:28.830780+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-19T16:27:45.393801+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1705,6 +1623,18 @@
       "published_at": "2026-12-16T06:55:11+00:00"
     },
     {
+      "title": "Sara Duterte impeachment vote: Will she survive?",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zUDF3R29RMTQzQ1YwaTZFUDAxZUlHYWVrUFJOcnF1R0p5ZVpNY2VOS09oN2ljVUJZM3VTLXcwMmFrOWpSTUJ5My0zTWhFRk1xMXRMNGZUd3pHNUk?oc=5",
+      "published_at": "2026-12-16T23:02:05+00:00"
+    },
+    {
+      "title": "Why Duterte’s Impeachment Verdict Is Pivotal for the Philippines",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUV9xTkVyQ0kyR3RDaGNRdUhUQmZQd1NKOTZyemczUkR1LUJxR2lKdzZZeUd4eWIyVTRJZ0x0bE5mYVdaMnJsbFRsMnp6UjI5SUJSY2VrRjBCOVhRQXlLc2JiZWJsV09UZGRSOXNaN3dtMDFSRFlVVGE0LUJpRlk4VHFIUE10djNPNkVSSWFLR0tTWEN5dkJmN0liSmhSSUItUVJwU3hKX0pYODJXU2JhT29HYWRBY3ZyaXc?oc=5",
+      "published_at": "2026-12-17T02:02:00+00:00"
+    },
+    {
       "title": "Serbia mourns as factory explosions death toll rises to 13",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
@@ -1717,28 +1647,10 @@
       "published_at": "2026-12-18T15:21:00+00:00"
     },
     {
-      "title": "Pakistan's first astronaut returns from China's space station",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2azZ5QXJkdDdUVnN2ZHZtQXFqOWRWWXhrRGNaLWJiTGdPcEdIMTR3TXVmaEtzNTJDMnJ3V3lZZnVJdllRYkRkQ3VJUXpPei1Sa2tJY1JJTHFyXzVuZ0k0SmZKY29xazA?oc=5",
-      "published_at": "2026-11-29T08:00:00+00:00"
-    },
-    {
-      "title": "Pakistan’s first astronaut returns to Earth after historic space mission",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZmd6TVl5amRoTU5XSmIya08wUnB4SWRieUNNWTlfQWstbGF1YTBvU0hiMDRUMnd1czJIY1BJbGVMemRPYWhkemdJVHJwa1EzS3M1R1dWSWFHQjF2amRTd3VZZTEyNHFyLVBJUlBXQU80d3ByMlZqNnI1RmN0a0VDYVd4VEw5UU5oNXQxRkV6R0JwWTV5MU11V2tVcVF6RTFjdEk2Sjg4eDNaOG9CNWhiS0FRWdIBuAFBVV95cUxOczQ4YzVoQUQyYzJXMkdTRVNKNktXbHQ3M3pYUDg5WS1tTTE1RXRnclp1T2h2LW14UXB1VjNJWHY0YjJsNUR2TVRGUlo0d0djWlJ1anNsdjJTc3k4NkZYbUJzZl9xM1IwYnE2RFE3Qmp4MDNNNDBONWhWSFFvTUV3N1cyR3ljUGIxbUZuMWFGQXQ2UGtnX1JsVWVxOGRwd2ZjcTFTbDI2bko0QmhtdUQ2TW5pWW4yWmEt?oc=5",
-      "published_at": "2026-11-30T08:14:13+00:00"
-    },
-    {
       "title": "A Houthi official says an airstrike killed 32 prisoners in Yemen, and more Mideast news",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVExQaFRMVTRlUWdjbUVJa0RWTDhOTTZURGxGdC1rRXVBa2VySmNkY0RHdXA4UnlrOFlaa3VndHhnal9fbTlIZ0VVenU0dlV6ZEtZU0ZLMTNiNzBBWi1tQjNLQnpNNlhmcTBKbTd0ZzNxVmtBMkhiOHN3UlVsMFc3SE1vbTlMNVdCOThiTw?oc=5",
       "published_at": "2026-12-11T21:31:00+00:00"
-    },
-    {
-      "title": "Sara Duterte impeachment vote: Will she survive?",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zUDF3R29RMTQzQ1YwaTZFUDAxZUlHYWVrUFJOcnF1R0p5ZVpNY2VOS09oN2ljVUJZM3VTLXcwMmFrOWpSTUJ5My0zTWhFRk1xMXRMNGZUd3pHNUk?oc=5",
-      "published_at": "2026-12-16T23:02:05+00:00"
     },
     {
       "title": "Philippine Senate set to issue verdict in Sara Duterte’s impeachment trial",
@@ -2135,12 +2047,6 @@
       "source": "BBC Technology",
       "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T02:23:09+00:00"
-    },
-    {
-      "title": "Why Duterte’s Impeachment Verdict Is Pivotal for the Philippines",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUV9xTkVyQ0kyR3RDaGNRdUhUQmZQd1NKOTZyemczUkR1LUJxR2lKdzZZeUd4eWIyVTRJZ0x0bE5mYVdaMnJsbFRsMnp6UjI5SUJSY2VrRjBCOVhRQXlLc2JiZWJsV09UZGRSOXNaN3dtMDFSRFlVVGE0LUJpRlk4VHFIUE10djNPNkVSSWFLR0tTWEN5dkJmN0liSmhSSUItUVJwU3hKX0pYODJXU2JhT29HYWRBY3ZyaXc?oc=5",
-      "published_at": "2026-12-17T02:02:00+00:00"
     },
     {
       "title": "Why is Philippines vice-president Sara Duterte facing an impeachment vote?",
@@ -4697,26 +4603,47 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbS1tbGVBVjB4UFB4R01uVGs0WHRqSXpvdW53OHc3S0RFWlA0aThqN1VreFYwR21rdXNEYk1XN2VFdWowMWtVODhPSmtMaTRVeXowY3dhUXVMTEJOdE91cUJ3dzk5d1d5N1dkZ3hqY1RDUXktc1JPSnpocjZtUkN6ZGFpTC1xT3ptZHl3a3FyblZSMWVGb2ZDZE1nbTllU0hzcnBfbG1sMlNyRE0?oc=5",
       "published_at": "2026-11-30T11:08:00+00:00"
+    },
+    {
+      "title": "Pakistan’s first astronaut returns to Earth after historic space mission",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZmd6TVl5amRoTU5XSmIya08wUnB4SWRieUNNWTlfQWstbGF1YTBvU0hiMDRUMnd1czJIY1BJbGVMemRPYWhkemdJVHJwa1EzS3M1R1dWSWFHQjF2amRTd3VZZTEyNHFyLVBJUlBXQU80d3ByMlZqNnI1RmN0a0VDYVd4VEw5UU5oNXQxRkV6R0JwWTV5MU11V2tVcVF6RTFjdEk2Sjg4eDNaOG9CNWhiS0FRWdIBuAFBVV95cUxOczQ4YzVoQUQyYzJXMkdTRVNKNktXbHQ3M3pYUDg5WS1tTTE1RXRnclp1T2h2LW14UXB1VjNJWHY0YjJsNUR2TVRGUlo0d0djWlJ1anNsdjJTc3k4NkZYbUJzZl9xM1IwYnE2RFE3Qmp4MDNNNDBONWhWSFFvTUV3N1cyR3ljUGIxbUZuMWFGQXQ2UGtnX1JsVWVxOGRwd2ZjcTFTbDI2bko0QmhtdUQ2TW5pWW4yWmEt?oc=5",
+      "published_at": "2026-11-30T08:14:13+00:00"
+    },
+    {
+      "title": "Pakistan's first astronaut returns from China's space station",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2azZ5QXJkdDdUVnN2ZHZtQXFqOWRWWXhrRGNaLWJiTGdPcEdIMTR3TXVmaEtzNTJDMnJ3V3lZZnVJdllRYkRkQ3VJUXpPei1Sa2tJY1JJTHFyXzVuZ0k0SmZKY29xazA?oc=5",
+      "published_at": "2026-11-29T08:00:00+00:00"
     }
   ],
   "context_checks": {
     "6268fb9af9d6": {
       "version": 4,
       "query": "france protest deploys",
-      "at": "2026-12-19T15:32:28.830780+00:00",
+      "at": "2026-12-19T16:27:45.393801+00:00",
       "stage": 3,
       "matched": false,
-      "exhausted": false,
-      "searched_days": 365
+      "exhausted": true,
+      "searched_days": 730
     },
     "c42e69d4674a": {
       "version": 4,
       "query": "germany israel signs",
-      "at": "2026-12-19T15:32:28.830780+00:00",
-      "stage": 1,
+      "at": "2026-12-19T16:27:45.393801+00:00",
+      "stage": 2,
       "matched": false,
       "exhausted": false,
-      "searched_days": 30
+      "searched_days": 180
+    },
+    "5a927307257a": {
+      "version": 4,
+      "query": "sus kuttar tilsvarande",
+      "at": "2026-12-19T16:27:45.393801+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
     },
     "bc445e5497c1": {
       "version": 4,
@@ -5068,15 +4995,6 @@
       "matched": false,
       "exhausted": false,
       "searched_days": 30
-    },
-    "5a927307257a": {
-      "version": 4,
-      "query": "sus kuttar tilsvarande",
-      "at": "2026-12-18T16:12:20.646417+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
     },
     "88c7064d67e4": {
       "version": 4,
