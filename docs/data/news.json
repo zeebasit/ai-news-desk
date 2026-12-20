@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:22:25.454326+00:00",
+  "generated_at": "2026-12-20T14:17:31.337040+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -44,10 +44,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-20T04:07:16.129703+00:00",
-          "source_count": 4
-        },
-        {
           "at": "2026-12-20T05:02:21.023032+00:00",
           "source_count": 4
         },
@@ -89,6 +85,10 @@
         },
         {
           "at": "2026-12-20T13:22:25.454326+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-20T14:17:31.337040+00:00",
           "source_count": 3
         }
       ],
@@ -102,93 +102,6 @@
       }
     },
     {
-      "id": "fa660ab2e231",
-      "title": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
-      "summary": "India coalmine explosion kills 42 as toxic gases impede rescue mission The Guardian",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 64.0,
-      "published_at": "2026-12-18T05:33:00+00:00",
-      "source_count": 1,
-      "reasons": [
-        "significant public impact",
-        "reported fatalities",
-        "significant accident with human impact"
-      ],
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRVdJaU5LMndGcDNBSnhDa09fREg2dHVpMnNYazMtaTFXSGJ2QVBDUHpEWkFxNHhybV85OUY1WWI5T1d1M3dCVFlTZXV1T21FMmNJQndORE5XMWRrajQ0OG56VUJjZURZRUNYZU80SlFtUnRxV1lOZ2ZjaDc1QkZ3aVd1WmVORnM4ZmVQSlVpbTAxNEFkQ3dUWXRjZXJUX1dJTXhITjJ4WjhYZ3BUdFlMZzlOS3hYZ1BOLXc?oc=5",
-          "published_at": "2026-12-18T05:33:00+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRVdJaU5LMndGcDNBSnhDa09fREg2dHVpMnNYazMtaTFXSGJ2QVBDUHpEWkFxNHhybV85OUY1WWI5T1d1M3dCVFlTZXV1T21FMmNJQndORE5XMWRrajQ0OG56VUJjZURZRUNYZU80SlFtUnRxV1lOZ2ZjaDc1QkZ3aVd1WmVORnM4ZmVQSlVpbTAxNEFkQ3dUWXRjZXJUX1dJTXhITjJ4WjhYZ3BUdFlMZzlOS3hYZ1BOLXc?oc=5",
-      "first_reported_at": "2026-12-18T05:33:00+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-20T04:07:16.129703+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-20T05:02:21.023032+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-20T05:57:15.011178+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-20T06:52:26.567667+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-20T07:47:37.983026+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-20T08:42:37.499114+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-20T08:46:07.642550+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-20T09:42:12.544160+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-20T10:37:29.494036+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-20T11:32:29.034733+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-20T12:28:04.720075+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-20T13:22:25.454326+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "india explosion coalmine",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
       "id": "e8e18b195052",
       "title": "Second Google engineer resigns publicly amid AI concerns",
       "summary": "Second Google engineer resigns publicly amid AI concerns AP News",
@@ -196,12 +109,13 @@
       "category": "Tech",
       "importance": "Major",
       "background_only": false,
-      "score": 61.9,
+      "score": 67.9,
       "published_at": "2026-12-20T12:51:38+00:00",
-      "source_count": 9,
+      "source_count": 10,
       "reasons": [
         "high-impact event",
-        "frontier AI safety development"
+        "frontier AI safety development",
+        "rapid coverage growth"
       ],
       "sources": [
         {
@@ -247,21 +161,22 @@
           "paywalled": false
         },
         {
-          "name": "CGTN",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS3BGb3FqYzJaOG1RTTRXZ0ZLQWMtX2J2czdZRF9qaTN1b2RmZXFqbWFMM3VJMnFDQjhRd0EzdzMzYlBoNE9xU2xuSzRvbXdLVVJUVzhvQ2xFRm1GQVN5TVg3dDg0V3NLczVKdjVqWjRQSmIxeTVYU1p0NVVRNUN2R0padlBoeXZCWFFiQjBpQzBGZGNVa2lTSktBcHpTdktHRUFibHNJSQ?oc=5",
-          "published_at": "2026-12-20T06:56:04+00:00",
+          "name": "Newsweek",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQXEyN09kTXpwNFB0VjR1clpjV2prUTZBQTFNcWZTTHUwdWNObnJjb1dKYUNtUkdYYkJfXy1YYXlRSUotMmNZaTdqYjdQVnRJTXQxVEpsQ0VGbVczZ3pfdm5qTVdBLTZtMTVHSlNEdERBTTRScjU1aUtFV1JRM2dqOTZCeFdtNkRscnUyMjBCMjBJakdoc0lQcmxHUQ?oc=5",
+          "published_at": "2026-12-19T01:54:00+00:00",
           "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
       "first_reported_at": "2026-12-19T13:05:05+00:00",
-      "update_count": 4,
+      "update_count": 5,
       "updated": true,
+      "coverage_momentum": {
+        "new_sources": 2,
+        "hours": 2.75,
+        "bonus": 6.0
+      },
       "coverage_history": [
-        {
-          "at": "2026-12-20T04:07:16.129703+00:00",
-          "source_count": 8
-        },
         {
           "at": "2026-12-20T05:02:21.023032+00:00",
           "source_count": 8
@@ -305,6 +220,10 @@
         {
           "at": "2026-12-20T13:22:25.454326+00:00",
           "source_count": 9
+        },
+        {
+          "at": "2026-12-20T14:17:31.337040+00:00",
+          "source_count": 10
         }
       ],
       "context": {
@@ -317,115 +236,34 @@
       }
     },
     {
-      "id": "49d8c2143849",
-      "title": "Student suicides in India: Record 14,488 deaths in 2024, state-wise data, causes and the Supreme Court’s new rules",
-      "summary": "Student suicides in India: Record 14,488 deaths in 2024, state-wise data, causes and the Supreme Court’s new rules Education Times",
+      "id": "fa660ab2e231",
+      "title": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
+      "summary": "India coalmine explosion kills 42 as toxic gases impede rescue mission The Guardian",
       "image": "",
-      "category": "US/Canada",
+      "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 57.8,
-      "published_at": "2026-12-18T12:53:00+00:00",
+      "score": 64.0,
+      "published_at": "2026-12-18T05:33:00+00:00",
       "source_count": 1,
       "reasons": [
+        "significant public impact",
         "reported fatalities",
-        "record institutional or health trend"
-      ],
-      "sources": [
-        {
-          "name": "Education Times",
-          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPV3NMSk1HOG9EQ2ZoNzJXSVNwWWl4XzVJNTFJSmhSTDFLTjdmREdMWmprWFZRMEl0SHZNbVhqcmFyOWtrdkc2MF95OWhieEMyYnc1SF9SUjFtbVd2ZS1nZHBwVlYtZ3FvVlFCYVVJM1Y4VzFWbERTZGFXdWtobV9CUkVfODJfQ2cySDFVd1NBbTRoME5oX2pvNFFTSHdEbTZTUTZOYTc3RXNLd1BKSWNWekdBcUhiSHpEa0xZYmVRTkRZMFg4eFpfYVI1enpNRy04RTNsbC1YX2FiRVlvOUwzVFp4ZlRHeUFjNmpXaC05T3JzRHJ2RWRpZENqalM2ekhrT2RTZWZWdFpRZU85M1dEZGlWTdIBmAJBVV95cUxPNXVpMnZGN2w3UUFaZ2ZXOGN6VXBfczZTTVAtSjR3Z3NraGRZWGdGVEVzSDBaanlPZHlFNTVnOVRLdEVWMlBXYjRkMU9LbmlVNHNORDMxWDVGcm5DUXhUalBjNG9OUElWdmpYT3VoeWozSXppVUxVMHJxZzltSlRSYTRyMFJyYmhKQm9yR3RKcTVzc1ROVjNiMGhuckQ1STZOdmltRHVVUnkxa204MUZKRi0xaElzbUtGZGg2TFZMS1RKajQtYnR3ZC0zSlJUMzBYeFVXSjlPS01mbzRpOTZQMDBDNHczeHNKQlhFQi1FYy15WVpNOWo1RmpqczdrbmRJektxRUh5T2VnZ3lnMVV0SDVfbnlBR3FB?oc=5",
-          "published_at": "2026-12-18T12:53:00+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPV3NMSk1HOG9EQ2ZoNzJXSVNwWWl4XzVJNTFJSmhSTDFLTjdmREdMWmprWFZRMEl0SHZNbVhqcmFyOWtrdkc2MF95OWhieEMyYnc1SF9SUjFtbVd2ZS1nZHBwVlYtZ3FvVlFCYVVJM1Y4VzFWbERTZGFXdWtobV9CUkVfODJfQ2cySDFVd1NBbTRoME5oX2pvNFFTSHdEbTZTUTZOYTc3RXNLd1BKSWNWekdBcUhiSHpEa0xZYmVRTkRZMFg4eFpfYVI1enpNRy04RTNsbC1YX2FiRVlvOUwzVFp4ZlRHeUFjNmpXaC05T3JzRHJ2RWRpZENqalM2ekhrT2RTZWZWdFpRZU85M1dEZGlWTdIBmAJBVV95cUxPNXVpMnZGN2w3UUFaZ2ZXOGN6VXBfczZTTVAtSjR3Z3NraGRZWGdGVEVzSDBaanlPZHlFNTVnOVRLdEVWMlBXYjRkMU9LbmlVNHNORDMxWDVGcm5DUXhUalBjNG9OUElWdmpYT3VoeWozSXppVUxVMHJxZzltSlRSYTRyMFJyYmhKQm9yR3RKcTVzc1ROVjNiMGhuckQ1STZOdmltRHVVUnkxa204MUZKRi0xaElzbUtGZGg2TFZMS1RKajQtYnR3ZC0zSlJUMzBYeFVXSjlPS01mbzRpOTZQMDBDNHczeHNKQlhFQi1FYy15WVpNOWo1RmpqczdrbmRJektxRUh5T2VnZ3lnMVV0SDVfbnlBR3FB?oc=5",
-      "first_reported_at": "2026-12-18T12:53:00+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-20T05:57:15.011178+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-20T06:52:26.567667+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-20T07:47:37.983026+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-20T08:42:37.499114+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-20T08:46:07.642550+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-20T09:42:12.544160+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-20T10:37:29.494036+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-20T11:32:29.034733+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-20T12:28:04.720075+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-20T13:22:25.454326+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "student india record",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "4b6149be48e7",
-      "title": "5 workers killed in explosion, fire at main Russian nuclear weapons research center",
-      "summary": "5 workers killed in explosion, fire at main Russian nuclear weapons research center ABC7 Bay Area",
-      "image": "",
-      "category": "Europe/UK",
-      "importance": "Major",
-      "background_only": false,
-      "score": 57.6,
-      "published_at": "2026-12-19T19:51:55+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event",
         "significant accident with human impact"
       ],
       "sources": [
         {
-          "name": "ABC7 Bay Area",
-          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPa3pyMjFkMDFFeEF1eUUzVU5NOERBNE9qWG9rX1JKNjNtZGRINWV6VGdRV2FBaExDYnJaWXE2aEh5NTdfZnRKc3czYVlELVpSdzhieVN2ajhGVjdhWVlHRGpyLVpRNEZ4bTJ2Q3lEN01EdGFpUFBwZUxhLU1QQTVuZE12LVM0elZnb0Y0NDhKejNmdnh6ekNFc1piVGQwdjZfejlaXy1CaDZSaXZsYWN1dFdSZGt6TFdMVnZ4anIwM0RYZ093ZWN4NEFyNmdVbzdpV1BvZTJZa3RCd001d0RUc0VFZVJvdE5nUGVVRGIyNkRCZHRIV2pDeVRQNkVBSHlfSDVlSkdKNE83ZDZsMGYwWnItRHlJcnBILTJjNHhNdnBFYmUwSmVGS043clV4Q29DbEVQbERXck41WjdxREJvVklMd3lXMlRhZjE2cXFOWDdmZzE3VEtpZnM1TkNKUmFiQzBOSDFHT08wREZaWVBNM0VoOWozems?oc=5",
-          "published_at": "2026-12-19T19:51:55+00:00",
+          "name": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRVdJaU5LMndGcDNBSnhDa09fREg2dHVpMnNYazMtaTFXSGJ2QVBDUHpEWkFxNHhybV85OUY1WWI5T1d1M3dCVFlTZXV1T21FMmNJQndORE5XMWRrajQ0OG56VUJjZURZRUNYZU80SlFtUnRxV1lOZ2ZjaDc1QkZ3aVd1WmVORnM4ZmVQSlVpbTAxNEFkQ3dUWXRjZXJUX1dJTXhITjJ4WjhYZ3BUdFlMZzlOS3hYZ1BOLXc?oc=5",
+          "published_at": "2026-12-18T05:33:00+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPa3pyMjFkMDFFeEF1eUUzVU5NOERBNE9qWG9rX1JKNjNtZGRINWV6VGdRV2FBaExDYnJaWXE2aEh5NTdfZnRKc3czYVlELVpSdzhieVN2ajhGVjdhWVlHRGpyLVpRNEZ4bTJ2Q3lEN01EdGFpUFBwZUxhLU1QQTVuZE12LVM0elZnb0Y0NDhKejNmdnh6ekNFc1piVGQwdjZfejlaXy1CaDZSaXZsYWN1dFdSZGt6TFdMVnZ4anIwM0RYZ093ZWN4NEFyNmdVbzdpV1BvZTJZa3RCd001d0RUc0VFZVJvdE5nUGVVRGIyNkRCZHRIV2pDeVRQNkVBSHlfSDVlSkdKNE83ZDZsMGYwWnItRHlJcnBILTJjNHhNdnBFYmUwSmVGS043clV4Q29DbEVQbERXck41WjdxREJvVklMd3lXMlRhZjE2cXFOWDdmZzE3VEtpZnM1TkNKUmFiQzBOSDFHT08wREZaWVBNM0VoOWozems?oc=5",
-      "first_reported_at": "2026-12-19T19:51:55+00:00",
+      "lead_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRVdJaU5LMndGcDNBSnhDa09fREg2dHVpMnNYazMtaTFXSGJ2QVBDUHpEWkFxNHhybV85OUY1WWI5T1d1M3dCVFlTZXV1T21FMmNJQndORE5XMWRrajQ0OG56VUJjZURZRUNYZU80SlFtUnRxV1lOZ2ZjaDc1QkZ3aVd1WmVORnM4ZmVQSlVpbTAxNEFkQ3dUWXRjZXJUX1dJTXhITjJ4WjhYZ3BUdFlMZzlOS3hYZ1BOLXc?oc=5",
+      "first_reported_at": "2026-12-18T05:33:00+00:00",
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-20T04:07:16.129703+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-20T05:02:21.023032+00:00",
           "source_count": 1
@@ -469,12 +307,16 @@
         {
           "at": "2026-12-20T13:22:25.454326+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-20T14:17:31.337040+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "russian explosion fire",
+        "search_query": "india explosion coalmine",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -509,10 +351,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-20T04:07:16.129703+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-20T05:02:21.023032+00:00",
           "source_count": 1
         },
@@ -554,6 +392,10 @@
         },
         {
           "at": "2026-12-20T13:22:25.454326+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-20T14:17:31.337040+00:00",
           "source_count": 1
         }
       ],
@@ -608,10 +450,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-20T04:07:16.129703+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-20T05:02:21.023032+00:00",
           "source_count": 1
         },
@@ -654,12 +492,114 @@
         {
           "at": "2026-12-20T13:22:25.454326+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-20T14:17:31.337040+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "ai safety hunger",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "69c5044cd387",
+      "title": "General Motors lands Raytheon deal to produce Tomahawk missile parts",
+      "summary": "General Motors lands Raytheon deal to produce Tomahawk missile parts Defence Industry Europe",
+      "image": "",
+      "category": "Europe/UK",
+      "importance": "Major",
+      "background_only": false,
+      "score": 54.4,
+      "published_at": "2026-12-18T16:36:53+00:00",
+      "source_count": 3,
+      "reasons": [
+        "high-impact event",
+        "defence industrial agreement"
+      ],
+      "sources": [
+        {
+          "name": "Breaking Defense",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMWE2aHhmS1ZPdTRBV1VhT3g1N3FyZUVPZVZEd1BfdThQbFhWTGhoVUx4U3JQR2M5OVY2cEhhdnhRXzMwY2FwRUJ0ZmxPOHZqOF9SWUc5THBZZE1rUTVNSC1Ca2hZLVJNN2ZUR1VJVDByRHA2Nk4xRlNQWHZFQ25VQkU5aDdwRlJaeEN5M05hWGpFR1M5U284bHVidl82Z3ZwREMxOGdwMA?oc=5",
+          "published_at": "2026-12-18T16:36:53+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Defence Industry Europe",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeFM3RGJtTmx0YzFGSUhrUk5PRGxBZ3pvV2ZwTGhYZXk2dzdlUG4zNVRJOTJaXzdaT2lxbkpad1kxRzl1YUlJT3pQX1FHWmFTNGEzUVFMVlVVVUpiaWRTUHZyX2d6aXgxaE1XaTFuS2k0X3gzVGhZeGhKR19UVGFMV3hQWEI4UUM1UzhxQ0l5ZFZaMGhueVVQR2lyS085QWJkdXVGaERfM1JhSGkwSVZhOGVKempyUzFjU1hwcTZSVi1LVVk1STVKbE1tcVdLTGM?oc=5",
+          "published_at": "2026-12-18T15:00:46+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Quartz",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB6V19mSFJYM3BBaXlPakVmT3UtaTNUV3B3U29PZ1JQcmRLTkdfMkRpQ3RVU1BfV0xveHhSVHRFblo1eHh5djhwdm9mVHNsUFk0V0NtSkhYYjN6Z0JvUmE3dm15RDVtMHNKUS1TZzlqdlNNWkd5Z2pz?oc=5",
+          "published_at": "2026-12-18T13:21:45+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeFM3RGJtTmx0YzFGSUhrUk5PRGxBZ3pvV2ZwTGhYZXk2dzdlUG4zNVRJOTJaXzdaT2lxbkpad1kxRzl1YUlJT3pQX1FHWmFTNGEzUVFMVlVVVUpiaWRTUHZyX2d6aXgxaE1XaTFuS2k0X3gzVGhZeGhKR19UVGFMV3hQWEI4UUM1UzhxQ0l5ZFZaMGhueVVQR2lyS085QWJkdXVGaERfM1JhSGkwSVZhOGVKempyUzFjU1hwcTZSVi1LVVk1STVKbE1tcVdLTGM?oc=5",
+      "first_reported_at": "2026-12-18T16:36:53+00:00",
+      "update_count": 1,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-12-20T05:02:21.023032+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-20T05:57:15.011178+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-20T06:52:26.567667+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-20T07:47:37.983026+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-20T08:42:37.499114+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-20T08:46:07.642550+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-20T09:42:12.544160+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-20T10:37:29.494036+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-20T11:32:29.034733+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-20T12:28:04.720075+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-20T13:22:25.454326+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-20T14:17:31.337040+00:00",
+          "source_count": 3
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "general motors raytheon",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -692,12 +632,8 @@
       "lead_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOVJNUXNwWXk0UlZQTUdmb0lDNVdha2gyU2dFeXpjNWxNb29RU3RaVEwydmdhb1FfbTdRaUgybmx1Y2VwM0dEdUVpanhIdE1GaHFkaWhqdDhhaG8tZkRSdW1BZHZtYkZKcTVkaUVwOHY1Sm51SVRzeFN5RmlvMVp0UWtncEM4Yjc4WDNPMUdndDUwRkxrYVFEbUtvMVVkbkJTQWw5UDFZSjVYdkZx0gGyAUFVX3lxTE4zUGRlMFJDZzVSU0k4TUdLbjEtSnNjdllMaFpQWXVNTzd0WU5vb1Q5OWN0YUxKam04TDh1Z0N3V3Z4bG9WSjV3dkhBdk9Qek9zU0Voc0J6X3pUYUtoRHRyR1RLOUpHZ2FnMnlEb21LM19LYmxMWUdQbHMxZ1lCUDA1MG54Ump2RU80TkNoME42VXNKbFIwWThxVllObkJUOGdfN2xuOHd2WkNEUzBTYXVPanc?oc=5",
       "first_reported_at": "2026-12-18T02:43:03+00:00",
       "update_count": 7,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-20T04:07:16.129703+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-20T05:02:21.023032+00:00",
           "source_count": 1
@@ -740,6 +676,10 @@
         },
         {
           "at": "2026-12-20T13:22:25.454326+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-20T14:17:31.337040+00:00",
           "source_count": 1
         }
       ],
@@ -842,6 +782,10 @@
         {
           "at": "2026-12-20T13:22:25.454326+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-20T14:17:31.337040+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -858,98 +802,6 @@
         "search_days": 730,
         "searched_days": 30,
         "search_status": "matched"
-      }
-    },
-    {
-      "id": "69c5044cd387",
-      "title": "General Motors lands Raytheon deal to produce Tomahawk missile parts",
-      "summary": "General Motors lands Raytheon deal to produce Tomahawk missile parts Defence Industry Europe",
-      "image": "",
-      "category": "Europe/UK",
-      "importance": "Major",
-      "background_only": false,
-      "score": 52.4,
-      "published_at": "2026-12-18T16:36:53+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "defence industrial agreement"
-      ],
-      "sources": [
-        {
-          "name": "Breaking Defense",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMWE2aHhmS1ZPdTRBV1VhT3g1N3FyZUVPZVZEd1BfdThQbFhWTGhoVUx4U3JQR2M5OVY2cEhhdnhRXzMwY2FwRUJ0ZmxPOHZqOF9SWUc5THBZZE1rUTVNSC1Ca2hZLVJNN2ZUR1VJVDByRHA2Nk4xRlNQWHZFQ25VQkU5aDdwRlJaeEN5M05hWGpFR1M5U284bHVidl82Z3ZwREMxOGdwMA?oc=5",
-          "published_at": "2026-12-18T16:36:53+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Defence Industry Europe",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeFM3RGJtTmx0YzFGSUhrUk5PRGxBZ3pvV2ZwTGhYZXk2dzdlUG4zNVRJOTJaXzdaT2lxbkpad1kxRzl1YUlJT3pQX1FHWmFTNGEzUVFMVlVVVUpiaWRTUHZyX2d6aXgxaE1XaTFuS2k0X3gzVGhZeGhKR19UVGFMV3hQWEI4UUM1UzhxQ0l5ZFZaMGhueVVQR2lyS085QWJkdXVGaERfM1JhSGkwSVZhOGVKempyUzFjU1hwcTZSVi1LVVk1STVKbE1tcVdLTGM?oc=5",
-          "published_at": "2026-12-18T15:00:46+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeFM3RGJtTmx0YzFGSUhrUk5PRGxBZ3pvV2ZwTGhYZXk2dzdlUG4zNVRJOTJaXzdaT2lxbkpad1kxRzl1YUlJT3pQX1FHWmFTNGEzUVFMVlVVVUpiaWRTUHZyX2d6aXgxaE1XaTFuS2k0X3gzVGhZeGhKR19UVGFMV3hQWEI4UUM1UzhxQ0l5ZFZaMGhueVVQR2lyS085QWJkdXVGaERfM1JhSGkwSVZhOGVKempyUzFjU1hwcTZSVi1LVVk1STVKbE1tcVdLTGM?oc=5",
-      "first_reported_at": "2026-12-18T16:36:53+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-20T04:07:16.129703+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-20T05:02:21.023032+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-20T05:57:15.011178+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-20T06:52:26.567667+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-20T07:47:37.983026+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-20T08:42:37.499114+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-20T08:46:07.642550+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-20T09:42:12.544160+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-20T10:37:29.494036+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-20T11:32:29.034733+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-20T12:28:04.720075+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-20T13:22:25.454326+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "general motors raytheon",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
       }
     },
     {
@@ -983,6 +835,10 @@
         {
           "at": "2026-12-20T13:22:25.454326+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-20T14:17:31.337040+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -990,7 +846,7 @@
         "coverage_from": null,
         "search_query": "watch google neel resignation safety",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -1022,10 +878,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-20T04:07:16.129703+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-20T05:02:21.023032+00:00",
           "source_count": 1
@@ -1068,6 +920,10 @@
         },
         {
           "at": "2026-12-20T13:22:25.454326+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-20T14:17:31.337040+00:00",
           "source_count": 1
         }
       ],
@@ -1109,10 +965,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-20T04:07:16.129703+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-20T05:02:21.023032+00:00",
           "source_count": 1
         },
@@ -1154,6 +1006,10 @@
         },
         {
           "at": "2026-12-20T13:22:25.454326+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-20T14:17:31.337040+00:00",
           "source_count": 1
         }
       ],
@@ -1233,6 +1089,10 @@
         {
           "at": "2026-12-20T13:22:25.454326+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-20T14:17:31.337040+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1285,10 +1145,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-20T04:07:16.129703+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-20T05:02:21.023032+00:00",
           "source_count": 3
         },
@@ -1330,6 +1186,10 @@
         },
         {
           "at": "2026-12-20T13:22:25.454326+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-20T14:17:31.337040+00:00",
           "source_count": 3
         }
       ],
@@ -1396,10 +1256,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-20T04:07:16.129703+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-20T05:02:21.023032+00:00",
           "source_count": 2
         },
@@ -1442,6 +1298,10 @@
         {
           "at": "2026-12-20T13:22:25.454326+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-20T14:17:31.337040+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -1450,133 +1310,6 @@
         "search_query": "australia home affairs",
         "search_days": 730,
         "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "6c07135a6481",
-      "title": "Sara Duterte’s impeachment is no victory for Philippine democracy",
-      "summary": "Sara Duterte’s impeachment is no victory for Philippine democracy Al Jazeera",
-      "image": "",
-      "category": "World",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 41.6,
-      "published_at": "2026-12-20T11:16:36+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "leadership/governance change",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MTGp4VGZpeks0d3lYbkt3VEZBODN0MVdBX1dBNGoxbDNxQmlRUDhVWHItNFpEUFlyVzQtVDY2cXFna09jWTNJNGFwSUJWdEJPSkJPWHROV2FHQUk?oc=5",
-          "published_at": "2026-12-18T07:05:36+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMjg5TzVERzZ2d1VaV1FrSGRoT20xUUxLbnRiSExtNURMLXVDUVVpR2kzRVJ3UGRoUC0wbUhfemcyb1A2M2I3OUxkcXJ1Q0JnMUZhaWFweGQ3bm1jYXd1RDZFZDBTdW04cFIwRHBqM2tLS05DQW9mUXRLaVFiSm51Y2t4WVIxZDNvUWFWU29uSHFoVV9uZ25GY29vdXI0UjZBcTZrdmlhWDlJRnJkUWQw0gG0AUFVX3lxTE5GNWxzR2NzNXl1enBhSWRWSE05NWo2QW8wQmhCNVZYejZ6cjZ0R3ZicERTRG9fZ09mSEFpZ3ROeGlJZEctdEs2djlFMDJkN1pZdkNycl93MGUtZ1BDSEhxNWhhQWNsaEhkMEJVdEtmS0hTSmxwbHRTbnFONERwSnI4cEMxMG5MQU5UQzVTWUVHTllIWUFuVGdTeDhLZ1RfT09EcmZCalVLR19aOWY3VGttaWhOdQ?oc=5",
-          "published_at": "2026-12-19T00:01:41+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMjg5TzVERzZ2d1VaV1FrSGRoT20xUUxLbnRiSExtNURMLXVDUVVpR2kzRVJ3UGRoUC0wbUhfemcyb1A2M2I3OUxkcXJ1Q0JnMUZhaWFweGQ3bm1jYXd1RDZFZDBTdW04cFIwRHBqM2tLS05DQW9mUXRLaVFiSm51Y2t4WVIxZDNvUWFWU29uSHFoVV9uZ25GY29vdXI0UjZBcTZrdmlhWDlJRnJkUWQw0gG0AUFVX3lxTE5GNWxzR2NzNXl1enBhSWRWSE05NWo2QW8wQmhCNVZYejZ6cjZ0R3ZicERTRG9fZ09mSEFpZ3ROeGlJZEctdEs2djlFMDJkN1pZdkNycl93MGUtZ1BDSEhxNWhhQWNsaEhkMEJVdEtmS0hTSmxwbHRTbnFONERwSnI4cEMxMG5MQU5UQzVTWUVHTllIWUFuVGdTeDhLZ1RfT09EcmZCalVLR19aOWY3VGttaWhOdQ?oc=5",
-      "first_reported_at": "2026-12-20T11:16:36+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-20T13:22:25.454326+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Sara Duterte impeachment vote: Will she survive?",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zUDF3R29RMTQzQ1YwaTZFUDAxZUlHYWVrUFJOcnF1R0p5ZVpNY2VOS09oN2ljVUJZM3VTLXcwMmFrOWpSTUJ5My0zTWhFRk1xMXRMNGZUd3pHNUk?oc=5",
-            "published_at": "2026-12-16T23:02:05+00:00"
-          },
-          {
-            "title": "Philippine Senate set to issue verdict in Sara Duterte’s impeachment trial",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONl9HUG92RldyVjBnT1ZuM1hFelVHY3FPSlRTdldTLUJOQlJkQmU5bGI5dWxtLXJtQVdBZlgwWEdrUlN5SlQxMzdIVFNRREczczNuWlNsUlhhZG9SUGp2Vk9aOU9DcnUtOWFBc3lCS1FPYzZyLUhGNlVrRFpZanh0NHhrd09mbUtIZlc0RW5jRE9iM19hZXVSZGNWTkZWYllKQ3dxVm9RQ2VOYnJEREZDZUtHVdIBuAFBVV95cUxPai1PbjdkVmVkRm1xMzE3X2wyZ0liSnNlODdPR3ZlTmZHc2ZCM255Qm5lQ3RYR3BMVVBidmVZUkVpNExnOXBuNXRwUTZFN010a3ZqbkFDZGx2OXVxM00wZUdLd1E5ZlRjRGtFaGI5SXFRTm92MV9mS1o3YU16UXR5MTlMMFVVcDIwLUxtN2tXbHZHSmk0X2xBWTV2XzNCMWhnNk43Q2FmbnB3NXhxNkhtWEVqSFdKa1lL?oc=5",
-            "published_at": "2026-12-17T00:00:45+00:00"
-          },
-          {
-            "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth after impeachment trial",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlFpNzlZTDVJQk5OSlV1VTYzckxXQnhrdmdZV2VUV1RGb2RSRURtcWtuTHlnZTNZVWYta1htLWNkdHU1UVl1U2d5eGY3dFA3QTNIWVhOTW5RblhzeVBNdUU5UzJxaXZiQjlHMGEzSXJjaUF3YndpYmJ3X2gyOEd3ZEJhUmJnVFcwU0g0TDRmNUZ4VHFLNUZDT3VrRUllZFdxcGRNVjVZYmVkVmtMQklQbw?oc=5",
-            "published_at": "2026-12-17T09:19:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-16T23:02:05+00:00",
-        "search_query": "sara duterte philippine",
-        "search_days": 730,
-        "searched_days": null,
-        "search_status": "matched"
-      }
-    },
-    {
-      "id": "c39062f96d43",
-      "title": "Scores hurt and 7 killed as Bangladesh security forces clash with supporters of ex-leader Hasina",
-      "summary": "Scores hurt and 7 killed as Bangladesh security forces clash with supporters of ex-leader Hasina AP News",
-      "image": "",
-      "category": "World",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 40.1,
-      "published_at": "2026-12-20T04:13:00+00:00",
-      "source_count": 3,
-      "reasons": [
-        "reported fatalities",
-        "3 trusted sources",
-        "broad recent coverage"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTzl1ODhIVTh1cE9aMW5QbmxseWpKM3pMZE4tcU9rUVhHWnkxbDh2ZkhsaWVrcG1semJyQWNpRmo3MF9MOGEtLWR2dFVNN2NXaGF5dURqLUd3SjRDb0htdUV2Sk5FTDJyZnEtX2UzSGhLQnA5RWUyeXQ3S0xPa2ktWTFMVmFJUUJrVHVodEkzQmswd3J0NUNLNEZnQQ?oc=5",
-          "published_at": "2026-12-20T04:13:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUNKdElEQjY3djFic25tOWhrblB1cVlGMFpYbDhFYmlyR043SXN0ZTN6VXdKUTcwelpDSnI0TGpHWlFYVGlObEhzTW5EUFVXc211WWxzX1NzdjRyWEpjLUJpVEpDSDVVTVA0ZW4tRUJyZk42cWJuRHJRWVFfM200OUIxZTJYRklESE1aTUNUZzQ4WUwtZmNTeHJ0cEpzd3pGb1hDekI5VnlIV0NZdGtoU1lidmJBdw?oc=5",
-          "published_at": "2026-12-19T16:34:17+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMnpQZ05Ya21uUmV1ZWU2T3JHZml5Y3psMTlDb0pBdVBNV24wSndlOVpfcDE2MHdQclhkZExSbkwyNWlHR184NGx5d3BmREktTmN5Uk85WmJlcEhnbDc5SmFza3duVEVrSU1hdEx2SDZ3ancxak9WaTV5cWJBX2tnZnA0TmpXVHozMDM0eF9IYkNRcU5ZSGkxc3g5U1pFSmN4UTJ5OHE4M3FsRHJZemJNR1d3YTdNd9IBuwFBVV95cUxOcTVJa0llUnN4TXZuSV9YZDdGNk1uNk5FaGtCbDd6RXBHc1lUTTJycDZDVm0xNHZFdXZkRG5jbzdnU29XamM4NTNKVmVWU0FvS0pITFFCNnBLYXRBZ2h0NTh3LXp6OGZBdWtaOTZBRHJXQjdIZGVhanlzTDNxMUdUUjZGMUlNTXJwYjNUSml6T0ZZVFllUElYNmVqSGEtYXp6dzc0M0ZzcDNscHVDSmNqZmRYdU5NdWtvMGZj?oc=5",
-          "published_at": "2026-12-19T23:52:51+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTzl1ODhIVTh1cE9aMW5QbmxseWpKM3pMZE4tcU9rUVhHWnkxbDh2ZkhsaWVrcG1semJyQWNpRmo3MF9MOGEtLWR2dFVNN2NXaGF5dURqLUd3SjRDb0htdUV2Sk5FTDJyZnEtX2UzSGhLQnA5RWUyeXQ3S0xPa2ktWTFMVmFJUUJrVHVodEkzQmswd3J0NUNLNEZnQQ?oc=5",
-      "first_reported_at": "2026-12-20T04:13:00+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-20T12:28:04.720075+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-20T13:22:25.454326+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "scores bangladesh hasina",
-        "search_days": 730,
-        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -1623,6 +1356,10 @@
       "coverage_history": [
         {
           "at": "2026-12-20T13:22:25.454326+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-20T14:17:31.337040+00:00",
           "source_count": 3
         }
       ],
@@ -1672,6 +1409,10 @@
         {
           "at": "2026-12-20T13:22:25.454326+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-20T14:17:31.337040+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1679,7 +1420,7 @@
         "coverage_from": null,
         "search_query": "cholera mozambique africa outbreak",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -1692,7 +1433,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 38.2,
-      "published_at": "2026-12-20T12:48:00+00:00",
+      "published_at": "2026-12-20T13:45:50+00:00",
       "source_count": 2,
       "reasons": [
         "significant public impact",
@@ -1700,25 +1441,29 @@
       ],
       "sources": [
         {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbW5FSHpVZTY2M2hjVWc5elFhanpqeDd2WEtmQncwR1VKSzEtVzlOV1IzTXJxTjNxQ05RSUxYU3FxTzRTa2xoWWFCZ1RyTEluTzBkXzFhZkVJOG43b2VsMDA2YWNEYWtxTXJjZmxlczVrSERoQWhLYlg5ZkM3MnJyVXJIblB1ZWl2UjF5SWpLYVhaLUJFTWc?oc=5",
-          "published_at": "2026-12-20T12:48:00+00:00",
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5",
+          "published_at": "2026-12-20T13:45:50+00:00",
           "paywalled": false
         },
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5",
-          "published_at": "2026-12-20T12:19:07+00:00",
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbW5FSHpVZTY2M2hjVWc5elFhanpqeDd2WEtmQncwR1VKSzEtVzlOV1IzTXJxTjNxQ05RSUxYU3FxTzRTa2xoWWFCZ1RyTEluTzBkXzFhZkVJOG43b2VsMDA2YWNEYWtxTXJjZmxlczVrSERoQWhLYlg5ZkM3MnJyVXJIblB1ZWl2UjF5SWpLYVhaLUJFTWc?oc=5",
+          "published_at": "2026-12-20T12:48:00+00:00",
           "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbW5FSHpVZTY2M2hjVWc5elFhanpqeDd2WEtmQncwR1VKSzEtVzlOV1IzTXJxTjNxQ05RSUxYU3FxTzRTa2xoWWFCZ1RyTEluTzBkXzFhZkVJOG43b2VsMDA2YWNEYWtxTXJjZmxlczVrSERoQWhLYlg5ZkM3MnJyVXJIblB1ZWl2UjF5SWpLYVhaLUJFTWc?oc=5",
       "first_reported_at": "2026-12-20T12:48:00+00:00",
-      "update_count": 0,
-      "updated": false,
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-20T13:22:25.454326+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-20T14:17:31.337040+00:00",
           "source_count": 2
         }
       ],
@@ -1779,10 +1524,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-20T04:07:16.129703+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-20T05:02:21.023032+00:00",
           "source_count": 1
         },
@@ -1825,6 +1566,10 @@
         {
           "at": "2026-12-20T13:22:25.454326+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-20T14:17:31.337040+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1834,6 +1579,55 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
+      }
+    },
+    {
+      "id": "df79aca9c670",
+      "title": "Drone attack in Sudan kills 13 civilians, rights group says",
+      "summary": "Drone attack in Sudan kills 13 civilians, rights group says Al Jazeera",
+      "image": "",
+      "category": "World",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 38.0,
+      "published_at": "2026-12-20T12:41:44+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "mass-casualty attack"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaTRnaDAwbUtsVUJHblRSdV9GQzZkY21tV2R6RnNtTkdTQXU0NlBBMDV5SzFJTk5pVXpTTUlCWUluSDU1aVdnaTMtOTIwWk5fX00yVGViRm04cXpDQ2tYaFRwLU9nWTY3alB4RzR5VFpBWDhvanJwZTZaYXlxLV9EN2gxZWFjN09velhBY1U4S1ZtVURDdGxSblBiOVJ6NHJVblHSAacBQVVfeXFMTlUwYVBpTWxPT2RyOGowN1oyalpCQVFVT3RfVG1tUFVyYVVpVjFISDlrVWZqZmVUbndxd3JKLTE5M0x0XzBzTU1TYUdTb0hfNElwb3JRRmk3bGFqaVA1Wndia1dxN3o2RFBhZFNfR3c1LWxXVGNVQ1dESERzMk5EQjBYYVJ3a2FiX2JLS3A5Mk92M1p1UGp3anBNNTBESE0tRmstNk55Ujg?oc=5",
+          "published_at": "2026-12-20T12:41:44+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaTRnaDAwbUtsVUJHblRSdV9GQzZkY21tV2R6RnNtTkdTQXU0NlBBMDV5SzFJTk5pVXpTTUlCWUluSDU1aVdnaTMtOTIwWk5fX00yVGViRm04cXpDQ2tYaFRwLU9nWTY3alB4RzR5VFpBWDhvanJwZTZaYXlxLV9EN2gxZWFjN09velhBY1U4S1ZtVURDdGxSblBiOVJ6NHJVblHSAacBQVVfeXFMTlUwYVBpTWxPT2RyOGowN1oyalpCQVFVT3RfVG1tUFVyYVVpVjFISDlrVWZqZmVUbndxd3JKLTE5M0x0XzBzTU1TYUdTb0hfNElwb3JRRmk3bGFqaVA1Wndia1dxN3o2RFBhZFNfR3c1LWxXVGNVQ1dESERzMk5EQjBYYVJ3a2FiX2JLS3A5Mk92M1p1UGp3anBNNTBESE0tRmstNk55Ujg?oc=5",
+      "first_reported_at": "2026-12-20T12:41:44+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-20T14:17:31.337040+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Drone attack on Sudan’s capital Khartoum kills one",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS2JMUFVKdENiX0JxREZ6emZRRG5fYkdDeGt0NXo3UFllSHNRM0w3TE90MHhjdU02N0pTXzJFRnNJZ3lwMUhuVFBUclZfM2U3TjBpUGVadXdrNk4tSnJYWXFSenhsUUtud3dPWlA1blY4OHp6S1FyWTRjNVVUdkRCRHNEcTFhVDBhaVhSNnlrMF9idW1panfSAZsBQVVfeXFMTTI2ZHVZSnRPWEJQNnYxUEhvVUdDRGFwekx3dG9YQjZpYl9DQ0dQb1NCWk55cFZfWVdDa2pQRUF0N194Y0VocnB1YWM3Uk9Rb1JBaWkyTG05WHVfc0pxaWF5MDMzbTFJZWJoMlJQOHNSY0l6eXB4dVZzZHUxd2NKazVrVVZiZE11eGF1eWw1d19VTWxXOTZfRzdyUTg?oc=5",
+            "published_at": "2026-12-14T14:05:54+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-14T14:05:54+00:00",
+        "search_query": "drone sudan attack",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
       }
     },
     {
@@ -1865,10 +1659,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-20T04:07:16.129703+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-20T05:02:21.023032+00:00",
           "source_count": 1
         },
@@ -1910,6 +1700,10 @@
         },
         {
           "at": "2026-12-20T13:22:25.454326+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-20T14:17:31.337040+00:00",
           "source_count": 1
         }
       ],
@@ -1974,24 +1768,6 @@
       "published_at": "2026-12-19T01:43:43+00:00"
     },
     {
-      "title": "Sara Duterte impeachment vote: Will she survive?",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zUDF3R29RMTQzQ1YwaTZFUDAxZUlHYWVrUFJOcnF1R0p5ZVpNY2VOS09oN2ljVUJZM3VTLXcwMmFrOWpSTUJ5My0zTWhFRk1xMXRMNGZUd3pHNUk?oc=5",
-      "published_at": "2026-12-16T23:02:05+00:00"
-    },
-    {
-      "title": "Philippine Senate set to issue verdict in Sara Duterte’s impeachment trial",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONl9HUG92RldyVjBnT1ZuM1hFelVHY3FPSlRTdldTLUJOQlJkQmU5bGI5dWxtLXJtQVdBZlgwWEdrUlN5SlQxMzdIVFNRREczczNuWlNsUlhhZG9SUGp2Vk9aOU9DcnUtOWFBc3lCS1FPYzZyLUhGNlVrRFpZanh0NHhrd09mbUtIZlc0RW5jRE9iM19hZXVSZGNWTkZWYllKQ3dxVm9RQ2VOYnJEREZDZUtHVdIBuAFBVV95cUxPai1PbjdkVmVkRm1xMzE3X2wyZ0liSnNlODdPR3ZlTmZHc2ZCM255Qm5lQ3RYR3BMVVBidmVZUkVpNExnOXBuNXRwUTZFN010a3ZqbkFDZGx2OXVxM00wZUdLd1E5ZlRjRGtFaGI5SXFRTm92MV9mS1o3YU16UXR5MTlMMFVVcDIwLUxtN2tXbHZHSmk0X2xBWTV2XzNCMWhnNk43Q2FmbnB3NXhxNkhtWEVqSFdKa1lL?oc=5",
-      "published_at": "2026-12-17T00:00:45+00:00"
-    },
-    {
-      "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth after impeachment trial",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlFpNzlZTDVJQk5OSlV1VTYzckxXQnhrdmdZV2VUV1RGb2RSRURtcWtuTHlnZTNZVWYta1htLWNkdHU1UVl1U2d5eGY3dFA3QTNIWVhOTW5RblhzeVBNdUU5UzJxaXZiQjlHMGEzSXJjaUF3YndpYmJ3X2gyOEd3ZEJhUmJnVFcwU0g0TDRmNUZ4VHFLNUZDT3VrRUllZFdxcGRNVjVZYmVkVmtMQklQbw?oc=5",
-      "published_at": "2026-12-17T09:19:00+00:00"
-    },
-    {
       "title": "US military strike on boat in the Caribbean kills three people",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVUxxQkJocGhEc3FjV0Zra29EMFJad0N2Y3JaOFlaV2hnaG1yWnd1MVR1WXdQX1RrRFByRHJibU9jeTFiU3VlTnRRRmJHV3h3MGY5SjFWZG1iZ1FRQmJjQlR1X0tRMFAxZGpabGRjZ2xwRlNwTU1nYTZNRFlsdFV4cXAtWDN1LW5CQmNMVHNqN0RVT1o1OVlzRFA4dEJNZ3NSc3M3c3Z3MNIBrAFBVV95cUxPUUR1SE9PYnRwVTJIQkV1ZV9NeGM1U3h1NGNaN0UzclFqZFp0VmRvRnhoOTZYNXY0WWxFQ08taVhaQWdNRDlxalpIaEp1YjNTMTRnVVZWVmU2S29lSm1ZMDM3Wkx0ODBoUldtUnU0dk9mR2dOdFJ5NTRsNEFaTUFXOE02Q0hjNC1DeXJoMTg4clJfRmhlQVh2bVZ2X1BHeWVtYjRWWGRBQTIxd2dZ?oc=5",
@@ -2016,10 +1792,22 @@
       "published_at": "2026-12-12T08:00:00+00:00"
     },
     {
+      "title": "Drone attack on Sudan’s capital Khartoum kills one",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS2JMUFVKdENiX0JxREZ6emZRRG5fYkdDeGt0NXo3UFllSHNRM0w3TE90MHhjdU02N0pTXzJFRnNJZ3lwMUhuVFBUclZfM2U3TjBpUGVadXdrNk4tSnJYWXFSenhsUUtud3dPWlA1blY4OHp6S1FyWTRjNVVUdkRCRHNEcTFhVDBhaVhSNnlrMF9idW1panfSAZsBQVVfeXFMTTI2ZHVZSnRPWEJQNnYxUEhvVUdDRGFwekx3dG9YQjZpYl9DQ0dQb1NCWk55cFZfWVdDa2pQRUF0N194Y0VocnB1YWM3Uk9Rb1JBaWkyTG05WHVfc0pxaWF5MDMzbTFJZWJoMlJQOHNSY0l6eXB4dVZzZHUxd2NKazVrVVZiZE11eGF1eWw1d19VTWxXOTZfRzdyUTg?oc=5",
+      "published_at": "2026-12-14T14:05:54+00:00"
+    },
+    {
       "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbW5FSHpVZTY2M2hjVWc5elFhanpqeDd2WEtmQncwR1VKSzEtVzlOV1IzTXJxTjNxQ05RSUxYU3FxTzRTa2xoWWFCZ1RyTEluTzBkXzFhZkVJOG43b2VsMDA2YWNEYWtxTXJjZmxlczVrSERoQWhLYlg5ZkM3MnJyVXJIblB1ZWl2UjF5SWpLYVhaLUJFTWc?oc=5",
       "published_at": "2026-12-20T12:48:00+00:00"
+    },
+    {
+      "title": "Drone attack in Sudan kills 13 civilians, rights group says",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaTRnaDAwbUtsVUJHblRSdV9GQzZkY21tV2R6RnNtTkdTQXU0NlBBMDV5SzFJTk5pVXpTTUlCWUluSDU1aVdnaTMtOTIwWk5fX00yVGViRm04cXpDQ2tYaFRwLU9nWTY3alB4RzR5VFpBWDhvanJwZTZaYXlxLV9EN2gxZWFjN09velhBY1U4S1ZtVURDdGxSblBiOVJ6NHJVblHSAacBQVVfeXFMTlUwYVBpTWxPT2RyOGowN1oyalpCQVFVT3RfVG1tUFVyYVVpVjFISDlrVWZqZmVUbndxd3JKLTE5M0x0XzBzTU1TYUdTb0hfNElwb3JRRmk3bGFqaVA1Wndia1dxN3o2RFBhZFNfR3c1LWxXVGNVQ1dESERzMk5EQjBYYVJ3a2FiX2JLS3A5Mk92M1p1UGp3anBNNTBESE0tRmstNk55Ujg?oc=5",
+      "published_at": "2026-12-20T12:41:44+00:00"
     },
     {
       "title": "Dozens injured as Israel anti-government protests turn violent",
@@ -2412,6 +2200,12 @@
       "published_at": "2026-12-17T09:33:39+00:00"
     },
     {
+      "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth after impeachment trial",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlFpNzlZTDVJQk5OSlV1VTYzckxXQnhrdmdZV2VUV1RGb2RSRURtcWtuTHlnZTNZVWYta1htLWNkdHU1UVl1U2d5eGY3dFA3QTNIWVhOTW5RblhzeVBNdUU5UzJxaXZiQjlHMGEzSXJjaUF3YndpYmJ3X2gyOEd3ZEJhUmJnVFcwU0g0TDRmNUZ4VHFLNUZDT3VrRUllZFdxcGRNVjVZYmVkVmtMQklQbw?oc=5",
+      "published_at": "2026-12-17T09:19:00+00:00"
+    },
+    {
       "title": "Norway Keeps Interest Rate Steady With Bias Toward Eventual Hike",
       "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYXZXVGtkRjRkVjZnV3Awd0Q2TjVGOEZ2R21YYjdGTVhsNkYzT2RUcUR1QXlSVGVfUTJkMmdMUjA3RERZckZHd0VPaXVCUjdFRFctTTFnUVFJTTQtWXZXbDJjQWZUYVdNNl92MklROE1oWVdiMjJ0NnpNRFU1Q21GNERCZFcySWo2bjBXLS1TT0JYNEFYcVQ4dEpUX09BNW1wQWRrOUlwVGwzYUFqVTBMd09MVGhKZw?oc=5",
@@ -2472,6 +2266,12 @@
       "published_at": "2026-12-17T00:00:47+00:00"
     },
     {
+      "title": "Philippine Senate set to issue verdict in Sara Duterte’s impeachment trial",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONl9HUG92RldyVjBnT1ZuM1hFelVHY3FPSlRTdldTLUJOQlJkQmU5bGI5dWxtLXJtQVdBZlgwWEdrUlN5SlQxMzdIVFNRREczczNuWlNsUlhhZG9SUGp2Vk9aOU9DcnUtOWFBc3lCS1FPYzZyLUhGNlVrRFpZanh0NHhrd09mbUtIZlc0RW5jRE9iM19hZXVSZGNWTkZWYllKQ3dxVm9RQ2VOYnJEREZDZUtHVdIBuAFBVV95cUxPai1PbjdkVmVkRm1xMzE3X2wyZ0liSnNlODdPR3ZlTmZHc2ZCM255Qm5lQ3RYR3BMVVBidmVZUkVpNExnOXBuNXRwUTZFN010a3ZqbkFDZGx2OXVxM00wZUdLd1E5ZlRjRGtFaGI5SXFRTm92MV9mS1o3YU16UXR5MTlMMFVVcDIwLUxtN2tXbHZHSmk0X2xBWTV2XzNCMWhnNk43Q2FmbnB3NXhxNkhtWEVqSFdKa1lL?oc=5",
+      "published_at": "2026-12-17T00:00:45+00:00"
+    },
+    {
       "title": "Watch Burnham Plans to Replace House of Lords With Elected Senate",
       "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc0ctbTlyMDlXNVBQNDl3SUhzdXlXV1R0YkRfNFVEOXNUU0dUdnZ2eGRzU2tHTUNRWDhNTUNIdUt0cXZaSFBYdnh0eEctRjFicUdUX1NoQW1nZlJ2X2pndXF5aE9RZmZGV0dXRGZVY1ZidEhGN2JuSjBpdjFMZTlYRERJSFlwVUlrcWp3VnNXMGlNS1V4eHhsZVI3eUNycnpoNlBrODh2Vmc0ZllUUnc?oc=5",
@@ -2488,6 +2288,12 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeTljT3hXSWR4MGtod1lXNG1GSEFpd00xSExmNUxaczJWU3pueWlDbG5aaG85clBBTlRiblFCcHlTUGxtZXZ0bmFDUkRnNWMzQ3A5dHdWVVJ4ZXVxQlFIS3ZTQmFVNFRlNHJEd1VrT215dlZOVGFOZTJtZnk3VVd5V05Oajd1eFJPdDM2TW11T3lDNFVqTWpQVk51TTdKUDgwaU5tZGNNbDZNY0dRbHZSZmcwOE95UEtJZnpaV0VGbnItYW9L?oc=5",
       "published_at": "2026-12-16T23:32:36+00:00"
+    },
+    {
+      "title": "Sara Duterte impeachment vote: Will she survive?",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zUDF3R29RMTQzQ1YwaTZFUDAxZUlHYWVrUFJOcnF1R0p5ZVpNY2VOS09oN2ljVUJZM3VTLXcwMmFrOWpSTUJ5My0zTWhFRk1xMXRMNGZUd3pHNUk?oc=5",
+      "published_at": "2026-12-16T23:02:05+00:00"
     },
     {
       "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
@@ -4912,29 +4718,35 @@
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
       "published_at": "2026-12-01T00:00:00+00:00"
-    },
-    {
-      "title": "John Wayne's name could be removed from California airport",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pRlJMWVp2MWNZME9nX1BLRlpTX2tiNGY3WUtpUG8wLXVPWTFzamZFYldoMkFYcThubUM1ZmlZTEp2UnJ3ZFE0T0p0YmZCVzktQVg4Y0ZpT1lUY28?oc=5",
-      "published_at": "2026-11-30T23:35:44+00:00"
-    },
-    {
-      "title": "Fort Hood shooter's execution pushed back by at least six months",
-      "source": "Axios",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1UekZTR1M2T2Zpakdvd0d4UFd2bEpRc1JVNmV1RExROW9NTHhTbFVUUGd1NTlSNUU4UVV4QUhURW1JNjI2TjBreWhQMFdiOFBWaEtXQjdrS3htckJQUktiRVBIMTV1N2ZPVnFZM2FoWjdpblhKZXMtUFNpdHdKUQ?oc=5",
-      "published_at": "2026-11-30T23:24:33+00:00"
     }
   ],
   "context_checks": {
     "9f989971d555": {
       "version": 4,
       "query": "watch google neel resignation safety",
-      "at": "2026-12-20T13:22:25.454326+00:00",
+      "at": "2026-12-20T14:17:31.337040+00:00",
       "stage": 3,
       "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "563356d2e4a8": {
+      "version": 4,
+      "query": "cholera mozambique africa outbreak",
+      "at": "2026-12-20T14:17:31.337040+00:00",
+      "stage": 2,
+      "matched": false,
       "exhausted": false,
-      "searched_days": 365
+      "searched_days": 180
+    },
+    "df79aca9c670": {
+      "version": 4,
+      "query": "drone sudan attack",
+      "at": "2026-12-20T14:17:31.337040+00:00",
+      "stage": 0,
+      "matched": true,
+      "exhausted": false,
+      "searched_days": 30
     },
     "894e27364288": {
       "version": 4,
@@ -4944,15 +4756,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "563356d2e4a8": {
-      "version": 4,
-      "query": "cholera mozambique africa outbreak",
-      "at": "2026-12-20T13:22:25.454326+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
     },
     "2354aa42c032": {
       "version": 4,
@@ -9415,15 +9218,6 @@
       "at": "2026-11-29T21:57:04.168707+00:00",
       "stage": 0,
       "matched": true,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "7fdc94861d8b": {
-      "version": 4,
-      "query": "egypt cairo fire",
-      "at": "2026-11-29T21:02:21.893814+00:00",
-      "stage": 1,
-      "matched": false,
       "exhausted": false,
       "searched_days": 30
     }
