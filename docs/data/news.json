@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T23:28:43.119774+00:00",
+  "generated_at": "2026-12-20T00:22:14.935208+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -50,10 +50,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-19T14:37:12.632695+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-19T15:32:28.830780+00:00",
           "source_count": 4
         },
@@ -95,6 +91,10 @@
         },
         {
           "at": "2026-12-19T23:28:43.119774+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-20T00:22:14.935208+00:00",
           "source_count": 4
         }
       ],
@@ -137,10 +137,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-19T14:37:12.632695+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-19T15:32:28.830780+00:00",
           "source_count": 1
         },
@@ -183,6 +179,10 @@
         {
           "at": "2026-12-19T23:28:43.119774+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-20T00:22:14.935208+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -191,6 +191,55 @@
         "search_query": "india explosion coalmine",
         "search_days": 730,
         "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "b32b709b68cc",
+      "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+      "summary": "More than 60 injured after security forces open fire to disperse protesters blocking highways in central Bangladesh.",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 62.4,
+      "published_at": "2026-12-19T23:46:30+00:00",
+      "source_count": 2,
+      "reasons": [
+        "significant public impact",
+        "significant accident with human impact",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUNKdElEQjY3djFic25tOWhrblB1cVlGMFpYbDhFYmlyR043SXN0ZTN6VXdKUTcwelpDSnI0TGpHWlFYVGlObEhzTW5EUFVXc211WWxzX1NzdjRyWEpjLUJpVEpDSDVVTVA0ZW4tRUJyZk42cWJuRHJRWVFfM200OUIxZTJYRklESE1aTUNUZzQ4WUwtZmNTeHJ0cEpzd3pGb1hDekI5VnlIV0NZdGtoU1lidmJBdw?oc=5",
+          "published_at": "2026-12-19T16:34:17+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
+          "published_at": "2026-12-19T23:46:30+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
+      "first_reported_at": "2026-12-19T23:46:30+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-20T00:22:14.935208+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "hasina bangladeshi supporters",
+        "search_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -253,6 +302,10 @@
         {
           "at": "2026-12-19T23:28:43.119774+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-20T00:22:14.935208+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -269,6 +322,48 @@
         "search_days": 730,
         "searched_days": null,
         "search_status": "matched"
+      }
+    },
+    {
+      "id": "49d8c2143849",
+      "title": "Student suicides in India: Record 14,488 deaths in 2024, state-wise data, causes and the Supreme Court’s new rules",
+      "summary": "Student suicides in India: Record 14,488 deaths in 2024, state-wise data, causes and the Supreme Court’s new rules Education Times",
+      "image": "",
+      "category": "US/Canada",
+      "importance": "Major",
+      "background_only": false,
+      "score": 57.8,
+      "published_at": "2026-12-18T12:53:00+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "record institutional or health trend"
+      ],
+      "sources": [
+        {
+          "name": "Education Times",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPV3NMSk1HOG9EQ2ZoNzJXSVNwWWl4XzVJNTFJSmhSTDFLTjdmREdMWmprWFZRMEl0SHZNbVhqcmFyOWtrdkc2MF95OWhieEMyYnc1SF9SUjFtbVd2ZS1nZHBwVlYtZ3FvVlFCYVVJM1Y4VzFWbERTZGFXdWtobV9CUkVfODJfQ2cySDFVd1NBbTRoME5oX2pvNFFTSHdEbTZTUTZOYTc3RXNLd1BKSWNWekdBcUhiSHpEa0xZYmVRTkRZMFg4eFpfYVI1enpNRy04RTNsbC1YX2FiRVlvOUwzVFp4ZlRHeUFjNmpXaC05T3JzRHJ2RWRpZENqalM2ekhrT2RTZWZWdFpRZU85M1dEZGlWTdIBmAJBVV95cUxPNXVpMnZGN2w3UUFaZ2ZXOGN6VXBfczZTTVAtSjR3Z3NraGRZWGdGVEVzSDBaanlPZHlFNTVnOVRLdEVWMlBXYjRkMU9LbmlVNHNORDMxWDVGcm5DUXhUalBjNG9OUElWdmpYT3VoeWozSXppVUxVMHJxZzltSlRSYTRyMFJyYmhKQm9yR3RKcTVzc1ROVjNiMGhuckQ1STZOdmltRHVVUnkxa204MUZKRi0xaElzbUtGZGg2TFZMS1RKajQtYnR3ZC0zSlJUMzBYeFVXSjlPS01mbzRpOTZQMDBDNHczeHNKQlhFQi1FYy15WVpNOWo1RmpqczdrbmRJektxRUh5T2VnZ3lnMVV0SDVfbnlBR3FB?oc=5",
+          "published_at": "2026-12-18T12:53:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPV3NMSk1HOG9EQ2ZoNzJXSVNwWWl4XzVJNTFJSmhSTDFLTjdmREdMWmprWFZRMEl0SHZNbVhqcmFyOWtrdkc2MF95OWhieEMyYnc1SF9SUjFtbVd2ZS1nZHBwVlYtZ3FvVlFCYVVJM1Y4VzFWbERTZGFXdWtobV9CUkVfODJfQ2cySDFVd1NBbTRoME5oX2pvNFFTSHdEbTZTUTZOYTc3RXNLd1BKSWNWekdBcUhiSHpEa0xZYmVRTkRZMFg4eFpfYVI1enpNRy04RTNsbC1YX2FiRVlvOUwzVFp4ZlRHeUFjNmpXaC05T3JzRHJ2RWRpZENqalM2ekhrT2RTZWZWdFpRZU85M1dEZGlWTdIBmAJBVV95cUxPNXVpMnZGN2w3UUFaZ2ZXOGN6VXBfczZTTVAtSjR3Z3NraGRZWGdGVEVzSDBaanlPZHlFNTVnOVRLdEVWMlBXYjRkMU9LbmlVNHNORDMxWDVGcm5DUXhUalBjNG9OUElWdmpYT3VoeWozSXppVUxVMHJxZzltSlRSYTRyMFJyYmhKQm9yR3RKcTVzc1ROVjNiMGhuckQ1STZOdmltRHVVUnkxa204MUZKRi0xaElzbUtGZGg2TFZMS1RKajQtYnR3ZC0zSlJUMzBYeFVXSjlPS01mbzRpOTZQMDBDNHczeHNKQlhFQi1FYy15WVpNOWo1RmpqczdrbmRJektxRUh5T2VnZ3lnMVV0SDVfbnlBR3FB?oc=5",
+      "first_reported_at": "2026-12-18T12:53:00+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-20T00:22:14.935208+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "student india record",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
       }
     },
     {
@@ -313,6 +408,10 @@
         },
         {
           "at": "2026-12-19T23:28:43.119774+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-20T00:22:14.935208+00:00",
           "source_count": 1
         }
       ],
@@ -380,6 +479,10 @@
         {
           "at": "2026-12-19T23:28:43.119774+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-20T00:22:14.935208+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -414,7 +517,7 @@
       "background_only": false,
       "score": 54.9,
       "published_at": "2026-12-19T10:18:57+00:00",
-      "source_count": 9,
+      "source_count": 8,
       "reasons": [
         "high-impact event",
         "frontier AI safety development"
@@ -475,10 +578,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-19T14:37:12.632695+00:00",
-          "source_count": 8
-        },
-        {
           "at": "2026-12-19T15:32:28.830780+00:00",
           "source_count": 8
         },
@@ -521,6 +620,10 @@
         {
           "at": "2026-12-19T23:28:43.119774+00:00",
           "source_count": 9
+        },
+        {
+          "at": "2026-12-20T00:22:14.935208+00:00",
+          "source_count": 8
         }
       ],
       "context": {
@@ -528,7 +631,7 @@
         "coverage_from": null,
         "search_query": "second google ai resignation safety",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -567,6 +670,10 @@
         {
           "at": "2026-12-19T23:28:43.119774+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-20T00:22:14.935208+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -574,7 +681,7 @@
         "coverage_from": null,
         "search_query": "ai safety hunger",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -612,10 +719,6 @@
       "update_count": 1,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-19T14:37:12.632695+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-12-19T15:32:28.830780+00:00",
           "source_count": 2
@@ -658,6 +761,10 @@
         },
         {
           "at": "2026-12-19T23:28:43.119774+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-20T00:22:14.935208+00:00",
           "source_count": 2
         }
       ],
@@ -712,6 +819,10 @@
         },
         {
           "at": "2026-12-19T23:28:43.119774+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-20T00:22:14.935208+00:00",
           "source_count": 1
         }
       ],
@@ -772,10 +883,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-19T14:37:12.632695+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-19T15:32:28.830780+00:00",
           "source_count": 1
         },
@@ -818,6 +925,10 @@
         {
           "at": "2026-12-19T23:28:43.119774+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-20T00:22:14.935208+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -859,6 +970,10 @@
       "coverage_history": [
         {
           "at": "2026-12-19T23:28:43.119774+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-20T00:22:14.935208+00:00",
           "source_count": 1
         }
       ],
@@ -905,6 +1020,10 @@
         },
         {
           "at": "2026-12-19T23:28:43.119774+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-20T00:22:14.935208+00:00",
           "source_count": 1
         }
       ],
@@ -1000,6 +1119,10 @@
         {
           "at": "2026-12-19T23:28:43.119774+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-20T00:22:14.935208+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -1026,14 +1149,14 @@
     },
     {
       "id": "6d033d06efae",
-      "title": "Why is Philippines vice-president Sara Duterte facing an impeachment vote?",
-      "summary": "Why is Philippines vice-president Sara Duterte facing an impeachment vote? BBC",
+      "title": "Sara Duterte’s impeachment is no victory for Philippine democracy",
+      "summary": "Sara Duterte’s impeachment is no victory for Philippine democracy Al Jazeera",
       "image": "",
       "category": "World",
       "importance": "Notable",
       "background_only": false,
-      "score": 43.3,
-      "published_at": "2026-12-17T11:20:14+00:00",
+      "score": 41.6,
+      "published_at": "2026-12-19T07:46:00+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -1042,27 +1165,23 @@
       ],
       "sources": [
         {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlFpNzlZTDVJQk5OSlV1VTYzckxXQnhrdmdZV2VUV1RGb2RSRURtcWtuTHlnZTNZVWYta1htLWNkdHU1UVl1U2d5eGY3dFA3QTNIWVhOTW5RblhzeVBNdUU5UzJxaXZiQjlHMGEzSXJjaUF3YndpYmJ3X2gyOEd3ZEJhUmJnVFcwU0g0TDRmNUZ4VHFLNUZDT3VrRUllZFdxcGRNVjVZYmVkVmtMQklQbw?oc=5",
-          "published_at": "2026-12-17T07:48:31+00:00",
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MTGp4VGZpeks0d3lYbkt3VEZBODN0MVdBX1dBNGoxbDNxQmlRUDhVWHItNFpEUFlyVzQtVDY2cXFna09jWTNJNGFwSUJWdEJPSkJPWHROV2FHQUk?oc=5",
+          "published_at": "2026-12-18T07:05:36+00:00",
           "paywalled": false
         },
         {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kMHhhWkVueHRmR0NLSUV1TUZlQk5LSFhzb1FWRXRSZTNhcHlaaUFlMUtQLW0wTEkxblVsa2lKeWxYT21zdFFZbHc4OWVsMUNhQnE2VERiYXdlV0U?oc=5",
-          "published_at": "2026-12-17T11:20:14+00:00",
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMjg5TzVERzZ2d1VaV1FrSGRoT20xUUxLbnRiSExtNURMLXVDUVVpR2kzRVJ3UGRoUC0wbUhfemcyb1A2M2I3OUxkcXJ1Q0JnMUZhaWFweGQ3bm1jYXd1RDZFZDBTdW04cFIwRHBqM2tLS05DQW9mUXRLaVFiSm51Y2t4WVIxZDNvUWFWU29uSHFoVV9uZ25GY29vdXI0UjZBcTZrdmlhWDlJRnJkUWQw0gG0AUFVX3lxTE5GNWxzR2NzNXl1enBhSWRWSE05NWo2QW8wQmhCNVZYejZ6cjZ0R3ZicERTRG9fZ09mSEFpZ3ROeGlJZEctdEs2djlFMDJkN1pZdkNycl93MGUtZ1BDSEhxNWhhQWNsaEhkMEJVdEtmS0hTSmxwbHRTbnFONERwSnI4cEMxMG5MQU5UQzVTWUVHTllIWUFuVGdTeDhLZ1RfT09EcmZCalVLR19aOWY3VGttaWhOdQ?oc=5",
+          "published_at": "2026-12-19T00:01:41+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56R2p0NmJjS3VXZkhwdmY2azFRZDgtUFFSaFk5R09LdU1iWnQxUjFqaHVWQnZJR2xTSzd4MnJlLWlWeXg2NjVETVpIWGwybkFPOGd1LTcwY2o?oc=5",
+      "lead_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMjg5TzVERzZ2d1VaV1FrSGRoT20xUUxLbnRiSExtNURMLXVDUVVpR2kzRVJ3UGRoUC0wbUhfemcyb1A2M2I3OUxkcXJ1Q0JnMUZhaWFweGQ3bm1jYXd1RDZFZDBTdW04cFIwRHBqM2tLS05DQW9mUXRLaVFiSm51Y2t4WVIxZDNvUWFWU29uSHFoVV9uZ25GY29vdXI0UjZBcTZrdmlhWDlJRnJkUWQw0gG0AUFVX3lxTE5GNWxzR2NzNXl1enBhSWRWSE05NWo2QW8wQmhCNVZYejZ6cjZ0R3ZicERTRG9fZ09mSEFpZ3ROeGlJZEctdEs2djlFMDJkN1pZdkNycl93MGUtZ1BDSEhxNWhhQWNsaEhkMEJVdEtmS0hTSmxwbHRTbnFONERwSnI4cEMxMG5MQU5UQzVTWUVHTllIWUFuVGdTeDhLZ1RfT09EcmZCalVLR19aOWY3VGttaWhOdQ?oc=5",
       "first_reported_at": "2026-12-17T14:30:55+00:00",
-      "update_count": 3,
-      "updated": false,
+      "update_count": 4,
+      "updated": true,
       "coverage_history": [
-        {
-          "at": "2026-12-19T14:37:12.632695+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-12-19T15:32:28.830780+00:00",
           "source_count": 2
@@ -1106,6 +1225,10 @@
         {
           "at": "2026-12-19T23:28:43.119774+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-20T00:22:14.935208+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1117,14 +1240,20 @@
             "published_at": "2026-12-16T23:02:05+00:00"
           },
           {
-            "title": "Why Duterte’s Impeachment Verdict Is Pivotal for the Philippines",
-            "source": "Bloomberg",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUV9xTkVyQ0kyR3RDaGNRdUhUQmZQd1NKOTZyemczUkR1LUJxR2lKdzZZeUd4eWIyVTRJZ0x0bE5mYVdaMnJsbFRsMnp6UjI5SUJSY2VrRjBCOVhRQXlLc2JiZWJsV09UZGRSOXNaN3dtMDFSRFlVVGE0LUJpRlk4VHFIUE10djNPNkVSSWFLR0tTWEN5dkJmN0liSmhSSUItUVJwU3hKX0pYODJXU2JhT29HYWRBY3ZyaXc?oc=5",
-            "published_at": "2026-12-17T02:02:00+00:00"
+            "title": "Philippine Senate set to issue verdict in Sara Duterte’s impeachment trial",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONl9HUG92RldyVjBnT1ZuM1hFelVHY3FPSlRTdldTLUJOQlJkQmU5bGI5dWxtLXJtQVdBZlgwWEdrUlN5SlQxMzdIVFNRREczczNuWlNsUlhhZG9SUGp2Vk9aOU9DcnUtOWFBc3lCS1FPYzZyLUhGNlVrRFpZanh0NHhrd09mbUtIZlc0RW5jRE9iM19hZXVSZGNWTkZWYllKQ3dxVm9RQ2VOYnJEREZDZUtHVdIBuAFBVV95cUxPai1PbjdkVmVkRm1xMzE3X2wyZ0liSnNlODdPR3ZlTmZHc2ZCM255Qm5lQ3RYR3BMVVBidmVZUkVpNExnOXBuNXRwUTZFN010a3ZqbkFDZGx2OXVxM00wZUdLd1E5ZlRjRGtFaGI5SXFRTm92MV9mS1o3YU16UXR5MTlMMFVVcDIwLUxtN2tXbHZHSmk0X2xBWTV2XzNCMWhnNk43Q2FmbnB3NXhxNkhtWEVqSFdKa1lL?oc=5",
+            "published_at": "2026-12-17T00:00:45+00:00"
+          },
+          {
+            "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth after impeachment trial",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlFpNzlZTDVJQk5OSlV1VTYzckxXQnhrdmdZV2VUV1RGb2RSRURtcWtuTHlnZTNZVWYta1htLWNkdHU1UVl1U2d5eGY3dFA3QTNIWVhOTW5RblhzeVBNdUU5UzJxaXZiQjlHMGEzSXJjaUF3YndpYmJ3X2gyOEd3ZEJhUmJnVFcwU0g0TDRmNUZ4VHFLNUZDT3VrRUllZFdxcGRNVjVZYmVkVmtMQklQbw?oc=5",
+            "published_at": "2026-12-17T09:19:00+00:00"
           }
         ],
         "coverage_from": "2026-12-16T23:02:05+00:00",
-        "search_query": "philippines sara duterte",
+        "search_query": "sara duterte philippine",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "matched"
@@ -1174,6 +1303,10 @@
         },
         {
           "at": "2026-12-19T23:28:43.119774+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-20T00:22:14.935208+00:00",
           "source_count": 2
         }
       ],
@@ -1228,10 +1361,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-19T14:37:12.632695+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-19T15:32:28.830780+00:00",
           "source_count": 2
         },
@@ -1273,6 +1402,10 @@
         },
         {
           "at": "2026-12-19T23:28:43.119774+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-20T00:22:14.935208+00:00",
           "source_count": 2
         }
       ],
@@ -1327,6 +1460,10 @@
         {
           "at": "2026-12-19T23:28:43.119774+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-20T00:22:14.935208+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1334,7 +1471,7 @@
         "coverage_from": null,
         "search_query": "floating norway ai",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -1367,10 +1504,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-19T14:37:12.632695+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-19T15:32:28.830780+00:00",
           "source_count": 1
         },
@@ -1412,6 +1545,10 @@
         },
         {
           "at": "2026-12-19T23:28:43.119774+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-20T00:22:14.935208+00:00",
           "source_count": 1
         }
       ],
@@ -1422,110 +1559,6 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
-      }
-    },
-    {
-      "id": "7d821bc1c5b8",
-      "title": "Australia probes criminal links to cyberattacks as Albanese urges AI safeguards",
-      "summary": "Australia probes criminal links to cyberattacks as Albanese urges AI safeguards Reuters",
-      "image": "",
-      "category": "Tech",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 38.2,
-      "published_at": "2026-12-16T23:32:36+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeTljT3hXSWR4MGtod1lXNG1GSEFpd00xSExmNUxaczJWU3pueWlDbG5aaG85clBBTlRiblFCcHlTUGxtZXZ0bmFDUkRnNWMzQ3A5dHdWVVJ4ZXVxQlFIS3ZTQmFVNFRlNHJEd1VrT215dlZOVGFOZTJtZnk3VVd5V05Oajd1eFJPdDM2TW11T3lDNFVqTWpQVk51TTdKUDgwaU5tZGNNbDZNY0dRbHZSZmcwOE95UEtJZnpaV0VGbnItYW9L?oc=5",
-          "published_at": "2026-12-16T23:32:36+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeTljT3hXSWR4MGtod1lXNG1GSEFpd00xSExmNUxaczJWU3pueWlDbG5aaG85clBBTlRiblFCcHlTUGxtZXZ0bmFDUkRnNWMzQ3A5dHdWVVJ4ZXVxQlFIS3ZTQmFVNFRlNHJEd1VrT215dlZOVGFOZTJtZnk3VVd5V05Oajd1eFJPdDM2TW11T3lDNFVqTWpQVk51TTdKUDgwaU5tZGNNbDZNY0dRbHZSZmcwOE95UEtJZnpaV0VGbnItYW9L?oc=5",
-      "first_reported_at": "2026-12-16T23:32:36+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-19T14:37:12.632695+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-19T15:32:28.830780+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-19T16:27:45.393801+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-19T16:56:58.647454+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-19T17:52:10.094591+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-19T18:47:16.048379+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-19T19:42:26.515566+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-19T20:13:53.802456+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-19T21:07:12.390853+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-19T22:02:08.197826+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-19T22:57:16.736824+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-19T23:28:43.119774+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Australia’s Albanese to Discuss Cyberattacks With AI Leaders",
-            "source": "Bloomberg.com",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUjJOZGFqQ2tyc0JIckhqWW9USWhOcUxTdXV2ZXBpLUw0cDdmTm0xWk10Z1VMc0xEY3RLWDdITDhUM3NNQzVBN0Y3bG40UmJhLTRaZDdTSHpSYkczT3lUNXdXeGRYWXdUOU1FemFad3NfR3JMcXlPbGVhRVpCaGRQR3pyTUVnek4wVnFJR3g0Y2Nocng4bVByTHpKV21RWkV2SUxIcEJ4Z2ZFSHVrMFNNWA?oc=5",
-            "published_at": "2026-12-13T00:07:00+00:00"
-          },
-          {
-            "title": "Australia’s Albanese calls for human oversight as AI cyberattacks escalate",
-            "source": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
-            "published_at": "2026-12-14T03:41:08+00:00"
-          },
-          {
-            "title": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTHlqb3VYd1Bpd3hFaW9UQUhGOTVLMXhkaHROWGxUX0NHMmlMd0JRTTNsQnRyNHd1bnNsUDJWaXQxN0I0ZlNYdmx0MnJIVE5FcjhVNy1RUzZCdkRqMUFoSXZNemhhdkVYUVhaUFkyNmZ1Y3FoRXBER1ZjWHRYeTAtU2ViMmRkTGR6VEY1N1hYRXFXZUZlX3Z0amlHRm4yVWNEQ0NDeE43dmo1aVJvc25rSzBPYURBb0h30gG-AUFVX3lxTFB5WUZLd0syVmxEUjI3RkhzUDlZNnpEZFNJcHNZWjNFdmY0aUI2OWNINWpMMDhxX1dXOUJNWENVSVR6TGd1RjU2aUxwQmFLSGIxNExhejBUU3JzTm52ZF96a01jbnZsRmlYUFU2Z2tIS3dzWjhqYTMtNUwyZmp5TkZ4eEExeUk2c2VqWmw1ODRDRHlhSUZPdG5SZDBMN2w1bVRDYWpHV3dGM2J0ckFRQktBb1h0Q3BIdHA1bHRmZ3c?oc=5",
-            "published_at": "2026-12-16T16:30:42+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-13T00:07:00+00:00",
-        "search_query": "australia albanese ai",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "matched"
       }
     },
     {
@@ -1557,10 +1590,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-19T14:37:12.632695+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-19T15:32:28.830780+00:00",
           "source_count": 1
         },
@@ -1602,6 +1631,10 @@
         },
         {
           "at": "2026-12-19T23:28:43.119774+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-20T00:22:14.935208+00:00",
           "source_count": 1
         }
       ],
@@ -1666,10 +1699,16 @@
       "published_at": "2026-12-16T23:02:05+00:00"
     },
     {
-      "title": "Why Duterte’s Impeachment Verdict Is Pivotal for the Philippines",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUV9xTkVyQ0kyR3RDaGNRdUhUQmZQd1NKOTZyemczUkR1LUJxR2lKdzZZeUd4eWIyVTRJZ0x0bE5mYVdaMnJsbFRsMnp6UjI5SUJSY2VrRjBCOVhRQXlLc2JiZWJsV09UZGRSOXNaN3dtMDFSRFlVVGE0LUJpRlk4VHFIUE10djNPNkVSSWFLR0tTWEN5dkJmN0liSmhSSUItUVJwU3hKX0pYODJXU2JhT29HYWRBY3ZyaXc?oc=5",
-      "published_at": "2026-12-17T02:02:00+00:00"
+      "title": "Philippine Senate set to issue verdict in Sara Duterte’s impeachment trial",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONl9HUG92RldyVjBnT1ZuM1hFelVHY3FPSlRTdldTLUJOQlJkQmU5bGI5dWxtLXJtQVdBZlgwWEdrUlN5SlQxMzdIVFNRREczczNuWlNsUlhhZG9SUGp2Vk9aOU9DcnUtOWFBc3lCS1FPYzZyLUhGNlVrRFpZanh0NHhrd09mbUtIZlc0RW5jRE9iM19hZXVSZGNWTkZWYllKQ3dxVm9RQ2VOYnJEREZDZUtHVdIBuAFBVV95cUxPai1PbjdkVmVkRm1xMzE3X2wyZ0liSnNlODdPR3ZlTmZHc2ZCM255Qm5lQ3RYR3BMVVBidmVZUkVpNExnOXBuNXRwUTZFN010a3ZqbkFDZGx2OXVxM00wZUdLd1E5ZlRjRGtFaGI5SXFRTm92MV9mS1o3YU16UXR5MTlMMFVVcDIwLUxtN2tXbHZHSmk0X2xBWTV2XzNCMWhnNk43Q2FmbnB3NXhxNkhtWEVqSFdKa1lL?oc=5",
+      "published_at": "2026-12-17T00:00:45+00:00"
+    },
+    {
+      "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth after impeachment trial",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlFpNzlZTDVJQk5OSlV1VTYzckxXQnhrdmdZV2VUV1RGb2RSRURtcWtuTHlnZTNZVWYta1htLWNkdHU1UVl1U2d5eGY3dFA3QTNIWVhOTW5RblhzeVBNdUU5UzJxaXZiQjlHMGEzSXJjaUF3YndpYmJ3X2gyOEd3ZEJhUmJnVFcwU0g0TDRmNUZ4VHFLNUZDT3VrRUllZFdxcGRNVjVZYmVkVmtMQklQbw?oc=5",
+      "published_at": "2026-12-17T09:19:00+00:00"
     },
     {
       "title": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
@@ -1684,22 +1723,10 @@
       "published_at": "2026-12-16T21:45:43+00:00"
     },
     {
-      "title": "Australia’s Albanese to Discuss Cyberattacks With AI Leaders",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUjJOZGFqQ2tyc0JIckhqWW9USWhOcUxTdXV2ZXBpLUw0cDdmTm0xWk10Z1VMc0xEY3RLWDdITDhUM3NNQzVBN0Y3bG40UmJhLTRaZDdTSHpSYkczT3lUNXdXeGRYWXdUOU1FemFad3NfR3JMcXlPbGVhRVpCaGRQR3pyTUVnek4wVnFJR3g0Y2Nocng4bVByTHpKV21RWkV2SUxIcEJ4Z2ZFSHVrMFNNWA?oc=5",
-      "published_at": "2026-12-13T00:07:00+00:00"
-    },
-    {
-      "title": "Australia’s Albanese calls for human oversight as AI cyberattacks escalate",
+      "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
-      "published_at": "2026-12-14T03:41:08+00:00"
-    },
-    {
-      "title": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTHlqb3VYd1Bpd3hFaW9UQUhGOTVLMXhkaHROWGxUX0NHMmlMd0JRTTNsQnRyNHd1bnNsUDJWaXQxN0I0ZlNYdmx0MnJIVE5FcjhVNy1RUzZCdkRqMUFoSXZNemhhdkVYUVhaUFkyNmZ1Y3FoRXBER1ZjWHRYeTAtU2ViMmRkTGR6VEY1N1hYRXFXZUZlX3Z0amlHRm4yVWNEQ0NDeE43dmo1aVJvc25rSzBPYURBb0h30gG-AUFVX3lxTFB5WUZLd0syVmxEUjI3RkhzUDlZNnpEZFNJcHNZWjNFdmY0aUI2OWNINWpMMDhxX1dXOUJNWENVSVR6TGd1RjU2aUxwQmFLSGIxNExhejBUU3JzTm52ZF96a01jbnZsRmlYUFU2Z2tIS3dzWjhqYTMtNUwyZmp5TkZ4eEExeUk2c2VqWmw1ODRDRHlhSUZPdG5SZDBMN2w1bVRDYWpHV3dGM2J0ckFRQktBb1h0Q3BIdHA1bHRmZ3c?oc=5",
-      "published_at": "2026-12-16T16:30:42+00:00"
+      "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
+      "published_at": "2026-12-19T23:46:30+00:00"
     },
     {
       "title": "France deploys 70,000 police nationwide ahead of cost-of-living protests",
@@ -2026,12 +2053,6 @@
       "published_at": "2026-12-17T09:33:39+00:00"
     },
     {
-      "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth after impeachment trial",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlFpNzlZTDVJQk5OSlV1VTYzckxXQnhrdmdZV2VUV1RGb2RSRURtcWtuTHlnZTNZVWYta1htLWNkdHU1UVl1U2d5eGY3dFA3QTNIWVhOTW5RblhzeVBNdUU5UzJxaXZiQjlHMGEzSXJjaUF3YndpYmJ3X2gyOEd3ZEJhUmJnVFcwU0g0TDRmNUZ4VHFLNUZDT3VrRUllZFdxcGRNVjVZYmVkVmtMQklQbw?oc=5",
-      "published_at": "2026-12-17T09:19:00+00:00"
-    },
-    {
       "title": "Norway Keeps Interest Rate Steady With Bias Toward Eventual Hike",
       "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYXZXVGtkRjRkVjZnV3Awd0Q2TjVGOEZ2R21YYjdGTVhsNkYzT2RUcUR1QXlSVGVfUTJkMmdMUjA3RERZckZHd0VPaXVCUjdFRFctTTFnUVFJTTQtWXZXbDJjQWZUYVdNNl92MklROE1oWVdiMjJ0NnpNRFU1Q21GNERCZFcySWo2bjBXLS1TT0JYNEFYcVQ4dEpUX09BNW1wQWRrOUlwVGwzYUFqVTBMd09MVGhKZw?oc=5",
@@ -2080,16 +2101,16 @@
       "published_at": "2026-12-17T02:23:09+00:00"
     },
     {
+      "title": "Why Duterte’s Impeachment Verdict Is Pivotal for the Philippines",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUV9xTkVyQ0kyR3RDaGNRdUhUQmZQd1NKOTZyemczUkR1LUJxR2lKdzZZeUd4eWIyVTRJZ0x0bE5mYVdaMnJsbFRsMnp6UjI5SUJSY2VrRjBCOVhRQXlLc2JiZWJsV09UZGRSOXNaN3dtMDFSRFlVVGE0LUJpRlk4VHFIUE10djNPNkVSSWFLR0tTWEN5dkJmN0liSmhSSUItUVJwU3hKX0pYODJXU2JhT29HYWRBY3ZyaXc?oc=5",
+      "published_at": "2026-12-17T02:02:00+00:00"
+    },
+    {
       "title": "Why is Philippines vice-president Sara Duterte facing an impeachment vote?",
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56R2p0NmJjS3VXZkhwdmY2azFRZDgtUFFSaFk5R09LdU1iWnQxUjFqaHVWQnZJR2xTSzd4MnJlLWlWeXg2NjVETVpIWGwybkFPOGd1LTcwY2o?oc=5",
       "published_at": "2026-12-17T00:00:47+00:00"
-    },
-    {
-      "title": "Philippine Senate set to issue verdict in Sara Duterte’s impeachment trial",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONl9HUG92RldyVjBnT1ZuM1hFelVHY3FPSlRTdldTLUJOQlJkQmU5bGI5dWxtLXJtQVdBZlgwWEdrUlN5SlQxMzdIVFNRREczczNuWlNsUlhhZG9SUGp2Vk9aOU9DcnUtOWFBc3lCS1FPYzZyLUhGNlVrRFpZanh0NHhrd09mbUtIZlc0RW5jRE9iM19hZXVSZGNWTkZWYllKQ3dxVm9RQ2VOYnJEREZDZUtHVdIBuAFBVV95cUxPai1PbjdkVmVkRm1xMzE3X2wyZ0liSnNlODdPR3ZlTmZHc2ZCM255Qm5lQ3RYR3BMVVBidmVZUkVpNExnOXBuNXRwUTZFN010a3ZqbkFDZGx2OXVxM00wZUdLd1E5ZlRjRGtFaGI5SXFRTm92MV9mS1o3YU16UXR5MTlMMFVVcDIwLUxtN2tXbHZHSmk0X2xBWTV2XzNCMWhnNk43Q2FmbnB3NXhxNkhtWEVqSFdKa1lL?oc=5",
-      "published_at": "2026-12-17T00:00:45+00:00"
     },
     {
       "title": "Watch Burnham Plans to Replace House of Lords With Elected Senate",
@@ -2156,6 +2177,12 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNVptdkE4T0dmd044aE9vRTNSemprRVk3MlpxWk10bzMtYW05MjlTM0IzMzRPem56aHpZVjVPWDBtbWY0bm1oOFlRU2lIdzh3MzdNNjNCTkNKUGI4VzhMbGRubldWXzhUT0h1MW5HSjhRdGpqUW9xUEhEb3dvdzBzZTZ3aW9HRWQ4R01HZ1ZfWWpkOGZ4R0NBc053Y2xVU2xsUExGU0RoWFY5c0lmcVFJ?oc=5",
       "published_at": "2026-12-16T17:00:09+00:00"
+    },
+    {
+      "title": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTHlqb3VYd1Bpd3hFaW9UQUhGOTVLMXhkaHROWGxUX0NHMmlMd0JRTTNsQnRyNHd1bnNsUDJWaXQxN0I0ZlNYdmx0MnJIVE5FcjhVNy1RUzZCdkRqMUFoSXZNemhhdkVYUVhaUFkyNmZ1Y3FoRXBER1ZjWHRYeTAtU2ViMmRkTGR6VEY1N1hYRXFXZUZlX3Z0amlHRm4yVWNEQ0NDeE43dmo1aVJvc25rSzBPYURBb0h30gG-AUFVX3lxTFB5WUZLd0syVmxEUjI3RkhzUDlZNnpEZFNJcHNZWjNFdmY0aUI2OWNINWpMMDhxX1dXOUJNWENVSVR6TGd1RjU2aUxwQmFLSGIxNExhejBUU3JzTm52ZF96a01jbnZsRmlYUFU2Z2tIS3dzWjhqYTMtNUwyZmp5TkZ4eEExeUk2c2VqWmw1ODRDRHlhSUZPdG5SZDBMN2w1bVRDYWpHV3dGM2J0ckFRQktBb1h0Q3BIdHA1bHRmZ3c?oc=5",
+      "published_at": "2026-12-16T16:30:42+00:00"
     },
     {
       "title": "Macron rebukes Trump over his Ukraine remarks as Zelenskyy seeks missile defense help in Paris",
@@ -2572,6 +2599,12 @@
       "published_at": "2026-12-14T03:57:19+00:00"
     },
     {
+      "title": "Australia’s Albanese calls for human oversight as AI cyberattacks escalate",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
+      "published_at": "2026-12-14T03:41:08+00:00"
+    },
+    {
       "title": "Bondi surf lifesavers reflect on first anniversary of shooting",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
@@ -2648,6 +2681,12 @@
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xLUxmdTdVel9nMk1vTWhsVGJQOXVFRG45T0RLTzN1WFd0SzBfSENmSTFIVk1oclZRaVJqbXdndEEzWm0xNUowQ1JpX2c0d1NNWGFHbm9TbkhpTDA?oc=5",
       "published_at": "2026-12-13T02:09:38+00:00"
+    },
+    {
+      "title": "Australia’s Albanese to Discuss Cyberattacks With AI Leaders",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUjJOZGFqQ2tyc0JIckhqWW9USWhOcUxTdXV2ZXBpLUw0cDdmTm0xWk10Z1VMc0xEY3RLWDdITDhUM3NNQzVBN0Y3bG40UmJhLTRaZDdTSHpSYkczT3lUNXdXeGRYWXdUOU1FemFad3NfR3JMcXlPbGVhRVpCaGRQR3pyTUVnek4wVnFJR3g0Y2Nocng4bVByTHpKV21RWkV2SUxIcEJ4Z2ZFSHVrMFNNWA?oc=5",
+      "published_at": "2026-12-13T00:07:00+00:00"
     },
     {
       "title": "Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza",
@@ -4610,41 +4649,44 @@
       "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdXltdzlPU01ER29QbVJ0VzBzZFF3SnM5LXVKa3lhV3hKTFhHWFdKSC15WjRuN20zVlFneFBndUpTQThQV182c1RjNG1vVmFqM1QwT2VDR1g3Rm9Xc1pIc25EX09XODhNc282dkY1emkxWEZsVE1jZ1BCTDJDMVZ4aE5DZ3BlRmo3S29DUG9jMWFUWDhJNy1aTDIzSXltR25kbnVRbzkyZVl0T1dsMVV6ajBGWmNTQQ?oc=5",
       "published_at": "2026-11-30T12:48:55+00:00"
-    },
-    {
-      "title": "Conservative and far-right parties win Spain’s national election",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKM3VxLVFIcUJqdVVZald6czhmUzJield1VFVRbGVTcl8zLU13bzZTdjVwaFBVT1pPRmcyd3REMzd3aktUU0gzMDBVNFJScV9Qam1Dd0VsdmRwUElJSnpaUGZjdk5OelRUTVhR?oc=5",
-      "published_at": "2026-11-30T12:10:00+00:00"
     }
   ],
   "context_checks": {
     "6c4874129dd4": {
       "version": 4,
       "query": "second google ai resignation safety",
-      "at": "2026-12-19T23:28:43.119774+00:00",
+      "at": "2026-12-20T00:22:14.935208+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "7e575b805c09": {
+      "version": 4,
+      "query": "ai safety hunger",
+      "at": "2026-12-20T00:22:14.935208+00:00",
       "stage": 3,
       "matched": false,
       "exhausted": false,
       "searched_days": 365
     },
-    "7e575b805c09": {
-      "version": 4,
-      "query": "ai safety hunger",
-      "at": "2026-12-19T23:28:43.119774+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
-    },
     "2e0670ffb475": {
       "version": 4,
       "query": "floating norway ai",
-      "at": "2026-12-19T23:28:43.119774+00:00",
-      "stage": 2,
+      "at": "2026-12-20T00:22:14.935208+00:00",
+      "stage": 3,
       "matched": false,
       "exhausted": false,
-      "searched_days": 180
+      "searched_days": 365
+    },
+    "b32b709b68cc": {
+      "version": 4,
+      "query": "hasina bangladeshi supporters",
+      "at": "2026-12-20T00:22:14.935208+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
     },
     "36c85f38dd79": {
       "version": 4,
@@ -9109,15 +9151,6 @@
       "matched": true,
       "exhausted": false,
       "searched_days": 180
-    },
-    "56fd8ca2329c": {
-      "version": 4,
-      "query": "palestinian authority election",
-      "at": "2026-11-29T08:07:10.467764+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
     }
   }
 }
