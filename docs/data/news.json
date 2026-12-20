@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T18:52:25.082338+00:00",
+  "generated_at": "2026-12-20T19:34:35.601028+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -37,10 +37,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-20T09:42:12.544160+00:00",
-          "source_count": 3
-        },
         {
           "at": "2026-12-20T10:37:29.494036+00:00",
           "source_count": 3
@@ -83,6 +79,10 @@
         },
         {
           "at": "2026-12-20T18:52:25.082338+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-20T19:34:35.601028+00:00",
           "source_count": 2
         }
       ],
@@ -125,10 +125,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-20T09:42:12.544160+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-20T10:37:29.494036+00:00",
           "source_count": 1
         },
@@ -170,6 +166,10 @@
         },
         {
           "at": "2026-12-20T18:52:25.082338+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-20T19:34:35.601028+00:00",
           "source_count": 1
         }
       ],
@@ -253,10 +253,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-20T09:42:12.544160+00:00",
-          "source_count": 8
-        },
-        {
           "at": "2026-12-20T10:37:29.494036+00:00",
           "source_count": 8
         },
@@ -298,6 +294,10 @@
         },
         {
           "at": "2026-12-20T18:52:25.082338+00:00",
+          "source_count": 9
+        },
+        {
+          "at": "2026-12-20T19:34:35.601028+00:00",
           "source_count": 9
         }
       ],
@@ -339,10 +339,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-20T09:42:12.544160+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-20T10:37:29.494036+00:00",
           "source_count": 1
         },
@@ -385,12 +381,70 @@
         {
           "at": "2026-12-20T18:52:25.082338+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-20T19:34:35.601028+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "ai safety hunger",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "69c5044cd387",
+      "title": "General Motors lands Raytheon deal to produce Tomahawk missile parts",
+      "summary": "General Motors lands Raytheon deal to produce Tomahawk missile parts Defence Industry Europe",
+      "image": "",
+      "category": "Europe/UK",
+      "importance": "Major",
+      "background_only": false,
+      "score": 54.4,
+      "published_at": "2026-12-18T16:36:53+00:00",
+      "source_count": 3,
+      "reasons": [
+        "high-impact event",
+        "defence industrial agreement"
+      ],
+      "sources": [
+        {
+          "name": "Breaking Defense",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMWE2aHhmS1ZPdTRBV1VhT3g1N3FyZUVPZVZEd1BfdThQbFhWTGhoVUx4U3JQR2M5OVY2cEhhdnhRXzMwY2FwRUJ0ZmxPOHZqOF9SWUc5THBZZE1rUTVNSC1Ca2hZLVJNN2ZUR1VJVDByRHA2Nk4xRlNQWHZFQ25VQkU5aDdwRlJaeEN5M05hWGpFR1M5U284bHVidl82Z3ZwREMxOGdwMA?oc=5",
+          "published_at": "2026-12-18T16:36:53+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Defence Industry Europe",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeFM3RGJtTmx0YzFGSUhrUk5PRGxBZ3pvV2ZwTGhYZXk2dzdlUG4zNVRJOTJaXzdaT2lxbkpad1kxRzl1YUlJT3pQX1FHWmFTNGEzUVFMVlVVVUpiaWRTUHZyX2d6aXgxaE1XaTFuS2k0X3gzVGhZeGhKR19UVGFMV3hQWEI4UUM1UzhxQ0l5ZFZaMGhueVVQR2lyS085QWJkdXVGaERfM1JhSGkwSVZhOGVKempyUzFjU1hwcTZSVi1LVVk1STVKbE1tcVdLTGM?oc=5",
+          "published_at": "2026-12-18T15:00:46+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Quartz",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB6V19mSFJYM3BBaXlPakVmT3UtaTNUV3B3U29PZ1JQcmRLTkdfMkRpQ3RVU1BfV0xveHhSVHRFblo1eHh5djhwdm9mVHNsUFk0V0NtSkhYYjN6Z0JvUmE3dm15RDVtMHNKUS1TZzlqdlNNWkd5Z2pz?oc=5",
+          "published_at": "2026-12-18T13:21:45+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeFM3RGJtTmx0YzFGSUhrUk5PRGxBZ3pvV2ZwTGhYZXk2dzdlUG4zNVRJOTJaXzdaT2lxbkpad1kxRzl1YUlJT3pQX1FHWmFTNGEzUVFMVlVVVUpiaWRTUHZyX2d6aXgxaE1XaTFuS2k0X3gzVGhZeGhKR19UVGFMV3hQWEI4UUM1UzhxQ0l5ZFZaMGhueVVQR2lyS085QWJkdXVGaERfM1JhSGkwSVZhOGVKempyUzFjU1hwcTZSVi1LVVk1STVKbE1tcVdLTGM?oc=5",
+      "first_reported_at": "2026-12-18T16:36:53+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-20T19:34:35.601028+00:00",
+          "source_count": 3
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "general motors raytheon",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -423,12 +477,8 @@
       "lead_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOVJNUXNwWXk0UlZQTUdmb0lDNVdha2gyU2dFeXpjNWxNb29RU3RaVEwydmdhb1FfbTdRaUgybmx1Y2VwM0dEdUVpanhIdE1GaHFkaWhqdDhhaG8tZkRSdW1BZHZtYkZKcTVkaUVwOHY1Sm51SVRzeFN5RmlvMVp0UWtncEM4Yjc4WDNPMUdndDUwRkxrYVFEbUtvMVVkbkJTQWw5UDFZSjVYdkZx0gGyAUFVX3lxTE4zUGRlMFJDZzVSU0k4TUdLbjEtSnNjdllMaFpQWXVNTzd0WU5vb1Q5OWN0YUxKam04TDh1Z0N3V3Z4bG9WSjV3dkhBdk9Qek9zU0Voc0J6X3pUYUtoRHRyR1RLOUpHZ2FnMnlEb21LM19LYmxMWUdQbHMxZ1lCUDA1MG54Ump2RU80TkNoME42VXNKbFIwWThxVllObkJUOGdfN2xuOHd2WkNEUzBTYXVPanc?oc=5",
       "first_reported_at": "2026-12-18T02:43:03+00:00",
       "update_count": 10,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-20T09:42:12.544160+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-20T10:37:29.494036+00:00",
           "source_count": 1
@@ -471,6 +521,10 @@
         },
         {
           "at": "2026-12-20T18:52:25.082338+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-20T19:34:35.601028+00:00",
           "source_count": 1
         }
       ],
@@ -531,10 +585,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-20T09:42:12.544160+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-20T10:37:29.494036+00:00",
           "source_count": 1
         },
@@ -576,6 +626,10 @@
         },
         {
           "at": "2026-12-20T18:52:25.082338+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-20T19:34:35.601028+00:00",
           "source_count": 1
         }
       ],
@@ -633,6 +687,10 @@
         },
         {
           "at": "2026-12-20T18:52:25.082338+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-20T19:34:35.601028+00:00",
           "source_count": 1
         }
       ],
@@ -711,6 +769,10 @@
         {
           "at": "2026-12-20T18:52:25.082338+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-20T19:34:35.601028+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -750,10 +812,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-20T09:42:12.544160+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-20T10:37:29.494036+00:00",
           "source_count": 1
@@ -797,6 +855,10 @@
         {
           "at": "2026-12-20T18:52:25.082338+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-20T19:34:35.601028+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -806,6 +868,74 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
+      }
+    },
+    {
+      "id": "c00c1d0218e1",
+      "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
+      "summary": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles AP News",
+      "image": "",
+      "category": "Europe/UK",
+      "importance": "Major",
+      "background_only": false,
+      "score": 50.7,
+      "published_at": "2026-12-20T13:15:51+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "reported fatalities",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ?oc=5",
+          "published_at": "2026-12-20T10:50:28+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5",
+          "published_at": "2026-12-20T13:15:51+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ?oc=5",
+      "first_reported_at": "2026-12-20T13:15:51+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-20T19:34:35.601028+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "At least 15 killed in Ukraine’s Kyiv region as Russia intensifies attacks",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZGl2dEc3N1IyaHBuWF9vTjZPV2s4YnltNWNweldlZlR6RzJBUW5QR1gzTGhBX0dSR0FraU5mMzY2OGJxYnFmV1RyVFhhUW0yM1NKQXJ0aDNLcVk2STJQNWl0Q1Y0N25DMTBRY0N2XzIxd25WQ0dNUnIxYjRTeVRlVXJPTG82Y3VKYzZuX1hTZ29vaW45QkRLd2tnbHYyTm_SAaQBQVVfeXFMTTNMN2dTbWFtZERHLUQyNnloR1VrdDdOU2d4WHNQS21BalRPNTdXZmhOelNTZHFtYTJLUmludDQ3UlFvOHYzMV9HNUIzaTFkRENHWDRXZGlZVmRXT1l1Vy1rRjVoWUZSQnEtOVE2TVRsRE1WQTBvV2JiX3A0ci10d0NYOHVvYXlmcFk0NXFPcDRMWWFTUGNTbE5HajZUdUMyc0d3eFY?oc=5",
+            "published_at": "2026-11-23T08:00:00+00:00"
+          },
+          {
+            "title": "UK ambassador residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNmR6ekpaWEFNNndFRjRzdFdGSVJZM1lyT3E5TFVNekJubmcybU14Rm9vbTJKNHhTYy12MmJXb2k3a1A4U1NUZl9UYVpGcm5VMjNwSHBNUlRKZTh4bXRkcmlmd1Z5eUF3SVhldnpkcFhjSy1IN0tURTRpM3QzTDduWnBWeHk5VHBCTUlqdUllMTFlTEU1LVRtWFNUUm9xVFhxaGZ4M0JWNFh1dUNJdlV4UQ?oc=5",
+            "published_at": "2026-12-01T08:00:00+00:00"
+          },
+          {
+            "title": "Russia Says Ukraine Attacks Crimean Bridge Before Ceasefire",
+            "source": "Bloomberg",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQmRKb1VERnFkMHJqYzdyV2l6c2hueVlVaUJQd1JoY0psZGhQanhveFFfMEF6aDdzeUlwVFhqbzloUEtPLWg5bDRUc1VsUUFMXzM5R3pJQk1vLUROSGtqTF9mLXFwUHI2ZjhPQjZtVEJZUWpNVzlsQ2Q5Y290b0xRdEZTd2xpWVR2bGVPMi1LS1MtUVlpcEN3MHdmMEpmUTNyY3J1dXppN1hkWldGMHJDYzRnSWg?oc=5",
+            "published_at": "2026-12-18T06:49:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-11-23T08:00:00+00:00",
+        "search_query": "russia ukraine kyiv",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
       }
     },
     {
@@ -838,6 +968,10 @@
       "coverage_history": [
         {
           "at": "2026-12-20T18:52:25.082338+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-20T19:34:35.601028+00:00",
           "source_count": 1
         }
       ],
@@ -889,12 +1023,8 @@
       "lead_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOckJoSzNsekl3bHlTYWNCVFdod0dJWFZwcE1veFdHZHRXcWZ5bmw0Z2NJczh4SjJfR2RDQ3ZqMjZlNk84UE9zWWI1VjB1ejROQmd6UURCbTJmbHFaLU9mOTJSaUNfOWpHdGlrUlBJU0FzeFMxaWZuWU0zeDVyRldVcjY0VGVJMnlEQXhsUllQaFM?oc=5",
       "first_reported_at": "2026-12-19T04:09:45+00:00",
       "update_count": 2,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-20T09:42:12.544160+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-20T10:37:29.494036+00:00",
           "source_count": 1
@@ -938,6 +1068,10 @@
         {
           "at": "2026-12-20T18:52:25.082338+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-20T19:34:35.601028+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -945,7 +1079,7 @@
         "coverage_from": null,
         "search_query": "serbia factory blasts",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -987,6 +1121,10 @@
         },
         {
           "at": "2026-12-20T18:52:25.082338+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-20T19:34:35.601028+00:00",
           "source_count": 1
         }
       ],
@@ -1038,6 +1176,10 @@
         {
           "at": "2026-12-20T18:52:25.082338+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-20T19:34:35.601028+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1077,10 +1219,6 @@
       "update_count": 1,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-20T09:42:12.544160+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-20T10:37:29.494036+00:00",
           "source_count": 1
@@ -1123,6 +1261,10 @@
         },
         {
           "at": "2026-12-20T18:52:25.082338+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-20T19:34:35.601028+00:00",
           "source_count": 1
         }
       ],
@@ -1170,10 +1312,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-20T09:42:12.544160+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-20T10:37:29.494036+00:00",
           "source_count": 3
         },
@@ -1215,6 +1353,10 @@
         },
         {
           "at": "2026-12-20T18:52:25.082338+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-20T19:34:35.601028+00:00",
           "source_count": 2
         }
       ],
@@ -1258,6 +1400,10 @@
         {
           "at": "2026-12-20T18:52:25.082338+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-20T19:34:35.601028+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1265,7 +1411,7 @@
         "coverage_from": null,
         "search_query": "japan renesas buy",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -1340,6 +1486,10 @@
         },
         {
           "at": "2026-12-20T18:52:25.082338+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-20T19:34:35.601028+00:00",
           "source_count": 3
         }
       ],
@@ -1429,6 +1579,10 @@
         {
           "at": "2026-12-20T18:52:25.082338+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-20T19:34:35.601028+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1468,10 +1622,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-20T09:42:12.544160+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-20T10:37:29.494036+00:00",
           "source_count": 1
@@ -1514,6 +1664,10 @@
         },
         {
           "at": "2026-12-20T18:52:25.082338+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-20T19:34:35.601028+00:00",
           "source_count": 1
         }
       ],
@@ -1581,6 +1735,10 @@
         {
           "at": "2026-12-20T18:52:25.082338+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-20T19:34:35.601028+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1628,10 +1786,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-20T09:42:12.544160+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-20T10:37:29.494036+00:00",
           "source_count": 1
         },
@@ -1673,6 +1827,10 @@
         },
         {
           "at": "2026-12-20T18:52:25.082338+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-20T19:34:35.601028+00:00",
           "source_count": 1
         }
       ],
@@ -1717,6 +1875,24 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRVRPT09jaWxLX2dpT241LUxzN21uWXdBNzhfR2VNcjh3cS1jZXlUcG55OFZ6bUY5TmM5cnh4dDRkZGF6WDVDbWVQTEVEdlVuTl85alRDQkt6eUdtTURnZm9YTFJ4SFJ0d1dlZ01KemIxb3diZ0FQcndwTmNkODhXcllGLUNVSVRhc2N3XzBLWUlfMXMta0lMaVM1c1pXLWV6T1hRODlZWndwODBZVGU4UUZ0UGJrWnFnVXhR?oc=5",
       "published_at": "2026-12-18T13:52:00+00:00"
+    },
+    {
+      "title": "At least 15 killed in Ukraine’s Kyiv region as Russia intensifies attacks",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZGl2dEc3N1IyaHBuWF9vTjZPV2s4YnltNWNweldlZlR6RzJBUW5QR1gzTGhBX0dSR0FraU5mMzY2OGJxYnFmV1RyVFhhUW0yM1NKQXJ0aDNLcVk2STJQNWl0Q1Y0N25DMTBRY0N2XzIxd25WQ0dNUnIxYjRTeVRlVXJPTG82Y3VKYzZuX1hTZ29vaW45QkRLd2tnbHYyTm_SAaQBQVVfeXFMTTNMN2dTbWFtZERHLUQyNnloR1VrdDdOU2d4WHNQS21BalRPNTdXZmhOelNTZHFtYTJLUmludDQ3UlFvOHYzMV9HNUIzaTFkRENHWDRXZGlZVmRXT1l1Vy1rRjVoWUZSQnEtOVE2TVRsRE1WQTBvV2JiX3A0ci10d0NYOHVvYXlmcFk0NXFPcDRMWWFTUGNTbE5HajZUdUMyc0d3eFY?oc=5",
+      "published_at": "2026-11-23T08:00:00+00:00"
+    },
+    {
+      "title": "UK ambassador residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNmR6ekpaWEFNNndFRjRzdFdGSVJZM1lyT3E5TFVNekJubmcybU14Rm9vbTJKNHhTYy12MmJXb2k3a1A4U1NUZl9UYVpGcm5VMjNwSHBNUlRKZTh4bXRkcmlmd1Z5eUF3SVhldnpkcFhjSy1IN0tURTRpM3QzTDduWnBWeHk5VHBCTUlqdUllMTFlTEU1LVRtWFNUUm9xVFhxaGZ4M0JWNFh1dUNJdlV4UQ?oc=5",
+      "published_at": "2026-12-01T08:00:00+00:00"
+    },
+    {
+      "title": "Russia Says Ukraine Attacks Crimean Bridge Before Ceasefire",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQmRKb1VERnFkMHJqYzdyV2l6c2hueVlVaUJQd1JoY0psZGhQanhveFFfMEF6aDdzeUlwVFhqbzloUEtPLWg5bDRUc1VsUUFMXzM5R3pJQk1vLUROSGtqTF9mLXFwUHI2ZjhPQjZtVEJZUWpNVzlsQ2Q5Y290b0xRdEZTd2xpWVR2bGVPMi1LS1MtUVlpcEN3MHdmMEpmUTNyY3J1dXppN1hkWldGMHJDYzRnSWg?oc=5",
+      "published_at": "2026-12-18T06:49:00+00:00"
     },
     {
       "title": "Serbia mourns as factory explosions death toll rises to 13",
@@ -1771,6 +1947,12 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaTRnaDAwbUtsVUJHblRSdV9GQzZkY21tV2R6RnNtTkdTQXU0NlBBMDV5SzFJTk5pVXpTTUlCWUluSDU1aVdnaTMtOTIwWk5fX00yVGViRm04cXpDQ2tYaFRwLU9nWTY3alB4RzR5VFpBWDhvanJwZTZaYXlxLV9EN2gxZWFjN09velhBY1U4S1ZtVURDdGxSblBiOVJ6NHJVblHSAacBQVVfeXFMTlUwYVBpTWxPT2RyOGowN1oyalpCQVFVT3RfVG1tUFVyYVVpVjFISDlrVWZqZmVUbndxd3JKLTE5M0x0XzBzTU1TYUdTb0hfNElwb3JRRmk3bGFqaVA1Wndia1dxN3o2RFBhZFNfR3c1LWxXVGNVQ1dESERzMk5EQjBYYVJ3a2FiX2JLS3A5Mk92M1p1UGp3anBNNTBESE0tRmstNk55Ujg?oc=5",
       "published_at": "2026-12-20T12:41:44+00:00"
+    },
+    {
+      "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ?oc=5",
+      "published_at": "2026-12-20T10:50:28+00:00"
     },
     {
       "title": "Dozens injured as Israel anti-government protests turn violent",
@@ -2035,12 +2217,6 @@
       "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYWtoZTI2eFhUYXFGeldJQXBQbWRqbTR0Xzc2TVpySGhzSDdRM2VFT25FdXdLMmI3YkpNLXZWM3pIM2xsdThsNGt3dFBCN1haY0g3ZHhTUXJHT0p5VTMyT3VhQzlWXzdzNUdtVVBSYTNoVnE0eHJ4WnpnbjE1Zk5aUTFsdTFjcl9IdUpjYy1MM2JmMnFsUDBFV1NmMV9jSVlLYmg1V2l3ME1EZl9scXN6aFVn?oc=5",
       "published_at": "2026-12-18T06:55:00+00:00"
-    },
-    {
-      "title": "Russia Says Ukraine Attacks Crimean Bridge Before Ceasefire",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQmRKb1VERnFkMHJqYzdyV2l6c2hueVlVaUJQd1JoY0psZGhQanhveFFfMEF6aDdzeUlwVFhqbzloUEtPLWg5bDRUc1VsUUFMXzM5R3pJQk1vLUROSGtqTF9mLXFwUHI2ZjhPQjZtVEJZUWpNVzlsQ2Q5Y290b0xRdEZTd2xpWVR2bGVPMi1LS1MtUVlpcEN3MHdmMEpmUTNyY3J1dXppN1hkWldGMHJDYzRnSWg?oc=5",
-      "published_at": "2026-12-18T06:49:00+00:00"
     },
     {
       "title": "Sara Duterte Ouster Blows Philippine 2028 Presidential Race Wide Open",
@@ -4503,12 +4679,6 @@
       "published_at": "2026-12-01T20:02:08+00:00"
     },
     {
-      "title": "UK ambassador residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNmR6ekpaWEFNNndFRjRzdFdGSVJZM1lyT3E5TFVNekJubmcybU14Rm9vbTJKNHhTYy12MmJXb2k3a1A4U1NUZl9UYVpGcm5VMjNwSHBNUlRKZTh4bXRkcmlmd1Z5eUF3SVhldnpkcFhjSy1IN0tURTRpM3QzTDduWnBWeHk5VHBCTUlqdUllMTFlTEU1LVRtWFNUUm9xVFhxaGZ4M0JWNFh1dUNJdlV4UQ?oc=5",
-      "published_at": "2026-12-01T18:30:00+00:00"
-    },
-    {
       "title": "Schumer reelected as Senate Dem leader",
       "source": "Axios",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeWxfS2lLS29GMzVJc2JZd05BTi0xVG9XbU9yQk5fYmEwem9abWxKbEtHVWhqRHpEZlpfUk1aNUVnQnRIODNQTWhMb3ZyUVpEZHJJNDV1VWNrT2xOMWJIb2xfOUpWNEo0V2h5MEp2c1pzRG53X0Q3Z3ZjM0RVRWxOZXRfTHRXamFpYnB5aVF3LTB1ZVpiZDZvMFlnOA?oc=5",
@@ -4675,21 +4845,36 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUkFBS3pJNkpjY3ZvNnR1eE4wbncyOFp0cV85bnVhdWdaNlJkclMtUzJMSkstdjZkOXM3cFcwQURsMjFLUUhzdDVoWUpOVEZzR3FIVUx2U1NNTVl0WG9VVV9VQnRMVGZuMkl6Z1h6cVdLWFJ5bjUyUFd5NURSWkRnRElOWE1qOUpQVkRQdm9PcFJjeW4xWjc3NE1qSnYwV2VlQ2ZZRlNQRE9iWk5HaUJVR3JTV29XQzN0QXg2WUJjVWVqZw?oc=5",
       "published_at": "2026-12-01T05:05:00+00:00"
-    },
-    {
-      "title": "Canadian government detects suspected AI-assisted cyberattack, warns some services may go offline",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOS1GRWl2NkZZbDJoUzNodTNoSnFXLUtSTkJueUJqbE4xdmFPdkFZa0FVYjJOd3NQSlJoZ3pYQzVVTm16c2V1RWxTMFd3VTlLTHB6cTRYdFJDTi14U19melAwQkp2ZFlqaUFaQ3psRnRPMEwwMmtvMVY4d1gzV2hyNnI2T25reUph?oc=5",
-      "published_at": "2026-12-01T04:39:00+00:00"
-    },
-    {
-      "title": "Estonia shuts its border with Russia",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWTNUVEpuVUZOTUp0bkplLUxIMlFiUVUyWDVQeFBlci1JTjN0UW1RWFFDMzd0N2xYRzduTXQ4N0poOEplajRsZ1lYOHp1MktRQ2JacWxydDhtV2FNQUdqejlfRHNBeHREOE5IZDNUTGtqLXNSNnYxTWpnaTBaVG5Od0hPY3FsMWxKalJSWmQwTFliYVlB0gGaAUFVX3lxTFBUd1djRWN6TEtsd1c4ME1tbnpheHhWdnVYNHJMZVluTXBLdFVfMXFuT3BpU1lvcDdDSkp2RXF3T2RxNUpTQ0I1YVdpdUcyczVOTXhNYUlOTl9TNEIycElKN2ZpMHVaQUhxaDFKZjdfMHd0NXE3NmtNREZ4Wk1pdGdubDNLS2FTNllHSDVzYXR3RS15cElaRG5sMEE?oc=5",
-      "published_at": "2026-12-01T02:29:42+00:00"
     }
   ],
   "context_checks": {
+    "066c521ab69c": {
+      "version": 4,
+      "query": "serbia factory blasts",
+      "at": "2026-12-20T19:34:35.601028+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "3e1ec4725f84": {
+      "version": 4,
+      "query": "japan renesas buy",
+      "at": "2026-12-20T19:34:35.601028+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "c00c1d0218e1": {
+      "version": 4,
+      "query": "russia ukraine kyiv",
+      "at": "2026-12-20T19:34:35.601028+00:00",
+      "stage": 0,
+      "matched": true,
+      "exhausted": false,
+      "searched_days": 30
+    },
     "c42e69d4674a": {
       "version": 4,
       "query": "germany israel signs",
@@ -4698,24 +4883,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "066c521ab69c": {
-      "version": 4,
-      "query": "serbia factory blasts",
-      "at": "2026-12-20T18:52:25.082338+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "3e1ec4725f84": {
-      "version": 4,
-      "query": "japan renesas buy",
-      "at": "2026-12-20T18:52:25.082338+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
     },
     "5a927307257a": {
       "version": 4,
@@ -9180,15 +9347,6 @@
       "matched": false,
       "exhausted": false,
       "searched_days": 30
-    },
-    "80b4b22166a6": {
-      "version": 4,
-      "query": "spain france dead",
-      "at": "2026-11-29T21:57:04.168707+00:00",
-      "stage": 1,
-      "matched": true,
-      "exhausted": false,
-      "searched_days": 180
     }
   }
 }
