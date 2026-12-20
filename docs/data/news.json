@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:07:14.653924+00:00",
+  "generated_at": "2026-12-20T17:02:39.500368+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -44,10 +44,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-20T07:47:37.983026+00:00",
-          "source_count": 4
-        },
-        {
           "at": "2026-12-20T08:42:37.499114+00:00",
           "source_count": 3
         },
@@ -89,6 +85,10 @@
         },
         {
           "at": "2026-12-20T16:07:14.653924+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-20T17:02:39.500368+00:00",
           "source_count": 3
         }
       ],
@@ -131,10 +131,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-20T07:47:37.983026+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-20T08:42:37.499114+00:00",
           "source_count": 1
         },
@@ -177,6 +173,10 @@
         {
           "at": "2026-12-20T16:07:14.653924+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-20T17:02:39.500368+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -198,7 +198,7 @@
       "background_only": false,
       "score": 61.9,
       "published_at": "2026-12-20T12:51:38+00:00",
-      "source_count": 9,
+      "source_count": 10,
       "reasons": [
         "high-impact event",
         "frontier AI safety development"
@@ -241,27 +241,23 @@
           "paywalled": false
         },
         {
-          "name": "Newsweek",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQXEyN09kTXpwNFB0VjR1clpjV2prUTZBQTFNcWZTTHUwdWNObnJjb1dKYUNtUkdYYkJfXy1YYXlRSUotMmNZaTdqYjdQVnRJTXQxVEpsQ0VGbVczZ3pfdm5qTVdBLTZtMTVHSlNEdERBTTRScjU1aUtFV1JRM2dqOTZCeFdtNkRscnUyMjBCMjBJakdoc0lQcmxHUQ?oc=5",
-          "published_at": "2026-12-19T01:54:00+00:00",
+          "name": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQjRCeHM1VmxiU1JfU0kwNEkzOHIzM09xcWEzWDNVMkpFcTJKN2pGZ0pfM3BaX1F1bWRKWDAxX3dXWDU4UFVUOGtkd05qN3ctRjVhcS1VVG5nRTNiNzZJRnhLcFFFeldTNTFsR2xpcW1GTkltSjVSeEJjTG9hQURfaVpKcEdnQnZrT0lpRXFOR0s1aFRYR0Y2OC1ZTlRXY3ZYNTI1dGRFdFBWZUo3YjlScEZkeXI5Y3NzR2NkaVpzME94RW5fc1VFMy03Y0xLUVlFYy1MWEdyeFdON0RRU3NxczUyVdIB6AFBVV95cUxQYkVCZ0pIWXJHaVlIYlBTYy0xdnN2M3FmSl9IVVFRUXhvdU1RMUNYdTZKVVVzdExuaVR2OFZXc2dsZW04dWs2VGlkNXBhSXZ3aVFOTHBGb0JyaGxCeDFhNmVWd2NSVU9jUy1QVWtGX1JPRHBGeDE2dE5qTW1JVHNONGFCVnlpMERWWUdmam5lazlLNDdfNWUwblRXNVQzZWRKTFFiSHMwelZMVWdzMkRGbUMyRmVqZVV6aEVhQURjc2FoNDRBcWpLRHVuakxmMVdjWHFBVXlBcGRFSUlNc3VVNmFieXB5X0l6?oc=5",
+          "published_at": "2026-12-19T02:18:58+00:00",
           "paywalled": false
         },
         {
-          "name": "CGTN",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS3BGb3FqYzJaOG1RTTRXZ0ZLQWMtX2J2czdZRF9qaTN1b2RmZXFqbWFMM3VJMnFDQjhRd0EzdzMzYlBoNE9xU2xuSzRvbXdLVVJUVzhvQ2xFRm1GQVN5TVg3dDg0V3NLczVKdjVqWjRQSmIxeTVYU1p0NVVRNUN2R0padlBoeXZCWFFiQjBpQzBGZGNVa2lTSktBcHpTdktHRUFibHNJSQ?oc=5",
-          "published_at": "2026-12-20T06:56:04+00:00",
+          "name": "Newsweek",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQXEyN09kTXpwNFB0VjR1clpjV2prUTZBQTFNcWZTTHUwdWNObnJjb1dKYUNtUkdYYkJfXy1YYXlRSUotMmNZaTdqYjdQVnRJTXQxVEpsQ0VGbVczZ3pfdm5qTVdBLTZtMTVHSlNEdERBTTRScjU1aUtFV1JRM2dqOTZCeFdtNkRscnUyMjBCMjBJakdoc0lQcmxHUQ?oc=5",
+          "published_at": "2026-12-19T01:54:00+00:00",
           "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
       "first_reported_at": "2026-12-19T13:05:05+00:00",
-      "update_count": 6,
+      "update_count": 7,
       "updated": true,
       "coverage_history": [
-        {
-          "at": "2026-12-20T07:47:37.983026+00:00",
-          "source_count": 9
-        },
         {
           "at": "2026-12-20T08:42:37.499114+00:00",
           "source_count": 9
@@ -305,6 +301,10 @@
         {
           "at": "2026-12-20T16:07:14.653924+00:00",
           "source_count": 9
+        },
+        {
+          "at": "2026-12-20T17:02:39.500368+00:00",
+          "source_count": 10
         }
       ],
       "context": {
@@ -345,10 +345,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-20T07:47:37.983026+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-20T08:42:37.499114+00:00",
           "source_count": 1
         },
@@ -390,6 +386,10 @@
         },
         {
           "at": "2026-12-20T16:07:14.653924+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-20T17:02:39.500368+00:00",
           "source_count": 1
         }
       ],
@@ -444,10 +444,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-20T07:47:37.983026+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-20T08:42:37.499114+00:00",
           "source_count": 1
         },
@@ -489,6 +485,10 @@
         },
         {
           "at": "2026-12-20T16:07:14.653924+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-20T17:02:39.500368+00:00",
           "source_count": 1
         }
       ],
@@ -496,104 +496,6 @@
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "ai safety hunger",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "69c5044cd387",
-      "title": "General Motors lands Raytheon deal to produce Tomahawk missile parts",
-      "summary": "General Motors lands Raytheon deal to produce Tomahawk missile parts Defence Industry Europe",
-      "image": "",
-      "category": "Europe/UK",
-      "importance": "Major",
-      "background_only": false,
-      "score": 54.4,
-      "published_at": "2026-12-18T16:36:53+00:00",
-      "source_count": 3,
-      "reasons": [
-        "high-impact event",
-        "defence industrial agreement"
-      ],
-      "sources": [
-        {
-          "name": "Breaking Defense",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMWE2aHhmS1ZPdTRBV1VhT3g1N3FyZUVPZVZEd1BfdThQbFhWTGhoVUx4U3JQR2M5OVY2cEhhdnhRXzMwY2FwRUJ0ZmxPOHZqOF9SWUc5THBZZE1rUTVNSC1Ca2hZLVJNN2ZUR1VJVDByRHA2Nk4xRlNQWHZFQ25VQkU5aDdwRlJaeEN5M05hWGpFR1M5U284bHVidl82Z3ZwREMxOGdwMA?oc=5",
-          "published_at": "2026-12-18T16:36:53+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Defence Industry Europe",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeFM3RGJtTmx0YzFGSUhrUk5PRGxBZ3pvV2ZwTGhYZXk2dzdlUG4zNVRJOTJaXzdaT2lxbkpad1kxRzl1YUlJT3pQX1FHWmFTNGEzUVFMVlVVVUpiaWRTUHZyX2d6aXgxaE1XaTFuS2k0X3gzVGhZeGhKR19UVGFMV3hQWEI4UUM1UzhxQ0l5ZFZaMGhueVVQR2lyS085QWJkdXVGaERfM1JhSGkwSVZhOGVKempyUzFjU1hwcTZSVi1LVVk1STVKbE1tcVdLTGM?oc=5",
-          "published_at": "2026-12-18T15:00:46+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Quartz",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB6V19mSFJYM3BBaXlPakVmT3UtaTNUV3B3U29PZ1JQcmRLTkdfMkRpQ3RVU1BfV0xveHhSVHRFblo1eHh5djhwdm9mVHNsUFk0V0NtSkhYYjN6Z0JvUmE3dm15RDVtMHNKUS1TZzlqdlNNWkd5Z2pz?oc=5",
-          "published_at": "2026-12-18T13:21:45+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeFM3RGJtTmx0YzFGSUhrUk5PRGxBZ3pvV2ZwTGhYZXk2dzdlUG4zNVRJOTJaXzdaT2lxbkpad1kxRzl1YUlJT3pQX1FHWmFTNGEzUVFMVlVVVUpiaWRTUHZyX2d6aXgxaE1XaTFuS2k0X3gzVGhZeGhKR19UVGFMV3hQWEI4UUM1UzhxQ0l5ZFZaMGhueVVQR2lyS085QWJkdXVGaERfM1JhSGkwSVZhOGVKempyUzFjU1hwcTZSVi1LVVk1STVKbE1tcVdLTGM?oc=5",
-      "first_reported_at": "2026-12-18T16:36:53+00:00",
-      "update_count": 1,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-20T07:47:37.983026+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-20T08:42:37.499114+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-20T08:46:07.642550+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-20T09:42:12.544160+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-20T10:37:29.494036+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-20T11:32:29.034733+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-20T12:28:04.720075+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-20T13:22:25.454326+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-20T14:17:31.337040+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-20T15:12:29.967557+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-20T15:15:18.242076+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-20T16:07:14.653924+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "general motors raytheon",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -608,7 +510,7 @@
       "importance": "Major",
       "background_only": false,
       "score": 54.1,
-      "published_at": "2026-12-18T13:27:03+00:00",
+      "published_at": "2026-12-18T15:25:35+00:00",
       "source_count": 1,
       "reasons": [
         "reported fatalities",
@@ -619,19 +521,15 @@
         {
           "name": "ABC News - Breaking News, Latest News and Videos",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOVJNUXNwWXk0UlZQTUdmb0lDNVdha2gyU2dFeXpjNWxNb29RU3RaVEwydmdhb1FfbTdRaUgybmx1Y2VwM0dEdUVpanhIdE1GaHFkaWhqdDhhaG8tZkRSdW1BZHZtYkZKcTVkaUVwOHY1Sm51SVRzeFN5RmlvMVp0UWtncEM4Yjc4WDNPMUdndDUwRkxrYVFEbUtvMVVkbkJTQWw5UDFZSjVYdkZx0gGyAUFVX3lxTE4zUGRlMFJDZzVSU0k4TUdLbjEtSnNjdllMaFpQWXVNTzd0WU5vb1Q5OWN0YUxKam04TDh1Z0N3V3Z4bG9WSjV3dkhBdk9Qek9zU0Voc0J6X3pUYUtoRHRyR1RLOUpHZ2FnMnlEb21LM19LYmxMWUdQbHMxZ1lCUDA1MG54Ump2RU80TkNoME42VXNKbFIwWThxVllObkJUOGdfN2xuOHd2WkNEUzBTYXVPanc?oc=5",
-          "published_at": "2026-12-18T13:27:03+00:00",
+          "published_at": "2026-12-18T15:25:35+00:00",
           "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOVJNUXNwWXk0UlZQTUdmb0lDNVdha2gyU2dFeXpjNWxNb29RU3RaVEwydmdhb1FfbTdRaUgybmx1Y2VwM0dEdUVpanhIdE1GaHFkaWhqdDhhaG8tZkRSdW1BZHZtYkZKcTVkaUVwOHY1Sm51SVRzeFN5RmlvMVp0UWtncEM4Yjc4WDNPMUdndDUwRkxrYVFEbUtvMVVkbkJTQWw5UDFZSjVYdkZx0gGyAUFVX3lxTE4zUGRlMFJDZzVSU0k4TUdLbjEtSnNjdllMaFpQWXVNTzd0WU5vb1Q5OWN0YUxKam04TDh1Z0N3V3Z4bG9WSjV3dkhBdk9Qek9zU0Voc0J6X3pUYUtoRHRyR1RLOUpHZ2FnMnlEb21LM19LYmxMWUdQbHMxZ1lCUDA1MG54Ump2RU80TkNoME42VXNKbFIwWThxVllObkJUOGdfN2xuOHd2WkNEUzBTYXVPanc?oc=5",
       "first_reported_at": "2026-12-18T02:43:03+00:00",
-      "update_count": 8,
-      "updated": false,
+      "update_count": 9,
+      "updated": true,
       "coverage_history": [
-        {
-          "at": "2026-12-20T07:47:37.983026+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-20T08:42:37.499114+00:00",
           "source_count": 1
@@ -674,6 +572,10 @@
         },
         {
           "at": "2026-12-20T16:07:14.653924+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-20T17:02:39.500368+00:00",
           "source_count": 1
         }
       ],
@@ -734,10 +636,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-20T07:47:37.983026+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-20T08:42:37.499114+00:00",
           "source_count": 1
         },
@@ -780,6 +678,10 @@
         {
           "at": "2026-12-20T16:07:14.653924+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-20T17:02:39.500368+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -796,6 +698,147 @@
         "search_days": 730,
         "searched_days": 30,
         "search_status": "matched"
+      }
+    },
+    {
+      "id": "f11ff29ce12f",
+      "title": "GM enters Tomahawk missile supply chain as Raytheon awards new manufacturing deal to defence arm",
+      "summary": "GM enters Tomahawk missile supply chain as Raytheon awards new manufacturing deal to defence arm Livemint",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 53.4,
+      "published_at": "2026-12-20T16:23:15+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "defence industrial agreement"
+      ],
+      "sources": [
+        {
+          "name": "Livemint",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQ1JjdklaWnNTT2ZqQ1J0QzlKRGpXRG9PNGVhYjZVSDZaNmpUUmpJOG1HXzdiWkxyTHNTNGUtMU43RElTSUdMNnR0UEc1UkpPUFJDd3VrZW1ESTBJUXRtcEpnNk1RM1o2cnk1X1F3ZTNSY1RVclVPeTRtSi01bUFkNl9SY2o3Q2dEWEF5QzlKa1ZMMHVSYTJEWFp4b2kzV3VJVENMaWNKODBmWkxqMjZNYlBmS3VSbzA5R0hfNXlEcVczQ0NCMzhISGUzSFQtRzk5ZWpCam5YUG5IM3FNMnJmQUNwQWdFTms0eGFLUtIB8gFBVV95cUxQU3REaTZZcFdJZ1B6NWtrMWdldTJMQjZmMktNR3ZNSG5seVJYbWR3TXhldjJ4OGpGZDRKU281Z0JwMXZ0b2JuRU54MVlzSExXVVZfM0l5ZnZpeG5mcnE2dThGekdWT3dvZ29hbFVCR2FKeXdyaU1nMXl0Yjh4blk5X0VoZDkwSDlObHFaMWwwNHVmSG1OZWxuVU5KS2lhS3ZpanlYWUEtQnZxdmk3R1dUdTl1RVBHUXoxREdHR2RiX2l2d19iYXpPcUpSUUZVV1Vrb3lOS1VfcGM5WDhIemZKclV0WmdmUFRXbGQ4VkhHT1RrQQ?oc=5",
+          "published_at": "2026-12-20T16:23:15+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQ1JjdklaWnNTT2ZqQ1J0QzlKRGpXRG9PNGVhYjZVSDZaNmpUUmpJOG1HXzdiWkxyTHNTNGUtMU43RElTSUdMNnR0UEc1UkpPUFJDd3VrZW1ESTBJUXRtcEpnNk1RM1o2cnk1X1F3ZTNSY1RVclVPeTRtSi01bUFkNl9SY2o3Q2dEWEF5QzlKa1ZMMHVSYTJEWFp4b2kzV3VJVENMaWNKODBmWkxqMjZNYlBmS3VSbzA5R0hfNXlEcVczQ0NCMzhISGUzSFQtRzk5ZWpCam5YUG5IM3FNMnJmQUNwQWdFTms0eGFLUtIB8gFBVV95cUxQU3REaTZZcFdJZ1B6NWtrMWdldTJMQjZmMktNR3ZNSG5seVJYbWR3TXhldjJ4OGpGZDRKU281Z0JwMXZ0b2JuRU54MVlzSExXVVZfM0l5ZnZpeG5mcnE2dThGekdWT3dvZ29hbFVCR2FKeXdyaU1nMXl0Yjh4blk5X0VoZDkwSDlObHFaMWwwNHVmSG1OZWxuVU5KS2lhS3ZpanlYWUEtQnZxdmk3R1dUdTl1RVBHUXoxREdHR2RiX2l2d19iYXpPcUpSUUZVV1Vrb3lOS1VfcGM5WDhIemZKclV0WmdmUFRXbGQ4VkhHT1RrQQ?oc=5",
+      "first_reported_at": "2026-12-20T16:23:15+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-20T17:02:39.500368+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "RTX awards subcontract to GM for Tomahawk missile components",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRVRPT09jaWxLX2dpT241LUxzN21uWXdBNzhfR2VNcjh3cS1jZXlUcG55OFZ6bUY5TmM5cnh4dDRkZGF6WDVDbWVQTEVEdlVuTl85alRDQkt6eUdtTURnZm9YTFJ4SFJ0d1dlZ01KemIxb3diZ0FQcndwTmNkODhXcllGLUNVSVRhc2N3XzBLWUlfMXMta0lMaVM1c1pXLWV6T1hRODlZWndwODBZVGU4UUZ0UGJrWnFnVXhR?oc=5",
+            "published_at": "2026-12-18T13:52:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-18T13:52:00+00:00",
+        "search_query": "gm tomahawk raytheon",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "69c5044cd387",
+      "title": "General Motors lands Raytheon deal to produce Tomahawk missile parts",
+      "summary": "General Motors lands Raytheon deal to produce Tomahawk missile parts Defence Industry Europe",
+      "image": "",
+      "category": "Europe/UK",
+      "importance": "Major",
+      "background_only": false,
+      "score": 52.4,
+      "published_at": "2026-12-18T16:36:53+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "defence industrial agreement"
+      ],
+      "sources": [
+        {
+          "name": "Breaking Defense",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMWE2aHhmS1ZPdTRBV1VhT3g1N3FyZUVPZVZEd1BfdThQbFhWTGhoVUx4U3JQR2M5OVY2cEhhdnhRXzMwY2FwRUJ0ZmxPOHZqOF9SWUc5THBZZE1rUTVNSC1Ca2hZLVJNN2ZUR1VJVDByRHA2Nk4xRlNQWHZFQ25VQkU5aDdwRlJaeEN5M05hWGpFR1M5U284bHVidl82Z3ZwREMxOGdwMA?oc=5",
+          "published_at": "2026-12-18T16:36:53+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Defence Industry Europe",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeFM3RGJtTmx0YzFGSUhrUk5PRGxBZ3pvV2ZwTGhYZXk2dzdlUG4zNVRJOTJaXzdaT2lxbkpad1kxRzl1YUlJT3pQX1FHWmFTNGEzUVFMVlVVVUpiaWRTUHZyX2d6aXgxaE1XaTFuS2k0X3gzVGhZeGhKR19UVGFMV3hQWEI4UUM1UzhxQ0l5ZFZaMGhueVVQR2lyS085QWJkdXVGaERfM1JhSGkwSVZhOGVKempyUzFjU1hwcTZSVi1LVVk1STVKbE1tcVdLTGM?oc=5",
+          "published_at": "2026-12-18T15:00:46+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeFM3RGJtTmx0YzFGSUhrUk5PRGxBZ3pvV2ZwTGhYZXk2dzdlUG4zNVRJOTJaXzdaT2lxbkpad1kxRzl1YUlJT3pQX1FHWmFTNGEzUVFMVlVVVUpiaWRTUHZyX2d6aXgxaE1XaTFuS2k0X3gzVGhZeGhKR19UVGFMV3hQWEI4UUM1UzhxQ0l5ZFZaMGhueVVQR2lyS085QWJkdXVGaERfM1JhSGkwSVZhOGVKempyUzFjU1hwcTZSVi1LVVk1STVKbE1tcVdLTGM?oc=5",
+      "first_reported_at": "2026-12-18T16:36:53+00:00",
+      "update_count": 1,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-20T08:42:37.499114+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-20T08:46:07.642550+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-20T09:42:12.544160+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-20T10:37:29.494036+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-20T11:32:29.034733+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-20T12:28:04.720075+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-20T13:22:25.454326+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-20T14:17:31.337040+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-20T15:12:29.967557+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-20T15:15:18.242076+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-20T16:07:14.653924+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-20T17:02:39.500368+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "general motors raytheon",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
       }
     },
     {
@@ -845,6 +888,10 @@
         {
           "at": "2026-12-20T16:07:14.653924+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-20T17:02:39.500368+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -885,10 +932,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-20T07:47:37.983026+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-20T08:42:37.499114+00:00",
           "source_count": 1
         },
@@ -931,6 +974,10 @@
         {
           "at": "2026-12-20T16:07:14.653924+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-20T17:02:39.500368+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -943,93 +990,87 @@
       }
     },
     {
-      "id": "2354aa42c032",
-      "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
-      "summary": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks AP News",
+      "id": "894e27364288",
+      "title": "ESA names first ‘astronaut’ to fly on the Artemis I lunar mission",
+      "summary": "ESA names first ‘astronaut’ to fly on the Artemis I lunar mission ESA",
       "image": "",
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 50.5,
-      "published_at": "2026-12-20T15:59:49+00:00",
-      "source_count": 3,
+      "score": 46.5,
+      "published_at": "2026-12-19T01:05:41+00:00",
+      "source_count": 1,
       "reasons": [
         "significant public impact",
-        "3 trusted sources",
-        "rapid cross-source coverage"
+        "historic space milestone"
       ],
       "sources": [
         {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbW5FSHpVZTY2M2hjVWc5elFhanpqeDd2WEtmQncwR1VKSzEtVzlOV1IzTXJxTjNxQ05RSUxYU3FxTzRTa2xoWWFCZ1RyTEluTzBkXzFhZkVJOG43b2VsMDA2YWNEYWtxTXJjZmxlczVrSERoQWhLYlg5ZkM3MnJyVXJIblB1ZWl2UjF5SWpLYVhaLUJFTWc?oc=5",
-          "published_at": "2026-12-20T14:39:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5",
-          "published_at": "2026-12-20T13:45:50+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-20T15:59:49+00:00",
+          "name": "ESA",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNc09qS3RvZFkyTURBZ05vVFpoaW5ROW96REJqZXFhR2N3ZG4yUG9Cc0FCblJJdDB3RHBoVUhqN1ZzVGJhUk5QLUhCcjEyakxOcXVrdmV1ZE9HOHl1dUlGcmMzakp2Y3QwUUNUdURoQkFicXluNUExV1l1dnFxakkyS2NvSWtXNkVnbWRCbGR2b1hMLVpDT0dLTzVKNjFMOG9VQmpjRzJvOXY2cTJoSmFDQW01cUlidC1RT19tLUFzRnozb3RCNHJza05vNnE0QVA4YmlZeDhSeC1oSTZkeVhYa0NVT0RRekl4ODdWLTBsYlB2dw?oc=5",
+          "published_at": "2026-12-19T01:05:41+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbW5FSHpVZTY2M2hjVWc5elFhanpqeDd2WEtmQncwR1VKSzEtVzlOV1IzTXJxTjNxQ05RSUxYU3FxTzRTa2xoWWFCZ1RyTEluTzBkXzFhZkVJOG43b2VsMDA2YWNEYWtxTXJjZmxlczVrSERoQWhLYlg5ZkM3MnJyVXJIblB1ZWl2UjF5SWpLYVhaLUJFTWc?oc=5",
-      "first_reported_at": "2026-12-20T12:48:00+00:00",
-      "update_count": 2,
-      "updated": true,
+      "lead_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNc09qS3RvZFkyTURBZ05vVFpoaW5ROW96REJqZXFhR2N3ZG4yUG9Cc0FCblJJdDB3RHBoVUhqN1ZzVGJhUk5QLUhCcjEyakxOcXVrdmV1ZE9HOHl1dUlGcmMzakp2Y3QwUUNUdURoQkFicXluNUExV1l1dnFxakkyS2NvSWtXNkVnbWRCbGR2b1hMLVpDT0dLTzVKNjFMOG9VQmpjRzJvOXY2cTJoSmFDQW01cUlidC1RT19tLUFzRnozb3RCNHJza05vNnE0QVA4YmlZeDhSeC1oSTZkeVhYa0NVT0RRekl4ODdWLTBsYlB2dw?oc=5",
+      "first_reported_at": "2026-12-19T01:05:41+00:00",
+      "update_count": 0,
+      "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-20T13:22:25.454326+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-20T14:17:31.337040+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-20T15:12:29.967557+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-20T15:15:18.242076+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-20T16:07:14.653924+00:00",
-          "source_count": 3
+          "at": "2026-12-20T17:02:39.500368+00:00",
+          "source_count": 1
         }
       ],
       "context": {
-        "earlier_reporting": [
-          {
-            "title": "Roads blocked in Beirut protest as government refers Hezbollah explosives case to court",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQakRQOEFsblM4YWNFMlFEUmptMXl0WUpTOTZFSlhybUdGbGg4Xy1ZTVlnT3VjN3VsY0NHb3cxRnpOTDZVTlBraHQ4OWl6Y0JtT0hETHFwRE1XeDM2b1hlUWZ0SFR4SjNBZjN1MjdLa0ZXeXBCNnp1NDd3d092X1RWNFhoZ3hmUHQ1VzdFdm15Z0RUdVFscGpzQjNKNmk0cWFxN25Gei1ReTRwMmRFQXl4MEdOTjRnNXNmVWVoRjdBdHJtSndndk5wak9LVQ?oc=5",
-            "published_at": "2026-12-01T08:00:00+00:00"
-          },
-          {
-            "title": "Hezbollah supporters protest in Beirut for second evening",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbjJvZnR1VjVpV3AzdXFfOVF4WlYwTXJ1RDljbktvbEN2RVhSSTJOWjBPUjhjRUhxX2ZWb0lVZm1SR1N4MFA1dS1UZC1BQ0M2UTFRSFJSMWlwdmlzMmpqV2J4ODlfNTlxQXQ4dzRkRTZXTG53cDgyNTRSVGwyaVM0S0JaUUZLNWsxRW9lWEpkYnRrajNIaGpidm5GMkwtVHN2bUFqdmxzYw?oc=5",
-            "published_at": "2026-12-03T08:00:00+00:00"
-          },
-          {
-            "title": "Hezbollah supporters rally in central Beirut on 12th day of protests",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSG9wUTBhT2IyZTlJNll1cVUzcWl6Tk0teE1ibHBCSVFIenp5WEx2cFZULThyYWs1UTQ3aFpLWlozeDFKSmp0OWZyX0tHUjBuNncyNXNGc2NBQm1TS1VCa0xWMUdFdnFURHFCQjBCcThuOUQwTi0wdTJ5TjhwM3l5RnQwUDY1S08wS2dvNnFhX0ZvV2tYMW5JbkZWWVBGU2N2c2pfVjJVSkRmTVFIdi1wbV9n0gG3AUFVX3lxTE9HVFl6OHZVbzdXUnVJZVl1TWJveWNxZXFPLW9DVkpuNklQelNmSXhsNENtLU1KVWx4ek9jU09pNGZNT013Tmd6d1FsSGcybW9YY3dyMDhMNlNRT3VmdkxRRC1WUlB0ei13NlFqTk9mbjFXRXRtVDhMNGpTRkR0YllJLXg2ek1fM2NTMWlPdllHbmhuMU9FUUlIYjhvdVpZTVc4Qk9xZGl2ODBod2JjNnN4cjROaF9IWQ?oc=5",
-            "published_at": "2026-12-12T08:00:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-01T08:00:00+00:00",
-        "search_query": "hezbollah beirut protest",
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "esa artemis astronaut",
         "search_days": 730,
-        "searched_days": 30,
-        "search_status": "matched"
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "db1c7bcaa121",
+      "title": "8 dead, including 2 children, after building collapses in Brooklyn, New York - ABC News",
+      "summary": "8 dead, including 2 children, after building collapses in Brooklyn, New York ABC News - Breaking News, Latest News and Videos",
+      "image": "",
+      "category": "US/Canada",
+      "importance": "Major",
+      "background_only": false,
+      "score": 46.4,
+      "published_at": "2026-12-20T10:56:30+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdEhCWmZSQ1V3UmRDMV8yRG40V2RuQXAzZThVS3Z5OTFTdjNzMEpISW40Z20yT3hqZ1M1c05OUTZNTVpkV1Ywd2d1eGo2aWlvM3lhRHotNk1SRnZvU0VlUGNjNmQwNTYzM1RPVnVaTDUtYk1NZUVISmVKSDhaMzBPYnFSSWo1UDZ1Y29wd3NUSlNQMWtMZGF2eGZIQWxqN3Awb2c5YlR3WEsxQdIBrwFBVV95cUxOSFhfOVd3aXI3WW1pSnRJdkI1WUtpNzljTFFIWlhOODByS3BXZGFJbHFHSHlpdDh6eVZlZFJsdkNuWUw2NHNOR2VRUVZwV21UQUd5ZnYybWRjWTREVUdqRkZNRk9Pc0xVLWp2dG5Tb21paUlSQUpHbTIzZ3QxaEQ5WGc5dkJlODFxaGNoem9OUzBrNzVIMzJYSmdHN0pBYlpPOXdvLWU5bkdmcnFfWlVz?oc=5",
+          "published_at": "2026-12-20T10:56:30+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdEhCWmZSQ1V3UmRDMV8yRG40V2RuQXAzZThVS3Z5OTFTdjNzMEpISW40Z20yT3hqZ1M1c05OUTZNTVpkV1Ywd2d1eGo2aWlvM3lhRHotNk1SRnZvU0VlUGNjNmQwNTYzM1RPVnVaTDUtYk1NZUVISmVKSDhaMzBPYnFSSWo1UDZ1Y29wd3NUSlNQMWtMZGF2eGZIQWxqN3Awb2c5YlR3WEsxQdIBrwFBVV95cUxOSFhfOVd3aXI3WW1pSnRJdkI1WUtpNzljTFFIWlhOODByS3BXZGFJbHFHSHlpdDh6eVZlZFJsdkNuWUw2NHNOR2VRUVZwV21UQUd5ZnYybWRjWTREVUdqRkZNRk9Pc0xVLWp2dG5Tb21paUlSQUpHbTIzZ3QxaEQ5WGc5dkJlODFxaGNoem9OUzBrNzVIMzJYSmdHN0pBYlpPOXdvLWU5bkdmcnFfWlVz?oc=5",
+      "first_reported_at": "2026-12-20T10:56:30+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-20T17:02:39.500368+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "brooklyn york dead",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
       }
     },
     {
@@ -1061,10 +1102,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-20T07:47:37.983026+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-20T08:42:37.499114+00:00",
           "source_count": 1
         },
@@ -1106,6 +1143,10 @@
         },
         {
           "at": "2026-12-20T16:07:14.653924+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-20T17:02:39.500368+00:00",
           "source_count": 1
         }
       ],
@@ -1159,10 +1200,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-20T07:47:37.983026+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-20T08:42:37.499114+00:00",
           "source_count": 3
         },
@@ -1204,6 +1241,10 @@
         },
         {
           "at": "2026-12-20T16:07:14.653924+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-20T17:02:39.500368+00:00",
           "source_count": 3
         }
       ],
@@ -1270,10 +1311,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-20T07:47:37.983026+00:00",
-          "source_count": 4
-        },
-        {
           "at": "2026-12-20T08:42:37.499114+00:00",
           "source_count": 4
         },
@@ -1315,6 +1352,10 @@
         },
         {
           "at": "2026-12-20T16:07:14.653924+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-20T17:02:39.500368+00:00",
           "source_count": 3
         }
       ],
@@ -1387,6 +1428,10 @@
         {
           "at": "2026-12-20T16:07:14.653924+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-20T17:02:39.500368+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -1400,6 +1445,93 @@
         ],
         "coverage_from": "2026-12-18T07:36:55+00:00",
         "search_query": "us caribbean pacific military strike",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "2354aa42c032",
+      "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
+      "summary": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks AP News",
+      "image": "",
+      "category": "World",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 38.5,
+      "published_at": "2026-12-20T16:23:27+00:00",
+      "source_count": 2,
+      "reasons": [
+        "significant public impact",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbW5FSHpVZTY2M2hjVWc5elFhanpqeDd2WEtmQncwR1VKSzEtVzlOV1IzTXJxTjNxQ05RSUxYU3FxTzRTa2xoWWFCZ1RyTEluTzBkXzFhZkVJOG43b2VsMDA2YWNEYWtxTXJjZmxlczVrSERoQWhLYlg5ZkM3MnJyVXJIblB1ZWl2UjF5SWpLYVhaLUJFTWc?oc=5",
+          "published_at": "2026-12-20T14:39:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-20T15:59:49+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbW5FSHpVZTY2M2hjVWc5elFhanpqeDd2WEtmQncwR1VKSzEtVzlOV1IzTXJxTjNxQ05RSUxYU3FxTzRTa2xoWWFCZ1RyTEluTzBkXzFhZkVJOG43b2VsMDA2YWNEYWtxTXJjZmxlczVrSERoQWhLYlg5ZkM3MnJyVXJIblB1ZWl2UjF5SWpLYVhaLUJFTWc?oc=5",
+      "first_reported_at": "2026-12-20T12:48:00+00:00",
+      "update_count": 3,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-12-20T13:22:25.454326+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-20T14:17:31.337040+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-20T15:12:29.967557+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-20T15:15:18.242076+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-20T16:07:14.653924+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-20T17:02:39.500368+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Roads blocked in Beirut protest as government refers Hezbollah explosives case to court",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQakRQOEFsblM4YWNFMlFEUmptMXl0WUpTOTZFSlhybUdGbGg4Xy1ZTVlnT3VjN3VsY0NHb3cxRnpOTDZVTlBraHQ4OWl6Y0JtT0hETHFwRE1XeDM2b1hlUWZ0SFR4SjNBZjN1MjdLa0ZXeXBCNnp1NDd3d092X1RWNFhoZ3hmUHQ1VzdFdm15Z0RUdVFscGpzQjNKNmk0cWFxN25Gei1ReTRwMmRFQXl4MEdOTjRnNXNmVWVoRjdBdHJtSndndk5wak9LVQ?oc=5",
+            "published_at": "2026-12-01T08:00:00+00:00"
+          },
+          {
+            "title": "Hezbollah supporters protest in Beirut for second evening",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbjJvZnR1VjVpV3AzdXFfOVF4WlYwTXJ1RDljbktvbEN2RVhSSTJOWjBPUjhjRUhxX2ZWb0lVZm1SR1N4MFA1dS1UZC1BQ0M2UTFRSFJSMWlwdmlzMmpqV2J4ODlfNTlxQXQ4dzRkRTZXTG53cDgyNTRSVGwyaVM0S0JaUUZLNWsxRW9lWEpkYnRrajNIaGpidm5GMkwtVHN2bUFqdmxzYw?oc=5",
+            "published_at": "2026-12-03T08:00:00+00:00"
+          },
+          {
+            "title": "Hezbollah supporters rally in central Beirut on 12th day of protests",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSG9wUTBhT2IyZTlJNll1cVUzcWl6Tk0teE1ibHBCSVFIenp5WEx2cFZULThyYWs1UTQ3aFpLWlozeDFKSmp0OWZyX0tHUjBuNncyNXNGc2NBQm1TS1VCa0xWMUdFdnFURHFCQjBCcThuOUQwTi0wdTJ5TjhwM3l5RnQwUDY1S08wS2dvNnFhX0ZvV2tYMW5JbkZWWVBGU2N2c2pfVjJVSkRmTVFIdi1wbV9n0gG3AUFVX3lxTE9HVFl6OHZVbzdXUnVJZVl1TWJveWNxZXFPLW9DVkpuNklQelNmSXhsNENtLU1KVWx4ek9jU09pNGZNT013Tmd6d1FsSGcybW9YY3dyMDhMNlNRT3VmdkxRRC1WUlB0ei13NlFqTk9mbjFXRXRtVDhMNGpTRkR0YllJLXg2ek1fM2NTMWlPdllHbmhuMU9FUUlIYjhvdVpZTVc4Qk9xZGl2ODBod2JjNnN4cjROaF9IWQ?oc=5",
+            "published_at": "2026-12-12T08:00:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-01T08:00:00+00:00",
+        "search_query": "hezbollah beirut protest",
         "search_days": 730,
         "searched_days": 30,
         "search_status": "matched"
@@ -1451,6 +1583,10 @@
         {
           "at": "2026-12-20T16:07:14.653924+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-20T17:02:39.500368+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1490,10 +1626,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-20T07:47:37.983026+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-20T08:42:37.499114+00:00",
           "source_count": 1
@@ -1536,6 +1668,10 @@
         },
         {
           "at": "2026-12-20T16:07:14.653924+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-20T17:02:39.500368+00:00",
           "source_count": 1
         }
       ],
@@ -1591,6 +1727,10 @@
         {
           "at": "2026-12-20T16:07:14.653924+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-20T17:02:39.500368+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1638,10 +1778,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-20T07:47:37.983026+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-20T08:42:37.499114+00:00",
           "source_count": 1
         },
@@ -1683,6 +1819,10 @@
         },
         {
           "at": "2026-12-20T16:07:14.653924+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-20T17:02:39.500368+00:00",
           "source_count": 1
         }
       ],
@@ -1735,22 +1875,10 @@
       "published_at": "2026-12-19T19:04:00+00:00"
     },
     {
-      "title": "Roads blocked in Beirut protest as government refers Hezbollah explosives case to court",
+      "title": "RTX awards subcontract to GM for Tomahawk missile components",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQakRQOEFsblM4YWNFMlFEUmptMXl0WUpTOTZFSlhybUdGbGg4Xy1ZTVlnT3VjN3VsY0NHb3cxRnpOTDZVTlBraHQ4OWl6Y0JtT0hETHFwRE1XeDM2b1hlUWZ0SFR4SjNBZjN1MjdLa0ZXeXBCNnp1NDd3d092X1RWNFhoZ3hmUHQ1VzdFdm15Z0RUdVFscGpzQjNKNmk0cWFxN25Gei1ReTRwMmRFQXl4MEdOTjRnNXNmVWVoRjdBdHJtSndndk5wak9LVQ?oc=5",
-      "published_at": "2026-12-01T08:00:00+00:00"
-    },
-    {
-      "title": "Hezbollah supporters protest in Beirut for second evening",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbjJvZnR1VjVpV3AzdXFfOVF4WlYwTXJ1RDljbktvbEN2RVhSSTJOWjBPUjhjRUhxX2ZWb0lVZm1SR1N4MFA1dS1UZC1BQ0M2UTFRSFJSMWlwdmlzMmpqV2J4ODlfNTlxQXQ4dzRkRTZXTG53cDgyNTRSVGwyaVM0S0JaUUZLNWsxRW9lWEpkYnRrajNIaGpidm5GMkwtVHN2bUFqdmxzYw?oc=5",
-      "published_at": "2026-12-03T08:00:00+00:00"
-    },
-    {
-      "title": "Hezbollah supporters rally in central Beirut on 12th day of protests",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSG9wUTBhT2IyZTlJNll1cVUzcWl6Tk0teE1ibHBCSVFIenp5WEx2cFZULThyYWs1UTQ3aFpLWlozeDFKSmp0OWZyX0tHUjBuNncyNXNGc2NBQm1TS1VCa0xWMUdFdnFURHFCQjBCcThuOUQwTi0wdTJ5TjhwM3l5RnQwUDY1S08wS2dvNnFhX0ZvV2tYMW5JbkZWWVBGU2N2c2pfVjJVSkRmTVFIdi1wbV9n0gG3AUFVX3lxTE9HVFl6OHZVbzdXUnVJZVl1TWJveWNxZXFPLW9DVkpuNklQelNmSXhsNENtLU1KVWx4ek9jU09pNGZNT013Tmd6d1FsSGcybW9YY3dyMDhMNlNRT3VmdkxRRC1WUlB0ei13NlFqTk9mbjFXRXRtVDhMNGpTRkR0YllJLXg2ek1fM2NTMWlPdllHbmhuMU9FUUlIYjhvdVpZTVc4Qk9xZGl2ODBod2JjNnN4cjROaF9IWQ?oc=5",
-      "published_at": "2026-12-12T08:00:00+00:00"
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRVRPT09jaWxLX2dpT241LUxzN21uWXdBNzhfR2VNcjh3cS1jZXlUcG55OFZ6bUY5TmM5cnh4dDRkZGF6WDVDbWVQTEVEdlVuTl85alRDQkt6eUdtTURnZm9YTFJ4SFJ0d1dlZ01KemIxb3diZ0FQcndwTmNkODhXcllGLUNVSVRhc2N3XzBLWUlfMXMta0lMaVM1c1pXLWV6T1hRODlZWndwODBZVGU4UUZ0UGJrWnFnVXhR?oc=5",
+      "published_at": "2026-12-18T13:52:00+00:00"
     },
     {
       "title": "Romania Says Three Cargo Ships Struck by Drones in Black Sea",
@@ -1769,6 +1897,24 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVUxxQkJocGhEc3FjV0Zra29EMFJad0N2Y3JaOFlaV2hnaG1yWnd1MVR1WXdQX1RrRFByRHJibU9jeTFiU3VlTnRRRmJHV3h3MGY5SjFWZG1iZ1FRQmJjQlR1X0tRMFAxZGpabGRjZ2xwRlNwTU1nYTZNRFlsdFV4cXAtWDN1LW5CQmNMVHNqN0RVT1o1OVlzRFA4dEJNZ3NSc3M3c3Z3MNIBrAFBVV95cUxPUUR1SE9PYnRwVTJIQkV1ZV9NeGM1U3h1NGNaN0UzclFqZFp0VmRvRnhoOTZYNXY0WWxFQ08taVhaQWdNRDlxalpIaEp1YjNTMTRnVVZWVmU2S29lSm1ZMDM3Wkx0ODBoUldtUnU0dk9mR2dOdFJ5NTRsNEFaTUFXOE02Q0hjNC1DeXJoMTg4clJfRmhlQVh2bVZ2X1BHeWVtYjRWWGRBQTIxd2dZ?oc=5",
       "published_at": "2026-12-18T07:36:55+00:00"
+    },
+    {
+      "title": "Roads blocked in Beirut protest as government refers Hezbollah explosives case to court",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQakRQOEFsblM4YWNFMlFEUmptMXl0WUpTOTZFSlhybUdGbGg4Xy1ZTVlnT3VjN3VsY0NHb3cxRnpOTDZVTlBraHQ4OWl6Y0JtT0hETHFwRE1XeDM2b1hlUWZ0SFR4SjNBZjN1MjdLa0ZXeXBCNnp1NDd3d092X1RWNFhoZ3hmUHQ1VzdFdm15Z0RUdVFscGpzQjNKNmk0cWFxN25Gei1ReTRwMmRFQXl4MEdOTjRnNXNmVWVoRjdBdHJtSndndk5wak9LVQ?oc=5",
+      "published_at": "2026-12-01T08:00:00+00:00"
+    },
+    {
+      "title": "Hezbollah supporters protest in Beirut for second evening",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbjJvZnR1VjVpV3AzdXFfOVF4WlYwTXJ1RDljbktvbEN2RVhSSTJOWjBPUjhjRUhxX2ZWb0lVZm1SR1N4MFA1dS1UZC1BQ0M2UTFRSFJSMWlwdmlzMmpqV2J4ODlfNTlxQXQ4dzRkRTZXTG53cDgyNTRSVGwyaVM0S0JaUUZLNWsxRW9lWEpkYnRrajNIaGpidm5GMkwtVHN2bUFqdmxzYw?oc=5",
+      "published_at": "2026-12-03T08:00:00+00:00"
+    },
+    {
+      "title": "Hezbollah supporters rally in central Beirut on 12th day of protests",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSG9wUTBhT2IyZTlJNll1cVUzcWl6Tk0teE1ibHBCSVFIenp5WEx2cFZULThyYWs1UTQ3aFpLWlozeDFKSmp0OWZyX0tHUjBuNncyNXNGc2NBQm1TS1VCa0xWMUdFdnFURHFCQjBCcThuOUQwTi0wdTJ5TjhwM3l5RnQwUDY1S08wS2dvNnFhX0ZvV2tYMW5JbkZWWVBGU2N2c2pfVjJVSkRmTVFIdi1wbV9n0gG3AUFVX3lxTE9HVFl6OHZVbzdXUnVJZVl1TWJveWNxZXFPLW9DVkpuNklQelNmSXhsNENtLU1KVWx4ek9jU09pNGZNT013Tmd6d1FsSGcybW9YY3dyMDhMNlNRT3VmdkxRRC1WUlB0ei13NlFqTk9mbjFXRXRtVDhMNGpTRkR0YllJLXg2ek1fM2NTMWlPdllHbmhuMU9FUUlIYjhvdVpZTVc4Qk9xZGl2ODBod2JjNnN4cjROaF9IWQ?oc=5",
+      "published_at": "2026-12-12T08:00:00+00:00"
     },
     {
       "title": "Drone attack on Sudan’s capital Khartoum kills one",
@@ -4691,15 +4837,36 @@
       "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb1RWX1VFX2t2UXZKNWVWZWpOeTNCR1BmdEJpRldxVW1NSkpoWGo4ZHlDZ1dlc0VRZGZRV1p5a29KTHpHbmRreVpMVUlRVHJGaml3Qm1tb0RTU0RiNkRyc3djLWROSFZSeFpxMzlDbVlUWElCTkFTb0tYZmRpekluNVBIbUVhSHRhNUU4TnVoQkR5NHpUQVR2Y2RPcWxJR3JSZnJIMkNiZ1kza3hLWnVZOTBybVkxdw?oc=5",
       "published_at": "2026-12-01T01:25:00+00:00"
-    },
-    {
-      "title": "Iran war live: Tehran says new steps to counter US naval blockade ‘soon’",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
-      "published_at": "2026-12-01T00:00:00+00:00"
     }
   ],
   "context_checks": {
+    "5a927307257a": {
+      "version": 4,
+      "query": "sus kuttar tilsvarande",
+      "at": "2026-12-20T17:02:39.500368+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "db1c7bcaa121": {
+      "version": 4,
+      "query": "brooklyn york dead",
+      "at": "2026-12-20T17:02:39.500368+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "f11ff29ce12f": {
+      "version": 4,
+      "query": "gm tomahawk raytheon",
+      "at": "2026-12-20T17:02:39.500368+00:00",
+      "stage": 0,
+      "matched": true,
+      "exhausted": false,
+      "searched_days": 30
+    },
     "563356d2e4a8": {
       "version": 4,
       "query": "cholera mozambique africa outbreak",
@@ -4979,15 +5146,6 @@
       "exhausted": true,
       "searched_days": 730
     },
-    "5a927307257a": {
-      "version": 4,
-      "query": "sus kuttar tilsvarande",
-      "at": "2026-12-19T16:27:45.393801+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
     "6d033d06efae": {
       "version": 4,
       "query": "philippines sara duterte",
@@ -5072,15 +5230,6 @@
     "eee3a395da03": {
       "version": 4,
       "query": "google ai chernobyl safety",
-      "at": "2026-12-19T08:27:20.937301+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "db1c7bcaa121": {
-      "version": 4,
-      "query": "brooklyn york dead",
       "at": "2026-12-19T08:27:20.937301+00:00",
       "stage": 3,
       "matched": false,
@@ -9188,15 +9337,6 @@
       "at": "2026-11-29T21:57:04.168707+00:00",
       "stage": 1,
       "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "29e904936f68": {
-      "version": 4,
-      "query": "fuel tanker ignites crash fire",
-      "at": "2026-11-29T21:57:04.168707+00:00",
-      "stage": 0,
-      "matched": true,
       "exhausted": false,
       "searched_days": 30
     }
