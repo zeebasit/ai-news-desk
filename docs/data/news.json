@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T11:32:15.801459+00:00",
+  "generated_at": "2026-12-21T12:27:35.803208+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -51,6 +51,10 @@
         {
           "at": "2026-12-21T11:32:15.801459+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-21T12:27:35.803208+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -58,7 +62,7 @@
         "coverage_from": null,
         "search_query": "indiana measles reported",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -121,10 +125,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-21T01:59:55.412234+00:00",
-          "source_count": 6
-        },
-        {
           "at": "2026-12-21T02:52:42.416065+00:00",
           "source_count": 6
         },
@@ -167,6 +167,10 @@
         {
           "at": "2026-12-21T11:32:15.801459+00:00",
           "source_count": 6
+        },
+        {
+          "at": "2026-12-21T12:27:35.803208+00:00",
+          "source_count": 6
         }
       ],
       "context": {
@@ -176,102 +180,6 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
-      }
-    },
-    {
-      "id": "da6451aa7c31",
-      "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
-      "summary": "Torrential rains in San Vicente leave one person missing and homes buried under mud, rocks and debris.",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 57.1,
-      "published_at": "2026-12-21T05:20:53+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "reported fatalities",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdTNSQjllLWR2UXo3UlhWM3Vkdk82NC1LQ1lLQWtrb0ZTMmM0OEFNQWxOX2ZSMHJ0S1FkQVlKZ1hibjRfbEZTYnZ6bVRhZUpudnJzVUlsRmRJaTBodVFtNnJhNkIwYTBnbGtldjVLZE8yUmlNbkhMLXg0dS15Y0p5Q0s0eDE4OHFxR0U4ZXZHbHFIOGNmN25selVZQmNrMlVpMGhEa1RMTQ?oc=5",
-          "published_at": "2026-12-20T21:42:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
-          "published_at": "2026-12-21T05:20:53+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
-      "first_reported_at": "2026-12-21T05:20:53+00:00",
-      "update_count": 1,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-21T05:37:12.385096+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-21T06:32:24.121439+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-21T07:27:19.883482+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-21T08:22:44.858780+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-21T08:47:03.604177+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-21T09:42:41.552590+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-21T10:37:24.205041+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-21T11:32:15.801459+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "El Nino-linked deluges flood cities in Peru, Ecuador",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSVU4LXhPNk9SZTBVNjZtUmRlQ3dLZlhWWjJDX0JJWWVybHdwOEFtZkl2bFpvZldKQ1FsZVhVanZlSURvdkZycnh2MlFma2JlQXVpWXhPa2NHVU4xODNVc1cyRERSWnpaVXVoRnZYclRFcWpEeFpRbGVBaHVaRnVPcGhocTdrTk5RalFGaWllUllCSTRpcGY1OdIBngFBVV95cUxPdHZzdERDUnZpeTRyLXg5NzhGY00xS0c0dzJBd2U4QlJURmVQbk5QT0dWZm84ZVZaX2Y2ZFdGYWtrZTRMWHRyeU1WTnFFQmp5ejVHU2tEaElmMDIwYVEzbTdPMExGcGlWMFQ5R0t5UjJ6eTJmX01meGJEWmFWd1c3WkZha2k4RExmSDdpaG9hcHFCb0x0dkZuSlpXTndpUQ?oc=5",
-            "published_at": "2026-11-28T08:00:00+00:00"
-          },
-          {
-            "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVGdRRklQTHVDZC1XX0dpSjhTN3BTT0stYy1wNGV0eGNOcXZUU0VST2drTjE1VDNkYWhGWjdWNDRiSmxVNlBWOGFaVEppUUVlWElIQlY5UWQwV0pkX3h0OF95enctYlc1M2lLeDIwb0g0M3JLSDJydDdvREFNODJQa19nZXFId2tpTWlJX1JLQXA4RC1SU0hPdzVUWW5nVlVSY1pqTkQ4aDJOdHJ5N0HSAbMBQVVfeXFMTjdhSnlwbGQteWtqcWc1a1dreWlJSlZIYWZiU3R3R3paQ3NNSUdjMWpjeDhESjNXdHpob1BfVGhqZi1tNTVPZ2daT2lzV2dMQjg0Q1cxdFZiUXNiaEg1VWVGOVFGX0wyM3AyTTRZNF9FRTNHSU1JcFFkWUwtQ3hIckdRVE41Y0tabVBCd2U1ZU1MWVFIWkYtTFZpdFJTNFRjRVBkbkZYVkZJbjFLeXlfR3BoaHc?oc=5",
-            "published_at": "2026-11-28T08:00:00+00:00"
-          },
-          {
-            "title": "Heavy rains trigger floods and landslides in Ecuador as El Nino intensifies",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX0NyM1pmTmtQRURoSDZ1QlZqV194MzZnTjNESXpobF9Xb1Z4LW93cUJqeU8ybnJ2TU5Da0Y0RTM4Y0VpSFduaS1VZjhYcE1nNm13SXdHbjBRejE1WURFY1JucktxZDhaX3dGdHNzTnFHM2Q3ZXdtaGRlU0JUcm02OGxNM1JjY1h2MnVhVlBDV0NwWVk4WUFuS05RcmtyazZiaktkWnZMaWJoMkdTckI1ZEw4TURYUWfSAbwBQVVfeXFMT055SHFnMVZSSHVRaEVIYkYzM1BKMkduWm5vWWotTzQ3bEhJUUVkMFUtbnBtd0I1ZXdkS3JSUnJvVGxjNXJfRWt0N2tIdHNGbWpCTjRRcFFIdjdBX3ZrSW1jdXpuQjVGTUhfQ1pjMzNHb0prMWtkNFRIZTQzTDBFN2puU0dzTjg1a3lwdlJHZElCMTFTS0w3NzBXNmkxcWpWNEdUZGNTRFBFREhKZTFvcTlzU3o5dkdiTkhhYng?oc=5",
-            "published_at": "2026-12-06T06:05:30+00:00"
-          }
-        ],
-        "coverage_from": "2026-11-28T08:00:00+00:00",
-        "search_query": "ecuador el nino",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "matched"
       }
     },
     {
@@ -302,10 +210,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-21T01:59:55.412234+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-21T02:52:42.416065+00:00",
           "source_count": 1
@@ -348,6 +252,10 @@
         },
         {
           "at": "2026-12-21T11:32:15.801459+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T12:27:35.803208+00:00",
           "source_count": 1
         }
       ],
@@ -389,10 +297,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-21T01:59:55.412234+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-21T02:52:42.416065+00:00",
           "source_count": 1
         },
@@ -434,6 +338,10 @@
         },
         {
           "at": "2026-12-21T11:32:15.801459+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T12:27:35.803208+00:00",
           "source_count": 1
         }
       ],
@@ -475,10 +383,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-21T01:59:55.412234+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-21T02:52:42.416065+00:00",
           "source_count": 1
         },
@@ -520,6 +424,10 @@
         },
         {
           "at": "2026-12-21T11:32:15.801459+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T12:27:35.803208+00:00",
           "source_count": 1
         }
       ],
@@ -573,6 +481,10 @@
         },
         {
           "at": "2026-12-21T11:32:15.801459+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T12:27:35.803208+00:00",
           "source_count": 1
         }
       ],
@@ -675,6 +587,10 @@
         {
           "at": "2026-12-21T11:32:15.801459+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-21T12:27:35.803208+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -683,52 +599,6 @@
         "search_query": "chalamet snl ai safety",
         "search_days": 730,
         "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "fa6608209e63",
-      "title": "Road crash in UAE’s Sharjah kills 12",
-      "summary": "At least 31 people injured in highway accident, 11 of them seriously, Sharjah police said.",
-      "image": "",
-      "category": "Middle East",
-      "importance": "Major",
-      "background_only": false,
-      "score": 51.7,
-      "published_at": "2026-12-21T10:11:01+00:00",
-      "source_count": 1,
-      "reasons": [
-        "reported fatalities",
-        "significant accident with human impact"
-      ],
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/21/road-crash-in-uaes-sharjah-kills-12?traffic_source=rss",
-          "published_at": "2026-12-21T10:11:01+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://www.aljazeera.com/news/2026/12/21/road-crash-in-uaes-sharjah-kills-12?traffic_source=rss",
-      "first_reported_at": "2026-12-21T10:11:01+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-21T10:37:24.205041+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-21T11:32:15.801459+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "road uae sharjah crash",
-        "search_days": 730,
-        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -760,10 +630,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-21T01:59:55.412234+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-21T02:52:42.416065+00:00",
           "source_count": 1
@@ -806,6 +672,10 @@
         },
         {
           "at": "2026-12-21T11:32:15.801459+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T12:27:35.803208+00:00",
           "source_count": 1
         }
       ],
@@ -847,10 +717,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-21T01:59:55.412234+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-21T02:52:42.416065+00:00",
           "source_count": 1
         },
@@ -892,6 +758,10 @@
         },
         {
           "at": "2026-12-21T11:32:15.801459+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T12:27:35.803208+00:00",
           "source_count": 1
         }
       ],
@@ -968,6 +838,10 @@
         {
           "at": "2026-12-21T11:32:15.801459+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-21T12:27:35.803208+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1007,10 +881,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-21T01:59:55.412234+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-21T02:52:42.416065+00:00",
           "source_count": 1
@@ -1053,6 +923,10 @@
         },
         {
           "at": "2026-12-21T11:32:15.801459+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T12:27:35.803208+00:00",
           "source_count": 1
         }
       ],
@@ -1116,6 +990,10 @@
         {
           "at": "2026-12-21T11:32:15.801459+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-21T12:27:35.803208+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1136,7 +1014,7 @@
       "importance": "Major",
       "background_only": false,
       "score": 46.1,
-      "published_at": "2026-12-21T10:09:06+00:00",
+      "published_at": "2026-12-21T11:31:52+00:00",
       "source_count": 1,
       "reasons": [
         "high-impact event",
@@ -1146,14 +1024,14 @@
         {
           "name": "The Washington Post",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObmlwMHlKdWpYVTVCQmxWekwxaUtEancxaEprUFpRLXB2S1dQVmp0eWFRWmZaUVk0ZkdrQmlJLWh2R1pCczhCYWVyRmFhZlRXNjZyV3pTSWJJTXNZZXlYbGNnUl9FbEx2UWEtRHd1Q3ZoUkpKNDBjc0RIbkx0TElRTTJydlpYa0RSMUlfOEF0SENMVHQxY3ByT200cjAzNFB6TFc0dGhZNG1xN2g3OHdFaDZfSTVZbjBzR1htZHNEY2lTQ1pi?oc=5",
-          "published_at": "2026-12-21T10:09:06+00:00",
+          "published_at": "2026-12-21T11:31:52+00:00",
           "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObmlwMHlKdWpYVTVCQmxWekwxaUtEancxaEprUFpRLXB2S1dQVmp0eWFRWmZaUVk0ZkdrQmlJLWh2R1pCczhCYWVyRmFhZlRXNjZyV3pTSWJJTXNZZXlYbGNnUl9FbEx2UWEtRHd1Q3ZoUkpKNDBjc0RIbkx0TElRTTJydlpYa0RSMUlfOEF0SENMVHQxY3ByT200cjAzNFB6TFc0dGhZNG1xN2g3OHdFaDZfSTVZbjBzR1htZHNEY2lTQ1pi?oc=5",
       "first_reported_at": "2026-12-21T10:09:06+00:00",
-      "update_count": 0,
-      "updated": false,
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-21T10:37:24.205041+00:00",
@@ -1162,6 +1040,10 @@
         {
           "at": "2026-12-21T11:32:15.801459+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-21T12:27:35.803208+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1169,7 +1051,63 @@
         "coverage_from": null,
         "search_query": "top democrats nvidia",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "fa6608209e63",
+      "title": "Truck, bus crash on highway in UAE’s Sharjah, killing 12",
+      "summary": "At least 31 people injured in highway accident, 11 of them seriously, Sharjah police said.",
+      "image": "",
+      "category": "Middle East",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 45.8,
+      "published_at": "2026-12-21T10:43:28+00:00",
+      "source_count": 2,
+      "reasons": [
+        "significant accident with human impact",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-21T10:43:28+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/road-crash-in-uaes-sharjah-kills-12?traffic_source=rss",
+          "published_at": "2026-12-21T10:11:01+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.aljazeera.com/news/2026/12/21/road-crash-in-uaes-sharjah-kills-12?traffic_source=rss",
+      "first_reported_at": "2026-12-21T10:11:01+00:00",
+      "update_count": 1,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-12-21T10:37:24.205041+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T11:32:15.801459+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T12:27:35.803208+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "truck uae sharjah crash",
+        "search_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -1201,10 +1139,6 @@
       "update_count": 1,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-21T01:59:55.412234+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-12-21T02:52:42.416065+00:00",
           "source_count": 2
@@ -1247,6 +1181,10 @@
         },
         {
           "at": "2026-12-21T11:32:15.801459+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T12:27:35.803208+00:00",
           "source_count": 1
         }
       ],
@@ -1313,10 +1251,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-21T01:59:55.412234+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-21T02:52:42.416065+00:00",
           "source_count": 1
         },
@@ -1358,6 +1292,10 @@
         },
         {
           "at": "2026-12-21T11:32:15.801459+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T12:27:35.803208+00:00",
           "source_count": 1
         }
       ],
@@ -1420,6 +1358,10 @@
         },
         {
           "at": "2026-12-21T11:32:15.801459+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T12:27:35.803208+00:00",
           "source_count": 1
         }
       ],
@@ -1485,6 +1427,10 @@
         {
           "at": "2026-12-21T11:32:15.801459+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-21T12:27:35.803208+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1505,14 +1451,14 @@
     },
     {
       "id": "189446810f66",
-      "title": "Imperial Brands mulling sweetened $38 billion takeover bid",
-      "summary": "Imperial Brands mulling sweetened $38 billion takeover bid Reuters",
+      "title": "Imperial Brands considers sweetened $38 billion takeover bid",
+      "summary": "Imperial Brands considers sweetened $38 billion takeover bid Reuters",
       "image": "",
       "category": "World",
       "importance": "Notable",
       "background_only": false,
-      "score": 40.2,
-      "published_at": "2026-12-21T10:36:42+00:00",
+      "score": 40.4,
+      "published_at": "2026-12-21T11:38:44+00:00",
       "source_count": 2,
       "reasons": [
         "major transaction",
@@ -1522,19 +1468,19 @@
         {
           "name": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREtKNVpsOEZVMjdvTUpvZDU5cEFoY3lROHVaVGhZa01WTzB1VkZrNUJvOHViNkZOYVd1eGhrbHE4Vzk5MFJPM3JSVUhnZHZhMndBZi10T1BWSk0wd0wtUGhsN3ljRTNxemN2aXBfRVlUMEJ5bTNkTXVrczVyMVdyWjVCUGJEc21KM0VWS0NlWjZLV2ZyQ1N1NlNPY0YtY1FWalhwVFZmc1ZfVG9IT3Mtc3IyVklNZnlKRmlwTHZHZVpDUQ?oc=5",
-          "published_at": "2026-12-21T10:36:42+00:00",
+          "published_at": "2026-12-21T11:18:57+00:00",
           "paywalled": false
         },
         {
           "name": "Financial Times",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOVRDTjNMSWFEWVJ4cHdxVlJFbnRlSkt2c0QtblRaaVhrQnNXYXllaU93YnMwdGswdHdKWDF4aFhROU50UGFiQ3ZaYkdwcDJNRzBHNDNjVW5vNkQ3SkxBTjVEdm0zTHBmQ1RNN1NDMGpJR216U09KRGpFUnRYQV80WDlteTY?oc=5",
-          "published_at": "2026-12-21T09:01:04+00:00",
+          "published_at": "2026-12-21T07:21:44+00:00",
           "paywalled": true
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREtKNVpsOEZVMjdvTUpvZDU5cEFoY3lROHVaVGhZa01WTzB1VkZrNUJvOHViNkZOYVd1eGhrbHE4Vzk5MFJPM3JSVUhnZHZhMndBZi10T1BWSk0wd0wtUGhsN3ljRTNxemN2aXBfRVlUMEJ5bTNkTXVrczVyMVdyWjVCUGJEc21KM0VWS0NlWjZLV2ZyQ1N1NlNPY0YtY1FWalhwVFZmc1ZfVG9IT3Mtc3IyVklNZnlKRmlwTHZHZVpDUQ?oc=5",
       "first_reported_at": "2026-12-21T10:10:34+00:00",
-      "update_count": 1,
+      "update_count": 2,
       "updated": true,
       "coverage_history": [
         {
@@ -1543,6 +1489,10 @@
         },
         {
           "at": "2026-12-21T11:32:15.801459+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-21T12:27:35.803208+00:00",
           "source_count": 2
         }
       ],
@@ -1612,7 +1562,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORXpFdTN6Rmp3alJyS3llYjdXTkNQc0xpd0dXVXo4S3ByTGY4OEZLUEJlWEtLS3FTTFhBSWpZT1Y5MGFKZUdGTmkxWmJtSUtWaERzVGpIMm53ZnExbGZKVTFUMjU1UzItT2V3OW9odWh4V0xfcVdrYzhablhkWS1saEZhYWxjM0RkN080MFhsRXRQUHNXT2U1SFRJUWprcUtwWk04R2xTOWNXek1vWGlJbHoxbw?oc=5",
       "first_reported_at": "2026-12-21T06:10:21+00:00",
       "update_count": 3,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-21T06:32:24.121439+00:00",
@@ -1641,6 +1591,10 @@
         {
           "at": "2026-12-21T11:32:15.801459+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-21T12:27:35.803208+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1648,7 +1602,7 @@
         "coverage_from": null,
         "search_query": "malaysia barisan nasional",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -1696,6 +1650,10 @@
         },
         {
           "at": "2026-12-21T11:32:15.801459+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-21T12:27:35.803208+00:00",
           "source_count": 2
         }
       ],
@@ -1756,10 +1714,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-21T01:59:55.412234+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-21T02:52:42.416065+00:00",
           "source_count": 1
         },
@@ -1801,6 +1755,10 @@
         },
         {
           "at": "2026-12-21T11:32:15.801459+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T12:27:35.803208+00:00",
           "source_count": 1
         }
       ],
@@ -1849,10 +1807,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-21T01:59:55.412234+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-21T02:52:42.416065+00:00",
           "source_count": 1
         },
@@ -1895,6 +1849,10 @@
         {
           "at": "2026-12-21T11:32:15.801459+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-21T12:27:35.803208+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1909,24 +1867,6 @@
   ],
   "watchlist": [],
   "context_archive": [
-    {
-      "title": "El Nino-linked deluges flood cities in Peru, Ecuador",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSVU4LXhPNk9SZTBVNjZtUmRlQ3dLZlhWWjJDX0JJWWVybHdwOEFtZkl2bFpvZldKQ1FsZVhVanZlSURvdkZycnh2MlFma2JlQXVpWXhPa2NHVU4xODNVc1cyRERSWnpaVXVoRnZYclRFcWpEeFpRbGVBaHVaRnVPcGhocTdrTk5RalFGaWllUllCSTRpcGY1OdIBngFBVV95cUxPdHZzdERDUnZpeTRyLXg5NzhGY00xS0c0dzJBd2U4QlJURmVQbk5QT0dWZm84ZVZaX2Y2ZFdGYWtrZTRMWHRyeU1WTnFFQmp5ejVHU2tEaElmMDIwYVEzbTdPMExGcGlWMFQ5R0t5UjJ6eTJmX01meGJEWmFWd1c3WkZha2k4RExmSDdpaG9hcHFCb0x0dkZuSlpXTndpUQ?oc=5",
-      "published_at": "2026-11-28T08:00:00+00:00"
-    },
-    {
-      "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVGdRRklQTHVDZC1XX0dpSjhTN3BTT0stYy1wNGV0eGNOcXZUU0VST2drTjE1VDNkYWhGWjdWNDRiSmxVNlBWOGFaVEppUUVlWElIQlY5UWQwV0pkX3h0OF95enctYlc1M2lLeDIwb0g0M3JLSDJydDdvREFNODJQa19nZXFId2tpTWlJX1JLQXA4RC1SU0hPdzVUWW5nVlVSY1pqTkQ4aDJOdHJ5N0HSAbMBQVVfeXFMTjdhSnlwbGQteWtqcWc1a1dreWlJSlZIYWZiU3R3R3paQ3NNSUdjMWpjeDhESjNXdHpob1BfVGhqZi1tNTVPZ2daT2lzV2dMQjg0Q1cxdFZiUXNiaEg1VWVGOVFGX0wyM3AyTTRZNF9FRTNHSU1JcFFkWUwtQ3hIckdRVE41Y0tabVBCd2U1ZU1MWVFIWkYtTFZpdFJTNFRjRVBkbkZYVkZJbjFLeXlfR3BoaHc?oc=5",
-      "published_at": "2026-11-28T08:00:00+00:00"
-    },
-    {
-      "title": "Heavy rains trigger floods and landslides in Ecuador as El Nino intensifies",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX0NyM1pmTmtQRURoSDZ1QlZqV194MzZnTjNESXpobF9Xb1Z4LW93cUJqeU8ybnJ2TU5Da0Y0RTM4Y0VpSFduaS1VZjhYcE1nNm13SXdHbjBRejE1WURFY1JucktxZDhaX3dGdHNzTnFHM2Q3ZXdtaGRlU0JUcm02OGxNM1JjY1h2MnVhVlBDV0NwWVk4WUFuS05RcmtyazZiaktkWnZMaWJoMkdTckI1ZEw4TURYUWfSAbwBQVVfeXFMT055SHFnMVZSSHVRaEVIYkYzM1BKMkduWm5vWWotTzQ3bEhJUUVkMFUtbnBtd0I1ZXdkS3JSUnJvVGxjNXJfRWt0N2tIdHNGbWpCTjRRcFFIdjdBX3ZrSW1jdXpuQjVGTUhfQ1pjMzNHb0prMWtkNFRIZTQzTDBFN2puU0dzTjg1a3lwdlJHZElCMTFTS0w3NzBXNmkxcWpWNEdUZGNTRFBFREhKZTFvcTlzU3o5dkdiTkhhYng?oc=5",
-      "published_at": "2026-12-06T06:05:30+00:00"
-    },
     {
       "title": "RTX awards subcontract to GM for Tomahawk missile components",
       "source": "Reuters",
@@ -2054,13 +1994,13 @@
       "published_at": "2026-12-14T14:05:54+00:00"
     },
     {
-      "title": "Imperial Brands mulling sweetened $38 billion takeover bid",
+      "title": "Imperial Brands considers sweetened $38 billion takeover bid",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREtKNVpsOEZVMjdvTUpvZDU5cEFoY3lROHVaVGhZa01WTzB1VkZrNUJvOHViNkZOYVd1eGhrbHE4Vzk5MFJPM3JSVUhnZHZhMndBZi10T1BWSk0wd0wtUGhsN3ljRTNxemN2aXBfRVlUMEJ5bTNkTXVrczVyMVdyWjVCUGJEc21KM0VWS0NlWjZLV2ZyQ1N1NlNPY0YtY1FWalhwVFZmc1ZfVG9IT3Mtc3IyVklNZnlKRmlwTHZHZVpDUQ?oc=5",
-      "published_at": "2026-12-21T10:36:42+00:00"
+      "published_at": "2026-12-21T11:18:57+00:00"
     },
     {
-      "title": "Road crash in UAE’s Sharjah kills 12",
+      "title": "Truck, bus crash on highway in UAE’s Sharjah, killing 12",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/21/road-crash-in-uaes-sharjah-kills-12?traffic_source=rss",
       "published_at": "2026-12-21T10:11:01+00:00"
@@ -4136,6 +4076,12 @@
       "published_at": "2026-12-06T11:11:00+00:00"
     },
     {
+      "title": "Heavy rains trigger floods and landslides in Ecuador as El Nino intensifies",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX0NyM1pmTmtQRURoSDZ1QlZqV194MzZnTjNESXpobF9Xb1Z4LW93cUJqeU8ybnJ2TU5Da0Y0RTM4Y0VpSFduaS1VZjhYcE1nNm13SXdHbjBRejE1WURFY1JucktxZDhaX3dGdHNzTnFHM2Q3ZXdtaGRlU0JUcm02OGxNM1JjY1h2MnVhVlBDV0NwWVk4WUFuS05RcmtyazZiaktkWnZMaWJoMkdTckI1ZEw4TURYUWfSAbwBQVVfeXFMT055SHFnMVZSSHVRaEVIYkYzM1BKMkduWm5vWWotTzQ3bEhJUUVkMFUtbnBtd0I1ZXdkS3JSUnJvVGxjNXJfRWt0N2tIdHNGbWpCTjRRcFFIdjdBX3ZrSW1jdXpuQjVGTUhfQ1pjMzNHb0prMWtkNFRIZTQzTDBFN2puU0dzTjg1a3lwdlJHZElCMTFTS0w3NzBXNmkxcWpWNEdUZGNTRFBFREhKZTFvcTlzU3o5dkdiTkhhYng?oc=5",
+      "published_at": "2026-12-06T06:05:30+00:00"
+    },
+    {
       "title": "Surfer dies in shark attack in eastern Australia",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
@@ -4908,13 +4854,52 @@
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-01T13:46:27+00:00"
+    },
+    {
+      "title": "El Nino-linked deluges flood cities in Peru, Ecuador",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSVU4LXhPNk9SZTBVNjZtUmRlQ3dLZlhWWjJDX0JJWWVybHdwOEFtZkl2bFpvZldKQ1FsZVhVanZlSURvdkZycnh2MlFma2JlQXVpWXhPa2NHVU4xODNVc1cyRERSWnpaVXVoRnZYclRFcWpEeFpRbGVBaHVaRnVPcGhocTdrTk5RalFGaWllUllCSTRpcGY1OdIBngFBVV95cUxPdHZzdERDUnZpeTRyLXg5NzhGY00xS0c0dzJBd2U4QlJURmVQbk5QT0dWZm84ZVZaX2Y2ZFdGYWtrZTRMWHRyeU1WTnFFQmp5ejVHU2tEaElmMDIwYVEzbTdPMExGcGlWMFQ5R0t5UjJ6eTJmX01meGJEWmFWd1c3WkZha2k4RExmSDdpaG9hcHFCb0x0dkZuSlpXTndpUQ?oc=5",
+      "published_at": "2026-11-28T08:00:00+00:00"
+    },
+    {
+      "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVGdRRklQTHVDZC1XX0dpSjhTN3BTT0stYy1wNGV0eGNOcXZUU0VST2drTjE1VDNkYWhGWjdWNDRiSmxVNlBWOGFaVEppUUVlWElIQlY5UWQwV0pkX3h0OF95enctYlc1M2lLeDIwb0g0M3JLSDJydDdvREFNODJQa19nZXFId2tpTWlJX1JLQXA4RC1SU0hPdzVUWW5nVlVSY1pqTkQ4aDJOdHJ5N0HSAbMBQVVfeXFMTjdhSnlwbGQteWtqcWc1a1dreWlJSlZIYWZiU3R3R3paQ3NNSUdjMWpjeDhESjNXdHpob1BfVGhqZi1tNTVPZ2daT2lzV2dMQjg0Q1cxdFZiUXNiaEg1VWVGOVFGX0wyM3AyTTRZNF9FRTNHSU1JcFFkWUwtQ3hIckdRVE41Y0tabVBCd2U1ZU1MWVFIWkYtTFZpdFJTNFRjRVBkbkZYVkZJbjFLeXlfR3BoaHc?oc=5",
+      "published_at": "2026-11-28T08:00:00+00:00"
     }
   ],
   "context_checks": {
     "54475ce88ccd": {
       "version": 4,
       "query": "malaysia barisan nasional",
-      "at": "2026-12-21T11:32:15.801459+00:00",
+      "at": "2026-12-21T12:27:35.803208+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "b5e08135fd80": {
+      "version": 4,
+      "query": "indiana measles reported",
+      "at": "2026-12-21T12:27:35.803208+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "fa6608209e63": {
+      "version": 4,
+      "query": "truck uae sharjah crash",
+      "at": "2026-12-21T12:27:35.803208+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "68d6d3f6087b": {
+      "version": 4,
+      "query": "top democrats nvidia",
+      "at": "2026-12-21T12:27:35.803208+00:00",
       "stage": 3,
       "matched": false,
       "exhausted": false,
@@ -4928,33 +4913,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "b5e08135fd80": {
-      "version": 4,
-      "query": "indiana measles reported",
-      "at": "2026-12-21T11:32:15.801459+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
-    },
-    "fa6608209e63": {
-      "version": 4,
-      "query": "road uae sharjah crash",
-      "at": "2026-12-21T11:32:15.801459+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
-    },
-    "68d6d3f6087b": {
-      "version": 4,
-      "query": "top democrats nvidia",
-      "at": "2026-12-21T11:32:15.801459+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
     },
     "e8e18b195052": {
       "version": 4,
