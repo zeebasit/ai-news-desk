@@ -1,7 +1,63 @@
 {
-  "generated_at": "2026-12-21T09:42:41.552590+00:00",
+  "generated_at": "2026-12-21T10:37:24.205041+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
+    {
+      "id": "b5e08135fd80",
+      "title": "2 measles deaths reported in Indiana as cases surge nationwide",
+      "summary": "2 measles deaths reported in Indiana as cases surge nationwide NewsNation",
+      "image": "",
+      "category": "US/Canada",
+      "importance": "Critical",
+      "background_only": false,
+      "score": 71.5,
+      "published_at": "2026-12-18T19:15:09+00:00",
+      "source_count": 3,
+      "reasons": [
+        "high-impact event",
+        "reported fatalities",
+        "large scale",
+        "record institutional or health trend"
+      ],
+      "sources": [
+        {
+          "name": "NewsNation",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hUmVxV3FUc1luSFFfemhDOUV5YWp6VkxtVWJReXZEN1hfZ21Fcmxjc3RnVGU3QVlfTTkwc3Q2T0ZwRFpUSTllOVZ4UmlrNXVaNUY2Ri0xYmhXR29UWEgzUWtKSTF3Z2l0OE9ienU5RUR2RktlSC1VQV9FQVNJR0HSAYQBQVVfeXFMTlY2RkhaM3VDenRweHhqTGtnOGhfZVpWcWVVVm1xTE9NVi1lN185N1ZEelk5Um1sWkpoeFRRSUJ2X25VVG92YW0xbk1YRXVtZFhtLTVheTRBeWh3d2FwVEFVdzZkNmlib0Q5MTRNNWxvV04xLTRPblpXOHBfOTZ0ZGlnNXlD?oc=5",
+          "published_at": "2026-12-18T19:15:09+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Outbreak News Today",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORjJvdnNiWjM4eXdwNEVRRHB0MEM3b1ZjUWVPWGVnMjdWd1plTkNQRmNUYlBPeHQtaGJoX05Ydk9XN2ZoX2NhVzU4MHBOMVFKN1BLUEVFV1pIWlZuY3p5WllZVkpNbjdpRGZDTWlrUm5lTDc4elJ5endoOFRxNUpHQ2VR?oc=5",
+          "published_at": "2026-12-18T15:15:39+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Newser",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMS1NN1c2cVJmek80X0h3V3hPMHUzdFJPenhkYXlEa0NoTHBGSS1xNlVpeFlDRFc0eklIZXdXc0R3dkhtcGN6THF2dVhIeFJ0eC15TjZYVzhJcVNTLXB6ZDQwNzdzYTNSSUlJcUVVWGJrdjRZdmxoNFNkajhJbXZZYms4dzE2WGxveU9HOWxpSnZPeUZ0ZHc?oc=5",
+          "published_at": "2026-12-18T13:13:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hUmVxV3FUc1luSFFfemhDOUV5YWp6VkxtVWJReXZEN1hfZ21Fcmxjc3RnVGU3QVlfTTkwc3Q2T0ZwRFpUSTllOVZ4UmlrNXVaNUY2Ri0xYmhXR29UWEgzUWtKSTF3Z2l0OE9ienU5RUR2RktlSC1VQV9FQVNJR0HSAYQBQVVfeXFMTlY2RkhaM3VDenRweHhqTGtnOGhfZVpWcWVVVm1xTE9NVi1lN185N1ZEelk5Um1sWkpoeFRRSUJ2X25VVG92YW0xbk1YRXVtZFhtLTVheTRBeWh3d2FwVEFVdzZkNmlib0Q5MTRNNWxvV04xLTRPblpXOHBfOTZ0ZGlnNXlD?oc=5",
+      "first_reported_at": "2026-12-18T19:15:09+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-21T10:37:24.205041+00:00",
+          "source_count": 3
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "indiana measles reported",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
+      }
+    },
     {
       "id": "e8e18b195052",
       "title": "Second Google engineer resigns publicly amid AI concerns",
@@ -12,7 +68,7 @@
       "background_only": false,
       "score": 61.9,
       "published_at": "2026-12-20T06:56:04+00:00",
-      "source_count": 6,
+      "source_count": 7,
       "reasons": [
         "high-impact event",
         "frontier AI safety development"
@@ -22,6 +78,24 @@
           "name": "AP News",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
           "published_at": "2026-12-19T19:26:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "The Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNEJNU09DdEIzU0xVN29JVjRlTXdQR19zYXdNVXhtRTlULUdEM1NJZ2lRd2lxZm1zQlBlNWVzeE9OR3c2SWl0b2tyc2NReDVpWWs0c0V5Qjd0OVRKZ0dqb1RqUER2VjNEU1NYazZ5YkVXNUxsM202UU1OaUJHTThmWGN3TFl2Z0VDR0FQdnJNb2NkOXJSVUdfVUQtX1NqOFpXNEHSAaYBQVVfeXFMT0YzM0ZGY2RObWMzd0x5TzJyMnUzVGpBSFJmcG8yanE3aExEYlZ5VnhVZE1BcWltdkZ0R0Z6NFZMRUM2a04tc19tX09YeU9VM3NlTjBsZ0ZjNFgwS2RKc0ItenQtZGFNdzhad3EtMmZXSHd5SFNEamVLblJTRFJIMnNGeVlzNDlaMzlaZTJHOEM4MkRYOWM2R3BrZS1YUThUUjA3aUpFZw?oc=5",
+          "published_at": "2026-12-19T19:39:31+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Newsweek",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQXEyN09kTXpwNFB0VjR1clpjV2prUTZBQTFNcWZTTHUwdWNObnJjb1dKYUNtUkdYYkJfXy1YYXlRSUotMmNZaTdqYjdQVnRJTXQxVEpsQ0VGbVczZ3pfdm5qTVdBLTZtMTVHSlNEdERBTTRScjU1aUtFV1JRM2dqOTZCeFdtNkRscnUyMjBCMjBJakdoc0lQcmxHUQ?oc=5",
+          "published_at": "2026-12-19T01:54:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "FOX One",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQV29ZTkdhdWw5UDl2bVlBRWVCTVMtVEdFb0hlaHZrWU1FNzlTSjRuNFRuT01hS09DTndvSktWYjlBOTZMYXJGaHdNZEFwbWRMY29VNUFLTVBCVnhYZVpsbHBPTUh4YkcxYW16UTI2WlA1cE51YTJOVVVVVEJFRXAyVDBfM2ZTbDhVRmRyUmdjcnhaemw5bFF6YktLLUpvNUVTZjRQajRWcnBfeUNEelhBcWRB?oc=5",
+          "published_at": "2026-12-19T00:09:12+00:00",
           "paywalled": false
         },
         {
@@ -41,29 +115,13 @@
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVnZ3Q1RiS0tCeXBvLUpqZ19IZjhDN2IyeHpyVjJqUGFVaUZWakNFUjVzOW9HZVNLWjVGTE1HWlkxX0YxOVFWcF8wVXRvYm42VUdra1pycDNCd1FBcGlwWHlWZXVtMDM0NHE2RUZfX0pXX2ZEYkhxaGJzVUpsSzUxcUFFLWg4VU0?oc=5",
           "published_at": "2026-12-19T17:10:24+00:00",
           "paywalled": false
-        },
-        {
-          "name": "The Tribune",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNEJNU09DdEIzU0xVN29JVjRlTXdQR19zYXdNVXhtRTlULUdEM1NJZ2lRd2lxZm1zQlBlNWVzeE9OR3c2SWl0b2tyc2NReDVpWWs0c0V5Qjd0OVRKZ0dqb1RqUER2VjNEU1NYazZ5YkVXNUxsM202UU1OaUJHTThmWGN3TFl2Z0VDR0FQdnJNb2NkOXJSVUdfVUQtX1NqOFpXNEHSAaYBQVVfeXFMT0YzM0ZGY2RObWMzd0x5TzJyMnUzVGpBSFJmcG8yanE3aExEYlZ5VnhVZE1BcWltdkZ0R0Z6NFZMRUM2a04tc19tX09YeU9VM3NlTjBsZ0ZjNFgwS2RKc0ItenQtZGFNdzhad3EtMmZXSHd5SFNEamVLblJTRFJIMnNGeVlzNDlaMzlaZTJHOEM4MkRYOWM2R3BrZS1YUThUUjA3aUpFZw?oc=5",
-          "published_at": "2026-12-19T19:39:31+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "FOX One",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQV29ZTkdhdWw5UDl2bVlBRWVCTVMtVEdFb0hlaHZrWU1FNzlTSjRuNFRuT01hS09DTndvSktWYjlBOTZMYXJGaHdNZEFwbWRMY29VNUFLTVBCVnhYZVpsbHBPTUh4YkcxYW16UTI2WlA1cE51YTJOVVVVVEJFRXAyVDBfM2ZTbDhVRmRyUmdjcnhaemw5bFF6YktLLUpvNUVTZjRQajRWcnBfeUNEelhBcWRB?oc=5",
-          "published_at": "2026-12-19T00:09:12+00:00",
-          "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
       "first_reported_at": "2026-12-19T13:05:05+00:00",
-      "update_count": 16,
-      "updated": false,
+      "update_count": 17,
+      "updated": true,
       "coverage_history": [
-        {
-          "at": "2026-12-21T00:37:13.065337+00:00",
-          "source_count": 7
-        },
         {
           "at": "2026-12-21T01:32:15.453405+00:00",
           "source_count": 6
@@ -107,6 +165,10 @@
         {
           "at": "2026-12-21T09:42:41.552590+00:00",
           "source_count": 6
+        },
+        {
+          "at": "2026-12-21T10:37:24.205041+00:00",
+          "source_count": 7
         }
       ],
       "context": {
@@ -151,7 +213,7 @@
       "lead_url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
       "first_reported_at": "2026-12-21T05:20:53+00:00",
       "update_count": 1,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-21T05:37:12.385096+00:00",
@@ -175,6 +237,10 @@
         },
         {
           "at": "2026-12-21T09:42:41.552590+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-21T10:37:24.205041+00:00",
           "source_count": 2
         }
       ],
@@ -235,10 +301,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-21T00:37:13.065337+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-21T01:32:15.453405+00:00",
           "source_count": 1
         },
@@ -280,6 +342,10 @@
         },
         {
           "at": "2026-12-21T09:42:41.552590+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T10:37:24.205041+00:00",
           "source_count": 1
         }
       ],
@@ -321,10 +387,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-21T00:37:13.065337+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-21T01:32:15.453405+00:00",
           "source_count": 1
         },
@@ -366,6 +428,10 @@
         },
         {
           "at": "2026-12-21T09:42:41.552590+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T10:37:24.205041+00:00",
           "source_count": 1
         }
       ],
@@ -373,104 +439,6 @@
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "ai safety hunger",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "69c5044cd387",
-      "title": "General Motors lands Raytheon deal to produce Tomahawk missile parts",
-      "summary": "General Motors lands Raytheon deal to produce Tomahawk missile parts Defence Industry Europe",
-      "image": "",
-      "category": "Europe/UK",
-      "importance": "Major",
-      "background_only": false,
-      "score": 54.4,
-      "published_at": "2026-12-18T16:36:53+00:00",
-      "source_count": 3,
-      "reasons": [
-        "high-impact event",
-        "defence industrial agreement"
-      ],
-      "sources": [
-        {
-          "name": "Breaking Defense",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMWE2aHhmS1ZPdTRBV1VhT3g1N3FyZUVPZVZEd1BfdThQbFhWTGhoVUx4U3JQR2M5OVY2cEhhdnhRXzMwY2FwRUJ0ZmxPOHZqOF9SWUc5THBZZE1rUTVNSC1Ca2hZLVJNN2ZUR1VJVDByRHA2Nk4xRlNQWHZFQ25VQkU5aDdwRlJaeEN5M05hWGpFR1M5U284bHVidl82Z3ZwREMxOGdwMA?oc=5",
-          "published_at": "2026-12-18T16:36:53+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Defence Industry Europe",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeFM3RGJtTmx0YzFGSUhrUk5PRGxBZ3pvV2ZwTGhYZXk2dzdlUG4zNVRJOTJaXzdaT2lxbkpad1kxRzl1YUlJT3pQX1FHWmFTNGEzUVFMVlVVVUpiaWRTUHZyX2d6aXgxaE1XaTFuS2k0X3gzVGhZeGhKR19UVGFMV3hQWEI4UUM1UzhxQ0l5ZFZaMGhueVVQR2lyS085QWJkdXVGaERfM1JhSGkwSVZhOGVKempyUzFjU1hwcTZSVi1LVVk1STVKbE1tcVdLTGM?oc=5",
-          "published_at": "2026-12-18T15:00:46+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Quartz",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB6V19mSFJYM3BBaXlPakVmT3UtaTNUV3B3U29PZ1JQcmRLTkdfMkRpQ3RVU1BfV0xveHhSVHRFblo1eHh5djhwdm9mVHNsUFk0V0NtSkhYYjN6Z0JvUmE3dm15RDVtMHNKUS1TZzlqdlNNWkd5Z2pz?oc=5",
-          "published_at": "2026-12-18T13:21:45+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeFM3RGJtTmx0YzFGSUhrUk5PRGxBZ3pvV2ZwTGhYZXk2dzdlUG4zNVRJOTJaXzdaT2lxbkpad1kxRzl1YUlJT3pQX1FHWmFTNGEzUVFMVlVVVUpiaWRTUHZyX2d6aXgxaE1XaTFuS2k0X3gzVGhZeGhKR19UVGFMV3hQWEI4UUM1UzhxQ0l5ZFZaMGhueVVQR2lyS085QWJkdXVGaERfM1JhSGkwSVZhOGVKempyUzFjU1hwcTZSVi1LVVk1STVKbE1tcVdLTGM?oc=5",
-      "first_reported_at": "2026-12-18T16:36:53+00:00",
-      "update_count": 1,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-21T00:37:13.065337+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-21T01:32:15.453405+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-21T01:59:55.412234+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-21T02:52:42.416065+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-21T03:47:13.020497+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-21T04:42:41.772182+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-21T05:37:12.385096+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-21T06:32:24.121439+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-21T07:27:19.883482+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-21T08:22:44.858780+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-21T08:47:03.604177+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-21T09:42:41.552590+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "general motors raytheon",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -505,10 +473,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-21T00:37:13.065337+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-21T01:32:15.453405+00:00",
           "source_count": 1
         },
@@ -551,6 +515,10 @@
         {
           "at": "2026-12-21T09:42:41.552590+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-21T10:37:24.205041+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -566,6 +534,79 @@
         "search_query": "gm tomahawk raytheon",
         "search_days": 730,
         "searched_days": 30,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "ab769bee3d76",
+      "title": "At least 50 killed in coal mine explosion in eastern India",
+      "summary": "At least 50 killed in coal mine explosion in eastern India NPR",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 52.9,
+      "published_at": "2026-12-21T09:44:27+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "NPR",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb1dtU1VPNXlXaXR1ZXFEUU1sV3VWbGVndTV5dkxwMW1KUTJiek9ZamJFSXBfUkVUc0pEQ2pEa0NtX0lRdXB5LVFCMnV4LWdpczBEQzVMa0d2dEYtUTVXeHp1Y0dLaGZBeHNlSUZ0RDJqR0drVHlTWXB2WHNzVjNzZ1dqOG1XbWxFbFYwSDlXSkJrSzZJb1NlYzBjLWduVmltLWc2clhB?oc=5",
+          "published_at": "2026-12-21T09:44:27+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb1dtU1VPNXlXaXR1ZXFEUU1sV3VWbGVndTV5dkxwMW1KUTJiek9ZamJFSXBfUkVUc0pEQ2pEa0NtX0lRdXB5LVFCMnV4LWdpczBEQzVMa0d2dEYtUTVXeHp1Y0dLaGZBeHNlSUZ0RDJqR0drVHlTWXB2WHNzVjNzZ1dqOG1XbWxFbFYwSDlXSkJrSzZJb1NlYzBjLWduVmltLWc2clhB?oc=5",
+      "first_reported_at": "2026-12-21T09:44:27+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-21T10:37:24.205041+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "India coal mine explosion kills 2 people and leaves at least 53 workers trapped",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVnJCUUczZXJKZHgxSmpqaTNZMjVheUtHSEp0MGhKMnRXY0xIeDQzZC1VMFVyQzRsWnNCakdyYms1QS03T2E3RTlXWHdBcWx3VDBQaU1PR3laZTJZUWtFUVlhR1hsUHRla0NrQUFRcHRmMlduTF81MElyS1pnbVZxSWlzekkwOHpISGItNFZRaHZBSUMxQjJJM0Fxeldod0pGd3k3TU9kVQ?oc=5",
+            "published_at": "2026-12-15T04:34:00+00:00"
+          },
+          {
+            "title": "Rescuers in India race to reach dozens of workers trapped underground after coal mine explosion",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWk1sZmpuLWdMV1BYZk5mTEhWX0Fla2Y1Rk5ySTF1TGdfaEtXQ2h0MmVqZmNoLURZcm9mQzllWmFEX1B5c3MxRnVpazUzU2VHSXc0QWktbERJVURTdDVIZ25KdGk5VHVaMFVPaXVUbnpnVnVHbFQ3QnRwSFFkWkx2dDh3S3U5bS1lbGQzT28yMDRyZTlzb1VyVDg2ZFA4NUJhTElZMWZn?oc=5",
+            "published_at": "2026-12-15T12:08:00+00:00"
+          },
+          {
+            "title": "India coal mine blast death toll rises to 18",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
+            "published_at": "2026-12-16T06:55:11+00:00"
+          },
+          {
+            "title": "India coal mine blast toll rises to 18, hopes of survivors fade",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSUx6LUFhb0FBZGJQbzhsbWRINkQ4VEhCYmlaM05RaEd6UVd6WFBILVRwQW1GYWpkN29DVGQySnBzeVpLelFfSzFTWl9vSUVxRTVZcWZ0YXFsaEsxNFBRVTBqekVZVnB0ZDJrb1J0a2VJb1I3QjNBNF9ncjBISVhSNFpxNGVaaEhRV1kzclhXM0M4bHIyRFVGSDBoVlUyRDR6a0luVmRrSGRUQmNnV1dSR0l0NnpZdEc4UXBDdw?oc=5",
+            "published_at": "2026-12-16T17:17:09+00:00"
+          },
+          {
+            "title": "India coal mine blast kills 42, few hopes left for trapped workers",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW5wcWVuT1BMOEFhSnhOYjFSN29ZOG9fTEVMUURRV3lXVEFHOWdnMnh2alM3VC01a1pqLThTdEVxbnRTUjhFZG1XNVVibkFpOVJMV2ZvbDdOVTRsczVLYWlvTUM0Vlp6SU54RER0ekxzMU90SU5hUlpGUnJKY3pCaHdLelozSG9BWDZ2aWluS0k4MllZX1dHa29HbEVlQzVzaWNBdVgzQTVxTlRWaGRLUndlWElIdzV3UW5IUHBB?oc=5",
+            "published_at": "2026-12-18T10:35:52+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-15T04:34:00+00:00",
+        "search_query": "india explosion coal",
+        "search_days": 730,
+        "searched_days": null,
         "search_status": "matched"
       }
     },
@@ -620,6 +661,10 @@
         {
           "at": "2026-12-21T09:42:41.552590+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-21T10:37:24.205041+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -628,6 +673,48 @@
         "search_query": "chalamet snl ai safety",
         "search_days": 730,
         "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "fa6608209e63",
+      "title": "Road crash in UAE’s Sharjah kills 12",
+      "summary": "At least 31 people injured in highway accident, 11 of them seriously, Sharjah police said.",
+      "image": "",
+      "category": "Middle East",
+      "importance": "Major",
+      "background_only": false,
+      "score": 51.7,
+      "published_at": "2026-12-21T10:11:01+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/road-crash-in-uaes-sharjah-kills-12?traffic_source=rss",
+          "published_at": "2026-12-21T10:11:01+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.aljazeera.com/news/2026/12/21/road-crash-in-uaes-sharjah-kills-12?traffic_source=rss",
+      "first_reported_at": "2026-12-21T10:11:01+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-21T10:37:24.205041+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "road uae sharjah crash",
+        "search_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -659,10 +746,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-21T00:37:13.065337+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-21T01:32:15.453405+00:00",
           "source_count": 1
@@ -706,6 +789,10 @@
         {
           "at": "2026-12-21T09:42:41.552590+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-21T10:37:24.205041+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -715,55 +802,6 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
-      }
-    },
-    {
-      "id": "334f1038ed3e",
-      "title": "Army divers join search at Indian coal mine after blast kills 42",
-      "summary": "Army divers join search at Indian coal mine after blast kills 42 Daily Voice Of Asia",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 50.7,
-      "published_at": "2026-12-21T03:02:04+00:00",
-      "source_count": 1,
-      "reasons": [
-        "reported fatalities",
-        "significant accident with human impact"
-      ],
-      "sources": [
-        {
-          "name": "Daily Voice Of Asia",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZUlWVVZ0SHdsR1BXU0loX3lHcHlpV1Jhek9VSFF5NHlpSGtwWXdKeEFkTVpUYlh1VHRubGw1Vm5RWjI2NjRQaTVBWWtfTm43a3ZpMm5JNERxMzgtenZfNjF6cUdYZThoTnJONVJJcXZZbDRhaE02TmpwcDVERHRkNTVRMW95QjBUaWl5eHdTSHdjTGxKdG9iYkgzOA?oc=5",
-          "published_at": "2026-12-21T03:02:04+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZUlWVVZ0SHdsR1BXU0loX3lHcHlpV1Jhek9VSFF5NHlpSGtwWXdKeEFkTVpUYlh1VHRubGw1Vm5RWjI2NjRQaTVBWWtfTm43a3ZpMm5JNERxMzgtenZfNjF6cUdYZThoTnJONVJJcXZZbDRhaE02TmpwcDVERHRkNTVRMW95QjBUaWl5eHdTSHdjTGxKdG9iYkgzOA?oc=5",
-      "first_reported_at": "2026-12-21T03:02:04+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-21T09:42:41.552590+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Two killed, dozens trapped after Indian coal mine explosion",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSDlwdGJoNWx0eGw0QThLUXM2dk9zOE1BV1BsZ1VKcG5vMDJQNmU2SDVkY1JqVloxWktLdjg4dWlfVVhkM1dqXzhMYzRaX1pBUmZ5cHJucmZsOHV3VmRGai1QUjczd2c0T0pSdWlLNzhaTlV5bE9KSGxQdlpGcUxIeEg5Z1pDMWM3MlB4ZFZSOHBCT1JNWXA5UHRPemRBVWItWng5Z9IBqgFBVV95cUxPWkdCSTZGeWRzOFlKb2J6M2ZXd1pVZnB1REpoVGRZTDRFZkROR05TU3ZCTlVhWUdMSVEtSFpLbFJYT3d1VWNEXzVjaGRPWXN5NE5FUXlzTWFnNVNReWUydWhCeENPSlVJTHNDZ0ZzbjA3Vmp2dFJVSFBqNEpfakNMUkNxLVhtUFY1NFl1dlhqSGZLREx2QktlcUdNRmpycEhFMi0wbWtJdnZyQQ?oc=5",
-            "published_at": "2026-12-14T07:01:57+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-14T07:01:57+00:00",
-        "search_query": "army indian explosion",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "matched"
       }
     },
     {
@@ -802,10 +840,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-21T00:37:13.065337+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-21T01:32:15.453405+00:00",
           "source_count": 2
         },
@@ -847,6 +881,10 @@
         },
         {
           "at": "2026-12-21T09:42:41.552590+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-21T10:37:24.205041+00:00",
           "source_count": 2
         }
       ],
@@ -907,10 +945,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-21T00:37:13.065337+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-21T01:32:15.453405+00:00",
           "source_count": 1
         },
@@ -952,6 +986,10 @@
         },
         {
           "at": "2026-12-21T09:42:41.552590+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T10:37:24.205041+00:00",
           "source_count": 1
         }
       ],
@@ -1020,6 +1058,10 @@
         {
           "at": "2026-12-21T09:42:41.552590+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-21T10:37:24.205041+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1029,80 +1071,6 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
-      }
-    },
-    {
-      "id": "27e1561749e0",
-      "title": "Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks",
-      "summary": "Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks AP News",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 47.0,
-      "published_at": "2026-12-21T06:32:37+00:00",
-      "source_count": 3,
-      "reasons": [
-        "significant public impact",
-        "3 trusted sources",
-        "broad recent coverage"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5",
-          "published_at": "2026-12-21T06:32:37+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbW5FSHpVZTY2M2hjVWc5elFhanpqeDd2WEtmQncwR1VKSzEtVzlOV1IzTXJxTjNxQ05RSUxYU3FxTzRTa2xoWWFCZ1RyTEluTzBkXzFhZkVJOG43b2VsMDA2YWNEYWtxTXJjZmxlczVrSERoQWhLYlg5ZkM3MnJyVXJIblB1ZWl2UjF5SWpLYVhaLUJFTWc?oc=5",
-          "published_at": "2026-12-20T19:32:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LenRIckREa1NpdUVsenh3dWxkMnREU0NRbDlEbk5vN2ppZVNwd3RXNG41VVJ0TE1sejRQaEEyWEdscjAxYWJuT2pBM2tOYm5hZU9YX0pMNGNTZw?oc=5",
-          "published_at": "2026-12-20T22:40:45+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbW5FSHpVZTY2M2hjVWc5elFhanpqeDd2WEtmQncwR1VKSzEtVzlOV1IzTXJxTjNxQ05RSUxYU3FxTzRTa2xoWWFCZ1RyTEluTzBkXzFhZkVJOG43b2VsMDA2YWNEYWtxTXJjZmxlczVrSERoQWhLYlg5ZkM3MnJyVXJIblB1ZWl2UjF5SWpLYVhaLUJFTWc?oc=5",
-      "first_reported_at": "2026-12-21T06:32:37+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-21T09:42:41.552590+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Roads blocked in Beirut protest as government refers Hezbollah explosives case to court",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQakRQOEFsblM4YWNFMlFEUmptMXl0WUpTOTZFSlhybUdGbGg4Xy1ZTVlnT3VjN3VsY0NHb3cxRnpOTDZVTlBraHQ4OWl6Y0JtT0hETHFwRE1XeDM2b1hlUWZ0SFR4SjNBZjN1MjdLa0ZXeXBCNnp1NDd3d092X1RWNFhoZ3hmUHQ1VzdFdm15Z0RUdVFscGpzQjNKNmk0cWFxN25Gei1ReTRwMmRFQXl4MEdOTjRnNXNmVWVoRjdBdHJtSndndk5wak9LVQ?oc=5",
-            "published_at": "2026-12-01T08:00:00+00:00"
-          },
-          {
-            "title": "Hezbollah supporters protest in Beirut for second evening",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbjJvZnR1VjVpV3AzdXFfOVF4WlYwTXJ1RDljbktvbEN2RVhSSTJOWjBPUjhjRUhxX2ZWb0lVZm1SR1N4MFA1dS1UZC1BQ0M2UTFRSFJSMWlwdmlzMmpqV2J4ODlfNTlxQXQ4dzRkRTZXTG53cDgyNTRSVGwyaVM0S0JaUUZLNWsxRW9lWEpkYnRrajNIaGpidm5GMkwtVHN2bUFqdmxzYw?oc=5",
-            "published_at": "2026-12-03T08:00:00+00:00"
-          },
-          {
-            "title": "Hezbollah supporters rally in central Beirut on 12th day of protests",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSG9wUTBhT2IyZTlJNll1cVUzcWl6Tk0teE1ibHBCSVFIenp5WEx2cFZULThyYWs1UTQ3aFpLWlozeDFKSmp0OWZyX0tHUjBuNncyNXNGc2NBQm1TS1VCa0xWMUdFdnFURHFCQjBCcThuOUQwTi0wdTJ5TjhwM3l5RnQwUDY1S08wS2dvNnFhX0ZvV2tYMW5JbkZWWVBGU2N2c2pfVjJVSkRmTVFIdi1wbV9n0gG3AUFVX3lxTE9HVFl6OHZVbzdXUnVJZVl1TWJveWNxZXFPLW9DVkpuNklQelNmSXhsNENtLU1KVWx4ek9jU09pNGZNT013Tmd6d1FsSGcybW9YY3dyMDhMNlNRT3VmdkxRRC1WUlB0ei13NlFqTk9mbjFXRXRtVDhMNGpTRkR0YllJLXg2ek1fM2NTMWlPdllHbmhuMU9FUUlIYjhvdVpZTVc4Qk9xZGl2ODBod2JjNnN4cjROaF9IWQ?oc=5",
-            "published_at": "2026-12-12T08:00:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-01T08:00:00+00:00",
-        "search_query": "hezbollah beirut protest",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "matched"
       }
     },
     {
@@ -1133,10 +1101,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-21T00:37:13.065337+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-21T01:32:15.453405+00:00",
           "source_count": 1
@@ -1179,6 +1143,10 @@
         },
         {
           "at": "2026-12-21T09:42:41.552590+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T10:37:24.205041+00:00",
           "source_count": 1
         }
       ],
@@ -1234,6 +1202,10 @@
         {
           "at": "2026-12-21T09:42:41.552590+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-21T10:37:24.205041+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1242,6 +1214,48 @@
         "search_query": "brooklyn york dead",
         "search_days": 730,
         "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "68d6d3f6087b",
+      "title": "Top Democrats warn Nvidia’s $13 billion deal could cement its AI dominance",
+      "summary": "Top Democrats warn Nvidia’s $13 billion deal could cement its AI dominance The Washington Post",
+      "image": "",
+      "category": "Tech",
+      "importance": "Major",
+      "background_only": false,
+      "score": 46.1,
+      "published_at": "2026-12-21T10:09:06+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "major transaction"
+      ],
+      "sources": [
+        {
+          "name": "The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObmlwMHlKdWpYVTVCQmxWekwxaUtEancxaEprUFpRLXB2S1dQVmp0eWFRWmZaUVk0ZkdrQmlJLWh2R1pCczhCYWVyRmFhZlRXNjZyV3pTSWJJTXNZZXlYbGNnUl9FbEx2UWEtRHd1Q3ZoUkpKNDBjc0RIbkx0TElRTTJydlpYa0RSMUlfOEF0SENMVHQxY3ByT200cjAzNFB6TFc0dGhZNG1xN2g3OHdFaDZfSTVZbjBzR1htZHNEY2lTQ1pi?oc=5",
+          "published_at": "2026-12-21T10:09:06+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObmlwMHlKdWpYVTVCQmxWekwxaUtEancxaEprUFpRLXB2S1dQVmp0eWFRWmZaUVk0ZkdrQmlJLWh2R1pCczhCYWVyRmFhZlRXNjZyV3pTSWJJTXNZZXlYbGNnUl9FbEx2UWEtRHd1Q3ZoUkpKNDBjc0RIbkx0TElRTTJydlpYa0RSMUlfOEF0SENMVHQxY3ByT200cjAzNFB6TFc0dGhZNG1xN2g3OHdFaDZfSTVZbjBzR1htZHNEY2lTQ1pi?oc=5",
+      "first_reported_at": "2026-12-21T10:09:06+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-21T10:37:24.205041+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "top democrats nvidia",
+        "search_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -1274,10 +1288,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-21T00:37:13.065337+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-21T01:32:15.453405+00:00",
           "source_count": 1
         },
@@ -1319,6 +1329,10 @@
         },
         {
           "at": "2026-12-21T09:42:41.552590+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T10:37:24.205041+00:00",
           "source_count": 1
         }
       ],
@@ -1326,94 +1340,6 @@
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "watch tel aviv",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "a270b9c984e5",
-      "title": "Cyberattack disrupts Libyan state websites",
-      "summary": "Cyberattack disrupts Libyan state websites Reuters",
-      "image": "",
-      "category": "Tech",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 43.0,
-      "published_at": "2026-12-21T00:37:47+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbVJLX2hHUThzeWw5M19IRHpQWkNXTXpvYzg2ZEtXRTVkU1poME52WGFDVzNLUWhGMEdKNkxLOWQ4OXhtcHB5QWJSQ2tQbzA1UThxY0pmRUpIUVlnTkVQM3NNSkt2TFZoSnU3WnBXNXoxQWxfT0Jab2tWZ3drSldNbE1aSUgwc3NtbEloaWhvUk5TUUpqLXc?oc=5",
-          "published_at": "2026-12-20T12:18:47+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
-          "published_at": "2026-12-21T00:37:47+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbVJLX2hHUThzeWw5M19IRHpQWkNXTXpvYzg2ZEtXRTVkU1poME52WGFDVzNLUWhGMEdKNkxLOWQ4OXhtcHB5QWJSQ2tQbzA1UThxY0pmRUpIUVlnTkVQM3NNSkt2TFZoSnU3WnBXNXoxQWxfT0Jab2tWZ3drSldNbE1aSUgwc3NtbEloaWhvUk5TUUpqLXc?oc=5",
-      "first_reported_at": "2026-12-21T00:37:47+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-21T01:32:15.453405+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-21T01:59:55.412234+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-21T02:52:42.416065+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-21T03:47:13.020497+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-21T04:42:41.772182+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-21T05:37:12.385096+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-21T06:32:24.121439+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-21T07:27:19.883482+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-21T08:22:44.858780+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-21T08:47:03.604177+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-21T09:42:41.552590+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "libyan cyberattack disrupts",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -1461,6 +1387,10 @@
         },
         {
           "at": "2026-12-21T09:42:41.552590+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T10:37:24.205041+00:00",
           "source_count": 1
         }
       ],
@@ -1518,6 +1448,10 @@
         {
           "at": "2026-12-21T09:42:41.552590+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-21T10:37:24.205041+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1532,7 +1466,80 @@
         "coverage_from": "2026-12-08T17:47:05+00:00",
         "search_query": "microsoft nadella ai",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "189446810f66",
+      "title": "Imperial Brands mulling sweetened $38 billion takeover bid",
+      "summary": "Imperial Brands mulling sweetened $38 billion takeover bid Reuters",
+      "image": "",
+      "category": "World",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 40.2,
+      "published_at": "2026-12-21T10:10:34+00:00",
+      "source_count": 2,
+      "reasons": [
+        "major transaction",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREtKNVpsOEZVMjdvTUpvZDU5cEFoY3lROHVaVGhZa01WTzB1VkZrNUJvOHViNkZOYVd1eGhrbHE4Vzk5MFJPM3JSVUhnZHZhMndBZi10T1BWSk0wd0wtUGhsN3ljRTNxemN2aXBfRVlUMEJ5bTNkTXVrczVyMVdyWjVCUGJEc21KM0VWS0NlWjZLV2ZyQ1N1NlNPY0YtY1FWalhwVFZmc1ZfVG9IT3Mtc3IyVklNZnlKRmlwTHZHZVpDUQ?oc=5",
+          "published_at": "2026-12-21T10:10:34+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOVRDTjNMSWFEWVJ4cHdxVlJFbnRlSkt2c0QtblRaaVhrQnNXYXllaU93YnMwdGswdHdKWDF4aFhROU50UGFiQ3ZaYkdwcDJNRzBHNDNjVW5vNkQ3SkxBTjVEdm0zTHBmQ1RNN1NDMGpJR216U09KRGpFUnRYQV80WDlteTY?oc=5",
+          "published_at": "2026-12-21T09:01:04+00:00",
+          "paywalled": true
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREtKNVpsOEZVMjdvTUpvZDU5cEFoY3lROHVaVGhZa01WTzB1VkZrNUJvOHViNkZOYVd1eGhrbHE4Vzk5MFJPM3JSVUhnZHZhMndBZi10T1BWSk0wd0wtUGhsN3ljRTNxemN2aXBfRVlUMEJ5bTNkTXVrczVyMVdyWjVCUGJEc21KM0VWS0NlWjZLV2ZyQ1N1NlNPY0YtY1FWalhwVFZmc1ZfVG9IT3Mtc3IyVklNZnlKRmlwTHZHZVpDUQ?oc=5",
+      "first_reported_at": "2026-12-21T10:10:34+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-21T10:37:24.205041+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Altria, Japan Tobacco plan joint takeover bid for UK's Imperial Brands, Nikkei Asia reports",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcFNseGRmWnoyZjBIaWFnZkhUdG5BZVBXOHM5VnNRZlhRdVl5TUFjcF8tMDY5Q0JQbjhraDllR0xrbkt5LXNpVU5aSEZyTzF1VHVNUmVHMzBkZndFQjdibW9hbVBVQy1GekJPUVFDSzJwcjV4RU85ZU42dVVOYmZvUVBVOGppNWVLbkpRUzkwTnBFa1FtaVM1WExZSDBJbHhRSV9jVU5XSmp4TWM0N0ptRVUxTGhSbVpkRlo4eUFKYUltdjVNa1RWRG9Zcmc?oc=5",
+            "published_at": "2026-12-11T13:02:33+00:00"
+          },
+          {
+            "title": "Imperial Brands rejects takeover bid from Altria and Japan Tobacco",
+            "source": "Financial Times",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSFJMYWxtWFBWUTZDcjlyNE1YN1UyWGQxZFZLTVBvWXNsTGYta1dSZjZOaWRTdjRfLWtONnA3MGo3STh2clhnUEd5NTNCLXJySENTRUpGazNtdHRsSnFQWjFOaDFYdVhBcmJyZlA4ZGpFYnpBa0UwcHRpVXBHOXgtMjZkbmc?oc=5",
+            "published_at": "2026-12-15T17:11:47+00:00"
+          },
+          {
+            "title": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQW9UM0ZBRWZaS3MyN0lHWkliVmpRRGJ6TlZlTGg3WktOd1R3bDlBM04xb1lieW1FV3I1cHJ2MTN3SXZQc3N5clJ1V2JFTXJfR2Q3aVhsMmRtQXBwanBic3BhVmZKYkNrS1I4V1JZTmpRalBYS29Ib205TUk3Yi1QMU5pUkxBMTZObkxCVmtvZ3dvNUMtRDM2eEs2M0lWSERXZVZpNzZzNHRQVUVoY2lNckhTTFVNT0hT?oc=5",
+            "published_at": "2026-12-15T21:55:02+00:00"
+          },
+          {
+            "title": "Imperial Brands rejects latest $37 billion takeover bid",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRm9LRS1oR1paam1wNDZPRTNCWVFNdjJiamZvRTFWUHg0SmZjbzR2T1hzdEgwbjNKcTNsMGhhYjFlRndGVVZveWVCWU43d2pLRjhCNXN4ZzVvbGJwY2ltS3hkTDNEZVdSaU5ZZ3Q5LS1qX3dNNGI3YWRjRko3Ql9tYkR5S1hVU2s2dDFCYy1VUmJETFl6RUlycXBQUHBrZUd4SVlyaVhoc2Y4bjBoS21TUS03dm9OZDAtSV9OV2Z4NC1uWXl6U1BCem54dw?oc=5",
+            "published_at": "2026-12-17T17:18:59+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-11T13:02:33+00:00",
+        "search_query": "imperial brands takeover",
+        "search_days": 730,
+        "searched_days": null,
         "search_status": "matched"
       }
     },
@@ -1568,7 +1575,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORXpFdTN6Rmp3alJyS3llYjdXTkNQc0xpd0dXVXo4S3ByTGY4OEZLUEJlWEtLS3FTTFhBSWpZT1Y5MGFKZUdGTmkxWmJtSUtWaERzVGpIMm53ZnExbGZKVTFUMjU1UzItT2V3OW9odWh4V0xfcVdrYzhablhkWS1saEZhYWxjM0RkN080MFhsRXRQUHNXT2U1SFRJUWprcUtwWk04R2xTOWNXek1vWGlJbHoxbw?oc=5",
       "first_reported_at": "2026-12-21T06:10:21+00:00",
       "update_count": 2,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-21T06:32:24.121439+00:00",
@@ -1589,6 +1596,10 @@
         {
           "at": "2026-12-21T09:42:41.552590+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-21T10:37:24.205041+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1596,8 +1607,79 @@
         "coverage_from": null,
         "search_query": "malaysia barisan nasional",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
+      }
+    },
+    {
+      "id": "27e1561749e0",
+      "title": "Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks",
+      "summary": "Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks AP News",
+      "image": "",
+      "category": "World",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 38.5,
+      "published_at": "2026-12-21T03:20:39+00:00",
+      "source_count": 2,
+      "reasons": [
+        "significant public impact",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbW5FSHpVZTY2M2hjVWc5elFhanpqeDd2WEtmQncwR1VKSzEtVzlOV1IzTXJxTjNxQ05RSUxYU3FxTzRTa2xoWWFCZ1RyTEluTzBkXzFhZkVJOG43b2VsMDA2YWNEYWtxTXJjZmxlczVrSERoQWhLYlg5ZkM3MnJyVXJIblB1ZWl2UjF5SWpLYVhaLUJFTWc?oc=5",
+          "published_at": "2026-12-20T19:32:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-21T03:20:39+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbW5FSHpVZTY2M2hjVWc5elFhanpqeDd2WEtmQncwR1VKSzEtVzlOV1IzTXJxTjNxQ05RSUxYU3FxTzRTa2xoWWFCZ1RyTEluTzBkXzFhZkVJOG43b2VsMDA2YWNEYWtxTXJjZmxlczVrSERoQWhLYlg5ZkM3MnJyVXJIblB1ZWl2UjF5SWpLYVhaLUJFTWc?oc=5",
+      "first_reported_at": "2026-12-21T06:32:37+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-21T09:42:41.552590+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-21T10:37:24.205041+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Roads blocked in Beirut protest as government refers Hezbollah explosives case to court",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQakRQOEFsblM4YWNFMlFEUmptMXl0WUpTOTZFSlhybUdGbGg4Xy1ZTVlnT3VjN3VsY0NHb3cxRnpOTDZVTlBraHQ4OWl6Y0JtT0hETHFwRE1XeDM2b1hlUWZ0SFR4SjNBZjN1MjdLa0ZXeXBCNnp1NDd3d092X1RWNFhoZ3hmUHQ1VzdFdm15Z0RUdVFscGpzQjNKNmk0cWFxN25Gei1ReTRwMmRFQXl4MEdOTjRnNXNmVWVoRjdBdHJtSndndk5wak9LVQ?oc=5",
+            "published_at": "2026-12-01T08:00:00+00:00"
+          },
+          {
+            "title": "Hezbollah supporters protest in Beirut for second evening",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbjJvZnR1VjVpV3AzdXFfOVF4WlYwTXJ1RDljbktvbEN2RVhSSTJOWjBPUjhjRUhxX2ZWb0lVZm1SR1N4MFA1dS1UZC1BQ0M2UTFRSFJSMWlwdmlzMmpqV2J4ODlfNTlxQXQ4dzRkRTZXTG53cDgyNTRSVGwyaVM0S0JaUUZLNWsxRW9lWEpkYnRrajNIaGpidm5GMkwtVHN2bUFqdmxzYw?oc=5",
+            "published_at": "2026-12-03T08:00:00+00:00"
+          },
+          {
+            "title": "Hezbollah supporters rally in central Beirut on 12th day of protests",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSG9wUTBhT2IyZTlJNll1cVUzcWl6Tk0teE1ibHBCSVFIenp5WEx2cFZULThyYWs1UTQ3aFpLWlozeDFKSmp0OWZyX0tHUjBuNncyNXNGc2NBQm1TS1VCa0xWMUdFdnFURHFCQjBCcThuOUQwTi0wdTJ5TjhwM3l5RnQwUDY1S08wS2dvNnFhX0ZvV2tYMW5JbkZWWVBGU2N2c2pfVjJVSkRmTVFIdi1wbV9n0gG3AUFVX3lxTE9HVFl6OHZVbzdXUnVJZVl1TWJveWNxZXFPLW9DVkpuNklQelNmSXhsNENtLU1KVWx4ek9jU09pNGZNT013Tmd6d1FsSGcybW9YY3dyMDhMNlNRT3VmdkxRRC1WUlB0ei13NlFqTk9mbjFXRXRtVDhMNGpTRkR0YllJLXg2ek1fM2NTMWlPdllHbmhuMU9FUUlIYjhvdVpZTVc4Qk9xZGl2ODBod2JjNnN4cjROaF9IWQ?oc=5",
+            "published_at": "2026-12-12T08:00:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-01T08:00:00+00:00",
+        "search_query": "hezbollah beirut protest",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
       }
     },
     {
@@ -1628,10 +1710,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-21T00:37:13.065337+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-21T01:32:15.453405+00:00",
           "source_count": 1
@@ -1674,6 +1752,10 @@
         },
         {
           "at": "2026-12-21T09:42:41.552590+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T10:37:24.205041+00:00",
           "source_count": 1
         }
       ],
@@ -1722,10 +1804,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-21T00:37:13.065337+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-21T01:32:15.453405+00:00",
           "source_count": 1
         },
@@ -1768,6 +1846,10 @@
         {
           "at": "2026-12-21T09:42:41.552590+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-21T10:37:24.205041+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1807,10 +1889,34 @@
       "published_at": "2026-12-18T13:52:00+00:00"
     },
     {
-      "title": "Two killed, dozens trapped after Indian coal mine explosion",
+      "title": "India coal mine explosion kills 2 people and leaves at least 53 workers trapped",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVnJCUUczZXJKZHgxSmpqaTNZMjVheUtHSEp0MGhKMnRXY0xIeDQzZC1VMFVyQzRsWnNCakdyYms1QS03T2E3RTlXWHdBcWx3VDBQaU1PR3laZTJZUWtFUVlhR1hsUHRla0NrQUFRcHRmMlduTF81MElyS1pnbVZxSWlzekkwOHpISGItNFZRaHZBSUMxQjJJM0Fxeldod0pGd3k3TU9kVQ?oc=5",
+      "published_at": "2026-12-15T04:34:00+00:00"
+    },
+    {
+      "title": "Rescuers in India race to reach dozens of workers trapped underground after coal mine explosion",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWk1sZmpuLWdMV1BYZk5mTEhWX0Fla2Y1Rk5ySTF1TGdfaEtXQ2h0MmVqZmNoLURZcm9mQzllWmFEX1B5c3MxRnVpazUzU2VHSXc0QWktbERJVURTdDVIZ25KdGk5VHVaMFVPaXVUbnpnVnVHbFQ3QnRwSFFkWkx2dDh3S3U5bS1lbGQzT28yMDRyZTlzb1VyVDg2ZFA4NUJhTElZMWZn?oc=5",
+      "published_at": "2026-12-15T12:08:00+00:00"
+    },
+    {
+      "title": "India coal mine blast death toll rises to 18",
       "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSDlwdGJoNWx0eGw0QThLUXM2dk9zOE1BV1BsZ1VKcG5vMDJQNmU2SDVkY1JqVloxWktLdjg4dWlfVVhkM1dqXzhMYzRaX1pBUmZ5cHJucmZsOHV3VmRGai1QUjczd2c0T0pSdWlLNzhaTlV5bE9KSGxQdlpGcUxIeEg5Z1pDMWM3MlB4ZFZSOHBCT1JNWXA5UHRPemRBVWItWng5Z9IBqgFBVV95cUxPWkdCSTZGeWRzOFlKb2J6M2ZXd1pVZnB1REpoVGRZTDRFZkROR05TU3ZCTlVhWUdMSVEtSFpLbFJYT3d1VWNEXzVjaGRPWXN5NE5FUXlzTWFnNVNReWUydWhCeENPSlVJTHNDZ0ZzbjA3Vmp2dFJVSFBqNEpfakNMUkNxLVhtUFY1NFl1dlhqSGZLREx2QktlcUdNRmpycEhFMi0wbWtJdnZyQQ?oc=5",
-      "published_at": "2026-12-14T07:01:57+00:00"
+      "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
+      "published_at": "2026-12-16T06:55:11+00:00"
+    },
+    {
+      "title": "India coal mine blast toll rises to 18, hopes of survivors fade",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSUx6LUFhb0FBZGJQbzhsbWRINkQ4VEhCYmlaM05RaEd6UVd6WFBILVRwQW1GYWpkN29DVGQySnBzeVpLelFfSzFTWl9vSUVxRTVZcWZ0YXFsaEsxNFBRVTBqekVZVnB0ZDJrb1J0a2VJb1I3QjNBNF9ncjBISVhSNFpxNGVaaEhRV1kzclhXM0M4bHIyRFVGSDBoVlUyRDR6a0luVmRrSGRUQmNnV1dSR0l0NnpZdEc4UXBDdw?oc=5",
+      "published_at": "2026-12-16T17:17:09+00:00"
+    },
+    {
+      "title": "India coal mine blast kills 42, few hopes left for trapped workers",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW5wcWVuT1BMOEFhSnhOYjFSN29ZOG9fTEVMUURRV3lXVEFHOWdnMnh2alM3VC01a1pqLThTdEVxbnRTUjhFZG1XNVVibkFpOVJMV2ZvbDdOVTRsczVLYWlvTUM0Vlp6SU54RER0ekxzMU90SU5hUlpGUnJKY3pCaHdLelozSG9BWDZ2aWluS0k4MllZX1dHa29HbEVlQzVzaWNBdVgzQTVxTlRWaGRLUndlWElIdzV3UW5IUHBB?oc=5",
+      "published_at": "2026-12-18T10:35:52+00:00"
     },
     {
       "title": "At least 15 killed in Ukraine’s Kyiv region as Russia intensifies attacks",
@@ -1843,6 +1949,36 @@
       "published_at": "2026-12-18T15:21:00+00:00"
     },
     {
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-08T17:47:05+00:00"
+    },
+    {
+      "title": "Altria, Japan Tobacco plan joint takeover bid for UK's Imperial Brands, Nikkei Asia reports",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcFNseGRmWnoyZjBIaWFnZkhUdG5BZVBXOHM5VnNRZlhRdVl5TUFjcF8tMDY5Q0JQbjhraDllR0xrbkt5LXNpVU5aSEZyTzF1VHVNUmVHMzBkZndFQjdibW9hbVBVQy1GekJPUVFDSzJwcjV4RU85ZU42dVVOYmZvUVBVOGppNWVLbkpRUzkwTnBFa1FtaVM1WExZSDBJbHhRSV9jVU5XSmp4TWM0N0ptRVUxTGhSbVpkRlo4eUFKYUltdjVNa1RWRG9Zcmc?oc=5",
+      "published_at": "2026-12-11T13:02:33+00:00"
+    },
+    {
+      "title": "Imperial Brands rejects takeover bid from Altria and Japan Tobacco",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSFJMYWxtWFBWUTZDcjlyNE1YN1UyWGQxZFZLTVBvWXNsTGYta1dSZjZOaWRTdjRfLWtONnA3MGo3STh2clhnUEd5NTNCLXJySENTRUpGazNtdHRsSnFQWjFOaDFYdVhBcmJyZlA4ZGpFYnpBa0UwcHRpVXBHOXgtMjZkbmc?oc=5",
+      "published_at": "2026-12-15T17:11:47+00:00"
+    },
+    {
+      "title": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQW9UM0ZBRWZaS3MyN0lHWkliVmpRRGJ6TlZlTGg3WktOd1R3bDlBM04xb1lieW1FV3I1cHJ2MTN3SXZQc3N5clJ1V2JFTXJfR2Q3aVhsMmRtQXBwanBic3BhVmZKYkNrS1I4V1JZTmpRalBYS29Ib205TUk3Yi1QMU5pUkxBMTZObkxCVmtvZ3dvNUMtRDM2eEs2M0lWSERXZVZpNzZzNHRQVUVoY2lNckhTTFVNT0hT?oc=5",
+      "published_at": "2026-12-15T21:55:02+00:00"
+    },
+    {
+      "title": "Imperial Brands rejects latest $37 billion takeover bid",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRm9LRS1oR1paam1wNDZPRTNCWVFNdjJiamZvRTFWUHg0SmZjbzR2T1hzdEgwbjNKcTNsMGhhYjFlRndGVVZveWVCWU43d2pLRjhCNXN4ZzVvbGJwY2ltS3hkTDNEZVdSaU5ZZ3Q5LS1qX3dNNGI3YWRjRko3Ql9tYkR5S1hVU2s2dDFCYy1VUmJETFl6RUlycXBQUHBrZUd4SVlyaVhoc2Y4bjBoS21TUS03dm9OZDAtSV9OV2Z4NC1uWXl6U1BCem54dw?oc=5",
+      "published_at": "2026-12-17T17:18:59+00:00"
+    },
+    {
       "title": "Roads blocked in Beirut protest as government refers Hezbollah explosives case to court",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQakRQOEFsblM4YWNFMlFEUmptMXl0WUpTOTZFSlhybUdGbGg4Xy1ZTVlnT3VjN3VsY0NHb3cxRnpOTDZVTlBraHQ4OWl6Y0JtT0hETHFwRE1XeDM2b1hlUWZ0SFR4SjNBZjN1MjdLa0ZXeXBCNnp1NDd3d092X1RWNFhoZ3hmUHQ1VzdFdm15Z0RUdVFscGpzQjNKNmk0cWFxN25Gei1ReTRwMmRFQXl4MEdOTjRnNXNmVWVoRjdBdHJtSndndk5wak9LVQ?oc=5",
@@ -1861,16 +1997,22 @@
       "published_at": "2026-12-12T08:00:00+00:00"
     },
     {
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-08T17:47:05+00:00"
-    },
-    {
       "title": "Drone attack on Sudan’s capital Khartoum kills one",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS2JMUFVKdENiX0JxREZ6emZRRG5fYkdDeGt0NXo3UFllSHNRM0w3TE90MHhjdU02N0pTXzJFRnNJZ3lwMUhuVFBUclZfM2U3TjBpUGVadXdrNk4tSnJYWXFSenhsUUtud3dPWlA1blY4OHp6S1FyWTRjNVVUdkRCRHNEcTFhVDBhaVhSNnlrMF9idW1panfSAZsBQVVfeXFMTTI2ZHVZSnRPWEJQNnYxUEhvVUdDRGFwekx3dG9YQjZpYl9DQ0dQb1NCWk55cFZfWVdDa2pQRUF0N194Y0VocnB1YWM3Uk9Rb1JBaWkyTG05WHVfc0pxaWF5MDMzbTFJZWJoMlJQOHNSY0l6eXB4dVZzZHUxd2NKazVrVVZiZE11eGF1eWw1d19VTWxXOTZfRzdyUTg?oc=5",
       "published_at": "2026-12-14T14:05:54+00:00"
+    },
+    {
+      "title": "Road crash in UAE’s Sharjah kills 12",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/21/road-crash-in-uaes-sharjah-kills-12?traffic_source=rss",
+      "published_at": "2026-12-21T10:11:01+00:00"
+    },
+    {
+      "title": "Imperial Brands mulling sweetened $38 billion takeover bid",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREtKNVpsOEZVMjdvTUpvZDU5cEFoY3lROHVaVGhZa01WTzB1VkZrNUJvOHViNkZOYVd1eGhrbHE4Vzk5MFJPM3JSVUhnZHZhMndBZi10T1BWSk0wd0wtUGhsN3ljRTNxemN2aXBfRVlUMEJ5bTNkTXVrczVyMVdyWjVCUGJEc21KM0VWS0NlWjZLV2ZyQ1N1NlNPY0YtY1FWalhwVFZmc1ZfVG9IT3Mtc3IyVklNZnlKRmlwTHZHZVpDUQ?oc=5",
+      "published_at": "2026-12-21T10:10:34+00:00"
     },
     {
       "title": "Malaysia’s Barisan Nasional Pulls Support for Anwar Government",
@@ -2167,12 +2309,6 @@
       "published_at": "2026-12-18T12:57:16+00:00"
     },
     {
-      "title": "India coal mine blast kills 42, few hopes left for trapped workers",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW5wcWVuT1BMOEFhSnhOYjFSN29ZOG9fTEVMUURRV3lXVEFHOWdnMnh2alM3VC01a1pqLThTdEVxbnRTUjhFZG1XNVVibkFpOVJMV2ZvbDdOVTRsczVLYWlvTUM0Vlp6SU54RER0ekxzMU90SU5hUlpGUnJKY3pCaHdLelozSG9BWDZ2aWluS0k4MllZX1dHa29HbEVlQzVzaWNBdVgzQTVxTlRWaGRLUndlWElIdzV3UW5IUHBB?oc=5",
-      "published_at": "2026-12-18T10:35:52+00:00"
-    },
-    {
       "title": "‘I want my brother back’: Families of missing Indian coal miners despair",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair?traffic_source=rss",
@@ -2291,12 +2427,6 @@
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T17:46:04+00:00"
-    },
-    {
-      "title": "Imperial Brands rejects latest $37 billion takeover bid",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRm9LRS1oR1paam1wNDZPRTNCWVFNdjJiamZvRTFWUHg0SmZjbzR2T1hzdEgwbjNKcTNsMGhhYjFlRndGVVZveWVCWU43d2pLRjhCNXN4ZzVvbGJwY2ltS3hkTDNEZVdSaU5ZZ3Q5LS1qX3dNNGI3YWRjRko3Ql9tYkR5S1hVU2s2dDFCYy1VUmJETFl6RUlycXBQUHBrZUd4SVlyaVhoc2Y4bjBoS21TUS03dm9OZDAtSV9OV2Z4NC1uWXl6U1BCem54dw?oc=5",
-      "published_at": "2026-12-17T17:18:59+00:00"
     },
     {
       "title": "Heavy rains trigger landslide in Peru's Andes, killing at least 13",
@@ -2497,12 +2627,6 @@
       "published_at": "2026-12-16T19:18:21+00:00"
     },
     {
-      "title": "India coal mine blast toll rises to 18, hopes of survivors fade",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSUx6LUFhb0FBZGJQbzhsbWRINkQ4VEhCYmlaM05RaEd6UVd6WFBILVRwQW1GYWpkN29DVGQySnBzeVpLelFfSzFTWl9vSUVxRTVZcWZ0YXFsaEsxNFBRVTBqekVZVnB0ZDJrb1J0a2VJb1I3QjNBNF9ncjBISVhSNFpxNGVaaEhRV1kzclhXM0M4bHIyRFVGSDBoVlUyRDR6a0luVmRrSGRUQmNnV1dSR0l0NnpZdEc4UXBDdw?oc=5",
-      "published_at": "2026-12-16T17:17:09+00:00"
-    },
-    {
       "title": "Russia and Ukraine conduct their biggest prisoner swap of the war as US envoys watch",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMDRtRTJka3d2X0VXMVVLWFJCWGQ3Vk03YXZ3LXVwd1dOakxEbWlZUklvV2hiUTZ6LTE4YXpuWEFkdU1zMTUxcTZMNDFNVkJ1WEZrSFdzeEZKaTJKTXhra2ZvbWs1X052b1ZBMlFsY0ozcGd4V3UzN1hMVFVLR3NFNWhYWVRTc2RmeklDSjlJS1RNZXlvTDFVQTFXa1JFMm8zVVhQYk5MYw?oc=5",
@@ -2593,12 +2717,6 @@
       "published_at": "2026-12-16T07:24:21+00:00"
     },
     {
-      "title": "India coal mine blast death toll rises to 18",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
-      "published_at": "2026-12-16T06:55:11+00:00"
-    },
-    {
       "title": "AI Cyberattacks Could Freeze Bank Accounts, UK’s Burnham Warns",
       "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbmNCVmYzUEg4cUNGU2k0XzdsQzBBSzZSNDhEUVVGMEVHQVlGMnl5cURFbFVITTdoQ1pja05Cc2sxZDdLak9UUDltZ3JCUVhHOUtGWmtreThMajViVGhJT3Zwcm1LZkFtSkptZ1UwWHR4eFFZTFJ3NnpfOXQzYzN5N2Z3OG1GUU55MFFSeDV1NTZISXZVMDg4eEtORUhtTDMzVVB4OUZIc2RBMU5mSkdvLTRB?oc=5",
@@ -2659,12 +2777,6 @@
       "published_at": "2026-12-15T22:00:42+00:00"
     },
     {
-      "title": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQW9UM0ZBRWZaS3MyN0lHWkliVmpRRGJ6TlZlTGg3WktOd1R3bDlBM04xb1lieW1FV3I1cHJ2MTN3SXZQc3N5clJ1V2JFTXJfR2Q3aVhsMmRtQXBwanBic3BhVmZKYkNrS1I4V1JZTmpRalBYS29Ib205TUk3Yi1QMU5pUkxBMTZObkxCVmtvZ3dvNUMtRDM2eEs2M0lWSERXZVZpNzZzNHRQVUVoY2lNckhTTFVNT0hT?oc=5",
-      "published_at": "2026-12-15T21:55:02+00:00"
-    },
-    {
       "title": "Russia and Ukraine begin largest prisoner exchange of the war",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
@@ -2699,12 +2811,6 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRnZ3Rkp4UW1rQ0ZCWS1qelFidTBkeGE4cGp1Z1BpM0xvcmRUUXdkOXltcU10Mk5Kc3gxc2ZDelpGcWZzbUhEeTZDN3BRZHFFUGF2QnY4QXlyNThxSFdxMjBRRGoycFE2WE9WWndpTVdsRXk1bzFNT3J4X1Z2WnNZTU1BZUxuZlhsdTQ4Z0FramhfMHRKM0oyeFE4Q1NkYTg?oc=5",
       "published_at": "2026-12-15T18:03:39+00:00"
-    },
-    {
-      "title": "Imperial Brands rejects takeover bid from Altria and Japan Tobacco",
-      "source": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSFJMYWxtWFBWUTZDcjlyNE1YN1UyWGQxZFZLTVBvWXNsTGYta1dSZjZOaWRTdjRfLWtONnA3MGo3STh2clhnUEd5NTNCLXJySENTRUpGazNtdHRsSnFQWjFOaDFYdVhBcmJyZlA4ZGpFYnpBa0UwcHRpVXBHOXgtMjZkbmc?oc=5",
-      "published_at": "2026-12-15T17:11:47+00:00"
     },
     {
       "title": "More than 50 injured in explosion at concert in Colombia",
@@ -2749,12 +2855,6 @@
       "published_at": "2026-12-15T12:18:00+00:00"
     },
     {
-      "title": "Rescuers in India race to reach dozens of workers trapped underground after coal mine explosion",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWk1sZmpuLWdMV1BYZk5mTEhWX0Fla2Y1Rk5ySTF1TGdfaEtXQ2h0MmVqZmNoLURZcm9mQzllWmFEX1B5c3MxRnVpazUzU2VHSXc0QWktbERJVURTdDVIZ25KdGk5VHVaMFVPaXVUbnpnVnVHbFQ3QnRwSFFkWkx2dDh3S3U5bS1lbGQzT28yMDRyZTlzb1VyVDg2ZFA4NUJhTElZMWZn?oc=5",
-      "published_at": "2026-12-15T12:08:00+00:00"
-    },
-    {
       "title": "Tails of two planes collide on ground at New York's JFK airport; three people slightly hurt",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGdvOXJsQ3pnd0g2UzFLRVhmMERkdVNQMUFUTE9Ed1JLc2dSQ0NHc1poWWNLN2FNMmtuZmh4dkV4SGgyMlo5MU9GWkU1RGxjWUd2MUJNWWh5Q2pXVVlpVFJ2T3poMVBQZ2FscXYya09tMk1iSGpBODF2clZZY1VvR2hSa3ZaUHRINU9wT2VhekJwVVE1aDBRWjZ6emVWcTlhQk1Nd2pVcU4wX3M?oc=5",
@@ -2789,12 +2889,6 @@
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss",
       "published_at": "2026-12-15T04:58:19+00:00"
-    },
-    {
-      "title": "India coal mine explosion kills 2 people and leaves at least 53 workers trapped",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVnJCUUczZXJKZHgxSmpqaTNZMjVheUtHSEp0MGhKMnRXY0xIeDQzZC1VMFVyQzRsWnNCakdyYms1QS03T2E3RTlXWHdBcWx3VDBQaU1PR3laZTJZUWtFUVlhR1hsUHRla0NrQUFRcHRmMlduTF81MElyS1pnbVZxSWlzekkwOHpISGItNFZRaHZBSUMxQjJJM0Fxeldod0pGd3k3TU9kVQ?oc=5",
-      "published_at": "2026-12-15T04:34:00+00:00"
     },
     {
       "title": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
@@ -2939,6 +3033,12 @@
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR0JvRUVPY0pqMGg3SGpldHFaTTlsdnZ2NnVtUFBVNEF4VXdzdDNxZEx0NmQ1THRWQjBnXy1FOUtnOGl0MVVxd0pBSzUyS1RaUEZEVTBIckZqNUhGdm9SckZoeDdvOTA5NzJ6RmxrYnY1dnRhaDJKNjMyb0dua1JYV0ZsVVVjTXFNbVhjSjZvSWtnVmRUTlZj?oc=5",
       "published_at": "2026-12-14T07:46:00+00:00"
+    },
+    {
+      "title": "Two killed, dozens trapped after Indian coal mine explosion",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSDlwdGJoNWx0eGw0QThLUXM2dk9zOE1BV1BsZ1VKcG5vMDJQNmU2SDVkY1JqVloxWktLdjg4dWlfVVhkM1dqXzhMYzRaX1pBUmZ5cHJucmZsOHV3VmRGai1QUjczd2c0T0pSdWlLNzhaTlV5bE9KSGxQdlpGcUxIeEg5Z1pDMWM3MlB4ZFZSOHBCT1JNWXA5UHRPemRBVWItWng5Z9IBqgFBVV95cUxPWkdCSTZGeWRzOFlKb2J6M2ZXd1pVZnB1REpoVGRZTDRFZkROR05TU3ZCTlVhWUdMSVEtSFpLbFJYT3d1VWNEXzVjaGRPWXN5NE5FUXlzTWFnNVNReWUydWhCeENPSlVJTHNDZ0ZzbjA3Vmp2dFJVSFBqNEpfakNMUkNxLVhtUFY1NFl1dlhqSGZLREx2QktlcUdNRmpycEhFMi0wbWtJdnZyQQ?oc=5",
+      "published_at": "2026-12-14T07:01:57+00:00"
     },
     {
       "title": "Serbia mourns as factory explosions death toll rises to 14",
@@ -3215,12 +3315,6 @@
       "source": "Regjeringen.no",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOW5UNkQ4VUxxT04zN3lKUG8tUWNNb3lkVEpuYXdIbGFsa0JhV0FlYUwxdV94Tm9GXzdWOUdTV0NiTlNuVENraUUzcklwYWtsTkdLNnRISkJPWTRIWmF4WU8wZmJDcWhxU19GVEpHaDF4dE14OWk1WW1NaHplTzJLczgzbjBtdkdmUlJoVWxScmVDYTFaTHQ2djEwS3lyOUlaWGgtM3hsWGFDRE5tR3Zza0QtcW5LaUFfamhjaDByREF2WXZUWERnSWk5SWlISmJPaEFfeERLN2lDbFdtVm5PY042MA?oc=5",
       "published_at": "2026-12-11T16:46:50+00:00"
-    },
-    {
-      "title": "Altria, Japan Tobacco plan joint takeover bid for UK's Imperial Brands, Nikkei Asia reports",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcFNseGRmWnoyZjBIaWFnZkhUdG5BZVBXOHM5VnNRZlhRdVl5TUFjcF8tMDY5Q0JQbjhraDllR0xrbkt5LXNpVU5aSEZyTzF1VHVNUmVHMzBkZndFQjdibW9hbVBVQy1GekJPUVFDSzJwcjV4RU85ZU42dVVOYmZvUVBVOGppNWVLbkpRUzkwTnBFa1FtaVM1WExZSDBJbHhRSV9jVU5XSmp4TWM0N0ptRVUxTGhSbVpkRlo4eUFKYUltdjVNa1RWRG9Zcmc?oc=5",
-      "published_at": "2026-12-11T13:02:33+00:00"
     },
     {
       "title": "Ebola outbreak in Congo tops 13,000 confirmed cases",
@@ -4769,38 +4863,53 @@
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania?traffic_source=rss",
       "published_at": "2026-12-01T13:41:44+00:00"
-    },
-    {
-      "title": "Channel 4 board member resigns over Huw Edwards documentary",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE45RVpEdTlWM1NiWHdGdTMtRDl3S1NVcTYzTWM5WTlHdmQ5cm02dkt4Nkg3aW1MOEUwdmlDUjJYOWxOR1lYMnZmal9kbWVaRTZuTG5YMVNJQXgtZEkzamc?oc=5",
-      "published_at": "2026-12-01T13:08:03+00:00"
-    },
-    {
-      "title": "Russian attack damages UK ambassador's residence in Kyiv, no injuries",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSnZkd2VBZ0N6Z2wtVlludFNyTWIydndENDZRSFVoSGpkVFlCQ0FIVmp1U1Z6QUtiMUlqRkVraDUwbC0wNzlhMlBjRUJ0cmpFUGR2VlRSdzlwdHE5TVJuYzk4ZTB1RFp1Z1kwV3d5dzlpd0gyY2sxWmhNVkVFeDZHUXlTUHJyYS1TUUZVQk92Y200TFJYczFWbjdFdGZ4NWVYLXVsSmlDRUs0UQ?oc=5",
-      "published_at": "2026-12-01T13:05:50+00:00"
     }
   ],
   "context_checks": {
     "54475ce88ccd": {
       "version": 4,
       "query": "malaysia barisan nasional",
-      "at": "2026-12-21T09:42:41.552590+00:00",
+      "at": "2026-12-21T10:37:24.205041+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "ffd7247bff21": {
+      "version": 4,
+      "query": "microsoft nadella ai",
+      "at": "2026-12-21T10:37:24.205041+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "b5e08135fd80": {
+      "version": 4,
+      "query": "indiana measles reported",
+      "at": "2026-12-21T10:37:24.205041+00:00",
       "stage": 1,
       "matched": false,
       "exhausted": false,
       "searched_days": 30
     },
-    "ffd7247bff21": {
+    "fa6608209e63": {
       "version": 4,
-      "query": "microsoft nadella ai",
-      "at": "2026-12-21T09:42:41.552590+00:00",
-      "stage": 2,
+      "query": "road uae sharjah crash",
+      "at": "2026-12-21T10:37:24.205041+00:00",
+      "stage": 1,
       "matched": false,
       "exhausted": false,
-      "searched_days": 180
+      "searched_days": 30
+    },
+    "68d6d3f6087b": {
+      "version": 4,
+      "query": "top democrats nvidia",
+      "at": "2026-12-21T10:37:24.205041+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
     },
     "27e1561749e0": {
       "version": 4,
@@ -9256,33 +9365,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "acf507a05bda": {
-      "version": 4,
-      "query": "hong kong fire",
-      "at": "2026-11-30T11:27:25.411197+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "d27a187fdc3f": {
-      "version": 4,
-      "query": "victory spain pedro",
-      "at": "2026-11-30T11:27:25.411197+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "35d59f7d2fbb": {
-      "version": 4,
-      "query": "spanish prime socialist resignation election",
-      "at": "2026-11-30T11:27:25.411197+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
     }
   }
 }
