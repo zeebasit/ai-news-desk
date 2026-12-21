@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T01:59:55.412234+00:00",
+  "generated_at": "2026-12-21T02:52:42.416065+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -31,10 +31,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-20T17:02:39.500368+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-20T17:57:34.020010+00:00",
           "source_count": 1
@@ -77,6 +73,10 @@
         },
         {
           "at": "2026-12-21T01:59:55.412234+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T02:52:42.416065+00:00",
           "source_count": 1
         }
       ],
@@ -148,10 +148,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-20T17:02:39.500368+00:00",
-          "source_count": 10
-        },
-        {
           "at": "2026-12-20T17:57:34.020010+00:00",
           "source_count": 9
         },
@@ -193,6 +189,10 @@
         },
         {
           "at": "2026-12-21T01:59:55.412234+00:00",
+          "source_count": 6
+        },
+        {
+          "at": "2026-12-21T02:52:42.416065+00:00",
           "source_count": 6
         }
       ],
@@ -241,10 +241,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-20T17:02:39.500368+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-20T17:57:34.020010+00:00",
           "source_count": 1
         },
@@ -286,6 +282,10 @@
         },
         {
           "at": "2026-12-21T01:59:55.412234+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-21T02:52:42.416065+00:00",
           "source_count": 2
         }
       ],
@@ -341,6 +341,10 @@
         {
           "at": "2026-12-21T01:59:55.412234+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-21T02:52:42.416065+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -348,7 +352,7 @@
         "coverage_from": null,
         "search_query": "indian explosion mine",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -380,10 +384,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-20T17:02:39.500368+00:00",
-          "source_count": 3
-        },
         {
           "at": "2026-12-20T17:57:34.020010+00:00",
           "source_count": 2
@@ -426,6 +426,10 @@
         },
         {
           "at": "2026-12-21T01:59:55.412234+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T02:52:42.416065+00:00",
           "source_count": 1
         }
       ],
@@ -467,10 +471,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-20T17:02:39.500368+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-20T17:57:34.020010+00:00",
           "source_count": 1
         },
@@ -512,6 +512,10 @@
         },
         {
           "at": "2026-12-21T01:59:55.412234+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T02:52:42.416065+00:00",
           "source_count": 1
         }
       ],
@@ -599,6 +603,10 @@
         {
           "at": "2026-12-21T01:59:55.412234+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-21T02:52:42.416065+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -608,6 +616,68 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
+      }
+    },
+    {
+      "id": "b1ac6b8daf9f",
+      "title": "14 dead, over 1,700 injured in blast at Serbian explosives factory - ABC News",
+      "summary": "14 dead, over 1,700 injured in blast at Serbian explosives factory ABC News - Breaking News, Latest News and Videos",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 54.1,
+      "published_at": "2026-12-19T10:56:32+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "large human impact",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOVJNUXNwWXk0UlZQTUdmb0lDNVdha2gyU2dFeXpjNWxNb29RU3RaVEwydmdhb1FfbTdRaUgybmx1Y2VwM0dEdUVpanhIdE1GaHFkaWhqdDhhaG8tZkRSdW1BZHZtYkZKcTVkaUVwOHY1Sm51SVRzeFN5RmlvMVp0UWtncEM4Yjc4WDNPMUdndDUwRkxrYVFEbUtvMVVkbkJTQWw5UDFZSjVYdkZx0gGyAUFVX3lxTE4zUGRlMFJDZzVSU0k4TUdLbjEtSnNjdllMaFpQWXVNTzd0WU5vb1Q5OWN0YUxKam04TDh1Z0N3V3Z4bG9WSjV3dkhBdk9Qek9zU0Voc0J6X3pUYUtoRHRyR1RLOUpHZ2FnMnlEb21LM19LYmxMWUdQbHMxZ1lCUDA1MG54Ump2RU80TkNoME42VXNKbFIwWThxVllObkJUOGdfN2xuOHd2WkNEUzBTYXVPanc?oc=5",
+          "published_at": "2026-12-19T01:15:19+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOVJNUXNwWXk0UlZQTUdmb0lDNVdha2gyU2dFeXpjNWxNb29RU3RaVEwydmdhb1FfbTdRaUgybmx1Y2VwM0dEdUVpanhIdE1GaHFkaWhqdDhhaG8tZkRSdW1BZHZtYkZKcTVkaUVwOHY1Sm51SVRzeFN5RmlvMVp0UWtncEM4Yjc4WDNPMUdndDUwRkxrYVFEbUtvMVVkbkJTQWw5UDFZSjVYdkZx0gGyAUFVX3lxTE4zUGRlMFJDZzVSU0k4TUdLbjEtSnNjdllMaFpQWXVNTzd0WU5vb1Q5OWN0YUxKam04TDh1Z0N3V3Z4bG9WSjV3dkhBdk9Qek9zU0Voc0J6X3pUYUtoRHRyR1RLOUpHZ2FnMnlEb21LM19LYmxMWUdQbHMxZ1lCUDA1MG54Ump2RU80TkNoME42VXNKbFIwWThxVllObkJUOGdfN2xuOHd2WkNEUzBTYXVPanc?oc=5",
+      "first_reported_at": "2026-12-19T10:56:32+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-21T02:52:42.416065+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Several dead, hundreds injured, in Serbian explosives factory blast",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
+            "published_at": "2026-12-12T06:51:55+00:00"
+          },
+          {
+            "title": "Eleven dead and over 1,700 injured in Serbian arms factory explosions",
+            "source": "Financial Times",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV2ZkUU0xWlVENFdQaFMtRFNEQUl0WC1vSHVKS3JYT3lXbEhVX3RPWlNRWmlRTC1LTjU4RkFMUy1acUhqTnhwa3lEZVRRYmotaEo3eHl4MUgwUXhTVHd1VDNvMmxRbk5Eb1JrWlNYblBzeDJiRUN0eHA2UWdTZGtvM0ZEUWw?oc=5",
+            "published_at": "2026-12-12T10:10:20+00:00"
+          },
+          {
+            "title": "Eleven dead, nearly 1,800 injured, in Serbian explosives factory blast",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTC1UcDU0Y2hnRXdxRzdFdGtkbEg1SmQyTURyT1hvN2w3bzRxSmVtbUpQeXc1WXNPRHlEbEhwMXBtNnp4NmRBVEFybHlIbmd6TkNtd1VMVXgzTjVuN3lDZGhRcWtWdV9QMjUtYmwtRktWMklJSXJ3Tk1CcVRfNmhuTEhQNlB0am95RGRWZnZKVFpPdWZjSUhscThSREN1S0xRdFhnak9FdGNqb0dUM3JGZXNPUdIBuAFBVV95cUxNczZnVUdoRXJmV0QxMDRNaWtTX0lCYmV4NldJdEh3b0xIcUk1dHhHT2t6aUdSRXVqSHBUSWZqUlNpY3VHb1BYYVU5bzFpZkpQWGI0aDljWkxyUl9UQnI0MUpGWHdXcjZPclY4cGRRalFMYk15TFRpQ29mcnVTQzFvQ1FWU19LZkNEUzNhUWhxbHNuMWVEbHIxcXhCY0xUUmZ3WHhjbllfYUsyLVhTMXNJUjZ5YTh3elo5?oc=5",
+            "published_at": "2026-12-12T18:45:09+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-12T06:51:55+00:00",
+        "search_query": "serbian explosion dead",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
       }
     },
     {
@@ -639,10 +709,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-20T17:02:39.500368+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-20T17:57:34.020010+00:00",
           "source_count": 1
         },
@@ -684,6 +750,10 @@
         },
         {
           "at": "2026-12-21T01:59:55.412234+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T02:52:42.416065+00:00",
           "source_count": 1
         }
       ],
@@ -698,130 +768,6 @@
         ],
         "coverage_from": "2026-12-18T13:52:00+00:00",
         "search_query": "gm tomahawk raytheon",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "matched"
-      }
-    },
-    {
-      "id": "2354aa42c032",
-      "title": "Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks",
-      "summary": "Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks AP News",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 53.0,
-      "published_at": "2026-12-20T22:40:45+00:00",
-      "source_count": 4,
-      "reasons": [
-        "significant public impact",
-        "4 trusted sources",
-        "rapid cross-source coverage"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5",
-          "published_at": "2026-12-20T20:11:10+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbW5FSHpVZTY2M2hjVWc5elFhanpqeDd2WEtmQncwR1VKSzEtVzlOV1IzTXJxTjNxQ05RSUxYU3FxTzRTa2xoWWFCZ1RyTEluTzBkXzFhZkVJOG43b2VsMDA2YWNEYWtxTXJjZmxlczVrSERoQWhLYlg5ZkM3MnJyVXJIblB1ZWl2UjF5SWpLYVhaLUJFTWc?oc=5",
-          "published_at": "2026-12-20T19:32:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LenRIckREa1NpdUVsenh3dWxkMnREU0NRbDlEbk5vN2ppZVNwd3RXNG41VVJ0TE1sejRQaEEyWEdscjAxYWJuT2pBM2tOYm5hZU9YX0pMNGNTZw?oc=5",
-          "published_at": "2026-12-20T22:40:45+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
-          "published_at": "2026-12-20T19:32:57+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbW5FSHpVZTY2M2hjVWc5elFhanpqeDd2WEtmQncwR1VKSzEtVzlOV1IzTXJxTjNxQ05RSUxYU3FxTzRTa2xoWWFCZ1RyTEluTzBkXzFhZkVJOG43b2VsMDA2YWNEYWtxTXJjZmxlczVrSERoQWhLYlg5ZkM3MnJyVXJIblB1ZWl2UjF5SWpLYVhaLUJFTWc?oc=5",
-      "first_reported_at": "2026-12-20T12:48:00+00:00",
-      "update_count": 7,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-20T17:02:39.500368+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-20T17:57:34.020010+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-20T18:52:25.082338+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-20T19:34:35.601028+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-20T20:27:38.439258+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-20T21:22:21.577615+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-20T22:17:26.500952+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-20T22:48:21.789305+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-20T23:42:12.374562+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-21T00:37:13.065337+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-21T01:32:15.453405+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-21T01:59:55.412234+00:00",
-          "source_count": 4
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Roads blocked in Beirut protest as government refers Hezbollah explosives case to court",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQakRQOEFsblM4YWNFMlFEUmptMXl0WUpTOTZFSlhybUdGbGg4Xy1ZTVlnT3VjN3VsY0NHb3cxRnpOTDZVTlBraHQ4OWl6Y0JtT0hETHFwRE1XeDM2b1hlUWZ0SFR4SjNBZjN1MjdLa0ZXeXBCNnp1NDd3d092X1RWNFhoZ3hmUHQ1VzdFdm15Z0RUdVFscGpzQjNKNmk0cWFxN25Gei1ReTRwMmRFQXl4MEdOTjRnNXNmVWVoRjdBdHJtSndndk5wak9LVQ?oc=5",
-            "published_at": "2026-12-01T08:00:00+00:00"
-          },
-          {
-            "title": "Hezbollah supporters protest in Beirut for second evening",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbjJvZnR1VjVpV3AzdXFfOVF4WlYwTXJ1RDljbktvbEN2RVhSSTJOWjBPUjhjRUhxX2ZWb0lVZm1SR1N4MFA1dS1UZC1BQ0M2UTFRSFJSMWlwdmlzMmpqV2J4ODlfNTlxQXQ4dzRkRTZXTG53cDgyNTRSVGwyaVM0S0JaUUZLNWsxRW9lWEpkYnRrajNIaGpidm5GMkwtVHN2bUFqdmxzYw?oc=5",
-            "published_at": "2026-12-03T08:00:00+00:00"
-          },
-          {
-            "title": "Hezbollah supporters rally in central Beirut on 12th day of protests",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSG9wUTBhT2IyZTlJNll1cVUzcWl6Tk0teE1ibHBCSVFIenp5WEx2cFZULThyYWs1UTQ3aFpLWlozeDFKSmp0OWZyX0tHUjBuNncyNXNGc2NBQm1TS1VCa0xWMUdFdnFURHFCQjBCcThuOUQwTi0wdTJ5TjhwM3l5RnQwUDY1S08wS2dvNnFhX0ZvV2tYMW5JbkZWWVBGU2N2c2pfVjJVSkRmTVFIdi1wbV9n0gG3AUFVX3lxTE9HVFl6OHZVbzdXUnVJZVl1TWJveWNxZXFPLW9DVkpuNklQelNmSXhsNENtLU1KVWx4ek9jU09pNGZNT013Tmd6d1FsSGcybW9YY3dyMDhMNlNRT3VmdkxRRC1WUlB0ei13NlFqTk9mbjFXRXRtVDhMNGpTRkR0YllJLXg2ek1fM2NTMWlPdllHbmhuMU9FUUlIYjhvdVpZTVc4Qk9xZGl2ODBod2JjNnN4cjROaF9IWQ?oc=5",
-            "published_at": "2026-12-12T08:00:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-01T08:00:00+00:00",
-        "search_query": "hezbollah beirut protest",
         "search_days": 730,
         "searched_days": 30,
         "search_status": "matched"
@@ -869,6 +815,10 @@
         },
         {
           "at": "2026-12-21T01:59:55.412234+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T02:52:42.416065+00:00",
           "source_count": 1
         }
       ],
@@ -932,6 +882,10 @@
         {
           "at": "2026-12-21T01:59:55.412234+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-21T02:52:42.416065+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -971,10 +925,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-20T17:02:39.500368+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-20T17:57:34.020010+00:00",
           "source_count": 1
@@ -1017,6 +967,10 @@
         },
         {
           "at": "2026-12-21T01:59:55.412234+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T02:52:42.416065+00:00",
           "source_count": 1
         }
       ],
@@ -1099,6 +1053,10 @@
         {
           "at": "2026-12-21T01:59:55.412234+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-21T02:52:42.416065+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1168,6 +1126,10 @@
         {
           "at": "2026-12-21T01:59:55.412234+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-21T02:52:42.416065+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1221,10 +1183,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-20T17:02:39.500368+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-20T17:57:34.020010+00:00",
           "source_count": 1
         },
@@ -1267,6 +1225,10 @@
         {
           "at": "2026-12-21T01:59:55.412234+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-21T02:52:42.416065+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1276,6 +1238,112 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
+      }
+    },
+    {
+      "id": "2354aa42c032",
+      "title": "Newshour | One killed after Hezbollah mass protest in central Beirut",
+      "summary": "Newshour | One killed after Hezbollah mass protest in central Beirut BBC",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 48.3,
+      "published_at": "2026-12-20T22:40:45+00:00",
+      "source_count": 3,
+      "reasons": [
+        "significant public impact",
+        "3 trusted sources",
+        "rapid cross-source coverage"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5",
+          "published_at": "2026-12-20T20:11:10+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LenRIckREa1NpdUVsenh3dWxkMnREU0NRbDlEbk5vN2ppZVNwd3RXNG41VVJ0TE1sejRQaEEyWEdscjAxYWJuT2pBM2tOYm5hZU9YX0pMNGNTZw?oc=5",
+          "published_at": "2026-12-20T22:40:45+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+          "published_at": "2026-12-20T19:32:57+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LenRIckREa1NpdUVsenh3dWxkMnREU0NRbDlEbk5vN2ppZVNwd3RXNG41VVJ0TE1sejRQaEEyWEdscjAxYWJuT2pBM2tOYm5hZU9YX0pMNGNTZw?oc=5",
+      "first_reported_at": "2026-12-20T12:48:00+00:00",
+      "update_count": 8,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-12-20T17:57:34.020010+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-20T18:52:25.082338+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-20T19:34:35.601028+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-20T20:27:38.439258+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-20T21:22:21.577615+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-20T22:17:26.500952+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-20T22:48:21.789305+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-20T23:42:12.374562+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-21T00:37:13.065337+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-21T01:32:15.453405+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-21T01:59:55.412234+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-21T02:52:42.416065+00:00",
+          "source_count": 3
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Hezbollah supporters rally in central Beirut on 12th day of protests",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSG9wUTBhT2IyZTlJNll1cVUzcWl6Tk0teE1ibHBCSVFIenp5WEx2cFZULThyYWs1UTQ3aFpLWlozeDFKSmp0OWZyX0tHUjBuNncyNXNGc2NBQm1TS1VCa0xWMUdFdnFURHFCQjBCcThuOUQwTi0wdTJ5TjhwM3l5RnQwUDY1S08wS2dvNnFhX0ZvV2tYMW5JbkZWWVBGU2N2c2pfVjJVSkRmTVFIdi1wbV9n0gG3AUFVX3lxTE9HVFl6OHZVbzdXUnVJZVl1TWJveWNxZXFPLW9DVkpuNklQelNmSXhsNENtLU1KVWx4ek9jU09pNGZNT013Tmd6d1FsSGcybW9YY3dyMDhMNlNRT3VmdkxRRC1WUlB0ei13NlFqTk9mbjFXRXRtVDhMNGpTRkR0YllJLXg2ek1fM2NTMWlPdllHbmhuMU9FUUlIYjhvdVpZTVc4Qk9xZGl2ODBod2JjNnN4cjROaF9IWQ?oc=5",
+            "published_at": "2026-12-12T08:00:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-12T08:00:00+00:00",
+        "search_query": "Newshour | One killed after Hezbollah mass protest in central Beirut",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
       }
     },
     {
@@ -1307,10 +1375,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-20T17:02:39.500368+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-20T17:57:34.020010+00:00",
           "source_count": 1
         },
@@ -1353,58 +1417,16 @@
         {
           "at": "2026-12-21T01:59:55.412234+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-21T02:52:42.416065+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "esa artemis astronaut",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "db1c7bcaa121",
-      "title": "8 dead, including 2 children, after building collapses in Brooklyn, New York - ABC News",
-      "summary": "8 dead, including 2 children, after building collapses in Brooklyn, New York ABC News - Breaking News, Latest News and Videos",
-      "image": "",
-      "category": "US/Canada",
-      "importance": "Major",
-      "background_only": false,
-      "score": 46.4,
-      "published_at": "2026-12-19T10:56:32+00:00",
-      "source_count": 1,
-      "reasons": [
-        "reported fatalities",
-        "significant accident with human impact"
-      ],
-      "sources": [
-        {
-          "name": "ABC News - Breaking News, Latest News and Videos",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdEhCWmZSQ1V3UmRDMV8yRG40V2RuQXAzZThVS3Z5OTFTdjNzMEpISW40Z20yT3hqZ1M1c05OUTZNTVpkV1Ywd2d1eGo2aWlvM3lhRHotNk1SRnZvU0VlUGNjNmQwNTYzM1RPVnVaTDUtYk1NZUVISmVKSDhaMzBPYnFSSWo1UDZ1Y29wd3NUSlNQMWtMZGF2eGZIQWxqN3Awb2c5YlR3WEsxQdIBrwFBVV95cUxOSFhfOVd3aXI3WW1pSnRJdkI1WUtpNzljTFFIWlhOODByS3BXZGFJbHFHSHlpdDh6eVZlZFJsdkNuWUw2NHNOR2VRUVZwV21UQUd5ZnYybWRjWTREVUdqRkZNRk9Pc0xVLWp2dG5Tb21paUlSQUpHbTIzZ3QxaEQ5WGc5dkJlODFxaGNoem9OUzBrNzVIMzJYSmdHN0pBYlpPOXdvLWU5bkdmcnFfWlVz?oc=5",
-          "published_at": "2026-12-19T10:56:32+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdEhCWmZSQ1V3UmRDMV8yRG40V2RuQXAzZThVS3Z5OTFTdjNzMEpISW40Z20yT3hqZ1M1c05OUTZNTVpkV1Ywd2d1eGo2aWlvM3lhRHotNk1SRnZvU0VlUGNjNmQwNTYzM1RPVnVaTDUtYk1NZUVISmVKSDhaMzBPYnFSSWo1UDZ1Y29wd3NUSlNQMWtMZGF2eGZIQWxqN3Awb2c5YlR3WEsxQdIBrwFBVV95cUxOSFhfOVd3aXI3WW1pSnRJdkI1WUtpNzljTFFIWlhOODByS3BXZGFJbHFHSHlpdDh6eVZlZFJsdkNuWUw2NHNOR2VRUVZwV21UQUd5ZnYybWRjWTREVUdqRkZNRk9Pc0xVLWp2dG5Tb21paUlSQUpHbTIzZ3QxaEQ5WGc5dkJlODFxaGNoem9OUzBrNzVIMzJYSmdHN0pBYlpPOXdvLWU5bkdmcnFfWlVz?oc=5",
-      "first_reported_at": "2026-12-19T10:56:32+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-21T01:32:15.453405+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-21T01:59:55.412234+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "brooklyn york dead",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -1439,10 +1461,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-20T17:02:39.500368+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-20T17:57:34.020010+00:00",
           "source_count": 1
         },
@@ -1484,6 +1502,10 @@
         },
         {
           "at": "2026-12-21T01:59:55.412234+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T02:52:42.416065+00:00",
           "source_count": 1
         }
       ],
@@ -1537,6 +1559,10 @@
         {
           "at": "2026-12-21T01:59:55.412234+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-21T02:52:42.416065+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1544,7 +1570,7 @@
         "coverage_from": null,
         "search_query": "libyan cyberattack disrupts",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -1582,6 +1608,10 @@
         },
         {
           "at": "2026-12-21T01:59:55.412234+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T02:52:42.416065+00:00",
           "source_count": 1
         }
       ],
@@ -1629,10 +1659,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-20T17:02:39.500368+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-20T17:57:34.020010+00:00",
           "source_count": 2
         },
@@ -1674,6 +1700,10 @@
         },
         {
           "at": "2026-12-21T01:59:55.412234+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-21T02:52:42.416065+00:00",
           "source_count": 2
         }
       ],
@@ -1753,6 +1783,10 @@
         {
           "at": "2026-12-21T01:59:55.412234+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-21T02:52:42.416065+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1801,6 +1835,10 @@
         {
           "at": "2026-12-21T01:59:55.412234+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-21T02:52:42.416065+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1808,92 +1846,55 @@
         "coverage_from": null,
         "search_query": "iran hamid bovard",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
     {
-      "id": "563356d2e4a8",
-      "title": "Cholera outbreak in central Mozambique leaves 150 hospitalized as WHO warns of wider Africa surge",
-      "summary": "Cholera outbreak in central Mozambique leaves 150 hospitalized as WHO warns of wider Africa surge AP News",
+      "id": "8d4167bb3d32",
+      "title": "Pope welcomes Christmas ceasefires for Ukraine, urges 'just and lasting peace'",
+      "summary": "Pope welcomes Christmas ceasefires for Ukraine, urges 'just and lasting peace' Reuters",
       "image": "",
-      "category": "World",
+      "category": "Europe/UK",
       "importance": "Notable",
       "background_only": false,
-      "score": 38.3,
-      "published_at": "2026-12-19T06:10:25+00:00",
-      "source_count": 1,
+      "score": 40.2,
+      "published_at": "2026-12-20T14:12:40+00:00",
+      "source_count": 2,
       "reasons": [
-        "high-impact event"
+        "high-impact event",
+        "2 trusted sources"
       ],
       "sources": [
         {
           "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcVAycDItTU4xdl9EOW9JaHBLYy1CS1JTemthUHlEVV9PbFNRbnhuOU9QVWUyc19WMWVkSTdsTDdvQmxTYXBhVkZ1TGpEMVlybVpSTW1fQnNyd0Y1c0FFOW5IQmtYX2VycGM1bmFkcUV2cUhSUUV2YzZMbEFRM3E1SF9ITkF0RG5Kc2xfQ0NSb0JEMnYtTUNidzZJRXNKeUk?oc=5",
-          "published_at": "2026-12-18T13:48:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzVGV0Z0Ty1vazEyWHAxUEo1TGp6Y0I1cmhhcTRXWW44RElwM21HdDlPZ0FHTVZWU2lfSDI2R096VHdlaHJNbjNaWEZXOEFCdDRMNDR0STlKY2dpY3dBQUFSLVVvUTBpYUozV19QS2F6T1hhRHQzZjZnbTZGZlVvSXVUOE9ZcDBMOW80NU52b0REc3Z1RDZoMXVkcThBdw?oc=5",
+          "published_at": "2026-12-20T12:04:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRVAtWUw5VmJ4SlBhdmVMMFVZTmxwX1gzdTZ3U0pSRHhpMVB0ekw2cndYOWlKUVRjMmdTZXVQRWRJUWtnV3AtNlhtajl5MmdHSlVrZVBYTHRkZl8wOXQtTHk4czEza3liU0tWamVBbnBLZnpTT0xOUVlRX3pCdmhEM3RpRTd0eGxFRjNCNVVDbm4tMUswZW5qZWJuNlZZZGJheUl5NEhMbnRXVjIyMU1UQzhjZXdLc3loUnc?oc=5",
+          "published_at": "2026-12-20T11:39:44+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcVAycDItTU4xdl9EOW9JaHBLYy1CS1JTemthUHlEVV9PbFNRbnhuOU9QVWUyc19WMWVkSTdsTDdvQmxTYXBhVkZ1TGpEMVlybVpSTW1fQnNyd0Y1c0FFOW5IQmtYX2VycGM1bmFkcUV2cUhSUUV2YzZMbEFRM3E1SF9ITkF0RG5Kc2xfQ0NSb0JEMnYtTUNidzZJRXNKeUk?oc=5",
-      "first_reported_at": "2026-12-19T06:10:25+00:00",
+      "lead_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRVAtWUw5VmJ4SlBhdmVMMFVZTmxwX1gzdTZ3U0pSRHhpMVB0ekw2cndYOWlKUVRjMmdTZXVQRWRJUWtnV3AtNlhtajl5MmdHSlVrZVBYTHRkZl8wOXQtTHk4czEza3liU0tWamVBbnBLZnpTT0xOUVlRX3pCdmhEM3RpRTd0eGxFRjNCNVVDbm4tMUswZW5qZWJuNlZZZGJheUl5NEhMbnRXVjIyMU1UQzhjZXdLc3loUnc?oc=5",
+      "first_reported_at": "2026-12-20T14:12:40+00:00",
       "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-20T17:02:39.500368+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-20T17:57:34.020010+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-20T18:52:25.082338+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-20T19:34:35.601028+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-20T20:27:38.439258+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-20T21:22:21.577615+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-20T22:17:26.500952+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-20T22:48:21.789305+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-20T23:42:12.374562+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-21T00:37:13.065337+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-21T01:32:15.453405+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-21T01:59:55.412234+00:00",
-          "source_count": 1
+          "at": "2026-12-21T02:52:42.416065+00:00",
+          "source_count": 2
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "cholera mozambique africa outbreak",
+        "search_query": "pope christmas ukraine",
         "search_days": 730,
-        "searched_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -1926,10 +1927,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-20T17:02:39.500368+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-20T17:57:34.020010+00:00",
           "source_count": 1
         },
@@ -1971,6 +1968,10 @@
         },
         {
           "at": "2026-12-21T01:59:55.412234+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T02:52:42.416065+00:00",
           "source_count": 1
         }
       ],
@@ -2012,10 +2013,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-20T17:02:39.500368+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-20T17:57:34.020010+00:00",
           "source_count": 1
         },
@@ -2057,6 +2054,10 @@
         },
         {
           "at": "2026-12-21T01:59:55.412234+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T02:52:42.416065+00:00",
           "source_count": 1
         }
       ],
@@ -2105,10 +2106,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-20T17:02:39.500368+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-20T17:57:34.020010+00:00",
           "source_count": 1
         },
@@ -2151,6 +2148,10 @@
         {
           "at": "2026-12-21T01:59:55.412234+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-21T02:52:42.416065+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -2166,28 +2167,28 @@
   "watchlist": [],
   "context_archive": [
     {
+      "title": "Several dead, hundreds injured, in Serbian explosives factory blast",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
+      "published_at": "2026-12-12T06:51:55+00:00"
+    },
+    {
+      "title": "Eleven dead and over 1,700 injured in Serbian arms factory explosions",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV2ZkUU0xWlVENFdQaFMtRFNEQUl0WC1vSHVKS3JYT3lXbEhVX3RPWlNRWmlRTC1LTjU4RkFMUy1acUhqTnhwa3lEZVRRYmotaEo3eHl4MUgwUXhTVHd1VDNvMmxRbk5Eb1JrWlNYblBzeDJiRUN0eHA2UWdTZGtvM0ZEUWw?oc=5",
+      "published_at": "2026-12-12T10:10:20+00:00"
+    },
+    {
+      "title": "Eleven dead, nearly 1,800 injured, in Serbian explosives factory blast",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTC1UcDU0Y2hnRXdxRzdFdGtkbEg1SmQyTURyT1hvN2w3bzRxSmVtbUpQeXc1WXNPRHlEbEhwMXBtNnp4NmRBVEFybHlIbmd6TkNtd1VMVXgzTjVuN3lDZGhRcWtWdV9QMjUtYmwtRktWMklJSXJ3Tk1CcVRfNmhuTEhQNlB0am95RGRWZnZKVFpPdWZjSUhscThSREN1S0xRdFhnak9FdGNqb0dUM3JGZXNPUdIBuAFBVV95cUxNczZnVUdoRXJmV0QxMDRNaWtTX0lCYmV4NldJdEh3b0xIcUk1dHhHT2t6aUdSRXVqSHBUSWZqUlNpY3VHb1BYYVU5bzFpZkpQWGI0aDljWkxyUl9UQnI0MUpGWHdXcjZPclY4cGRRalFMYk15TFRpQ29mcnVTQzFvQ1FWU19LZkNEUzNhUWhxbHNuMWVEbHIxcXhCY0xUUmZ3WHhjbllfYUsyLVhTMXNJUjZ5YTh3elo5?oc=5",
+      "published_at": "2026-12-12T18:45:09+00:00"
+    },
+    {
       "title": "RTX awards subcontract to GM for Tomahawk missile components",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRVRPT09jaWxLX2dpT241LUxzN21uWXdBNzhfR2VNcjh3cS1jZXlUcG55OFZ6bUY5TmM5cnh4dDRkZGF6WDVDbWVQTEVEdlVuTl85alRDQkt6eUdtTURnZm9YTFJ4SFJ0d1dlZ01KemIxb3diZ0FQcndwTmNkODhXcllGLUNVSVRhc2N3XzBLWUlfMXMta0lMaVM1c1pXLWV6T1hRODlZWndwODBZVGU4UUZ0UGJrWnFnVXhR?oc=5",
       "published_at": "2026-12-18T13:52:00+00:00"
-    },
-    {
-      "title": "Roads blocked in Beirut protest as government refers Hezbollah explosives case to court",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQakRQOEFsblM4YWNFMlFEUmptMXl0WUpTOTZFSlhybUdGbGg4Xy1ZTVlnT3VjN3VsY0NHb3cxRnpOTDZVTlBraHQ4OWl6Y0JtT0hETHFwRE1XeDM2b1hlUWZ0SFR4SjNBZjN1MjdLa0ZXeXBCNnp1NDd3d092X1RWNFhoZ3hmUHQ1VzdFdm15Z0RUdVFscGpzQjNKNmk0cWFxN25Gei1ReTRwMmRFQXl4MEdOTjRnNXNmVWVoRjdBdHJtSndndk5wak9LVQ?oc=5",
-      "published_at": "2026-12-01T08:00:00+00:00"
-    },
-    {
-      "title": "Hezbollah supporters protest in Beirut for second evening",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbjJvZnR1VjVpV3AzdXFfOVF4WlYwTXJ1RDljbktvbEN2RVhSSTJOWjBPUjhjRUhxX2ZWb0lVZm1SR1N4MFA1dS1UZC1BQ0M2UTFRSFJSMWlwdmlzMmpqV2J4ODlfNTlxQXQ4dzRkRTZXTG53cDgyNTRSVGwyaVM0S0JaUUZLNWsxRW9lWEpkYnRrajNIaGpidm5GMkwtVHN2bUFqdmxzYw?oc=5",
-      "published_at": "2026-12-03T08:00:00+00:00"
-    },
-    {
-      "title": "Hezbollah supporters rally in central Beirut on 12th day of protests",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSG9wUTBhT2IyZTlJNll1cVUzcWl6Tk0teE1ibHBCSVFIenp5WEx2cFZULThyYWs1UTQ3aFpLWlozeDFKSmp0OWZyX0tHUjBuNncyNXNGc2NBQm1TS1VCa0xWMUdFdnFURHFCQjBCcThuOUQwTi0wdTJ5TjhwM3l5RnQwUDY1S08wS2dvNnFhX0ZvV2tYMW5JbkZWWVBGU2N2c2pfVjJVSkRmTVFIdi1wbV9n0gG3AUFVX3lxTE9HVFl6OHZVbzdXUnVJZVl1TWJveWNxZXFPLW9DVkpuNklQelNmSXhsNENtLU1KVWx4ek9jU09pNGZNT013Tmd6d1FsSGcybW9YY3dyMDhMNlNRT3VmdkxRRC1WUlB0ei13NlFqTk9mbjFXRXRtVDhMNGpTRkR0YllJLXg2ek1fM2NTMWlPdllHbmhuMU9FUUlIYjhvdVpZTVc4Qk9xZGl2ODBod2JjNnN4cjROaF9IWQ?oc=5",
-      "published_at": "2026-12-12T08:00:00+00:00"
     },
     {
       "title": "At least 15 killed in Ukraine’s Kyiv region as Russia intensifies attacks",
@@ -2220,10 +2221,22 @@
       "published_at": "2026-12-18T15:21:00+00:00"
     },
     {
+      "title": "Hezbollah supporters rally in central Beirut on 12th day of protests",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSG9wUTBhT2IyZTlJNll1cVUzcWl6Tk0teE1ibHBCSVFIenp5WEx2cFZULThyYWs1UTQ3aFpLWlozeDFKSmp0OWZyX0tHUjBuNncyNXNGc2NBQm1TS1VCa0xWMUdFdnFURHFCQjBCcThuOUQwTi0wdTJ5TjhwM3l5RnQwUDY1S08wS2dvNnFhX0ZvV2tYMW5JbkZWWVBGU2N2c2pfVjJVSkRmTVFIdi1wbV9n0gG3AUFVX3lxTE9HVFl6OHZVbzdXUnVJZVl1TWJveWNxZXFPLW9DVkpuNklQelNmSXhsNENtLU1KVWx4ek9jU09pNGZNT013Tmd6d1FsSGcybW9YY3dyMDhMNlNRT3VmdkxRRC1WUlB0ei13NlFqTk9mbjFXRXRtVDhMNGpTRkR0YllJLXg2ek1fM2NTMWlPdllHbmhuMU9FUUlIYjhvdVpZTVc4Qk9xZGl2ODBod2JjNnN4cjROaF9IWQ?oc=5",
+      "published_at": "2026-12-12T08:00:00+00:00"
+    },
+    {
       "title": "Drone attack on Sudan’s capital Khartoum kills one",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS2JMUFVKdENiX0JxREZ6emZRRG5fYkdDeGt0NXo3UFllSHNRM0w3TE90MHhjdU02N0pTXzJFRnNJZ3lwMUhuVFBUclZfM2U3TjBpUGVadXdrNk4tSnJYWXFSenhsUUtud3dPWlA1blY4OHp6S1FyWTRjNVVUdkRCRHNEcTFhVDBhaVhSNnlrMF9idW1panfSAZsBQVVfeXFMTTI2ZHVZSnRPWEJQNnYxUEhvVUdDRGFwekx3dG9YQjZpYl9DQ0dQb1NCWk55cFZfWVdDa2pQRUF0N194Y0VocnB1YWM3Uk9Rb1JBaWkyTG05WHVfc0pxaWF5MDMzbTFJZWJoMlJQOHNSY0l6eXB4dVZzZHUxd2NKazVrVVZiZE11eGF1eWw1d19VTWxXOTZfRzdyUTg?oc=5",
       "published_at": "2026-12-14T14:05:54+00:00"
+    },
+    {
+      "title": "Newshour | One killed after Hezbollah mass protest in central Beirut",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LenRIckREa1NpdUVsenh3dWxkMnREU0NRbDlEbk5vN2ppZVNwd3RXNG41VVJ0TE1sejRQaEEyWEdscjAxYWJuT2pBM2tOYm5hZU9YX0pMNGNTZw?oc=5",
+      "published_at": "2026-12-20T22:40:45+00:00"
     },
     {
       "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
@@ -2260,6 +2273,12 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbVJLX2hHUThzeWw5M19IRHpQWkNXTXpvYzg2ZEtXRTVkU1poME52WGFDVzNLUWhGMEdKNkxLOWQ4OXhtcHB5QWJSQ2tQbzA1UThxY0pmRUpIUVlnTkVQM3NNSkt2TFZoSnU3WnBXNXoxQWxfT0Jab2tWZ3drSldNbE1aSUgwc3NtbEloaWhvUk5TUUpqLXc?oc=5",
       "published_at": "2026-12-20T12:18:47+00:00"
+    },
+    {
+      "title": "Pope welcomes Christmas ceasefires for Ukraine, urges 'just and lasting peace'",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRVAtWUw5VmJ4SlBhdmVMMFVZTmxwX1gzdTZ3U0pSRHhpMVB0ekw2cndYOWlKUVRjMmdTZXVQRWRJUWtnV3AtNlhtajl5MmdHSlVrZVBYTHRkZl8wOXQtTHk4czEza3liU0tWamVBbnBLZnpTT0xOUVlRX3pCdmhEM3RpRTd0eGxFRjNCNVVDbm4tMUswZW5qZWJuNlZZZGJheUl5NEhMbnRXVjIyMU1UQzhjZXdLc3loUnc?oc=5",
+      "published_at": "2026-12-20T11:39:44+00:00"
     },
     {
       "title": "Dozens injured in Israel as anti-government protests turn violent",
@@ -3378,12 +3397,6 @@
       "published_at": "2026-12-12T18:59:00+00:00"
     },
     {
-      "title": "Eleven dead, nearly 1,800 injured, in Serbian explosives factory blast",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTC1UcDU0Y2hnRXdxRzdFdGtkbEg1SmQyTURyT1hvN2w3bzRxSmVtbUpQeXc1WXNPRHlEbEhwMXBtNnp4NmRBVEFybHlIbmd6TkNtd1VMVXgzTjVuN3lDZGhRcWtWdV9QMjUtYmwtRktWMklJSXJ3Tk1CcVRfNmhuTEhQNlB0am95RGRWZnZKVFpPdWZjSUhscThSREN1S0xRdFhnak9FdGNqb0dUM3JGZXNPUdIBuAFBVV95cUxNczZnVUdoRXJmV0QxMDRNaWtTX0lCYmV4NldJdEh3b0xIcUk1dHhHT2t6aUdSRXVqSHBUSWZqUlNpY3VHb1BYYVU5bzFpZkpQWGI0aDljWkxyUl9UQnI0MUpGWHdXcjZPclY4cGRRalFMYk15TFRpQ29mcnVTQzFvQ1FWU19LZkNEUzNhUWhxbHNuMWVEbHIxcXhCY0xUUmZ3WHhjbllfYUsyLVhTMXNJUjZ5YTh3elo5?oc=5",
-      "published_at": "2026-12-12T18:45:09+00:00"
-    },
-    {
       "title": "Belgium in crisis as government collapses amid months-long budget spat",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOU0zTVBhRFMyajNFSl9SbDRSNjNWMjlaR0JVVF9ES3F2b0h5b2ozbk9RaWFqbFU4eG9XU1lfRzVMeHFhUzFxWEdSSVpKRm1xR0sweVpyVy1odlpqbjVJcUdlWXZKNk9admpzcUdhSXNrbmZ2YUZ6dHhJeFliVkY1eFduek1Lby0zbmstT0xwSlRnUlhKNjFyVUVvaDkxRVZGdmQ2eQ?oc=5",
@@ -3426,12 +3439,6 @@
       "published_at": "2026-12-12T10:16:08+00:00"
     },
     {
-      "title": "Eleven dead and over 1,700 injured in Serbian arms factory explosions",
-      "source": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV2ZkUU0xWlVENFdQaFMtRFNEQUl0WC1vSHVKS3JYT3lXbEhVX3RPWlNRWmlRTC1LTjU4RkFMUy1acUhqTnhwa3lEZVRRYmotaEo3eHl4MUgwUXhTVHd1VDNvMmxRbk5Eb1JrWlNYblBzeDJiRUN0eHA2UWdTZGtvM0ZEUWw?oc=5",
-      "published_at": "2026-12-12T10:10:20+00:00"
-    },
-    {
       "title": "Large blasts in explosives factory near Belgrade",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUklrb19XazJfQW9jWXN3QXM2S2E1UHVxczA3RTN1dlVGYThRQVB2MkpyU2ExR3BMTVhXVng3RjFoWGdkZks1WmNzV0NiZzNrZ19Cb0dlZ2pYRGlDclA3MFZYT0ZuRXVPRVV2QmhhendiRFByU2NHQm5LWVhrRzNqSTlzdkZsYWJrNFVkQXZVN1lVcnYxenJNY1l4WVZBN3hGUHfSAacBQVVfeXFMTWloTVl3blZzd2JXazg2b3QwWC0ycUk0YnpodFpDdENTOWpSZVFVMWt3VF90eVllQU12eWNEMERlc2ZzMmVtVVkxNmQ5Z0NMVWhNRUdrRWxUOFZZeHFMN3YwTldtV2VDSXp6RzZkQUlpLWVVa0JFendMclZ5UWVjeXhxc09zNlAyWWQ1QjZLZmRHV1RLdUM3ZXVtYUJyVWpta1doVk9KaUE?oc=5",
@@ -3442,12 +3449,6 @@
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN0wxY1BnN093ZURtSGhqY2RKZEFMRVlyWFhmS3JOa3VJcXZLU3hTRE0tOXpPbnZERWNONnk0d01CLVVzaFpZYW5pN29PRE9Zczc1NTQ0a3VqOElpeWp4NGlDZi1VVDBHSkVKdFhiODBWcGN4TG1YTGFnRXItNklwbzV5MUt3RVduYlIxNkxnZnAyNlYxVi1zME4zZ3IzZ2RUUHc?oc=5",
       "published_at": "2026-12-12T08:26:00+00:00"
-    },
-    {
-      "title": "Several dead, hundreds injured, in Serbian explosives factory blast",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
-      "published_at": "2026-12-12T06:51:55+00:00"
     },
     {
       "title": "Anthropic’s first major investor says AI labs are ‘walking off the cliff’",
@@ -4734,6 +4735,12 @@
       "published_at": "2026-12-03T08:19:19+00:00"
     },
     {
+      "title": "Hezbollah supporters protest in Beirut for second evening",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbjJvZnR1VjVpV3AzdXFfOVF4WlYwTXJ1RDljbktvbEN2RVhSSTJOWjBPUjhjRUhxX2ZWb0lVZm1SR1N4MFA1dS1UZC1BQ0M2UTFRSFJSMWlwdmlzMmpqV2J4ODlfNTlxQXQ4dzRkRTZXTG53cDgyNTRSVGwyaVM0S0JaUUZLNWsxRW9lWEpkYnRrajNIaGpidm5GMkwtVHN2bUFqdmxzYw?oc=5",
+      "published_at": "2026-12-03T08:00:00+00:00"
+    },
+    {
       "title": "Norway ousts Nobel Peace Prize chair in rare move",
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fZlFBMDA2SU5WQXFsaTVHMzVnT2J2UnRGcGY4Z2hreVVjQ0t2aTU1MjNBQ0tuQ0dSV2JxaHl5S0Z3V1VBOGJWRkVsd2hEWS1MSHF0UkFZOGdfVDg?oc=5",
@@ -5158,23 +5165,44 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb09Bckw5dGV4dDk1dEg2R2JkN0E1cFVHNVVXRVYzU3c3UTlJX2MwR3dhZWVtWkZqdGZZbGt2TndmZ2tDQUxaQmt1aFBla3h5c2E2UVo2TzhfTllsQW5XM0RTclZCTXdDU01abWFxVlRzZFBxTko3dnU4SEdiMUt4b3RCWVhCVDM2bEI0eDQwVnV0X25JQVhjTXZyV2dKNkllR2ZoTFNFak1GRXNLSWE3YkgyRdIBuAFBVV95cUxOVTRyZE01Mk5VakVxYUQ0cnFCM2wtcEg3aGlEVFVTU2w0cFZoTEVXT285NGNTQ25EWVZuOEN6NjIzV1kwUkNXakpndnNHdTkteS1sMUZ0a2FITFFkSk9aOUV6c2ZwRWNUQ25xb2FnenhlMF96M0ExM0pLeGFQdmRfQUh5d3FYWmRxYklpVWR4cFNGTEkwT1VsOW9MZmVBMWZpUnhNQy1QOWxZSUc4d05qRE5FeXVVbzZD?oc=5",
       "published_at": "2026-12-01T09:40:24+00:00"
-    },
-    {
-      "title": "EXCLUSIVE: UAE in advanced talks to buy $800 million BrahMos missile system from India",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdmdiUmpQQzdwS2h3WHhiekJwRUJ6c3RxanQ2ZkxGTVpuRTdJVzBNMDJkRnNIdHZfZU1Eb3l6ajlsQXZ0RW5lcWYyaWFSZXQ0bkdVbmYteEVNRDRkZ1VFMkN2alRRRUMyWm5XQUpQWEZ3WjlTQ3ZiQU9NV3dMbnpDWFR2WTdrbXFqeEVJd1A4UmZQQlgwaDhHYjR0WXFueVVRbWtUQ05Ia013ZDJOSmxJUg?oc=5",
-      "published_at": "2026-12-01T08:49:28+00:00"
     }
   ],
   "context_checks": {
     "f32a743926d5": {
       "version": 4,
       "query": "iran hamid bovard",
-      "at": "2026-12-21T01:59:55.412234+00:00",
+      "at": "2026-12-21T02:52:42.416065+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "e937c8156d3e": {
+      "version": 4,
+      "query": "indian explosion mine",
+      "at": "2026-12-21T02:52:42.416065+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "a270b9c984e5": {
+      "version": 4,
+      "query": "libyan cyberattack disrupts",
+      "at": "2026-12-21T02:52:42.416065+00:00",
       "stage": 2,
       "matched": false,
       "exhausted": false,
       "searched_days": 180
+    },
+    "8d4167bb3d32": {
+      "version": 4,
+      "query": "pope christmas ukraine",
+      "at": "2026-12-21T02:52:42.416065+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
     },
     "2090a2af1073": {
       "version": 4,
@@ -5184,15 +5212,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "e937c8156d3e": {
-      "version": 4,
-      "query": "indian explosion mine",
-      "at": "2026-12-21T01:32:15.453405+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 365
     },
     "7e575b805c09": {
       "version": 4,
@@ -5211,15 +5230,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "a270b9c984e5": {
-      "version": 4,
-      "query": "libyan cyberattack disrupts",
-      "at": "2026-12-21T01:32:15.453405+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
     },
     "e39360bf644c": {
       "version": 4,
@@ -9657,15 +9667,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "7eebd6a91626": {
-      "version": 4,
-      "query": "mirziyoyev egyptian cairo fire",
-      "at": "2026-11-30T03:27:10.039872+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
     }
   }
 }
