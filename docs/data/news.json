@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T10:37:24.205041+00:00",
+  "generated_at": "2026-12-21T11:32:15.801459+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -47,6 +47,10 @@
         {
           "at": "2026-12-21T10:37:24.205041+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-21T11:32:15.801459+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -54,7 +58,7 @@
         "coverage_from": null,
         "search_query": "indiana measles reported",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -68,7 +72,7 @@
       "background_only": false,
       "score": 61.9,
       "published_at": "2026-12-20T06:56:04+00:00",
-      "source_count": 7,
+      "source_count": 6,
       "reasons": [
         "high-impact event",
         "frontier AI safety development"
@@ -78,24 +82,6 @@
           "name": "AP News",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
           "published_at": "2026-12-19T19:26:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "The Tribune",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNEJNU09DdEIzU0xVN29JVjRlTXdQR19zYXdNVXhtRTlULUdEM1NJZ2lRd2lxZm1zQlBlNWVzeE9OR3c2SWl0b2tyc2NReDVpWWs0c0V5Qjd0OVRKZ0dqb1RqUER2VjNEU1NYazZ5YkVXNUxsM202UU1OaUJHTThmWGN3TFl2Z0VDR0FQdnJNb2NkOXJSVUdfVUQtX1NqOFpXNEHSAaYBQVVfeXFMT0YzM0ZGY2RObWMzd0x5TzJyMnUzVGpBSFJmcG8yanE3aExEYlZ5VnhVZE1BcWltdkZ0R0Z6NFZMRUM2a04tc19tX09YeU9VM3NlTjBsZ0ZjNFgwS2RKc0ItenQtZGFNdzhad3EtMmZXSHd5SFNEamVLblJTRFJIMnNGeVlzNDlaMzlaZTJHOEM4MkRYOWM2R3BrZS1YUThUUjA3aUpFZw?oc=5",
-          "published_at": "2026-12-19T19:39:31+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Newsweek",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQXEyN09kTXpwNFB0VjR1clpjV2prUTZBQTFNcWZTTHUwdWNObnJjb1dKYUNtUkdYYkJfXy1YYXlRSUotMmNZaTdqYjdQVnRJTXQxVEpsQ0VGbVczZ3pfdm5qTVdBLTZtMTVHSlNEdERBTTRScjU1aUtFV1JRM2dqOTZCeFdtNkRscnUyMjBCMjBJakdoc0lQcmxHUQ?oc=5",
-          "published_at": "2026-12-19T01:54:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "FOX One",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQV29ZTkdhdWw5UDl2bVlBRWVCTVMtVEdFb0hlaHZrWU1FNzlTSjRuNFRuT01hS09DTndvSktWYjlBOTZMYXJGaHdNZEFwbWRMY29VNUFLTVBCVnhYZVpsbHBPTUh4YkcxYW16UTI2WlA1cE51YTJOVVVVVEJFRXAyVDBfM2ZTbDhVRmRyUmdjcnhaemw5bFF6YktLLUpvNUVTZjRQajRWcnBfeUNEelhBcWRB?oc=5",
-          "published_at": "2026-12-19T00:09:12+00:00",
           "paywalled": false
         },
         {
@@ -115,17 +101,25 @@
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVnZ3Q1RiS0tCeXBvLUpqZ19IZjhDN2IyeHpyVjJqUGFVaUZWakNFUjVzOW9HZVNLWjVGTE1HWlkxX0YxOVFWcF8wVXRvYm42VUdra1pycDNCd1FBcGlwWHlWZXVtMDM0NHE2RUZfX0pXX2ZEYkhxaGJzVUpsSzUxcUFFLWg4VU0?oc=5",
           "published_at": "2026-12-19T17:10:24+00:00",
           "paywalled": false
+        },
+        {
+          "name": "The Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNEJNU09DdEIzU0xVN29JVjRlTXdQR19zYXdNVXhtRTlULUdEM1NJZ2lRd2lxZm1zQlBlNWVzeE9OR3c2SWl0b2tyc2NReDVpWWs0c0V5Qjd0OVRKZ0dqb1RqUER2VjNEU1NYazZ5YkVXNUxsM202UU1OaUJHTThmWGN3TFl2Z0VDR0FQdnJNb2NkOXJSVUdfVUQtX1NqOFpXNEHSAaYBQVVfeXFMT0YzM0ZGY2RObWMzd0x5TzJyMnUzVGpBSFJmcG8yanE3aExEYlZ5VnhVZE1BcWltdkZ0R0Z6NFZMRUM2a04tc19tX09YeU9VM3NlTjBsZ0ZjNFgwS2RKc0ItenQtZGFNdzhad3EtMmZXSHd5SFNEamVLblJTRFJIMnNGeVlzNDlaMzlaZTJHOEM4MkRYOWM2R3BrZS1YUThUUjA3aUpFZw?oc=5",
+          "published_at": "2026-12-19T19:39:31+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "FOX One",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQV29ZTkdhdWw5UDl2bVlBRWVCTVMtVEdFb0hlaHZrWU1FNzlTSjRuNFRuT01hS09DTndvSktWYjlBOTZMYXJGaHdNZEFwbWRMY29VNUFLTVBCVnhYZVpsbHBPTUh4YkcxYW16UTI2WlA1cE51YTJOVVVVVEJFRXAyVDBfM2ZTbDhVRmRyUmdjcnhaemw5bFF6YktLLUpvNUVTZjRQajRWcnBfeUNEelhBcWRB?oc=5",
+          "published_at": "2026-12-19T00:09:12+00:00",
+          "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
       "first_reported_at": "2026-12-19T13:05:05+00:00",
       "update_count": 17,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-21T01:32:15.453405+00:00",
-          "source_count": 6
-        },
         {
           "at": "2026-12-21T01:59:55.412234+00:00",
           "source_count": 6
@@ -169,6 +163,10 @@
         {
           "at": "2026-12-21T10:37:24.205041+00:00",
           "source_count": 7
+        },
+        {
+          "at": "2026-12-21T11:32:15.801459+00:00",
+          "source_count": 6
         }
       ],
       "context": {
@@ -242,6 +240,10 @@
         {
           "at": "2026-12-21T10:37:24.205041+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-21T11:32:15.801459+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -301,10 +303,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-21T01:32:15.453405+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-21T01:59:55.412234+00:00",
           "source_count": 1
         },
@@ -346,6 +344,10 @@
         },
         {
           "at": "2026-12-21T10:37:24.205041+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T11:32:15.801459+00:00",
           "source_count": 1
         }
       ],
@@ -387,10 +389,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-21T01:32:15.453405+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-21T01:59:55.412234+00:00",
           "source_count": 1
         },
@@ -432,6 +430,10 @@
         },
         {
           "at": "2026-12-21T10:37:24.205041+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T11:32:15.801459+00:00",
           "source_count": 1
         }
       ],
@@ -473,10 +475,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-21T01:32:15.453405+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-21T01:59:55.412234+00:00",
           "source_count": 1
         },
@@ -518,6 +516,10 @@
         },
         {
           "at": "2026-12-21T10:37:24.205041+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T11:32:15.801459+00:00",
           "source_count": 1
         }
       ],
@@ -567,6 +569,10 @@
       "coverage_history": [
         {
           "at": "2026-12-21T10:37:24.205041+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T11:32:15.801459+00:00",
           "source_count": 1
         }
       ],
@@ -665,6 +671,10 @@
         {
           "at": "2026-12-21T10:37:24.205041+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-21T11:32:15.801459+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -707,6 +717,10 @@
         {
           "at": "2026-12-21T10:37:24.205041+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-21T11:32:15.801459+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -714,7 +728,7 @@
         "coverage_from": null,
         "search_query": "road uae sharjah crash",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -747,10 +761,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-21T01:32:15.453405+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-21T01:59:55.412234+00:00",
           "source_count": 1
         },
@@ -792,6 +802,10 @@
         },
         {
           "at": "2026-12-21T10:37:24.205041+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T11:32:15.801459+00:00",
           "source_count": 1
         }
       ],
@@ -802,118 +816,6 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
-      }
-    },
-    {
-      "id": "c00c1d0218e1",
-      "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
-      "summary": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles AP News",
-      "image": "",
-      "category": "Europe/UK",
-      "importance": "Major",
-      "background_only": false,
-      "score": 50.7,
-      "published_at": "2026-12-20T20:05:00+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "reported fatalities",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ?oc=5",
-          "published_at": "2026-12-20T20:05:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5",
-          "published_at": "2026-12-20T13:15:51+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ?oc=5",
-      "first_reported_at": "2026-12-20T13:15:51+00:00",
-      "update_count": 1,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-21T01:32:15.453405+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-21T01:59:55.412234+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-21T02:52:42.416065+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-21T03:47:13.020497+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-21T04:42:41.772182+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-21T05:37:12.385096+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-21T06:32:24.121439+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-21T07:27:19.883482+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-21T08:22:44.858780+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-21T08:47:03.604177+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-21T09:42:41.552590+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-21T10:37:24.205041+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "At least 15 killed in Ukraine’s Kyiv region as Russia intensifies attacks",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZGl2dEc3N1IyaHBuWF9vTjZPV2s4YnltNWNweldlZlR6RzJBUW5QR1gzTGhBX0dSR0FraU5mMzY2OGJxYnFmV1RyVFhhUW0yM1NKQXJ0aDNLcVk2STJQNWl0Q1Y0N25DMTBRY0N2XzIxd25WQ0dNUnIxYjRTeVRlVXJPTG82Y3VKYzZuX1hTZ29vaW45QkRLd2tnbHYyTm_SAaQBQVVfeXFMTTNMN2dTbWFtZERHLUQyNnloR1VrdDdOU2d4WHNQS21BalRPNTdXZmhOelNTZHFtYTJLUmludDQ3UlFvOHYzMV9HNUIzaTFkRENHWDRXZGlZVmRXT1l1Vy1rRjVoWUZSQnEtOVE2TVRsRE1WQTBvV2JiX3A0ci10d0NYOHVvYXlmcFk0NXFPcDRMWWFTUGNTbE5HajZUdUMyc0d3eFY?oc=5",
-            "published_at": "2026-11-23T08:00:00+00:00"
-          },
-          {
-            "title": "UK ambassador residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNmR6ekpaWEFNNndFRjRzdFdGSVJZM1lyT3E5TFVNekJubmcybU14Rm9vbTJKNHhTYy12MmJXb2k3a1A4U1NUZl9UYVpGcm5VMjNwSHBNUlRKZTh4bXRkcmlmd1Z5eUF3SVhldnpkcFhjSy1IN0tURTRpM3QzTDduWnBWeHk5VHBCTUlqdUllMTFlTEU1LVRtWFNUUm9xVFhxaGZ4M0JWNFh1dUNJdlV4UQ?oc=5",
-            "published_at": "2026-12-01T08:00:00+00:00"
-          },
-          {
-            "title": "Russia Says Ukraine Attacks Crimean Bridge Before Ceasefire",
-            "source": "Bloomberg",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQmRKb1VERnFkMHJqYzdyV2l6c2hueVlVaUJQd1JoY0psZGhQanhveFFfMEF6aDdzeUlwVFhqbzloUEtPLWg5bDRUc1VsUUFMXzM5R3pJQk1vLUROSGtqTF9mLXFwUHI2ZjhPQjZtVEJZUWpNVzlsQ2Q5Y290b0xRdEZTd2xpWVR2bGVPMi1LS1MtUVlpcEN3MHdmMEpmUTNyY3J1dXppN1hkWldGMHJDYzRnSWg?oc=5",
-            "published_at": "2026-12-18T06:49:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-11-23T08:00:00+00:00",
-        "search_query": "russia ukraine kyiv",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "matched"
       }
     },
     {
@@ -945,10 +847,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-21T01:32:15.453405+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-21T01:59:55.412234+00:00",
           "source_count": 1
         },
@@ -990,6 +888,10 @@
         },
         {
           "at": "2026-12-21T10:37:24.205041+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T11:32:15.801459+00:00",
           "source_count": 1
         }
       ],
@@ -1062,6 +964,10 @@
         {
           "at": "2026-12-21T10:37:24.205041+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-21T11:32:15.801459+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1101,10 +1007,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-21T01:32:15.453405+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-21T01:59:55.412234+00:00",
           "source_count": 1
@@ -1147,6 +1049,10 @@
         },
         {
           "at": "2026-12-21T10:37:24.205041+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T11:32:15.801459+00:00",
           "source_count": 1
         }
       ],
@@ -1206,6 +1112,10 @@
         {
           "at": "2026-12-21T10:37:24.205041+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-21T11:32:15.801459+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1248,6 +1158,10 @@
         {
           "at": "2026-12-21T10:37:24.205041+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-21T11:32:15.801459+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1255,8 +1169,119 @@
         "coverage_from": null,
         "search_query": "top democrats nvidia",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
+      }
+    },
+    {
+      "id": "c00c1d0218e1",
+      "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
+      "summary": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles AP News",
+      "image": "",
+      "category": "Europe/UK",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 45.1,
+      "published_at": "2026-12-20T20:05:00+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "reported fatalities"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ?oc=5",
+          "published_at": "2026-12-20T20:05:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ?oc=5",
+      "first_reported_at": "2026-12-20T13:15:51+00:00",
+      "update_count": 1,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-21T01:59:55.412234+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-21T02:52:42.416065+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-21T03:47:13.020497+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-21T04:42:41.772182+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-21T05:37:12.385096+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-21T06:32:24.121439+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-21T07:27:19.883482+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-21T08:22:44.858780+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-21T08:47:03.604177+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-21T09:42:41.552590+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-21T10:37:24.205041+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-21T11:32:15.801459+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "At least 15 killed in Ukraine’s Kyiv region as Russia intensifies attacks",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZGl2dEc3N1IyaHBuWF9vTjZPV2s4YnltNWNweldlZlR6RzJBUW5QR1gzTGhBX0dSR0FraU5mMzY2OGJxYnFmV1RyVFhhUW0yM1NKQXJ0aDNLcVk2STJQNWl0Q1Y0N25DMTBRY0N2XzIxd25WQ0dNUnIxYjRTeVRlVXJPTG82Y3VKYzZuX1hTZ29vaW45QkRLd2tnbHYyTm_SAaQBQVVfeXFMTTNMN2dTbWFtZERHLUQyNnloR1VrdDdOU2d4WHNQS21BalRPNTdXZmhOelNTZHFtYTJLUmludDQ3UlFvOHYzMV9HNUIzaTFkRENHWDRXZGlZVmRXT1l1Vy1rRjVoWUZSQnEtOVE2TVRsRE1WQTBvV2JiX3A0ci10d0NYOHVvYXlmcFk0NXFPcDRMWWFTUGNTbE5HajZUdUMyc0d3eFY?oc=5",
+            "published_at": "2026-11-23T08:00:00+00:00"
+          },
+          {
+            "title": "UK ambassador residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNmR6ekpaWEFNNndFRjRzdFdGSVJZM1lyT3E5TFVNekJubmcybU14Rm9vbTJKNHhTYy12MmJXb2k3a1A4U1NUZl9UYVpGcm5VMjNwSHBNUlRKZTh4bXRkcmlmd1Z5eUF3SVhldnpkcFhjSy1IN0tURTRpM3QzTDduWnBWeHk5VHBCTUlqdUllMTFlTEU1LVRtWFNUUm9xVFhxaGZ4M0JWNFh1dUNJdlV4UQ?oc=5",
+            "published_at": "2026-12-01T08:00:00+00:00"
+          },
+          {
+            "title": "Russia Says Ukraine Attacks Crimean Bridge Before Ceasefire",
+            "source": "Bloomberg",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQmRKb1VERnFkMHJqYzdyV2l6c2hueVlVaUJQd1JoY0psZGhQanhveFFfMEF6aDdzeUlwVFhqbzloUEtPLWg5bDRUc1VsUUFMXzM5R3pJQk1vLUROSGtqTF9mLXFwUHI2ZjhPQjZtVEJZUWpNVzlsQ2Q5Y290b0xRdEZTd2xpWVR2bGVPMi1LS1MtUVlpcEN3MHdmMEpmUTNyY3J1dXppN1hkWldGMHJDYzRnSWg?oc=5",
+            "published_at": "2026-12-18T06:49:00+00:00"
+          },
+          {
+            "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5",
+            "published_at": "2026-12-19T08:00:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-11-23T08:00:00+00:00",
+        "search_query": "russia ukraine kyiv",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
       }
     },
     {
@@ -1287,10 +1312,6 @@
       "update_count": 1,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-21T01:32:15.453405+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-21T01:59:55.412234+00:00",
           "source_count": 1
@@ -1333,6 +1354,10 @@
         },
         {
           "at": "2026-12-21T10:37:24.205041+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T11:32:15.801459+00:00",
           "source_count": 1
         }
       ],
@@ -1391,6 +1416,10 @@
         },
         {
           "at": "2026-12-21T10:37:24.205041+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T11:32:15.801459+00:00",
           "source_count": 1
         }
       ],
@@ -1452,6 +1481,10 @@
         {
           "at": "2026-12-21T10:37:24.205041+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-21T11:32:15.801459+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1466,7 +1499,7 @@
         "coverage_from": "2026-12-08T17:47:05+00:00",
         "search_query": "microsoft nadella ai",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "matched"
       }
     },
@@ -1479,7 +1512,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 40.2,
-      "published_at": "2026-12-21T10:10:34+00:00",
+      "published_at": "2026-12-21T10:36:42+00:00",
       "source_count": 2,
       "reasons": [
         "major transaction",
@@ -1489,7 +1522,7 @@
         {
           "name": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREtKNVpsOEZVMjdvTUpvZDU5cEFoY3lROHVaVGhZa01WTzB1VkZrNUJvOHViNkZOYVd1eGhrbHE4Vzk5MFJPM3JSVUhnZHZhMndBZi10T1BWSk0wd0wtUGhsN3ljRTNxemN2aXBfRVlUMEJ5bTNkTXVrczVyMVdyWjVCUGJEc21KM0VWS0NlWjZLV2ZyQ1N1NlNPY0YtY1FWalhwVFZmc1ZfVG9IT3Mtc3IyVklNZnlKRmlwTHZHZVpDUQ?oc=5",
-          "published_at": "2026-12-21T10:10:34+00:00",
+          "published_at": "2026-12-21T10:36:42+00:00",
           "paywalled": false
         },
         {
@@ -1501,11 +1534,15 @@
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREtKNVpsOEZVMjdvTUpvZDU5cEFoY3lROHVaVGhZa01WTzB1VkZrNUJvOHViNkZOYVd1eGhrbHE4Vzk5MFJPM3JSVUhnZHZhMndBZi10T1BWSk0wd0wtUGhsN3ljRTNxemN2aXBfRVlUMEJ5bTNkTXVrczVyMVdyWjVCUGJEc21KM0VWS0NlWjZLV2ZyQ1N1NlNPY0YtY1FWalhwVFZmc1ZfVG9IT3Mtc3IyVklNZnlKRmlwTHZHZVpDUQ?oc=5",
       "first_reported_at": "2026-12-21T10:10:34+00:00",
-      "update_count": 0,
-      "updated": false,
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-21T10:37:24.205041+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-21T11:32:15.801459+00:00",
           "source_count": 2
         }
       ],
@@ -1552,7 +1589,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 39.3,
-      "published_at": "2026-12-21T08:59:13+00:00",
+      "published_at": "2026-12-21T09:54:30+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -1562,7 +1599,7 @@
         {
           "name": "Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORXpFdTN6Rmp3alJyS3llYjdXTkNQc0xpd0dXVXo4S3ByTGY4OEZLUEJlWEtLS3FTTFhBSWpZT1Y5MGFKZUdGTmkxWmJtSUtWaERzVGpIMm53ZnExbGZKVTFUMjU1UzItT2V3OW9odWh4V0xfcVdrYzhablhkWS1saEZhYWxjM0RkN080MFhsRXRQUHNXT2U1SFRJUWprcUtwWk04R2xTOWNXek1vWGlJbHoxbw?oc=5",
-          "published_at": "2026-12-21T08:59:13+00:00",
+          "published_at": "2026-12-21T09:54:30+00:00",
           "paywalled": true
         },
         {
@@ -1574,8 +1611,8 @@
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORXpFdTN6Rmp3alJyS3llYjdXTkNQc0xpd0dXVXo4S3ByTGY4OEZLUEJlWEtLS3FTTFhBSWpZT1Y5MGFKZUdGTmkxWmJtSUtWaERzVGpIMm53ZnExbGZKVTFUMjU1UzItT2V3OW9odWh4V0xfcVdrYzhablhkWS1saEZhYWxjM0RkN080MFhsRXRQUHNXT2U1SFRJUWprcUtwWk04R2xTOWNXek1vWGlJbHoxbw?oc=5",
       "first_reported_at": "2026-12-21T06:10:21+00:00",
-      "update_count": 2,
-      "updated": false,
+      "update_count": 3,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-21T06:32:24.121439+00:00",
@@ -1600,6 +1637,10 @@
         {
           "at": "2026-12-21T10:37:24.205041+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-21T11:32:15.801459+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1607,7 +1648,7 @@
         "coverage_from": null,
         "search_query": "malaysia barisan nasional",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -1651,6 +1692,10 @@
         },
         {
           "at": "2026-12-21T10:37:24.205041+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-21T11:32:15.801459+00:00",
           "source_count": 2
         }
       ],
@@ -1711,10 +1756,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-21T01:32:15.453405+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-21T01:59:55.412234+00:00",
           "source_count": 1
         },
@@ -1756,6 +1797,10 @@
         },
         {
           "at": "2026-12-21T10:37:24.205041+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T11:32:15.801459+00:00",
           "source_count": 1
         }
       ],
@@ -1804,10 +1849,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-21T01:32:15.453405+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-21T01:59:55.412234+00:00",
           "source_count": 1
         },
@@ -1849,6 +1890,10 @@
         },
         {
           "at": "2026-12-21T10:37:24.205041+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-21T11:32:15.801459+00:00",
           "source_count": 1
         }
       ],
@@ -1919,6 +1964,18 @@
       "published_at": "2026-12-18T10:35:52+00:00"
     },
     {
+      "title": "Serbia mourns as factory explosions death toll rises to 13",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
+      "published_at": "2026-12-13T12:25:50+00:00"
+    },
+    {
+      "title": "Death toll from Serbia’s explosives factory blasts rises to 16",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN0JRTl9TYjlSOUdmLXp0Nmd6N2gyVnpXcllCbndyR3RlRmVtZmhJM3lHS2VWNzlIdURlNkZQVXJWX0lPaTRMajJ5SkVyUjJGQmd1NERiQ2YzZnJFcTlhR0xFMjltTXRhNExFSEV0RFNTaUNMcnY1Z2M4eFFnSVl3OXF5MEJkYkRnR2dFaHAzVXNRRlVsRG1EN1BJQy1fQk9kRF9tdm0zNnNFZ2lORGhB?oc=5",
+      "published_at": "2026-12-18T15:21:00+00:00"
+    },
+    {
       "title": "At least 15 killed in Ukraine’s Kyiv region as Russia intensifies attacks",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZGl2dEc3N1IyaHBuWF9vTjZPV2s4YnltNWNweldlZlR6RzJBUW5QR1gzTGhBX0dSR0FraU5mMzY2OGJxYnFmV1RyVFhhUW0yM1NKQXJ0aDNLcVk2STJQNWl0Q1Y0N25DMTBRY0N2XzIxd25WQ0dNUnIxYjRTeVRlVXJPTG82Y3VKYzZuX1hTZ29vaW45QkRLd2tnbHYyTm_SAaQBQVVfeXFMTTNMN2dTbWFtZERHLUQyNnloR1VrdDdOU2d4WHNQS21BalRPNTdXZmhOelNTZHFtYTJLUmludDQ3UlFvOHYzMV9HNUIzaTFkRENHWDRXZGlZVmRXT1l1Vy1rRjVoWUZSQnEtOVE2TVRsRE1WQTBvV2JiX3A0ci10d0NYOHVvYXlmcFk0NXFPcDRMWWFTUGNTbE5HajZUdUMyc0d3eFY?oc=5",
@@ -1937,16 +1994,10 @@
       "published_at": "2026-12-18T06:49:00+00:00"
     },
     {
-      "title": "Serbia mourns as factory explosions death toll rises to 13",
+      "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
-      "published_at": "2026-12-13T12:25:50+00:00"
-    },
-    {
-      "title": "Death toll from Serbia’s explosives factory blasts rises to 16",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN0JRTl9TYjlSOUdmLXp0Nmd6N2gyVnpXcllCbndyR3RlRmVtZmhJM3lHS2VWNzlIdURlNkZQVXJWX0lPaTRMajJ5SkVyUjJGQmd1NERiQ2YzZnJFcTlhR0xFMjltTXRhNExFSEV0RFNTaUNMcnY1Z2M4eFFnSVl3OXF5MEJkYkRnR2dFaHAzVXNRRlVsRG1EN1BJQy1fQk9kRF9tdm0zNnNFZ2lORGhB?oc=5",
-      "published_at": "2026-12-18T15:21:00+00:00"
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5",
+      "published_at": "2026-12-19T08:00:00+00:00"
     },
     {
       "title": "World on borrowed time with AI safety, Microsoft warns",
@@ -2003,22 +2054,22 @@
       "published_at": "2026-12-14T14:05:54+00:00"
     },
     {
+      "title": "Imperial Brands mulling sweetened $38 billion takeover bid",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREtKNVpsOEZVMjdvTUpvZDU5cEFoY3lROHVaVGhZa01WTzB1VkZrNUJvOHViNkZOYVd1eGhrbHE4Vzk5MFJPM3JSVUhnZHZhMndBZi10T1BWSk0wd0wtUGhsN3ljRTNxemN2aXBfRVlUMEJ5bTNkTXVrczVyMVdyWjVCUGJEc21KM0VWS0NlWjZLV2ZyQ1N1NlNPY0YtY1FWalhwVFZmc1ZfVG9IT3Mtc3IyVklNZnlKRmlwTHZHZVpDUQ?oc=5",
+      "published_at": "2026-12-21T10:36:42+00:00"
+    },
+    {
       "title": "Road crash in UAE’s Sharjah kills 12",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/21/road-crash-in-uaes-sharjah-kills-12?traffic_source=rss",
       "published_at": "2026-12-21T10:11:01+00:00"
     },
     {
-      "title": "Imperial Brands mulling sweetened $38 billion takeover bid",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREtKNVpsOEZVMjdvTUpvZDU5cEFoY3lROHVaVGhZa01WTzB1VkZrNUJvOHViNkZOYVd1eGhrbHE4Vzk5MFJPM3JSVUhnZHZhMndBZi10T1BWSk0wd0wtUGhsN3ljRTNxemN2aXBfRVlUMEJ5bTNkTXVrczVyMVdyWjVCUGJEc21KM0VWS0NlWjZLV2ZyQ1N1NlNPY0YtY1FWalhwVFZmc1ZfVG9IT3Mtc3IyVklNZnlKRmlwTHZHZVpDUQ?oc=5",
-      "published_at": "2026-12-21T10:10:34+00:00"
-    },
-    {
       "title": "Malaysia’s Barisan Nasional Pulls Support for Anwar Government",
       "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORXpFdTN6Rmp3alJyS3llYjdXTkNQc0xpd0dXVXo4S3ByTGY4OEZLUEJlWEtLS3FTTFhBSWpZT1Y5MGFKZUdGTmkxWmJtSUtWaERzVGpIMm53ZnExbGZKVTFUMjU1UzItT2V3OW9odWh4V0xfcVdrYzhablhkWS1saEZhYWxjM0RkN080MFhsRXRQUHNXT2U1SFRJUWprcUtwWk04R2xTOWNXek1vWGlJbHoxbw?oc=5",
-      "published_at": "2026-12-21T08:59:13+00:00"
+      "published_at": "2026-12-21T09:54:30+00:00"
     },
     {
       "title": "Key bloc in Malaysia's ruling alliance pulls support from PM Anwar",
@@ -4857,59 +4908,62 @@
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-01T13:46:27+00:00"
-    },
-    {
-      "title": "More than 100 killed after boat carrying migrants capsizes off Mauritania",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania?traffic_source=rss",
-      "published_at": "2026-12-01T13:41:44+00:00"
     }
   ],
   "context_checks": {
     "54475ce88ccd": {
       "version": 4,
       "query": "malaysia barisan nasional",
-      "at": "2026-12-21T10:37:24.205041+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
-    },
-    "ffd7247bff21": {
-      "version": 4,
-      "query": "microsoft nadella ai",
-      "at": "2026-12-21T10:37:24.205041+00:00",
+      "at": "2026-12-21T11:32:15.801459+00:00",
       "stage": 3,
       "matched": false,
       "exhausted": false,
       "searched_days": 365
     },
+    "ffd7247bff21": {
+      "version": 4,
+      "query": "microsoft nadella ai",
+      "at": "2026-12-21T11:32:15.801459+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
     "b5e08135fd80": {
       "version": 4,
       "query": "indiana measles reported",
-      "at": "2026-12-21T10:37:24.205041+00:00",
-      "stage": 1,
+      "at": "2026-12-21T11:32:15.801459+00:00",
+      "stage": 2,
       "matched": false,
       "exhausted": false,
-      "searched_days": 30
+      "searched_days": 180
     },
     "fa6608209e63": {
       "version": 4,
       "query": "road uae sharjah crash",
-      "at": "2026-12-21T10:37:24.205041+00:00",
-      "stage": 1,
+      "at": "2026-12-21T11:32:15.801459+00:00",
+      "stage": 2,
       "matched": false,
       "exhausted": false,
-      "searched_days": 30
+      "searched_days": 180
     },
     "68d6d3f6087b": {
       "version": 4,
       "query": "top democrats nvidia",
-      "at": "2026-12-21T10:37:24.205041+00:00",
-      "stage": 1,
+      "at": "2026-12-21T11:32:15.801459+00:00",
+      "stage": 2,
       "matched": false,
       "exhausted": false,
-      "searched_days": 30
+      "searched_days": 180
+    },
+    "e8e18b195052": {
+      "version": 4,
+      "query": "second google ai resignation",
+      "at": "2026-12-21T11:32:15.801459+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
     },
     "27e1561749e0": {
       "version": 4,
@@ -5212,15 +5266,6 @@
       "version": 4,
       "query": "india explosion coalmine",
       "at": "2026-12-20T12:28:04.720075+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "e8e18b195052": {
-      "version": 4,
-      "query": "second google ai resignation",
-      "at": "2026-12-20T10:37:29.494036+00:00",
       "stage": 3,
       "matched": false,
       "exhausted": true,
