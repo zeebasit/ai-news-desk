@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:42:18.701863+00:00",
+  "generated_at": "2026-12-22T17:37:25.341833+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -10,13 +10,13 @@
       "category": "Europe/UK",
       "importance": "Major",
       "background_only": false,
-      "score": 77.9,
+      "score": 73.5,
       "published_at": "2026-12-22T13:11:28+00:00",
-      "source_count": 4,
+      "source_count": 3,
       "reasons": [
         "reported fatalities",
         "significant accident with human impact",
-        "4 trusted sources",
+        "3 trusted sources",
         "rapid cross-source coverage"
       ],
       "sources": [
@@ -24,12 +24,6 @@
           "name": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTEFJN3dScEZRTVQ4eHU1XzNEMGx1Z1A1TTFwOUxuMUhVR3kyNVBIUzQ4Z3FpWVlHQ1pNakVFUWZfc1NVcDRUaEQ4Y1NzTHhxUmN1UWE0SVBtM2FJc01Ba1AzVklxOVB0blNVYVhhNWgtc1l3TlBMUzBhT1dXazR5dmYtSXNtVFExcVpJYmE1WHVCQXNaR0hDMzZ5OGJubEtwTkJiWG9TbGFxak0yR2ZVaGY4cVgwSkgzQXc?oc=5",
           "published_at": "2026-12-22T10:45:42+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ3hLdlJuOWtJdWMyX01wTEQtZXVVUlptZm90eWxNTm9ENE1KSmJsdjV5dWQ4X1V4T3pZZ2hTLUQtd2xtYngtbjlOZktHbGdhc0xrWWRHWXpsaU81cUJBM2ppRkxJbWlESVh0Z0c3TldFd242c0RCM0JvX2pXVUlsUjIzblZIYld6UG1fNkxVR2xfSUhqQm5VcGFKQU43VkEtRDM3Mg?oc=5",
-          "published_at": "2026-12-22T10:12:00+00:00",
           "paywalled": false
         },
         {
@@ -48,7 +42,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Ya2ZJME1SdGd1SUxiUGpjX2w1RVowNHc4ZnRNN1FnMk5LcUJvWVVqbVFlOVVvdERoeHZvWnV4LUZDMVlGZzgtSHU2ZVdUdGRWdkZ1eFUzVUlTa0k?oc=5",
       "first_reported_at": "2026-12-22T12:58:29+00:00",
       "update_count": 3,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-22T13:27:18.778671+00:00",
@@ -69,6 +63,10 @@
         {
           "at": "2026-12-22T16:42:18.701863+00:00",
           "source_count": 4
+        },
+        {
+          "at": "2026-12-22T17:37:25.341833+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -85,6 +83,60 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "matched"
+      }
+    },
+    {
+      "id": "bd049627ee0f",
+      "title": "Houthis and Yemen government trade blame after strike kills 17",
+      "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b897/live/9c697230-fe24-11f1-857b-116d6e26972c.jpg",
+      "category": "Middle East",
+      "importance": "Major",
+      "background_only": false,
+      "score": 68.8,
+      "published_at": "2026-12-22T17:11:51+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "reported fatalities",
+        "mass-casualty attack",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdVFmelZ2Z25RMUd3U2wtTFhfZTB6TFI5YlAzQnh4MDZiRk1XNjNqclkzNlhhY1Exb0JLMXB0azJvSndLMFRZc0ZabkkzQVY1V21lTTRCZXNyZlFNaEFGSXBLMElfYkZnWlo2Y1dMVEFsdVpFdThGUXNpdDhleFR2ZklfWmpPbjh6S2M4RHJ4Q0VDV1gwX1lRdTJ6LW1FaUJuQzZQWkhNMzlGRk82RW9lMm9CLUl4aElQNHVrMW9JLTNIZVFt?oc=5",
+          "published_at": "2026-12-22T16:14:54+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-22T17:11:51+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+      "first_reported_at": "2026-12-22T15:22:32+00:00",
+      "update_count": 1,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-12-22T16:42:18.701863+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-22T17:37:25.341833+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "houthis yemen strike",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
       }
     },
     {
@@ -136,6 +188,10 @@
       "coverage_history": [
         {
           "at": "2026-12-22T16:42:18.701863+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-22T17:37:25.341833+00:00",
           "source_count": 4
         }
       ],
@@ -190,6 +246,10 @@
         {
           "at": "2026-12-22T16:42:18.701863+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-22T17:37:25.341833+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -197,83 +257,8 @@
         "coverage_from": null,
         "search_query": "us saudi arabia",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
-      }
-    },
-    {
-      "id": "083f0c3efd7a",
-      "title": "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
-      "summary": "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi AP News",
-      "image": "",
-      "category": "Middle East",
-      "importance": "Major",
-      "background_only": false,
-      "score": 58.1,
-      "published_at": "2026-12-22T15:16:00+00:00",
-      "source_count": 3,
-      "reasons": [
-        "high-impact event",
-        "reported fatalities",
-        "3 trusted sources",
-        "rapid cross-source coverage"
-      ],
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-22T12:47:13+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObXQtSEpBYkt2M2djQ1BIWnVvWEFHQUtHNXNBdnZqVU1HdXJtb0k2RlRCeUZVSVVraUp5M1ZWMHVkbEtYbTlNVWdMampDWFd0c3V2bmRvS29aRloyQ2h5VTdlMmxyaTBUUHp3eTJMVWtLemNNck02eDhDZ2lZWl8xQVZlcXdRaGttT1hrTnlKVWpMYW9kRmFoZzVXai1jTksxd3pmM3ln?oc=5",
-          "published_at": "2026-12-22T15:16:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUU1raUN1UkdpN1Z3ZGZZNTdaTG83NWtTRE1mSFVQMW1nNlhjWjhlTVJoSUdZU21ZeWI1Z21ZM1VubkpCc0Vqd1ZfTnRYVDdYZ3hVLVlFUjBDR1p4Q1IzUWNpdlFRVU14OXNZVDE1MEJZYXluemExMVpfeng0MFdWUkFyVW1kaGFBakM3SWY5ald1SF9OdHF3U212aTgzNkE2eWxXajZDNWp3ZDdfREFtONIBtgFBVV95cUxNR2xSUldWT0pLdlRaX1ZHXzZKOWFNZkJwR2k4cjVDN0lRSHdISFJ6c3dxYW1BMHNOZUQ3Vlc2c3hPQXQtOHh4ODRCcjZ1X2NNcnFUYnE2ckFiMkl3ZHpzQ2lyNmtvM1kyMmVyVGNpWVZkMDhsa0daQXNKamRwUEZmcWYxSGZvOGFjaUUtM2NKd0l6SFNQRVNJZHpVTW9rVlBnUVQ2Q2ZhWlV6cE9lUldPMlJ4V0Nndw?oc=5",
-          "published_at": "2026-12-22T10:57:34+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObXQtSEpBYkt2M2djQ1BIWnVvWEFHQUtHNXNBdnZqVU1HdXJtb0k2RlRCeUZVSVVraUp5M1ZWMHVkbEtYbTlNVWdMampDWFd0c3V2bmRvS29aRloyQ2h5VTdlMmxyaTBUUHp3eTJMVWtLemNNck02eDhDZ2lZWl8xQVZlcXdRaGttT1hrTnlKVWpMYW9kRmFoZzVXai1jTksxd3pmM3ln?oc=5",
-      "first_reported_at": "2026-12-22T15:16:00+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-22T16:42:18.701863+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Iran war updates: Iraq condemns drone strike that killed four",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbG40bEc2MTFzX1lMUGJCZmMtaFZDWXdhdzZtdk83Ym9NUGVrb245RTRMN19RZURlbGJ0QjRFZ2E4NWVRSWRiS0dXcWtxX2dxZW9MZlhzcHlyMHhTaGh0dXBkZ2h2b3o0Yy1hTy1YdGViQVprdlB2eFh4TV9KOUsxRnl6Q0tJSTFTcVhHelc4eFJCQWtBNWVXOG5NbFpiS3U4Wm1EVzFISWE1bEhiUWw0dUZRMmtKWmJ1WWJqOFZ1R1HSAcYBQVVfeXFMUEFmOXkxV0FneVpRMXhIUEowczhyZFdTLUplVU55NFdFRC0zVER2U25IekZKUENNZXl0QU8xbVJiMUx6d015UkxFdTg2ZXhSQ0J1STFueWNxcHl1elN0d0NSc0NfRHhibEZFZHNUeTdMdmZlTUVVRktoSThRbnI5YTdJOG9HcXVRNUVPZzM0NDZDeDBEMVAwS2NfVUlNMFJvR0hfZ1ExTDZvTUFKY3BHaEhSbEEzTm1lWDNGUE00dWJ2TW5yNGNB?oc=5",
-            "published_at": "2026-12-21T08:10:18+00:00"
-          },
-          {
-            "title": "Iraq orders probe after drone strike kills Iraqi fighter and 3 Iranians",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTHVHWXFZTkRmcTBZUUg5b0JvY05abVBub1NuS0pqLWs4dno3ejBPanNPSWxmd004X1BRdkJJbFNFaTRWXzBVWEFZTXFYdk9OS0pfTlNlb1VEOGNUc0xCbUFVZXU5Slp2NllQYWw5QXN2bi01cEpNNkR4RUxxNmhCQUpEX19hRnNwd0VxQWRBV0YyRXRqXzJQay1sTGJiWDJaZWhISTY0MWNVWW5Z0gGyAUFVX3lxTFBnOHFJV3V1ZU40d1hJQ2lWSUFqRTU5UnV2SURTVkpQeEc1YnFQc0FJcEVXT2RZQjRLb2IzeFVHNkcyYTdKZ1Fhd3l3QWc4MmVvc09EOHZfY1NVVGxWZnU1eDk4WlUyNmZHTmQxYTlBQ0tBMlJQaXI4ckZWckE4Y0djRHRBdVg4RDlQOUVXV0RiN3J1NW1aUmU3MVNEOE9PbzE0cG5Sem9LLUtqNEIyYWxadHc?oc=5",
-            "published_at": "2026-12-21T23:38:01+00:00"
-          },
-          {
-            "title": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEh0Z3ZPaTFNSUtxVnBONmN5aGgtclRoQUhac0J6dGxGSlM5NmtXbHVIa3M0RzRNSFRReUd0eGpVWlVsempiTXl2NjgwQ1dvU1hXUnZEODNTWk9oQ2x2RDRxVW9vVUNqenBaZlN3TVhoT3dkNnRlZjVzZkVaTHBwaTJuVDRfX3h4ODN4Wm5ERXV4RC1xNENqMERvYzJDSkFmZVBxQlUtNjk?oc=5",
-            "published_at": "2026-12-22T07:20:54+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-21T08:10:18+00:00",
-        "search_query": "iran us iraq strike",
-        "search_days": 730,
-        "searched_days": null,
-        "search_status": "matched"
       }
     },
     {
@@ -317,10 +302,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-22T07:42:26.375087+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-22T07:56:39.603874+00:00",
           "source_count": 3
         },
@@ -363,6 +344,10 @@
         {
           "at": "2026-12-22T16:42:18.701863+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-22T17:37:25.341833+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -370,7 +355,7 @@
         "coverage_from": null,
         "search_query": "google ai safety",
         "search_days": 730,
-        "searched_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -403,10 +388,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-22T07:42:26.375087+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-22T07:56:39.603874+00:00",
           "source_count": 3
         },
@@ -449,6 +430,10 @@
         {
           "at": "2026-12-22T16:42:18.701863+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-22T17:37:25.341833+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -463,7 +448,7 @@
         "coverage_from": "2026-12-19T19:26:00+00:00",
         "search_query": "google ai resignation safety",
         "search_days": 730,
-        "searched_days": 730,
+        "searched_days": 30,
         "search_status": "matched"
       }
     },
@@ -496,10 +481,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-22T07:42:26.375087+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-22T07:56:39.603874+00:00",
           "source_count": 1
         },
@@ -541,6 +522,10 @@
         },
         {
           "at": "2026-12-22T16:42:18.701863+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-22T17:37:25.341833+00:00",
           "source_count": 1
         }
       ],
@@ -582,10 +567,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-22T07:42:26.375087+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-22T07:56:39.603874+00:00",
           "source_count": 1
         },
@@ -627,6 +608,10 @@
         },
         {
           "at": "2026-12-22T16:42:18.701863+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-22T17:37:25.341833+00:00",
           "source_count": 1
         }
       ],
@@ -668,10 +653,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-22T07:42:26.375087+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-22T07:56:39.603874+00:00",
           "source_count": 1
         },
@@ -714,6 +695,10 @@
         {
           "at": "2026-12-22T16:42:18.701863+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-22T17:37:25.341833+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -728,7 +713,7 @@
         "coverage_from": "2026-12-18T13:52:00+00:00",
         "search_query": "gm tomahawk raytheon",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "matched"
       }
     },
@@ -767,10 +752,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-22T07:42:26.375087+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-22T07:56:39.603874+00:00",
           "source_count": 1
         },
@@ -813,6 +794,10 @@
         {
           "at": "2026-12-22T16:42:18.701863+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-22T17:37:25.341833+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -827,7 +812,7 @@
         "coverage_from": "2026-12-18T13:52:00+00:00",
         "search_query": "raytheon partners gm",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "matched"
       }
     },
@@ -870,6 +855,10 @@
         {
           "at": "2026-12-22T16:42:18.701863+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-22T17:37:25.341833+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -877,7 +866,7 @@
         "coverage_from": null,
         "search_query": "procurement samp ng framework",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -911,6 +900,10 @@
       "coverage_history": [
         {
           "at": "2026-12-22T16:42:18.701863+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-22T17:37:25.341833+00:00",
           "source_count": 1
         }
       ],
@@ -959,10 +952,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-22T07:42:26.375087+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-22T07:56:39.603874+00:00",
           "source_count": 1
         },
@@ -1004,6 +993,10 @@
         },
         {
           "at": "2026-12-22T16:42:18.701863+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-22T17:37:25.341833+00:00",
           "source_count": 1
         }
       ],
@@ -1017,6 +1010,78 @@
       }
     },
     {
+      "id": "083f0c3efd7a",
+      "title": "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
+      "summary": "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi AP News",
+      "image": "",
+      "category": "Middle East",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 45.5,
+      "published_at": "2026-12-22T15:16:00+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "reported fatalities",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-22T12:47:13+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObXQtSEpBYkt2M2djQ1BIWnVvWEFHQUtHNXNBdnZqVU1HdXJtb0k2RlRCeUZVSVVraUp5M1ZWMHVkbEtYbTlNVWdMampDWFd0c3V2bmRvS29aRloyQ2h5VTdlMmxyaTBUUHp3eTJMVWtLemNNck02eDhDZ2lZWl8xQVZlcXdRaGttT1hrTnlKVWpMYW9kRmFoZzVXai1jTksxd3pmM3ln?oc=5",
+          "published_at": "2026-12-22T15:16:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObXQtSEpBYkt2M2djQ1BIWnVvWEFHQUtHNXNBdnZqVU1HdXJtb0k2RlRCeUZVSVVraUp5M1ZWMHVkbEtYbTlNVWdMampDWFd0c3V2bmRvS29aRloyQ2h5VTdlMmxyaTBUUHp3eTJMVWtLemNNck02eDhDZ2lZWl8xQVZlcXdRaGttT1hrTnlKVWpMYW9kRmFoZzVXai1jTksxd3pmM3ln?oc=5",
+      "first_reported_at": "2026-12-22T15:16:00+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-22T16:42:18.701863+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-22T17:37:25.341833+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Iran war updates: Iraq condemns drone strike that killed four",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbG40bEc2MTFzX1lMUGJCZmMtaFZDWXdhdzZtdk83Ym9NUGVrb245RTRMN19RZURlbGJ0QjRFZ2E4NWVRSWRiS0dXcWtxX2dxZW9MZlhzcHlyMHhTaGh0dXBkZ2h2b3o0Yy1hTy1YdGViQVprdlB2eFh4TV9KOUsxRnl6Q0tJSTFTcVhHelc4eFJCQWtBNWVXOG5NbFpiS3U4Wm1EVzFISWE1bEhiUWw0dUZRMmtKWmJ1WWJqOFZ1R1HSAcYBQVVfeXFMUEFmOXkxV0FneVpRMXhIUEowczhyZFdTLUplVU55NFdFRC0zVER2U25IekZKUENNZXl0QU8xbVJiMUx6d015UkxFdTg2ZXhSQ0J1STFueWNxcHl1elN0d0NSc0NfRHhibEZFZHNUeTdMdmZlTUVVRktoSThRbnI5YTdJOG9HcXVRNUVPZzM0NDZDeDBEMVAwS2NfVUlNMFJvR0hfZ1ExTDZvTUFKY3BHaEhSbEEzTm1lWDNGUE00dWJ2TW5yNGNB?oc=5",
+            "published_at": "2026-12-21T08:10:18+00:00"
+          },
+          {
+            "title": "Iraq orders probe after drone strike kills Iraqi fighter and 3 Iranians",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTHVHWXFZTkRmcTBZUUg5b0JvY05abVBub1NuS0pqLWs4dno3ejBPanNPSWxmd004X1BRdkJJbFNFaTRWXzBVWEFZTXFYdk9OS0pfTlNlb1VEOGNUc0xCbUFVZXU5Slp2NllQYWw5QXN2bi01cEpNNkR4RUxxNmhCQUpEX19hRnNwd0VxQWRBV0YyRXRqXzJQay1sTGJiWDJaZWhISTY0MWNVWW5Z0gGyAUFVX3lxTFBnOHFJV3V1ZU40d1hJQ2lWSUFqRTU5UnV2SURTVkpQeEc1YnFQc0FJcEVXT2RZQjRLb2IzeFVHNkcyYTdKZ1Fhd3l3QWc4MmVvc09EOHZfY1NVVGxWZnU1eDk4WlUyNmZHTmQxYTlBQ0tBMlJQaXI4ckZWckE4Y0djRHRBdVg4RDlQOUVXV0RiN3J1NW1aUmU3MVNEOE9PbzE0cG5Sem9LLUtqNEIyYWxadHc?oc=5",
+            "published_at": "2026-12-21T23:38:01+00:00"
+          },
+          {
+            "title": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEh0Z3ZPaTFNSUtxVnBONmN5aGgtclRoQUhac0J6dGxGSlM5NmtXbHVIa3M0RzRNSFRReUd0eGpVWlVsempiTXl2NjgwQ1dvU1hXUnZEODNTWk9oQ2x2RDRxVW9vVUNqenBaZlN3TVhoT3dkNnRlZjVzZkVaTHBwaTJuVDRfX3h4ODN4Wm5ERXV4RC1xNENqMERvYzJDSkFmZVBxQlUtNjk?oc=5",
+            "published_at": "2026-12-22T07:20:54+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-21T08:10:18+00:00",
+        "search_query": "iran us iraq strike",
+        "search_days": 730,
+        "searched_days": null,
+        "search_status": "matched"
+      }
+    },
+    {
       "id": "c00c1d0218e1",
       "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
       "summary": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles AP News",
@@ -1025,7 +1090,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 45.1,
-      "published_at": "2026-12-20T10:50:28+00:00",
+      "published_at": "2026-12-20T20:05:00+00:00",
       "source_count": 1,
       "reasons": [
         "high-impact event",
@@ -1035,19 +1100,15 @@
         {
           "name": "AP News",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ?oc=5",
-          "published_at": "2026-12-20T10:50:28+00:00",
+          "published_at": "2026-12-20T20:05:00+00:00",
           "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ?oc=5",
       "first_reported_at": "2026-12-20T13:15:51+00:00",
-      "update_count": 7,
-      "updated": false,
+      "update_count": 8,
+      "updated": true,
       "coverage_history": [
-        {
-          "at": "2026-12-22T07:42:26.375087+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-22T07:56:39.603874+00:00",
           "source_count": 1
@@ -1090,6 +1151,10 @@
         },
         {
           "at": "2026-12-22T16:42:18.701863+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-22T17:37:25.341833+00:00",
           "source_count": 1
         }
       ],
@@ -1128,48 +1193,6 @@
       }
     },
     {
-      "id": "bd049627ee0f",
-      "title": "Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame",
-      "summary": "Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame Reuters",
-      "image": "",
-      "category": "Middle East",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 43.8,
-      "published_at": "2026-12-22T15:22:32+00:00",
-      "source_count": 1,
-      "reasons": [
-        "reported fatalities",
-        "mass-casualty attack"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdVFmelZ2Z25RMUd3U2wtTFhfZTB6TFI5YlAzQnh4MDZiRk1XNjNqclkzNlhhY1Exb0JLMXB0azJvSndLMFRZc0ZabkkzQVY1V21lTTRCZXNyZlFNaEFGSXBLMElfYkZnWlo2Y1dMVEFsdVpFdThGUXNpdDhleFR2ZklfWmpPbjh6S2M4RHJ4Q0VDV1gwX1lRdTJ6LW1FaUJuQzZQWkhNMzlGRk82RW9lMm9CLUl4aElQNHVrMW9JLTNIZVFt?oc=5",
-          "published_at": "2026-12-22T15:22:32+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdVFmelZ2Z25RMUd3U2wtTFhfZTB6TFI5YlAzQnh4MDZiRk1XNjNqclkzNlhhY1Exb0JLMXB0azJvSndLMFRZc0ZabkkzQVY1V21lTTRCZXNyZlFNaEFGSXBLMElfYkZnWlo2Y1dMVEFsdVpFdThGUXNpdDhleFR2ZklfWmpPbjh6S2M4RHJ4Q0VDV1gwX1lRdTJ6LW1FaUJuQzZQWkhNMzlGRk82RW9lMm9CLUl4aElQNHVrMW9JLTNIZVFt?oc=5",
-      "first_reported_at": "2026-12-22T15:22:32+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-22T16:42:18.701863+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "attack sanaa houthis",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "searched"
-      }
-    },
-    {
       "id": "f752a31d2af6",
       "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
       "summary": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
@@ -1197,10 +1220,6 @@
       "update_count": 1,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-22T07:42:26.375087+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-22T07:56:39.603874+00:00",
           "source_count": 1
@@ -1244,6 +1263,10 @@
         {
           "at": "2026-12-22T16:42:18.701863+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-22T17:37:25.341833+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1264,7 +1287,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 39.6,
-      "published_at": "2026-12-22T11:55:25+00:00",
+      "published_at": "2026-12-22T14:57:37+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -1286,8 +1309,8 @@
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdExlOHM3YzE4SHZnbUVTT184d1FXNTJ3Y0ppVkRDS281NlRXTGNCVXEyYU52Tm9IZnNmQ1AxNnRKeGNuN2RnalFBTS1VT0ZtMFJ1WU9sYnRPVndKSnZ5c0xELXN6LXpOelhILVlIRFBSaWl3eERBTUMxU1dnZDNtSE11b19EYmI4T0dDcnc3d0hxZF9nUWk4T0NEeFoxSldrdDNGMjNtTXRaS19qbF8wVGtDM2NqWjNF?oc=5",
       "first_reported_at": "2026-12-22T11:55:25+00:00",
-      "update_count": 1,
-      "updated": false,
+      "update_count": 2,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-22T12:32:28.533567+00:00",
@@ -1311,6 +1334,10 @@
         },
         {
           "at": "2026-12-22T16:42:18.701863+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-22T17:37:25.341833+00:00",
           "source_count": 2
         }
       ],
@@ -1358,10 +1385,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-22T07:42:26.375087+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-22T07:56:39.603874+00:00",
           "source_count": 2
         },
@@ -1403,6 +1426,10 @@
         },
         {
           "at": "2026-12-22T16:42:18.701863+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-22T17:37:25.341833+00:00",
           "source_count": 2
         }
       ],
@@ -1433,135 +1460,6 @@
         "searched_days": 30,
         "search_status": "matched"
       }
-    },
-    {
-      "id": "9d122d595e51",
-      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg",
-      "category": "Middle East",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 38.2,
-      "published_at": "2026-12-22T14:08:18+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5",
-          "published_at": "2026-12-22T14:08:18+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-22T14:07:48+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "first_reported_at": "2026-12-22T06:49:53+00:00",
-      "update_count": 4,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-22T07:42:26.375087+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-22T07:56:39.603874+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-22T08:52:33.549578+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-22T09:47:32.215439+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-22T10:42:45.956596+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-22T11:37:23.450550+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-22T12:32:28.533567+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-22T13:27:18.778671+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-22T14:22:36.823853+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-22T15:17:23.584811+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-22T15:49:30.610762+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-22T16:42:18.701863+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Trump to meet Israel's Eisenkot at Mar-a-Lago as he weighs Iran strikes",
-            "source": "Axios",
-            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lSjQtZ21OQnNyNEsyS3ZDaFVRbW9tVnRzUzF0UndYWjlRY3FGUWhXTEFuMjM5LUNZWFM0NVVhUGI4OEZfbE9UQkVDaW9za0pMdHlBbGZ0WlFvWUlEOWVmTjlZRWRZZ3hqZnFtdV9rZGZ4ZDdveVdzUFdR?oc=5",
-            "published_at": "2026-12-13T08:00:00+00:00"
-          },
-          {
-            "title": "Israel's Eisenkot expected to meet Trump in Florida this month, officials say",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZHZRajF3eml6QUxuZ2szcXRYUGFud0lLcVRyXzdUZXZ3NVVqOWFaelhRRkVVV29qTXJ2b1ZPd2tESDdCZXlnTWlwUEZlRUdtVy1OWHRQRXF0V2NsWFZCS3I4MFIxV1YyVDFPYjR1QmJxWVdGUzA4QlFwMXFqdzNrZS10Q1V1UHBGeW03NGZxYjM0YUV6S3hEQ3BtY0gtMk1uTG83SkNveWdHTTlYUkkzWDljb0M?oc=5",
-            "published_at": "2026-12-13T08:00:00+00:00"
-          },
-          {
-            "title": "Israel’s Eisenkot Plans to Visit Trump in Florida This Month",
-            "source": "Bloomberg.com",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZmh4OW9JYUd4cUtnTUxXNVNuUTRBVmNnXzBwLWJLNzVLdW5yZ3NwTmtDekJoZVRGMmd5bkdPbnh5NW5PMkc5a0psUl9PcDV5WFVBNlRtcDJEUzRsRHVhbUpLTW42dlhyNjZPcUEzYXJCZk1mZVJKUF8xY0p1ZlEyQkVwekVaaGVESHZtRmJ0Z3YzNFJ5aDdpdXhKVWxOODktTGlJSHRTeURKc3JWckVfdktfNA?oc=5",
-            "published_at": "2026-12-13T08:00:00+00:00"
-          },
-          {
-            "title": "Israeli PM Eisenkot to meet Trump on December 22, his office says",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQTNDRm55ZzlMd0NxWnpjdUFvOUh4N3l6R0dGeVNrRVpQVDJ6R1NJWWwwejlKWGJ2Sm92VUtjRlBUVGhMRW1uZGdOSmpvbW1jZUpKWG04SzhrQ2dBOUZNR0F1ZEMtQzhRSGZKRXBhZ19KVU9ZWmlxOG5PTENjek1WSkFvajRaQ2Q1TjBkNERIdGduQk1CMFZDM08tRl9UbU5xMGZwejFn?oc=5",
-            "published_at": "2026-12-17T10:15:33+00:00"
-          },
-          {
-            "title": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSnRHOGRYOTZReVlQTFNDX25nb1JSNFozQzFtX21wcFlaRjdYNlgxd21tR2E5WWRreEM3N25mN1ozTHc5SDZyYVNuR0RDQzgyYld6SFc2TWF4em50ZE9qa1JSeXhzZUpoNGZiQW1wVFVVSXJkRlUyNF9VZDRyV3p1X2FacjZaTXlsa3JOSnZMU29IN2xlakItWW5CbFZvc2FVYVNFOGwxR0w0MC1vajJwaUdn0gG3AUFVX3lxTE1XWUpZMXdEQ2FObm5tRFFWM0pJWEVhY0dWcE5wNnFhVngyNWlUY0Z3NVlBTUNyaDl0RjVwT0RUMGo4VGozTFpnQkhfemJFb211VktWSkx1czBRbzRMY2hsdjhYeWR2M3hCTzNKMmROWjkzVWU0QzVEZzNJXzViT0JJaG40VFVTeTlmN09RUmNKUERVZHdFQXNMUUczaWUxcmZEVUlraGV2VFh4WWtzRWNKV0RLM2ZLRQ?oc=5",
-            "published_at": "2026-12-21T13:21:57+00:00"
-          },
-          {
-            "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
-            "source": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
-            "published_at": "2026-12-22T05:00:41+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-13T08:00:00+00:00",
-        "search_query": "israeli pm eisenkot",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "matched"
-      }
     }
   ],
   "watchlist": [],
@@ -1571,24 +1469,6 @@
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
       "published_at": "2026-12-13T12:25:50+00:00"
-    },
-    {
-      "title": "Iran war updates: Iraq condemns drone strike that killed four",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbG40bEc2MTFzX1lMUGJCZmMtaFZDWXdhdzZtdk83Ym9NUGVrb245RTRMN19RZURlbGJ0QjRFZ2E4NWVRSWRiS0dXcWtxX2dxZW9MZlhzcHlyMHhTaGh0dXBkZ2h2b3o0Yy1hTy1YdGViQVprdlB2eFh4TV9KOUsxRnl6Q0tJSTFTcVhHelc4eFJCQWtBNWVXOG5NbFpiS3U4Wm1EVzFISWE1bEhiUWw0dUZRMmtKWmJ1WWJqOFZ1R1HSAcYBQVVfeXFMUEFmOXkxV0FneVpRMXhIUEowczhyZFdTLUplVU55NFdFRC0zVER2U25IekZKUENNZXl0QU8xbVJiMUx6d015UkxFdTg2ZXhSQ0J1STFueWNxcHl1elN0d0NSc0NfRHhibEZFZHNUeTdMdmZlTUVVRktoSThRbnI5YTdJOG9HcXVRNUVPZzM0NDZDeDBEMVAwS2NfVUlNMFJvR0hfZ1ExTDZvTUFKY3BHaEhSbEEzTm1lWDNGUE00dWJ2TW5yNGNB?oc=5",
-      "published_at": "2026-12-21T08:10:18+00:00"
-    },
-    {
-      "title": "Iraq orders probe after drone strike kills Iraqi fighter and 3 Iranians",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTHVHWXFZTkRmcTBZUUg5b0JvY05abVBub1NuS0pqLWs4dno3ejBPanNPSWxmd004X1BRdkJJbFNFaTRWXzBVWEFZTXFYdk9OS0pfTlNlb1VEOGNUc0xCbUFVZXU5Slp2NllQYWw5QXN2bi01cEpNNkR4RUxxNmhCQUpEX19hRnNwd0VxQWRBV0YyRXRqXzJQay1sTGJiWDJaZWhISTY0MWNVWW5Z0gGyAUFVX3lxTFBnOHFJV3V1ZU40d1hJQ2lWSUFqRTU5UnV2SURTVkpQeEc1YnFQc0FJcEVXT2RZQjRLb2IzeFVHNkcyYTdKZ1Fhd3l3QWc4MmVvc09EOHZfY1NVVGxWZnU1eDk4WlUyNmZHTmQxYTlBQ0tBMlJQaXI4ckZWckE4Y0djRHRBdVg4RDlQOUVXV0RiN3J1NW1aUmU3MVNEOE9PbzE0cG5Sem9LLUtqNEIyYWxadHc?oc=5",
-      "published_at": "2026-12-21T23:38:01+00:00"
-    },
-    {
-      "title": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEh0Z3ZPaTFNSUtxVnBONmN5aGgtclRoQUhac0J6dGxGSlM5NmtXbHVIa3M0RzRNSFRReUd0eGpVWlVsempiTXl2NjgwQ1dvU1hXUnZEODNTWk9oQ2x2RDRxVW9vVUNqenBaZlN3TVhoT3dkNnRlZjVzZkVaTHBwaTJuVDRfX3h4ODN4Wm5ERXV4RC1xNENqMERvYzJDSkFmZVBxQlUtNjk?oc=5",
-      "published_at": "2026-12-22T07:20:54+00:00"
     },
     {
       "title": "Second Google engineer resigns publicly amid AI concerns",
@@ -1607,6 +1487,24 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSDlwdGJoNWx0eGw0QThLUXM2dk9zOE1BV1BsZ1VKcG5vMDJQNmU2SDVkY1JqVloxWktLdjg4dWlfVVhkM1dqXzhMYzRaX1pBUmZ5cHJucmZsOHV3VmRGai1QUjczd2c0T0pSdWlLNzhaTlV5bE9KSGxQdlpGcUxIeEg5Z1pDMWM3MlB4ZFZSOHBCT1JNWXA5UHRPemRBVWItWng5Z9IBqgFBVV95cUxPWkdCSTZGeWRzOFlKb2J6M2ZXd1pVZnB1REpoVGRZTDRFZkROR05TU3ZCTlVhWUdMSVEtSFpLbFJYT3d1VWNEXzVjaGRPWXN5NE5FUXlzTWFnNVNReWUydWhCeENPSlVJTHNDZ0ZzbjA3Vmp2dFJVSFBqNEpfakNMUkNxLVhtUFY1NFl1dlhqSGZLREx2QktlcUdNRmpycEhFMi0wbWtJdnZyQQ?oc=5",
       "published_at": "2026-12-14T07:01:57+00:00"
+    },
+    {
+      "title": "Iran war updates: Iraq condemns drone strike that killed four",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbG40bEc2MTFzX1lMUGJCZmMtaFZDWXdhdzZtdk83Ym9NUGVrb245RTRMN19RZURlbGJ0QjRFZ2E4NWVRSWRiS0dXcWtxX2dxZW9MZlhzcHlyMHhTaGh0dXBkZ2h2b3o0Yy1hTy1YdGViQVprdlB2eFh4TV9KOUsxRnl6Q0tJSTFTcVhHelc4eFJCQWtBNWVXOG5NbFpiS3U4Wm1EVzFISWE1bEhiUWw0dUZRMmtKWmJ1WWJqOFZ1R1HSAcYBQVVfeXFMUEFmOXkxV0FneVpRMXhIUEowczhyZFdTLUplVU55NFdFRC0zVER2U25IekZKUENNZXl0QU8xbVJiMUx6d015UkxFdTg2ZXhSQ0J1STFueWNxcHl1elN0d0NSc0NfRHhibEZFZHNUeTdMdmZlTUVVRktoSThRbnI5YTdJOG9HcXVRNUVPZzM0NDZDeDBEMVAwS2NfVUlNMFJvR0hfZ1ExTDZvTUFKY3BHaEhSbEEzTm1lWDNGUE00dWJ2TW5yNGNB?oc=5",
+      "published_at": "2026-12-21T08:10:18+00:00"
+    },
+    {
+      "title": "Iraq orders probe after drone strike kills Iraqi fighter and 3 Iranians",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTHVHWXFZTkRmcTBZUUg5b0JvY05abVBub1NuS0pqLWs4dno3ejBPanNPSWxmd004X1BRdkJJbFNFaTRWXzBVWEFZTXFYdk9OS0pfTlNlb1VEOGNUc0xCbUFVZXU5Slp2NllQYWw5QXN2bi01cEpNNkR4RUxxNmhCQUpEX19hRnNwd0VxQWRBV0YyRXRqXzJQay1sTGJiWDJaZWhISTY0MWNVWW5Z0gGyAUFVX3lxTFBnOHFJV3V1ZU40d1hJQ2lWSUFqRTU5UnV2SURTVkpQeEc1YnFQc0FJcEVXT2RZQjRLb2IzeFVHNkcyYTdKZ1Fhd3l3QWc4MmVvc09EOHZfY1NVVGxWZnU1eDk4WlUyNmZHTmQxYTlBQ0tBMlJQaXI4ckZWckE4Y0djRHRBdVg4RDlQOUVXV0RiN3J1NW1aUmU3MVNEOE9PbzE0cG5Sem9LLUtqNEIyYWxadHc?oc=5",
+      "published_at": "2026-12-21T23:38:01+00:00"
+    },
+    {
+      "title": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEh0Z3ZPaTFNSUtxVnBONmN5aGgtclRoQUhac0J6dGxGSlM5NmtXbHVIa3M0RzRNSFRReUd0eGpVWlVsempiTXl2NjgwQ1dvU1hXUnZEODNTWk9oQ2x2RDRxVW9vVUNqenBaZlN3TVhoT3dkNnRlZjVzZkVaTHBwaTJuVDRfX3h4ODN4Wm5ERXV4RC1xNENqMERvYzJDSkFmZVBxQlUtNjk?oc=5",
+      "published_at": "2026-12-22T07:20:54+00:00"
     },
     {
       "title": "At least 15 killed in Ukraine’s Kyiv region as Russia intensifies attacks",
@@ -1651,40 +1549,10 @@
       "published_at": "2026-12-12T08:00:00+00:00"
     },
     {
-      "title": "Trump to meet Israel's Eisenkot at Mar-a-Lago as he weighs Iran strikes",
-      "source": "Axios",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lSjQtZ21OQnNyNEsyS3ZDaFVRbW9tVnRzUzF0UndYWjlRY3FGUWhXTEFuMjM5LUNZWFM0NVVhUGI4OEZfbE9UQkVDaW9za0pMdHlBbGZ0WlFvWUlEOWVmTjlZRWRZZ3hqZnFtdV9rZGZ4ZDdveVdzUFdR?oc=5",
-      "published_at": "2026-12-13T08:00:00+00:00"
-    },
-    {
-      "title": "Israel's Eisenkot expected to meet Trump in Florida this month, officials say",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZHZRajF3eml6QUxuZ2szcXRYUGFud0lLcVRyXzdUZXZ3NVVqOWFaelhRRkVVV29qTXJ2b1ZPd2tESDdCZXlnTWlwUEZlRUdtVy1OWHRQRXF0V2NsWFZCS3I4MFIxV1YyVDFPYjR1QmJxWVdGUzA4QlFwMXFqdzNrZS10Q1V1UHBGeW03NGZxYjM0YUV6S3hEQ3BtY0gtMk1uTG83SkNveWdHTTlYUkkzWDljb0M?oc=5",
-      "published_at": "2026-12-13T08:00:00+00:00"
-    },
-    {
-      "title": "Israel’s Eisenkot Plans to Visit Trump in Florida This Month",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZmh4OW9JYUd4cUtnTUxXNVNuUTRBVmNnXzBwLWJLNzVLdW5yZ3NwTmtDekJoZVRGMmd5bkdPbnh5NW5PMkc5a0psUl9PcDV5WFVBNlRtcDJEUzRsRHVhbUpLTW42dlhyNjZPcUEzYXJCZk1mZVJKUF8xY0p1ZlEyQkVwekVaaGVESHZtRmJ0Z3YzNFJ5aDdpdXhKVWxOODktTGlJSHRTeURKc3JWckVfdktfNA?oc=5",
-      "published_at": "2026-12-13T08:00:00+00:00"
-    },
-    {
-      "title": "Israeli PM Eisenkot to meet Trump on December 22, his office says",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQTNDRm55ZzlMd0NxWnpjdUFvOUh4N3l6R0dGeVNrRVpQVDJ6R1NJWWwwejlKWGJ2Sm92VUtjRlBUVGhMRW1uZGdOSmpvbW1jZUpKWG04SzhrQ2dBOUZNR0F1ZEMtQzhRSGZKRXBhZ19KVU9ZWmlxOG5PTENjek1WSkFvajRaQ2Q1TjBkNERIdGduQk1CMFZDM08tRl9UbU5xMGZwejFn?oc=5",
-      "published_at": "2026-12-17T10:15:33+00:00"
-    },
-    {
-      "title": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSnRHOGRYOTZReVlQTFNDX25nb1JSNFozQzFtX21wcFlaRjdYNlgxd21tR2E5WWRreEM3N25mN1ozTHc5SDZyYVNuR0RDQzgyYld6SFc2TWF4em50ZE9qa1JSeXhzZUpoNGZiQW1wVFVVSXJkRlUyNF9VZDRyV3p1X2FacjZaTXlsa3JOSnZMU29IN2xlakItWW5CbFZvc2FVYVNFOGwxR0w0MC1vajJwaUdn0gG3AUFVX3lxTE1XWUpZMXdEQ2FObm5tRFFWM0pJWEVhY0dWcE5wNnFhVngyNWlUY0Z3NVlBTUNyaDl0RjVwT0RUMGo4VGozTFpnQkhfemJFb211VktWSkx1czBRbzRMY2hsdjhYeWR2M3hCTzNKMmROWjkzVWU0QzVEZzNJXzViT0JJaG40VFVTeTlmN09RUmNKUERVZHdFQXNMUUczaWUxcmZEVUlraGV2VFh4WWtzRWNKV0RLM2ZLRQ?oc=5",
-      "published_at": "2026-12-21T13:21:57+00:00"
-    },
-    {
-      "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
-      "published_at": "2026-12-22T05:00:41+00:00"
+      "title": "Houthis and Yemen government trade blame after strike kills 17",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T17:11:51+00:00"
     },
     {
       "title": "Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame",
@@ -1741,6 +1609,12 @@
       "published_at": "2026-12-22T05:05:02+00:00"
     },
     {
+      "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
+      "published_at": "2026-12-22T05:00:41+00:00"
+    },
+    {
       "title": "North Korea adopts new measures to bolster nuclear forces, Kim says",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0JNZHhTai1Yd2EtNUxRNTdaaGE2UXdwbHYtdGx6a01fSnlGTmN3dUVSYnN6VEY3MFA2TzZXMGlCUHo3SzU1UURWOVpWRDJ6RE9tS3k0VkQ2aGtwRzdoVUFfRnFoM3dOZDJjTWUzYWhXelFYVHBWb0puZ0ZWQk9UN2hmWU0tbVdZX1Q1dXBkSGJKbG81cHhhUkFGckdaSG5yNEgtU3kzTGp3ZWh5T3RkYXVKaVItZFVSRFE?oc=5",
@@ -1793,6 +1667,12 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREtKNVpsOEZVMjdvTUpvZDU5cEFoY3lROHVaVGhZa01WTzB1VkZrNUJvOHViNkZOYVd1eGhrbHE4Vzk5MFJPM3JSVUhnZHZhMndBZi10T1BWSk0wd0wtUGhsN3ljRTNxemN2aXBfRVlUMEJ5bTNkTXVrczVyMVdyWjVCUGJEc21KM0VWS0NlWjZLV2ZyQ1N1NlNPY0YtY1FWalhwVFZmc1ZfVG9IT3Mtc3IyVklNZnlKRmlwTHZHZVpDUQ?oc=5",
       "published_at": "2026-12-21T13:27:04+00:00"
+    },
+    {
+      "title": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSnRHOGRYOTZReVlQTFNDX25nb1JSNFozQzFtX21wcFlaRjdYNlgxd21tR2E5WWRreEM3N25mN1ozTHc5SDZyYVNuR0RDQzgyYld6SFc2TWF4em50ZE9qa1JSeXhzZUpoNGZiQW1wVFVVSXJkRlUyNF9VZDRyV3p1X2FacjZaTXlsa3JOSnZMU29IN2xlakItWW5CbFZvc2FVYVNFOGwxR0w0MC1vajJwaUdn0gG3AUFVX3lxTE1XWUpZMXdEQ2FObm5tRFFWM0pJWEVhY0dWcE5wNnFhVngyNWlUY0Z3NVlBTUNyaDl0RjVwT0RUMGo4VGozTFpnQkhfemJFb211VktWSkx1czBRbzRMY2hsdjhYeWR2M3hCTzNKMmROWjkzVWU0QzVEZzNJXzViT0JJaG40VFVTeTlmN09RUmNKUERVZHdFQXNMUUczaWUxcmZEVUlraGV2VFh4WWtzRWNKV0RLM2ZLRQ?oc=5",
+      "published_at": "2026-12-21T13:21:57+00:00"
     },
     {
       "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
@@ -1861,6 +1741,12 @@
       "published_at": "2026-12-20T22:28:58+00:00"
     },
     {
+      "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ?oc=5",
+      "published_at": "2026-12-20T20:05:00+00:00"
+    },
+    {
       "title": "Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbW5FSHpVZTY2M2hjVWc5elFhanpqeDd2WEtmQncwR1VKSzEtVzlOV1IzTXJxTjNxQ05RSUxYU3FxTzRTa2xoWWFCZ1RyTEluTzBkXzFhZkVJOG43b2VsMDA2YWNEYWtxTXJjZmxlczVrSERoQWhLYlg5ZkM3MnJyVXJIblB1ZWl2UjF5SWpLYVhaLUJFTWc?oc=5",
@@ -1889,12 +1775,6 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRVAtWUw5VmJ4SlBhdmVMMFVZTmxwX1gzdTZ3U0pSRHhpMVB0ekw2cndYOWlKUVRjMmdTZXVQRWRJUWtnV3AtNlhtajl5MmdHSlVrZVBYTHRkZl8wOXQtTHk4czEza3liU0tWamVBbnBLZnpTT0xOUVlRX3pCdmhEM3RpRTd0eGxFRjNCNVVDbm4tMUswZW5qZWJuNlZZZGJheUl5NEhMbnRXVjIyMU1UQzhjZXdLc3loUnc?oc=5",
       "published_at": "2026-12-20T11:39:44+00:00"
-    },
-    {
-      "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ?oc=5",
-      "published_at": "2026-12-20T10:50:28+00:00"
     },
     {
       "title": "Dozens injured in Israel as anti-government protests turn violent",
@@ -2303,6 +2183,12 @@
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kMHhhWkVueHRmR0NLSUV1TUZlQk5LSFhzb1FWRXRSZTNhcHlaaUFlMUtQLW0wTEkxblVsa2lKeWxYT21zdFFZbHc4OWVsMUNhQnE2VERiYXdlV0U?oc=5",
       "published_at": "2026-12-17T11:20:14+00:00"
+    },
+    {
+      "title": "Israeli PM Eisenkot to meet Trump on December 22, his office says",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQTNDRm55ZzlMd0NxWnpjdUFvOUh4N3l6R0dGeVNrRVpQVDJ6R1NJWWwwejlKWGJ2Sm92VUtjRlBUVGhMRW1uZGdOSmpvbW1jZUpKWG04SzhrQ2dBOUZNR0F1ZEMtQzhRSGZKRXBhZ19KVU9ZWmlxOG5PTENjek1WSkFvajRaQ2Q1TjBkNERIdGduQk1CMFZDM08tRl9UbU5xMGZwejFn?oc=5",
+      "published_at": "2026-12-17T10:15:33+00:00"
     },
     {
       "title": "Philippines election: Who is Sara Duterte?",
@@ -2981,6 +2867,24 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX1dkY1Zra0c1WU9IZnRWbDhTMEs5SzhwT3Y2SGZYdEZrQWRaNkhRQ09ycVJ0OGx3aFdXZUp5YmlkWWhLaXF3Vkduam1MdDg1cEN6c0J0ZGRDVzRTSS14c2xpbmJHcll6UFhqOHNuWU01VzFSb2VDRVZmcmEweEs0cHhPbEt3U1BoRmhjSGkyVUZZbkY3a2NYaDM3eVJKZGR5eF84dVZUeXNNMUE0aTIzelctOA?oc=5",
       "published_at": "2026-12-13T09:00:00+00:00"
+    },
+    {
+      "title": "Trump to meet Israel's Eisenkot at Mar-a-Lago as he weighs Iran strikes",
+      "source": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lSjQtZ21OQnNyNEsyS3ZDaFVRbW9tVnRzUzF0UndYWjlRY3FGUWhXTEFuMjM5LUNZWFM0NVVhUGI4OEZfbE9UQkVDaW9za0pMdHlBbGZ0WlFvWUlEOWVmTjlZRWRZZ3hqZnFtdV9rZGZ4ZDdveVdzUFdR?oc=5",
+      "published_at": "2026-12-13T08:00:00+00:00"
+    },
+    {
+      "title": "Israel's Eisenkot expected to meet Trump in Florida this month, officials say",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZHZRajF3eml6QUxuZ2szcXRYUGFud0lLcVRyXzdUZXZ3NVVqOWFaelhRRkVVV29qTXJ2b1ZPd2tESDdCZXlnTWlwUEZlRUdtVy1OWHRQRXF0V2NsWFZCS3I4MFIxV1YyVDFPYjR1QmJxWVdGUzA4QlFwMXFqdzNrZS10Q1V1UHBGeW03NGZxYjM0YUV6S3hEQ3BtY0gtMk1uTG83SkNveWdHTTlYUkkzWDljb0M?oc=5",
+      "published_at": "2026-12-13T08:00:00+00:00"
+    },
+    {
+      "title": "Israel’s Eisenkot Plans to Visit Trump in Florida This Month",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZmh4OW9JYUd4cUtnTUxXNVNuUTRBVmNnXzBwLWJLNzVLdW5yZ3NwTmtDekJoZVRGMmd5bkdPbnh5NW5PMkc5a0psUl9PcDV5WFVBNlRtcDJEUzRsRHVhbUpLTW42dlhyNjZPcUEzYXJCZk1mZVJKUF8xY0p1ZlEyQkVwekVaaGVESHZtRmJ0Z3YzNFJ5aDdpdXhKVWxOODktTGlJSHRTeURKc3JWckVfdktfNA?oc=5",
+      "published_at": "2026-12-13T08:00:00+00:00"
     },
     {
       "title": "AstraZeneca nears $10bn deal to buy rare disease biotech Rhythm",
@@ -4559,50 +4463,62 @@
       "source": "BBC Technology",
       "url": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-02T13:10:16+00:00"
-    },
-    {
-      "title": "Rubio warns of growing Russia-Ukraine war spillover threats",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaFdiQ2pNbjc1dUo1Y3p4dVpTU3N3b3Npa2N1Y1VMLWVFaUZtRFNoR2w0a0FUbUJXOXNHcjVVYi1OWDItckJ0YzliV25QUE04WlBmS0hDTm9SM0l2dHUxZTBRbjAtZFdER2hoV294b2ZXTlV6SzNESmtlQVNnSzBXTE9DT0dGUV9yS3lRMlpQSUFRWWItOTR4NVJxVThvMEF1WGfSAacBQVVfeXFMT3NJOGVjektVUHM2Y3BYWWtCVjNSWGxSX3pVbnBZMUtDLUw5T1hyMXNVWjZSRXpoU2xoNUJzak1KcHJScVZjbHVoTWNRTGVRelBsMDE5Tk1rTFQwbUFRSkF5WXR0NmIxLWE0NFd1Z2YxVkYyM0pQc19KOVhaVVBGRnF0c3JIZ0VEV1NJOEFLZHc0VnJyRnNVZ1kzdVYxVHZqbHR1MTMwWms?oc=5",
-      "published_at": "2026-12-02T12:27:39+00:00"
     }
   ],
   "context_checks": {
     "1766f401f6f8": {
       "version": 4,
-      "query": "google ai safety",
-      "at": "2026-12-22T16:42:18.701863+00:00",
+      "query": "google ai resignation safety",
+      "at": "2026-12-22T17:37:25.341833+00:00",
+      "stage": 0,
+      "matched": true,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "f11ff29ce12f": {
+      "version": 4,
+      "query": "raytheon partners gm",
+      "at": "2026-12-22T17:37:25.341833+00:00",
       "stage": 3,
       "matched": false,
       "exhausted": true,
       "searched_days": 730
     },
-    "f11ff29ce12f": {
-      "version": 4,
-      "query": "raytheon partners gm",
-      "at": "2026-12-22T16:42:18.701863+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 365
-    },
     "51d93f2ea104": {
       "version": 4,
       "query": "procurement samp ng framework",
-      "at": "2026-12-22T16:42:18.701863+00:00",
+      "at": "2026-12-22T17:37:25.341833+00:00",
       "stage": 3,
       "matched": false,
-      "exhausted": false,
-      "searched_days": 365
+      "exhausted": true,
+      "searched_days": 730
     },
     "a4aba5419d6b": {
       "version": 4,
       "query": "us saudi arabia",
-      "at": "2026-12-22T16:42:18.701863+00:00",
-      "stage": 2,
+      "at": "2026-12-22T17:37:25.341833+00:00",
+      "stage": 3,
       "matched": false,
       "exhausted": false,
-      "searched_days": 180
+      "searched_days": 365
+    },
+    "bd049627ee0f": {
+      "version": 4,
+      "query": "houthis yemen strike",
+      "at": "2026-12-22T17:37:25.341833+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "619ec1951ed0": {
+      "version": 4,
+      "query": "gujarat surat fire",
+      "at": "2026-12-22T17:37:25.341833+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
     },
     "184976594fbb": {
       "version": 4,
@@ -4612,15 +4528,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "bd049627ee0f": {
-      "version": 4,
-      "query": "attack sanaa houthis",
-      "at": "2026-12-22T16:42:18.701863+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
     },
     "d87831e272bd": {
       "version": 4,
@@ -4842,15 +4749,6 @@
       "version": 4,
       "query": "watch google neel resignation safety",
       "at": "2026-12-21T17:57:27.433418+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "619ec1951ed0": {
-      "version": 4,
-      "query": "gujarat surat fire",
-      "at": "2026-12-21T17:02:14.615370+00:00",
       "stage": 3,
       "matched": false,
       "exhausted": true,
