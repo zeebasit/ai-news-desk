@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:29:20.639380+00:00",
+  "generated_at": "2026-12-23T04:22:22.326025+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -38,10 +38,6 @@
       "update_count": 1,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-22T18:32:27.591606+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-12-22T19:27:32.197926+00:00",
           "source_count": 2
@@ -84,6 +80,10 @@
         },
         {
           "at": "2026-12-23T03:29:20.639380+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-23T04:22:22.326025+00:00",
           "source_count": 2
         }
       ],
@@ -134,6 +134,10 @@
         {
           "at": "2026-12-23T03:29:20.639380+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-23T04:22:22.326025+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -141,7 +145,7 @@
         "coverage_from": null,
         "search_query": "anthropic ai safety",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -203,6 +207,10 @@
         {
           "at": "2026-12-23T03:29:20.639380+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-23T04:22:22.326025+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -252,12 +260,8 @@
       "lead_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9GalBqaEZ4ZlpCbTR4VGdoSzZEQ3NSTkx2bGRSV2pSWFBOSmQ0MHdVYk41TVhUVkcyTWJ3?oc=5",
       "first_reported_at": "2026-12-21T00:50:00+00:00",
       "update_count": 2,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-22T18:32:27.591606+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-12-22T19:27:32.197926+00:00",
           "source_count": 2
@@ -300,6 +304,10 @@
         },
         {
           "at": "2026-12-23T03:29:20.639380+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-23T04:22:22.326025+00:00",
           "source_count": 3
         }
       ],
@@ -348,10 +356,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-22T18:32:27.591606+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-22T19:27:32.197926+00:00",
           "source_count": 4
         },
@@ -394,6 +398,10 @@
         {
           "at": "2026-12-23T03:29:20.639380+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-23T04:22:22.326025+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -409,6 +417,123 @@
         "search_query": "serbia russia explosion",
         "search_days": 730,
         "searched_days": 730,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "9a857916d7ca",
+      "title": "Iran war live: Trump says US has ‘no immediate plan’ on Iran",
+      "summary": "Trump says US has 'no immediate plan' on Iran after Eisenkot talks, but a decision looms if Tehran does not surrender.",
+      "image": "",
+      "category": "Middle East",
+      "importance": "Major",
+      "background_only": false,
+      "score": 57.4,
+      "published_at": "2026-12-23T02:16:02+00:00",
+      "source_count": 5,
+      "reasons": [
+        "high-impact event",
+        "5 trusted sources",
+        "rapid coverage growth"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
+          "published_at": "2026-12-23T01:50:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY1ZSSnpCZkxzcElRQ0NDQTdxMlVjaHRpN21JbGRKNkxKSmtGenliZ3dUZEJpMjFiNzZscXk5NWtleE9ucWl0WFgxeTVrOXNSV3gyWDJfa0FBTHFxRlFCeFdnak9nN3B6VDZWSUs0cWJJUDVkMnhfaGVrNHk4ODAwVGk5VGg?oc=5",
+          "published_at": "2026-12-22T05:00:14+00:00",
+          "paywalled": true
+        },
+        {
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNX0hHV1h4VzlTNDZ6Zzd1d2tTOU1WZFVXLXdPd2RSd1ZDZ3ZocU5YYzRualloWTlSTDI2OWwwSHcxTkNoZkFqYXNmTk5kSDFYUTVoR3RUakVkLUk?oc=5",
+          "published_at": "2026-12-23T02:16:02+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+          "published_at": "2026-12-23T01:49:45+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Axios",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zdDZObmp0UHNuXzZqbDREcmJWb1E0QUxSVVF3NEhSWGdOWDRka2FlMVdEUE1XNG1LbXN3dGZtcmRkYktiYllTNXQzQy0yOU1hREZGODNOTHhPVzlSQ3g4MldRa3Ftamh3OXBwT0xoSWVxUnFWS2dZ?oc=5",
+          "published_at": "2026-12-23T01:05:34+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+      "first_reported_at": "2026-12-23T01:49:45+00:00",
+      "update_count": 2,
+      "updated": true,
+      "coverage_momentum": {
+        "new_sources": 2,
+        "hours": 1.75,
+        "bonus": 6.0
+      },
+      "coverage_history": [
+        {
+          "at": "2026-12-23T02:37:22.771338+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-23T03:29:20.639380+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-23T04:22:22.326025+00:00",
+          "source_count": 5
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+            "source": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vSEFCdjRyNGVUQ0UyQ2EtZTBPTVNvWThiYXRaYWxadVN5STAtem1pT1M5MV81VmU5SnlLMVpNUVZ6S19LcEYybVZvWElHZDkwREZrVGJmSm9Qdnc?oc=5",
+            "published_at": "2026-12-11T08:00:00+00:00"
+          },
+          {
+            "title": "Trump will host new Israeli PM Eisenkot for talks in Florida, officials say",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR01xaUJkai1Vc3Z6dF9tMy1yZG5BUEhrRkZLUjdWbnZ4ZG55d25taE5lN1hBcWZzbFpJUW9VQzZVTmVQRmUzNmFxZXBZY2J4VFVGUF85dTlFczBLVVloRTNlY29PLU9wbnVwZW5iMVJIcjJNaDByX1NLM0VHdV9VWktUMGVLMVdOTEtrOEVsQjdzcmlxUjVxcHRjb2tZdw?oc=5",
+            "published_at": "2026-12-13T08:00:00+00:00"
+          },
+          {
+            "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+            "published_at": "2026-12-14T00:00:00+00:00"
+          },
+          {
+            "title": "Israeli PM Eisenkot to meet Trump on December 22, his office says",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQTNDRm55ZzlMd0NxWnpjdUFvOUh4N3l6R0dGeVNrRVpQVDJ6R1NJWWwwejlKWGJ2Sm92VUtjRlBUVGhMRW1uZGdOSmpvbW1jZUpKWG04SzhrQ2dBOUZNR0F1ZEMtQzhRSGZKRXBhZ19KVU9ZWmlxOG5PTENjek1WSkFvajRaQ2Q1TjBkNERIdGduQk1CMFZDM08tRl9UbU5xMGZwejFn?oc=5",
+            "published_at": "2026-12-17T10:15:33+00:00"
+          },
+          {
+            "title": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSnRHOGRYOTZReVlQTFNDX25nb1JSNFozQzFtX21wcFlaRjdYNlgxd21tR2E5WWRreEM3N25mN1ozTHc5SDZyYVNuR0RDQzgyYld6SFc2TWF4em50ZE9qa1JSeXhzZUpoNGZiQW1wVFVVSXJkRlUyNF9VZDRyV3p1X2FacjZaTXlsa3JOSnZMU29IN2xlakItWW5CbFZvc2FVYVNFOGwxR0w0MC1vajJwaUdn0gG3AUFVX3lxTE1XWUpZMXdEQ2FObm5tRFFWM0pJWEVhY0dWcE5wNnFhVngyNWlUY0Z3NVlBTUNyaDl0RjVwT0RUMGo4VGozTFpnQkhfemJFb211VktWSkx1czBRbzRMY2hsdjhYeWR2M3hCTzNKMmROWjkzVWU0QzVEZzNJXzViT0JJaG40VFVTeTlmN09RUmNKUERVZHdFQXNMUUczaWUxcmZEVUlraGV2VFh4WWtzRWNKV0RLM2ZLRQ?oc=5",
+            "published_at": "2026-12-21T13:21:57+00:00"
+          },
+          {
+            "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+            "source": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16ZDl2N2F6RXRrMUkyT2JXYmRLUU5paVdqWWhJYU42YVZubVZva01uTVFhaXl6OFRrWkIyblcyNnZuQXBLd29oN0pkLUo0dVE5UmxDUDc3NFdUOUk?oc=5",
+            "published_at": "2026-12-22T14:07:48+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-11T08:00:00+00:00",
+        "search_query": "iran trump us war",
+        "search_days": 730,
+        "searched_days": 30,
         "search_status": "matched"
       }
     },
@@ -486,6 +611,10 @@
         {
           "at": "2026-12-23T03:29:20.639380+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-23T04:22:22.326025+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -532,6 +661,10 @@
         {
           "at": "2026-12-23T03:29:20.639380+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-23T04:22:22.326025+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -539,7 +672,7 @@
         "coverage_from": null,
         "search_query": "ai watchdog warns safety",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -584,10 +717,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-22T18:32:27.591606+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-22T19:27:32.197926+00:00",
           "source_count": 3
         },
@@ -629,6 +758,10 @@
         },
         {
           "at": "2026-12-23T03:29:20.639380+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-23T04:22:22.326025+00:00",
           "source_count": 3
         }
       ],
@@ -667,12 +800,8 @@
       "lead_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS3BGb3FqYzJaOG1RTTRXZ0ZLQWMtX2J2czdZRF9qaTN1b2RmZXFqbWFMM3VJMnFDQjhRd0EzdzMzYlBoNE9xU2xuSzRvbXdLVVJUVzhvQ2xFRm1GQVN5TVg3dDg0V3NLczVKdjVqWjRQSmIxeTVYU1p0NVVRNUN2R0padlBoeXZCWFFiQjBpQzBGZGNVa2lTSktBcHpTdktHRUFibHNJSQ?oc=5",
       "first_reported_at": "2026-12-21T16:19:15+00:00",
       "update_count": 4,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-22T18:32:27.591606+00:00",
-          "source_count": 3
-        },
         {
           "at": "2026-12-22T19:27:32.197926+00:00",
           "source_count": 3
@@ -716,6 +845,10 @@
         {
           "at": "2026-12-23T03:29:20.639380+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-23T04:22:22.326025+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -729,108 +862,6 @@
         ],
         "coverage_from": "2026-12-19T19:26:00+00:00",
         "search_query": "google ai resignation safety",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "matched"
-      }
-    },
-    {
-      "id": "9a857916d7ca",
-      "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
-      "summary": "US president says there is no immediate plan for military action on Iran after meeting Israel's new prime minister.",
-      "image": "",
-      "category": "Middle East",
-      "importance": "Major",
-      "background_only": false,
-      "score": 54.4,
-      "published_at": "2026-12-23T02:16:02+00:00",
-      "source_count": 4,
-      "reasons": [
-        "high-impact event",
-        "4 trusted sources",
-        "rapid cross-source coverage"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
-          "published_at": "2026-12-23T01:50:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNX0hHV1h4VzlTNDZ6Zzd1d2tTOU1WZFVXLXdPd2RSd1ZDZ3ZocU5YYzRualloWTlSTDI2OWwwSHcxTkNoZkFqYXNmTk5kSDFYUTVoR3RUakVkLUk?oc=5",
-          "published_at": "2026-12-23T02:16:02+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
-          "published_at": "2026-12-23T01:49:45+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Axios",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zdDZObmp0UHNuXzZqbDREcmJWb1E0QUxSVVF3NEhSWGdOWDRka2FlMVdEUE1XNG1LbXN3dGZtcmRkYktiYllTNXQzQy0yOU1hREZGODNOTHhPVzlSQ3g4MldRa3Ftamh3OXBwT0xoSWVxUnFWS2dZ?oc=5",
-          "published_at": "2026-12-23T00:46:51+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
-      "first_reported_at": "2026-12-23T01:49:45+00:00",
-      "update_count": 1,
-      "updated": true,
-      "coverage_history": [
-        {
-          "at": "2026-12-23T02:37:22.771338+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-23T03:29:20.639380+00:00",
-          "source_count": 4
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vSEFCdjRyNGVUQ0UyQ2EtZTBPTVNvWThiYXRaYWxadVN5STAtem1pT1M5MV81VmU5SnlLMVpNUVZ6S19LcEYybVZvWElHZDkwREZrVGJmSm9Qdnc?oc=5",
-            "published_at": "2026-12-11T08:00:00+00:00"
-          },
-          {
-            "title": "Trump to meet Israel's Eisenkot at Mar-a-Lago as he weighs Iran strikes",
-            "source": "Axios",
-            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lSjQtZ21OQnNyNEsyS3ZDaFVRbW9tVnRzUzF0UndYWjlRY3FGUWhXTEFuMjM5LUNZWFM0NVVhUGI4OEZfbE9UQkVDaW9za0pMdHlBbGZ0WlFvWUlEOWVmTjlZRWRZZ3hqZnFtdV9rZGZ4ZDdveVdzUFdR?oc=5",
-            "published_at": "2026-12-13T08:00:00+00:00"
-          },
-          {
-            "title": "Trump will host new Israeli PM Eisenkot for talks in Florida, officials say",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR01xaUJkai1Vc3Z6dF9tMy1yZG5BUEhrRkZLUjdWbnZ4ZG55d25taE5lN1hBcWZzbFpJUW9VQzZVTmVQRmUzNmFxZXBZY2J4VFVGUF85dTlFczBLVVloRTNlY29PLU9wbnVwZW5iMVJIcjJNaDByX1NLM0VHdV9VWktUMGVLMVdOTEtrOEVsQjdzcmlxUjVxcHRjb2tZdw?oc=5",
-            "published_at": "2026-12-13T08:00:00+00:00"
-          },
-          {
-            "title": "Israeli PM Eisenkot to meet Trump on December 22, his office says",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQTNDRm55ZzlMd0NxWnpjdUFvOUh4N3l6R0dGeVNrRVpQVDJ6R1NJWWwwejlKWGJ2Sm92VUtjRlBUVGhMRW1uZGdOSmpvbW1jZUpKWG04SzhrQ2dBOUZNR0F1ZEMtQzhRSGZKRXBhZ19KVU9ZWmlxOG5PTENjek1WSkFvajRaQ2Q1TjBkNERIdGduQk1CMFZDM08tRl9UbU5xMGZwejFn?oc=5",
-            "published_at": "2026-12-17T10:15:33+00:00"
-          },
-          {
-            "title": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSnRHOGRYOTZReVlQTFNDX25nb1JSNFozQzFtX21wcFlaRjdYNlgxd21tR2E5WWRreEM3N25mN1ozTHc5SDZyYVNuR0RDQzgyYld6SFc2TWF4em50ZE9qa1JSeXhzZUpoNGZiQW1wVFVVSXJkRlUyNF9VZDRyV3p1X2FacjZaTXlsa3JOSnZMU29IN2xlakItWW5CbFZvc2FVYVNFOGwxR0w0MC1vajJwaUdn0gG3AUFVX3lxTE1XWUpZMXdEQ2FObm5tRFFWM0pJWEVhY0dWcE5wNnFhVngyNWlUY0Z3NVlBTUNyaDl0RjVwT0RUMGo4VGozTFpnQkhfemJFb211VktWSkx1czBRbzRMY2hsdjhYeWR2M3hCTzNKMmROWjkzVWU0QzVEZzNJXzViT0JJaG40VFVTeTlmN09RUmNKUERVZHdFQXNMUUczaWUxcmZEVUlraGV2VFh4WWtzRWNKV0RLM2ZLRQ?oc=5",
-            "published_at": "2026-12-21T13:21:57+00:00"
-          },
-          {
-            "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16ZDl2N2F6RXRrMUkyT2JXYmRLUU5paVdqWWhJYU42YVZubVZva01uTVFhaXl6OFRrWkIyblcyNnZuQXBLd29oN0pkLUo0dVE5UmxDUDc3NFdUOUk?oc=5",
-            "published_at": "2026-12-22T14:07:48+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-11T08:00:00+00:00",
-        "search_query": "trump israel eisenkot",
         "search_days": 730,
         "searched_days": 30,
         "search_status": "matched"
@@ -865,10 +896,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-22T18:32:27.591606+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-22T19:27:32.197926+00:00",
           "source_count": 1
         },
@@ -910,6 +937,10 @@
         },
         {
           "at": "2026-12-23T03:29:20.639380+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-23T04:22:22.326025+00:00",
           "source_count": 1
         }
       ],
@@ -986,6 +1017,10 @@
         {
           "at": "2026-12-23T03:29:20.639380+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-23T04:22:22.326025+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1025,10 +1060,6 @@
       "update_count": 1,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-22T18:32:27.591606+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-22T19:27:32.197926+00:00",
           "source_count": 1
@@ -1072,6 +1103,10 @@
         {
           "at": "2026-12-23T03:29:20.639380+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-23T04:22:22.326025+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1081,48 +1116,6 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
-      }
-    },
-    {
-      "id": "b799dc6aba53",
-      "title": "Video | CCTV Captures Horrific Delhi DTC Bus Crash That Killed 8",
-      "summary": "Video | CCTV Captures Horrific Delhi DTC Bus Crash That Killed 8 NDTV",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 46.7,
-      "published_at": "2026-12-21T13:47:33+00:00",
-      "source_count": 1,
-      "reasons": [
-        "reported fatalities",
-        "significant accident with human impact"
-      ],
-      "sources": [
-        {
-          "name": "NDTV",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcl9MVk9UUFlEdVhRaDc0RGVBT2tvRmhlVTJYWGxlV0hkLU92UDdLdDRBb1RTaWVOWGoxUVEtT0piN0Rfb01nZkdsSlV4cG9WSXBFdC1PODc3aTVoQW4wSkFPZkFBb1B2WDRwTnJ1NVdVRHdJYkwyd0lTUDJaVWdXNENfcEl4Z3Y1OHhRS2p1Zk5lTDBDYnc?oc=5",
-          "published_at": "2026-12-21T13:47:33+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcl9MVk9UUFlEdVhRaDc0RGVBT2tvRmhlVTJYWGxlV0hkLU92UDdLdDRBb1RTaWVOWGoxUVEtT0piN0Rfb01nZkdsSlV4cG9WSXBFdC1PODc3aTVoQW4wSkFPZkFBb1B2WDRwTnJ1NVdVRHdJYkwyd0lTUDJaVWdXNENfcEl4Z3Y1OHhRS2p1Zk5lTDBDYnc?oc=5",
-      "first_reported_at": "2026-12-21T13:47:33+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-23T03:29:20.639380+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "Video | CCTV Captures Horrific Delhi DTC Bus Crash That Killed 8",
-        "search_days": 730,
-        "searched_days": null,
-        "search_status": "queued"
       }
     },
     {
@@ -1183,6 +1176,10 @@
         {
           "at": "2026-12-23T03:29:20.639380+00:00",
           "source_count": 4
+        },
+        {
+          "at": "2026-12-23T04:22:22.326025+00:00",
+          "source_count": 4
         }
       ],
       "context": {
@@ -1190,8 +1187,54 @@
         "coverage_from": null,
         "search_query": "spacex completes historic",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
+      }
+    },
+    {
+      "id": "b799dc6aba53",
+      "title": "Video | CCTV Captures Horrific Delhi DTC Bus Crash That Killed 8",
+      "summary": "Video | CCTV Captures Horrific Delhi DTC Bus Crash That Killed 8 NDTV",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 46.3,
+      "published_at": "2026-12-21T13:47:33+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "NDTV",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcl9MVk9UUFlEdVhRaDc0RGVBT2tvRmhlVTJYWGxlV0hkLU92UDdLdDRBb1RTaWVOWGoxUVEtT0piN0Rfb01nZkdsSlV4cG9WSXBFdC1PODc3aTVoQW4wSkFPZkFBb1B2WDRwTnJ1NVdVRHdJYkwyd0lTUDJaVWdXNENfcEl4Z3Y1OHhRS2p1Zk5lTDBDYnc?oc=5",
+          "published_at": "2026-12-21T13:47:33+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcl9MVk9UUFlEdVhRaDc0RGVBT2tvRmhlVTJYWGxlV0hkLU92UDdLdDRBb1RTaWVOWGoxUVEtT0piN0Rfb01nZkdsSlV4cG9WSXBFdC1PODc3aTVoQW4wSkFPZkFBb1B2WDRwTnJ1NVdVRHdJYkwyd0lTUDJaVWdXNENfcEl4Z3Y1OHhRS2p1Zk5lTDBDYnc?oc=5",
+      "first_reported_at": "2026-12-21T13:47:33+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-23T03:29:20.639380+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-23T04:22:22.326025+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "Video | CCTV Captures Horrific Delhi DTC Bus Crash That Killed 8",
+        "search_days": 730,
+        "searched_days": null,
+        "search_status": "queued"
       }
     },
     {
@@ -1220,12 +1263,8 @@
       "lead_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ?oc=5",
       "first_reported_at": "2026-12-20T13:15:51+00:00",
       "update_count": 10,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-22T18:32:27.591606+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-22T19:27:32.197926+00:00",
           "source_count": 1
@@ -1268,6 +1307,10 @@
         },
         {
           "at": "2026-12-23T03:29:20.639380+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-23T04:22:22.326025+00:00",
           "source_count": 1
         }
       ],
@@ -1334,10 +1377,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-22T18:32:27.591606+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-22T19:27:32.197926+00:00",
           "source_count": 1
         },
@@ -1379,6 +1418,10 @@
         },
         {
           "at": "2026-12-23T03:29:20.639380+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-23T04:22:22.326025+00:00",
           "source_count": 1
         }
       ],
@@ -1452,6 +1495,10 @@
         {
           "at": "2026-12-23T03:29:20.639380+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-23T04:22:22.326025+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1498,10 +1545,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-22T18:32:27.591606+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-22T19:27:32.197926+00:00",
           "source_count": 2
         },
@@ -1543,6 +1586,10 @@
         },
         {
           "at": "2026-12-23T03:29:20.639380+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-23T04:22:22.326025+00:00",
           "source_count": 2
         }
       ],
@@ -1620,6 +1667,10 @@
         {
           "at": "2026-12-23T03:29:20.639380+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-23T04:22:22.326025+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1660,28 +1711,22 @@
       "published_at": "2026-12-13T12:25:50+00:00"
     },
     {
-      "title": "Second Google engineer resigns publicly amid AI concerns",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
-      "published_at": "2026-12-19T19:26:00+00:00"
-    },
-    {
       "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vSEFCdjRyNGVUQ0UyQ2EtZTBPTVNvWThiYXRaYWxadVN5STAtem1pT1M5MV81VmU5SnlLMVpNUVZ6S19LcEYybVZvWElHZDkwREZrVGJmSm9Qdnc?oc=5",
       "published_at": "2026-12-11T08:00:00+00:00"
     },
     {
-      "title": "Trump to meet Israel's Eisenkot at Mar-a-Lago as he weighs Iran strikes",
-      "source": "Axios",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lSjQtZ21OQnNyNEsyS3ZDaFVRbW9tVnRzUzF0UndYWjlRY3FGUWhXTEFuMjM5LUNZWFM0NVVhUGI4OEZfbE9UQkVDaW9za0pMdHlBbGZ0WlFvWUlEOWVmTjlZRWRZZ3hqZnFtdV9rZGZ4ZDdveVdzUFdR?oc=5",
-      "published_at": "2026-12-13T08:00:00+00:00"
-    },
-    {
       "title": "Trump will host new Israeli PM Eisenkot for talks in Florida, officials say",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR01xaUJkai1Vc3Z6dF9tMy1yZG5BUEhrRkZLUjdWbnZ4ZG55d25taE5lN1hBcWZzbFpJUW9VQzZVTmVQRmUzNmFxZXBZY2J4VFVGUF85dTlFczBLVVloRTNlY29PLU9wbnVwZW5iMVJIcjJNaDByX1NLM0VHdV9VWktUMGVLMVdOTEtrOEVsQjdzcmlxUjVxcHRjb2tZdw?oc=5",
       "published_at": "2026-12-13T08:00:00+00:00"
+    },
+    {
+      "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+      "published_at": "2026-12-14T00:00:00+00:00"
     },
     {
       "title": "Israeli PM Eisenkot to meet Trump on December 22, his office says",
@@ -1700,6 +1745,12 @@
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16ZDl2N2F6RXRrMUkyT2JXYmRLUU5paVdqWWhJYU42YVZubVZva01uTVFhaXl6OFRrWkIyblcyNnZuQXBLd29oN0pkLUo0dVE5UmxDUDc3NFdUOUk?oc=5",
       "published_at": "2026-12-22T14:07:48+00:00"
+    },
+    {
+      "title": "Second Google engineer resigns publicly amid AI concerns",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
+      "published_at": "2026-12-19T19:26:00+00:00"
     },
     {
       "title": "RTX awards subcontract to GM for Tomahawk missile components",
@@ -3112,12 +3163,6 @@
       "published_at": "2026-12-14T00:00:00+00:00"
     },
     {
-      "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
-      "published_at": "2026-12-14T00:00:00+00:00"
-    },
-    {
       "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
@@ -3152,6 +3197,12 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX1dkY1Zra0c1WU9IZnRWbDhTMEs5SzhwT3Y2SGZYdEZrQWRaNkhRQ09ycVJ0OGx3aFdXZUp5YmlkWWhLaXF3Vkduam1MdDg1cEN6c0J0ZGRDVzRTSS14c2xpbmJHcll6UFhqOHNuWU01VzFSb2VDRVZmcmEweEs0cHhPbEt3U1BoRmhjSGkyVUZZbkY3a2NYaDM3eVJKZGR5eF84dVZUeXNNMUE0aTIzelctOA?oc=5",
       "published_at": "2026-12-13T09:00:00+00:00"
+    },
+    {
+      "title": "Trump to meet Israel's Eisenkot at Mar-a-Lago as he weighs Iran strikes",
+      "source": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lSjQtZ21OQnNyNEsyS3ZDaFVRbW9tVnRzUzF0UndYWjlRY3FGUWhXTEFuMjM5LUNZWFM0NVVhUGI4OEZfbE9UQkVDaW9za0pMdHlBbGZ0WlFvWUlEOWVmTjlZRWRZZ3hqZnFtdV9rZGZ4ZDdveVdzUFdR?oc=5",
+      "published_at": "2026-12-13T08:00:00+00:00"
     },
     {
       "title": "Israel's Eisenkot expected to meet Trump in Florida this month, officials say",
@@ -4658,38 +4709,38 @@
     "477bbff4a6ad": {
       "version": 4,
       "query": "spacex completes historic",
-      "at": "2026-12-23T03:29:20.639380+00:00",
+      "at": "2026-12-23T04:22:22.326025+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "9a0ca5a3d88f": {
+      "version": 4,
+      "query": "ai watchdog warns safety",
+      "at": "2026-12-23T04:22:22.326025+00:00",
       "stage": 3,
       "matched": false,
       "exhausted": false,
       "searched_days": 365
     },
-    "9a0ca5a3d88f": {
-      "version": 4,
-      "query": "ai watchdog warns safety",
-      "at": "2026-12-23T03:29:20.639380+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
-    },
     "1766f401f6f8": {
       "version": 4,
-      "query": "google ai resignation safety",
-      "at": "2026-12-23T03:29:20.639380+00:00",
-      "stage": 0,
-      "matched": true,
+      "query": "google ai safety",
+      "at": "2026-12-23T04:22:22.326025+00:00",
+      "stage": 1,
+      "matched": false,
       "exhausted": false,
       "searched_days": 30
     },
     "89d3ca818fa9": {
       "version": 4,
       "query": "anthropic ai safety",
-      "at": "2026-12-23T03:29:20.639380+00:00",
-      "stage": 1,
+      "at": "2026-12-23T04:22:22.326025+00:00",
+      "stage": 2,
       "matched": false,
       "exhausted": false,
-      "searched_days": 30
+      "searched_days": 180
     },
     "f11ff29ce12f": {
       "version": 4,
