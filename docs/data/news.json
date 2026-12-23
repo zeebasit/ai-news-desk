@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T05:17:33.161427+00:00",
+  "generated_at": "2026-12-23T06:12:28.660412+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -38,10 +38,6 @@
       "update_count": 1,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-22T20:23:03.984273+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-12-22T21:17:14.326537+00:00",
           "source_count": 2
@@ -85,6 +81,10 @@
         {
           "at": "2026-12-23T05:17:33.161427+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-23T06:12:28.660412+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -105,7 +105,7 @@
       "importance": "Major",
       "background_only": false,
       "score": 66.3,
-      "published_at": "2026-12-23T04:35:06+00:00",
+      "published_at": "2026-12-23T04:35:23+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -129,7 +129,7 @@
       "lead_url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
       "first_reported_at": "2026-12-23T02:55:23+00:00",
       "update_count": 1,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-23T03:29:20.639380+00:00",
@@ -142,6 +142,10 @@
         {
           "at": "2026-12-23T05:17:33.161427+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-23T06:12:28.660412+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -149,7 +153,50 @@
         "coverage_from": null,
         "search_query": "anthropic ai safety",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "cc675e4846fb",
+      "title": "Afghan officials say new Pakistani airstrikes have killed 12 people, mostly women and children",
+      "summary": "Afghan officials say new Pakistani airstrikes have killed 12 people, mostly women and children AP News",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 61.9,
+      "published_at": "2026-12-23T04:40:00+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "reported fatalities",
+        "mass-casualty attack"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcXFXX3A4ZGtHMmxLc0hhTHU1VVdzY25fN3EtMDVfMGFUajlnZXEtVUE2MEQtblNVUnZ2anFfRnF4ZWVFaVBWMzNrT1ljQlhQU05mem05VEpGdlBlZ2g3SjR4LXF3aEh1VVR4WHJSb0wtenp5akFUWHBoZDV0VFRVRE1qeHhLYUtBRUVXSVh6R1d4c3E5R3d4U1NsdFJLdw?oc=5",
+          "published_at": "2026-12-23T04:40:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcXFXX3A4ZGtHMmxLc0hhTHU1VVdzY25fN3EtMDVfMGFUajlnZXEtVUE2MEQtblNVUnZ2anFfRnF4ZWVFaVBWMzNrT1ljQlhQU05mem05VEpGdlBlZ2g3SjR4LXF3aEh1VVR4WHJSb0wtenp5akFUWHBoZDV0VFRVRE1qeHhLYUtBRUVXSVh6R1d4c3E5R3d4U1NsdFJLdw?oc=5",
+      "first_reported_at": "2026-12-23T04:40:00+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-23T06:12:28.660412+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "afghan pakistani say",
+        "search_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -185,6 +232,10 @@
         {
           "at": "2026-12-23T05:17:33.161427+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-23T06:12:28.660412+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -192,7 +243,123 @@
         "coverage_from": null,
         "search_query": "pakistani afghanistan taliban",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "1766f401f6f8",
+      "title": "A second Google AI safety researcher quits, warning development is too fast",
+      "summary": "A second Google AI safety researcher quits, warning development is too fast Quartz",
+      "image": "",
+      "category": "Tech",
+      "importance": "Major",
+      "background_only": false,
+      "score": 61.3,
+      "published_at": "2026-12-22T08:56:00+00:00",
+      "source_count": 5,
+      "reasons": [
+        "high-impact event",
+        "frontier AI safety development",
+        "rapid coverage growth"
+      ],
+      "sources": [
+        {
+          "name": "Quartz",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01b0tPRnByMHZybjk1VTVZcmQzWlBDSmhjQjVCZG9ReDI5RUZLUUNnVEozZldYMFRydFdCZmxmS01CUGJVcFdHWUVMT0dvWk5od1Zla0drNmlHVTV4RGh3WGI0NnpLSVFOQTFaQXh3OThsa05LeE9r?oc=5",
+          "published_at": "2026-12-21T12:46:22+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "CGTN",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS3BGb3FqYzJaOG1RTTRXZ0ZLQWMtX2J2czdZRF9qaTN1b2RmZXFqbWFMM3VJMnFDQjhRd0EzdzMzYlBoNE9xU2xuSzRvbXdLVVJUVzhvQ2xFRm1GQVN5TVg3dDg0V3NLczVKdjVqWjRQSmIxeTVYU1p0NVVRNUN2R0padlBoeXZCWFFiQjBpQzBGZGNVa2lTSktBcHpTdktHRUFibHNJSQ?oc=5",
+          "published_at": "2026-12-20T06:56:04+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOXBnQWNyekpSLUd2eGF6TFhOTFpFczRlcEhWNHJhQ3FaeFg3ZGxhSFlrcVlnUXJGaGlwRnhyNFRSZVdYS0hWUkZsR1FTVjY3a2tpZ3lZR0s5ZXlhcENpMXVQUDlEMjFGTE1RUlQwdXJHVkwxVTQwTHNKNTRybGJGWmFXdW1PLU1JLTJqckg4THc3dw?oc=5",
+          "published_at": "2026-12-22T08:56:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Gadget Review",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOR2JaaDc2MnNUeWhMUEVGYlhwZ0pLdV8zWlZVWXNKRmt0ZGtucGZNUG14STZKSWVpajZGY2NTVXNLeV85VHVlSEg0VDlxVUx6OThxUzFwLTBkdXRvXy1UdFUtdEQyb1p1YmFsbDBlZWJWdGhHbUc0Z040UVVNdWRydmVoVU1mQ1lSWVVuQldBZw?oc=5",
+          "published_at": "2026-12-21T16:19:15+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16S2c1TGRVSjdFY2tFeklBbmFqTGxjYUszVDhHUmxZWEtENDRHS1d6RDd4bTBwVWtqUzBMRG1nTE1FQlE0RmxZTDVuN1VoVWRYNldxaFliYVgzWmJvR0MyZlhZNVpIMlR3bU16VXBRRUJoOUp6eWc?oc=5",
+          "published_at": "2026-12-22T00:55:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01b0tPRnByMHZybjk1VTVZcmQzWlBDSmhjQjVCZG9ReDI5RUZLUUNnVEozZldYMFRydFdCZmxmS01CUGJVcFdHWUVMT0dvWk5od1Zla0drNmlHVTV4RGh3WGI0NnpLSVFOQTFaQXh3OThsa05LeE9r?oc=5",
+      "first_reported_at": "2026-12-21T16:19:15+00:00",
+      "update_count": 4,
+      "updated": true,
+      "coverage_momentum": {
+        "new_sources": 2,
+        "hours": 2.72,
+        "bonus": 6.0
+      },
+      "coverage_history": [
+        {
+          "at": "2026-12-22T21:17:14.326537+00:00",
+          "source_count": 5
+        },
+        {
+          "at": "2026-12-22T21:25:35.790017+00:00",
+          "source_count": 5
+        },
+        {
+          "at": "2026-12-22T22:17:16.560703+00:00",
+          "source_count": 5
+        },
+        {
+          "at": "2026-12-22T23:12:36.408480+00:00",
+          "source_count": 5
+        },
+        {
+          "at": "2026-12-23T00:07:41.180517+00:00",
+          "source_count": 5
+        },
+        {
+          "at": "2026-12-23T01:02:18.398817+00:00",
+          "source_count": 5
+        },
+        {
+          "at": "2026-12-23T01:43:47.862443+00:00",
+          "source_count": 5
+        },
+        {
+          "at": "2026-12-23T02:37:22.771338+00:00",
+          "source_count": 5
+        },
+        {
+          "at": "2026-12-23T03:29:20.639380+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-23T04:22:22.326025+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-23T05:17:33.161427+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-23T06:12:28.660412+00:00",
+          "source_count": 5
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "google ai safety",
+        "search_days": 730,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -262,6 +429,10 @@
         {
           "at": "2026-12-23T05:17:33.161427+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-23T06:12:28.660412+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -276,7 +447,7 @@
     {
       "id": "d87831e272bd",
       "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "summary": "Serbia blast death toll rises to 20 as Russia continues to deny involvement BBC",
+      "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7df8/live/6e7272e0-fe02-11f1-8035-77e944f4cbcf.jpg",
       "category": "Europe/UK",
       "importance": "Major",
@@ -303,15 +474,11 @@
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Ya2ZJME1SdGd1SUxiUGpjX2w1RVowNHc4ZnRNN1FnMk5LcUJvWVVqbVFlOVVvdERoeHZvWnV4LUZDMVlGZzgtSHU2ZVdUdGRWdkZ1eFUzVUlTa0k?oc=5",
+      "lead_url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
       "first_reported_at": "2026-12-22T12:58:29+00:00",
       "update_count": 4,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-22T20:23:03.984273+00:00",
-          "source_count": 4
-        },
         {
           "at": "2026-12-22T21:17:14.326537+00:00",
           "source_count": 2
@@ -354,6 +521,10 @@
         },
         {
           "at": "2026-12-23T05:17:33.161427+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-23T06:12:28.660412+00:00",
           "source_count": 2
         }
       ],
@@ -408,10 +579,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-22T20:23:03.984273+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-22T21:17:14.326537+00:00",
           "source_count": 2
         },
@@ -453,6 +620,10 @@
         },
         {
           "at": "2026-12-23T05:17:33.161427+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-23T06:12:28.660412+00:00",
           "source_count": 2
         }
       ],
@@ -501,10 +672,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-22T20:23:03.984273+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-22T21:17:14.326537+00:00",
           "source_count": 2
         },
@@ -547,12 +714,74 @@
         {
           "at": "2026-12-23T05:17:33.161427+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-23T06:12:28.660412+00:00",
+          "source_count": 2
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "peru landslide sweeps",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "9a0ca5a3d88f",
+      "title": "AI Safety Watchdog Warns Humans Cannot Fully Account for All the Risks of AI Misalignment",
+      "summary": "AI Safety Watchdog Warns Humans Cannot Fully Account for All the Risks of AI Misalignment Gizmodo",
+      "image": "",
+      "category": "Tech",
+      "importance": "Major",
+      "background_only": false,
+      "score": 56.2,
+      "published_at": "2026-12-22T22:30:37+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "frontier AI safety development"
+      ],
+      "sources": [
+        {
+          "name": "Gizmodo",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVENKMDlPQUJXaWxmM3ZUdzUwS3BtVzNwaldxd3dENGJkZWtMbndFVUJJbTZKYjJwTzljTDFHZnh4OTduNFpzcHVkYjBSSHkxdlRNcGJjdU5TMHpIbmlGU3VsX3UwcktxMG80WjY2emh4RFRaX1RSWTNZUkVtX1RyTVBvNUtXTnhXSDFQcExkeDRpeEItdEt6TDRGX1ZueFZ1bHRFQVVBN0VGanF3TFUyVGl0U0xJYU9UaF9xaw?oc=5",
+          "published_at": "2026-12-22T22:30:37+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVENKMDlPQUJXaWxmM3ZUdzUwS3BtVzNwaldxd3dENGJkZWtMbndFVUJJbTZKYjJwTzljTDFHZnh4OTduNFpzcHVkYjBSSHkxdlRNcGJjdU5TMHpIbmlGU3VsX3UwcktxMG80WjY2emh4RFRaX1RSWTNZUkVtX1RyTVBvNUtXTnhXSDFQcExkeDRpeEItdEt6TDRGX1ZueFZ1bHRFQVVBN0VGanF3TFUyVGl0U0xJYU9UaF9xaw?oc=5",
+      "first_reported_at": "2026-12-22T22:30:37+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-23T02:37:22.771338+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-23T03:29:20.639380+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-23T04:22:22.326025+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-23T05:17:33.161427+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-23T06:12:28.660412+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "ai watchdog warns safety",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -566,7 +795,7 @@
       "category": "Middle East",
       "importance": "Major",
       "background_only": false,
-      "score": 56.4,
+      "score": 55.4,
       "published_at": "2026-12-23T02:16:02+00:00",
       "source_count": 4,
       "reasons": [
@@ -576,14 +805,14 @@
       ],
       "sources": [
         {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
-          "published_at": "2026-12-23T01:50:00+00:00",
-          "paywalled": false
+          "name": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY1ZSSnpCZkxzcElRQ0NDQTdxMlVjaHRpN21JbGRKNkxKSmtGenliZ3dUZEJpMjFiNzZscXk5NWtleE9ucWl0WFgxeTVrOXNSV3gyWDJfa0FBTHFxRlFCeFdnak9nN3B6VDZWSUs0cWJJUDVkMnhfaGVrNHk4ODAwVGk5VGg?oc=5",
+          "published_at": "2026-12-23T01:10:03+00:00",
+          "paywalled": true
         },
         {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNX0hHV1h4VzlTNDZ6Zzd1d2tTOU1WZFVXLXdPd2RSd1ZDZ3ZocU5YYzRualloWTlSTDI2OWwwSHcxTkNoZkFqYXNmTk5kSDFYUTVoR3RUakVkLUk?oc=5",
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-23T02:16:02+00:00",
           "paywalled": false
         },
@@ -602,8 +831,8 @@
       ],
       "lead_url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
       "first_reported_at": "2026-12-23T01:49:45+00:00",
-      "update_count": 2,
-      "updated": false,
+      "update_count": 3,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-23T02:37:22.771338+00:00",
@@ -619,6 +848,10 @@
         },
         {
           "at": "2026-12-23T05:17:33.161427+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-23T06:12:28.660412+00:00",
           "source_count": 4
         }
       ],
@@ -669,251 +902,6 @@
       }
     },
     {
-      "id": "9a0ca5a3d88f",
-      "title": "AI Safety Watchdog Warns Humans Cannot Fully Account for All the Risks of AI Misalignment",
-      "summary": "AI Safety Watchdog Warns Humans Cannot Fully Account for All the Risks of AI Misalignment Gizmodo",
-      "image": "",
-      "category": "Tech",
-      "importance": "Major",
-      "background_only": false,
-      "score": 56.2,
-      "published_at": "2026-12-22T22:30:37+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event",
-        "frontier AI safety development"
-      ],
-      "sources": [
-        {
-          "name": "Gizmodo",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVENKMDlPQUJXaWxmM3ZUdzUwS3BtVzNwaldxd3dENGJkZWtMbndFVUJJbTZKYjJwTzljTDFHZnh4OTduNFpzcHVkYjBSSHkxdlRNcGJjdU5TMHpIbmlGU3VsX3UwcktxMG80WjY2emh4RFRaX1RSWTNZUkVtX1RyTVBvNUtXTnhXSDFQcExkeDRpeEItdEt6TDRGX1ZueFZ1bHRFQVVBN0VGanF3TFUyVGl0U0xJYU9UaF9xaw?oc=5",
-          "published_at": "2026-12-22T22:30:37+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVENKMDlPQUJXaWxmM3ZUdzUwS3BtVzNwaldxd3dENGJkZWtMbndFVUJJbTZKYjJwTzljTDFHZnh4OTduNFpzcHVkYjBSSHkxdlRNcGJjdU5TMHpIbmlGU3VsX3UwcktxMG80WjY2emh4RFRaX1RSWTNZUkVtX1RyTVBvNUtXTnhXSDFQcExkeDRpeEItdEt6TDRGX1ZueFZ1bHRFQVVBN0VGanF3TFUyVGl0U0xJYU9UaF9xaw?oc=5",
-      "first_reported_at": "2026-12-22T22:30:37+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-23T02:37:22.771338+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-23T03:29:20.639380+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-23T04:22:22.326025+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-23T05:17:33.161427+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "ai watchdog warns safety",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "1766f401f6f8",
-      "title": "A second Google AI safety researcher quits, warning development is too fast",
-      "summary": "A second Google AI safety researcher quits, warning development is too fast Quartz",
-      "image": "",
-      "category": "Tech",
-      "importance": "Major",
-      "background_only": false,
-      "score": 55.3,
-      "published_at": "2026-12-22T00:55:00+00:00",
-      "source_count": 3,
-      "reasons": [
-        "high-impact event",
-        "frontier AI safety development"
-      ],
-      "sources": [
-        {
-          "name": "Gadget Review",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOR2JaaDc2MnNUeWhMUEVGYlhwZ0pLdV8zWlZVWXNKRmt0ZGtucGZNUG14STZKSWVpajZGY2NTVXNLeV85VHVlSEg0VDlxVUx6OThxUzFwLTBkdXRvXy1UdFUtdEQyb1p1YmFsbDBlZWJWdGhHbUc0Z040UVVNdWRydmVoVU1mQ1lSWVVuQldBZw?oc=5",
-          "published_at": "2026-12-21T16:19:15+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Quartz",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01b0tPRnByMHZybjk1VTVZcmQzWlBDSmhjQjVCZG9ReDI5RUZLUUNnVEozZldYMFRydFdCZmxmS01CUGJVcFdHWUVMT0dvWk5od1Zla0drNmlHVTV4RGh3WGI0NnpLSVFOQTFaQXh3OThsa05LeE9r?oc=5",
-          "published_at": "2026-12-21T12:46:22+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16S2c1TGRVSjdFY2tFeklBbmFqTGxjYUszVDhHUmxZWEtENDRHS1d6RDd4bTBwVWtqUzBMRG1nTE1FQlE0RmxZTDVuN1VoVWRYNldxaFliYVgzWmJvR0MyZlhZNVpIMlR3bU16VXBRRUJoOUp6eWc?oc=5",
-          "published_at": "2026-12-22T00:55:00+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01b0tPRnByMHZybjk1VTVZcmQzWlBDSmhjQjVCZG9ReDI5RUZLUUNnVEozZldYMFRydFdCZmxmS01CUGJVcFdHWUVMT0dvWk5od1Zla0drNmlHVTV4RGh3WGI0NnpLSVFOQTFaQXh3OThsa05LeE9r?oc=5",
-      "first_reported_at": "2026-12-21T16:19:15+00:00",
-      "update_count": 3,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-22T20:23:03.984273+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-22T21:17:14.326537+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-12-22T21:25:35.790017+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-12-22T22:17:16.560703+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-12-22T23:12:36.408480+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-12-23T00:07:41.180517+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-12-23T01:02:18.398817+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-12-23T01:43:47.862443+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-12-23T02:37:22.771338+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-12-23T03:29:20.639380+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-23T04:22:22.326025+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-23T05:17:33.161427+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "google ai safety",
-        "search_days": 730,
-        "searched_days": 180,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "1766f401f6f8",
-      "title": "Google engineer resigns over AI safety concerns, warning models are getting better at deception",
-      "summary": "Google engineer resigns over AI safety concerns, warning models are getting better at deception CGTN",
-      "image": "",
-      "category": "Tech",
-      "importance": "Major",
-      "background_only": false,
-      "score": 55.0,
-      "published_at": "2026-12-20T06:56:04+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event",
-        "frontier AI safety development"
-      ],
-      "sources": [
-        {
-          "name": "CGTN",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS3BGb3FqYzJaOG1RTTRXZ0ZLQWMtX2J2czdZRF9qaTN1b2RmZXFqbWFMM3VJMnFDQjhRd0EzdzMzYlBoNE9xU2xuSzRvbXdLVVJUVzhvQ2xFRm1GQVN5TVg3dDg0V3NLczVKdjVqWjRQSmIxeTVYU1p0NVVRNUN2R0padlBoeXZCWFFiQjBpQzBGZGNVa2lTSktBcHpTdktHRUFibHNJSQ?oc=5",
-          "published_at": "2026-12-20T06:56:04+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS3BGb3FqYzJaOG1RTTRXZ0ZLQWMtX2J2czdZRF9qaTN1b2RmZXFqbWFMM3VJMnFDQjhRd0EzdzMzYlBoNE9xU2xuSzRvbXdLVVJUVzhvQ2xFRm1GQVN5TVg3dDg0V3NLczVKdjVqWjRQSmIxeTVYU1p0NVVRNUN2R0padlBoeXZCWFFiQjBpQzBGZGNVa2lTSktBcHpTdktHRUFibHNJSQ?oc=5",
-      "first_reported_at": "2026-12-21T16:19:15+00:00",
-      "update_count": 4,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-22T20:23:03.984273+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-22T21:17:14.326537+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-12-22T21:25:35.790017+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-12-22T22:17:16.560703+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-12-22T23:12:36.408480+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-12-23T00:07:41.180517+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-12-23T01:02:18.398817+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-12-23T01:43:47.862443+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-12-23T02:37:22.771338+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-12-23T03:29:20.639380+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-23T04:22:22.326025+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-23T05:17:33.161427+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Second Google engineer resigns publicly amid AI concerns",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
-            "published_at": "2026-12-19T19:26:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-19T19:26:00+00:00",
-        "search_query": "google ai resignation safety",
-        "search_days": 730,
-        "searched_days": 180,
-        "search_status": "matched"
-      }
-    },
-    {
       "id": "f11ff29ce12f",
       "title": "GM enters Tomahawk missile supply chain as Raytheon awards new manufacturing deal to defence arm",
       "summary": "GM enters Tomahawk missile supply chain as Raytheon awards new manufacturing deal to defence arm Livemint",
@@ -942,10 +930,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-22T20:23:03.984273+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-22T21:17:14.326537+00:00",
           "source_count": 1
         },
@@ -987,6 +971,10 @@
         },
         {
           "at": "2026-12-23T05:17:33.161427+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-23T06:12:28.660412+00:00",
           "source_count": 1
         }
       ],
@@ -1071,6 +1059,10 @@
         {
           "at": "2026-12-23T05:17:33.161427+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-23T06:12:28.660412+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1091,8 +1083,8 @@
       "importance": "Major",
       "background_only": false,
       "score": 48.5,
-      "published_at": "2026-12-21T12:47:35+00:00",
-      "source_count": 1,
+      "published_at": "2026-12-22T05:05:19+00:00",
+      "source_count": 2,
       "reasons": [
         "high-impact event",
         "reported fatalities"
@@ -1103,17 +1095,19 @@
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZZWR2ZnplbkM2V2dSNnh1TDJfU0RQbWxxNmVZSTczOElSQzZja3h5aGVOcGRPYjBTbS1BWXR2LVFkSUtubHpKSXpaYkpIMTV2MVExeVRkOUE0Y3M?oc=5",
           "published_at": "2026-12-21T12:47:35+00:00",
           "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMGRWODFCLWRreHNrdk44N2NDaS1xVHgyUG1hdUo3X1h3Q1FXV0FLcGc5VGpaNlk4cXBHdXdOamd2WmpqT2RtMS1oSmxqUW5Xb2I3anZ5NFBtV09NUWFXN1pEUXFEa1FMblJ2OHRsU05JQkZudzRHa2kxczNzcTJwZ2R5NFY4aWJwS2dTX3Jma0Joa3NyWmtnc0tLd1hOSlVJM3RqWFQxYVFjejBmc1MzYjhZTHIybE9GRUliQ9IBwgFBVV95cUxNQjFQbm1lZEcwWktQU0JUZW1jRGRocUE4ZnJoZW91cEMxb1dtdXlUcHNYRWZzS1JjWW9qdmxDUmR4Y1pqWGdYQk53cjZjMjJjYVI5WFRzOTJsZEtKa3NjdUxrc1JLSDNMMDl3c0xxZ3ZIZFhjaGdLUDRzSU8tVV9yMUx6LWZNaGtsZ09tdVJXT1pybnA0SURkNlpkazhYWVhIMWlJeXF4TnZIRDBsTzd3azBZZTk3U0JsNGI1ME1Bd09sZw?oc=5",
+          "published_at": "2026-12-22T05:05:19+00:00",
+          "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZZWR2ZnplbkM2V2dSNnh1TDJfU0RQbWxxNmVZSTczOElSQzZja3h5aGVOcGRPYjBTbS1BWXR2LVFkSUtubHpKSXpaYkpIMTV2MVExeVRkOUE0Y3M?oc=5",
       "first_reported_at": "2026-12-21T12:47:35+00:00",
-      "update_count": 1,
-      "updated": false,
+      "update_count": 2,
+      "updated": true,
       "coverage_history": [
-        {
-          "at": "2026-12-22T20:23:03.984273+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-22T21:17:14.326537+00:00",
           "source_count": 1
@@ -1157,6 +1151,10 @@
         {
           "at": "2026-12-23T05:17:33.161427+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-23T06:12:28.660412+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1166,56 +1164,6 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
-      }
-    },
-    {
-      "id": "b799dc6aba53",
-      "title": "Video | CCTV Captures Horrific Delhi DTC Bus Crash That Killed 8",
-      "summary": "Video | CCTV Captures Horrific Delhi DTC Bus Crash That Killed 8 NDTV",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 46.7,
-      "published_at": "2026-12-21T13:47:33+00:00",
-      "source_count": 1,
-      "reasons": [
-        "reported fatalities",
-        "significant accident with human impact"
-      ],
-      "sources": [
-        {
-          "name": "NDTV",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcl9MVk9UUFlEdVhRaDc0RGVBT2tvRmhlVTJYWGxlV0hkLU92UDdLdDRBb1RTaWVOWGoxUVEtT0piN0Rfb01nZkdsSlV4cG9WSXBFdC1PODc3aTVoQW4wSkFPZkFBb1B2WDRwTnJ1NVdVRHdJYkwyd0lTUDJaVWdXNENfcEl4Z3Y1OHhRS2p1Zk5lTDBDYnc?oc=5",
-          "published_at": "2026-12-21T13:47:33+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcl9MVk9UUFlEdVhRaDc0RGVBT2tvRmhlVTJYWGxlV0hkLU92UDdLdDRBb1RTaWVOWGoxUVEtT0piN0Rfb01nZkdsSlV4cG9WSXBFdC1PODc3aTVoQW4wSkFPZkFBb1B2WDRwTnJ1NVdVRHdJYkwyd0lTUDJaVWdXNENfcEl4Z3Y1OHhRS2p1Zk5lTDBDYnc?oc=5",
-      "first_reported_at": "2026-12-21T13:47:33+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-23T03:29:20.639380+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-23T04:22:22.326025+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-23T05:17:33.161427+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "Video | CCTV Captures Horrific Delhi DTC Bus Crash That Killed 8",
-        "search_days": 730,
-        "searched_days": null,
-        "search_status": "queued"
       }
     },
     {
@@ -1256,7 +1204,7 @@
         {
           "name": "Axios",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WUUJPM2w2Zkh0V1Zsd253bWF1dzdFM2NSZ0ZrN25HcWdNdWtrRWI5VUJjQnRaV09qQnlKVll0akJKVll4M0xJUGlWbTFfODlHa3N1dmNCNUdYdVBrbTVYWTdyY21lMXE0azN5MG9teUpfaE8w?oc=5",
-          "published_at": "2026-12-22T20:23:34+00:00",
+          "published_at": "2026-12-22T20:23:52+00:00",
           "paywalled": false
         }
       ],
@@ -1284,6 +1232,10 @@
         {
           "at": "2026-12-23T05:17:33.161427+00:00",
           "source_count": 4
+        },
+        {
+          "at": "2026-12-23T06:12:28.660412+00:00",
+          "source_count": 4
         }
       ],
       "context": {
@@ -1304,7 +1256,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 45.1,
-      "published_at": "2026-12-20T10:50:28+00:00",
+      "published_at": "2026-12-20T20:05:00+00:00",
       "source_count": 1,
       "reasons": [
         "high-impact event",
@@ -1314,19 +1266,15 @@
         {
           "name": "AP News",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ?oc=5",
-          "published_at": "2026-12-20T10:50:28+00:00",
+          "published_at": "2026-12-20T20:05:00+00:00",
           "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ?oc=5",
       "first_reported_at": "2026-12-20T13:15:51+00:00",
-      "update_count": 10,
-      "updated": false,
+      "update_count": 11,
+      "updated": true,
       "coverage_history": [
-        {
-          "at": "2026-12-22T20:23:03.984273+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-22T21:17:14.326537+00:00",
           "source_count": 1
@@ -1369,6 +1317,10 @@
         },
         {
           "at": "2026-12-23T05:17:33.161427+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-23T06:12:28.660412+00:00",
           "source_count": 1
         }
       ],
@@ -1435,10 +1387,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-22T20:23:03.984273+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-22T21:17:14.326537+00:00",
           "source_count": 1
         },
@@ -1481,6 +1429,10 @@
         {
           "at": "2026-12-23T05:17:33.161427+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-23T06:12:28.660412+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1490,6 +1442,91 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
+      }
+    },
+    {
+      "id": "57fb13cfd2fa",
+      "title": "Trump to meet Israel’s new prime minister Eisenkot in Florida, and other Mideast news",
+      "summary": "Trump to meet Israel’s new prime minister Eisenkot in Florida, and other Mideast news AP News",
+      "image": "",
+      "category": "Middle East",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 38.6,
+      "published_at": "2026-12-22T22:17:03+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWUU1TXNGZ0ZndE1kYUE2ZGVIMDYwdzlKOEFLaWE1eHp4eEd5dTVPZFVuaUNCZFdoXzdXV0R5VnBCamN6V09jTk9IR2hqU2s3OTBOeWVoRHpyQ09VS016SWNncmJtaUZMQXJRams3NkRvcDJrTEpidVVXVWlTVlE0S0dVTjR0dHpkVVlfNmxhNXpnQ29jbUczTk1mcTBaaE5GNE83S1l3cw?oc=5",
+          "published_at": "2026-12-22T08:28:37+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-22T22:17:03+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWUU1TXNGZ0ZndE1kYUE2ZGVIMDYwdzlKOEFLaWE1eHp4eEd5dTVPZFVuaUNCZFdoXzdXV0R5VnBCamN6V09jTk9IR2hqU2s3OTBOeWVoRHpyQ09VS016SWNncmJtaUZMQXJRams3NkRvcDJrTEpidVVXVWlTVlE0S0dVTjR0dHpkVVlfNmxhNXpnQ29jbUczTk1mcTBaaE5GNE83S1l3cw?oc=5",
+      "first_reported_at": "2026-12-22T22:17:03+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-23T06:12:28.660412+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Who is Israel’s new prime minister, Gadi Eisenkot?",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss",
+            "published_at": "2026-12-10T20:22:42+00:00"
+          },
+          {
+            "title": "Gadi Eisenkot sworn in as Israel’s next prime minister",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
+            "published_at": "2026-12-10T21:44:43+00:00"
+          },
+          {
+            "title": "Trump to meet Israel's Eisenkot at Mar-a-Lago as he weighs Iran strikes",
+            "source": "Axios",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lSjQtZ21OQnNyNEsyS3ZDaFVRbW9tVnRzUzF0UndYWjlRY3FGUWhXTEFuMjM5LUNZWFM0NVVhUGI4OEZfbE9UQkVDaW9za0pMdHlBbGZ0WlFvWUlEOWVmTjlZRWRZZ3hqZnFtdV9rZGZ4ZDdveVdzUFdR?oc=5",
+            "published_at": "2026-12-13T08:00:00+00:00"
+          },
+          {
+            "title": "Israel's Eisenkot expected to meet Trump in Florida this month, officials say",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZHZRajF3eml6QUxuZ2szcXRYUGFud0lLcVRyXzdUZXZ3NVVqOWFaelhRRkVVV29qTXJ2b1ZPd2tESDdCZXlnTWlwUEZlRUdtVy1OWHRQRXF0V2NsWFZCS3I4MFIxV1YyVDFPYjR1QmJxWVdGUzA4QlFwMXFqdzNrZS10Q1V1UHBGeW03NGZxYjM0YUV6S3hEQ3BtY0gtMk1uTG83SkNveWdHTTlYUkkzWDljb0M?oc=5",
+            "published_at": "2026-12-13T08:00:00+00:00"
+          },
+          {
+            "title": "Israel’s Eisenkot Plans to Visit Trump in Florida This Month",
+            "source": "Bloomberg.com",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZmh4OW9JYUd4cUtnTUxXNVNuUTRBVmNnXzBwLWJLNzVLdW5yZ3NwTmtDekJoZVRGMmd5bkdPbnh5NW5PMkc5a0psUl9PcDV5WFVBNlRtcDJEUzRsRHVhbUpLTW42dlhyNjZPcUEzYXJCZk1mZVJKUF8xY0p1ZlEyQkVwekVaaGVESHZtRmJ0Z3YzNFJ5aDdpdXhKVWxOODktTGlJSHRTeURKc3JWckVfdktfNA?oc=5",
+            "published_at": "2026-12-13T08:00:00+00:00"
+          },
+          {
+            "title": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSnRHOGRYOTZReVlQTFNDX25nb1JSNFozQzFtX21wcFlaRjdYNlgxd21tR2E5WWRreEM3N25mN1ozTHc5SDZyYVNuR0RDQzgyYld6SFc2TWF4em50ZE9qa1JSeXhzZUpoNGZiQW1wVFVVSXJkRlUyNF9VZDRyV3p1X2FacjZaTXlsa3JOSnZMU29IN2xlakItWW5CbFZvc2FVYVNFOGwxR0w0MC1vajJwaUdn0gG3AUFVX3lxTE1XWUpZMXdEQ2FObm5tRFFWM0pJWEVhY0dWcE5wNnFhVngyNWlUY0Z3NVlBTUNyaDl0RjVwT0RUMGo4VGozTFpnQkhfemJFb211VktWSkx1czBRbzRMY2hsdjhYeWR2M3hCTzNKMmROWjkzVWU0QzVEZzNJXzViT0JJaG40VFVTeTlmN09RUmNKUERVZHdFQXNMUUczaWUxcmZEVUlraGV2VFh4WWtzRWNKV0RLM2ZLRQ?oc=5",
+            "published_at": "2026-12-21T13:21:57+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-10T20:22:42+00:00",
+        "search_query": "trump israel eisenkot",
+        "search_days": 730,
+        "searched_days": null,
+        "search_status": "matched"
       }
     },
     {
@@ -1527,10 +1564,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-22T20:23:03.984273+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-22T21:17:14.326537+00:00",
           "source_count": 2
         },
@@ -1572,6 +1605,10 @@
         },
         {
           "at": "2026-12-23T05:17:33.161427+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-23T06:12:28.660412+00:00",
           "source_count": 2
         }
       ],
@@ -1657,6 +1694,10 @@
         {
           "at": "2026-12-23T05:17:33.161427+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-23T06:12:28.660412+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1733,12 +1774,6 @@
       "published_at": "2026-12-22T14:07:48+00:00"
     },
     {
-      "title": "Second Google engineer resigns publicly amid AI concerns",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
-      "published_at": "2026-12-19T19:26:00+00:00"
-    },
-    {
       "title": "RTX awards subcontract to GM for Tomahawk missile components",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRVRPT09jaWxLX2dpT241LUxzN21uWXdBNzhfR2VNcjh3cS1jZXlUcG55OFZ6bUY5TmM5cnh4dDRkZGF6WDVDbWVQTEVEdlVuTl85alRDQkt6eUdtTURnZm9YTFJ4SFJ0d1dlZ01KemIxb3diZ0FQcndwTmNkODhXcllGLUNVSVRhc2N3XzBLWUlfMXMta0lMaVM1c1pXLWV6T1hRODlZWndwODBZVGU4UUZ0UGJrWnFnVXhR?oc=5",
@@ -1767,6 +1802,36 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5",
       "published_at": "2026-12-19T08:00:00+00:00"
+    },
+    {
+      "title": "Who is Israel’s new prime minister, Gadi Eisenkot?",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss",
+      "published_at": "2026-12-10T20:22:42+00:00"
+    },
+    {
+      "title": "Gadi Eisenkot sworn in as Israel’s next prime minister",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
+      "published_at": "2026-12-10T21:44:43+00:00"
+    },
+    {
+      "title": "Trump to meet Israel's Eisenkot at Mar-a-Lago as he weighs Iran strikes",
+      "source": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lSjQtZ21OQnNyNEsyS3ZDaFVRbW9tVnRzUzF0UndYWjlRY3FGUWhXTEFuMjM5LUNZWFM0NVVhUGI4OEZfbE9UQkVDaW9za0pMdHlBbGZ0WlFvWUlEOWVmTjlZRWRZZ3hqZnFtdV9rZGZ4ZDdveVdzUFdR?oc=5",
+      "published_at": "2026-12-13T08:00:00+00:00"
+    },
+    {
+      "title": "Israel's Eisenkot expected to meet Trump in Florida this month, officials say",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZHZRajF3eml6QUxuZ2szcXRYUGFud0lLcVRyXzdUZXZ3NVVqOWFaelhRRkVVV29qTXJ2b1ZPd2tESDdCZXlnTWlwUEZlRUdtVy1OWHRQRXF0V2NsWFZCS3I4MFIxV1YyVDFPYjR1QmJxWVdGUzA4QlFwMXFqdzNrZS10Q1V1UHBGeW03NGZxYjM0YUV6S3hEQ3BtY0gtMk1uTG83SkNveWdHTTlYUkkzWDljb0M?oc=5",
+      "published_at": "2026-12-13T08:00:00+00:00"
+    },
+    {
+      "title": "Israel’s Eisenkot Plans to Visit Trump in Florida This Month",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZmh4OW9JYUd4cUtnTUxXNVNuUTRBVmNnXzBwLWJLNzVLdW5yZ3NwTmtDekJoZVRGMmd5bkdPbnh5NW5PMkc5a0psUl9PcDV5WFVBNlRtcDJEUzRsRHVhbUpLTW42dlhyNjZPcUEzYXJCZk1mZVJKUF8xY0p1ZlEyQkVwekVaaGVESHZtRmJ0Z3YzNFJ5aDdpdXhKVWxOODktTGlJSHRTeURKc3JWckVfdktfNA?oc=5",
+      "published_at": "2026-12-13T08:00:00+00:00"
     },
     {
       "title": "Roads blocked in Beirut protest as government refers Hezbollah explosives case to court",
@@ -1803,6 +1868,12 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYl9ZRFd6bkE0NF9zbk9YS18ycVRxTVBaZ1NxdU4ySlFJenRjY3JaQWowV2FPaGE3YnZ3eVluU2Jzak1XOGFrZjY0b0FkS2pKdHoyOTdVYmdDWHR4TW12THFORmJtbkg4X0hIZVZtWURpOVNsd2JWUC1ld2gxeEx5bDN3YjBJTnpxc2lVSEVnRlBjbV9XbndNTTZENlNoYVVuanBKN2VRVk8tdjZfNXfSAbMBQVVfeXFMTlR1bUZYdjB5dWNCNnl1N1pTR0JMMGltb09Oc0pBNFYxelNzU0dwendZVUtnQ3JoMy15dkQ0aXBrSjVMdzlubjRsa0pQc1R0ZnVPbl9YMzB5OThza0k1UkdMOHpha0JaUFlYM2NFNnM5aVZCeDZjSlJJUVVLdzBpU0RZRFU5STNkY0ZPandlWUtrMlhYX1MzUlJIdTVwV1hvdmFWcHEwVXFrajlPX3VRUkJrWFE?oc=5",
       "published_at": "2026-09-22T07:00:00+00:00"
+    },
+    {
+      "title": "Afghan officials say new Pakistani airstrikes have killed 12 people, mostly women and children",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcXFXX3A4ZGtHMmxLc0hhTHU1VVdzY25fN3EtMDVfMGFUajlnZXEtVUE2MEQtblNVUnZ2anFfRnF4ZWVFaVBWMzNrT1ljQlhQU05mem05VEpGdlBlZ2g3SjR4LXF3aEh1VVR4WHJSb0wtenp5akFUWHBoZDV0VFRVRE1qeHhLYUtBRUVXSVh6R1d4c3E5R3d4U1NsdFJLdw?oc=5",
+      "published_at": "2026-12-23T04:40:00+00:00"
     },
     {
       "title": "Pakistani airstrike in Afghanistan kills 12, Taliban government says",
@@ -1899,6 +1970,12 @@
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-22T12:47:13+00:00"
+    },
+    {
+      "title": "Trump to meet Israel’s new prime minister Eisenkot in Florida, and other Mideast news",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWUU1TXNGZ0ZndE1kYUE2ZGVIMDYwdzlKOEFLaWE1eHp4eEd5dTVPZFVuaUNCZFdoXzdXV0R5VnBCamN6V09jTk9IR2hqU2s3OTBOeWVoRHpyQ09VS016SWNncmJtaUZMQXJRams3NkRvcDJrTEpidVVXVWlTVlE0S0dVTjR0dHpkVVlfNmxhNXpnQ29jbUczTk1mcTBaaE5GNE83S1l3cw?oc=5",
+      "published_at": "2026-12-22T08:28:37+00:00"
     },
     {
       "title": "China warns US to stop disrupting its ties with Latin America after visa revocations",
@@ -2069,6 +2146,12 @@
       "published_at": "2026-12-20T22:28:58+00:00"
     },
     {
+      "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ?oc=5",
+      "published_at": "2026-12-20T20:05:00+00:00"
+    },
+    {
       "title": "Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbW5FSHpVZTY2M2hjVWc5elFhanpqeDd2WEtmQncwR1VKSzEtVzlOV1IzTXJxTjNxQ05RSUxYU3FxTzRTa2xoWWFCZ1RyTEluTzBkXzFhZkVJOG43b2VsMDA2YWNEYWtxTXJjZmxlczVrSERoQWhLYlg5ZkM3MnJyVXJIblB1ZWl2UjF5SWpLYVhaLUJFTWc?oc=5",
@@ -2097,12 +2180,6 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRVAtWUw5VmJ4SlBhdmVMMFVZTmxwX1gzdTZ3U0pSRHhpMVB0ekw2cndYOWlKUVRjMmdTZXVQRWRJUWtnV3AtNlhtajl5MmdHSlVrZVBYTHRkZl8wOXQtTHk4czEza3liU0tWamVBbnBLZnpTT0xOUVlRX3pCdmhEM3RpRTd0eGxFRjNCNVVDbm4tMUswZW5qZWJuNlZZZGJheUl5NEhMbnRXVjIyMU1UQzhjZXdLc3loUnc?oc=5",
       "published_at": "2026-12-20T11:39:44+00:00"
-    },
-    {
-      "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ?oc=5",
-      "published_at": "2026-12-20T10:50:28+00:00"
     },
     {
       "title": "Dozens injured in Israel as anti-government protests turn violent",
@@ -2175,6 +2252,12 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONGg2YUF1YUhMLTZzWU1Zb05DdTdLZDU0NkJiYkl1NGxnbGVmcGxrb2R0V2FxaUpYelZMTG1jTTBtcFY2QmFoakFSbHpvNHRBcHZKckhxVlc4LUZtS29EYjNPMk1nRVZYQlhMNkpseVJjcVpkNkFMZnZYOF9iV1MyRWZ4RTZkeVRTMHd3REZTUzllY19sUzUyYTE1cVhVcUdhUVBFblh0WDAxNTTSAbABQVVfeXFMTWxsTndGU3o0enYwM0gyRGZyVmIwbURPR0FjMUktbXM1WTFrQzNRQk1LRzFTeDhnZTZKazhJOGl0TUlLdVNTUUxqMG15a2t2SkkxU251MGVUMmZ6RWJqa2wwZjhOVHBRYTBneFJRTVlhU2RESU9OTEMxTU02Vm9xNEVWaUlHV3NQakg0eHhrQUt6WFhjYTZnOXgwQ2lCaXRydGNTcHJ2N3I5eXZwT3BkaXk?oc=5",
       "published_at": "2026-12-19T20:26:15+00:00"
+    },
+    {
+      "title": "Second Google engineer resigns publicly amid AI concerns",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
+      "published_at": "2026-12-19T19:26:00+00:00"
     },
     {
       "title": "Serbia seeks international help to investigate blasts at an explosives factory",
@@ -3191,24 +3274,6 @@
       "published_at": "2026-12-13T09:00:00+00:00"
     },
     {
-      "title": "Trump to meet Israel's Eisenkot at Mar-a-Lago as he weighs Iran strikes",
-      "source": "Axios",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lSjQtZ21OQnNyNEsyS3ZDaFVRbW9tVnRzUzF0UndYWjlRY3FGUWhXTEFuMjM5LUNZWFM0NVVhUGI4OEZfbE9UQkVDaW9za0pMdHlBbGZ0WlFvWUlEOWVmTjlZRWRZZ3hqZnFtdV9rZGZ4ZDdveVdzUFdR?oc=5",
-      "published_at": "2026-12-13T08:00:00+00:00"
-    },
-    {
-      "title": "Israel's Eisenkot expected to meet Trump in Florida this month, officials say",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZHZRajF3eml6QUxuZ2szcXRYUGFud0lLcVRyXzdUZXZ3NVVqOWFaelhRRkVVV29qTXJ2b1ZPd2tESDdCZXlnTWlwUEZlRUdtVy1OWHRQRXF0V2NsWFZCS3I4MFIxV1YyVDFPYjR1QmJxWVdGUzA4QlFwMXFqdzNrZS10Q1V1UHBGeW03NGZxYjM0YUV6S3hEQ3BtY0gtMk1uTG83SkNveWdHTTlYUkkzWDljb0M?oc=5",
-      "published_at": "2026-12-13T08:00:00+00:00"
-    },
-    {
-      "title": "Israel’s Eisenkot Plans to Visit Trump in Florida This Month",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZmh4OW9JYUd4cUtnTUxXNVNuUTRBVmNnXzBwLWJLNzVLdW5yZ3NwTmtDekJoZVRGMmd5bkdPbnh5NW5PMkc5a0psUl9PcDV5WFVBNlRtcDJEUzRsRHVhbUpLTW42dlhyNjZPcUEzYXJCZk1mZVJKUF8xY0p1ZlEyQkVwekVaaGVESHZtRmJ0Z3YzNFJ5aDdpdXhKVWxOODktTGlJSHRTeURKc3JWckVfdktfNA?oc=5",
-      "published_at": "2026-12-13T08:00:00+00:00"
-    },
-    {
       "title": "AstraZeneca nears $10bn deal to buy rare disease biotech Rhythm",
       "source": "Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQXBDME1nRWkwb2N3RE0ySGZFMFl3ZUgzNDVSVXlQUUN6N1hBUU1CZENRTU8wVlBCX2JYV2JxVjFlVTBHZEFYVHhMQkZCVWFkT2paQnNkSURJMDM3TWN4VXNqNzZ4YVFMNmpQUWRjUWFlMElnR3dMeWN0LVR6dl9PTFZwZy0?oc=5",
@@ -3443,12 +3508,6 @@
       "published_at": "2026-12-11T00:53:00+00:00"
     },
     {
-      "title": "Gadi Eisenkot sworn in as Israel’s next prime minister",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
-      "published_at": "2026-12-10T21:44:43+00:00"
-    },
-    {
       "title": "Law firms Hogan Lovells Cadwalader and Cahill set to merge as hiring wars roil legal industry",
       "source": "Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWkRXdWRHM2ZWMFNzdnBvU0pQQ1B1NkNLcG5OTU1KTTNMdHh4UFUyQWk5SGdwdk9UNVpVaDFyLWd0dXN3UzlwWmNLUlBTaXdtTkV4MEFzU1Zld1FjWGFPcWZnUHcwNmVXV0RPT1ptNld6T1JIckNIY294OGFoTkJwY0g1T0E?oc=5",
@@ -3477,12 +3536,6 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS0VCVVNCdWtJdTE2VlBwVmF1c1dxMjJWSGY4NkVuLUVSMkw0N3lNVEYzSGdzUExwaU5QZDVFOVdXOUVJcktZVXVfQWtkTXVsaHlOem1nV1JjeGhrWGtLRThYV2hsRFh0Q1lnazh4NzRaMEZGYnZYdUdleEZjQWJvSUROX2xsRFFFeGxqNTl2UUQ3NXVNbktucQ?oc=5",
       "published_at": "2026-12-10T20:39:01+00:00"
-    },
-    {
-      "title": "Who is Israel’s new prime minister, Gadi Eisenkot?",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss",
-      "published_at": "2026-12-10T20:22:42+00:00"
     },
     {
       "title": "Gadi Eisenkot replaces Benjamin Netanyahu as Israel’s prime minister",
@@ -4677,21 +4730,45 @@
       "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMVVMWHBKN01FTHVOdjdPMXo0aDRod010X0FqV3BPSmNESmowTm51SWUzRE5QaFdwLWVRVTBEeXV6WWpmWmZES2Fqenk0enVOa2xVRGVjdXBrb1lyQkNpYTMtT1VZSFV5ZTZfM0FTakU2RlNaYzRKRUk4ekQ0R1JTZWhPQ2V6WDJRZkNFckFxVTlEdmRBdGRHaDlBVXZlRGhYNUtoQV9qX3Jjc3FH?oc=5",
       "published_at": "2026-12-03T00:00:00+00:00"
-    },
-    {
-      "title": "Iran war live: Tehran threatens to hit regional energy hubs if attacked",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss",
-      "published_at": "2026-12-03T00:00:00+00:00"
-    },
-    {
-      "title": "Rubio warns Ukraine war risks spreading into other countries",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-02T23:41:16+00:00"
     }
   ],
   "context_checks": {
+    "1766f401f6f8": {
+      "version": 4,
+      "query": "google ai safety",
+      "at": "2026-12-23T06:12:28.660412+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "89d3ca818fa9": {
+      "version": 4,
+      "query": "anthropic ai safety",
+      "at": "2026-12-23T06:12:28.660412+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "5ea60bd491c7": {
+      "version": 4,
+      "query": "pakistani afghanistan taliban",
+      "at": "2026-12-23T06:12:28.660412+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "cc675e4846fb": {
+      "version": 4,
+      "query": "afghan pakistani say",
+      "at": "2026-12-23T06:12:28.660412+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
     "9a0ca5a3d88f": {
       "version": 4,
       "query": "ai watchdog warns safety",
@@ -4700,33 +4777,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "1766f401f6f8": {
-      "version": 4,
-      "query": "google ai safety",
-      "at": "2026-12-23T05:17:33.161427+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
-    },
-    "89d3ca818fa9": {
-      "version": 4,
-      "query": "anthropic ai safety",
-      "at": "2026-12-23T05:17:33.161427+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 365
-    },
-    "5ea60bd491c7": {
-      "version": 4,
-      "query": "pakistani afghanistan taliban",
-      "at": "2026-12-23T05:17:33.161427+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
     },
     "477bbff4a6ad": {
       "version": 4,
@@ -9181,15 +9231,6 @@
       "stage": 3,
       "matched": false,
       "exhausted": true,
-      "searched_days": 730
-    },
-    "808f4b6ba541": {
-      "version": 4,
-      "query": "duterte icc trial war",
-      "at": "2026-12-01T14:57:08.229362+00:00",
-      "stage": 2,
-      "matched": true,
-      "exhausted": false,
       "searched_days": 730
     }
   }
