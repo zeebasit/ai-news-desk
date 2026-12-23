@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:12:09.972060+00:00",
+  "generated_at": "2026-12-23T21:07:16.843536+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -45,10 +45,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T10:32:26.221633+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-23T11:27:19.043006+00:00",
           "source_count": 2
         },
@@ -91,6 +87,10 @@
         {
           "at": "2026-12-23T20:12:09.972060+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-23T21:07:16.843536+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -116,6 +116,87 @@
         ],
         "coverage_from": "2026-12-05T20:35:20+00:00",
         "search_query": "russian christmas ukraine ceasefire",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "855d488a5b4f",
+      "title": "Anthropic AI agents could bypass safety controls, report warns",
+      "summary": "Anthropic AI agents could bypass safety controls, report warns BBC",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
+      "category": "Tech",
+      "importance": "Major",
+      "background_only": false,
+      "score": 61.2,
+      "published_at": "2026-12-23T16:07:21+00:00",
+      "source_count": 3,
+      "reasons": [
+        "high-impact event",
+        "frontier AI safety development"
+      ],
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-23T12:36:17+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "The Verge",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnVyaU1OX2xld1I5SVFSZzR4djllZF9hVF91djNYYlNqbXNYTXRHbnFYM0VxM0pZM0taeDQ4Q2Z3c3U0V011Nk9YZkt0OUhtSnk3QkFjLTNVOXUyR3NnRGN0TnlselNVUVpiUG9NenhqTEdNZjdNb1Q2dUtYSUhsQW45X1Vnb3dwNGpKVXNJaW5ucmh1WmE3dEhnUXVnMmN2QnpOQ3NYLUE?oc=5",
+          "published_at": "2026-12-23T16:07:21+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUXN3RnVwZ08tVC1nXzdFQ2phQ2IwYmloZlpiMkRWY0xkTk1PcHYxbWxoMnhrMHcwUEMtaVoyRzRVSnZkLW02OXdoMDB2bUVOTkR6YXI3aUJHWm5PakcxZmVHWjBNOXZSMW1la0xJbVZJRko2UkhGd0ZBQ1FjUWp0TWFXNC0?oc=5",
+          "published_at": "2026-12-22T19:00:15+00:00",
+          "paywalled": true
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mdjBVOXotWEctNkV4VWtDcFJveTZyUGhQZmhOeUMxOEpEMlFhWmNfdy1TdXBwZGNwbUVPNU1ya2xUaklMa2lKWkdUcHZuMTVwMjJESkphQnlsRVk?oc=5",
+      "first_reported_at": "2026-12-23T16:07:21+00:00",
+      "update_count": 2,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-12-23T16:30:56.054842+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-23T17:27:39.144174+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-23T18:23:18.459416+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-23T19:17:21.807658+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-23T20:12:09.972060+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-23T21:07:16.843536+00:00",
+          "source_count": 3
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Anthropic’s safety controls cannot stop rogue AI, report finds",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
+            "published_at": "2026-12-23T02:55:23+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-23T02:55:23+00:00",
+        "search_query": "anthropic ai safety",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "matched"
@@ -158,6 +239,10 @@
       "coverage_history": [
         {
           "at": "2026-12-23T20:12:09.972060+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-23T21:07:16.843536+00:00",
           "source_count": 2
         }
       ],
@@ -215,10 +300,10 @@
       "lead_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNamN6bjJqQm9GaGNGYUNvN1VUSGo4VlF2bE1Sam1fMTNSek9uWkh5TmVFTE5aQ2NzNFNQS1JXWXFtSWZKcHFlWUZOR3VpRjlqdWRGbmlkUHRCRE1SdkZLSmpSc3R6X1MxMWtxYVVOMTVsY2cyZkdUZHNlVEh5X1l2T2xfc1k3OERweDdxTlozTXVvUQ?oc=5",
       "first_reported_at": "2026-12-23T15:48:00+00:00",
       "update_count": 2,
-      "updated": true,
+      "updated": false,
       "coverage_momentum": {
         "new_sources": 3,
-        "hours": 2.74,
+        "hours": 2.73,
         "bonus": 8.0
       },
       "coverage_history": [
@@ -237,6 +322,10 @@
         {
           "at": "2026-12-23T20:12:09.972060+00:00",
           "source_count": 4
+        },
+        {
+          "at": "2026-12-23T21:07:16.843536+00:00",
+          "source_count": 4
         }
       ],
       "context": {
@@ -253,76 +342,6 @@
         "search_days": 730,
         "searched_days": 30,
         "search_status": "matched"
-      }
-    },
-    {
-      "id": "855d488a5b4f",
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "summary": "Anthropic’s AI models could get better at evading oversight, safety researchers warn The Verge",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
-      "category": "Tech",
-      "importance": "Major",
-      "background_only": false,
-      "score": 56.1,
-      "published_at": "2026-12-23T16:07:21+00:00",
-      "source_count": 3,
-      "reasons": [
-        "high-impact event",
-        "frontier AI safety development"
-      ],
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnVyaU1OX2xld1I5SVFSZzR4djllZF9hVF91djNYYlNqbXNYTXRHbnFYM0VxM0pZM0taeDQ4Q2Z3c3U0V011Nk9YZkt0OUhtSnk3QkFjLTNVOXUyR3NnRGN0TnlselNVUVpiUG9NenhqTEdNZjdNb1Q2dUtYSUhsQW45X1Vnb3dwNGpKVXNJaW5ucmh1WmE3dEhnUXVnMmN2QnpOQ3NYLUE?oc=5",
-          "published_at": "2026-12-23T16:07:21+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC Technology",
-          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-23T12:36:17+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdm9JOFN1T0ZCWGh5anZjOEk4RWd4MktUUHlOQjZqbWljT3NHVVJHYVZsUWJiaVJ2aTZkZFQ5RUtsanlJdHJlNm5kQXozNGl6SXBrWGltMGw5NURWRmtUTkxBaXVmdThzLVdlYmRDb21USU1vSVhwcDhzRkdSMHdYeHRTUHFzRFI4MHByTzBuOXl2VHZydjJmb1RJYm0zWVR2VERsbmxUUllOc09zNkw1c3VGd2NjejB40gG-AUFVX3lxTE94MW85SkdXanMwSmFyRG44NTBvZmtvb0d2UXdodkdYdlFFRFRvTUJUckJLajdSZnpMY3YxVUZRV203aGRjdms3VUhIcVJJVjF3VFU5WXJlQjJiX1U4aU5zd0Njb2ZiTDVkR214ZVpuSkZjRUNCVUhWbU94Vk1rdDIwVTVueUt4eU1lUTZXcDBYZ2x0NzQzZGdQbXlRd3FDTUgyYkRUZUFSMUVSM0ExWnZmVERmS3AwSXNmcGZKc2c?oc=5",
-          "published_at": "2026-12-23T02:58:04+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnVyaU1OX2xld1I5SVFSZzR4djllZF9hVF91djNYYlNqbXNYTXRHbnFYM0VxM0pZM0taeDQ4Q2Z3c3U0V011Nk9YZkt0OUhtSnk3QkFjLTNVOXUyR3NnRGN0TnlselNVUVpiUG9NenhqTEdNZjdNb1Q2dUtYSUhsQW45X1Vnb3dwNGpKVXNJaW5ucmh1WmE3dEhnUXVnMmN2QnpOQ3NYLUE?oc=5",
-      "first_reported_at": "2026-12-23T16:07:21+00:00",
-      "update_count": 1,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-23T16:30:56.054842+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-23T17:27:39.144174+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-23T18:23:18.459416+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-23T19:17:21.807658+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-23T20:12:09.972060+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "anthropic ai safety",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
       }
     },
     {
@@ -366,10 +385,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T10:32:26.221633+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-23T11:27:19.043006+00:00",
           "source_count": 3
         },
@@ -412,6 +427,10 @@
         {
           "at": "2026-12-23T20:12:09.972060+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-23T21:07:16.843536+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -431,7 +450,7 @@
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 54.8,
+      "score": 55.1,
       "published_at": "2026-12-23T17:19:48+00:00",
       "source_count": 3,
       "reasons": [
@@ -463,7 +482,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaUszMHprQ0VsMVFpbzZiOGRTSFNoS1FocGlBV1FUOXVmSE1DS09VYk0yWjhxQ3pNelZTZ0ROaUdmbXdtR3ZvczJwRDZSMWg0bi1kamVQMkU2R0FSTUwtMGxfTzBlZ3M0NDRvYkZaVnNXc2FtdVRSQjZxUFpOSzBGaUhWV1M4eW5vdE9EcVFWQW9DaEJuNjd4c0dZZUNkRnZQSWNFTnpCYnNGenRaSmcyTVFVcUJGZlFhQjRoTXUtSQ?oc=5",
       "first_reported_at": "2026-12-23T16:49:30+00:00",
       "update_count": 1,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-23T17:27:39.144174+00:00",
@@ -479,6 +498,10 @@
         },
         {
           "at": "2026-12-23T20:12:09.972060+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-23T21:07:16.843536+00:00",
           "source_count": 3
         }
       ],
@@ -552,6 +575,10 @@
         },
         {
           "at": "2026-12-23T20:12:09.972060+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-23T21:07:16.843536+00:00",
           "source_count": 1
         }
       ],
@@ -631,6 +658,10 @@
         {
           "at": "2026-12-23T20:12:09.972060+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-23T21:07:16.843536+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -647,6 +678,48 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "matched"
+      }
+    },
+    {
+      "id": "21485c7cdcf6",
+      "title": "Police investigate West El Paso three-car crash that killed 91-year-old; alcohol suspected",
+      "summary": "Police investigate West El Paso three-car crash that killed 91-year-old; alcohol suspected KFOX",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 52.7,
+      "published_at": "2026-12-23T19:44:25+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "KFOX",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbG5Yb1oxM290bktsRzUweGhncEFYbXc3VFNjeG40Nkx3QlZJNjdIZS13Yk9qR1gwVklkajVhNkxtanEwSUxmcUlFNnRrQWM2RzVDckt1aUxGSE0yT0xORjJoX1VyNjdWNkdPWkNrTDE4V1lXMF9QTEZOcUQ2T293NmdtQzR6azNLYzRvbmNJLUJGU1FSYmhycVVTXzh6aTBUWDc5dXkxYm9LUnl0b3lMSHZ3VDhNWmFvMGow?oc=5",
+          "published_at": "2026-12-23T19:44:25+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbG5Yb1oxM290bktsRzUweGhncEFYbXc3VFNjeG40Nkx3QlZJNjdIZS13Yk9qR1gwVklkajVhNkxtanEwSUxmcUlFNnRrQWM2RzVDckt1aUxGSE0yT0xORjJoX1VyNjdWNkdPWkNrTDE4V1lXMF9QTEZOcUQ2T293NmdtQzR6azNLYzRvbmNJLUJGU1FSYmhycVVTXzh6aTBUWDc5dXkxYm9LUnl0b3lMSHZ3VDhNWmFvMGow?oc=5",
+      "first_reported_at": "2026-12-23T19:44:25+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-23T21:07:16.843536+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "police west el crash",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
       }
     },
     {
@@ -677,10 +750,6 @@
       "update_count": 1,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-23T10:32:26.221633+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-23T11:27:19.043006+00:00",
           "source_count": 1
@@ -724,6 +793,10 @@
         {
           "at": "2026-12-23T20:12:09.972060+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-23T21:07:16.843536+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -751,7 +824,7 @@
       "importance": "Major",
       "background_only": false,
       "score": 52.1,
-      "published_at": "2026-12-23T17:18:14+00:00",
+      "published_at": "2026-12-23T20:27:51+00:00",
       "source_count": 3,
       "reasons": [
         "high-impact event",
@@ -762,7 +835,7 @@
         {
           "name": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNlF1Y01QVDJnMjNvMl9HYkhqWHpEazBkdjFDSmllUjhCeDJVbGZjWUotVm9mczhjaXFBeDdSUmV4WkVxbG5UbkhpeTRVWGw3VWlLaVlDLXhWWUZ2R3NwRHBpUExfQ1I3Z3VCaFBXVUF5eWNGTlJnenMwMUM4YTdBYjdrYk1fVGc5aWloREt3NGRnejVFdEcwVGV3b19tMEhXOUVKbV9kdW16QWxUZkI4bDFwZ0VWMGxZcEhtbA?oc=5",
-          "published_at": "2026-12-23T17:18:14+00:00",
+          "published_at": "2026-12-23T20:27:51+00:00",
           "paywalled": false
         },
         {
@@ -780,8 +853,8 @@
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNelZjalI0dU1SUmF5WUJSSDZoYkdGdDdDVGtIcU9CUnlrb05jZ3JpXzRpdkg4U24zS2p1Q0pGLUczRXBaWlAwNkF3QkZTM29xNmI3eDk4M0ttbDRTVW5pNWVVSHA2Y0I1dGpyQkxRdUNSQnRKNGZBN3RqUm8xZC0tVjFOemU1V1FXUjdkMURjVWZCck5BVFRLT1JDRWw5U085THRJN0hJNUNveWxfUEMxNUYxbXU?oc=5",
       "first_reported_at": "2026-12-23T16:54:36+00:00",
-      "update_count": 1,
-      "updated": false,
+      "update_count": 2,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-23T17:27:39.144174+00:00",
@@ -797,6 +870,10 @@
         },
         {
           "at": "2026-12-23T20:12:09.972060+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-23T21:07:16.843536+00:00",
           "source_count": 3
         }
       ],
@@ -843,6 +920,10 @@
         },
         {
           "at": "2026-12-23T20:12:09.972060+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-23T21:07:16.843536+00:00",
           "source_count": 1
         }
       ],
@@ -898,6 +979,10 @@
       "coverage_history": [
         {
           "at": "2026-12-23T20:12:09.972060+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-23T21:07:16.843536+00:00",
           "source_count": 3
         }
       ],
@@ -961,7 +1046,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZZWR2ZnplbkM2V2dSNnh1TDJfU0RQbWxxNmVZSTczOElSQzZja3h5aGVOcGRPYjBTbS1BWXR2LVFkSUtubHpKSXpaYkpIMTV2MVExeVRkOUE0Y3M?oc=5",
       "first_reported_at": "2026-12-21T12:47:35+00:00",
       "update_count": 1,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-23T17:27:39.144174+00:00",
@@ -977,6 +1062,10 @@
         },
         {
           "at": "2026-12-23T20:12:09.972060+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-23T21:07:16.843536+00:00",
           "source_count": 2
         }
       ],
@@ -1022,12 +1111,8 @@
       "lead_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZnZlRVJEdDBVb3JnSExldHdqdmdvcEVMUGJVelJWa2dfY0d5d0NKRDQtVGE0UHI0RW1ENHJEREJBVUYtenpaVzJjSmRSYi1hbnpadmJadEFTN1gyZEhkMG1vcFZxR25MbThkdTRiU29BU3VBOGw5Y1hGdks4aGVZdDV3TGRTaGdQN2pkUkk3Ni1yN0lObXpmSk9jQlY2NzR0ZzB6RmNsUWk1dDgyV1piWm9jNFlId9IBuwFBVV95cUxPOFRCVUJtY3N0STVuMHpJenRYSmdpSVRWR3NOVHJWVmVvOC1EeGM4VnYyc0x5RmoxU29yRFdCSDYzTk93R2VkS3hJMGVkS2xDOFA5b050N3I2UUNNem5wd3J3VkhVSEVGTzhpWmp2Z1V3Mk9kQVNhZWFfSTVzRENtaTlmOUVlWjFpYUZhMXM5bWp5M1BnM3NleXJremRpQzhWbWtRN0RiZC1qYllSTTlTaEg0bUNvZVBEdnRB?oc=5",
       "first_reported_at": "2026-12-22T19:57:51+00:00",
       "update_count": 5,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-23T10:32:26.221633+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-12-23T11:27:19.043006+00:00",
           "source_count": 1
@@ -1070,6 +1155,10 @@
         },
         {
           "at": "2026-12-23T20:12:09.972060+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-23T21:07:16.843536+00:00",
           "source_count": 2
         }
       ],
@@ -1124,6 +1213,10 @@
         },
         {
           "at": "2026-12-23T20:12:09.972060+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-23T21:07:16.843536+00:00",
           "source_count": 1
         }
       ],
@@ -1196,6 +1289,10 @@
         },
         {
           "at": "2026-12-23T20:12:09.972060+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-23T21:07:16.843536+00:00",
           "source_count": 2
         }
       ],
@@ -1274,10 +1371,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T10:32:26.221633+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-23T11:27:19.043006+00:00",
           "source_count": 2
         },
@@ -1319,6 +1412,10 @@
         },
         {
           "at": "2026-12-23T20:12:09.972060+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-23T21:07:16.843536+00:00",
           "source_count": 1
         }
       ],
@@ -1336,91 +1433,6 @@
         "search_days": 730,
         "searched_days": 180,
         "search_status": "matched"
-      }
-    },
-    {
-      "id": "89d3ca818fa9",
-      "title": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds",
-      "summary": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds Financial Times",
-      "image": "",
-      "category": "Tech",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 41.5,
-      "published_at": "2026-12-23T12:26:55+00:00",
-      "source_count": 1,
-      "reasons": [
-        "frontier AI safety development"
-      ],
-      "sources": [
-        {
-          "name": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUXN3RnVwZ08tVC1nXzdFQ2phQ2IwYmloZlpiMkRWY0xkTk1PcHYxbWxoMnhrMHcwUEMtaVoyRzRVSnZkLW02OXdoMDB2bUVOTkR6YXI3aUJHWm5PakcxZmVHWjBNOXZSMW1la0xJbVZJRko2UkhGd0ZBQ1FjUWp0TWFXNC0?oc=5",
-          "published_at": "2026-12-22T19:00:15+00:00",
-          "paywalled": true
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUXN3RnVwZ08tVC1nXzdFQ2phQ2IwYmloZlpiMkRWY0xkTk1PcHYxbWxoMnhrMHcwUEMtaVoyRzRVSnZkLW02OXdoMDB2bUVOTkR6YXI3aUJHWm5PakcxZmVHWjBNOXZSMW1la0xJbVZJRko2UkhGd0ZBQ1FjUWp0TWFXNC0?oc=5",
-      "first_reported_at": "2026-12-23T02:55:23+00:00",
-      "update_count": 3,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-23T10:32:26.221633+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-23T11:27:19.043006+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-23T12:22:33.379196+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-23T13:17:50.563044+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-23T14:12:18.274791+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-23T15:07:43.068401+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-23T16:02:17.068979+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-23T16:30:56.054842+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-23T17:27:39.144174+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-23T18:23:18.459416+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-23T19:17:21.807658+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-23T20:12:09.972060+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "anthropic ai internal",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
       }
     },
     {
@@ -1487,6 +1499,10 @@
         },
         {
           "at": "2026-12-23T20:12:09.972060+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-23T21:07:16.843536+00:00",
           "source_count": 2
         }
       ],
@@ -1572,6 +1588,10 @@
         {
           "at": "2026-12-23T20:12:09.972060+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-23T21:07:16.843536+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1628,6 +1648,10 @@
         {
           "at": "2026-12-23T20:12:09.972060+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-23T21:07:16.843536+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1674,10 +1698,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T10:32:26.221633+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-23T11:27:19.043006+00:00",
           "source_count": 1
         },
@@ -1719,6 +1739,10 @@
         },
         {
           "at": "2026-12-23T20:12:09.972060+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-23T21:07:16.843536+00:00",
           "source_count": 1
         }
       ],
@@ -1770,6 +1794,12 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5",
       "published_at": "2026-12-19T08:00:00+00:00"
+    },
+    {
+      "title": "Anthropic’s safety controls cannot stop rogue AI, report finds",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
+      "published_at": "2026-12-23T02:55:23+00:00"
     },
     {
       "title": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
@@ -1962,12 +1992,6 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdm9JOFN1T0ZCWGh5anZjOEk4RWd4MktUUHlOQjZqbWljT3NHVVJHYVZsUWJiaVJ2aTZkZFQ5RUtsanlJdHJlNm5kQXozNGl6SXBrWGltMGw5NURWRmtUTkxBaXVmdThzLVdlYmRDb21USU1vSVhwcDhzRkdSMHdYeHRTUHFzRFI4MHByTzBuOXl2VHZydjJmb1RJYm0zWVR2VERsbmxUUllOc09zNkw1c3VGd2NjejB40gG-AUFVX3lxTE94MW85SkdXanMwSmFyRG44NTBvZmtvb0d2UXdodkdYdlFFRFRvTUJUckJLajdSZnpMY3YxVUZRV203aGRjdms3VUhIcVJJVjF3VFU5WXJlQjJiX1U4aU5zd0Njb2ZiTDVkR214ZVpuSkZjRUNCVUhWbU94Vk1rdDIwVTVueUt4eU1lUTZXcDBYZ2x0NzQzZGdQbXlRd3FDTUgyYkRUZUFSMUVSM0ExWnZmVERmS3AwSXNmcGZKc2c?oc=5",
       "published_at": "2026-12-23T02:58:04+00:00"
-    },
-    {
-      "title": "Anthropic’s safety controls cannot stop rogue AI, report finds",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
-      "published_at": "2026-12-23T02:55:23+00:00"
     },
     {
       "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
@@ -4755,6 +4779,15 @@
     }
   ],
   "context_checks": {
+    "21485c7cdcf6": {
+      "version": 4,
+      "query": "police west el crash",
+      "at": "2026-12-23T21:07:16.843536+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
     "62d168cf3718": {
       "version": 4,
       "query": "finland shoots down",
@@ -9245,15 +9278,6 @@
       "matched": false,
       "exhausted": false,
       "searched_days": 30
-    },
-    "31f491b6bbbc": {
-      "version": 4,
-      "query": "heavy california us flood",
-      "at": "2026-12-02T00:07:15.703324+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
     }
   }
 }
