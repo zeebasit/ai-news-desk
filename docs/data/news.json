@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T04:22:22.326025+00:00",
+  "generated_at": "2026-12-23T05:17:33.161427+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -38,10 +38,6 @@
       "update_count": 1,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-22T19:27:32.197926+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-12-22T20:23:03.984273+00:00",
           "source_count": 2
@@ -85,6 +81,10 @@
         {
           "at": "2026-12-23T04:22:22.326025+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-23T05:17:33.161427+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -104,8 +104,8 @@
       "category": "Tech",
       "importance": "Major",
       "background_only": false,
-      "score": 66.0,
-      "published_at": "2026-12-23T02:55:23+00:00",
+      "score": 66.3,
+      "published_at": "2026-12-23T04:35:06+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -128,8 +128,8 @@
       ],
       "lead_url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
       "first_reported_at": "2026-12-23T02:55:23+00:00",
-      "update_count": 0,
-      "updated": false,
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-23T03:29:20.639380+00:00",
@@ -138,6 +138,10 @@
         {
           "at": "2026-12-23T04:22:22.326025+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-23T05:17:33.161427+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -145,7 +149,50 @@
         "coverage_from": null,
         "search_query": "anthropic ai safety",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "5ea60bd491c7",
+      "title": "Pakistani airstrike in Afghanistan kills 12, Taliban government says",
+      "summary": "Pakistani airstrike in Afghanistan kills 12, Taliban government says Reuters",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 61.4,
+      "published_at": "2026-12-23T04:09:26+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "reported fatalities",
+        "mass-casualty attack"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMEVVYkN2UHZCOTkzTVhHZDBUOElUTXlqaElKWTBxcnN2VVJ5X1VRNy1HQW5zcUxnYlZ4NGpsTDlQYjBmLXlJM1B2QzhiZnUwVVVaclBGcUM0bUlxNm9uOUhWMjhpckEtLVFxSURfMF9lUTBCNGxCakZzTnFjdzJxV1FpN1lWbFZtN3VzTmpEcWxCWXNaQ1d4aFBDN1FQVXJpRWIwdTl5WHlJTzFwTGpzSGN6eWt2OF9VeUg4?oc=5",
+          "published_at": "2026-12-23T04:09:26+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMEVVYkN2UHZCOTkzTVhHZDBUOElUTXlqaElKWTBxcnN2VVJ5X1VRNy1HQW5zcUxnYlZ4NGpsTDlQYjBmLXlJM1B2QzhiZnUwVVVaclBGcUM0bUlxNm9uOUhWMjhpckEtLVFxSURfMF9lUTBCNGxCakZzTnFjdzJxV1FpN1lWbFZtN3VzTmpEcWxCWXNaQ1d4aFBDN1FQVXJpRWIwdTl5WHlJTzFwTGpzSGN6eWt2OF9VeUg4?oc=5",
+      "first_reported_at": "2026-12-23T04:09:26+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-23T05:17:33.161427+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "pakistani afghanistan taliban",
+        "search_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -211,110 +258,16 @@
         {
           "at": "2026-12-23T04:22:22.326025+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-23T05:17:33.161427+00:00",
+          "source_count": 2
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "us saudi approves",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "9d91c15aa432",
-      "title": "Surat Furniture Warehouse Fire: 9 Workers Killed, 11 Injured as Thick Smoke Traps Employees Inside Building",
-      "summary": "Surat Furniture Warehouse Fire: 9 Workers Killed, 11 Injured as Thick Smoke Traps Employees Inside Building Howl.link",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 58.8,
-      "published_at": "2026-12-21T00:50:00+00:00",
-      "source_count": 3,
-      "reasons": [
-        "high-impact event",
-        "significant accident with human impact"
-      ],
-      "sources": [
-        {
-          "name": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOckNHVU9JWE5QWk1zV2ZRWl84MDZxTnY2N0RLMF9tU1E5Sl9lTVE1a0szd2tqS0U0TURFWkx5N1FCd2NHU3hRa1JaMkgweVRZbTNiaENSVm84cno2VEY2TmlITWxnOHJMM0stdFR3Nlo0VjBjOG1POXlKT1lZRWZCcEI1THhUOEJ4VDdDZTNJMFI4bk9ETHg5R2hnTUxqR0FXLXBvZko5WkM1UUFUZFd4SNIBtwFBVV95cUxOMnExUjQwam5IUU0wSXV2bUNFd2J3VzdCQUVYczZVRjRZOHBETXc3eEh2N1ZOUDVQaDdJaU1SNzFHRVJlajd6NE9BZnN2STVXS3lSd1dPUUZTTmkwU3MxS1dyb3NhTlFHbUc3aW5LS1BadTBOOTdwWmhuRWhaZUUwcUhaa0Y5V3R4d05XenhmeGxFdU50a2p5blgtY0xTVW83cldYY1B6ZkMtZFZMYmFFVUZTMWo1OUU?oc=5",
-          "published_at": "2026-12-21T00:50:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Howl.link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9GalBqaEZ4ZlpCbTR4VGdoSzZEQ3NSTkx2bGRSV2pSWFBOSmQ0MHdVYk41TVhUVkcyTWJ3?oc=5",
-          "published_at": "2026-12-20T11:30:50+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Mathrubhumi English",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOekV2cFM4XzBPWEFEZ1VReDd1clRvRkRXR2dHWlR6Wm9hQ3gyYkJDNzdyM3ZMb2xlbzVXSXczRE9FNzBnM3VYTGFfQjFGRElnZENWTHZ3UXl0SElpMXh4ZTNmS3pmRE9BZll6aGFYLUdLZUY1WFRfaTFJem9YNGc1ODhqUG54WEI0OUg1V1RwWWtaMDdBemNwV05HVDA0Q2pHcWN0R2pTaXpMRDROWlHSAbMBQVVfeXFMUFMxa3pJdS1uUlRYanZ3YVVoYWZCMFhvTnlNSm9RNjVVMmJfWjZzTDhIZ0gwT1ZnVHI0aldCQXFjTHFacEs3LV9Ib2lCT0NJb09KZ2xZTEJ6RlhsQ2hSdXVwajNVZHBIay15RklxN3lQb25xb1l3N0FlQmZpTEhndlJpeGJTbzNVbFZiOFRPTUJIMzdtTmZTc0ZlbmR1VlNVN3N1aldiS1FJWUZkdjNVTTVDUjg?oc=5",
-          "published_at": "2026-12-20T04:38:57+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9GalBqaEZ4ZlpCbTR4VGdoSzZEQ3NSTkx2bGRSV2pSWFBOSmQ0MHdVYk41TVhUVkcyTWJ3?oc=5",
-      "first_reported_at": "2026-12-21T00:50:00+00:00",
-      "update_count": 2,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-22T19:27:32.197926+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-22T20:23:03.984273+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-22T21:17:14.326537+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-22T21:25:35.790017+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-22T22:17:16.560703+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-22T23:12:36.408480+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-23T00:07:41.180517+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-23T01:02:18.398817+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-23T01:43:47.862443+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-23T02:37:22.771338+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-23T03:29:20.639380+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-23T04:22:22.326025+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "surat furniture warehouse fire",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -356,10 +309,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-22T19:27:32.197926+00:00",
-          "source_count": 4
-        },
-        {
           "at": "2026-12-22T20:23:03.984273+00:00",
           "source_count": 4
         },
@@ -402,6 +351,10 @@
         {
           "at": "2026-12-23T04:22:22.326025+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-23T05:17:33.161427+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -421,120 +374,95 @@
       }
     },
     {
-      "id": "9a857916d7ca",
-      "title": "Iran war live: Trump says US has ‘no immediate plan’ on Iran",
-      "summary": "Trump says US has 'no immediate plan' on Iran after Eisenkot talks, but a decision looms if Tehran does not surrender.",
+      "id": "9d91c15aa432",
+      "title": "Surat Furniture Warehouse Fire: 9 Workers Killed, 11 Injured as Thick Smoke Traps Employees Inside Building",
+      "summary": "Surat Furniture Warehouse Fire: 9 Workers Killed, 11 Injured as Thick Smoke Traps Employees Inside Building Howl.link",
       "image": "",
-      "category": "Middle East",
+      "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 57.4,
-      "published_at": "2026-12-23T02:16:02+00:00",
-      "source_count": 5,
+      "score": 56.8,
+      "published_at": "2026-12-21T00:50:00+00:00",
+      "source_count": 2,
       "reasons": [
         "high-impact event",
-        "5 trusted sources",
-        "rapid coverage growth"
+        "significant accident with human impact"
       ],
       "sources": [
         {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
-          "published_at": "2026-12-23T01:50:00+00:00",
+          "name": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOckNHVU9JWE5QWk1zV2ZRWl84MDZxTnY2N0RLMF9tU1E5Sl9lTVE1a0szd2tqS0U0TURFWkx5N1FCd2NHU3hRa1JaMkgweVRZbTNiaENSVm84cno2VEY2TmlITWxnOHJMM0stdFR3Nlo0VjBjOG1POXlKT1lZRWZCcEI1THhUOEJ4VDdDZTNJMFI4bk9ETHg5R2hnTUxqR0FXLXBvZko5WkM1UUFUZFd4SNIBtwFBVV95cUxOMnExUjQwam5IUU0wSXV2bUNFd2J3VzdCQUVYczZVRjRZOHBETXc3eEh2N1ZOUDVQaDdJaU1SNzFHRVJlajd6NE9BZnN2STVXS3lSd1dPUUZTTmkwU3MxS1dyb3NhTlFHbUc3aW5LS1BadTBOOTdwWmhuRWhaZUUwcUhaa0Y5V3R4d05XenhmeGxFdU50a2p5blgtY0xTVW83cldYY1B6ZkMtZFZMYmFFVUZTMWo1OUU?oc=5",
+          "published_at": "2026-12-21T00:50:00+00:00",
           "paywalled": false
         },
         {
-          "name": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY1ZSSnpCZkxzcElRQ0NDQTdxMlVjaHRpN21JbGRKNkxKSmtGenliZ3dUZEJpMjFiNzZscXk5NWtleE9ucWl0WFgxeTVrOXNSV3gyWDJfa0FBTHFxRlFCeFdnak9nN3B6VDZWSUs0cWJJUDVkMnhfaGVrNHk4ODAwVGk5VGg?oc=5",
-          "published_at": "2026-12-22T05:00:14+00:00",
-          "paywalled": true
-        },
-        {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNX0hHV1h4VzlTNDZ6Zzd1d2tTOU1WZFVXLXdPd2RSd1ZDZ3ZocU5YYzRualloWTlSTDI2OWwwSHcxTkNoZkFqYXNmTk5kSDFYUTVoR3RUakVkLUk?oc=5",
-          "published_at": "2026-12-23T02:16:02+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
-          "published_at": "2026-12-23T01:49:45+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Axios",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zdDZObmp0UHNuXzZqbDREcmJWb1E0QUxSVVF3NEhSWGdOWDRka2FlMVdEUE1XNG1LbXN3dGZtcmRkYktiYllTNXQzQy0yOU1hREZGODNOTHhPVzlSQ3g4MldRa3Ftamh3OXBwT0xoSWVxUnFWS2dZ?oc=5",
-          "published_at": "2026-12-23T01:05:34+00:00",
+          "name": "Howl.link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9GalBqaEZ4ZlpCbTR4VGdoSzZEQ3NSTkx2bGRSV2pSWFBOSmQ0MHdVYk41TVhUVkcyTWJ3?oc=5",
+          "published_at": "2026-12-20T11:30:50+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-      "first_reported_at": "2026-12-23T01:49:45+00:00",
+      "lead_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9GalBqaEZ4ZlpCbTR4VGdoSzZEQ3NSTkx2bGRSV2pSWFBOSmQ0MHdVYk41TVhUVkcyTWJ3?oc=5",
+      "first_reported_at": "2026-12-21T00:50:00+00:00",
       "update_count": 2,
-      "updated": true,
-      "coverage_momentum": {
-        "new_sources": 2,
-        "hours": 1.75,
-        "bonus": 6.0
-      },
+      "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T02:37:22.771338+00:00",
+          "at": "2026-12-22T20:23:03.984273+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-22T21:17:14.326537+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-22T21:25:35.790017+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-22T22:17:16.560703+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-22T23:12:36.408480+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-23T00:07:41.180517+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-23T01:02:18.398817+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-23T01:43:47.862443+00:00",
           "source_count": 3
         },
         {
+          "at": "2026-12-23T02:37:22.771338+00:00",
+          "source_count": 2
+        },
+        {
           "at": "2026-12-23T03:29:20.639380+00:00",
-          "source_count": 4
+          "source_count": 3
         },
         {
           "at": "2026-12-23T04:22:22.326025+00:00",
-          "source_count": 5
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-23T05:17:33.161427+00:00",
+          "source_count": 2
         }
       ],
       "context": {
-        "earlier_reporting": [
-          {
-            "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vSEFCdjRyNGVUQ0UyQ2EtZTBPTVNvWThiYXRaYWxadVN5STAtem1pT1M5MV81VmU5SnlLMVpNUVZ6S19LcEYybVZvWElHZDkwREZrVGJmSm9Qdnc?oc=5",
-            "published_at": "2026-12-11T08:00:00+00:00"
-          },
-          {
-            "title": "Trump will host new Israeli PM Eisenkot for talks in Florida, officials say",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR01xaUJkai1Vc3Z6dF9tMy1yZG5BUEhrRkZLUjdWbnZ4ZG55d25taE5lN1hBcWZzbFpJUW9VQzZVTmVQRmUzNmFxZXBZY2J4VFVGUF85dTlFczBLVVloRTNlY29PLU9wbnVwZW5iMVJIcjJNaDByX1NLM0VHdV9VWktUMGVLMVdOTEtrOEVsQjdzcmlxUjVxcHRjb2tZdw?oc=5",
-            "published_at": "2026-12-13T08:00:00+00:00"
-          },
-          {
-            "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
-            "source": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
-            "published_at": "2026-12-14T00:00:00+00:00"
-          },
-          {
-            "title": "Israeli PM Eisenkot to meet Trump on December 22, his office says",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQTNDRm55ZzlMd0NxWnpjdUFvOUh4N3l6R0dGeVNrRVpQVDJ6R1NJWWwwejlKWGJ2Sm92VUtjRlBUVGhMRW1uZGdOSmpvbW1jZUpKWG04SzhrQ2dBOUZNR0F1ZEMtQzhRSGZKRXBhZ19KVU9ZWmlxOG5PTENjek1WSkFvajRaQ2Q1TjBkNERIdGduQk1CMFZDM08tRl9UbU5xMGZwejFn?oc=5",
-            "published_at": "2026-12-17T10:15:33+00:00"
-          },
-          {
-            "title": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSnRHOGRYOTZReVlQTFNDX25nb1JSNFozQzFtX21wcFlaRjdYNlgxd21tR2E5WWRreEM3N25mN1ozTHc5SDZyYVNuR0RDQzgyYld6SFc2TWF4em50ZE9qa1JSeXhzZUpoNGZiQW1wVFVVSXJkRlUyNF9VZDRyV3p1X2FacjZaTXlsa3JOSnZMU29IN2xlakItWW5CbFZvc2FVYVNFOGwxR0w0MC1vajJwaUdn0gG3AUFVX3lxTE1XWUpZMXdEQ2FObm5tRFFWM0pJWEVhY0dWcE5wNnFhVngyNWlUY0Z3NVlBTUNyaDl0RjVwT0RUMGo4VGozTFpnQkhfemJFb211VktWSkx1czBRbzRMY2hsdjhYeWR2M3hCTzNKMmROWjkzVWU0QzVEZzNJXzViT0JJaG40VFVTeTlmN09RUmNKUERVZHdFQXNMUUczaWUxcmZEVUlraGV2VFh4WWtzRWNKV0RLM2ZLRQ?oc=5",
-            "published_at": "2026-12-21T13:21:57+00:00"
-          },
-          {
-            "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16ZDl2N2F6RXRrMUkyT2JXYmRLUU5paVdqWWhJYU42YVZubVZva01uTVFhaXl6OFRrWkIyblcyNnZuQXBLd29oN0pkLUo0dVE5UmxDUDc3NFdUOUk?oc=5",
-            "published_at": "2026-12-22T14:07:48+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-11T08:00:00+00:00",
-        "search_query": "iran trump us war",
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "surat furniture warehouse fire",
         "search_days": 730,
-        "searched_days": 30,
-        "search_status": "matched"
+        "searched_days": 730,
+        "search_status": "searched"
       }
     },
     {
@@ -615,6 +543,10 @@
         {
           "at": "2026-12-23T04:22:22.326025+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-23T05:17:33.161427+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -624,6 +556,116 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
+      }
+    },
+    {
+      "id": "9a857916d7ca",
+      "title": "Iran war live: Trump says US has ‘no immediate plan’ on Iran",
+      "summary": "Trump says no immediate new action on Iran after Eisenkot talks, but a decision looms if Tehran does not surrender.",
+      "image": "",
+      "category": "Middle East",
+      "importance": "Major",
+      "background_only": false,
+      "score": 56.4,
+      "published_at": "2026-12-23T02:16:02+00:00",
+      "source_count": 4,
+      "reasons": [
+        "high-impact event",
+        "4 trusted sources",
+        "rapid cross-source coverage"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
+          "published_at": "2026-12-23T01:50:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNX0hHV1h4VzlTNDZ6Zzd1d2tTOU1WZFVXLXdPd2RSd1ZDZ3ZocU5YYzRualloWTlSTDI2OWwwSHcxTkNoZkFqYXNmTk5kSDFYUTVoR3RUakVkLUk?oc=5",
+          "published_at": "2026-12-23T02:16:02+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+          "published_at": "2026-12-23T01:49:45+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Axios",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zdDZObmp0UHNuXzZqbDREcmJWb1E0QUxSVVF3NEhSWGdOWDRka2FlMVdEUE1XNG1LbXN3dGZtcmRkYktiYllTNXQzQy0yOU1hREZGODNOTHhPVzlSQ3g4MldRa3Ftamh3OXBwT0xoSWVxUnFWS2dZ?oc=5",
+          "published_at": "2026-12-23T01:05:34+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+      "first_reported_at": "2026-12-23T01:49:45+00:00",
+      "update_count": 2,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-23T02:37:22.771338+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-23T03:29:20.639380+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-23T04:22:22.326025+00:00",
+          "source_count": 5
+        },
+        {
+          "at": "2026-12-23T05:17:33.161427+00:00",
+          "source_count": 4
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+            "source": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vSEFCdjRyNGVUQ0UyQ2EtZTBPTVNvWThiYXRaYWxadVN5STAtem1pT1M5MV81VmU5SnlLMVpNUVZ6S19LcEYybVZvWElHZDkwREZrVGJmSm9Qdnc?oc=5",
+            "published_at": "2026-12-11T08:00:00+00:00"
+          },
+          {
+            "title": "Trump will host new Israeli PM Eisenkot for talks in Florida, officials say",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR01xaUJkai1Vc3Z6dF9tMy1yZG5BUEhrRkZLUjdWbnZ4ZG55d25taE5lN1hBcWZzbFpJUW9VQzZVTmVQRmUzNmFxZXBZY2J4VFVGUF85dTlFczBLVVloRTNlY29PLU9wbnVwZW5iMVJIcjJNaDByX1NLM0VHdV9VWktUMGVLMVdOTEtrOEVsQjdzcmlxUjVxcHRjb2tZdw?oc=5",
+            "published_at": "2026-12-13T08:00:00+00:00"
+          },
+          {
+            "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+            "published_at": "2026-12-14T00:00:00+00:00"
+          },
+          {
+            "title": "Israeli PM Eisenkot to meet Trump on December 22, his office says",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQTNDRm55ZzlMd0NxWnpjdUFvOUh4N3l6R0dGeVNrRVpQVDJ6R1NJWWwwejlKWGJ2Sm92VUtjRlBUVGhMRW1uZGdOSmpvbW1jZUpKWG04SzhrQ2dBOUZNR0F1ZEMtQzhRSGZKRXBhZ19KVU9ZWmlxOG5PTENjek1WSkFvajRaQ2Q1TjBkNERIdGduQk1CMFZDM08tRl9UbU5xMGZwejFn?oc=5",
+            "published_at": "2026-12-17T10:15:33+00:00"
+          },
+          {
+            "title": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSnRHOGRYOTZReVlQTFNDX25nb1JSNFozQzFtX21wcFlaRjdYNlgxd21tR2E5WWRreEM3N25mN1ozTHc5SDZyYVNuR0RDQzgyYld6SFc2TWF4em50ZE9qa1JSeXhzZUpoNGZiQW1wVFVVSXJkRlUyNF9VZDRyV3p1X2FacjZaTXlsa3JOSnZMU29IN2xlakItWW5CbFZvc2FVYVNFOGwxR0w0MC1vajJwaUdn0gG3AUFVX3lxTE1XWUpZMXdEQ2FObm5tRFFWM0pJWEVhY0dWcE5wNnFhVngyNWlUY0Z3NVlBTUNyaDl0RjVwT0RUMGo4VGozTFpnQkhfemJFb211VktWSkx1czBRbzRMY2hsdjhYeWR2M3hCTzNKMmROWjkzVWU0QzVEZzNJXzViT0JJaG40VFVTeTlmN09RUmNKUERVZHdFQXNMUUczaWUxcmZEVUlraGV2VFh4WWtzRWNKV0RLM2ZLRQ?oc=5",
+            "published_at": "2026-12-21T13:21:57+00:00"
+          },
+          {
+            "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+            "source": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16ZDl2N2F6RXRrMUkyT2JXYmRLUU5paVdqWWhJYU42YVZubVZva01uTVFhaXl6OFRrWkIyblcyNnZuQXBLd29oN0pkLUo0dVE5UmxDUDc3NFdUOUk?oc=5",
+            "published_at": "2026-12-22T14:07:48+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-11T08:00:00+00:00",
+        "search_query": "iran trump us war",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
       }
     },
     {
@@ -665,6 +707,10 @@
         {
           "at": "2026-12-23T04:22:22.326025+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-23T05:17:33.161427+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -672,7 +718,7 @@
         "coverage_from": null,
         "search_query": "ai watchdog warns safety",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -717,10 +763,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-22T19:27:32.197926+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-22T20:23:03.984273+00:00",
           "source_count": 3
         },
@@ -763,6 +805,10 @@
         {
           "at": "2026-12-23T04:22:22.326025+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-23T05:17:33.161427+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -770,7 +816,7 @@
         "coverage_from": null,
         "search_query": "google ai safety",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -803,10 +849,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-22T19:27:32.197926+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-22T20:23:03.984273+00:00",
           "source_count": 3
         },
@@ -849,6 +891,10 @@
         {
           "at": "2026-12-23T04:22:22.326025+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-23T05:17:33.161427+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -863,7 +909,7 @@
         "coverage_from": "2026-12-19T19:26:00+00:00",
         "search_query": "google ai resignation safety",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "matched"
       }
     },
@@ -896,10 +942,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-22T19:27:32.197926+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-22T20:23:03.984273+00:00",
           "source_count": 1
         },
@@ -941,6 +983,10 @@
         },
         {
           "at": "2026-12-23T04:22:22.326025+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-23T05:17:33.161427+00:00",
           "source_count": 1
         }
       ],
@@ -1021,6 +1067,10 @@
         {
           "at": "2026-12-23T04:22:22.326025+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-23T05:17:33.161427+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1060,10 +1110,6 @@
       "update_count": 1,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-22T19:27:32.197926+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-22T20:23:03.984273+00:00",
           "source_count": 1
@@ -1107,6 +1153,10 @@
         {
           "at": "2026-12-23T04:22:22.326025+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-23T05:17:33.161427+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1116,6 +1166,56 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
+      }
+    },
+    {
+      "id": "b799dc6aba53",
+      "title": "Video | CCTV Captures Horrific Delhi DTC Bus Crash That Killed 8",
+      "summary": "Video | CCTV Captures Horrific Delhi DTC Bus Crash That Killed 8 NDTV",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 46.7,
+      "published_at": "2026-12-21T13:47:33+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "NDTV",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcl9MVk9UUFlEdVhRaDc0RGVBT2tvRmhlVTJYWGxlV0hkLU92UDdLdDRBb1RTaWVOWGoxUVEtT0piN0Rfb01nZkdsSlV4cG9WSXBFdC1PODc3aTVoQW4wSkFPZkFBb1B2WDRwTnJ1NVdVRHdJYkwyd0lTUDJaVWdXNENfcEl4Z3Y1OHhRS2p1Zk5lTDBDYnc?oc=5",
+          "published_at": "2026-12-21T13:47:33+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcl9MVk9UUFlEdVhRaDc0RGVBT2tvRmhlVTJYWGxlV0hkLU92UDdLdDRBb1RTaWVOWGoxUVEtT0piN0Rfb01nZkdsSlV4cG9WSXBFdC1PODc3aTVoQW4wSkFPZkFBb1B2WDRwTnJ1NVdVRHdJYkwyd0lTUDJaVWdXNENfcEl4Z3Y1OHhRS2p1Zk5lTDBDYnc?oc=5",
+      "first_reported_at": "2026-12-21T13:47:33+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-23T03:29:20.639380+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-23T04:22:22.326025+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-23T05:17:33.161427+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "Video | CCTV Captures Horrific Delhi DTC Bus Crash That Killed 8",
+        "search_days": 730,
+        "searched_days": null,
+        "search_status": "queued"
       }
     },
     {
@@ -1138,7 +1238,7 @@
         {
           "name": "AP News",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMHlZOVpOYjF0ZjdXOVo5OExlaGJuQ0RVdWtXZWkzNExwbXdDUHJ3V29GWDNpOGVscUhmV29hWkJKTXRLV2ZZRXc1eExfQzNGclBsaUE5MERzekZka1hxRkw4RDBGa0o2TDhnaWNGbElROVRkVVVsdTVGMG0yaHVJeDBOTlJVeDFGWXBUR21PMmpQUnZhRUxB?oc=5",
-          "published_at": "2026-12-22T22:00:00+00:00",
+          "published_at": "2026-12-22T19:54:14+00:00",
           "paywalled": false
         },
         {
@@ -1180,6 +1280,10 @@
         {
           "at": "2026-12-23T04:22:22.326025+00:00",
           "source_count": 4
+        },
+        {
+          "at": "2026-12-23T05:17:33.161427+00:00",
+          "source_count": 4
         }
       ],
       "context": {
@@ -1192,52 +1296,6 @@
       }
     },
     {
-      "id": "b799dc6aba53",
-      "title": "Video | CCTV Captures Horrific Delhi DTC Bus Crash That Killed 8",
-      "summary": "Video | CCTV Captures Horrific Delhi DTC Bus Crash That Killed 8 NDTV",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 46.3,
-      "published_at": "2026-12-21T13:47:33+00:00",
-      "source_count": 1,
-      "reasons": [
-        "reported fatalities",
-        "significant accident with human impact"
-      ],
-      "sources": [
-        {
-          "name": "NDTV",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcl9MVk9UUFlEdVhRaDc0RGVBT2tvRmhlVTJYWGxlV0hkLU92UDdLdDRBb1RTaWVOWGoxUVEtT0piN0Rfb01nZkdsSlV4cG9WSXBFdC1PODc3aTVoQW4wSkFPZkFBb1B2WDRwTnJ1NVdVRHdJYkwyd0lTUDJaVWdXNENfcEl4Z3Y1OHhRS2p1Zk5lTDBDYnc?oc=5",
-          "published_at": "2026-12-21T13:47:33+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcl9MVk9UUFlEdVhRaDc0RGVBT2tvRmhlVTJYWGxlV0hkLU92UDdLdDRBb1RTaWVOWGoxUVEtT0piN0Rfb01nZkdsSlV4cG9WSXBFdC1PODc3aTVoQW4wSkFPZkFBb1B2WDRwTnJ1NVdVRHdJYkwyd0lTUDJaVWdXNENfcEl4Z3Y1OHhRS2p1Zk5lTDBDYnc?oc=5",
-      "first_reported_at": "2026-12-21T13:47:33+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-23T03:29:20.639380+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-23T04:22:22.326025+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "Video | CCTV Captures Horrific Delhi DTC Bus Crash That Killed 8",
-        "search_days": 730,
-        "searched_days": null,
-        "search_status": "queued"
-      }
-    },
-    {
       "id": "c00c1d0218e1",
       "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
       "summary": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles AP News",
@@ -1246,7 +1304,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 45.1,
-      "published_at": "2026-12-20T20:05:00+00:00",
+      "published_at": "2026-12-20T10:50:28+00:00",
       "source_count": 1,
       "reasons": [
         "high-impact event",
@@ -1256,7 +1314,7 @@
         {
           "name": "AP News",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ?oc=5",
-          "published_at": "2026-12-20T20:05:00+00:00",
+          "published_at": "2026-12-20T10:50:28+00:00",
           "paywalled": false
         }
       ],
@@ -1265,10 +1323,6 @@
       "update_count": 10,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-22T19:27:32.197926+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-22T20:23:03.984273+00:00",
           "source_count": 1
@@ -1311,6 +1365,10 @@
         },
         {
           "at": "2026-12-23T04:22:22.326025+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-23T05:17:33.161427+00:00",
           "source_count": 1
         }
       ],
@@ -1377,10 +1435,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-22T19:27:32.197926+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-22T20:23:03.984273+00:00",
           "source_count": 1
         },
@@ -1423,88 +1477,16 @@
         {
           "at": "2026-12-23T04:22:22.326025+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-23T05:17:33.161427+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "watch tel aviv",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "201ba1a552eb",
-      "title": "Empowered Democrats Summon Hegseth Before Congress Over Iran War",
-      "summary": "Empowered Democrats Summon Hegseth Before Congress Over Iran War Bloomberg.com",
-      "image": "",
-      "category": "Middle East",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 38.6,
-      "published_at": "2026-12-22T21:01:06+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTEVvNHdvRWE3c3Jyd3VWeFdRR0NTeXp3ZHBOTjJwbTRBOExuYUowQ2ZOUldmMHhLa2d2Tlo5LUR4bzlPdGFpa2dMYmtpSFJfd1hsTzVCMVo5c3NEd3ZqR09aVE9aeGhoQzJlbllJRy1QYUdzVkxyamlaUExsQVJiczl2XzF2VU42eWZyWGg2ZTBUZ2xWMXBLdnE1R050SVBQSjhpUzJmR0pnMW01SEI4MEVmUi1jdw?oc=5",
-          "published_at": "2026-12-22T19:25:16+00:00",
-          "paywalled": true
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeUJWbzhZeHp1ZzRTSGZfTENGdHNXNTU4dTFmeGRmczdQcjlyQ3RHWmhwZV91NlF4cm5WUXJ0VHVnUExVWVZ4a2FZU1RHNjFHcmZoZEdsakttUGoyV0VOVW05TVpkMGVUbkhsYWZudTJ6WlJjVjRvSDdIVWRpdk5VLU9NR1RSV2hRUHJTeFV5M1F5dDcxbjJ3OUJWektwNTFMWWlBdXJ4LTDSAa4BQVVfeXFMTy14czM1ZDJzb3h1X0RRYlhQUGtRUGVDekZoeG82T3RISTdRZTBETmVhUUgzY2tIOG9wTDNzOUJzZ0RnRW1GbjN0Rmg3UVBPSXM2V1lHbDN4RU9MUk1jcEEwMGp6RkhnaHBMcVZXcTR1Yjdma0VONERBVWZrSnJxQVhJT3Z3cnd5R3ZveDI0cjVTY2ZUUlpGeFFEdG9MSUhvZHVmX3NKV3Z5cGhwRWhR?oc=5",
-          "published_at": "2026-12-22T21:01:06+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTEVvNHdvRWE3c3Jyd3VWeFdRR0NTeXp3ZHBOTjJwbTRBOExuYUowQ2ZOUldmMHhLa2d2Tlo5LUR4bzlPdGFpa2dMYmtpSFJfd1hsTzVCMVo5c3NEd3ZqR09aVE9aeGhoQzJlbllJRy1QYUdzVkxyamlaUExsQVJiczl2XzF2VU42eWZyWGg2ZTBUZ2xWMXBLdnE1R050SVBQSjhpUzJmR0pnMW01SEI4MEVmUi1jdw?oc=5",
-      "first_reported_at": "2026-12-22T21:00:00+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-22T22:17:16.560703+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-22T23:12:36.408480+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-23T00:07:41.180517+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-23T01:02:18.398817+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-23T01:43:47.862443+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-23T02:37:22.771338+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-23T03:29:20.639380+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-23T04:22:22.326025+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "empowered democrats summon war",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -1545,10 +1527,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-22T19:27:32.197926+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-22T20:23:03.984273+00:00",
           "source_count": 2
         },
@@ -1590,6 +1568,10 @@
         },
         {
           "at": "2026-12-23T04:22:22.326025+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-23T05:17:33.161427+00:00",
           "source_count": 2
         }
       ],
@@ -1670,6 +1652,10 @@
         },
         {
           "at": "2026-12-23T04:22:22.326025+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-23T05:17:33.161427+00:00",
           "source_count": 1
         }
       ],
@@ -1817,6 +1803,12 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYl9ZRFd6bkE0NF9zbk9YS18ycVRxTVBaZ1NxdU4ySlFJenRjY3JaQWowV2FPaGE3YnZ3eVluU2Jzak1XOGFrZjY0b0FkS2pKdHoyOTdVYmdDWHR4TW12THFORmJtbkg4X0hIZVZtWURpOVNsd2JWUC1ld2gxeEx5bDN3YjBJTnpxc2lVSEVnRlBjbV9XbndNTTZENlNoYVVuanBKN2VRVk8tdjZfNXfSAbMBQVVfeXFMTlR1bUZYdjB5dWNCNnl1N1pTR0JMMGltb09Oc0pBNFYxelNzU0dwendZVUtnQ3JoMy15dkQ0aXBrSjVMdzlubjRsa0pQc1R0ZnVPbl9YMzB5OThza0k1UkdMOHpha0JaUFlYM2NFNnM5aVZCeDZjSlJJUVVLdzBpU0RZRFU5STNkY0ZPandlWUtrMlhYX1MzUlJIdTVwV1hvdmFWcHEwVXFrajlPX3VRUkJrWFE?oc=5",
       "published_at": "2026-09-22T07:00:00+00:00"
+    },
+    {
+      "title": "Pakistani airstrike in Afghanistan kills 12, Taliban government says",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMEVVYkN2UHZCOTkzTVhHZDBUOElUTXlqaElKWTBxcnN2VVJ5X1VRNy1HQW5zcUxnYlZ4NGpsTDlQYjBmLXlJM1B2QzhiZnUwVVVaclBGcUM0bUlxNm9uOUhWMjhpckEtLVFxSURfMF9lUTBCNGxCakZzTnFjdzJxV1FpN1lWbFZtN3VzTmpEcWxCWXNaQ1d4aFBDN1FQVXJpRWIwdTl5WHlJTzFwTGpzSGN6eWt2OF9VeUg4?oc=5",
+      "published_at": "2026-12-23T04:09:26+00:00"
     },
     {
       "title": "Anthropic’s safety controls cannot stop rogue AI, report finds",
@@ -2077,12 +2069,6 @@
       "published_at": "2026-12-20T22:28:58+00:00"
     },
     {
-      "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ?oc=5",
-      "published_at": "2026-12-20T20:05:00+00:00"
-    },
-    {
       "title": "Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbW5FSHpVZTY2M2hjVWc5elFhanpqeDd2WEtmQncwR1VKSzEtVzlOV1IzTXJxTjNxQ05RSUxYU3FxTzRTa2xoWWFCZ1RyTEluTzBkXzFhZkVJOG43b2VsMDA2YWNEYWtxTXJjZmxlczVrSERoQWhLYlg5ZkM3MnJyVXJIblB1ZWl2UjF5SWpLYVhaLUJFTWc?oc=5",
@@ -2111,6 +2097,12 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRVAtWUw5VmJ4SlBhdmVMMFVZTmxwX1gzdTZ3U0pSRHhpMVB0ekw2cndYOWlKUVRjMmdTZXVQRWRJUWtnV3AtNlhtajl5MmdHSlVrZVBYTHRkZl8wOXQtTHk4czEza3liU0tWamVBbnBLZnpTT0xOUVlRX3pCdmhEM3RpRTd0eGxFRjNCNVVDbm4tMUswZW5qZWJuNlZZZGJheUl5NEhMbnRXVjIyMU1UQzhjZXdLc3loUnc?oc=5",
       "published_at": "2026-12-20T11:39:44+00:00"
+    },
+    {
+      "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ?oc=5",
+      "published_at": "2026-12-20T10:50:28+00:00"
     },
     {
       "title": "Dozens injured in Israel as anti-government protests turn violent",
@@ -4697,15 +4689,45 @@
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-02T23:41:16+00:00"
-    },
-    {
-      "title": "Four injured as shrapnel from intercepted Houthi missile hits Riyadh office tower",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMHNOZ2huOU5LSDN2dkdNTG1MVmRieFhfOFNOLWtUMFlnRHFIYlE4eEpobVZ5dG9ZZkZmUGFsZXRkeUdPakJFTDFUTFZmUXBjcnN0UGdZdGxCcmp5aWt5ZGU0YXpVUldRVUFlVVlPVWp6eEdyLWlXeWZ4dG9HWWNVd0JCT0ZUbndVaWlTMlV4LVVOb0JoYllrZFJ1VEdMSEFi?oc=5",
-      "published_at": "2026-12-02T23:29:00+00:00"
     }
   ],
   "context_checks": {
+    "9a0ca5a3d88f": {
+      "version": 4,
+      "query": "ai watchdog warns safety",
+      "at": "2026-12-23T05:17:33.161427+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "1766f401f6f8": {
+      "version": 4,
+      "query": "google ai safety",
+      "at": "2026-12-23T05:17:33.161427+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "89d3ca818fa9": {
+      "version": 4,
+      "query": "anthropic ai safety",
+      "at": "2026-12-23T05:17:33.161427+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "5ea60bd491c7": {
+      "version": 4,
+      "query": "pakistani afghanistan taliban",
+      "at": "2026-12-23T05:17:33.161427+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
     "477bbff4a6ad": {
       "version": 4,
       "query": "spacex completes historic",
@@ -4714,33 +4736,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "9a0ca5a3d88f": {
-      "version": 4,
-      "query": "ai watchdog warns safety",
-      "at": "2026-12-23T04:22:22.326025+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 365
-    },
-    "1766f401f6f8": {
-      "version": 4,
-      "query": "google ai safety",
-      "at": "2026-12-23T04:22:22.326025+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "89d3ca818fa9": {
-      "version": 4,
-      "query": "anthropic ai safety",
-      "at": "2026-12-23T04:22:22.326025+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
     },
     "f11ff29ce12f": {
       "version": 4,
@@ -9196,15 +9191,6 @@
       "matched": true,
       "exhausted": false,
       "searched_days": 730
-    },
-    "728ffce02ae3": {
-      "version": 4,
-      "query": "mauritania dead sinking",
-      "at": "2026-12-01T14:57:08.229362+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
     }
   }
 }
