@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T14:12:18.274791+00:00",
+  "generated_at": "2026-12-23T15:07:43.068401+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -38,10 +38,6 @@
       "update_count": 1,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-23T04:22:22.326025+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-12-23T05:17:33.161427+00:00",
           "source_count": 2
@@ -85,6 +81,10 @@
         {
           "at": "2026-12-23T14:12:18.274791+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-23T15:07:43.068401+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -97,58 +97,109 @@
       }
     },
     {
-      "id": "be1ec7b005bd",
-      "title": "Afghan officials say new Pakistani airstrikes killed 12 civilians; Pakistan says 19 militants killed",
-      "summary": "Afghan officials say new Pakistani airstrikes killed 12 civilians; Pakistan says 19 militants killed AP News",
+      "id": "8a198e70d322",
+      "title": "Russian missile attacks on Ukraine kill at least 19 people, hours before Christmas ceasefire",
+      "summary": "Russian missile attacks on Ukraine kill at least 19 people, hours before Christmas ceasefire Reuters",
       "image": "",
-      "category": "World",
+      "category": "Europe/UK",
       "importance": "Major",
       "background_only": false,
-      "score": 61.8,
-      "published_at": "2026-12-23T07:44:00+00:00",
-      "source_count": 1,
+      "score": 63.1,
+      "published_at": "2026-12-23T13:37:26+00:00",
+      "source_count": 4,
       "reasons": [
         "high-impact event",
-        "reported fatalities",
-        "mass-casualty attack"
+        "4 trusted sources",
+        "rapid cross-source coverage",
+        "rapid coverage growth"
       ],
       "sources": [
         {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+          "published_at": "2026-12-23T13:17:47+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-23T13:37:26+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
+          "published_at": "2026-12-23T09:22:23+00:00",
+          "paywalled": false
+        },
+        {
           "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcXFXX3A4ZGtHMmxLc0hhTHU1VVdzY25fN3EtMDVfMGFUajlnZXEtVUE2MEQtblNVUnZ2anFfRnF4ZWVFaVBWMzNrT1ljQlhQU05mem05VEpGdlBlZ2g3SjR4LXF3aEh1VVR4WHJSb0wtenp5akFUWHBoZDV0VFRVRE1qeHhLYUtBRUVXSVh6R1d4c3E5R3d4U1NsdFJLdw?oc=5",
-          "published_at": "2026-12-23T07:44:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYllYWmo5X19PdFdLZ1BEMndleENNUjdVVzJCVVFGcXVzTjRTYXVWRzlZVWR2eHd1cVNxakdBeHNqSnowNjc4dGJyU1VuQ1VTWUNKSFZDWXdTNVhFVEdONWRXSTYybzhCWGloeDN0bGY4QmozN1ZiLUgtUVFEZHRVUjlKWjRDdVc1cEpsempvakxsZzQzSUZUeUNmdGZfdkRE?oc=5",
+          "published_at": "2026-12-23T12:41:00+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcXFXX3A4ZGtHMmxLc0hhTHU1VVdzY25fN3EtMDVfMGFUajlnZXEtVUE2MEQtblNVUnZ2anFfRnF4ZWVFaVBWMzNrT1ljQlhQU05mem05VEpGdlBlZ2g3SjR4LXF3aEh1VVR4WHJSb0wtenp5akFUWHBoZDV0VFRVRE1qeHhLYUtBRUVXSVh6R1d4c3E5R3d4U1NsdFJLdw?oc=5",
-      "first_reported_at": "2026-12-23T07:44:00+00:00",
-      "update_count": 0,
-      "updated": false,
+      "lead_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+      "first_reported_at": "2026-12-23T10:15:38+00:00",
+      "update_count": 4,
+      "updated": true,
+      "coverage_momentum": {
+        "new_sources": 2,
+        "hours": 2.75,
+        "bonus": 6.0
+      },
       "coverage_history": [
         {
+          "at": "2026-12-23T10:32:26.221633+00:00",
+          "source_count": 2
+        },
+        {
           "at": "2026-12-23T11:27:19.043006+00:00",
-          "source_count": 1
+          "source_count": 2
         },
         {
           "at": "2026-12-23T12:22:33.379196+00:00",
-          "source_count": 1
+          "source_count": 2
         },
         {
           "at": "2026-12-23T13:17:50.563044+00:00",
-          "source_count": 1
+          "source_count": 2
         },
         {
           "at": "2026-12-23T14:12:18.274791+00:00",
-          "source_count": 1
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-23T15:07:43.068401+00:00",
+          "source_count": 4
         }
       ],
       "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "afghan pakistani pakistan",
+        "earlier_reporting": [
+          {
+            "title": "At least 12 people killed in Russian attacks across Ukraine",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWZ3SVNmQUljS2lrNW13ZDl5QndySWJMTWFqdzZHRlJmLWNxbkROSnA1My1YTlVma05rYlB1dVZUcmNoWWpYd2l2M2NldXo5azlzeGpOTHh5cDJYSTk2c2doZklBZ2h5ZExUcGl6ZHRBSW8yaGZrOXJLZDJwZzUwLUNsWkE5LVFqTmEwckR2VG91dkFaV0o3Z3gxVks3eEkwR1puOE1KZFVkQ25Cc2fSAbMBQVVfeXFMTTMzWEVwRElUdlk1Z1FyWlNPQW5ncEZ0dnNnLW1ielZHLXNlZjRWY1NQMkN0dDJsRS1oSlBaYjlnZnFNU2dob21hUWNZNi1nUDc3dUV2bjA1RHRqWHV5SHRLbnBjWHpXS21hM01Td1BHUzVuLVhqMlh0OFZSZERHUjVEMjdicUhMTVhFNUZmWU5uQXBvRHF5TUZZaktJeUpKTTFTSkRCTzNGU0F6YU5CV0haUms?oc=5",
+            "published_at": "2026-12-05T20:35:20+00:00"
+          },
+          {
+            "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
+            "published_at": "2026-12-17T12:30:24+00:00"
+          },
+          {
+            "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5",
+            "published_at": "2026-12-19T08:00:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-05T20:35:20+00:00",
+        "search_query": "russian ukraine christmas ceasefire",
         "search_days": 730,
         "searched_days": 730,
-        "search_status": "searched"
+        "search_status": "matched"
       }
     },
     {
@@ -223,6 +274,10 @@
         {
           "at": "2026-12-23T14:12:18.274791+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-23T15:07:43.068401+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -262,10 +317,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-23T04:22:22.326025+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-23T05:17:33.161427+00:00",
           "source_count": 1
@@ -308,6 +359,10 @@
         },
         {
           "at": "2026-12-23T14:12:18.274791+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-23T15:07:43.068401+00:00",
           "source_count": 1
         }
       ],
@@ -361,10 +416,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T04:22:22.326025+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-23T05:17:33.161427+00:00",
           "source_count": 3
         },
@@ -407,6 +458,10 @@
         {
           "at": "2026-12-23T14:12:18.274791+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-23T15:07:43.068401+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -447,10 +502,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T04:22:22.326025+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-23T05:17:33.161427+00:00",
           "source_count": 1
         },
@@ -493,6 +544,10 @@
         {
           "at": "2026-12-23T14:12:18.274791+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-23T15:07:43.068401+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -506,96 +561,6 @@
         ],
         "coverage_from": "2026-12-18T13:52:00+00:00",
         "search_query": "gm tomahawk raytheon",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "matched"
-      }
-    },
-    {
-      "id": "8a198e70d322",
-      "title": "Russian missile attacks on Ukraine kill at least 19 people, hours before Christmas ceasefire",
-      "summary": "Russian missile attacks on Ukraine kill at least 19 people, hours before Christmas ceasefire Reuters",
-      "image": "",
-      "category": "Europe/UK",
-      "importance": "Major",
-      "background_only": false,
-      "score": 53.3,
-      "published_at": "2026-12-23T13:37:26+00:00",
-      "source_count": 3,
-      "reasons": [
-        "high-impact event",
-        "3 trusted sources",
-        "rapid cross-source coverage"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
-          "published_at": "2026-12-23T13:17:47+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-23T13:37:26+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
-          "published_at": "2026-12-23T09:22:23+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
-      "first_reported_at": "2026-12-23T10:15:38+00:00",
-      "update_count": 3,
-      "updated": true,
-      "coverage_history": [
-        {
-          "at": "2026-12-23T10:32:26.221633+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-23T11:27:19.043006+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-23T12:22:33.379196+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-23T13:17:50.563044+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-23T14:12:18.274791+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "At least 12 people killed in Russian attacks across Ukraine",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWZ3SVNmQUljS2lrNW13ZDl5QndySWJMTWFqdzZHRlJmLWNxbkROSnA1My1YTlVma05rYlB1dVZUcmNoWWpYd2l2M2NldXo5azlzeGpOTHh5cDJYSTk2c2doZklBZ2h5ZExUcGl6ZHRBSW8yaGZrOXJLZDJwZzUwLUNsWkE5LVFqTmEwckR2VG91dkFaV0o3Z3gxVks3eEkwR1puOE1KZFVkQ25Cc2fSAbMBQVVfeXFMTTMzWEVwRElUdlk1Z1FyWlNPQW5ncEZ0dnNnLW1ielZHLXNlZjRWY1NQMkN0dDJsRS1oSlBaYjlnZnFNU2dob21hUWNZNi1nUDc3dUV2bjA1RHRqWHV5SHRLbnBjWHpXS21hM01Td1BHUzVuLVhqMlh0OFZSZERHUjVEMjdicUhMTVhFNUZmWU5uQXBvRHF5TUZZaktJeUpKTTFTSkRCTzNGU0F6YU5CV0haUms?oc=5",
-            "published_at": "2026-12-05T20:35:20+00:00"
-          },
-          {
-            "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
-            "source": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
-            "published_at": "2026-12-17T12:30:24+00:00"
-          },
-          {
-            "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5",
-            "published_at": "2026-12-19T08:00:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-05T20:35:20+00:00",
-        "search_query": "russian ukraine christmas ceasefire",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "matched"
@@ -636,6 +601,10 @@
         {
           "at": "2026-12-23T14:12:18.274791+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-23T15:07:43.068401+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -643,7 +612,7 @@
         "coverage_from": null,
         "search_query": "polar semiconductor awarded",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -681,10 +650,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-23T04:22:22.326025+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-12-23T05:17:33.161427+00:00",
           "source_count": 2
@@ -727,6 +692,10 @@
         },
         {
           "at": "2026-12-23T14:12:18.274791+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-23T15:07:43.068401+00:00",
           "source_count": 2
         }
       ],
@@ -777,6 +746,10 @@
         },
         {
           "at": "2026-12-23T14:12:18.274791+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-23T15:07:43.068401+00:00",
           "source_count": 1
         }
       ],
@@ -835,7 +808,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZTR2TWtnVjZSYl9LVWNleTNaSkxCaUVmWkExUmg0Q3NGSHlkb010eV9jN19CUGktckJwZndsYW1aNjVKM3JFdnhic3YzN3lQWGIyMkR5ZUkwaDBrcDVqUjdIVUpNUF9mWEttc0dqanBPT0ZEQ0xmb21fN2hidzQyRXhscjB1T1pQRWF4RGl6X2htdEVqV1BlY2ZFbG5BcGtzUG1DRVUxVkJDTEdLX0k5ZjdrMk5OWHdIQXRSYTRvc1B6QVVFUjFJ?oc=5",
       "first_reported_at": "2026-12-23T09:34:19+00:00",
       "update_count": 3,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-23T10:32:26.221633+00:00",
@@ -855,6 +828,10 @@
         },
         {
           "at": "2026-12-23T14:12:18.274791+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-23T15:07:43.068401+00:00",
           "source_count": 3
         }
       ],
@@ -900,7 +877,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOTBBNFdYdVRfbGJ4QW1wMGEwbFVXTnlfbkRDUWN4eWtjVUQtWlExUXdBZmZsNEdmRm9UaFlCbGxUeEhDMGRBTmpkZ3VwaUdmbHlsZzVwd3R0Q1RFVUx4cHpmQUNqblctWXR2WlpaSFpIZ0Y2Y0ZoOWEwY0xBbldodlVMWVl1WTNUOF8yYjFCbU5PbzJ3VFB6R3ZFcTVGeUUwRGRIRjRCRDU0QjdURTd0UC14aTI2eDEtWEhPM1dxWlZZTkZTeXFuWlMxYUFSSDRTRWhTTVFwWllPQTV5VTFV?oc=5",
       "first_reported_at": "2026-12-23T09:00:58+00:00",
       "update_count": 1,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-23T09:37:33.832180+00:00",
@@ -924,6 +901,10 @@
         },
         {
           "at": "2026-12-23T14:12:18.274791+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-23T15:07:43.068401+00:00",
           "source_count": 1
         }
       ],
@@ -978,10 +959,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T04:22:22.326025+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-23T05:17:33.161427+00:00",
           "source_count": 1
         },
@@ -1023,6 +1000,10 @@
         },
         {
           "at": "2026-12-23T14:12:18.274791+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-23T15:07:43.068401+00:00",
           "source_count": 2
         }
       ],
@@ -1064,10 +1045,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T04:22:22.326025+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-23T05:17:33.161427+00:00",
           "source_count": 2
         },
@@ -1110,6 +1087,10 @@
         {
           "at": "2026-12-23T14:12:18.274791+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-23T15:07:43.068401+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1144,32 +1125,28 @@
           "paywalled": true
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdm9JOFN1T0ZCWGh5anZjOEk4RWd4MktUUHlOQjZqbWljT3NHVVJHYVZsUWJiaVJ2aTZkZFQ5RUtsanlJdHJlNm5kQXozNGl6SXBrWGltMGw5NURWRmtUTkxBaXVmdThzLVdlYmRDb21USU1vSVhwcDhzRkdSMHdYeHRTUHFzRFI4MHByTzBuOXl2VHZydjJmb1RJYm0zWVR2VERsbmxUUllOc09zNkw1c3VGd2NjejB40gG-AUFVX3lxTE94MW85SkdXanMwSmFyRG44NTBvZmtvb0d2UXdodkdYdlFFRFRvTUJUckJLajdSZnpMY3YxVUZRV203aGRjdms3VUhIcVJJVjF3VFU5WXJlQjJiX1U4aU5zd0Njb2ZiTDVkR214ZVpuSkZjRUNCVUhWbU94Vk1rdDIwVTVueUt4eU1lUTZXcDBYZ2x0NzQzZGdQbXlRd3FDTUgyYkRUZUFSMUVSM0ExWnZmVERmS3AwSXNmcGZKc2c?oc=5",
-          "published_at": "2026-12-23T02:58:04+00:00",
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-23T12:36:17+00:00",
           "paywalled": false
         },
         {
-          "name": "BBC Technology",
-          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-23T12:36:17+00:00",
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdm9JOFN1T0ZCWGh5anZjOEk4RWd4MktUUHlOQjZqbWljT3NHVVJHYVZsUWJiaVJ2aTZkZFQ5RUtsanlJdHJlNm5kQXozNGl6SXBrWGltMGw5NURWRmtUTkxBaXVmdThzLVdlYmRDb21USU1vSVhwcDhzRkdSMHdYeHRTUHFzRFI4MHByTzBuOXl2VHZydjJmb1RJYm0zWVR2VERsbmxUUllOc09zNkw1c3VGd2NjejB40gG-AUFVX3lxTE94MW85SkdXanMwSmFyRG44NTBvZmtvb0d2UXdodkdYdlFFRFRvTUJUckJLajdSZnpMY3YxVUZRV203aGRjdms3VUhIcVJJVjF3VFU5WXJlQjJiX1U4aU5zd0Njb2ZiTDVkR214ZVpuSkZjRUNCVUhWbU94Vk1rdDIwVTVueUt4eU1lUTZXcDBYZ2x0NzQzZGdQbXlRd3FDTUgyYkRUZUFSMUVSM0ExWnZmVERmS3AwSXNmcGZKc2c?oc=5",
+          "published_at": "2026-12-23T02:58:04+00:00",
           "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUXN3RnVwZ08tVC1nXzdFQ2phQ2IwYmloZlpiMkRWY0xkTk1PcHYxbWxoMnhrMHcwUEMtaVoyRzRVSnZkLW02OXdoMDB2bUVOTkR6YXI3aUJHWm5PakcxZmVHWjBNOXZSMW1la0xJbVZJRko2UkhGd0ZBQ1FjUWp0TWFXNC0?oc=5",
       "first_reported_at": "2026-12-23T02:55:23+00:00",
       "update_count": 3,
-      "updated": true,
+      "updated": false,
       "coverage_momentum": {
         "new_sources": 2,
         "hours": 2.75,
         "bonus": 6.0
       },
       "coverage_history": [
-        {
-          "at": "2026-12-23T04:22:22.326025+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-12-23T05:17:33.161427+00:00",
           "source_count": 2
@@ -1213,6 +1190,10 @@
         {
           "at": "2026-12-23T14:12:18.274791+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-23T15:07:43.068401+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -1220,7 +1201,7 @@
         "coverage_from": null,
         "search_query": "anthropic ai internal",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -1263,6 +1244,10 @@
         {
           "at": "2026-12-23T14:12:18.274791+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-23T15:07:43.068401+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1272,6 +1257,91 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
+      }
+    },
+    {
+      "id": "fa191be23e22",
+      "title": "A Pakistani astronaut's historic journey to China's space station",
+      "summary": "A Pakistani astronaut's historic journey to China's space station CGTN",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 46.2,
+      "published_at": "2026-12-23T14:39:09+00:00",
+      "source_count": 2,
+      "reasons": [
+        "significant public impact",
+        "historic space milestone"
+      ],
+      "sources": [
+        {
+          "name": "Arab News PK",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMzBDX0I0clN6bE12YzFQc1ZaS0tuOTlENnhDLUhxS1hib2dWLTk0aGkyRXJSY3V6TE8tMEowRTA2a29rSXd1RjdZbUs1UU93b0JqbGp1YVFHLVRkS0NXWmJuNFlZWlY4Xzg5TS1uR0JpcTN0RGtVUmQwZExKRl9pNFJWTVNISTRXUXlIdThteTV4QV9aMGdvbURqMWlLR2JzelY5ZG9PUGVnSDdNSGc5UklzV0NvZS1YRTc2dA?oc=5",
+          "published_at": "2026-12-23T14:39:09+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "CGTN",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUzh3dGdqNGMxbjBJQW5BeUloWDBkbFRaVkNDMi1meU1VbXNRLWNHQTNjdEllUG1Nc3J3VUlvTWNjVkpoUnoyWXNWSE9uUTMwcGlBMWpsd1NXT2E3YmlrbU40alZ5VUd4bFdLa0dqZzRPeHB3b0tSUEFWQldha1pMZjVsNGdWdUtoclo0Tmk3ZXRNRGtaMWh5X0VXWDJCdmVvZ3FFU3FLTE9yNkNvR0FKVFNxZGhiTkxWN0lxQXpwbw?oc=5",
+          "published_at": "2026-12-23T08:49:05+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUzh3dGdqNGMxbjBJQW5BeUloWDBkbFRaVkNDMi1meU1VbXNRLWNHQTNjdEllUG1Nc3J3VUlvTWNjVkpoUnoyWXNWSE9uUTMwcGlBMWpsd1NXT2E3YmlrbU40alZ5VUd4bFdLa0dqZzRPeHB3b0tSUEFWQldha1pMZjVsNGdWdUtoclo0Tmk3ZXRNRGtaMWh5X0VXWDJCdmVvZ3FFU3FLTE9yNkNvR0FKVFNxZGhiTkxWN0lxQXpwbw?oc=5",
+      "first_reported_at": "2026-12-23T14:39:09+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-23T15:07:43.068401+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "China unveils new space mission crew, with a Pakistani astronaut set to board its space station",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTno4Y1I0UnZqSU1JaG15VG5qTm1HNjhQbUpab2ZIbDQ4YTY1YTdxMkxWenVxOUFOMWhXQUlTT1NIVGZYUGJrRUdkXzdxLXZEMzFmLVlxelhRRXlWbFVQQ1JuVTlBZDhjS09RS1JuTUs1Q3RrWTRHTzBOUFNEQmZha0FXNndUY25NY2ozbTlqSEc0TFVUSUFJ?oc=5",
+            "published_at": "2026-11-24T08:00:00+00:00"
+          },
+          {
+            "title": "Why has China sent the first Pakistani astronaut to space?",
+            "source": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56c3pfM0ZPaEVVc01sN2tDNTE2Zzg2WnlzbE1HTnpUUjczdHdGN1VrTzAtcXk4WUN1ekpqRE03bnNoeG16ZWJJbC1rNFVXcmhWcm5ZRlVTbk8?oc=5",
+            "published_at": "2026-11-25T08:00:00+00:00"
+          },
+          {
+            "title": "Pakistani astronaut becomes first foreigner to board China's Tiangong space station",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbUNDa1I5NlZaa2hiOFJGSHJlOHkyU3QtMEl0S2lvbGNlTWhJdGd6TzA3TV9VV0p2azc3OUZWeU0zLWtZbjZ3dlc5SXAxSklBbmlOeU5GcFdhMzZWbnJPTExMWG9KcElUOUotS3BGMDJmS2xVVV95MjFiYzdFTEcwOE1DU0tRY1ZmTzFHQ2pvYmFQUVY4dmRCb2tERDZZZV9IMWpLUTA0NXFNYnlwMm1UaTJyaXE2bThCMDRza1JDZlg?oc=5",
+            "published_at": "2026-11-25T08:00:00+00:00"
+          },
+          {
+            "title": "Pakistan congratulates China on flight that carried a Pakistani astronaut to space station",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWktkYnY5NmlFTHBBcUxmbmFKdlg3ajdxSmVTQnJlWHd6Qm1wUUJ2VGtGN29zOFM0RlNZeWlJV1kybjVFVS1RNU5TQkY3cUEycURLaXEwTUExRjJMUkpKTXNUZVpvQXo1TGNpSVEwR3daQ0QyU2RTbzJ6N1hUS09PcGhmNlhkYlNXcUM5VDdTVXlNaThHaEtuaHVSVGxYeTg?oc=5",
+            "published_at": "2026-11-26T08:00:00+00:00"
+          },
+          {
+            "title": "Pakistani astronaut returns to Earth after historic trip to China's space station",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazdOTy1xdWJWZ0hZVkUtc21uZG1YOFhQMVVNZ3c1VVgyRDJrWXNEWXR3R3gzYS1fOGk1RDNfeDZoMng5ODNuWG9fM1FPLUZuYmV4TVdlNkhpci16R2JwREdEMmhDcy1ZSWk5aEpkWGZYWVNMaTUxMmVza0JTU01ZN3JQT0RxTXotZVlSZmNKbUYwMzgybVJYQjI1V0U3YWd1eGdTQnFxOTh3YnlzbWlzZE5oZUFGQ3hNNzhGYjRTYw?oc=5",
+            "published_at": "2026-11-30T08:00:00+00:00"
+          },
+          {
+            "title": "Pakistani astronaut thanks China in Mandarin after returning from space mission",
+            "source": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81SG9VZTI4STg0Yl96ZVRiRlAxeElHdjJvSWFWcUs5akxiWWpBNEktZndCOW9od2NXWDNjN29IQjc3UzVMWFozRlhBOVFFUkRBb002THlYZS0?oc=5",
+            "published_at": "2026-11-30T08:00:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-11-24T08:00:00+00:00",
+        "search_query": "pakistani china astronaut",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
       }
     },
     {
@@ -1302,10 +1372,6 @@
       "update_count": 11,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-23T04:22:22.326025+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-23T05:17:33.161427+00:00",
           "source_count": 1
@@ -1348,6 +1414,10 @@
         },
         {
           "at": "2026-12-23T14:12:18.274791+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-23T15:07:43.068401+00:00",
           "source_count": 1
         }
       ],
@@ -1446,6 +1516,10 @@
         {
           "at": "2026-12-23T14:12:18.274791+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-23T15:07:43.068401+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1494,6 +1568,10 @@
         {
           "at": "2026-12-23T14:12:18.274791+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-23T15:07:43.068401+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1501,7 +1579,7 @@
         "coverage_from": null,
         "search_query": "kremlin russia kyiv ceasefire",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -1550,6 +1628,10 @@
         {
           "at": "2026-12-23T14:12:18.274791+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-23T15:07:43.068401+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1557,7 +1639,7 @@
         "coverage_from": null,
         "search_query": "switzerland basel outbreak",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -1570,7 +1652,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 38.4,
-      "published_at": "2026-12-21T03:20:39+00:00",
+      "published_at": "2026-12-23T12:49:58+00:00",
       "source_count": 2,
       "reasons": [
         "significant public impact",
@@ -1592,8 +1674,8 @@
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbW5FSHpVZTY2M2hjVWc5elFhanpqeDd2WEtmQncwR1VKSzEtVzlOV1IzTXJxTjNxQ05RSUxYU3FxTzRTa2xoWWFCZ1RyTEluTzBkXzFhZkVJOG43b2VsMDA2YWNEYWtxTXJjZmxlczVrSERoQWhLYlg5ZkM3MnJyVXJIblB1ZWl2UjF5SWpLYVhaLUJFTWc?oc=5",
       "first_reported_at": "2026-12-21T03:20:39+00:00",
-      "update_count": 1,
-      "updated": false,
+      "update_count": 2,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-23T08:42:45.590940+00:00",
@@ -1621,6 +1703,10 @@
         },
         {
           "at": "2026-12-23T14:12:18.274791+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-23T15:07:43.068401+00:00",
           "source_count": 2
         }
       ],
@@ -1680,10 +1766,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T04:22:22.326025+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-23T05:17:33.161427+00:00",
           "source_count": 1
         },
@@ -1726,6 +1808,10 @@
         {
           "at": "2026-12-23T14:12:18.274791+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-23T15:07:43.068401+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1760,12 +1846,6 @@
   "watchlist": [],
   "context_archive": [
     {
-      "title": "RTX awards subcontract to GM for Tomahawk missile components",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRVRPT09jaWxLX2dpT241LUxzN21uWXdBNzhfR2VNcjh3cS1jZXlUcG55OFZ6bUY5TmM5cnh4dDRkZGF6WDVDbWVQTEVEdlVuTl85alRDQkt6eUdtTURnZm9YTFJ4SFJ0d1dlZ01KemIxb3diZ0FQcndwTmNkODhXcllGLUNVSVRhc2N3XzBLWUlfMXMta0lMaVM1c1pXLWV6T1hRODlZWndwODBZVGU4UUZ0UGJrWnFnVXhR?oc=5",
-      "published_at": "2026-12-18T13:52:00+00:00"
-    },
-    {
       "title": "At least 12 people killed in Russian attacks across Ukraine",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWZ3SVNmQUljS2lrNW13ZDl5QndySWJMTWFqdzZHRlJmLWNxbkROSnA1My1YTlVma05rYlB1dVZUcmNoWWpYd2l2M2NldXo5azlzeGpOTHh5cDJYSTk2c2doZklBZ2h5ZExUcGl6ZHRBSW8yaGZrOXJLZDJwZzUwLUNsWkE5LVFqTmEwckR2VG91dkFaV0o3Z3gxVks3eEkwR1puOE1KZFVkQ25Cc2fSAbMBQVVfeXFMTTMzWEVwRElUdlk1Z1FyWlNPQW5ncEZ0dnNnLW1ielZHLXNlZjRWY1NQMkN0dDJsRS1oSlBaYjlnZnFNU2dob21hUWNZNi1nUDc3dUV2bjA1RHRqWHV5SHRLbnBjWHpXS21hM01Td1BHUzVuLVhqMlh0OFZSZERHUjVEMjdicUhMTVhFNUZmWU5uQXBvRHF5TUZZaktJeUpKTTFTSkRCTzNGU0F6YU5CV0haUms?oc=5",
@@ -1784,6 +1864,12 @@
       "published_at": "2026-12-19T08:00:00+00:00"
     },
     {
+      "title": "RTX awards subcontract to GM for Tomahawk missile components",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRVRPT09jaWxLX2dpT241LUxzN21uWXdBNzhfR2VNcjh3cS1jZXlUcG55OFZ6bUY5TmM5cnh4dDRkZGF6WDVDbWVQTEVEdlVuTl85alRDQkt6eUdtTURnZm9YTFJ4SFJ0d1dlZ01KemIxb3diZ0FQcndwTmNkODhXcllGLUNVSVRhc2N3XzBLWUlfMXMta0lMaVM1c1pXLWV6T1hRODlZWndwODBZVGU4UUZ0UGJrWnFnVXhR?oc=5",
+      "published_at": "2026-12-18T13:52:00+00:00"
+    },
+    {
       "title": "US CDC reports 13 measles-related deaths in 2026 as nationwide outbreak surges",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQTR4S1JGVXhYSjNfOXMxZ2V6TUdSQVlmYUdtUXpPMEQxWl9BUFlqMXo0NGZ6ZVJzc3lMMmEybUtZREJtMlp2T3c5UXRXRG5BQ1VZeS1udFNXOFJpbVlMSEE2VUpoNzVKTXdfQlYyT2hobkppZEx2QjE4QmxwWXdVeHV3WkRpSnpZUzlsWWZxSHIyZnYyQWtUVFFOZkVnZ3p6LXhzckZOUmIyZnJwTHpKVGlRam5vRUhPY09PWktqNFNkUXBLa19BbHAtU1gzUGNOUWdIR1ZVX3RYZnpz?oc=5",
@@ -1800,6 +1886,42 @@
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
       "published_at": "2026-12-19T19:26:00+00:00"
+    },
+    {
+      "title": "China unveils new space mission crew, with a Pakistani astronaut set to board its space station",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTno4Y1I0UnZqSU1JaG15VG5qTm1HNjhQbUpab2ZIbDQ4YTY1YTdxMkxWenVxOUFOMWhXQUlTT1NIVGZYUGJrRUdkXzdxLXZEMzFmLVlxelhRRXlWbFVQQ1JuVTlBZDhjS09RS1JuTUs1Q3RrWTRHTzBOUFNEQmZha0FXNndUY25NY2ozbTlqSEc0TFVUSUFJ?oc=5",
+      "published_at": "2026-11-24T08:00:00+00:00"
+    },
+    {
+      "title": "Why has China sent the first Pakistani astronaut to space?",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56c3pfM0ZPaEVVc01sN2tDNTE2Zzg2WnlzbE1HTnpUUjczdHdGN1VrTzAtcXk4WUN1ekpqRE03bnNoeG16ZWJJbC1rNFVXcmhWcm5ZRlVTbk8?oc=5",
+      "published_at": "2026-11-25T08:00:00+00:00"
+    },
+    {
+      "title": "Pakistani astronaut becomes first foreigner to board China's Tiangong space station",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbUNDa1I5NlZaa2hiOFJGSHJlOHkyU3QtMEl0S2lvbGNlTWhJdGd6TzA3TV9VV0p2azc3OUZWeU0zLWtZbjZ3dlc5SXAxSklBbmlOeU5GcFdhMzZWbnJPTExMWG9KcElUOUotS3BGMDJmS2xVVV95MjFiYzdFTEcwOE1DU0tRY1ZmTzFHQ2pvYmFQUVY4dmRCb2tERDZZZV9IMWpLUTA0NXFNYnlwMm1UaTJyaXE2bThCMDRza1JDZlg?oc=5",
+      "published_at": "2026-11-25T08:00:00+00:00"
+    },
+    {
+      "title": "Pakistan congratulates China on flight that carried a Pakistani astronaut to space station",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWktkYnY5NmlFTHBBcUxmbmFKdlg3ajdxSmVTQnJlWHd6Qm1wUUJ2VGtGN29zOFM0RlNZeWlJV1kybjVFVS1RNU5TQkY3cUEycURLaXEwTUExRjJMUkpKTXNUZVpvQXo1TGNpSVEwR3daQ0QyU2RTbzJ6N1hUS09PcGhmNlhkYlNXcUM5VDdTVXlNaThHaEtuaHVSVGxYeTg?oc=5",
+      "published_at": "2026-11-26T08:00:00+00:00"
+    },
+    {
+      "title": "Pakistani astronaut returns to Earth after historic trip to China's space station",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazdOTy1xdWJWZ0hZVkUtc21uZG1YOFhQMVVNZ3c1VVgyRDJrWXNEWXR3R3gzYS1fOGk1RDNfeDZoMng5ODNuWG9fM1FPLUZuYmV4TVdlNkhpci16R2JwREdEMmhDcy1ZSWk5aEpkWGZYWVNMaTUxMmVza0JTU01ZN3JQT0RxTXotZVlSZmNKbUYwMzgybVJYQjI1V0U3YWd1eGdTQnFxOTh3YnlzbWlzZE5oZUFGQ3hNNzhGYjRTYw?oc=5",
+      "published_at": "2026-11-30T08:00:00+00:00"
+    },
+    {
+      "title": "Pakistani astronaut thanks China in Mandarin after returning from space mission",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81SG9VZTI4STg0Yl96ZVRiRlAxeElHdjJvSWFWcUs5akxiWWpBNEktZndCOW9od2NXWDNjN29IQjc3UzVMWFozRlhBOVFFUkRBb002THlYZS0?oc=5",
+      "published_at": "2026-11-30T08:00:00+00:00"
     },
     {
       "title": "At least 15 killed in Ukraine’s Kyiv region as Russia intensifies attacks",
@@ -4722,45 +4844,54 @@
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVjltMDJUaWhyeXB1TEljUTR5NWFwcEhZb2c5OU1PRlVQYkwtSzNaVzB4WEhEYzlOS0I2OFozU3E1NmRiY1lWd09GUXp3Wkdwb05QSW1VN2MtVEhRY282ZzhNWWdoTVRkX0kxRFRQY2Jqa3FqNWtuT2F6ZGp1b1NRcGMwYjZOTFFVbkE?oc=5",
       "published_at": "2026-12-03T12:30:00+00:00"
-    },
-    {
-      "title": "Nepal declares dead thousands of people missing after August floods",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods?traffic_source=rss",
-      "published_at": "2026-12-03T10:20:11+00:00"
-    },
-    {
-      "title": "Nepal confirms thousands more deaths from August floods",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-03T09:28:18+00:00"
-    },
-    {
-      "title": "Iran says US naval blockade is worse than military conflict",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR21qd3AxdTVMNlpxdkR0dURaTEJRTmg5eXR3RWQ0QnlqSVI0aHppOGhsWUJ0WEoxU3pTMTJGV29jc2xvLXJHQ2F1dHcwVU9HMFZWVlNocnBDVklmeDZUV0xWU0xySzdVazN6cFJ3dXlXUU5veGRrTG1QTngxWGk5blNFMkRBazJtRWJ6aFZTSkVxXzYwWC1RLXZCcWpBN3BQbU1ZNG5mY0ptcmQ3WGJz0gG0AUFVX3lxTE9RTlR3UmdwcThXUWpHc3ZGM1BqblRncE5oU2JnZi1TRHVCV3lzWE81aFEtajBPaE5kNnRRR2FlZWRkc1Q5WW9TS25nQXlncF85VzR0dU5ONkpyZjZmSHowcHh0a3JVanNnZ2J5VlhSdFhaWk01ZV9sSmlrU0FUM0pqZm1TRVI2MzF0bDAwdUZ0TWkzaFRQeC1ERWxFckpqbWpnZTBtbUlDbGxyRnJjZVE2b2JjTQ?oc=5",
-      "published_at": "2026-12-03T08:19:19+00:00"
-    },
-    {
-      "title": "Norway ousts Nobel Peace Prize chair in rare move",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fZlFBMDA2SU5WQXFsaTVHMzVnT2J2UnRGcGY4Z2hreVVjQ0t2aTU1MjNBQ0tuQ0dSV2JxaHl5S0Z3V1VBOGJWRkVsd2hEWS1MSHF0UkFZOGdfVDg?oc=5",
-      "published_at": "2026-12-03T08:00:00+00:00"
-    },
-    {
-      "title": "Nobel Peace Prize body chief will not get new term, Norway's Labour Party says days before ceremony",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQVZmRl9CTmVRTkpUSE55SncybFVYaWUtcFVLa0RqVEdQMDViUktWQlk0dXRsMjVxQWlaTURlb0FMdEZHMnJ0MWVuRHh2dC1XOElPNEpPZ09HRFc3R2lwYk93N1k3cE9VNm1ITXpqM3Z1cDlhSnA4TVlYYUdYejItVEQ1ZWthbjFad091ajh2ZGRKMkE2cnVTNW0tSW5lU1hVVm9NYWw3cFRDanJVdms5SnpFeE9XX2J4UXc?oc=5",
-      "published_at": "2026-12-03T08:00:00+00:00"
-    },
-    {
-      "title": "Nobel Peace Prize Head to Change as Norway Lawmakers Intervene",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVmJJYWZkbVJRaTZMZHo4cHQ0bl9wYzU2OUVHdkR1V3JReWZDdy1mNFRFa2pYakItbXJ2NHFaV2JfZ0V4aTR3aEZuWXMtQWx2ejhfaFhlaDV4TVBkRTdPMFZOdV96NF9YUzBSMkEyOElCLUJDLW1UVUk2ZjZsWnBkaDhzdWFFaENudHZWWENQUUhiY3d2SkxIbWlpbnN0OGtvdktYT2ZIY3ppc0NsRWlTdUFuUQ?oc=5",
-      "published_at": "2026-12-03T08:00:00+00:00"
     }
   ],
   "context_checks": {
+    "f3f6a9172cb7": {
+      "version": 4,
+      "query": "switzerland basel outbreak",
+      "at": "2026-12-23T15:07:43.068401+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "935ef4c1f16b": {
+      "version": 4,
+      "query": "polar semiconductor awarded",
+      "at": "2026-12-23T15:07:43.068401+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "89d3ca818fa9": {
+      "version": 4,
+      "query": "anthropic ai internal",
+      "at": "2026-12-23T15:07:43.068401+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "fb8297f227fd": {
+      "version": 4,
+      "query": "kremlin russia kyiv ceasefire",
+      "at": "2026-12-23T15:07:43.068401+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "fa191be23e22": {
+      "version": 4,
+      "query": "pakistani china astronaut",
+      "at": "2026-12-23T15:07:43.068401+00:00",
+      "stage": 0,
+      "matched": true,
+      "exhausted": false,
+      "searched_days": 30
+    },
     "be1ec7b005bd": {
       "version": 4,
       "query": "afghan pakistani pakistan",
@@ -4769,42 +4900,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "f3f6a9172cb7": {
-      "version": 4,
-      "query": "switzerland basel outbreak",
-      "at": "2026-12-23T14:12:18.274791+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 365
-    },
-    "935ef4c1f16b": {
-      "version": 4,
-      "query": "polar semiconductor awarded",
-      "at": "2026-12-23T14:12:18.274791+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
-    },
-    "89d3ca818fa9": {
-      "version": 4,
-      "query": "anthropic ai internal",
-      "at": "2026-12-23T14:12:18.274791+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "fb8297f227fd": {
-      "version": 4,
-      "query": "kremlin russia kyiv ceasefire",
-      "at": "2026-12-23T14:12:18.274791+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
     },
     "8a198e70d322": {
       "version": 4,
@@ -9251,15 +9346,6 @@
       "matched": true,
       "exhausted": false,
       "searched_days": 30
-    },
-    "1464930c3139": {
-      "version": 4,
-      "query": "carney canadian ai cyberattack",
-      "at": "2026-12-01T18:37:37.759042+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
     }
   }
 }
