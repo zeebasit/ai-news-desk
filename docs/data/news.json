@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T03:42:30.674915+00:00",
+  "generated_at": "2026-12-24T04:37:19.148572+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -19,7 +19,7 @@
       ],
       "sources": [
         {
-          "name": "BBC World",
+          "name": "BBC Technology",
           "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-23T12:36:17+00:00",
           "paywalled": false
@@ -54,10 +54,6 @@
       "update_count": 6,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-23T18:23:18.459416+00:00",
-          "source_count": 3
-        },
         {
           "at": "2026-12-23T19:17:21.807658+00:00",
           "source_count": 3
@@ -100,6 +96,10 @@
         },
         {
           "at": "2026-12-24T03:42:30.674915+00:00",
+          "source_count": 5
+        },
+        {
+          "at": "2026-12-24T04:37:19.148572+00:00",
           "source_count": 5
         }
       ],
@@ -181,6 +181,10 @@
         {
           "at": "2026-12-24T03:42:30.674915+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-24T04:37:19.148572+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -227,6 +231,10 @@
         {
           "at": "2026-12-24T03:42:30.674915+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T04:37:19.148572+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -268,7 +276,7 @@
           "paywalled": true
         },
         {
-          "name": "BBC World",
+          "name": "BBC Technology",
           "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-23T23:54:02+00:00",
           "paywalled": false
@@ -288,6 +296,10 @@
         {
           "at": "2026-12-24T03:42:30.674915+00:00",
           "source_count": 4
+        },
+        {
+          "at": "2026-12-24T04:37:19.148572+00:00",
+          "source_count": 4
         }
       ],
       "context": {
@@ -295,7 +307,7 @@
         "coverage_from": null,
         "search_query": "spacex starlink ukraine",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -327,10 +339,6 @@
       "update_count": 4,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-23T18:23:18.459416+00:00",
-          "source_count": 3
-        },
         {
           "at": "2026-12-23T19:17:21.807658+00:00",
           "source_count": 3
@@ -373,6 +381,10 @@
         },
         {
           "at": "2026-12-24T03:42:30.674915+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T04:37:19.148572+00:00",
           "source_count": 1
         }
       ],
@@ -414,10 +426,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T18:23:18.459416+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-23T19:17:21.807658+00:00",
           "source_count": 1
         },
@@ -460,6 +468,10 @@
         {
           "at": "2026-12-24T03:42:30.674915+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T04:37:19.148572+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -469,6 +481,55 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
+      }
+    },
+    {
+      "id": "6be64435020b",
+      "title": "CDC Reports Sharp Rise in US Measles Cases and Deaths as Toll Hits 22 in Worst Outbreak Since the Early 1990s",
+      "summary": "CDC Reports Sharp Rise in US Measles Cases and Deaths as Toll Hits 22 in Worst Outbreak Since the Early 1990s International Business Times Australia",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 52.9,
+      "published_at": "2026-12-21T16:50:00+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "record institutional or health trend"
+      ],
+      "sources": [
+        {
+          "name": "International Business Times Australia",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVklBWkhmUmtXZm5tX2Fwd1VHRkhWQzJFajJkc0FYVGlRWUxfUW9LZlRVSE1GcGx4SjMzYU5wODlUOUhaTjQ1Y1dUbDFoNEtDSXRQUnlOeFRCQWpKWFh2akFkZXU3aTdWeXZDNE0wcXJKNEtOcHZURExzZVYweUE3cGdFMA?oc=5",
+          "published_at": "2026-12-21T16:50:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVklBWkhmUmtXZm5tX2Fwd1VHRkhWQzJFajJkc0FYVGlRWUxfUW9LZlRVSE1GcGx4SjMzYU5wODlUOUhaTjQ1Y1dUbDFoNEtDSXRQUnlOeFRCQWpKWFh2akFkZXU3aTdWeXZDNE0wcXJKNEtOcHZURExzZVYweUE3cGdFMA?oc=5",
+      "first_reported_at": "2026-12-21T16:50:00+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-24T04:37:19.148572+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "US CDC reports 13 measles-related deaths in 2026 as nationwide outbreak surges",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQTR4S1JGVXhYSjNfOXMxZ2V6TUdSQVlmYUdtUXpPMEQxWl9BUFlqMXo0NGZ6ZVJzc3lMMmEybUtZREJtMlp2T3c5UXRXRG5BQ1VZeS1udFNXOFJpbVlMSEE2VUpoNzVKTXdfQlYyT2hobkppZEx2QjE4QmxwWXdVeHV3WkRpSnpZUzlsWWZxSHIyZnYyQWtUVFFOZkVnZ3p6LXhzckZOUmIyZnJwTHpKVGlRam5vRUhPY09PWktqNFNkUXBLa19BbHAtU1gzUGNOUWdIR1ZVX3RYZnpz?oc=5",
+            "published_at": "2026-12-11T02:58:42+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-11T02:58:42+00:00",
+        "search_query": "cdc sharp rise outbreak",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "matched"
       }
     },
     {
@@ -500,10 +561,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T18:23:18.459416+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-23T19:17:21.807658+00:00",
           "source_count": 1
         },
@@ -546,6 +603,10 @@
         {
           "at": "2026-12-24T03:42:30.674915+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T04:37:19.148572+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -565,82 +626,82 @@
       }
     },
     {
-      "id": "06ffd1ad9713",
-      "title": "Altria, Japan Tobacco lift Imperial bid to $38 billion with 'final' offer",
-      "summary": "Altria, Japan Tobacco lift Imperial bid to $38 billion with 'final' offer Reuters",
-      "image": "",
-      "category": "World",
+      "id": "e1992b5fd679",
+      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4382/live/facc99a0-fee3-11f1-9f6b-0f12987c0a22.jpg",
+      "category": "Europe/UK",
       "importance": "Major",
       "background_only": false,
-      "score": 52.1,
-      "published_at": "2026-12-23T17:19:48+00:00",
+      "score": 49.1,
+      "published_at": "2026-12-24T03:50:05+00:00",
       "source_count": 3,
       "reasons": [
-        "major transaction",
+        "high-impact event",
         "3 trusted sources",
-        "broad recent coverage",
-        "corroborated transaction impact"
+        "broad recent coverage"
       ],
       "sources": [
         {
           "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaUszMHprQ0VsMVFpbzZiOGRTSFNoS1FocGlBV1FUOXVmSE1DS09VYk0yWjhxQ3pNelZTZ0ROaUdmbXdtR3ZvczJwRDZSMWg0bi1kamVQMkU2R0FSTUwtMGxfTzBlZ3M0NDRvYkZaVnNXc2FtdVRSQjZxUFpOSzBGaUhWV1M4eW5vdE9EcVFWQW9DaEJuNjd4c0dZZUNkRnZQSWNFTnpCYnNGenRaSmcyTVFVcUJGZlFhQjRoTXUtSQ?oc=5",
-          "published_at": "2026-12-23T17:19:48+00:00",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNlF1Y01QVDJnMjNvMl9HYkhqWHpEazBkdjFDSmllUjhCeDJVbGZjWUotVm9mczhjaXFBeDdSUmV4WkVxbG5UbkhpeTRVWGw3VWlLaVlDLXhWWUZ2R3NwRHBpUExfQ1I3Z3VCaFBXVUF5eWNGTlJnenMwMUM4YTdBYjdrYk1fVGc5aWloREt3NGRnejVFdEcwVGV3b19tMEhXOUVKbV9kdW16QWxUZkI4bDFwZ0VWMGxZcEhtbA?oc=5",
+          "published_at": "2026-12-23T23:06:32+00:00",
           "paywalled": false
         },
         {
-          "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjBEMGNubnEtOGFiNUZxY1JZRHI3WWpNU2FuN0JGZks3cGNnekxEZXJSbVFIdW1tWGNnc29uT0xOSkwxWGxCSmhjYXJWWnFOb1UzaGVTM3ROV0k2ZmYyVWd5RmpGU3BiWEpTTjRXVngwX0JhMW5reDV2OU1TS2w4ZG9qN2dkTDZTa2pGaThqcy1QSTd2aTdzOHpIcUJzMzBEUlRSU0pyLWNfNk1qYWgwdExXOA?oc=5",
-          "published_at": "2026-12-23T16:16:59+00:00",
-          "paywalled": true
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-23T16:54:36+00:00",
+          "paywalled": false
         },
         {
-          "name": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0ydUhOWXZ0ZnVhbG5seV8ydkhPekxyejZnSUkxbG4tNUlZVndpZTJCUnpnZXZPcmttMWV5eTlVOFFEVGJzVGg5YUdoU3J3Tmo4b2xiOEZoSGVQUUlSbXFfMGJmeDlxeTVsOVVUM2RKOUc?oc=5",
-          "published_at": "2026-12-23T13:37:25+00:00",
-          "paywalled": true
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRDh4ekw1eWRNZkdnRjhDQUthS3c4LVY3ZW5sSXo3TWJYLU5BakVCSXk5WVA3Z3FnNGJaQUpaOFhNRVZpOXRwX3NsWEJGYjNEZnhyZW5uZURxRDlqSGlWM0hzV3JNT1FhdmxMT1lXX1lyX1YybjMwMDhuX3Bia3F2NVRpVzBPSFhVOGYzUXdYNnZQVURvMjFidEVWb3hOTlc0REVfVUlfVnFCdmptT2E1WNIBtgFBVV95cUxPM0dKdmZnWmZqUWNXd0JocExaWmtITU55aHFaWkQ3YXl2N0V5NXhHSnNmV20tRFhuNng4a2FRNk85dFp3VGNWd3NvRjRmVldlWGl4Nm5ER3NSRHRhQUpBR0RLUXRjN1pNdmFoMFhQdVVYMlVFYVV2Z3ZtcVhGV01HY0xpcmlIdXF1eGtua3ZPc1g4eGVhb1lZUWpBaWVzd3JaUWFGZkJLaEpUb0FabkJhdmN0U3Q1Zw?oc=5",
+          "published_at": "2026-12-24T03:50:05+00:00",
+          "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaUszMHprQ0VsMVFpbzZiOGRTSFNoS1FocGlBV1FUOXVmSE1DS09VYk0yWjhxQ3pNelZTZ0ROaUdmbXdtR3ZvczJwRDZSMWg0bi1kamVQMkU2R0FSTUwtMGxfTzBlZ3M0NDRvYkZaVnNXc2FtdVRSQjZxUFpOSzBGaUhWV1M4eW5vdE9EcVFWQW9DaEJuNjd4c0dZZUNkRnZQSWNFTnpCYnNGenRaSmcyTVFVcUJGZlFhQjRoTXUtSQ?oc=5",
-      "first_reported_at": "2026-12-23T17:19:48+00:00",
-      "update_count": 0,
-      "updated": false,
+      "lead_url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+      "first_reported_at": "2026-12-23T20:27:51+00:00",
+      "update_count": 2,
+      "updated": true,
       "coverage_history": [
         {
+          "at": "2026-12-23T23:22:15.408963+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-24T00:17:17.295868+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-24T01:12:17.652960+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-24T01:51:06.222660+00:00",
+          "source_count": 2
+        },
+        {
           "at": "2026-12-24T02:47:29.644765+00:00",
-          "source_count": 3
+          "source_count": 2
         },
         {
           "at": "2026-12-24T03:42:30.674915+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-24T04:37:19.148572+00:00",
           "source_count": 3
         }
       ],
       "context": {
-        "earlier_reporting": [
-          {
-            "title": "Altria, Japan Tobacco plan joint takeover bid for UK's Imperial Brands, Nikkei Asia reports",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcFNseGRmWnoyZjBIaWFnZkhUdG5BZVBXOHM5VnNRZlhRdVl5TUFjcF8tMDY5Q0JQbjhraDllR0xrbkt5LXNpVU5aSEZyTzF1VHVNUmVHMzBkZndFQjdibW9hbVBVQy1GekJPUVFDSzJwcjV4RU85ZU42dVVOYmZvUVBVOGppNWVLbkpRUzkwTnBFa1FtaVM1WExZSDBJbHhRSV9jVU5XSmp4TWM0N0ptRVUxTGhSbVpkRlo4eUFKYUltdjVNa1RWRG9Zcmc?oc=5",
-            "published_at": "2026-12-11T13:02:33+00:00"
-          },
-          {
-            "title": "Imperial Brands rejects takeover bid from Altria and Japan Tobacco",
-            "source": "Financial Times",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSFJMYWxtWFBWUTZDcjlyNE1YN1UyWGQxZFZLTVBvWXNsTGYta1dSZjZOaWRTdjRfLWtONnA3MGo3STh2clhnUEd5NTNCLXJySENTRUpGazNtdHRsSnFQWjFOaDFYdVhBcmJyZlA4ZGpFYnpBa0UwcHRpVXBHOXgtMjZkbmc?oc=5",
-            "published_at": "2026-12-15T17:11:47+00:00"
-          },
-          {
-            "title": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQW9UM0ZBRWZaS3MyN0lHWkliVmpRRGJ6TlZlTGg3WktOd1R3bDlBM04xb1lieW1FV3I1cHJ2MTN3SXZQc3N5clJ1V2JFTXJfR2Q3aVhsMmRtQXBwanBic3BhVmZKYkNrS1I4V1JZTmpRalBYS29Ib205TUk3Yi1QMU5pUkxBMTZObkxCVmtvZ3dvNUMtRDM2eEs2M0lWSERXZVZpNzZzNHRQVUVoY2lNckhTTFVNT0hT?oc=5",
-            "published_at": "2026-12-15T21:55:02+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-11T13:02:33+00:00",
-        "search_query": "altria japan tobacco",
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "finland russia unmanned",
         "search_days": 730,
-        "searched_days": null,
-        "search_status": "matched"
+        "searched_days": 730,
+        "search_status": "searched"
       }
     },
     {
@@ -716,6 +777,10 @@
         {
           "at": "2026-12-24T03:42:30.674915+00:00",
           "source_count": 4
+        },
+        {
+          "at": "2026-12-24T04:37:19.148572+00:00",
+          "source_count": 4
         }
       ],
       "context": {
@@ -762,10 +827,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T18:23:18.459416+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-23T19:17:21.807658+00:00",
           "source_count": 1
         },
@@ -807,6 +868,10 @@
         },
         {
           "at": "2026-12-24T03:42:30.674915+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-24T04:37:19.148572+00:00",
           "source_count": 2
         }
       ],
@@ -859,12 +924,8 @@
       "lead_url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
       "first_reported_at": "2026-12-23T10:15:38+00:00",
       "update_count": 15,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-23T18:23:18.459416+00:00",
-          "source_count": 3
-        },
         {
           "at": "2026-12-23T19:17:21.807658+00:00",
           "source_count": 3
@@ -907,6 +968,10 @@
         },
         {
           "at": "2026-12-24T03:42:30.674915+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-24T04:37:19.148572+00:00",
           "source_count": 3
         }
       ],
@@ -967,10 +1032,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T18:23:18.459416+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-23T19:17:21.807658+00:00",
           "source_count": 1
         },
@@ -1012,6 +1073,10 @@
         },
         {
           "at": "2026-12-24T03:42:30.674915+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T04:37:19.148572+00:00",
           "source_count": 1
         }
       ],
@@ -1060,6 +1125,10 @@
       "coverage_history": [
         {
           "at": "2026-12-24T03:42:30.674915+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-24T04:37:19.148572+00:00",
           "source_count": 2
         }
       ],
@@ -1134,6 +1203,10 @@
         {
           "at": "2026-12-24T03:42:30.674915+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T04:37:19.148572+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1205,6 +1278,10 @@
         },
         {
           "at": "2026-12-24T03:42:30.674915+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-24T04:37:19.148572+00:00",
           "source_count": 2
         }
       ],
@@ -1303,6 +1380,10 @@
         {
           "at": "2026-12-24T03:42:30.674915+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-24T04:37:19.148572+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1331,74 +1412,6 @@
         "search_days": 730,
         "searched_days": null,
         "search_status": "matched"
-      }
-    },
-    {
-      "id": "e1992b5fd679",
-      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-      "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4382/live/facc99a0-fee3-11f1-9f6b-0f12987c0a22.jpg",
-      "category": "Europe/UK",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 40.1,
-      "published_at": "2026-12-23T23:06:32+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNlF1Y01QVDJnMjNvMl9HYkhqWHpEazBkdjFDSmllUjhCeDJVbGZjWUotVm9mczhjaXFBeDdSUmV4WkVxbG5UbkhpeTRVWGw3VWlLaVlDLXhWWUZ2R3NwRHBpUExfQ1I3Z3VCaFBXVUF5eWNGTlJnenMwMUM4YTdBYjdrYk1fVGc5aWloREt3NGRnejVFdEcwVGV3b19tMEhXOUVKbV9kdW16QWxUZkI4bDFwZ0VWMGxZcEhtbA?oc=5",
-          "published_at": "2026-12-23T23:06:32+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-23T16:54:36+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-      "first_reported_at": "2026-12-23T20:27:51+00:00",
-      "update_count": 1,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-23T23:22:15.408963+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-24T00:17:17.295868+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-24T01:12:17.652960+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-24T01:51:06.222660+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-24T02:47:29.644765+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-24T03:42:30.674915+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "finland russia unmanned",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
       }
     },
     {
@@ -1461,6 +1474,10 @@
         },
         {
           "at": "2026-12-24T03:42:30.674915+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-24T04:37:19.148572+00:00",
           "source_count": 2
         }
       ],
@@ -1537,7 +1554,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5",
       "first_reported_at": "2026-12-24T00:39:29+00:00",
       "update_count": 2,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-24T01:12:17.652960+00:00",
@@ -1553,6 +1570,10 @@
         },
         {
           "at": "2026-12-24T03:42:30.674915+00:00",
+          "source_count": 7
+        },
+        {
+          "at": "2026-12-24T04:37:19.148572+00:00",
           "source_count": 7
         }
       ],
@@ -1630,10 +1651,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T18:23:18.459416+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-23T19:17:21.807658+00:00",
           "source_count": 1
         },
@@ -1676,6 +1693,10 @@
         {
           "at": "2026-12-24T03:42:30.674915+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T04:37:19.148572+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1716,28 +1737,16 @@
       "published_at": "2026-12-23T02:55:23+00:00"
     },
     {
+      "title": "US CDC reports 13 measles-related deaths in 2026 as nationwide outbreak surges",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQTR4S1JGVXhYSjNfOXMxZ2V6TUdSQVlmYUdtUXpPMEQxWl9BUFlqMXo0NGZ6ZVJzc3lMMmEybUtZREJtMlp2T3c5UXRXRG5BQ1VZeS1udFNXOFJpbVlMSEE2VUpoNzVKTXdfQlYyT2hobkppZEx2QjE4QmxwWXdVeHV3WkRpSnpZUzlsWWZxSHIyZnYyQWtUVFFOZkVnZ3p6LXhzckZOUmIyZnJwTHpKVGlRam5vRUhPY09PWktqNFNkUXBLa19BbHAtU1gzUGNOUWdIR1ZVX3RYZnpz?oc=5",
+      "published_at": "2026-12-11T02:58:42+00:00"
+    },
+    {
       "title": "Second Google engineer resigns publicly amid AI concerns",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
       "published_at": "2026-12-19T19:26:00+00:00"
-    },
-    {
-      "title": "Altria, Japan Tobacco plan joint takeover bid for UK's Imperial Brands, Nikkei Asia reports",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcFNseGRmWnoyZjBIaWFnZkhUdG5BZVBXOHM5VnNRZlhRdVl5TUFjcF8tMDY5Q0JQbjhraDllR0xrbkt5LXNpVU5aSEZyTzF1VHVNUmVHMzBkZndFQjdibW9hbVBVQy1GekJPUVFDSzJwcjV4RU85ZU42dVVOYmZvUVBVOGppNWVLbkpRUzkwTnBFa1FtaVM1WExZSDBJbHhRSV9jVU5XSmp4TWM0N0ptRVUxTGhSbVpkRlo4eUFKYUltdjVNa1RWRG9Zcmc?oc=5",
-      "published_at": "2026-12-11T13:02:33+00:00"
-    },
-    {
-      "title": "Imperial Brands rejects takeover bid from Altria and Japan Tobacco",
-      "source": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSFJMYWxtWFBWUTZDcjlyNE1YN1UyWGQxZFZLTVBvWXNsTGYta1dSZjZOaWRTdjRfLWtONnA3MGo3STh2clhnUEd5NTNCLXJySENTRUpGazNtdHRsSnFQWjFOaDFYdVhBcmJyZlA4ZGpFYnpBa0UwcHRpVXBHOXgtMjZkbmc?oc=5",
-      "published_at": "2026-12-15T17:11:47+00:00"
-    },
-    {
-      "title": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQW9UM0ZBRWZaS3MyN0lHWkliVmpRRGJ6TlZlTGg3WktOd1R3bDlBM04xb1lieW1FV3I1cHJ2MTN3SXZQc3N5clJ1V2JFTXJfR2Q3aVhsMmRtQXBwanBic3BhVmZKYkNrS1I4V1JZTmpRalBYS29Ib205TUk3Yi1QMU5pUkxBMTZObkxCVmtvZ3dvNUMtRDM2eEs2M0lWSERXZVZpNzZzNHRQVUVoY2lNckhTTFVNT0hT?oc=5",
-      "published_at": "2026-12-15T21:55:02+00:00"
     },
     {
       "title": "At least 12 people killed in Russian attacks across Ukraine",
@@ -3048,6 +3057,12 @@
       "published_at": "2026-12-15T22:00:42+00:00"
     },
     {
+      "title": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQW9UM0ZBRWZaS3MyN0lHWkliVmpRRGJ6TlZlTGg3WktOd1R3bDlBM04xb1lieW1FV3I1cHJ2MTN3SXZQc3N5clJ1V2JFTXJfR2Q3aVhsMmRtQXBwanBic3BhVmZKYkNrS1I4V1JZTmpRalBYS29Ib205TUk3Yi1QMU5pUkxBMTZObkxCVmtvZ3dvNUMtRDM2eEs2M0lWSERXZVZpNzZzNHRQVUVoY2lNckhTTFVNT0hT?oc=5",
+      "published_at": "2026-12-15T21:55:02+00:00"
+    },
+    {
       "title": "Russia and Ukraine begin largest prisoner exchange of the war",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
@@ -3082,6 +3097,12 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRnZ3Rkp4UW1rQ0ZCWS1qelFidTBkeGE4cGp1Z1BpM0xvcmRUUXdkOXltcU10Mk5Kc3gxc2ZDelpGcWZzbUhEeTZDN3BRZHFFUGF2QnY4QXlyNThxSFdxMjBRRGoycFE2WE9WWndpTVdsRXk1bzFNT3J4X1Z2WnNZTU1BZUxuZlhsdTQ4Z0FramhfMHRKM0oyeFE4Q1NkYTg?oc=5",
       "published_at": "2026-12-15T18:03:39+00:00"
+    },
+    {
+      "title": "Imperial Brands rejects takeover bid from Altria and Japan Tobacco",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSFJMYWxtWFBWUTZDcjlyNE1YN1UyWGQxZFZLTVBvWXNsTGYta1dSZjZOaWRTdjRfLWtONnA3MGo3STh2clhnUEd5NTNCLXJySENTRUpGazNtdHRsSnFQWjFOaDFYdVhBcmJyZlA4ZGpFYnpBa0UwcHRpVXBHOXgtMjZkbmc?oc=5",
+      "published_at": "2026-12-15T17:11:47+00:00"
     },
     {
       "title": "More than 50 injured in explosion at concert in Colombia",
@@ -3642,6 +3663,12 @@
       "published_at": "2026-12-11T16:46:50+00:00"
     },
     {
+      "title": "Altria, Japan Tobacco plan joint takeover bid for UK's Imperial Brands, Nikkei Asia reports",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcFNseGRmWnoyZjBIaWFnZkhUdG5BZVBXOHM5VnNRZlhRdVl5TUFjcF8tMDY5Q0JQbjhraDllR0xrbkt5LXNpVU5aSEZyTzF1VHVNUmVHMzBkZndFQjdibW9hbVBVQy1GekJPUVFDSzJwcjV4RU85ZU42dVVOYmZvUVBVOGppNWVLbkpRUzkwTnBFa1FtaVM1WExZSDBJbHhRSV9jVU5XSmp4TWM0N0ptRVUxTGhSbVpkRlo4eUFKYUltdjVNa1RWRG9Zcmc?oc=5",
+      "published_at": "2026-12-11T13:02:33+00:00"
+    },
+    {
       "title": "Ebola outbreak in Congo tops 13,000 confirmed cases",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONWY0YzVUWnZDUTlrM3R2QVAyZU8xaUp0c0ZqYWNkWUVhT24wSE1RQlJncHJwaEtRSEVpMUZFRmU4NXBLa1VKOVktY0dHWFNhVjZjYTZ3X3IxQnd5VWI2YTE4UkhkcjFEaHhMa0xiMDBYQ0RyTTRrbFFaRWo0bk5aOTFMTWFHbld1QUdTVWFsdFZjcURINUE?oc=5",
@@ -3664,12 +3691,6 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNU11RmpmeFRWdVRjbHR2VFVlNmE3X2tjQnA2WHZ1VzN2ZVUxelVNcEFteDVTaU9YcUtWLTlzRzRLdEJjTnFCYldOeFNuMW5vS3Mwb0JVa29EbEF2REoxOXdEYkZwa3Ytdkg3OHpvaldCVWJpd25mVkxMcEo1bWpBNk1ydG50ZjR5cVRhd2hmTjJxLUFPUE1fZzFtZ0J3Yk1ZMEZpWUwyNU9EN3haWXVRdEZtU3ZKV2xxOE1VTQ?oc=5",
       "published_at": "2026-12-11T07:13:08+00:00"
-    },
-    {
-      "title": "US CDC reports 13 measles-related deaths in 2026 as nationwide outbreak surges",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQTR4S1JGVXhYSjNfOXMxZ2V6TUdSQVlmYUdtUXpPMEQxWl9BUFlqMXo0NGZ6ZVJzc3lMMmEybUtZREJtMlp2T3c5UXRXRG5BQ1VZeS1udFNXOFJpbVlMSEE2VUpoNzVKTXdfQlYyT2hobkppZEx2QjE4QmxwWXdVeHV3WkRpSnpZUzlsWWZxSHIyZnYyQWtUVFFOZkVnZ3p6LXhzckZOUmIyZnJwTHpKVGlRam5vRUhPY09PWktqNFNkUXBLa19BbHAtU1gzUGNOUWdIR1ZVX3RYZnpz?oc=5",
-      "published_at": "2026-12-11T02:58:42+00:00"
     },
     {
       "title": "Anthropic says catastrophic risk from automated AI research now 'uncertain'",
@@ -4714,11 +4735,11 @@
     "4ec8f9cad5a3": {
       "version": 4,
       "query": "spacex starlink ukraine",
-      "at": "2026-12-24T03:42:30.674915+00:00",
-      "stage": 1,
+      "at": "2026-12-24T04:37:19.148572+00:00",
+      "stage": 2,
       "matched": false,
       "exhausted": false,
-      "searched_days": 30
+      "searched_days": 180
     },
     "646ab8e427b6": {
       "version": 4,
