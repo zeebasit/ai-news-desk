@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:32:32.931921+00:00",
+  "generated_at": "2026-12-24T11:27:54.683825+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -8,16 +8,16 @@
       "summary": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine AP News",
       "image": "",
       "category": "Europe/UK",
-      "importance": "Critical",
+      "importance": "Major",
       "background_only": false,
-      "score": 96.3,
-      "published_at": "2026-12-24T09:46:07+00:00",
+      "score": 61.1,
+      "published_at": "2026-12-24T09:31:29+00:00",
       "source_count": 5,
       "reasons": [
         "high-impact event",
         "reported fatalities",
-        "mass-casualty attack",
-        "large scale"
+        "2 trusted sources",
+        "3 trusted sources"
       ],
       "sources": [
         {
@@ -27,15 +27,9 @@
           "paywalled": false
         },
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ld2NtWTdFekRWQV9ZMVhmVk16ZGstQkxBWlJlYlN0dkRZc1FVVUtEWWZrM3NsMWUxYVQ4SnJENkZiNkNjd2QzSnFwOTB5NUFjRkV3WXd4WWZoQ28?oc=5",
           "published_at": "2026-12-24T08:44:03+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVkxWOG53Zzg0VmY1WTRTcUxYZjB2OFp0UHk5WjMwN1RVQXdpd3FPTjJmZHFpX3VUS21lNWZ2QmFBMzhiejJhNVVYYmozejN3U0RJVk9HQ1FGMll1aTQxYzd1X2hHdlowWU5rYk1Xck5mWmpreUNHbEhkcV9IejRob1d2eFUycUN1Tmt5NjBmdXUxNmN4aEJVOE9EdHhrUVVaUktGNHJCMGZuZU1aUm1PZ3Vn0gG3AUFVX3lxTE14VUMwdDRteVhIUmdtWUtwQmhqaHZqb2VuRjhsd2dkZEp6enFsOTVYOWF5cmFkRFNTSlhrUUFxNHl2czkxNk9pek50LVR5M1ByTUFoLTNsVzg5SWc0T3h4MjE4cDZNVHJwejdTMnhZWktYQ3FkWmQzWTFULVFzWmZiX1VHRGQ2VGpvY2xCcnN5cHNmQTFaVklEckRkMVNFSlFYNV96TDBoZWdSMXZfcExXQ09keURBbw?oc=5",
-          "published_at": "2026-12-24T05:52:39+00:00",
           "paywalled": false
         },
         {
@@ -49,22 +43,24 @@
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORDVpRmlwRmdXaEt6M2g1S2NXUmVlWVBzd3FGeXZONDNjQzQ1TGdOVkFSZER6T3M0UFdMejVSVnF1SUpfNnhTZ3lYcmJOXzhMZ0pham9ia201NmdXcThCYUt1Y3dOMkNOMXo0aHl3WkV3TGlZUVZXdGNmcFhnMEpsbHVHMWg?oc=5",
           "published_at": "2026-12-23T14:37:33+00:00",
           "paywalled": true
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss",
+          "published_at": "2026-12-24T06:46:27+00:00",
+          "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYllYWmo5X19PdFdLZ1BEMndleENNUjdVVzJCVVFGcXVzTjRTYXVWRzlZVWR2eHd1cVNxakdBeHNqSnowNjc4dGJyU1VuQ1VTWUNKSFZDWXdTNVhFVEdONWRXSTYybzhCWGloeDN0bGY4QmozN1ZiLUgtUVFEZHRVUjlKWjRDdVc1cEpsempvakxsZzQzSUZUeUNmdGZfdkRE?oc=5",
       "first_reported_at": "2026-12-23T10:15:38+00:00",
       "update_count": 21,
-      "updated": true,
+      "updated": false,
       "coverage_momentum": {
-        "new_sources": 3,
-        "hours": 2.25,
-        "bonus": 8.0
+        "new_sources": 2,
+        "hours": 2.72,
+        "bonus": 6.0
       },
       "coverage_history": [
-        {
-          "at": "2026-12-24T01:12:17.652960+00:00",
-          "source_count": 4
-        },
         {
           "at": "2026-12-24T01:51:06.222660+00:00",
           "source_count": 3
@@ -108,6 +104,10 @@
         {
           "at": "2026-12-24T10:32:32.931921+00:00",
           "source_count": 5
+        },
+        {
+          "at": "2026-12-24T11:27:54.683825+00:00",
+          "source_count": 5
         }
       ],
       "context": {
@@ -115,7 +115,7 @@
         "coverage_from": null,
         "search_query": "russian christmas ukraine ceasefire",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -155,10 +155,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-24T01:12:17.652960+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-24T01:51:06.222660+00:00",
           "source_count": 2
         },
@@ -201,6 +197,10 @@
         {
           "at": "2026-12-24T10:32:32.931921+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-24T11:27:54.683825+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -222,7 +222,7 @@
       "background_only": false,
       "score": 56.9,
       "published_at": "2026-12-24T08:06:49+00:00",
-      "source_count": 6,
+      "source_count": 5,
       "reasons": [
         "high-impact event",
         "historic space milestone",
@@ -233,6 +233,12 @@
           "name": "Swarajya",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUDBtc01ZYm5GMTVycFZJd0s4MzF4ZUNZclVqT0VEZjl3Wk9nRHdzWEhGNE1md1Q3aFI4bEktY01ZVTFRTjBSdnJlY3JWZWoySjdJS2s3aEQ0dW91TjhvU1FsSWlvMUd2SDdFQUxMd213UUlfUklYM0NmbXZzR0ZsaV85bG1qYzF0eXVDSTlqaVZzSTRWRmZCME41VzJ6RlQ5RkVhWDRNdUEtdC1XQzV1cWpFVC1CWGdpeE840gHLAUFVX3lxTE5DNGhJdnZJZlBpN2tRcDJnWS1tUnJETHdSUlVvOEV6a0ZRVmZrTEFBWXV4anIzcFRwcFlxejdTZ2RiMTJjQ3dld3k2T1FIV2UyNk41ZkstVElTR3NfR2Z0azJSNDdFOGVHQ1VnMVgtVWc5TGJRSkh0MzRiMUI2alF6RWtsUmFYTmNkTDVnWjFadVh3cWFuTWhZRUx2WW5FbVNlWkRTb09RWmg3bjNDdEF5bDNKdkNzcHNwQUVPX0owNkhGSGF1dUJRZmtJ?oc=5",
           "published_at": "2026-12-24T08:06:49+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV1ZBalJvaWNzOGdwS3JsRk84WXlsVTF4LTg0Umx3Nk1PaFJES0VVYTdBZjJNUUlpNWFNeE1hX05WYUlySU13ZUJMWThHZTZaWjNKZmMxSHFlcG9PSkdWMEE1cEJxQzFhUVhOczB0eFNrc2lBanpiRlZ1bERrYTNhWWkxMkkzRGp4VlF3MWNtajZRcndzczFLM0Z6WnZNaHV4M2VzRFZZS2ZjR0ZRZ1JGd1dPd1ljMDZYRUHSAcABQVVfeXFMUHRNUFRmSWQyUnZSYnF6WjVIel9ZeTc2bkN3OWxpdWlqU0g3VHktYlhTNVlDRnFCSHBiby0wdHJWM2toNW1vVDlBUDdlTGNaWXk4Z3c5UEdyWW9iYV9makxibDYwRnc3MjVkcVM5ZzdRSmhjS2tUbUNWVC1WaTJKU3JiUzRERHJUaHBNRU81RVo4N0Q3YnZZZUVnUjA4UTIyY3VCM3BSbHJjUXNEZ3FTSWowZmxfdXFWSUtURmIyanE5?oc=5",
+          "published_at": "2026-12-24T07:45:19+00:00",
           "paywalled": false
         },
         {
@@ -252,24 +258,12 @@
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkdEZnSTlMWVhVaURHWk5xNHY1LUZBbU9HVkhZWXduMHFMTjd4SHl3Z3JTZm9rVE1YTHVxXzlmZllRb0tBbk1UNTJWSTJjZ2M?oc=5",
           "published_at": "2026-12-23T16:46:06+00:00",
           "paywalled": false
-        },
-        {
-          "name": "Latin Times",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPckpJTXNYNmNIT2RGNkg4V0x2ZmZ1cVJhejdWaV81YzFuWFFhOEgtdUtOQmhNU0hUSU5FNWl0azA4YkZFOF90TWJVYnVmV18tRVpTM2ctVjhjekdDUEU2aFVVbHcwMGMta0x6LU9Bc2JyMkJtSUUtcVJNWHU5c1JCYUhLOUVwQXczT3J3aURWNVMwZw?oc=5",
-          "published_at": "2026-12-23T15:19:05+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "CGTN",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUzh3dGdqNGMxbjBJQW5BeUloWDBkbFRaVkNDMi1meU1VbXNRLWNHQTNjdEllUG1Nc3J3VUlvTWNjVkpoUnoyWXNWSE9uUTMwcGlBMWpsd1NXT2E3YmlrbU40alZ5VUd4bFdLa0dqZzRPeHB3b0tSUEFWQldha1pMZjVsNGdWdUtoclo0Tmk3ZXRNRGtaMWh5X0VXWDJCdmVvZ3FFU3FLTE9yNkNvR0FKVFNxZGhiTkxWN0lxQXpwbw?oc=5",
-          "published_at": "2026-12-23T08:49:05+00:00",
-          "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUDBtc01ZYm5GMTVycFZJd0s4MzF4ZUNZclVqT0VEZjl3Wk9nRHdzWEhGNE1md1Q3aFI4bEktY01ZVTFRTjBSdnJlY3JWZWoySjdJS2s3aEQ0dW91TjhvU1FsSWlvMUd2SDdFQUxMd213UUlfUklYM0NmbXZzR0ZsaV85bG1qYzF0eXVDSTlqaVZzSTRWRmZCME41VzJ6RlQ5RkVhWDRNdUEtdC1XQzV1cWpFVC1CWGdpeE840gHLAUFVX3lxTE5DNGhJdnZJZlBpN2tRcDJnWS1tUnJETHdSUlVvOEV6a0ZRVmZrTEFBWXV4anIzcFRwcFlxejdTZ2RiMTJjQ3dld3k2T1FIV2UyNk41ZkstVElTR3NfR2Z0azJSNDdFOGVHQ1VnMVgtVWc5TGJRSkh0MzRiMUI2alF6RWtsUmFYTmNkTDVnWjFadVh3cWFuTWhZRUx2WW5FbVNlWkRTb09RWmg3bjNDdEF5bDNKdkNzcHNwQUVPX0owNkhGSGF1dUJRZmtJ?oc=5",
       "first_reported_at": "2026-12-24T08:06:49+00:00",
-      "update_count": 0,
-      "updated": false,
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-24T09:37:05.209288+00:00",
@@ -278,6 +272,10 @@
         {
           "at": "2026-12-24T10:32:32.931921+00:00",
           "source_count": 6
+        },
+        {
+          "at": "2026-12-24T11:27:54.683825+00:00",
+          "source_count": 5
         }
       ],
       "context": {
@@ -285,7 +283,7 @@
         "coverage_from": null,
         "search_query": "gaganyaan india uncrewed spaceflight",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -356,6 +354,10 @@
         {
           "at": "2026-12-24T10:32:32.931921+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T11:27:54.683825+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -396,7 +398,7 @@
           "paywalled": false
         },
         {
-          "name": "BBC World",
+          "name": "BBC Technology",
           "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-23T12:36:17+00:00",
           "paywalled": false
@@ -407,10 +409,6 @@
       "update_count": 7,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-24T01:12:17.652960+00:00",
-          "source_count": 5
-        },
         {
           "at": "2026-12-24T01:51:06.222660+00:00",
           "source_count": 5
@@ -453,6 +451,10 @@
         },
         {
           "at": "2026-12-24T10:32:32.931921+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-24T11:27:54.683825+00:00",
           "source_count": 3
         }
       ],
@@ -494,10 +496,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-24T01:12:17.652960+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-24T01:51:06.222660+00:00",
           "source_count": 2
         },
@@ -539,6 +537,10 @@
         },
         {
           "at": "2026-12-24T10:32:32.931921+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T11:27:54.683825+00:00",
           "source_count": 1
         }
       ],
@@ -580,10 +582,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-24T01:12:17.652960+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-24T01:51:06.222660+00:00",
           "source_count": 1
         },
@@ -625,6 +623,10 @@
         },
         {
           "at": "2026-12-24T10:32:32.931921+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T11:27:54.683825+00:00",
           "source_count": 1
         }
       ],
@@ -696,6 +698,10 @@
         {
           "at": "2026-12-24T10:32:32.931921+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T11:27:54.683825+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -757,6 +763,10 @@
         {
           "at": "2026-12-24T10:32:32.931921+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T11:27:54.683825+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -797,10 +807,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-24T01:12:17.652960+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-24T01:51:06.222660+00:00",
           "source_count": 1
         },
@@ -843,6 +849,10 @@
         {
           "at": "2026-12-24T10:32:32.931921+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T11:27:54.683825+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -858,117 +868,6 @@
         "search_query": "google deepmind researcher resignation safety",
         "search_days": 730,
         "searched_days": 730,
-        "search_status": "matched"
-      }
-    },
-    {
-      "id": "2f757d11e964",
-      "title": "US and China extend trade truce by 6 months",
-      "summary": "Washington and Beijing agree to extend pause in US-China trade war to July 10, 2027.",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 52.1,
-      "published_at": "2026-12-24T09:38:11+00:00",
-      "source_count": 6,
-      "reasons": [
-        "high-impact event",
-        "6 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-          "published_at": "2026-12-24T09:38:11+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5",
-          "published_at": "2026-12-24T08:53:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcV91OW9PLWMyN3NkRWtnR1k0eUpBN3h6YkV4U1B1MDdCMXBtNW0tczYtYTR5eVJUd0xKLUJlUWlZaDR1RENoZ2YtWDNuRTNQQkpaaGVCdHpVXzlhTjl5dmNlZXdYbzhweEIzVFpia0JmNl9DSlphMkVMNFBWb204MmViR3pMdkE0aWlwRTA4Q3lnTkd5TDRyV1dJaG9Pck1ld1lYQlA1clpoSDVv?oc=5",
-          "published_at": "2026-12-24T04:45:00+00:00",
-          "paywalled": true
-        },
-        {
-          "name": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZUNrTVNfbVBTRzk4dE9ueEFmMnhMQS1IdERYbmJfUWFjOWIzeV9qbG9Rak5LV244VktQUnVpY2lJOGU1TG43TzU2YUhOUWlReWYyN2U0RTgySjZrX1NySjVIZEFzS1VkdHowSjVXeXNTVmVwZ0F1SlNoSms5TklwX2ZrZGY?oc=5",
-          "published_at": "2026-12-23T21:04:43+00:00",
-          "paywalled": true
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-24T04:50:47+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
-          "published_at": "2026-12-24T00:30:20+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
-      "first_reported_at": "2026-12-24T07:46:59+00:00",
-      "update_count": 2,
-      "updated": true,
-      "coverage_history": [
-        {
-          "at": "2026-12-24T08:44:50.396583+00:00",
-          "source_count": 6
-        },
-        {
-          "at": "2026-12-24T09:37:05.209288+00:00",
-          "source_count": 7
-        },
-        {
-          "at": "2026-12-24T10:32:32.931921+00:00",
-          "source_count": 6
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Trump says US will extend trade truce with China",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
-            "published_at": "2026-12-10T08:00:00+00:00"
-          },
-          {
-            "title": "Donald Trump says US and China will extend trade truce",
-            "source": "Financial Times",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYk1tRElOUlpkWEljYVltUF8ycENWcnhsNzB3Mnlod0hvd3k3TTRFNE92a2puMkdMb05WY1BWdk9IckYxMmd1WHdWY29xZ3BUVWpUMzBsYi1rZlJRdnFkdmwyR2lzbWJhVnBPRGFsbmVKQ0t2cGxFMzNPV0xfVWRiYXEzcHM?oc=5",
-            "published_at": "2026-12-10T08:00:00+00:00"
-          },
-          {
-            "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5",
-            "published_at": "2026-12-10T08:00:00+00:00"
-          },
-          {
-            "title": "US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd3hHRDVDamxwdDRRWDNhME5lSmtiN1A0Q0lfeTNXOE10bF80V09kWTJBWjdxNzNmVXktNU9NWkczUTJsc1M0a2lzSjV1QUZ0dkt2dWY5RE81UDNzNzVHZVdpQ2M4bFBlU3RBVXRxY2w0UEhycU01S1I4N1lScjRrUHRsOUFFYWRub2pMR0twRmhtRVoxOHJKQmxkMldzRjBoRFd2aWlXNWlVTlo1Mjk3NDZJZFpKM2JXbFNKZnZZRQ?oc=5",
-            "published_at": "2026-12-15T08:00:00+00:00"
-          },
-          {
-            "title": "G20 leaders diverge from Trump, US and China discuss trade",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
-            "published_at": "2026-12-16T18:30:45+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-10T08:00:00+00:00",
-        "search_query": "us china extend",
-        "search_days": 730,
-        "searched_days": null,
         "search_status": "matched"
       }
     },
@@ -1001,10 +900,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-24T01:12:17.652960+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-24T01:51:06.222660+00:00",
           "source_count": 2
         },
@@ -1047,12 +942,80 @@
         {
           "at": "2026-12-24T10:32:32.931921+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T11:27:54.683825+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "ecuador flood flash",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "b0f08164501f",
+      "title": "Bomb kills at least 18 people at funeral ceremony in northwestern Pakistan",
+      "summary": "At least 52 wounded in blast in Qambar Khel village in Khyber Pakhtunkhwa province.",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 48.4,
+      "published_at": "2026-12-24T10:50:03+00:00",
+      "source_count": 2,
+      "reasons": [
+        "significant accident with human impact",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5",
+          "published_at": "2026-12-24T10:50:03+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
+          "published_at": "2026-12-24T07:41:07+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
+      "first_reported_at": "2026-12-24T07:41:07+00:00",
+      "update_count": 2,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-12-24T08:17:18.275167+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T08:44:50.396583+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T09:37:05.209288+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T10:32:32.931921+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T11:27:54.683825+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "bomb pakistan funeral",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -1087,10 +1050,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-24T01:12:17.652960+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-24T01:51:06.222660+00:00",
           "source_count": 1
         },
@@ -1133,6 +1092,10 @@
         {
           "at": "2026-12-24T10:32:32.931921+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T11:27:54.683825+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1141,6 +1104,48 @@
         "search_query": "peru landslide sweeps",
         "search_days": 730,
         "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "36dc49fa6034",
+      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+      "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2669/live/f125ef90-ff39-11f1-8e7e-f1e5bb030fb5.jpg",
+      "category": "US/Canada",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 44.7,
+      "published_at": "2026-12-24T11:15:33+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "large scale"
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-24T11:15:33+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "first_reported_at": "2026-12-24T11:15:33+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-24T11:27:54.683825+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "christmas eve americans",
+        "search_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -1173,10 +1178,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-24T01:12:17.652960+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-24T01:51:06.222660+00:00",
           "source_count": 1
         },
@@ -1218,6 +1219,10 @@
         },
         {
           "at": "2026-12-24T10:32:32.931921+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T11:27:54.683825+00:00",
           "source_count": 1
         }
       ],
@@ -1284,6 +1289,10 @@
         {
           "at": "2026-12-24T10:32:32.931921+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T11:27:54.683825+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1336,6 +1345,10 @@
         {
           "at": "2026-12-24T10:32:32.931921+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-24T11:27:54.683825+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1343,53 +1356,7 @@
         "coverage_from": null,
         "search_query": "nepal flood toll",
         "search_days": 730,
-        "searched_days": 180,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "8cb6881b1d1c",
-      "title": "At least 13 killed in bombing in northwest Pakistan, police say",
-      "summary": "At least 13 killed in bombing in northwest Pakistan, police say Reuters",
-      "image": "",
-      "category": "World",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 41.7,
-      "published_at": "2026-12-24T08:51:25+00:00",
-      "source_count": 1,
-      "reasons": [
-        "reported fatalities",
-        "mass-casualty attack"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5",
-          "published_at": "2026-12-24T08:51:25+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5",
-      "first_reported_at": "2026-12-24T08:51:25+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-24T09:37:05.209288+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-24T10:32:32.931921+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "pakistan bombing northwest",
-        "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -1427,65 +1394,16 @@
         {
           "at": "2026-12-24T10:32:32.931921+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T11:27:54.683825+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "anthropic ai internal",
-        "search_days": 730,
-        "searched_days": 180,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "b0f08164501f",
-      "title": "Bomb kills at least 18 people at funeral ceremony in northwestern Pakistan",
-      "summary": "At least 52 wounded in blast in Qambar Khel village in Khyber Pakhtunkhwa province.",
-      "image": "",
-      "category": "World",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 40.4,
-      "published_at": "2026-12-24T07:41:07+00:00",
-      "source_count": 1,
-      "reasons": [
-        "significant accident with human impact"
-      ],
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
-          "published_at": "2026-12-24T07:41:07+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
-      "first_reported_at": "2026-12-24T07:41:07+00:00",
-      "update_count": 1,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-24T08:17:18.275167+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-24T08:44:50.396583+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-24T09:37:05.209288+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-24T10:32:32.931921+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "bomb pakistan funeral",
         "search_days": 730,
         "searched_days": 365,
         "search_status": "searched"
@@ -1525,10 +1443,6 @@
       "update_count": 1,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-24T01:12:17.652960+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-12-24T01:51:06.222660+00:00",
           "source_count": 2
@@ -1571,6 +1485,10 @@
         },
         {
           "at": "2026-12-24T10:32:32.931921+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-24T11:27:54.683825+00:00",
           "source_count": 2
         }
       ],
@@ -1636,6 +1554,10 @@
         {
           "at": "2026-12-24T10:32:32.931921+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T11:27:54.683825+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1643,7 +1565,7 @@
         "coverage_from": null,
         "search_query": "bangladesh becomes customer",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -1681,10 +1603,6 @@
       "update_count": 1,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-24T01:12:17.652960+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-12-24T01:51:06.222660+00:00",
           "source_count": 2
@@ -1727,6 +1645,10 @@
         },
         {
           "at": "2026-12-24T10:32:32.931921+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-24T11:27:54.683825+00:00",
           "source_count": 2
         }
       ],
@@ -1800,6 +1722,10 @@
         {
           "at": "2026-12-24T10:32:32.931921+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-24T11:27:54.683825+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1868,6 +1794,10 @@
         {
           "at": "2026-12-24T10:32:32.931921+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T11:27:54.683825+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1906,10 +1836,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-24T01:12:17.652960+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-24T01:51:06.222660+00:00",
           "source_count": 1
@@ -1952,6 +1878,10 @@
         },
         {
           "at": "2026-12-24T10:32:32.931921+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T11:27:54.683825+00:00",
           "source_count": 1
         }
       ],
@@ -1999,36 +1929,6 @@
       "published_at": "2026-12-19T19:26:00+00:00"
     },
     {
-      "title": "Trump says US will extend trade truce with China",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
-      "published_at": "2026-12-10T08:00:00+00:00"
-    },
-    {
-      "title": "Donald Trump says US and China will extend trade truce",
-      "source": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYk1tRElOUlpkWEljYVltUF8ycENWcnhsNzB3Mnlod0hvd3k3TTRFNE92a2puMkdMb05WY1BWdk9IckYxMmd1WHdWY29xZ3BUVWpUMzBsYi1rZlJRdnFkdmwyR2lzbWJhVnBPRGFsbmVKQ0t2cGxFMzNPV0xfVWRiYXEzcHM?oc=5",
-      "published_at": "2026-12-10T08:00:00+00:00"
-    },
-    {
-      "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5",
-      "published_at": "2026-12-10T08:00:00+00:00"
-    },
-    {
-      "title": "US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd3hHRDVDamxwdDRRWDNhME5lSmtiN1A0Q0lfeTNXOE10bF80V09kWTJBWjdxNzNmVXktNU9NWkczUTJsc1M0a2lzSjV1QUZ0dkt2dWY5RE81UDNzNzVHZVdpQ2M4bFBlU3RBVXRxY2w0UEhycU01S1I4N1lScjRrUHRsOUFFYWRub2pMR0twRmhtRVoxOHJKQmxkMldzRjBoRFd2aWlXNWlVTlo1Mjk3NDZJZFpKM2JXbFNKZnZZRQ?oc=5",
-      "published_at": "2026-12-15T08:00:00+00:00"
-    },
-    {
-      "title": "G20 leaders diverge from Trump, US and China discuss trade",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
-      "published_at": "2026-12-16T18:30:45+00:00"
-    },
-    {
       "title": "Kenya's Ebola outbreak: Last patient discharged as countdown begins to be being declared free of the virus",
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiWW9rYVNxa2dPUzB5UzVrWU1yRkdRbXJTeVppYkdIYkw0czZYUjVHVXhIWWJENFZNLTROc1FXbVlPLThNcWpIQTcyY3htWU9zVl92Y2FVZG0yZXc?oc=5",
@@ -2047,6 +1947,12 @@
       "published_at": "2026-12-07T12:13:11+00:00"
     },
     {
+      "title": "Trump says US will extend trade truce with China",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
+      "published_at": "2026-12-10T08:00:00+00:00"
+    },
+    {
       "title": "Gold mine collapse kills at least 70 people in Sudan’s West Kordofan",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMktYQ2hUMEU5N0ZPUE95ZEdwd3hUUXU4VHI1MU9VODZWTzZBVGR0UHMwVG42ZUZ6NUwwWGRKaDFuZGZBR1diRWZBaGVBeW5FTkxTMXRVSXJ1MURFOGdjWFpLdkpkZ2QxLU0wLXRvbFJQalJuUkYwYmE0YjF5N004dTFqS080eUJESFowQUdjX3pJUS0tRE9mSFdzaUw0SVRwemFMNTJkbTVaOFNq0gGyAUFVX3lxTE05UGhrVVhFYTJnRERoUTZWcmxwM1kxVlVQNU1zWGJUNk5HSV9ESmt0QVRhM05JOEZXNXpPTU95RkxhRU1FQlhwUmFWWFR0b3VXdkRxVlZ3azBmaHVRclM3aEtfQ2tBeDFUWEN5VmtHZVN4dXpsTnBrLVB0aUpIS1pONzZiaXItU05QaUhtOVFaZ3lXMVd1NHhEcEZaVGZQV25RWnAxczJzUFpTODB5aThGcEE?oc=5",
@@ -2063,6 +1969,12 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYl9ZRFd6bkE0NF9zbk9YS18ycVRxTVBaZ1NxdU4ySlFJenRjY3JaQWowV2FPaGE3YnZ3eVluU2Jzak1XOGFrZjY0b0FkS2pKdHoyOTdVYmdDWHR4TW12THFORmJtbkg4X0hIZVZtWURpOVNsd2JWUC1ld2gxeEx5bDN3YjBJTnpxc2lVSEVnRlBjbV9XbndNTTZENlNoYVVuanBKN2VRVk8tdjZfNXfSAbMBQVVfeXFMTlR1bUZYdjB5dWNCNnl1N1pTR0JMMGltb09Oc0pBNFYxelNzU0dwendZVUtnQ3JoMy15dkQ0aXBrSjVMdzlubjRsa0pQc1R0ZnVPbl9YMzB5OThza0k1UkdMOHpha0JaUFlYM2NFNnM5aVZCeDZjSlJJUVVLdzBpU0RZRFU5STNkY0ZPandlWUtrMlhYX1MzUlJIdTVwV1hvdmFWcHEwVXFrajlPX3VRUkJrWFE?oc=5",
       "published_at": "2026-09-22T07:00:00+00:00"
+    },
+    {
+      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T11:15:33+00:00"
     },
     {
       "title": "At least 13 killed in bombing in northwest Pakistan, police say",
@@ -3217,6 +3129,12 @@
       "published_at": "2026-12-16T19:18:21+00:00"
     },
     {
+      "title": "G20 leaders diverge from Trump, US and China discuss trade",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
+      "published_at": "2026-12-16T18:30:45+00:00"
+    },
+    {
       "title": "India coal mine blast toll rises to 18, hopes of survivors fade",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSUx6LUFhb0FBZGJQbzhsbWRINkQ4VEhCYmlaM05RaEd6UVd6WFBILVRwQW1GYWpkN29DVGQySnBzeVpLelFfSzFTWl9vSUVxRTVZcWZ0YXFsaEsxNFBRVTBqekVZVnB0ZDJrb1J0a2VJb1I3QjNBNF9ncjBISVhSNFpxNGVaaEhRV1kzclhXM0M4bHIyRFVGSDBoVlUyRDR6a0luVmRrSGRUQmNnV1dSR0l0NnpZdEc4UXBDdw?oc=5",
@@ -3479,6 +3397,12 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGdvOXJsQ3pnd0g2UzFLRVhmMERkdVNQMUFUTE9Ed1JLc2dSQ0NHc1poWWNLN2FNMmtuZmh4dkV4SGgyMlo5MU9GWkU1RGxjWUd2MUJNWWh5Q2pXVVlpVFJ2T3poMVBQZ2FscXYya09tMk1iSGpBODF2clZZY1VvR2hSa3ZaUHRINU9wT2VhekJwVVE1aDBRWjZ6emVWcTlhQk1Nd2pVcU4wX3M?oc=5",
       "published_at": "2026-12-15T08:25:10+00:00"
+    },
+    {
+      "title": "US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd3hHRDVDamxwdDRRWDNhME5lSmtiN1A0Q0lfeTNXOE10bF80V09kWTJBWjdxNzNmVXktNU9NWkczUTJsc1M0a2lzSjV1QUZ0dkt2dWY5RE81UDNzNzVHZVdpQ2M4bFBlU3RBVXRxY2w0UEhycU01S1I4N1lScjRrUHRsOUFFYWRub2pMR0twRmhtRVoxOHJKQmxkMldzRjBoRFd2aWlXNWlVTlo1Mjk3NDZJZFpKM2JXbFNKZnZZRQ?oc=5",
+      "published_at": "2026-12-15T08:00:00+00:00"
     },
     {
       "title": "AstraZeneca to buy biotech Rhythm for $11.2bn",
@@ -4121,6 +4045,18 @@
       "source": "Bloomberg Government News",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNXpScHRTVlN2ZGZQbHVva3FlM19RZFRjNWlJc1I1QS1xSHNsc0FTTEE5TUstZEVrYnhjeHp1Q05WZjVMR2pNVjVuZ1NieWF4Rzk3WVlnekMtTDBMUy1EWmU1dEdVaFZhQzBWY1Izc3JCTXpBdTVVZXNUQTZab3dVUzB3d1lvaFR5WTNDa1Y5M0JZejVLNTV3MlJhVVN4aXY1N3YteURJRXRYR3g0TFI3bw?oc=5",
       "published_at": "2026-12-10T10:00:00+00:00"
+    },
+    {
+      "title": "Donald Trump says US and China will extend trade truce",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYk1tRElOUlpkWEljYVltUF8ycENWcnhsNzB3Mnlod0hvd3k3TTRFNE92a2puMkdMb05WY1BWdk9IckYxMmd1WHdWY29xZ3BUVWpUMzBsYi1rZlJRdnFkdmwyR2lzbWJhVnBPRGFsbmVKQ0t2cGxFMzNPV0xfVWRiYXEzcHM?oc=5",
+      "published_at": "2026-12-10T08:00:00+00:00"
+    },
+    {
+      "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5",
+      "published_at": "2026-12-10T08:00:00+00:00"
     },
     {
       "title": "8.7 million in South Sudan face hunger as famine risk rises in five counties",
@@ -4979,72 +4915,75 @@
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Wc0syRGJKVmtxNVlrZ0pnbUFQa1dHYnE0aHZXY3dXQzlGcmFUMkI1Q2t0dWJ4Y1R4VDBSaVNYY1hMNkYwN1R0cXFLTER4Ym9FZDdIS2tQQk5FUTA?oc=5",
       "published_at": "2026-12-04T21:09:55+00:00"
-    },
-    {
-      "title": "Fire at Russian nuclear research centre kills five, no wider risk reported",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ3RTRjlyWjI5MkhxNGJENXJKWFB5VHpVQjFiVFNsM0hIaDM2NmZqMEJ4VTNOUmZpWEJYQWtsTDhTRm1uNWotSEpMR0VIVTY3ZExoV3pkOUJMdXBFZ0xKR3k3b1NCSHNKMl91NHpuT2w0Yzg0TmtYWGkzT3I0YVNVOVhEbmlFRUQ3VUVLMnBzdjBxSXdjTlFFX0xmYWU4b3NwQ3pmU0ZYdFbSAa4BQVVfeXFMTnlSRjZvOTdTaGR0UWhOSkV4WVM4VnhPSTVLUnkzNi05U1RiV3MzRnRzYVpVY2NvUU5uOFpYazdBSzdMcDhKOWNMSnp4NkoyVmR6cjlOdWNrMmh5NWFIdTBXNFhrU1pIYTRIUDU5NC1DOUhiVXRGSjk4bkQ5bDNoUXJSSHdnTVFvRmlaWXZKQnJYQmlzcUU3T0RnbUhQc2hLVG55UVk1d0dSeHFiZkdR?oc=5",
-      "published_at": "2026-12-04T20:10:29+00:00"
     }
   ],
   "context_checks": {
     "8a198e70d322": {
       "version": 4,
       "query": "russian christmas ukraine ceasefire",
-      "at": "2026-12-24T10:32:32.931921+00:00",
+      "at": "2026-12-24T11:27:54.683825+00:00",
       "stage": 3,
       "matched": false,
-      "exhausted": false,
-      "searched_days": 365
+      "exhausted": true,
+      "searched_days": 730
     },
     "b0f08164501f": {
       "version": 4,
       "query": "bomb pakistan funeral",
-      "at": "2026-12-24T10:32:32.931921+00:00",
+      "at": "2026-12-24T11:27:54.683825+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "c80a1cc43669": {
+      "version": 4,
+      "query": "gaganyaan india uncrewed spaceflight",
+      "at": "2026-12-24T11:27:54.683825+00:00",
       "stage": 3,
       "matched": false,
       "exhausted": false,
       "searched_days": 365
     },
-    "c80a1cc43669": {
-      "version": 4,
-      "query": "gaganyaan india uncrewed spaceflight",
-      "at": "2026-12-24T10:32:32.931921+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
-    },
     "c45ca3cc505b": {
       "version": 4,
       "query": "nepal flood toll",
-      "at": "2026-12-24T10:32:32.931921+00:00",
-      "stage": 2,
+      "at": "2026-12-24T11:27:54.683825+00:00",
+      "stage": 3,
       "matched": false,
       "exhausted": false,
-      "searched_days": 180
-    },
-    "8cb6881b1d1c": {
-      "version": 4,
-      "query": "pakistan bombing northwest",
-      "at": "2026-12-24T10:32:32.931921+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
+      "searched_days": 365
     },
     "8418c473e23d": {
       "version": 4,
       "query": "anthropic ai internal",
-      "at": "2026-12-24T10:32:32.931921+00:00",
-      "stage": 2,
+      "at": "2026-12-24T11:27:54.683825+00:00",
+      "stage": 3,
       "matched": false,
       "exhausted": false,
-      "searched_days": 180
+      "searched_days": 365
     },
     "6fa29c27e4e7": {
       "version": 4,
       "query": "bangladesh becomes customer",
+      "at": "2026-12-24T11:27:54.683825+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "36dc49fa6034": {
+      "version": 4,
+      "query": "christmas eve americans",
+      "at": "2026-12-24T11:27:54.683825+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "8cb6881b1d1c": {
+      "version": 4,
+      "query": "pakistan bombing northwest",
       "at": "2026-12-24T10:32:32.931921+00:00",
       "stage": 2,
       "matched": false,
@@ -9478,15 +9417,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "3e2051497f23": {
-      "version": 4,
-      "query": "boat mauritania carrying",
-      "at": "2026-12-02T18:02:29.785101+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
     }
   }
 }
