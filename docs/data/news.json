@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T02:47:29.644765+00:00",
+  "generated_at": "2026-12-24T03:42:30.674915+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -19,7 +19,7 @@
       ],
       "sources": [
         {
-          "name": "BBC Technology",
+          "name": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-23T12:36:17+00:00",
           "paywalled": false
@@ -54,10 +54,6 @@
       "update_count": 6,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-23T17:27:39.144174+00:00",
-          "source_count": 3
-        },
         {
           "at": "2026-12-23T18:23:18.459416+00:00",
           "source_count": 3
@@ -100,6 +96,10 @@
         },
         {
           "at": "2026-12-24T02:47:29.644765+00:00",
+          "source_count": 5
+        },
+        {
+          "at": "2026-12-24T03:42:30.674915+00:00",
           "source_count": 5
         }
       ],
@@ -177,6 +177,10 @@
         {
           "at": "2026-12-24T02:47:29.644765+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-24T03:42:30.674915+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -219,6 +223,10 @@
         {
           "at": "2026-12-24T02:47:29.644765+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T03:42:30.674915+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -227,6 +235,67 @@
         "search_query": "ai watchdog warns safety",
         "search_days": 730,
         "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "4ec8f9cad5a3",
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+      "summary": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use Reuters",
+      "image": "",
+      "category": "Europe/UK",
+      "importance": "Major",
+      "background_only": false,
+      "score": 55.3,
+      "published_at": "2026-12-24T02:46:00+00:00",
+      "source_count": 4,
+      "reasons": [
+        "high-impact event",
+        "4 trusted sources",
+        "rapid cross-source coverage"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5",
+          "published_at": "2026-12-23T22:40:26+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS2FyQ0k4LWk3Z2RqRmlFZDRTek50SWZHUkVBYUZROUl2Z291Tmk1bHp2R2VheV9fZGFHWUF4bWd2NE5QcUZqZEVtZkVlQTltb2p5MG5xNkxPWG5zU3VYQjZPYjhXM25MdXNjMkdGWmhnaHB3ZWc4cE02Z3U2dDZoRzJBWnFxbWNLMUFTdzdaOVUzMUJ2Z3NkeWFPT0s5eVA5ekVja1p4YzRJV2d6MlE?oc=5",
+          "published_at": "2026-12-24T00:05:00+00:00",
+          "paywalled": true
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-23T23:54:02+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+          "published_at": "2026-12-24T02:10:17+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5",
+      "first_reported_at": "2026-12-24T02:46:00+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-24T03:42:30.674915+00:00",
+          "source_count": 4
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "spacex starlink ukraine",
+        "search_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -259,10 +328,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T17:27:39.144174+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-23T18:23:18.459416+00:00",
           "source_count": 3
         },
@@ -305,6 +370,10 @@
         {
           "at": "2026-12-24T02:47:29.644765+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T03:42:30.674915+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -314,125 +383,6 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
-      }
-    },
-    {
-      "id": "8a198e70d322",
-      "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
-      "summary": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire Reuters",
-      "image": "",
-      "category": "Europe/UK",
-      "importance": "Major",
-      "background_only": false,
-      "score": 53.3,
-      "published_at": "2026-12-24T01:21:04+00:00",
-      "source_count": 3,
-      "reasons": [
-        "high-impact event",
-        "3 trusted sources",
-        "rapid cross-source coverage",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
-          "published_at": "2026-12-24T00:00:28+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-23T18:43:15+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDF5Um1lWmFIYVlpTFVIUVNZbk4tenduX2VFWnRxa1U1RklDcnZzeXF2aXFjbklaa1hyMmVfOE9tcGwyLVJyUU9ITkduSDN2R2xhajk3MGwtM0EwVXJZTEtnT3pLRm9pMzRveVZkckx6ZzFKU0JZQXpWUmV5N3B6eDBPVFpwWUx6bGN2ZkIwMU9INWl2Y2llMEFUN2EyVmVuYWp6MllDRFdxa0ROdHdTUDdjQnfSAboBQVVfeXFMTVB4cDlTX1JFeWV2S0U1VG16VDVyTTg4d25CSkdKdnEwZzJUX2RiTllFQ3RfS3NGTTRvbzZzQVlyRGpWMVdWcnhBUWNGQ1RqMENrVl9YLTg2MzF3MXNHNk9sdDY4cmVzSjJvSzN0Z1VmT0ZleEhQOEFqa0VxQVhPZGRIZV9yRHBxTTM4d3VmbXByczNQNFVLMmF1d0RXd3E1MEFOUEVVVVBWR3V4WkJWQzlQUTR1ZU9kVkV3?oc=5",
-          "published_at": "2026-12-23T22:38:37+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
-      "first_reported_at": "2026-12-23T10:15:38+00:00",
-      "update_count": 14,
-      "updated": true,
-      "coverage_history": [
-        {
-          "at": "2026-12-23T17:27:39.144174+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-23T18:23:18.459416+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-23T19:17:21.807658+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-23T20:12:09.972060+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-23T21:07:16.843536+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-23T21:31:59.226390+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-23T22:27:20.856142+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-23T23:22:15.408963+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-24T00:17:17.295868+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-24T01:12:17.652960+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-24T01:51:06.222660+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-24T02:47:29.644765+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "At least 12 people killed in Russian attacks across Ukraine",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWZ3SVNmQUljS2lrNW13ZDl5QndySWJMTWFqdzZHRlJmLWNxbkROSnA1My1YTlVma05rYlB1dVZUcmNoWWpYd2l2M2NldXo5azlzeGpOTHh5cDJYSTk2c2doZklBZ2h5ZExUcGl6ZHRBSW8yaGZrOXJLZDJwZzUwLUNsWkE5LVFqTmEwckR2VG91dkFaV0o3Z3gxVks3eEkwR1puOE1KZFVkQ25Cc2fSAbMBQVVfeXFMTTMzWEVwRElUdlk1Z1FyWlNPQW5ncEZ0dnNnLW1ielZHLXNlZjRWY1NQMkN0dDJsRS1oSlBaYjlnZnFNU2dob21hUWNZNi1nUDc3dUV2bjA1RHRqWHV5SHRLbnBjWHpXS21hM01Td1BHUzVuLVhqMlh0OFZSZERHUjVEMjdicUhMTVhFNUZmWU5uQXBvRHF5TUZZaktJeUpKTTFTSkRCTzNGU0F6YU5CV0haUms?oc=5",
-            "published_at": "2026-12-05T20:35:20+00:00"
-          },
-          {
-            "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
-            "source": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
-            "published_at": "2026-12-17T12:30:24+00:00"
-          },
-          {
-            "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5",
-            "published_at": "2026-12-19T08:00:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-05T20:35:20+00:00",
-        "search_query": "russian ukraine christmas ceasefire",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "matched"
       }
     },
     {
@@ -464,10 +414,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T17:27:39.144174+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-23T18:23:18.459416+00:00",
           "source_count": 1
         },
@@ -509,6 +455,10 @@
         },
         {
           "at": "2026-12-24T02:47:29.644765+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T03:42:30.674915+00:00",
           "source_count": 1
         }
       ],
@@ -550,10 +500,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T17:27:39.144174+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-23T18:23:18.459416+00:00",
           "source_count": 1
         },
@@ -595,6 +541,10 @@
         },
         {
           "at": "2026-12-24T02:47:29.644765+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T03:42:30.674915+00:00",
           "source_count": 1
         }
       ],
@@ -658,6 +608,10 @@
       "coverage_history": [
         {
           "at": "2026-12-24T02:47:29.644765+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-24T03:42:30.674915+00:00",
           "source_count": 3
         }
       ],
@@ -733,7 +687,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkdEZnSTlMWVhVaURHWk5xNHY1LUZBbU9HVkhZWXduMHFMTjd4SHl3Z3JTZm9rVE1YTHVxXzlmZllRb0tBbk1UNTJWSTJjZ2M?oc=5",
       "first_reported_at": "2026-12-23T16:46:06+00:00",
       "update_count": 3,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-23T22:27:20.856142+00:00",
@@ -757,6 +711,10 @@
         },
         {
           "at": "2026-12-24T02:47:29.644765+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-24T03:42:30.674915+00:00",
           "source_count": 4
         }
       ],
@@ -804,10 +762,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T17:27:39.144174+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-23T18:23:18.459416+00:00",
           "source_count": 1
         },
@@ -850,6 +804,10 @@
         {
           "at": "2026-12-24T02:47:29.644765+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-24T03:42:30.674915+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -859,6 +817,125 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
+      }
+    },
+    {
+      "id": "8a198e70d322",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
+      "category": "Europe/UK",
+      "importance": "Major",
+      "background_only": false,
+      "score": 48.3,
+      "published_at": "2026-12-24T03:08:34+00:00",
+      "source_count": 3,
+      "reasons": [
+        "high-impact event",
+        "3 trusted sources",
+        "broad recent coverage",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-23T18:43:15+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+          "published_at": "2026-12-24T03:08:34+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDF5Um1lWmFIYVlpTFVIUVNZbk4tenduX2VFWnRxa1U1RklDcnZzeXF2aXFjbklaa1hyMmVfOE9tcGwyLVJyUU9ITkduSDN2R2xhajk3MGwtM0EwVXJZTEtnT3pLRm9pMzRveVZkckx6ZzFKU0JZQXpWUmV5N3B6eDBPVFpwWUx6bGN2ZkIwMU9INWl2Y2llMEFUN2EyVmVuYWp6MllDRFdxa0ROdHdTUDdjQnfSAboBQVVfeXFMTVB4cDlTX1JFeWV2S0U1VG16VDVyTTg4d25CSkdKdnEwZzJUX2RiTllFQ3RfS3NGTTRvbzZzQVlyRGpWMVdWcnhBUWNGQ1RqMENrVl9YLTg2MzF3MXNHNk9sdDY4cmVzSjJvSzN0Z1VmT0ZleEhQOEFqa0VxQVhPZGRIZV9yRHBxTTM4d3VmbXByczNQNFVLMmF1d0RXd3E1MEFOUEVVVVBWR3V4WkJWQzlQUTR1ZU9kVkV3?oc=5",
+          "published_at": "2026-12-23T22:38:37+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "first_reported_at": "2026-12-23T10:15:38+00:00",
+      "update_count": 15,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-12-23T18:23:18.459416+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-23T19:17:21.807658+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-23T20:12:09.972060+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-23T21:07:16.843536+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-23T21:31:59.226390+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-23T22:27:20.856142+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-23T23:22:15.408963+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-24T00:17:17.295868+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-24T01:12:17.652960+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-24T01:51:06.222660+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-24T02:47:29.644765+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-24T03:42:30.674915+00:00",
+          "source_count": 3
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "At least 12 people killed in Russian attacks across Ukraine",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWZ3SVNmQUljS2lrNW13ZDl5QndySWJMTWFqdzZHRlJmLWNxbkROSnA1My1YTlVma05rYlB1dVZUcmNoWWpYd2l2M2NldXo5azlzeGpOTHh5cDJYSTk2c2doZklBZ2h5ZExUcGl6ZHRBSW8yaGZrOXJLZDJwZzUwLUNsWkE5LVFqTmEwckR2VG91dkFaV0o3Z3gxVks3eEkwR1puOE1KZFVkQ25Cc2fSAbMBQVVfeXFMTTMzWEVwRElUdlk1Z1FyWlNPQW5ncEZ0dnNnLW1ielZHLXNlZjRWY1NQMkN0dDJsRS1oSlBaYjlnZnFNU2dob21hUWNZNi1nUDc3dUV2bjA1RHRqWHV5SHRLbnBjWHpXS21hM01Td1BHUzVuLVhqMlh0OFZSZERHUjVEMjdicUhMTVhFNUZmWU5uQXBvRHF5TUZZaktJeUpKTTFTSkRCTzNGU0F6YU5CV0haUms?oc=5",
+            "published_at": "2026-12-05T20:35:20+00:00"
+          },
+          {
+            "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
+            "published_at": "2026-12-17T12:30:24+00:00"
+          },
+          {
+            "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5",
+            "published_at": "2026-12-19T08:00:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-05T20:35:20+00:00",
+        "search_query": "russian ukraine christmas ceasefire",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "matched"
       }
     },
     {
@@ -890,10 +967,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T17:27:39.144174+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-23T18:23:18.459416+00:00",
           "source_count": 1
         },
@@ -936,6 +1009,10 @@
         {
           "at": "2026-12-24T02:47:29.644765+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T03:42:30.674915+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -945,6 +1022,61 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
+      }
+    },
+    {
+      "id": "eda4aacf0561",
+      "title": "NBA Awards Las Vegas Expansion Franchise in $13 Billion Deal",
+      "summary": "NBA Awards Las Vegas Expansion Franchise in $13 Billion Deal Law Commentary",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 46.7,
+      "published_at": "2026-12-24T00:12:29+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "major transaction"
+      ],
+      "sources": [
+        {
+          "name": "The San Joaquin Valley Sun",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBwVkdGTEVSU3B3dVNidVVtaW01blVqRUxEeEpTamhBMkFSOEFSVW9wYjYtbWNwUUN2SUtDNnVYQUM1dF9PcHIwNnhvemdpRGswTDZSRUpWZV85Ukw2VEw4WHYwaGJ5RjhPV2xfUWszdHpHT1RkbUhMUkdR?oc=5",
+          "published_at": "2026-12-24T00:12:29+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Law Commentary",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNamN6bjJqQm9GaGNGYUNvN1VUSGo4VlF2bE1Sam1fMTNSek9uWkh5TmVFTE5aQ2NzNFNQS1JXWXFtSWZKcHFlWUZOR3VpRjlqdWRGbmlkUHRCRE1SdkZLSmpSc3R6X1MxMWtxYVVOMTVsY2cyZkdUZHNlVEh5X1l2T2xfc1k3OERweDdxTlozTXVvUQ?oc=5",
+          "published_at": "2026-12-23T15:48:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNamN6bjJqQm9GaGNGYUNvN1VUSGo4VlF2bE1Sam1fMTNSek9uWkh5TmVFTE5aQ2NzNFNQS1JXWXFtSWZKcHFlWUZOR3VpRjlqdWRGbmlkUHRCRE1SdkZLSmpSc3R6X1MxMWtxYVVOMTVsY2cyZkdUZHNlVEh5X1l2T2xfc1k3OERweDdxTlozTXVvUQ?oc=5",
+      "first_reported_at": "2026-12-24T00:12:29+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-24T03:42:30.674915+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMjV3c2RxZVdVcmpaRFNjcHpWZXlERTdTME84V3VsNFB2Q1VTYkY2NTg5QzZCMzVfU1pmbjZGTHBid1B0dFZtLVE4d0FsbnNtZnFLelRhVC1jSldvUFVLSTBVa3BTbW1QZGtfZVBPYUhnVnU4SmNhVDF5Y043c2huRHpZbnVhVG12RHVN?oc=5",
+            "published_at": "2026-12-22T22:14:39+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-22T22:14:39+00:00",
+        "search_query": "nba awards las",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
       }
     },
     {
@@ -997,6 +1129,10 @@
         },
         {
           "at": "2026-12-24T02:47:29.644765+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T03:42:30.674915+00:00",
           "source_count": 1
         }
       ],
@@ -1065,6 +1201,10 @@
         },
         {
           "at": "2026-12-24T02:47:29.644765+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-24T03:42:30.674915+00:00",
           "source_count": 2
         }
       ],
@@ -1159,6 +1299,10 @@
         {
           "at": "2026-12-24T02:47:29.644765+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-24T03:42:30.674915+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1242,6 +1386,10 @@
         {
           "at": "2026-12-24T02:47:29.644765+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-24T03:42:30.674915+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1310,6 +1458,10 @@
         {
           "at": "2026-12-24T02:47:29.644765+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-24T03:42:30.674915+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1330,7 +1482,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 39.7,
-      "published_at": "2026-12-24T00:39:29+00:00",
+      "published_at": "2026-12-24T02:29:16+00:00",
       "source_count": 7,
       "reasons": [
         "6 trusted sources",
@@ -1342,7 +1494,7 @@
         {
           "name": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-          "published_at": "2026-12-24T00:17:14+00:00",
+          "published_at": "2026-12-24T02:29:16+00:00",
           "paywalled": false
         },
         {
@@ -1378,13 +1530,13 @@
         {
           "name": "Axios",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PSVJuV29fdDBmRUNuZ2syU2xYb1c5ODV3ZS1wT1JfOTdhYVh6dHpQV3RuZXM0ZWNhUGxTX0dtMEUzZTU4akRoYlpTbkM2NTRLM2laN09sY0ZvT2pub1Ayc204cm5LZw?oc=5",
-          "published_at": "2026-12-23T12:36:37+00:00",
+          "published_at": "2026-12-23T12:39:09+00:00",
           "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5",
       "first_reported_at": "2026-12-24T00:39:29+00:00",
-      "update_count": 1,
+      "update_count": 2,
       "updated": true,
       "coverage_history": [
         {
@@ -1397,6 +1549,10 @@
         },
         {
           "at": "2026-12-24T02:47:29.644765+00:00",
+          "source_count": 7
+        },
+        {
+          "at": "2026-12-24T03:42:30.674915+00:00",
           "source_count": 7
         }
       ],
@@ -1474,10 +1630,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T17:27:39.144174+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-23T18:23:18.459416+00:00",
           "source_count": 1
         },
@@ -1520,6 +1672,10 @@
         {
           "at": "2026-12-24T02:47:29.644765+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T03:42:30.674915+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1560,24 +1716,6 @@
       "published_at": "2026-12-23T02:55:23+00:00"
     },
     {
-      "title": "At least 12 people killed in Russian attacks across Ukraine",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWZ3SVNmQUljS2lrNW13ZDl5QndySWJMTWFqdzZHRlJmLWNxbkROSnA1My1YTlVma05rYlB1dVZUcmNoWWpYd2l2M2NldXo5azlzeGpOTHh5cDJYSTk2c2doZklBZ2h5ZExUcGl6ZHRBSW8yaGZrOXJLZDJwZzUwLUNsWkE5LVFqTmEwckR2VG91dkFaV0o3Z3gxVks3eEkwR1puOE1KZFVkQ25Cc2fSAbMBQVVfeXFMTTMzWEVwRElUdlk1Z1FyWlNPQW5ncEZ0dnNnLW1ielZHLXNlZjRWY1NQMkN0dDJsRS1oSlBaYjlnZnFNU2dob21hUWNZNi1nUDc3dUV2bjA1RHRqWHV5SHRLbnBjWHpXS21hM01Td1BHUzVuLVhqMlh0OFZSZERHUjVEMjdicUhMTVhFNUZmWU5uQXBvRHF5TUZZaktJeUpKTTFTSkRCTzNGU0F6YU5CV0haUms?oc=5",
-      "published_at": "2026-12-05T20:35:20+00:00"
-    },
-    {
-      "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
-      "published_at": "2026-12-17T12:30:24+00:00"
-    },
-    {
-      "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5",
-      "published_at": "2026-12-19T08:00:00+00:00"
-    },
-    {
       "title": "Second Google engineer resigns publicly amid AI concerns",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
@@ -1600,6 +1738,30 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQW9UM0ZBRWZaS3MyN0lHWkliVmpRRGJ6TlZlTGg3WktOd1R3bDlBM04xb1lieW1FV3I1cHJ2MTN3SXZQc3N5clJ1V2JFTXJfR2Q3aVhsMmRtQXBwanBic3BhVmZKYkNrS1I4V1JZTmpRalBYS29Ib205TUk3Yi1QMU5pUkxBMTZObkxCVmtvZ3dvNUMtRDM2eEs2M0lWSERXZVZpNzZzNHRQVUVoY2lNckhTTFVNT0hT?oc=5",
       "published_at": "2026-12-15T21:55:02+00:00"
+    },
+    {
+      "title": "At least 12 people killed in Russian attacks across Ukraine",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWZ3SVNmQUljS2lrNW13ZDl5QndySWJMTWFqdzZHRlJmLWNxbkROSnA1My1YTlVma05rYlB1dVZUcmNoWWpYd2l2M2NldXo5azlzeGpOTHh5cDJYSTk2c2doZklBZ2h5ZExUcGl6ZHRBSW8yaGZrOXJLZDJwZzUwLUNsWkE5LVFqTmEwckR2VG91dkFaV0o3Z3gxVks3eEkwR1puOE1KZFVkQ25Cc2fSAbMBQVVfeXFMTTMzWEVwRElUdlk1Z1FyWlNPQW5ncEZ0dnNnLW1ielZHLXNlZjRWY1NQMkN0dDJsRS1oSlBaYjlnZnFNU2dob21hUWNZNi1nUDc3dUV2bjA1RHRqWHV5SHRLbnBjWHpXS21hM01Td1BHUzVuLVhqMlh0OFZSZERHUjVEMjdicUhMTVhFNUZmWU5uQXBvRHF5TUZZaktJeUpKTTFTSkRCTzNGU0F6YU5CV0haUms?oc=5",
+      "published_at": "2026-12-05T20:35:20+00:00"
+    },
+    {
+      "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
+      "published_at": "2026-12-17T12:30:24+00:00"
+    },
+    {
+      "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5",
+      "published_at": "2026-12-19T08:00:00+00:00"
+    },
+    {
+      "title": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMjV3c2RxZVdVcmpaRFNjcHpWZXlERTdTME84V3VsNFB2Q1VTYkY2NTg5QzZCMzVfU1pmbjZGTHBid1B0dFZtLVE4d0FsbnNtZnFLelRhVC1jSldvUFVLSTBVa3BTbW1QZGtfZVBPYUhnVnU4SmNhVDF5Y043c2huRHpZbnVhVG12RHVN?oc=5",
+      "published_at": "2026-12-22T22:14:39+00:00"
     },
     {
       "title": "South Korean parliament impeaches Supreme Court chief justice, intensifying political divide",
@@ -1828,12 +1990,6 @@
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-22T22:17:03+00:00"
-    },
-    {
-      "title": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMjV3c2RxZVdVcmpaRFNjcHpWZXlERTdTME84V3VsNFB2Q1VTYkY2NTg5QzZCMzVfU1pmbjZGTHBid1B0dFZtLVE4d0FsbnNtZnFLelRhVC1jSldvUFVLSTBVa3BTbW1QZGtfZVBPYUhnVnU4SmNhVDF5Y043c2huRHpZbnVhVG12RHVN?oc=5",
-      "published_at": "2026-12-22T22:14:39+00:00"
     },
     {
       "title": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
@@ -4555,6 +4711,15 @@
     }
   ],
   "context_checks": {
+    "4ec8f9cad5a3": {
+      "version": 4,
+      "query": "spacex starlink ukraine",
+      "at": "2026-12-24T03:42:30.674915+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
     "646ab8e427b6": {
       "version": 4,
       "query": "pakistan set join astronaut",
@@ -4572,15 +4737,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "4ec8f9cad5a3": {
-      "version": 4,
-      "query": "spacex acknowledges slowing",
-      "at": "2026-12-24T01:51:06.222660+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
     },
     "9e7255922439": {
       "version": 4,
