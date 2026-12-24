@@ -1,116 +1,105 @@
 {
-  "generated_at": "2026-12-24T08:17:18.275167+00:00",
+  "generated_at": "2026-12-24T08:44:50.396583+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
-      "id": "855d488a5b4f",
-      "title": "Anthropic AI agents could bypass safety controls, report warns",
-      "summary": "Anthropic AI agents could bypass safety controls, report warns BBC",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
-      "category": "Tech",
-      "importance": "Major",
+      "id": "8a198e70d322",
+      "title": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
+      "summary": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine AP News",
+      "image": "",
+      "category": "Europe/UK",
+      "importance": "Critical",
       "background_only": false,
-      "score": 61.2,
-      "published_at": "2026-12-23T23:43:00+00:00",
-      "source_count": 4,
+      "score": 88.3,
+      "published_at": "2026-12-24T08:44:03+00:00",
+      "source_count": 3,
       "reasons": [
         "high-impact event",
-        "frontier AI safety development"
+        "reported fatalities",
+        "mass-casualty attack",
+        "large scale"
       ],
       "sources": [
         {
-          "name": "BBC Technology",
-          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-23T12:36:17+00:00",
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYllYWmo5X19PdFdLZ1BEMndleENNUjdVVzJCVVFGcXVzTjRTYXVWRzlZVWR2eHd1cVNxakdBeHNqSnowNjc4dGJyU1VuQ1VTWUNKSFZDWXdTNVhFVEdONWRXSTYybzhCWGloeDN0bGY4QmozN1ZiLUgtUVFEZHRVUjlKWjRDdVc1cEpsempvakxsZzQzSUZUeUNmdGZfdkRE?oc=5",
+          "published_at": "2026-12-23T21:51:00+00:00",
           "paywalled": false
         },
         {
-          "name": "The Verge",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnVyaU1OX2xld1I5SVFSZzR4djllZF9hVF91djNYYlNqbXNYTXRHbnFYM0VxM0pZM0taeDQ4Q2Z3c3U0V011Nk9YZkt0OUhtSnk3QkFjLTNVOXUyR3NnRGN0TnlselNVUVpiUG9NenhqTEdNZjdNb1Q2dUtYSUhsQW45X1Vnb3dwNGpKVXNJaW5ucmh1WmE3dEhnUXVnMmN2QnpOQ3NYLUE?oc=5",
-          "published_at": "2026-12-23T16:07:21+00:00",
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-24T08:44:03+00:00",
           "paywalled": false
         },
         {
-          "name": "SiliconANGLE",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZTdORlptaTh6MWtBTHBRc08yVTBRVmZzdmdLejBwbG1sZEJxTVA2ckFzUWRoZng3OWdfYmNxbUZmb2F2TGtDYXpwWlp2bzZwUnNSWGRjcExLNWlQWlFWRU83cUQ3N3lLWEt6OGVnbTJPRm16alZtZEV1bHB3UVBHcW9SMXg5ejVkNk9CVE42dzJDTGMwVkNPcU51T2JJcWlLOEZKNmtCRnlBQU9iUnZuN0dn?oc=5",
-          "published_at": "2026-12-23T23:43:00+00:00",
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVkxWOG53Zzg0VmY1WTRTcUxYZjB2OFp0UHk5WjMwN1RVQXdpd3FPTjJmZHFpX3VUS21lNWZ2QmFBMzhiejJhNVVYYmozejN3U0RJVk9HQ1FGMll1aTQxYzd1X2hHdlowWU5rYk1Xck5mWmpreUNHbEhkcV9IejRob1d2eFUycUN1Tmt5NjBmdXUxNmN4aEJVOE9EdHhrUVVaUktGNHJCMGZuZU1aUm1PZ3Vn0gG3AUFVX3lxTE14VUMwdDRteVhIUmdtWUtwQmhqaHZqb2VuRjhsd2dkZEp6enFsOTVYOWF5cmFkRFNTSlhrUUFxNHl2czkxNk9pek50LVR5M1ByTUFoLTNsVzg5SWc0T3h4MjE4cDZNVHJwejdTMnhZWktYQ3FkWmQzWTFULVFzWmZiX1VHRGQ2VGpvY2xCcnN5cHNmQTFaVklEckRkMVNFSlFYNV96TDBoZWdSMXZfcExXQ09keURBbw?oc=5",
+          "published_at": "2026-12-24T05:52:39+00:00",
           "paywalled": false
-        },
-        {
-          "name": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUXN3RnVwZ08tVC1nXzdFQ2phQ2IwYmloZlpiMkRWY0xkTk1PcHYxbWxoMnhrMHcwUEMtaVoyRzRVSnZkLW02OXdoMDB2bUVOTkR6YXI3aUJHWm5PakcxZmVHWjBNOXZSMW1la0xJbVZJRko2UkhGd0ZBQ1FjUWp0TWFXNC0?oc=5",
-          "published_at": "2026-12-22T19:00:15+00:00",
-          "paywalled": true
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mdjBVOXotWEctNkV4VWtDcFJveTZyUGhQZmhOeUMxOEpEMlFhWmNfdy1TdXBwZGNwbUVPNU1ya2xUaklMa2lKWkdUcHZuMTVwMjJESkphQnlsRVk?oc=5",
-      "first_reported_at": "2026-12-23T16:07:21+00:00",
-      "update_count": 6,
-      "updated": false,
+      "lead_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYllYWmo5X19PdFdLZ1BEMndleENNUjdVVzJCVVFGcXVzTjRTYXVWRzlZVWR2eHd1cVNxakdBeHNqSnowNjc4dGJyU1VuQ1VTWUNKSFZDWXdTNVhFVEdONWRXSTYybzhCWGloeDN0bGY4QmozN1ZiLUgtUVFEZHRVUjlKWjRDdVc1cEpsempvakxsZzQzSUZUeUNmdGZfdkRE?oc=5",
+      "first_reported_at": "2026-12-23T10:15:38+00:00",
+      "update_count": 19,
+      "updated": true,
       "coverage_history": [
-        {
-          "at": "2026-12-23T22:27:20.856142+00:00",
-          "source_count": 4
-        },
         {
           "at": "2026-12-23T23:22:15.408963+00:00",
           "source_count": 4
         },
         {
           "at": "2026-12-24T00:17:17.295868+00:00",
-          "source_count": 4
+          "source_count": 3
         },
         {
           "at": "2026-12-24T01:12:17.652960+00:00",
-          "source_count": 5
+          "source_count": 4
         },
         {
           "at": "2026-12-24T01:51:06.222660+00:00",
-          "source_count": 5
+          "source_count": 3
         },
         {
           "at": "2026-12-24T02:47:29.644765+00:00",
-          "source_count": 5
+          "source_count": 3
         },
         {
           "at": "2026-12-24T03:42:30.674915+00:00",
-          "source_count": 5
+          "source_count": 3
         },
         {
           "at": "2026-12-24T04:37:19.148572+00:00",
-          "source_count": 5
+          "source_count": 3
         },
         {
           "at": "2026-12-24T05:32:13.157333+00:00",
-          "source_count": 5
+          "source_count": 3
         },
         {
           "at": "2026-12-24T06:27:39.105709+00:00",
-          "source_count": 5
+          "source_count": 2
         },
         {
           "at": "2026-12-24T07:22:06.778019+00:00",
-          "source_count": 4
+          "source_count": 2
         },
         {
           "at": "2026-12-24T08:17:18.275167+00:00",
-          "source_count": 4
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-24T08:44:50.396583+00:00",
+          "source_count": 3
         }
       ],
       "context": {
-        "earlier_reporting": [
-          {
-            "title": "Anthropic’s safety controls cannot stop rogue AI, report finds",
-            "source": "Al Jazeera",
-            "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
-            "published_at": "2026-12-23T02:55:23+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-23T02:55:23+00:00",
-        "search_query": "anthropic ai safety",
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "russian christmas ukraine ceasefire",
         "search_days": 730,
-        "searched_days": 730,
-        "search_status": "matched"
+        "searched_days": 30,
+        "search_status": "searched"
       }
     },
     {
@@ -133,7 +122,7 @@
         {
           "name": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTkpSa3ZfSndLejktNDd0YVR6dE14SWFLdU9yN2pHdTVGSXRtY25TV0V3N3AzUGZMdXloTE94b1B1eXdpeDVFMEcyZDhmQUtjWkNrZnB4V0pLVk9MUndJQnBCa0lqVDVDWWNWQ25hNGlWbk13WEJSeDBNc3V1eVFoWm55YUNBb3Y1NlhacHJ5dV9URkhWUTlMclVZMTJ1UHd4RHN6cXZLcmd4dll0WGxKeVNuZDJ1c3pxZm5HRUZ3?oc=5",
-          "published_at": "2026-12-22T00:44:11+00:00",
+          "published_at": "2026-12-22T00:27:00+00:00",
           "paywalled": false
         },
         {
@@ -148,10 +137,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-23T22:27:20.856142+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-12-23T23:22:15.408963+00:00",
           "source_count": 2
@@ -195,6 +180,10 @@
         {
           "at": "2026-12-24T08:17:18.275167+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-24T08:44:50.396583+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -204,6 +193,110 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
+      }
+    },
+    {
+      "id": "2f757d11e964",
+      "title": "US and China extend trade truce by 6 months",
+      "summary": "Washington and Beijing agree to extend pause in US-China trade war to July 10, 2027.",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 57.1,
+      "published_at": "2026-12-24T07:46:59+00:00",
+      "source_count": 6,
+      "reasons": [
+        "high-impact event",
+        "6 trusted sources",
+        "broad recent coverage"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+          "published_at": "2026-12-24T07:46:59+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5",
+          "published_at": "2026-12-24T05:05:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcV91OW9PLWMyN3NkRWtnR1k0eUpBN3h6YkV4U1B1MDdCMXBtNW0tczYtYTR5eVJUd0xKLUJlUWlZaDR1RENoZ2YtWDNuRTNQQkpaaGVCdHpVXzlhTjl5dmNlZXdYbzhweEIzVFpia0JmNl9DSlphMkVMNFBWb204MmViR3pMdkE0aWlwRTA4Q3lnTkd5TDRyV1dJaG9Pck1ld1lYQlA1clpoSDVv?oc=5",
+          "published_at": "2026-12-24T04:45:00+00:00",
+          "paywalled": true
+        },
+        {
+          "name": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZUNrTVNfbVBTRzk4dE9ueEFmMnhMQS1IdERYbmJfUWFjOWIzeV9qbG9Rak5LV244VktQUnVpY2lJOGU1TG43TzU2YUhOUWlReWYyN2U0RTgySjZrX1NySjVIZEFzS1VkdHowSjVXeXNTVmVwZ0F1SlNoSms5TklwX2ZrZGY?oc=5",
+          "published_at": "2026-12-23T21:04:43+00:00",
+          "paywalled": true
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-24T04:50:47+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+          "published_at": "2026-12-24T00:30:20+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+      "first_reported_at": "2026-12-24T07:46:59+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-24T08:44:50.396583+00:00",
+          "source_count": 6
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Trump says US will extend trade truce with China",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
+            "published_at": "2026-12-10T08:00:00+00:00"
+          },
+          {
+            "title": "Donald Trump says US and China will extend trade truce",
+            "source": "Financial Times",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYk1tRElOUlpkWEljYVltUF8ycENWcnhsNzB3Mnlod0hvd3k3TTRFNE92a2puMkdMb05WY1BWdk9IckYxMmd1WHdWY29xZ3BUVWpUMzBsYi1rZlJRdnFkdmwyR2lzbWJhVnBPRGFsbmVKQ0t2cGxFMzNPV0xfVWRiYXEzcHM?oc=5",
+            "published_at": "2026-12-10T08:00:00+00:00"
+          },
+          {
+            "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5",
+            "published_at": "2026-12-10T08:00:00+00:00"
+          },
+          {
+            "title": "US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd3hHRDVDamxwdDRRWDNhME5lSmtiN1A0Q0lfeTNXOE10bF80V09kWTJBWjdxNzNmVXktNU9NWkczUTJsc1M0a2lzSjV1QUZ0dkt2dWY5RE81UDNzNzVHZVdpQ2M4bFBlU3RBVXRxY2w0UEhycU01S1I4N1lScjRrUHRsOUFFYWRub2pMR0twRmhtRVoxOHJKQmxkMldzRjBoRFd2aWlXNWlVTlo1Mjk3NDZJZFpKM2JXbFNKZnZZRQ?oc=5",
+            "published_at": "2026-12-15T08:00:00+00:00"
+          },
+          {
+            "title": "G20 leaders diverge from Trump, US and China discuss trade",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
+            "published_at": "2026-12-16T18:30:45+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-10T08:00:00+00:00",
+        "search_query": "us china extend",
+        "search_days": 730,
+        "searched_days": null,
+        "search_status": "matched"
       }
     },
     {
@@ -261,12 +354,114 @@
         {
           "at": "2026-12-24T08:17:18.275167+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T08:44:50.396583+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "ai watchdog warns safety",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "855d488a5b4f",
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "summary": "Anthropic’s AI models could get better at evading oversight, safety researchers warn The Verge",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
+      "category": "Tech",
+      "importance": "Major",
+      "background_only": false,
+      "score": 56.1,
+      "published_at": "2026-12-23T23:43:00+00:00",
+      "source_count": 3,
+      "reasons": [
+        "high-impact event",
+        "frontier AI safety development"
+      ],
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnVyaU1OX2xld1I5SVFSZzR4djllZF9hVF91djNYYlNqbXNYTXRHbnFYM0VxM0pZM0taeDQ4Q2Z3c3U0V011Nk9YZkt0OUhtSnk3QkFjLTNVOXUyR3NnRGN0TnlselNVUVpiUG9NenhqTEdNZjdNb1Q2dUtYSUhsQW45X1Vnb3dwNGpKVXNJaW5ucmh1WmE3dEhnUXVnMmN2QnpOQ3NYLUE?oc=5",
+          "published_at": "2026-12-23T16:07:21+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "SiliconANGLE",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZTdORlptaTh6MWtBTHBRc08yVTBRVmZzdmdLejBwbG1sZEJxTVA2ckFzUWRoZng3OWdfYmNxbUZmb2F2TGtDYXpwWlp2bzZwUnNSWGRjcExLNWlQWlFWRU83cUQ3N3lLWEt6OGVnbTJPRm16alZtZEV1bHB3UVBHcW9SMXg5ejVkNk9CVE42dzJDTGMwVkNPcU51T2JJcWlLOEZKNmtCRnlBQU9iUnZuN0dn?oc=5",
+          "published_at": "2026-12-23T23:43:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-23T12:36:17+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnVyaU1OX2xld1I5SVFSZzR4djllZF9hVF91djNYYlNqbXNYTXRHbnFYM0VxM0pZM0taeDQ4Q2Z3c3U0V011Nk9YZkt0OUhtSnk3QkFjLTNVOXUyR3NnRGN0TnlselNVUVpiUG9NenhqTEdNZjdNb1Q2dUtYSUhsQW45X1Vnb3dwNGpKVXNJaW5ucmh1WmE3dEhnUXVnMmN2QnpOQ3NYLUE?oc=5",
+      "first_reported_at": "2026-12-23T16:07:21+00:00",
+      "update_count": 7,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-12-23T23:22:15.408963+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-24T00:17:17.295868+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-24T01:12:17.652960+00:00",
+          "source_count": 5
+        },
+        {
+          "at": "2026-12-24T01:51:06.222660+00:00",
+          "source_count": 5
+        },
+        {
+          "at": "2026-12-24T02:47:29.644765+00:00",
+          "source_count": 5
+        },
+        {
+          "at": "2026-12-24T03:42:30.674915+00:00",
+          "source_count": 5
+        },
+        {
+          "at": "2026-12-24T04:37:19.148572+00:00",
+          "source_count": 5
+        },
+        {
+          "at": "2026-12-24T05:32:13.157333+00:00",
+          "source_count": 5
+        },
+        {
+          "at": "2026-12-24T06:27:39.105709+00:00",
+          "source_count": 5
+        },
+        {
+          "at": "2026-12-24T07:22:06.778019+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-24T08:17:18.275167+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-24T08:44:50.396583+00:00",
+          "source_count": 3
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "anthropic ai safety",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -301,10 +496,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T22:27:20.856142+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-23T23:22:15.408963+00:00",
           "source_count": 3
         },
@@ -347,6 +538,10 @@
         {
           "at": "2026-12-24T08:17:18.275167+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T08:44:50.396583+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -356,6 +551,100 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
+      }
+    },
+    {
+      "id": "ff1026faf5cb",
+      "title": "Imperial Brands board ‘minded’ to back £30bn takeover bid",
+      "summary": "Imperial Brands board ‘minded’ to back £30bn takeover bid Financial Times",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 53.9,
+      "published_at": "2026-12-24T08:23:01+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "major transaction",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOWlab1VGMFBPUzJNVDFoTmJ6QU1GSndDNWZROG5PSFF5bzRSV2NxeDZ5Q2lrbGlweGt5MEZ3dE9lbzdMOFVYSC1QV1pXZzNORFpjVVp2Mjc0NG05cnpORTh5RWUteUtmNDZsX2NIQ2JoSFRpamFXaVpFOHZGeU5CRGwzVEo?oc=5",
+          "published_at": "2026-12-24T07:18:54+00:00",
+          "paywalled": true
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYmxQZHRjZEJzTGs2dVpZTHlySXZrZ3JYalFOV2dXcEFYVVVTUDZSNFZKZkpXVlllRTNGdUY4R1pQbHB1NV9FdXhpQW4yYkFmaVVmaTVCcU56bGliejV3N25ldlMyMlN2azlXYlJOOEtPc19rMVY5X2owbTljcjV5R0dSOUlzV2t2ejl4VWppamtqLUdXVzJhLW5RODJ2V3pER19IWWZXME5rWjA0emd5eUpIUjdqWkFvVUZhbWZUaldVLThfTWc?oc=5",
+          "published_at": "2026-12-24T08:09:27+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOWlab1VGMFBPUzJNVDFoTmJ6QU1GSndDNWZROG5PSFF5bzRSV2NxeDZ5Q2lrbGlweGt5MEZ3dE9lbzdMOFVYSC1QV1pXZzNORFpjVVp2Mjc0NG05cnpORTh5RWUteUtmNDZsX2NIQ2JoSFRpamFXaVpFOHZGeU5CRGwzVEo?oc=5",
+      "first_reported_at": "2026-12-24T07:07:43+00:00",
+      "update_count": 2,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-12-24T07:22:06.778019+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-24T08:17:18.275167+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-24T08:44:50.396583+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Altria, Japan Tobacco plan joint takeover bid for UK's Imperial Brands, Nikkei Asia reports",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcFNseGRmWnoyZjBIaWFnZkhUdG5BZVBXOHM5VnNRZlhRdVl5TUFjcF8tMDY5Q0JQbjhraDllR0xrbkt5LXNpVU5aSEZyTzF1VHVNUmVHMzBkZndFQjdibW9hbVBVQy1GekJPUVFDSzJwcjV4RU85ZU42dVVOYmZvUVBVOGppNWVLbkpRUzkwTnBFa1FtaVM1WExZSDBJbHhRSV9jVU5XSmp4TWM0N0ptRVUxTGhSbVpkRlo4eUFKYUltdjVNa1RWRG9Zcmc?oc=5",
+            "published_at": "2026-12-11T13:02:33+00:00"
+          },
+          {
+            "title": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQW9UM0ZBRWZaS3MyN0lHWkliVmpRRGJ6TlZlTGg3WktOd1R3bDlBM04xb1lieW1FV3I1cHJ2MTN3SXZQc3N5clJ1V2JFTXJfR2Q3aVhsMmRtQXBwanBic3BhVmZKYkNrS1I4V1JZTmpRalBYS29Ib205TUk3Yi1QMU5pUkxBMTZObkxCVmtvZ3dvNUMtRDM2eEs2M0lWSERXZVZpNzZzNHRQVUVoY2lNckhTTFVNT0hT?oc=5",
+            "published_at": "2026-12-15T21:55:02+00:00"
+          },
+          {
+            "title": "Imperial Brands receives new £28.5bn takeover offer",
+            "source": "Financial Times",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUmtRaGVjbUFVX0VMN2MyRzdxS3VEaGZHVHlpNjJRLTVRSG55OHJ4bVVvTWlUR01HTEM1MlVkS19FeFVNQ29Bb21hSUxZQ0VJQUxqMUR3VnA4U1FlTUx6YnZRX0stVzRGSnJJOUJ2cXYzMTcwXzctQ2JMb3p4YkJxN0drNEo?oc=5",
+            "published_at": "2026-12-16T16:20:05+00:00"
+          },
+          {
+            "title": "Imperial Brands rejects latest $37 billion takeover bid",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRm9LRS1oR1paam1wNDZPRTNCWVFNdjJiamZvRTFWUHg0SmZjbzR2T1hzdEgwbjNKcTNsMGhhYjFlRndGVVZveWVCWU43d2pLRjhCNXN4ZzVvbGJwY2ltS3hkTDNEZVdSaU5ZZ3Q5LS1qX3dNNGI3YWRjRko3Ql9tYkR5S1hVU2s2dDFCYy1VUmJETFl6RUlycXBQUHBrZUd4SVlyaVhoc2Y4bjBoS21TUS03dm9OZDAtSV9OV2Z4NC1uWXl6U1BCem54dw?oc=5",
+            "published_at": "2026-12-17T17:18:59+00:00"
+          },
+          {
+            "title": "Imperial Brands rejects new £29bn takeover proposal",
+            "source": "Financial Times",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOVRDTjNMSWFEWVJ4cHdxVlJFbnRlSkt2c0QtblRaaVhrQnNXYXllaU93YnMwdGswdHdKWDF4aFhROU50UGFiQ3ZaYkdwcDJNRzBHNDNjVW5vNkQ3SkxBTjVEdm0zTHBmQ1RNN1NDMGpJR216U09KRGpFUnRYQV80WDlteTY?oc=5",
+            "published_at": "2026-12-21T07:50:02+00:00"
+          },
+          {
+            "title": "Imperial Brands considers sweetened $38 billion takeover bid",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREtKNVpsOEZVMjdvTUpvZDU5cEFoY3lROHVaVGhZa01WTzB1VkZrNUJvOHViNkZOYVd1eGhrbHE4Vzk5MFJPM3JSVUhnZHZhMndBZi10T1BWSk0wd0wtUGhsN3ljRTNxemN2aXBfRVlUMEJ5bTNkTXVrczVyMVdyWjVCUGJEc21KM0VWS0NlWjZLV2ZyQ1N1NlNPY0YtY1FWalhwVFZmc1ZfVG9IT3Mtc3IyVklNZnlKRmlwTHZHZVpDUQ?oc=5",
+            "published_at": "2026-12-21T13:27:04+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-11T13:02:33+00:00",
+        "search_query": "imperial brands takeover",
+        "search_days": 730,
+        "searched_days": null,
+        "search_status": "matched"
       }
     },
     {
@@ -387,10 +676,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T22:27:20.856142+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-23T23:22:15.408963+00:00",
           "source_count": 1
         },
@@ -432,6 +717,10 @@
         },
         {
           "at": "2026-12-24T08:17:18.275167+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T08:44:50.396583+00:00",
           "source_count": 1
         }
       ],
@@ -491,6 +780,10 @@
         {
           "at": "2026-12-24T08:17:18.275167+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T08:44:50.396583+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -540,6 +833,10 @@
         {
           "at": "2026-12-24T08:17:18.275167+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T08:44:50.396583+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -580,10 +877,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T22:27:20.856142+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-23T23:22:15.408963+00:00",
           "source_count": 1
         },
@@ -625,6 +918,10 @@
         },
         {
           "at": "2026-12-24T08:17:18.275167+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T08:44:50.396583+00:00",
           "source_count": 1
         }
       ],
@@ -645,115 +942,45 @@
       }
     },
     {
-      "id": "8a198e70d322",
-      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-      "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg",
+      "id": "51d93f2ea104",
+      "title": "Procurement of SAMP/T NG air defense systems for Ukraine: parliament ratifies framework agreement",
+      "summary": "Procurement of SAMP/T NG air defense systems for Ukraine: parliament ratifies framework agreement Цензор.НЕТ",
+      "image": "",
       "category": "Europe/UK",
       "importance": "Major",
       "background_only": false,
-      "score": 49.7,
-      "published_at": "2026-12-24T07:48:00+00:00",
-      "source_count": 2,
+      "score": 52.1,
+      "published_at": "2026-12-22T14:56:00+00:00",
+      "source_count": 1,
       "reasons": [
         "high-impact event",
-        "large scale",
-        "2 trusted sources"
+        "defence industrial agreement"
       ],
       "sources": [
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-24T07:48:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVkxWOG53Zzg0VmY1WTRTcUxYZjB2OFp0UHk5WjMwN1RVQXdpd3FPTjJmZHFpX3VUS21lNWZ2QmFBMzhiejJhNVVYYmozejN3U0RJVk9HQ1FGMll1aTQxYzd1X2hHdlowWU5rYk1Xck5mWmpreUNHbEhkcV9IejRob1d2eFUycUN1Tmt5NjBmdXUxNmN4aEJVOE9EdHhrUVVaUktGNHJCMGZuZU1aUm1PZ3Vn0gG3AUFVX3lxTE14VUMwdDRteVhIUmdtWUtwQmhqaHZqb2VuRjhsd2dkZEp6enFsOTVYOWF5cmFkRFNTSlhrUUFxNHl2czkxNk9pek50LVR5M1ByTUFoLTNsVzg5SWc0T3h4MjE4cDZNVHJwejdTMnhZWktYQ3FkWmQzWTFULVFzWmZiX1VHRGQ2VGpvY2xCcnN5cHNmQTFaVklEckRkMVNFSlFYNV96TDBoZWdSMXZfcExXQ09keURBbw?oc=5",
-          "published_at": "2026-12-24T05:48:45+00:00",
+          "name": "Цензор.НЕТ",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUENsQmxWWkxKa2V5LTRFMUpiYlIzRjgwc2xYdzVHeWpqVkdYTWpzbDkzSFdWVjVadk5WMTBzYWk3RktIbmJOX1BKSERwaFdYVTNGeXRhbjhQYXJtS0JYeGc4ZEI4S2R3RTRKd0g2Q3VMRWR4eUpnUHNqVnYwY2IyYkFteWlwR0RCOFp3dUwyMklxVkFmZ2ZPcE54QlJ2MWZISUlkZE5Xa1ZhNVByQmFuUVdGTVFVRjNyYUxwNVoxV2ZfaERiQ1lLVUdINA?oc=5",
+          "published_at": "2026-12-22T14:56:00+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-      "first_reported_at": "2026-12-23T10:15:38+00:00",
-      "update_count": 18,
-      "updated": true,
+      "lead_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUENsQmxWWkxKa2V5LTRFMUpiYlIzRjgwc2xYdzVHeWpqVkdYTWpzbDkzSFdWVjVadk5WMTBzYWk3RktIbmJOX1BKSERwaFdYVTNGeXRhbjhQYXJtS0JYeGc4ZEI4S2R3RTRKd0g2Q3VMRWR4eUpnUHNqVnYwY2IyYkFteWlwR0RCOFp3dUwyMklxVkFmZ2ZPcE54QlJ2MWZISUlkZE5Xa1ZhNVByQmFuUVdGTVFVRjNyYUxwNVoxV2ZfaERiQ1lLVUdINA?oc=5",
+      "first_reported_at": "2026-12-22T14:56:00+00:00",
+      "update_count": 0,
+      "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T22:27:20.856142+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-23T23:22:15.408963+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-24T00:17:17.295868+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-24T01:12:17.652960+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-24T01:51:06.222660+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-24T02:47:29.644765+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-24T03:42:30.674915+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-24T04:37:19.148572+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-24T05:32:13.157333+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-24T06:27:39.105709+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-24T07:22:06.778019+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-24T08:17:18.275167+00:00",
-          "source_count": 2
+          "at": "2026-12-24T08:44:50.396583+00:00",
+          "source_count": 1
         }
       ],
       "context": {
-        "earlier_reporting": [
-          {
-            "title": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTEZxcS0yaE4wN0FGZ3d0YWxHYnU1c2pGWjlWVzJkLWxhZWQxNlduVC1RZEJCSnZMWG42OW05b09DaXNQaU5rdXZhZTlGZDZTcWFUanE1WHM5Ymh5X2Z1aGJ4RE02OXlIc1FvM0Z2U0VheHY2dk94aklpNFpCVnFHa2FMeWZoUWhjamhyNUktUjVnLS13eHVhWFhQNE1CdTk4RFYwdHViTElSQzc4X0xCU3c3WVkwQ3prUG1MclpwUDNSdFdkRVE?oc=5",
-            "published_at": "2026-12-14T18:50:27+00:00"
-          },
-          {
-            "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NT0JGOGQwWk9vWVk4S3RWNmJnempiUFFNOXVjdkpEWTBGdU04c0l1Q1pkZHFnY2pZWmI2Wnc1TlNBR1ZsS3JXXzZJeG96bUJJV0tERXJTaE5JRlU?oc=5",
-            "published_at": "2026-12-22T21:32:03+00:00"
-          },
-          {
-            "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeTNwWkFpYnhubTJ2bEUxSVZxdVoyNjE4NGhiQy1LdFpRT3VHYm5wQk1VUXcxbUpCMFNSNnMwSEtvdDdrdkRFdE1RWDFOLU5LZVZaa0lxTTRNLW16dDJEYzZyVm1IY25CRllnMnFYRjZtMlg4ang1aG52LVpBNEt1OHk3Yy1IWWtmZXF3Vks2OEM1R05wSTJxNEhkYm9UNjhWRUxRVXloT1VKa0RnQ0hHYtIBtgFBVV95cUxOTnFaMXowOVk1YjFwTXVqU09QSFFqOEIzSUViNEdTOG9yYXk5Unk2OHhNZWZKTk13YzNXSldKdWNlNXJoVUNBSDdkM2J2dE1IX19NVXpkYWVtMW54Tkp0WWhUcGQ2MmxqcWc4V0Vpb3FyMFVzUXgzS2lOZ1gtWkZWcVhHaXJJajE3UnljOFNiRzBqR1RrakViXzJEQjFxMk5TdXZjRjR2ZmdGQ09BRW5jbVR2ZXV4UQ?oc=5",
-            "published_at": "2026-12-23T11:09:31+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-14T18:50:27+00:00",
-        "search_query": "christmas ukraine russia ceasefire",
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "procurement samp ng framework",
         "search_days": 730,
-        "searched_days": 30,
-        "search_status": "matched"
+        "searched_days": 730,
+        "search_status": "searched"
       }
     },
     {
@@ -803,10 +1030,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T22:27:20.856142+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-23T23:22:15.408963+00:00",
           "source_count": 1
         },
@@ -848,6 +1071,10 @@
         },
         {
           "at": "2026-12-24T08:17:18.275167+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-24T08:44:50.396583+00:00",
           "source_count": 4
         }
       ],
@@ -889,10 +1116,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T22:27:20.856142+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-23T23:22:15.408963+00:00",
           "source_count": 2
         },
@@ -934,6 +1157,10 @@
         },
         {
           "at": "2026-12-24T08:17:18.275167+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T08:44:50.396583+00:00",
           "source_count": 1
         }
       ],
@@ -975,10 +1202,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T22:27:20.856142+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-23T23:22:15.408963+00:00",
           "source_count": 1
         },
@@ -1021,6 +1244,10 @@
         {
           "at": "2026-12-24T08:17:18.275167+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T08:44:50.396583+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1030,165 +1257,6 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
-      }
-    },
-    {
-      "id": "ff1026faf5cb",
-      "title": "Imperial Brands board ‘minded’ to back £30bn takeover bid",
-      "summary": "Imperial Brands board ‘minded’ to back £30bn takeover bid Financial Times",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 47.9,
-      "published_at": "2026-12-24T07:33:02+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "major transaction",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOWlab1VGMFBPUzJNVDFoTmJ6QU1GSndDNWZROG5PSFF5bzRSV2NxeDZ5Q2lrbGlweGt5MEZ3dE9lbzdMOFVYSC1QV1pXZzNORFpjVVp2Mjc0NG05cnpORTh5RWUteUtmNDZsX2NIQ2JoSFRpamFXaVpFOHZGeU5CRGwzVEo?oc=5",
-          "published_at": "2026-12-24T07:18:54+00:00",
-          "paywalled": true
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaUszMHprQ0VsMVFpbzZiOGRTSFNoS1FocGlBV1FUOXVmSE1DS09VYk0yWjhxQ3pNelZTZ0ROaUdmbXdtR3ZvczJwRDZSMWg0bi1kamVQMkU2R0FSTUwtMGxfTzBlZ3M0NDRvYkZaVnNXc2FtdVRSQjZxUFpOSzBGaUhWV1M4eW5vdE9EcVFWQW9DaEJuNjd4c0dZZUNkRnZQSWNFTnpCYnNGenRaSmcyTVFVcUJGZlFhQjRoTXUtSQ?oc=5",
-          "published_at": "2026-12-23T17:19:48+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOWlab1VGMFBPUzJNVDFoTmJ6QU1GSndDNWZROG5PSFF5bzRSV2NxeDZ5Q2lrbGlweGt5MEZ3dE9lbzdMOFVYSC1QV1pXZzNORFpjVVp2Mjc0NG05cnpORTh5RWUteUtmNDZsX2NIQ2JoSFRpamFXaVpFOHZGeU5CRGwzVEo?oc=5",
-      "first_reported_at": "2026-12-24T07:07:43+00:00",
-      "update_count": 1,
-      "updated": true,
-      "coverage_history": [
-        {
-          "at": "2026-12-24T07:22:06.778019+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-24T08:17:18.275167+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Altria, Japan Tobacco plan joint takeover bid for UK's Imperial Brands, Nikkei Asia reports",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcFNseGRmWnoyZjBIaWFnZkhUdG5BZVBXOHM5VnNRZlhRdVl5TUFjcF8tMDY5Q0JQbjhraDllR0xrbkt5LXNpVU5aSEZyTzF1VHVNUmVHMzBkZndFQjdibW9hbVBVQy1GekJPUVFDSzJwcjV4RU85ZU42dVVOYmZvUVBVOGppNWVLbkpRUzkwTnBFa1FtaVM1WExZSDBJbHhRSV9jVU5XSmp4TWM0N0ptRVUxTGhSbVpkRlo4eUFKYUltdjVNa1RWRG9Zcmc?oc=5",
-            "published_at": "2026-12-11T13:02:33+00:00"
-          },
-          {
-            "title": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQW9UM0ZBRWZaS3MyN0lHWkliVmpRRGJ6TlZlTGg3WktOd1R3bDlBM04xb1lieW1FV3I1cHJ2MTN3SXZQc3N5clJ1V2JFTXJfR2Q3aVhsMmRtQXBwanBic3BhVmZKYkNrS1I4V1JZTmpRalBYS29Ib205TUk3Yi1QMU5pUkxBMTZObkxCVmtvZ3dvNUMtRDM2eEs2M0lWSERXZVZpNzZzNHRQVUVoY2lNckhTTFVNT0hT?oc=5",
-            "published_at": "2026-12-15T21:55:02+00:00"
-          },
-          {
-            "title": "Imperial Brands receives new £28.5bn takeover offer",
-            "source": "Financial Times",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUmtRaGVjbUFVX0VMN2MyRzdxS3VEaGZHVHlpNjJRLTVRSG55OHJ4bVVvTWlUR01HTEM1MlVkS19FeFVNQ29Bb21hSUxZQ0VJQUxqMUR3VnA4U1FlTUx6YnZRX0stVzRGSnJJOUJ2cXYzMTcwXzctQ2JMb3p4YkJxN0drNEo?oc=5",
-            "published_at": "2026-12-16T16:20:05+00:00"
-          },
-          {
-            "title": "Imperial Brands rejects latest $37 billion takeover bid",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRm9LRS1oR1paam1wNDZPRTNCWVFNdjJiamZvRTFWUHg0SmZjbzR2T1hzdEgwbjNKcTNsMGhhYjFlRndGVVZveWVCWU43d2pLRjhCNXN4ZzVvbGJwY2ltS3hkTDNEZVdSaU5ZZ3Q5LS1qX3dNNGI3YWRjRko3Ql9tYkR5S1hVU2s2dDFCYy1VUmJETFl6RUlycXBQUHBrZUd4SVlyaVhoc2Y4bjBoS21TUS03dm9OZDAtSV9OV2Z4NC1uWXl6U1BCem54dw?oc=5",
-            "published_at": "2026-12-17T17:18:59+00:00"
-          },
-          {
-            "title": "Imperial Brands rejects new £29bn takeover proposal",
-            "source": "Financial Times",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOVRDTjNMSWFEWVJ4cHdxVlJFbnRlSkt2c0QtblRaaVhrQnNXYXllaU93YnMwdGswdHdKWDF4aFhROU50UGFiQ3ZaYkdwcDJNRzBHNDNjVW5vNkQ3SkxBTjVEdm0zTHBmQ1RNN1NDMGpJR216U09KRGpFUnRYQV80WDlteTY?oc=5",
-            "published_at": "2026-12-21T07:50:02+00:00"
-          },
-          {
-            "title": "Imperial Brands considers sweetened $38 billion takeover bid",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREtKNVpsOEZVMjdvTUpvZDU5cEFoY3lROHVaVGhZa01WTzB1VkZrNUJvOHViNkZOYVd1eGhrbHE4Vzk5MFJPM3JSVUhnZHZhMndBZi10T1BWSk0wd0wtUGhsN3ljRTNxemN2aXBfRVlUMEJ5bTNkTXVrczVyMVdyWjVCUGJEc21KM0VWS0NlWjZLV2ZyQ1N1NlNPY0YtY1FWalhwVFZmc1ZfVG9IT3Mtc3IyVklNZnlKRmlwTHZHZVpDUQ?oc=5",
-            "published_at": "2026-12-21T13:27:04+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-11T13:02:33+00:00",
-        "search_query": "imperial brands takeover",
-        "search_days": 730,
-        "searched_days": null,
-        "search_status": "matched"
-      }
-    },
-    {
-      "id": "eda4aacf0561",
-      "title": "NBA Awards Las Vegas Expansion Franchise in $13 Billion Deal",
-      "summary": "NBA Awards Las Vegas Expansion Franchise in $13 Billion Deal Law Commentary",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 46.7,
-      "published_at": "2026-12-23T15:48:00+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event",
-        "major transaction"
-      ],
-      "sources": [
-        {
-          "name": "Law Commentary",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNamN6bjJqQm9GaGNGYUNvN1VUSGo4VlF2bE1Sam1fMTNSek9uWkh5TmVFTE5aQ2NzNFNQS1JXWXFtSWZKcHFlWUZOR3VpRjlqdWRGbmlkUHRCRE1SdkZLSmpSc3R6X1MxMWtxYVVOMTVsY2cyZkdUZHNlVEh5X1l2T2xfc1k3OERweDdxTlozTXVvUQ?oc=5",
-          "published_at": "2026-12-23T15:48:00+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNamN6bjJqQm9GaGNGYUNvN1VUSGo4VlF2bE1Sam1fMTNSek9uWkh5TmVFTE5aQ2NzNFNQS1JXWXFtSWZKcHFlWUZOR3VpRjlqdWRGbmlkUHRCRE1SdkZLSmpSc3R6X1MxMWtxYVVOMTVsY2cyZkdUZHNlVEh5X1l2T2xfc1k3OERweDdxTlozTXVvUQ?oc=5",
-      "first_reported_at": "2026-12-24T00:12:29+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-24T03:42:30.674915+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-24T04:37:19.148572+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-24T05:32:13.157333+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-24T06:27:39.105709+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-24T07:22:06.778019+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-24T08:17:18.275167+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMjV3c2RxZVdVcmpaRFNjcHpWZXlERTdTME84V3VsNFB2Q1VTYkY2NTg5QzZCMzVfU1pmbjZGTHBid1B0dFZtLVE4d0FsbnNtZnFLelRhVC1jSldvUFVLSTBVa3BTbW1QZGtfZVBPYUhnVnU4SmNhVDF5Y043c2huRHpZbnVhVG12RHVN?oc=5",
-            "published_at": "2026-12-22T22:14:39+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-22T22:14:39+00:00",
-        "search_query": "nba awards las",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "matched"
       }
     },
     {
@@ -1220,10 +1288,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T22:27:20.856142+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-23T23:22:15.408963+00:00",
           "source_count": 1
         },
@@ -1265,6 +1329,10 @@
         },
         {
           "at": "2026-12-24T08:17:18.275167+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T08:44:50.396583+00:00",
           "source_count": 1
         }
       ],
@@ -1319,6 +1387,10 @@
         {
           "at": "2026-12-24T08:17:18.275167+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T08:44:50.396583+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1367,6 +1439,10 @@
         {
           "at": "2026-12-24T08:17:18.275167+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-24T08:44:50.396583+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1407,6 +1483,10 @@
       "coverage_history": [
         {
           "at": "2026-12-24T08:17:18.275167+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T08:44:50.396583+00:00",
           "source_count": 1
         }
       ],
@@ -1454,10 +1534,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T22:27:20.856142+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-23T23:22:15.408963+00:00",
           "source_count": 3
         },
@@ -1499,6 +1575,10 @@
         },
         {
           "at": "2026-12-24T08:17:18.275167+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-24T08:44:50.396583+00:00",
           "source_count": 2
         }
       ],
@@ -1565,10 +1645,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T22:27:20.856142+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-23T23:22:15.408963+00:00",
           "source_count": 2
         },
@@ -1610,6 +1686,10 @@
         },
         {
           "at": "2026-12-24T08:17:18.275167+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-24T08:44:50.396583+00:00",
           "source_count": 2
         }
       ],
@@ -1671,6 +1751,10 @@
         {
           "at": "2026-12-24T08:17:18.275167+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-24T08:44:50.396583+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1727,6 +1811,10 @@
         {
           "at": "2026-12-24T08:17:18.275167+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T08:44:50.396583+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1765,10 +1853,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-23T22:27:20.856142+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-23T23:22:15.408963+00:00",
           "source_count": 1
@@ -1812,6 +1896,10 @@
         {
           "at": "2026-12-24T08:17:18.275167+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T08:44:50.396583+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1846,40 +1934,34 @@
   "watchlist": [],
   "context_archive": [
     {
-      "title": "Anthropic’s safety controls cannot stop rogue AI, report finds",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
-      "published_at": "2026-12-23T02:55:23+00:00"
-    },
-    {
-      "title": "US CDC reports 13 measles-related deaths in 2026 as nationwide outbreak surges",
+      "title": "Trump says US will extend trade truce with China",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQTR4S1JGVXhYSjNfOXMxZ2V6TUdSQVlmYUdtUXpPMEQxWl9BUFlqMXo0NGZ6ZVJzc3lMMmEybUtZREJtMlp2T3c5UXRXRG5BQ1VZeS1udFNXOFJpbVlMSEE2VUpoNzVKTXdfQlYyT2hobkppZEx2QjE4QmxwWXdVeHV3WkRpSnpZUzlsWWZxSHIyZnYyQWtUVFFOZkVnZ3p6LXhzckZOUmIyZnJwTHpKVGlRam5vRUhPY09PWktqNFNkUXBLa19BbHAtU1gzUGNOUWdIR1ZVX3RYZnpz?oc=5",
-      "published_at": "2026-12-11T02:58:42+00:00"
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
+      "published_at": "2026-12-10T08:00:00+00:00"
     },
     {
-      "title": "Second Google engineer resigns publicly amid AI concerns",
+      "title": "Donald Trump says US and China will extend trade truce",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYk1tRElOUlpkWEljYVltUF8ycENWcnhsNzB3Mnlod0hvd3k3TTRFNE92a2puMkdMb05WY1BWdk9IckYxMmd1WHdWY29xZ3BUVWpUMzBsYi1rZlJRdnFkdmwyR2lzbWJhVnBPRGFsbmVKQ0t2cGxFMzNPV0xfVWRiYXEzcHM?oc=5",
+      "published_at": "2026-12-10T08:00:00+00:00"
+    },
+    {
+      "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi",
       "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
-      "published_at": "2026-12-19T19:26:00+00:00"
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5",
+      "published_at": "2026-12-10T08:00:00+00:00"
     },
     {
-      "title": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25",
+      "title": "US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTEZxcS0yaE4wN0FGZ3d0YWxHYnU1c2pGWjlWVzJkLWxhZWQxNlduVC1RZEJCSnZMWG42OW05b09DaXNQaU5rdXZhZTlGZDZTcWFUanE1WHM5Ymh5X2Z1aGJ4RE02OXlIc1FvM0Z2U0VheHY2dk94aklpNFpCVnFHa2FMeWZoUWhjamhyNUktUjVnLS13eHVhWFhQNE1CdTk4RFYwdHViTElSQzc4X0xCU3c3WVkwQ3prUG1MclpwUDNSdFdkRVE?oc=5",
-      "published_at": "2026-12-14T18:50:27+00:00"
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd3hHRDVDamxwdDRRWDNhME5lSmtiN1A0Q0lfeTNXOE10bF80V09kWTJBWjdxNzNmVXktNU9NWkczUTJsc1M0a2lzSjV1QUZ0dkt2dWY5RE81UDNzNzVHZVdpQ2M4bFBlU3RBVXRxY2w0UEhycU01S1I4N1lScjRrUHRsOUFFYWRub2pMR0twRmhtRVoxOHJKQmxkMldzRjBoRFd2aWlXNWlVTlo1Mjk3NDZJZFpKM2JXbFNKZnZZRQ?oc=5",
+      "published_at": "2026-12-15T08:00:00+00:00"
     },
     {
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NT0JGOGQwWk9vWVk4S3RWNmJnempiUFFNOXVjdkpEWTBGdU04c0l1Q1pkZHFnY2pZWmI2Wnc1TlNBR1ZsS3JXXzZJeG96bUJJV0tERXJTaE5JRlU?oc=5",
-      "published_at": "2026-12-22T21:32:03+00:00"
-    },
-    {
-      "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeTNwWkFpYnhubTJ2bEUxSVZxdVoyNjE4NGhiQy1LdFpRT3VHYm5wQk1VUXcxbUpCMFNSNnMwSEtvdDdrdkRFdE1RWDFOLU5LZVZaa0lxTTRNLW16dDJEYzZyVm1IY25CRllnMnFYRjZtMlg4ang1aG52LVpBNEt1OHk3Yy1IWWtmZXF3Vks2OEM1R05wSTJxNEhkYm9UNjhWRUxRVXloT1VKa0RnQ0hHYtIBtgFBVV95cUxOTnFaMXowOVk1YjFwTXVqU09QSFFqOEIzSUViNEdTOG9yYXk5Unk2OHhNZWZKTk13YzNXSldKdWNlNXJoVUNBSDdkM2J2dE1IX19NVXpkYWVtMW54Tkp0WWhUcGQ2MmxqcWc4V0Vpb3FyMFVzUXgzS2lOZ1gtWkZWcVhHaXJJajE3UnljOFNiRzBqR1RrakViXzJEQjFxMk5TdXZjRjR2ZmdGQ09BRW5jbVR2ZXV4UQ?oc=5",
-      "published_at": "2026-12-23T11:09:31+00:00"
+      "title": "G20 leaders diverge from Trump, US and China discuss trade",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
+      "published_at": "2026-12-16T18:30:45+00:00"
     },
     {
       "title": "Altria, Japan Tobacco plan joint takeover bid for UK's Imperial Brands, Nikkei Asia reports",
@@ -1918,10 +2000,16 @@
       "published_at": "2026-12-21T13:27:04+00:00"
     },
     {
-      "title": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
+      "title": "US CDC reports 13 measles-related deaths in 2026 as nationwide outbreak surges",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQTR4S1JGVXhYSjNfOXMxZ2V6TUdSQVlmYUdtUXpPMEQxWl9BUFlqMXo0NGZ6ZVJzc3lMMmEybUtZREJtMlp2T3c5UXRXRG5BQ1VZeS1udFNXOFJpbVlMSEE2VUpoNzVKTXdfQlYyT2hobkppZEx2QjE4QmxwWXdVeHV3WkRpSnpZUzlsWWZxSHIyZnYyQWtUVFFOZkVnZ3p6LXhzckZOUmIyZnJwTHpKVGlRam5vRUhPY09PWktqNFNkUXBLa19BbHAtU1gzUGNOUWdIR1ZVX3RYZnpz?oc=5",
+      "published_at": "2026-12-11T02:58:42+00:00"
+    },
+    {
+      "title": "Second Google engineer resigns publicly amid AI concerns",
       "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMjV3c2RxZVdVcmpaRFNjcHpWZXlERTdTME84V3VsNFB2Q1VTYkY2NTg5QzZCMzVfU1pmbjZGTHBid1B0dFZtLVE4d0FsbnNtZnFLelRhVC1jSldvUFVLSTBVa3BTbW1QZGtfZVBPYUhnVnU4SmNhVDF5Y043c2huRHpZbnVhVG12RHVN?oc=5",
-      "published_at": "2026-12-22T22:14:39+00:00"
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
+      "published_at": "2026-12-19T19:26:00+00:00"
     },
     {
       "title": "Kenya's Ebola outbreak: Last patient discharged as countdown begins to be being declared free of the virus",
@@ -1940,12 +2028,6 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN3JnRWdJaG1ZTUttYXB3dzAzVGFfOFhmMFJFdXJYbFhkdEU3dnJfTW1BTTlqemp0X0tyUmVQb0J3ZllfN0FOY0lFNUo4OFZydzVQNzlXVnJTS1BKWUVGRnlkWW9KWVRNWFhndFF5b2hJcEVleWNIQWo4X1FIVjdpRzhYR0dGMklJMU9pRVNSa242OU1NU2VacnJ6XzdRdTlJTmRpNU9ieGlVY1dBdHZjWUFxMVByeXpEN0tzNk5jZExpZw?oc=5",
       "published_at": "2026-12-07T12:13:11+00:00"
-    },
-    {
-      "title": "Trump says US will extend trade truce with China",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
-      "published_at": "2026-12-10T08:00:00+00:00"
     },
     {
       "title": "Gold mine collapse kills at least 70 people in Sudan’s West Kordofan",
@@ -1994,6 +2076,12 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYmxQZHRjZEJzTGs2dVpZTHlySXZrZ3JYalFOV2dXcEFYVVVTUDZSNFZKZkpXVlllRTNGdUY4R1pQbHB1NV9FdXhpQW4yYkFmaVVmaTVCcU56bGliejV3N25ldlMyMlN2azlXYlJOOEtPc19rMVY5X2owbTljcjV5R0dSOUlzV2t2ejl4VWppamtqLUdXVzJhLW5RODJ2V3pER19IWWZXME5rWjA0emd5eUpIUjdqWkFvVUZhbWZUaldVLThfTWc?oc=5",
       "published_at": "2026-12-24T07:07:43+00:00"
+    },
+    {
+      "title": "US and China extend trade truce by 6 months",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+      "published_at": "2026-12-24T00:30:20+00:00"
     },
     {
       "title": "SpaceX Acknowledges Slowing Starlink Over Ukraine Drone Use",
@@ -2098,6 +2186,12 @@
       "published_at": "2026-12-23T12:16:56+00:00"
     },
     {
+      "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeTNwWkFpYnhubTJ2bEUxSVZxdVoyNjE4NGhiQy1LdFpRT3VHYm5wQk1VUXcxbUpCMFNSNnMwSEtvdDdrdkRFdE1RWDFOLU5LZVZaa0lxTTRNLW16dDJEYzZyVm1IY25CRllnMnFYRjZtMlg4ang1aG52LVpBNEt1OHk3Yy1IWWtmZXF3Vks2OEM1R05wSTJxNEhkYm9UNjhWRUxRVXloT1VKa0RnQ0hHYtIBtgFBVV95cUxOTnFaMXowOVk1YjFwTXVqU09QSFFqOEIzSUViNEdTOG9yYXk5Unk2OHhNZWZKTk13YzNXSldKdWNlNXJoVUNBSDdkM2J2dE1IX19NVXpkYWVtMW54Tkp0WWhUcGQ2MmxqcWc4V0Vpb3FyMFVzUXgzS2lOZ1gtWkZWcVhHaXJJajE3UnljOFNiRzBqR1RrakViXzJEQjFxMk5TdXZjRjR2ZmdGQ09BRW5jbVR2ZXV4UQ?oc=5",
+      "published_at": "2026-12-23T11:09:31+00:00"
+    },
+    {
       "title": "Switzerland's Basel quarantines dozens after measles outbreak",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbnJSX3Z1b3hKWnhTYlNBVkpUMnJpb0w1a3YtR2xyWS0tTmlrWlp1dlBYSHpuMjVJdndLVUY4eEVXVmpZcW9GQzVkSmpyYzRoLTRfLXlsYlA0b2FzTWZ6bzV2THZpZGNnaVNOUE5jYTFsMnpTLVljek9QdlE3WkxrVHhVTEoxcktDQ25jSUNZNU1LbzhLcF94a1c5R2hyZU03WFhzeGNGRVlMVFVvWU11XzdfdzFTYWVGWTNkVDFqdEgtYjc4LThWdTdRY0w?oc=5",
@@ -2128,6 +2222,12 @@
       "published_at": "2026-12-23T02:58:04+00:00"
     },
     {
+      "title": "Anthropic’s safety controls cannot stop rogue AI, report finds",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
+      "published_at": "2026-12-23T02:55:23+00:00"
+    },
+    {
       "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
@@ -2150,6 +2250,18 @@
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-22T22:17:03+00:00"
+    },
+    {
+      "title": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMjV3c2RxZVdVcmpaRFNjcHpWZXlERTdTME84V3VsNFB2Q1VTYkY2NTg5QzZCMzVfU1pmbjZGTHBid1B0dFZtLVE4d0FsbnNtZnFLelRhVC1jSldvUFVLSTBVa3BTbW1QZGtfZVBPYUhnVnU4SmNhVDF5Y043c2huRHpZbnVhVG12RHVN?oc=5",
+      "published_at": "2026-12-22T22:14:39+00:00"
+    },
+    {
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NT0JGOGQwWk9vWVk4S3RWNmJnempiUFFNOXVjdkpEWTBGdU04c0l1Q1pkZHFnY2pZWmI2Wnc1TlNBR1ZsS3JXXzZJeG96bUJJV0tERXJTaE5JRlU?oc=5",
+      "published_at": "2026-12-22T21:32:03+00:00"
     },
     {
       "title": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
@@ -2275,7 +2387,7 @@
       "title": "US approves possible sale to Saudi of ballistic missile warning, satellite communications system",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTkpSa3ZfSndLejktNDd0YVR6dE14SWFLdU9yN2pHdTVGSXRtY25TV0V3N3AzUGZMdXloTE94b1B1eXdpeDVFMEcyZDhmQUtjWkNrZnB4V0pLVk9MUndJQnBCa0lqVDVDWWNWQ25hNGlWbk13WEJSeDBNc3V1eVFoWm55YUNBb3Y1NlhacHJ5dV9URkhWUTlMclVZMTJ1UHd4RHN6cXZLcmd4dll0WGxKeVNuZDJ1c3pxZm5HRUZ3?oc=5",
-      "published_at": "2026-12-22T00:44:11+00:00"
+      "published_at": "2026-12-22T00:27:00+00:00"
     },
     {
       "title": "Watch SpaceX Recovers Entire Starship Rocket After Launch",
@@ -3052,12 +3164,6 @@
       "published_at": "2026-12-16T19:18:21+00:00"
     },
     {
-      "title": "G20 leaders diverge from Trump, US and China discuss trade",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
-      "published_at": "2026-12-16T18:30:45+00:00"
-    },
-    {
       "title": "India coal mine blast toll rises to 18, hopes of survivors fade",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSUx6LUFhb0FBZGJQbzhsbWRINkQ4VEhCYmlaM05RaEd6UVd6WFBILVRwQW1GYWpkN29DVGQySnBzeVpLelFfSzFTWl9vSUVxRTVZcWZ0YXFsaEsxNFBRVTBqekVZVnB0ZDJrb1J0a2VJb1I3QjNBNF9ncjBISVhSNFpxNGVaaEhRV1kzclhXM0M4bHIyRFVGSDBoVlUyRDR6a0luVmRrSGRUQmNnV1dSR0l0NnpZdEc4UXBDdw?oc=5",
@@ -3310,12 +3416,6 @@
       "published_at": "2026-12-15T08:25:10+00:00"
     },
     {
-      "title": "US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd3hHRDVDamxwdDRRWDNhME5lSmtiN1A0Q0lfeTNXOE10bF80V09kWTJBWjdxNzNmVXktNU9NWkczUTJsc1M0a2lzSjV1QUZ0dkt2dWY5RE81UDNzNzVHZVdpQ2M4bFBlU3RBVXRxY2w0UEhycU01S1I4N1lScjRrUHRsOUFFYWRub2pMR0twRmhtRVoxOHJKQmxkMldzRjBoRFd2aWlXNWlVTlo1Mjk3NDZJZFpKM2JXbFNKZnZZRQ?oc=5",
-      "published_at": "2026-12-15T08:00:00+00:00"
-    },
-    {
       "title": "AstraZeneca to buy biotech Rhythm for $11.2bn",
       "source": "Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORmRtbkpLazNVZnNVbG9QS2huUE9KMjVXdnVTY2MwVF9yZkh6QmNHWDNqZlAxT2NnWEY5OUVGR3N6MC1OUEtIdm5XdHBlOFpySm0tTlNneTFRaFZoTTlTbk54bmVRN1VWWnUyRlFmTXJNNmYxSmF4Ykhoc1IzMlNhTEZFbmg?oc=5",
@@ -3398,6 +3498,12 @@
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSVdpRzFIWFd4ZGZKNDFaeE10WGR2djlvZDYyWlhEdkVnT2hhdTF3RG5uMFJnMDA0YU1QZ1k4cXNKU0xYVTAxbHIzZEJzeTFJQV9qVFAxSk1ad21xREpvNjFBejVHZXhFNUtJaGktRWY1eDFMV3ZXQjJ4OHFOak1FbHc2MHBqUHZTX29FdTlfQzFka0pvczFPS3VLa2F6ZXVvZmI2elExWDY?oc=5",
       "published_at": "2026-12-14T18:55:00+00:00"
+    },
+    {
+      "title": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTEZxcS0yaE4wN0FGZ3d0YWxHYnU1c2pGWjlWVzJkLWxhZWQxNlduVC1RZEJCSnZMWG42OW05b09DaXNQaU5rdXZhZTlGZDZTcWFUanE1WHM5Ymh5X2Z1aGJ4RE02OXlIc1FvM0Z2U0VheHY2dk94aklpNFpCVnFHa2FMeWZoUWhjamhyNUktUjVnLS13eHVhWFhQNE1CdTk4RFYwdHViTElSQzc4X0xCU3c3WVkwQ3prUG1MclpwUDNSdFdkRVE?oc=5",
+      "published_at": "2026-12-14T18:50:27+00:00"
     },
     {
       "title": "British leader says Russia was behind a cyberattack on the UK energy sector in June",
@@ -3944,18 +4050,6 @@
       "source": "Bloomberg Government News",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNXpScHRTVlN2ZGZQbHVva3FlM19RZFRjNWlJc1I1QS1xSHNsc0FTTEE5TUstZEVrYnhjeHp1Q05WZjVMR2pNVjVuZ1NieWF4Rzk3WVlnekMtTDBMUy1EWmU1dEdVaFZhQzBWY1Izc3JCTXpBdTVVZXNUQTZab3dVUzB3d1lvaFR5WTNDa1Y5M0JZejVLNTV3MlJhVVN4aXY1N3YteURJRXRYR3g0TFI3bw?oc=5",
       "published_at": "2026-12-10T10:00:00+00:00"
-    },
-    {
-      "title": "Donald Trump says US and China will extend trade truce",
-      "source": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYk1tRElOUlpkWEljYVltUF8ycENWcnhsNzB3Mnlod0hvd3k3TTRFNE92a2puMkdMb05WY1BWdk9IckYxMmd1WHdWY29xZ3BUVWpUMzBsYi1rZlJRdnFkdmwyR2lzbWJhVnBPRGFsbmVKQ0t2cGxFMzNPV0xfVWRiYXEzcHM?oc=5",
-      "published_at": "2026-12-10T08:00:00+00:00"
-    },
-    {
-      "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5",
-      "published_at": "2026-12-10T08:00:00+00:00"
     },
     {
       "title": "8.7 million in South Sudan face hunger as famine risk rises in five counties",
@@ -4838,15 +4932,18 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5",
       "published_at": "2026-12-04T19:32:45+00:00"
-    },
-    {
-      "title": "Blast at Russia’s main nuclear arms research center kills 5, but officials say no radiation leaked",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnl5LXlEZGI0bERSN3owTUJEeHpidk95UzNhYzlSaFE0XzZ4VnNXekY4NURUYmNEMjZPZ3BnVkdfYjZpcHFPUUpJT3BodnRwdzFYdmlodG1LVXR0SUY5SVZPb2sxanZIU3VWZVFEd0JqbHlFRWxrWFJodE1UU2xMYy0yU2VJcDJ3?oc=5",
-      "published_at": "2026-12-04T18:55:00+00:00"
     }
   ],
   "context_checks": {
+    "8a198e70d322": {
+      "version": 4,
+      "query": "russian christmas ukraine ceasefire",
+      "at": "2026-12-24T08:44:50.396583+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
     "344cec232ff7": {
       "version": 4,
       "query": "south africa crash",
@@ -4909,15 +5006,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "8a198e70d322": {
-      "version": 4,
-      "query": "christmas ukraine russia ceasefire",
-      "at": "2026-12-24T06:27:39.105709+00:00",
-      "stage": 0,
-      "matched": true,
-      "exhausted": false,
-      "searched_days": 30
     },
     "9a0ca5a3d88f": {
       "version": 4,
