@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T07:22:06.778019+00:00",
+  "generated_at": "2026-12-24T08:17:18.275167+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -49,10 +49,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T21:31:59.226390+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-23T22:27:20.856142+00:00",
           "source_count": 4
         },
@@ -94,6 +90,10 @@
         },
         {
           "at": "2026-12-24T07:22:06.778019+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-24T08:17:18.275167+00:00",
           "source_count": 4
         }
       ],
@@ -191,6 +191,10 @@
         {
           "at": "2026-12-24T07:22:06.778019+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-24T08:17:18.275167+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -200,120 +204,6 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
-      }
-    },
-    {
-      "id": "2f757d11e964",
-      "title": "US and China extend trade truce by 6 months",
-      "summary": "Washington and Beijing agree to extend pause in US-China trade war to July 10, 2027.",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 57.1,
-      "published_at": "2026-12-24T06:36:16+00:00",
-      "source_count": 6,
-      "reasons": [
-        "high-impact event",
-        "6 trusted sources",
-        "broad recent coverage"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-          "published_at": "2026-12-24T06:36:16+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5",
-          "published_at": "2026-12-24T05:05:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcV91OW9PLWMyN3NkRWtnR1k0eUpBN3h6YkV4U1B1MDdCMXBtNW0tczYtYTR5eVJUd0xKLUJlUWlZaDR1RENoZ2YtWDNuRTNQQkpaaGVCdHpVXzlhTjl5dmNlZXdYbzhweEIzVFpia0JmNl9DSlphMkVMNFBWb204MmViR3pMdkE0aWlwRTA4Q3lnTkd5TDRyV1dJaG9Pck1ld1lYQlA1clpoSDVv?oc=5",
-          "published_at": "2026-12-24T04:45:00+00:00",
-          "paywalled": true
-        },
-        {
-          "name": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZUNrTVNfbVBTRzk4dE9ueEFmMnhMQS1IdERYbmJfUWFjOWIzeV9qbG9Rak5LV244VktQUnVpY2lJOGU1TG43TzU2YUhOUWlReWYyN2U0RTgySjZrX1NySjVIZEFzS1VkdHowSjVXeXNTVmVwZ0F1SlNoSms5TklwX2ZrZGY?oc=5",
-          "published_at": "2026-12-23T21:04:43+00:00",
-          "paywalled": true
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-24T04:50:47+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd0ZWUlFiWkFRc3d3RVBlbVJEbUxUeWtPX3Q4MWpIMkNuc2FiYi1DUTQ4MzNlb1BPWXkxZUhxQWZ1ZWVZUHctRzdDc2kxWmVXUk1Fb0lzSzczV3Z6WjJxdGhhb2F2cU1kUXVyTVRUOHI5Yk5icHhqUjQyVEpwUkJiRGlvVDU2MGZaTzV5OHo1ZWhiaVVsZFNON0szMTdQV2piZkF5MkFJcHowMXFqTExmMDJJNDnSAboBQVVfeXFMTnM5eFhqeUFSSnhBV2htMFp4bnV2alJBNFVuZTZTLWJEMzF1Y3FaUDFLc29aOGltcXB1ekIwbGFkZTM2Y3p0N1pfQ09JZk56R0V3TE5DRzZCaXJVUzk0RDFTZVNqVjNVMFA2YnhMV1ZkdFNQamJHZEwtMDVTYzhDTlVPRmpDQ25lb0F5SDhRZG9Gb0YwMVAyd091X24zZ1RjdEhlOGVoNC1ka3ByZlJ1eGtYUDRBUy1sYUtn?oc=5",
-          "published_at": "2026-12-24T02:20:16+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
-      "first_reported_at": "2026-12-24T05:15:12+00:00",
-      "update_count": 1,
-      "updated": true,
-      "coverage_history": [
-        {
-          "at": "2026-12-24T06:27:39.105709+00:00",
-          "source_count": 6
-        },
-        {
-          "at": "2026-12-24T07:22:06.778019+00:00",
-          "source_count": 6
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Trump says US will extend trade truce with China",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
-            "published_at": "2026-12-10T08:00:00+00:00"
-          },
-          {
-            "title": "Donald Trump says US and China will extend trade truce",
-            "source": "Financial Times",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYk1tRElOUlpkWEljYVltUF8ycENWcnhsNzB3Mnlod0hvd3k3TTRFNE92a2puMkdMb05WY1BWdk9IckYxMmd1WHdWY29xZ3BUVWpUMzBsYi1rZlJRdnFkdmwyR2lzbWJhVnBPRGFsbmVKQ0t2cGxFMzNPV0xfVWRiYXEzcHM?oc=5",
-            "published_at": "2026-12-10T08:00:00+00:00"
-          },
-          {
-            "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5",
-            "published_at": "2026-12-10T08:00:00+00:00"
-          },
-          {
-            "title": "US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd3hHRDVDamxwdDRRWDNhME5lSmtiN1A0Q0lfeTNXOE10bF80V09kWTJBWjdxNzNmVXktNU9NWkczUTJsc1M0a2lzSjV1QUZ0dkt2dWY5RE81UDNzNzVHZVdpQ2M4bFBlU3RBVXRxY2w0UEhycU01S1I4N1lScjRrUHRsOUFFYWRub2pMR0twRmhtRVoxOHJKQmxkMldzRjBoRFd2aWlXNWlVTlo1Mjk3NDZJZFpKM2JXbFNKZnZZRQ?oc=5",
-            "published_at": "2026-12-15T08:00:00+00:00"
-          },
-          {
-            "title": "G20 leaders diverge from Trump, US and China discuss trade",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
-            "published_at": "2026-12-16T18:30:45+00:00"
-          },
-          {
-            "title": "U.S. and China agree to extend trade truce by 6 months",
-            "source": "Axios",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZQmxCVWZSVjhGeVF1VFZKMHRMc1NORW83cDZfVmZldjdFOGlFS2Z3eE5SbV9JX1BCWkJmZGZSUFZ5LWVKRnh6dll4RVJXVk9YUm1hZDN4Y25ibGFfR1pJTUJyX2Q5N1E?oc=5",
-            "published_at": "2026-12-23T21:46:47+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-10T08:00:00+00:00",
-        "search_query": "us china extend",
-        "search_days": 730,
-        "searched_days": null,
-        "search_status": "matched"
       }
     },
     {
@@ -367,6 +257,10 @@
         {
           "at": "2026-12-24T07:22:06.778019+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T08:17:18.275167+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -406,10 +300,6 @@
       "update_count": 4,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-23T21:31:59.226390+00:00",
-          "source_count": 3
-        },
         {
           "at": "2026-12-23T22:27:20.856142+00:00",
           "source_count": 3
@@ -452,6 +342,10 @@
         },
         {
           "at": "2026-12-24T07:22:06.778019+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T08:17:18.275167+00:00",
           "source_count": 1
         }
       ],
@@ -493,10 +387,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T21:31:59.226390+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-23T22:27:20.856142+00:00",
           "source_count": 1
         },
@@ -538,6 +428,10 @@
         },
         {
           "at": "2026-12-24T07:22:06.778019+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T08:17:18.275167+00:00",
           "source_count": 1
         }
       ],
@@ -593,6 +487,10 @@
         {
           "at": "2026-12-24T07:22:06.778019+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T08:17:18.275167+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -609,6 +507,48 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "matched"
+      }
+    },
+    {
+      "id": "21485c7cdcf6",
+      "title": "Police investigate West El Paso three-car crash that killed 91-year-old; alcohol suspected",
+      "summary": "Police investigate West El Paso three-car crash that killed 91-year-old; alcohol suspected KFOX",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 52.7,
+      "published_at": "2026-12-24T04:31:52+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "KFOX",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbG5Yb1oxM290bktsRzUweGhncEFYbXc3VFNjeG40Nkx3QlZJNjdIZS13Yk9qR1gwVklkajVhNkxtanEwSUxmcUlFNnRrQWM2RzVDckt1aUxGSE0yT0xORjJoX1VyNjdWNkdPWkNrTDE4V1lXMF9QTEZOcUQ2T293NmdtQzR6azNLYzRvbmNJLUJGU1FSYmhycVVTXzh6aTBUWDc5dXkxYm9LUnl0b3lMSHZ3VDhNWmFvMGow?oc=5",
+          "published_at": "2026-12-24T04:31:52+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbG5Yb1oxM290bktsRzUweGhncEFYbXc3VFNjeG40Nkx3QlZJNjdIZS13Yk9qR1gwVklkajVhNkxtanEwSUxmcUlFNnRrQWM2RzVDckt1aUxGSE0yT0xORjJoX1VyNjdWNkdPWkNrTDE4V1lXMF9QTEZOcUQ2T293NmdtQzR6azNLYzRvbmNJLUJGU1FSYmhycVVTXzh6aTBUWDc5dXkxYm9LUnl0b3lMSHZ3VDhNWmFvMGow?oc=5",
+      "first_reported_at": "2026-12-24T04:31:52+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-24T08:17:18.275167+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "police west el crash",
+        "search_days": 730,
+        "searched_days": 365,
+        "search_status": "searched"
       }
     },
     {
@@ -639,10 +579,6 @@
       "update_count": 1,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-23T21:31:59.226390+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-23T22:27:20.856142+00:00",
           "source_count": 1
@@ -686,6 +622,10 @@
         {
           "at": "2026-12-24T07:22:06.778019+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T08:17:18.275167+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -713,7 +653,7 @@
       "importance": "Major",
       "background_only": false,
       "score": 49.7,
-      "published_at": "2026-12-24T07:09:37+00:00",
+      "published_at": "2026-12-24T07:48:00+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -724,7 +664,7 @@
         {
           "name": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-24T07:09:37+00:00",
+          "published_at": "2026-12-24T07:48:00+00:00",
           "paywalled": false
         },
         {
@@ -736,13 +676,9 @@
       ],
       "lead_url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
       "first_reported_at": "2026-12-23T10:15:38+00:00",
-      "update_count": 17,
+      "update_count": 18,
       "updated": true,
       "coverage_history": [
-        {
-          "at": "2026-12-23T21:31:59.226390+00:00",
-          "source_count": 3
-        },
         {
           "at": "2026-12-23T22:27:20.856142+00:00",
           "source_count": 4
@@ -785,6 +721,10 @@
         },
         {
           "at": "2026-12-24T07:22:06.778019+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-24T08:17:18.275167+00:00",
           "source_count": 2
         }
       ],
@@ -905,6 +845,10 @@
         {
           "at": "2026-12-24T07:22:06.778019+00:00",
           "source_count": 4
+        },
+        {
+          "at": "2026-12-24T08:17:18.275167+00:00",
+          "source_count": 4
         }
       ],
       "context": {
@@ -944,10 +888,6 @@
       "update_count": 2,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-23T21:31:59.226390+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-23T22:27:20.856142+00:00",
           "source_count": 2
@@ -990,6 +930,10 @@
         },
         {
           "at": "2026-12-24T07:22:06.778019+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T08:17:18.275167+00:00",
           "source_count": 1
         }
       ],
@@ -1031,10 +975,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T21:31:59.226390+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-23T22:27:20.856142+00:00",
           "source_count": 2
         },
@@ -1077,6 +1017,10 @@
         {
           "at": "2026-12-24T07:22:06.778019+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T08:17:18.275167+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1086,6 +1030,96 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
+      }
+    },
+    {
+      "id": "ff1026faf5cb",
+      "title": "Imperial Brands board ‘minded’ to back £30bn takeover bid",
+      "summary": "Imperial Brands board ‘minded’ to back £30bn takeover bid Financial Times",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 47.9,
+      "published_at": "2026-12-24T07:33:02+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "major transaction",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOWlab1VGMFBPUzJNVDFoTmJ6QU1GSndDNWZROG5PSFF5bzRSV2NxeDZ5Q2lrbGlweGt5MEZ3dE9lbzdMOFVYSC1QV1pXZzNORFpjVVp2Mjc0NG05cnpORTh5RWUteUtmNDZsX2NIQ2JoSFRpamFXaVpFOHZGeU5CRGwzVEo?oc=5",
+          "published_at": "2026-12-24T07:18:54+00:00",
+          "paywalled": true
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaUszMHprQ0VsMVFpbzZiOGRTSFNoS1FocGlBV1FUOXVmSE1DS09VYk0yWjhxQ3pNelZTZ0ROaUdmbXdtR3ZvczJwRDZSMWg0bi1kamVQMkU2R0FSTUwtMGxfTzBlZ3M0NDRvYkZaVnNXc2FtdVRSQjZxUFpOSzBGaUhWV1M4eW5vdE9EcVFWQW9DaEJuNjd4c0dZZUNkRnZQSWNFTnpCYnNGenRaSmcyTVFVcUJGZlFhQjRoTXUtSQ?oc=5",
+          "published_at": "2026-12-23T17:19:48+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOWlab1VGMFBPUzJNVDFoTmJ6QU1GSndDNWZROG5PSFF5bzRSV2NxeDZ5Q2lrbGlweGt5MEZ3dE9lbzdMOFVYSC1QV1pXZzNORFpjVVp2Mjc0NG05cnpORTh5RWUteUtmNDZsX2NIQ2JoSFRpamFXaVpFOHZGeU5CRGwzVEo?oc=5",
+      "first_reported_at": "2026-12-24T07:07:43+00:00",
+      "update_count": 1,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-12-24T07:22:06.778019+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-24T08:17:18.275167+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Altria, Japan Tobacco plan joint takeover bid for UK's Imperial Brands, Nikkei Asia reports",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcFNseGRmWnoyZjBIaWFnZkhUdG5BZVBXOHM5VnNRZlhRdVl5TUFjcF8tMDY5Q0JQbjhraDllR0xrbkt5LXNpVU5aSEZyTzF1VHVNUmVHMzBkZndFQjdibW9hbVBVQy1GekJPUVFDSzJwcjV4RU85ZU42dVVOYmZvUVBVOGppNWVLbkpRUzkwTnBFa1FtaVM1WExZSDBJbHhRSV9jVU5XSmp4TWM0N0ptRVUxTGhSbVpkRlo4eUFKYUltdjVNa1RWRG9Zcmc?oc=5",
+            "published_at": "2026-12-11T13:02:33+00:00"
+          },
+          {
+            "title": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQW9UM0ZBRWZaS3MyN0lHWkliVmpRRGJ6TlZlTGg3WktOd1R3bDlBM04xb1lieW1FV3I1cHJ2MTN3SXZQc3N5clJ1V2JFTXJfR2Q3aVhsMmRtQXBwanBic3BhVmZKYkNrS1I4V1JZTmpRalBYS29Ib205TUk3Yi1QMU5pUkxBMTZObkxCVmtvZ3dvNUMtRDM2eEs2M0lWSERXZVZpNzZzNHRQVUVoY2lNckhTTFVNT0hT?oc=5",
+            "published_at": "2026-12-15T21:55:02+00:00"
+          },
+          {
+            "title": "Imperial Brands receives new £28.5bn takeover offer",
+            "source": "Financial Times",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUmtRaGVjbUFVX0VMN2MyRzdxS3VEaGZHVHlpNjJRLTVRSG55OHJ4bVVvTWlUR01HTEM1MlVkS19FeFVNQ29Bb21hSUxZQ0VJQUxqMUR3VnA4U1FlTUx6YnZRX0stVzRGSnJJOUJ2cXYzMTcwXzctQ2JMb3p4YkJxN0drNEo?oc=5",
+            "published_at": "2026-12-16T16:20:05+00:00"
+          },
+          {
+            "title": "Imperial Brands rejects latest $37 billion takeover bid",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRm9LRS1oR1paam1wNDZPRTNCWVFNdjJiamZvRTFWUHg0SmZjbzR2T1hzdEgwbjNKcTNsMGhhYjFlRndGVVZveWVCWU43d2pLRjhCNXN4ZzVvbGJwY2ltS3hkTDNEZVdSaU5ZZ3Q5LS1qX3dNNGI3YWRjRko3Ql9tYkR5S1hVU2s2dDFCYy1VUmJETFl6RUlycXBQUHBrZUd4SVlyaVhoc2Y4bjBoS21TUS03dm9OZDAtSV9OV2Z4NC1uWXl6U1BCem54dw?oc=5",
+            "published_at": "2026-12-17T17:18:59+00:00"
+          },
+          {
+            "title": "Imperial Brands rejects new £29bn takeover proposal",
+            "source": "Financial Times",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOVRDTjNMSWFEWVJ4cHdxVlJFbnRlSkt2c0QtblRaaVhrQnNXYXllaU93YnMwdGswdHdKWDF4aFhROU50UGFiQ3ZaYkdwcDJNRzBHNDNjVW5vNkQ3SkxBTjVEdm0zTHBmQ1RNN1NDMGpJR216U09KRGpFUnRYQV80WDlteTY?oc=5",
+            "published_at": "2026-12-21T07:50:02+00:00"
+          },
+          {
+            "title": "Imperial Brands considers sweetened $38 billion takeover bid",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREtKNVpsOEZVMjdvTUpvZDU5cEFoY3lROHVaVGhZa01WTzB1VkZrNUJvOHViNkZOYVd1eGhrbHE4Vzk5MFJPM3JSVUhnZHZhMndBZi10T1BWSk0wd0wtUGhsN3ljRTNxemN2aXBfRVlUMEJ5bTNkTXVrczVyMVdyWjVCUGJEc21KM0VWS0NlWjZLV2ZyQ1N1NlNPY0YtY1FWalhwVFZmc1ZfVG9IT3Mtc3IyVklNZnlKRmlwTHZHZVpDUQ?oc=5",
+            "published_at": "2026-12-21T13:27:04+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-11T13:02:33+00:00",
+        "search_query": "imperial brands takeover",
+        "search_days": 730,
+        "searched_days": null,
+        "search_status": "matched"
       }
     },
     {
@@ -1134,6 +1168,10 @@
         },
         {
           "at": "2026-12-24T07:22:06.778019+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T08:17:18.275167+00:00",
           "source_count": 1
         }
       ],
@@ -1224,6 +1262,10 @@
         {
           "at": "2026-12-24T07:22:06.778019+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T08:17:18.275167+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1273,6 +1315,10 @@
         {
           "at": "2026-12-24T07:22:06.778019+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T08:17:18.275167+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1280,20 +1326,20 @@
         "coverage_from": null,
         "search_query": "south africa crash",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
     {
-      "id": "7806b58f3649",
-      "title": "Thousands of South Korean students protest ruling party push to oust Supreme Court chief justice",
-      "summary": "Thousands of South Korean students protest ruling party push to oust Supreme Court chief justice AP News",
+      "id": "9d717f120c0d",
+      "title": "Malaysia king orders ministers who resigned to stay on amid political row",
+      "summary": "The Barisian Nasional faction's exit is PM Anwar’s greatest test of power since he took office in 2022.",
       "image": "",
-      "category": "US/Canada",
+      "category": "World",
       "importance": "Notable",
       "background_only": false,
-      "score": 41.3,
-      "published_at": "2026-12-23T21:47:24+00:00",
+      "score": 41.1,
+      "published_at": "2026-12-24T07:13:41+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -1301,88 +1347,76 @@
       ],
       "sources": [
         {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVW1QMEwzSjFtX2Eyd1hwOC1TLWhqZmpVYzJqUy1BQUpiRDlKWXRrSGY2RmswLVBEQ0Q0eFFwX01tODNFV2tPQVBrT0hJZ0ducE9UVGd6N0JYZU45eDVidFRibTJiS2JJUzk2UFMzcDhwek9Vcy03Y3pvSWxrMEh5c2hNR2owamJVWHNONTc5ZXpUcDlzbFJodXBDUERzZmFsWGpsR2VjUVE?oc=5",
-          "published_at": "2026-12-23T14:21:00+00:00",
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON3RlM3UtOXIxbEFUUlFtTzkzVVZ0YWZ3Sms0T1l4M09HUmdfR19NTy1PVDBXaWhXN0FrLUVwWTZhZUpsNkVlY1NuVHJvb2FfbVhaSUFTY29pX19GcmtNQk12MTVpVWIzUVZhdlIxU3c5WTdtNXdoSjZtb1VGWmNkaGNRZlZDX1h6VGthTDJIcFQ0bWNFa3V4MUtIZHFLOTlaQUUzUjJJSEp6U1VqdXREZlVnUXlnNGE4ZEFVX2pn?oc=5",
+          "published_at": "2026-12-24T04:51:11+00:00",
           "paywalled": false
         },
         {
           "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV2tCcTJHd2xibGoydEJYX1JkMHZMUEozZmpic3pNSEMwT1FyZHE0QWo3Z2JvMThSTi1kUGwydU1CUThjYlNUQlBSaUpzM2E4Ni1yZmlhRUFLLVFsRnp6TGZUSzJ2VGtmdkFGWVA3LXRQcmpBMXFYSGlWWEpWX2hINVhVeG0tSHAwdXBDSkhBcmkwLUNqSFlReWlkWHB0dGZaeGtOSGFybnpJV2VZRjg0SFZWSXpNR2ZRYU00eNIBwgFBVV95cUxONG5tRU9nNWhKcThkVUFnd0JjYWt3aE5KVDJOSFlBMUlvcERzN1ZXNnNVVnJ5NUR2dFNRREVVTTZqWHppMGJCWUYza0FPN3FxRXFTTUhEOHBwOTdwRmd5cGxtOFQzVGtfejY4RUY1MHAwMGQ0ZDk5bjR6Zlpxd0pHTHNqS1V3alhIai11eU9uYURGNVdydXNzU3lSOVE0dzVEUjc4WnhyTlU3cVZTTWl5RFJGbEs2a0VLYVdhNVR1bzdqZw?oc=5",
-          "published_at": "2026-12-23T21:47:24+00:00",
+          "url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss",
+          "published_at": "2026-12-24T07:13:41+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVW1QMEwzSjFtX2Eyd1hwOC1TLWhqZmpVYzJqUy1BQUpiRDlKWXRrSGY2RmswLVBEQ0Q0eFFwX01tODNFV2tPQVBrT0hJZ0ducE9UVGd6N0JYZU45eDVidFRibTJiS2JJUzk2UFMzcDhwek9Vcy03Y3pvSWxrMEh5c2hNR2owamJVWHNONTc5ZXpUcDlzbFJodXBDUERzZmFsWGpsR2VjUVE?oc=5",
-      "first_reported_at": "2026-12-23T21:47:24+00:00",
+      "lead_url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss",
+      "first_reported_at": "2026-12-24T07:13:41+00:00",
       "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T22:27:20.856142+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-23T23:22:15.408963+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-24T00:17:17.295868+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-24T01:12:17.652960+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-24T01:51:06.222660+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-24T02:47:29.644765+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-24T03:42:30.674915+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-24T04:37:19.148572+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-24T05:32:13.157333+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-24T06:27:39.105709+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-24T07:22:06.778019+00:00",
+          "at": "2026-12-24T08:17:18.275167+00:00",
           "source_count": 2
         }
       ],
       "context": {
-        "earlier_reporting": [
-          {
-            "title": "South Korean parliament impeaches Supreme Court chief justice, intensifying political divide",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZV9ZVGs5dEwzWVJ4REJNQ25BUW1hTkpEaUJheG9vbWNxTHFTQzRPUUs2cXFrVTAyRGFYVHc5bDRqTnJicHlrWkE4eEZRN1g2S09tWXRRUmpJb0FCWF90aWdBcC1OSi1IZlFhdERBOGtveE83bWZZWHlCMkNlc3BpS2tTbVBRRDBWZGtiTXlwZmNSV1BHUWlNZVJ4R2pRM0pFcXFxX1RySWdBUjA?oc=5",
-            "published_at": "2026-12-10T15:30:00+00:00"
-          },
-          {
-            "title": "Explainer: Why are South Korean university students protesting a chief justice's impeachment?",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZDU5bjhlWHNmaHQ4OUR1X2hDNWNBZkpUNENfLXJLZEZFVk5kM1VySkNjallWbXhHQ2RVd2w4am9tMXg5N1VMMi1Sd29XbVpCSVhJd1l0VUxHN1BOYjFEeW9PS3hLYVM2aEl1YzZJNjVidFZyRVNnRGtsRTlsWUw0UFdLRnpsV2VFZ0hldlI1c3BBakZXU3lPWFZLT0dtdndfSVhjdkd2U2p4VUNDSXJUSVVDS3J6VmcxNFJIZ0hfMGJaTTVzcnBOS0Q5bmZpZw?oc=5",
-            "published_at": "2026-12-23T05:01:31+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-10T15:30:00+00:00",
-        "search_query": "thousands south korean protest",
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "malaysia resignation king",
         "search_days": 730,
         "searched_days": 30,
-        "search_status": "matched"
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "b0f08164501f",
+      "title": "Bomb kills at least 12 people at funeral ceremony in northwestern Pakistan",
+      "summary": "At least 30 wounded in blast in Qambar Khel village in Khyber Pakhtunkhwa province, sources tell Al Jazeera.",
+      "image": "",
+      "category": "World",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 40.3,
+      "published_at": "2026-12-24T07:41:07+00:00",
+      "source_count": 1,
+      "reasons": [
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
+          "published_at": "2026-12-24T07:41:07+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
+      "first_reported_at": "2026-12-24T07:41:07+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-24T08:17:18.275167+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "bomb pakistan funeral",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
       }
     },
     {
@@ -1420,10 +1454,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T21:31:59.226390+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-23T22:27:20.856142+00:00",
           "source_count": 3
         },
@@ -1465,6 +1495,10 @@
         },
         {
           "at": "2026-12-24T07:22:06.778019+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-24T08:17:18.275167+00:00",
           "source_count": 2
         }
       ],
@@ -1573,6 +1607,10 @@
         {
           "at": "2026-12-24T07:22:06.778019+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-24T08:17:18.275167+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1629,6 +1667,10 @@
         {
           "at": "2026-12-24T07:22:06.778019+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-24T08:17:18.275167+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1644,91 +1686,6 @@
         "search_query": "trump china war",
         "search_days": 730,
         "searched_days": 30,
-        "search_status": "matched"
-      }
-    },
-    {
-      "id": "ff1026faf5cb",
-      "title": "Imperial Brands to consider $38 billion takeover offer from Altria, Japan Tobacco",
-      "summary": "Imperial Brands to consider $38 billion takeover offer from Altria, Japan Tobacco Reuters",
-      "image": "",
-      "category": "World",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 38.5,
-      "published_at": "2026-12-24T07:07:43+00:00",
-      "source_count": 2,
-      "reasons": [
-        "major transaction",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0ydUhOWXZ0ZnVhbG5seV8ydkhPekxyejZnSUkxbG4tNUlZVndpZTJCUnpnZXZPcmttMWV5eTlVOFFEVGJzVGg5YUdoU3J3Tmo4b2xiOEZoSGVQUUlSbXFfMGJmeDlxeTVsOVVUM2RKOUc?oc=5",
-          "published_at": "2026-12-23T13:37:25+00:00",
-          "paywalled": true
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYmxQZHRjZEJzTGs2dVpZTHlySXZrZ3JYalFOV2dXcEFYVVVTUDZSNFZKZkpXVlllRTNGdUY4R1pQbHB1NV9FdXhpQW4yYkFmaVVmaTVCcU56bGliejV3N25ldlMyMlN2azlXYlJOOEtPc19rMVY5X2owbTljcjV5R0dSOUlzV2t2ejl4VWppamtqLUdXVzJhLW5RODJ2V3pER19IWWZXME5rWjA0emd5eUpIUjdqWkFvVUZhbWZUaldVLThfTWc?oc=5",
-          "published_at": "2026-12-24T07:07:43+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYmxQZHRjZEJzTGs2dVpZTHlySXZrZ3JYalFOV2dXcEFYVVVTUDZSNFZKZkpXVlllRTNGdUY4R1pQbHB1NV9FdXhpQW4yYkFmaVVmaTVCcU56bGliejV3N25ldlMyMlN2azlXYlJOOEtPc19rMVY5X2owbTljcjV5R0dSOUlzV2t2ejl4VWppamtqLUdXVzJhLW5RODJ2V3pER19IWWZXME5rWjA0emd5eUpIUjdqWkFvVUZhbWZUaldVLThfTWc?oc=5",
-      "first_reported_at": "2026-12-24T07:07:43+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-24T07:22:06.778019+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Altria, Japan Tobacco plan joint takeover bid for UK's Imperial Brands, Nikkei Asia reports",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcFNseGRmWnoyZjBIaWFnZkhUdG5BZVBXOHM5VnNRZlhRdVl5TUFjcF8tMDY5Q0JQbjhraDllR0xrbkt5LXNpVU5aSEZyTzF1VHVNUmVHMzBkZndFQjdibW9hbVBVQy1GekJPUVFDSzJwcjV4RU85ZU42dVVOYmZvUVBVOGppNWVLbkpRUzkwTnBFa1FtaVM1WExZSDBJbHhRSV9jVU5XSmp4TWM0N0ptRVUxTGhSbVpkRlo4eUFKYUltdjVNa1RWRG9Zcmc?oc=5",
-            "published_at": "2026-12-11T13:02:33+00:00"
-          },
-          {
-            "title": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQW9UM0ZBRWZaS3MyN0lHWkliVmpRRGJ6TlZlTGg3WktOd1R3bDlBM04xb1lieW1FV3I1cHJ2MTN3SXZQc3N5clJ1V2JFTXJfR2Q3aVhsMmRtQXBwanBic3BhVmZKYkNrS1I4V1JZTmpRalBYS29Ib205TUk3Yi1QMU5pUkxBMTZObkxCVmtvZ3dvNUMtRDM2eEs2M0lWSERXZVZpNzZzNHRQVUVoY2lNckhTTFVNT0hT?oc=5",
-            "published_at": "2026-12-15T21:55:02+00:00"
-          },
-          {
-            "title": "Imperial Brands receives new £28.5bn takeover offer",
-            "source": "Financial Times",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUmtRaGVjbUFVX0VMN2MyRzdxS3VEaGZHVHlpNjJRLTVRSG55OHJ4bVVvTWlUR01HTEM1MlVkS19FeFVNQ29Bb21hSUxZQ0VJQUxqMUR3VnA4U1FlTUx6YnZRX0stVzRGSnJJOUJ2cXYzMTcwXzctQ2JMb3p4YkJxN0drNEo?oc=5",
-            "published_at": "2026-12-16T16:20:05+00:00"
-          },
-          {
-            "title": "Imperial Brands rejects latest $37 billion takeover bid",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRm9LRS1oR1paam1wNDZPRTNCWVFNdjJiamZvRTFWUHg0SmZjbzR2T1hzdEgwbjNKcTNsMGhhYjFlRndGVVZveWVCWU43d2pLRjhCNXN4ZzVvbGJwY2ltS3hkTDNEZVdSaU5ZZ3Q5LS1qX3dNNGI3YWRjRko3Ql9tYkR5S1hVU2s2dDFCYy1VUmJETFl6RUlycXBQUHBrZUd4SVlyaVhoc2Y4bjBoS21TUS03dm9OZDAtSV9OV2Z4NC1uWXl6U1BCem54dw?oc=5",
-            "published_at": "2026-12-17T17:18:59+00:00"
-          },
-          {
-            "title": "Imperial Brands considers sweetened $38 billion takeover bid",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREtKNVpsOEZVMjdvTUpvZDU5cEFoY3lROHVaVGhZa01WTzB1VkZrNUJvOHViNkZOYVd1eGhrbHE4Vzk5MFJPM3JSVUhnZHZhMndBZi10T1BWSk0wd0wtUGhsN3ljRTNxemN2aXBfRVlUMEJ5bTNkTXVrczVyMVdyWjVCUGJEc21KM0VWS0NlWjZLV2ZyQ1N1NlNPY0YtY1FWalhwVFZmc1ZfVG9IT3Mtc3IyVklNZnlKRmlwTHZHZVpDUQ?oc=5",
-            "published_at": "2026-12-21T13:27:04+00:00"
-          },
-          {
-            "title": "Altria, Japan Tobacco lift Imperial bid to $38 billion with 'final' offer",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaUszMHprQ0VsMVFpbzZiOGRTSFNoS1FocGlBV1FUOXVmSE1DS09VYk0yWjhxQ3pNelZTZ0ROaUdmbXdtR3ZvczJwRDZSMWg0bi1kamVQMkU2R0FSTUwtMGxfTzBlZ3M0NDRvYkZaVnNXc2FtdVRSQjZxUFpOSzBGaUhWV1M4eW5vdE9EcVFWQW9DaEJuNjd4c0dZZUNkRnZQSWNFTnpCYnNGenRaSmcyTVFVcUJGZlFhQjRoTXUtSQ?oc=5",
-            "published_at": "2026-12-23T17:19:48+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-11T13:02:33+00:00",
-        "search_query": "imperial brands altria takeover",
-        "search_days": 730,
-        "searched_days": null,
         "search_status": "matched"
       }
     },
@@ -1765,6 +1722,10 @@
         },
         {
           "at": "2026-12-24T07:22:06.778019+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T08:17:18.275167+00:00",
           "source_count": 1
         }
       ],
@@ -1804,10 +1765,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-23T21:31:59.226390+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-23T22:27:20.856142+00:00",
           "source_count": 1
@@ -1851,6 +1808,10 @@
         {
           "at": "2026-12-24T07:22:06.778019+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T08:17:18.275167+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1891,42 +1852,6 @@
       "published_at": "2026-12-23T02:55:23+00:00"
     },
     {
-      "title": "Trump says US will extend trade truce with China",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
-      "published_at": "2026-12-10T08:00:00+00:00"
-    },
-    {
-      "title": "Donald Trump says US and China will extend trade truce",
-      "source": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYk1tRElOUlpkWEljYVltUF8ycENWcnhsNzB3Mnlod0hvd3k3TTRFNE92a2puMkdMb05WY1BWdk9IckYxMmd1WHdWY29xZ3BUVWpUMzBsYi1rZlJRdnFkdmwyR2lzbWJhVnBPRGFsbmVKQ0t2cGxFMzNPV0xfVWRiYXEzcHM?oc=5",
-      "published_at": "2026-12-10T08:00:00+00:00"
-    },
-    {
-      "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5",
-      "published_at": "2026-12-10T08:00:00+00:00"
-    },
-    {
-      "title": "US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd3hHRDVDamxwdDRRWDNhME5lSmtiN1A0Q0lfeTNXOE10bF80V09kWTJBWjdxNzNmVXktNU9NWkczUTJsc1M0a2lzSjV1QUZ0dkt2dWY5RE81UDNzNzVHZVdpQ2M4bFBlU3RBVXRxY2w0UEhycU01S1I4N1lScjRrUHRsOUFFYWRub2pMR0twRmhtRVoxOHJKQmxkMldzRjBoRFd2aWlXNWlVTlo1Mjk3NDZJZFpKM2JXbFNKZnZZRQ?oc=5",
-      "published_at": "2026-12-15T08:00:00+00:00"
-    },
-    {
-      "title": "G20 leaders diverge from Trump, US and China discuss trade",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
-      "published_at": "2026-12-16T18:30:45+00:00"
-    },
-    {
-      "title": "U.S. and China agree to extend trade truce by 6 months",
-      "source": "Axios",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZQmxCVWZSVjhGeVF1VFZKMHRMc1NORW83cDZfVmZldjdFOGlFS2Z3eE5SbV9JX1BCWkJmZGZSUFZ5LWVKRnh6dll4RVJXVk9YUm1hZDN4Y25ibGFfR1pJTUJyX2Q5N1E?oc=5",
-      "published_at": "2026-12-23T21:46:47+00:00"
-    },
-    {
       "title": "US CDC reports 13 measles-related deaths in 2026 as nationwide outbreak surges",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQTR4S1JGVXhYSjNfOXMxZ2V6TUdSQVlmYUdtUXpPMEQxWl9BUFlqMXo0NGZ6ZVJzc3lMMmEybUtZREJtMlp2T3c5UXRXRG5BQ1VZeS1udFNXOFJpbVlMSEE2VUpoNzVKTXdfQlYyT2hobkppZEx2QjE4QmxwWXdVeHV3WkRpSnpZUzlsWWZxSHIyZnYyQWtUVFFOZkVnZ3p6LXhzckZOUmIyZnJwTHpKVGlRam5vRUhPY09PWktqNFNkUXBLa19BbHAtU1gzUGNOUWdIR1ZVX3RYZnpz?oc=5",
@@ -1957,42 +1882,6 @@
       "published_at": "2026-12-23T11:09:31+00:00"
     },
     {
-      "title": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMjV3c2RxZVdVcmpaRFNjcHpWZXlERTdTME84V3VsNFB2Q1VTYkY2NTg5QzZCMzVfU1pmbjZGTHBid1B0dFZtLVE4d0FsbnNtZnFLelRhVC1jSldvUFVLSTBVa3BTbW1QZGtfZVBPYUhnVnU4SmNhVDF5Y043c2huRHpZbnVhVG12RHVN?oc=5",
-      "published_at": "2026-12-22T22:14:39+00:00"
-    },
-    {
-      "title": "South Korean parliament impeaches Supreme Court chief justice, intensifying political divide",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZV9ZVGs5dEwzWVJ4REJNQ25BUW1hTkpEaUJheG9vbWNxTHFTQzRPUUs2cXFrVTAyRGFYVHc5bDRqTnJicHlrWkE4eEZRN1g2S09tWXRRUmpJb0FCWF90aWdBcC1OSi1IZlFhdERBOGtveE83bWZZWHlCMkNlc3BpS2tTbVBRRDBWZGtiTXlwZmNSV1BHUWlNZVJ4R2pRM0pFcXFxX1RySWdBUjA?oc=5",
-      "published_at": "2026-12-10T15:30:00+00:00"
-    },
-    {
-      "title": "Explainer: Why are South Korean university students protesting a chief justice's impeachment?",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZDU5bjhlWHNmaHQ4OUR1X2hDNWNBZkpUNENfLXJLZEZFVk5kM1VySkNjallWbXhHQ2RVd2w4am9tMXg5N1VMMi1Sd29XbVpCSVhJd1l0VUxHN1BOYjFEeW9PS3hLYVM2aEl1YzZJNjVidFZyRVNnRGtsRTlsWUw0UFdLRnpsV2VFZ0hldlI1c3BBakZXU3lPWFZLT0dtdndfSVhjdkd2U2p4VUNDSXJUSVVDS3J6VmcxNFJIZ0hfMGJaTTVzcnBOS0Q5bmZpZw?oc=5",
-      "published_at": "2026-12-23T05:01:31+00:00"
-    },
-    {
-      "title": "Kenya's Ebola outbreak: Last patient discharged as countdown begins to be being declared free of the virus",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiWW9rYVNxa2dPUzB5UzVrWU1yRkdRbXJTeVppYkdIYkw0czZYUjVHVXhIWWJENFZNLTROc1FXbVlPLThNcWpIQTcyY3htWU9zVl92Y2FVZG0yZXc?oc=5",
-      "published_at": "2026-11-11T08:00:00+00:00"
-    },
-    {
-      "title": "Nigerian government declares the country Ebola-free after 42 days with no new infections",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQlo0OWdmVGZzQThDTTRmT3V5eDVRcDVBRDRYbE55Vy1obkpOVk9mcDg4UzRuSVNISzFZakdPd2dMNEpUMHlZU2Qwc3FweVBfc1NVOEs4bmNIZ3lTQ25FX3BLN2lYX2RWZWU5aFpXakZRU3dhTWt1SzRtRXN6SXdJTkJJcEZCZkpWeWJrbWQ1NkpKWGppTkE?oc=5",
-      "published_at": "2026-12-07T12:03:00+00:00"
-    },
-    {
-      "title": "Nigeria declared Ebola-free after no new cases found",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN3JnRWdJaG1ZTUttYXB3dzAzVGFfOFhmMFJFdXJYbFhkdEU3dnJfTW1BTTlqemp0X0tyUmVQb0J3ZllfN0FOY0lFNUo4OFZydzVQNzlXVnJTS1BKWUVGRnlkWW9KWVRNWFhndFF5b2hJcEVleWNIQWo4X1FIVjdpRzhYR0dGMklJMU9pRVNSa242OU1NU2VacnJ6XzdRdTlJTmRpNU9ieGlVY1dBdHZjWUFxMVByeXpEN0tzNk5jZExpZw?oc=5",
-      "published_at": "2026-12-07T12:13:11+00:00"
-    },
-    {
       "title": "Altria, Japan Tobacco plan joint takeover bid for UK's Imperial Brands, Nikkei Asia reports",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcFNseGRmWnoyZjBIaWFnZkhUdG5BZVBXOHM5VnNRZlhRdVl5TUFjcF8tMDY5Q0JQbjhraDllR0xrbkt5LXNpVU5aSEZyTzF1VHVNUmVHMzBkZndFQjdibW9hbVBVQy1GekJPUVFDSzJwcjV4RU85ZU42dVVOYmZvUVBVOGppNWVLbkpRUzkwTnBFa1FtaVM1WExZSDBJbHhRSV9jVU5XSmp4TWM0N0ptRVUxTGhSbVpkRlo4eUFKYUltdjVNa1RWRG9Zcmc?oc=5",
@@ -2017,16 +1906,46 @@
       "published_at": "2026-12-17T17:18:59+00:00"
     },
     {
+      "title": "Imperial Brands rejects new £29bn takeover proposal",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOVRDTjNMSWFEWVJ4cHdxVlJFbnRlSkt2c0QtblRaaVhrQnNXYXllaU93YnMwdGswdHdKWDF4aFhROU50UGFiQ3ZaYkdwcDJNRzBHNDNjVW5vNkQ3SkxBTjVEdm0zTHBmQ1RNN1NDMGpJR216U09KRGpFUnRYQV80WDlteTY?oc=5",
+      "published_at": "2026-12-21T07:50:02+00:00"
+    },
+    {
       "title": "Imperial Brands considers sweetened $38 billion takeover bid",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREtKNVpsOEZVMjdvTUpvZDU5cEFoY3lROHVaVGhZa01WTzB1VkZrNUJvOHViNkZOYVd1eGhrbHE4Vzk5MFJPM3JSVUhnZHZhMndBZi10T1BWSk0wd0wtUGhsN3ljRTNxemN2aXBfRVlUMEJ5bTNkTXVrczVyMVdyWjVCUGJEc21KM0VWS0NlWjZLV2ZyQ1N1NlNPY0YtY1FWalhwVFZmc1ZfVG9IT3Mtc3IyVklNZnlKRmlwTHZHZVpDUQ?oc=5",
       "published_at": "2026-12-21T13:27:04+00:00"
     },
     {
-      "title": "Altria, Japan Tobacco lift Imperial bid to $38 billion with 'final' offer",
+      "title": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMjV3c2RxZVdVcmpaRFNjcHpWZXlERTdTME84V3VsNFB2Q1VTYkY2NTg5QzZCMzVfU1pmbjZGTHBid1B0dFZtLVE4d0FsbnNtZnFLelRhVC1jSldvUFVLSTBVa3BTbW1QZGtfZVBPYUhnVnU4SmNhVDF5Y043c2huRHpZbnVhVG12RHVN?oc=5",
+      "published_at": "2026-12-22T22:14:39+00:00"
+    },
+    {
+      "title": "Kenya's Ebola outbreak: Last patient discharged as countdown begins to be being declared free of the virus",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiWW9rYVNxa2dPUzB5UzVrWU1yRkdRbXJTeVppYkdIYkw0czZYUjVHVXhIWWJENFZNLTROc1FXbVlPLThNcWpIQTcyY3htWU9zVl92Y2FVZG0yZXc?oc=5",
+      "published_at": "2026-11-11T08:00:00+00:00"
+    },
+    {
+      "title": "Nigerian government declares the country Ebola-free after 42 days with no new infections",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQlo0OWdmVGZzQThDTTRmT3V5eDVRcDVBRDRYbE55Vy1obkpOVk9mcDg4UzRuSVNISzFZakdPd2dMNEpUMHlZU2Qwc3FweVBfc1NVOEs4bmNIZ3lTQ25FX3BLN2lYX2RWZWU5aFpXakZRU3dhTWt1SzRtRXN6SXdJTkJJcEZCZkpWeWJrbWQ1NkpKWGppTkE?oc=5",
+      "published_at": "2026-12-07T12:03:00+00:00"
+    },
+    {
+      "title": "Nigeria declared Ebola-free after no new cases found",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaUszMHprQ0VsMVFpbzZiOGRTSFNoS1FocGlBV1FUOXVmSE1DS09VYk0yWjhxQ3pNelZTZ0ROaUdmbXdtR3ZvczJwRDZSMWg0bi1kamVQMkU2R0FSTUwtMGxfTzBlZ3M0NDRvYkZaVnNXc2FtdVRSQjZxUFpOSzBGaUhWV1M4eW5vdE9EcVFWQW9DaEJuNjd4c0dZZUNkRnZQSWNFTnpCYnNGenRaSmcyTVFVcUJGZlFhQjRoTXUtSQ?oc=5",
-      "published_at": "2026-12-23T17:19:48+00:00"
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN3JnRWdJaG1ZTUttYXB3dzAzVGFfOFhmMFJFdXJYbFhkdEU3dnJfTW1BTTlqemp0X0tyUmVQb0J3ZllfN0FOY0lFNUo4OFZydzVQNzlXVnJTS1BKWUVGRnlkWW9KWVRNWFhndFF5b2hJcEVleWNIQWo4X1FIVjdpRzhYR0dGMklJMU9pRVNSa242OU1NU2VacnJ6XzdRdTlJTmRpNU9ieGlVY1dBdHZjWUFxMVByeXpEN0tzNk5jZExpZw?oc=5",
+      "published_at": "2026-12-07T12:13:11+00:00"
+    },
+    {
+      "title": "Trump says US will extend trade truce with China",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
+      "published_at": "2026-12-10T08:00:00+00:00"
     },
     {
       "title": "Gold mine collapse kills at least 70 people in Sudan’s West Kordofan",
@@ -2050,7 +1969,25 @@
       "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T07:09:37+00:00"
+      "published_at": "2026-12-24T07:48:00+00:00"
+    },
+    {
+      "title": "Bomb kills at least 12 people at funeral ceremony in northwestern Pakistan",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
+      "published_at": "2026-12-24T07:41:07+00:00"
+    },
+    {
+      "title": "Imperial Brands board ‘minded’ to back £30bn takeover bid",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOWlab1VGMFBPUzJNVDFoTmJ6QU1GSndDNWZROG5PSFF5bzRSV2NxeDZ5Q2lrbGlweGt5MEZ3dE9lbzdMOFVYSC1QV1pXZzNORFpjVVp2Mjc0NG05cnpORTh5RWUteUtmNDZsX2NIQ2JoSFRpamFXaVpFOHZGeU5CRGwzVEo?oc=5",
+      "published_at": "2026-12-24T07:18:54+00:00"
+    },
+    {
+      "title": "Malaysia king orders ministers who resigned to stay on amid political row",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss",
+      "published_at": "2026-12-24T07:13:41+00:00"
     },
     {
       "title": "Imperial Brands to consider $38 billion takeover offer from Altria, Japan Tobacco",
@@ -2089,10 +2026,22 @@
       "published_at": "2026-12-23T21:51:00+00:00"
     },
     {
+      "title": "U.S. and China agree to extend trade truce by 6 months",
+      "source": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZQmxCVWZSVjhGeVF1VFZKMHRMc1NORW83cDZfVmZldjdFOGlFS2Z3eE5SbV9JX1BCWkJmZGZSUFZ5LWVKRnh6dll4RVJXVk9YUm1hZDN4Y25ibGFfR1pJTUJyX2Q5N1E?oc=5",
+      "published_at": "2026-12-23T21:46:47+00:00"
+    },
+    {
       "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-23T18:43:15+00:00"
+    },
+    {
+      "title": "Altria, Japan Tobacco lift Imperial bid to $38 billion with 'final' offer",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaUszMHprQ0VsMVFpbzZiOGRTSFNoS1FocGlBV1FUOXVmSE1DS09VYk0yWjhxQ3pNelZTZ0ROaUdmbXdtR3ZvczJwRDZSMWg0bi1kamVQMkU2R0FSTUwtMGxfTzBlZ3M0NDRvYkZaVnNXc2FtdVRSQjZxUFpOSzBGaUhWV1M4eW5vdE9EcVFWQW9DaEJuNjd4c0dZZUNkRnZQSWNFTnpCYnNGenRaSmcyTVFVcUJGZlFhQjRoTXUtSQ?oc=5",
+      "published_at": "2026-12-23T17:19:48+00:00"
     },
     {
       "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
@@ -2165,6 +2114,12 @@
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcXFXX3A4ZGtHMmxLc0hhTHU1VVdzY25fN3EtMDVfMGFUajlnZXEtVUE2MEQtblNVUnZ2anFfRnF4ZWVFaVBWMzNrT1ljQlhQU05mem05VEpGdlBlZ2g3SjR4LXF3aEh1VVR4WHJSb0wtenp5akFUWHBoZDV0VFRVRE1qeHhLYUtBRUVXSVh6R1d4c3E5R3d4U1NsdFJLdw?oc=5",
       "published_at": "2026-12-23T07:44:00+00:00"
+    },
+    {
+      "title": "Explainer: Why are South Korean university students protesting a chief justice's impeachment?",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZDU5bjhlWHNmaHQ4OUR1X2hDNWNBZkpUNENfLXJLZEZFVk5kM1VySkNjallWbXhHQ2RVd2w4am9tMXg5N1VMMi1Sd29XbVpCSVhJd1l0VUxHN1BOYjFEeW9PS3hLYVM2aEl1YzZJNjVidFZyRVNnRGtsRTlsWUw0UFdLRnpsV2VFZ0hldlI1c3BBakZXU3lPWFZLT0dtdndfSVhjdkd2U2p4VUNDSXJUSVVDS3J6VmcxNFJIZ0hfMGJaTTVzcnBOS0Q5bmZpZw?oc=5",
+      "published_at": "2026-12-23T05:01:31+00:00"
     },
     {
       "title": "Anthropic’s safety controls cannot stop rogue AI, report finds",
@@ -2435,12 +2390,6 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONXozM19mSkkwd004ZWVRV2RNRkM1aFpBRWhDQWdWaUxYTG5DZW12U3RGeHJzQmg2azRqODRlQzNNVFltVzBQaUU2dTFNYktoLXRqY21KRGZkNDA5cGtPTFNDZm1xN0p0SUg4dlJDZWt0clptN2RRT1d1Vm5sZ3B4MGFzeUEteHlsSzNLelNBLWNCUkJvOERuRnhsWkpWNTNKdzBhSVh2ZFdKWWtEUXEwdUFqb01nb2fSAbwBQVVfeXFMTUFSUS1fU2hfZmVuVmNuZEhBRElweE5uU0l0MUdBMFV2aDRmVDd3ektuN2paLVE4cUNJUXpCMHBnS0J0ajR6V3J0Q2xVdThaaW42VHJIblZrelI0TjlkM0VaM29Pdy1lVzJNbmFKMmowdG5qRmZYM1dhZTc0MzAxaEpqcjQ0R2p5RmxnMU5TUVZSVzRzelFjb0hwTFNHWkxDU1dPNnVZZGxlbVcwSDdZVVZlMGxPMEhUN2x3cXM?oc=5",
       "published_at": "2026-12-21T08:00:00+00:00"
-    },
-    {
-      "title": "Imperial Brands rejects new £29bn takeover proposal",
-      "source": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOVRDTjNMSWFEWVJ4cHdxVlJFbnRlSkt2c0QtblRaaVhrQnNXYXllaU93YnMwdGswdHdKWDF4aFhROU50UGFiQ3ZaYkdwcDJNRzBHNDNjVW5vNkQ3SkxBTjVEdm0zTHBmQ1RNN1NDMGpJR216U09KRGpFUnRYQV80WDlteTY?oc=5",
-      "published_at": "2026-12-21T07:50:02+00:00"
     },
     {
       "title": "Key bloc in Malaysia's ruling alliance pulls support from PM Anwar",
@@ -3103,6 +3052,12 @@
       "published_at": "2026-12-16T19:18:21+00:00"
     },
     {
+      "title": "G20 leaders diverge from Trump, US and China discuss trade",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
+      "published_at": "2026-12-16T18:30:45+00:00"
+    },
+    {
       "title": "India coal mine blast toll rises to 18, hopes of survivors fade",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSUx6LUFhb0FBZGJQbzhsbWRINkQ4VEhCYmlaM05RaEd6UVd6WFBILVRwQW1GYWpkN29DVGQySnBzeVpLelFfSzFTWl9vSUVxRTVZcWZ0YXFsaEsxNFBRVTBqekVZVnB0ZDJrb1J0a2VJb1I3QjNBNF9ncjBISVhSNFpxNGVaaEhRV1kzclhXM0M4bHIyRFVGSDBoVlUyRDR6a0luVmRrSGRUQmNnV1dSR0l0NnpZdEc4UXBDdw?oc=5",
@@ -3353,6 +3308,12 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGdvOXJsQ3pnd0g2UzFLRVhmMERkdVNQMUFUTE9Ed1JLc2dSQ0NHc1poWWNLN2FNMmtuZmh4dkV4SGgyMlo5MU9GWkU1RGxjWUd2MUJNWWh5Q2pXVVlpVFJ2T3poMVBQZ2FscXYya09tMk1iSGpBODF2clZZY1VvR2hSa3ZaUHRINU9wT2VhekJwVVE1aDBRWjZ6emVWcTlhQk1Nd2pVcU4wX3M?oc=5",
       "published_at": "2026-12-15T08:25:10+00:00"
+    },
+    {
+      "title": "US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd3hHRDVDamxwdDRRWDNhME5lSmtiN1A0Q0lfeTNXOE10bF80V09kWTJBWjdxNzNmVXktNU9NWkczUTJsc1M0a2lzSjV1QUZ0dkt2dWY5RE81UDNzNzVHZVdpQ2M4bFBlU3RBVXRxY2w0UEhycU01S1I4N1lScjRrUHRsOUFFYWRub2pMR0twRmhtRVoxOHJKQmxkMldzRjBoRFd2aWlXNWlVTlo1Mjk3NDZJZFpKM2JXbFNKZnZZRQ?oc=5",
+      "published_at": "2026-12-15T08:00:00+00:00"
     },
     {
       "title": "AstraZeneca to buy biotech Rhythm for $11.2bn",
@@ -3955,6 +3916,12 @@
       "published_at": "2026-12-10T19:23:11+00:00"
     },
     {
+      "title": "South Korean parliament impeaches Supreme Court chief justice, intensifying political divide",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZV9ZVGs5dEwzWVJ4REJNQ25BUW1hTkpEaUJheG9vbWNxTHFTQzRPUUs2cXFrVTAyRGFYVHc5bDRqTnJicHlrWkE4eEZRN1g2S09tWXRRUmpJb0FCWF90aWdBcC1OSi1IZlFhdERBOGtveE83bWZZWHlCMkNlc3BpS2tTbVBRRDBWZGtiTXlwZmNSV1BHUWlNZVJ4R2pRM0pFcXFxX1RySWdBUjA?oc=5",
+      "published_at": "2026-12-10T15:30:00+00:00"
+    },
+    {
       "title": "Trump says he is looking at Epstein files enforcement bill",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUnZDY1JxWEdjVzdGWV9KMzNnUzBtT1Y1UlpLNzhIMENtV2RudGhwSjFjU2NIZVlFdEx0bENMTmx2Q3piczZmS2NSZ3pYUDZ5dV9pUFdfYmdyak44TDJfT0FRa0Nnc3VqcFhycXYwbm5pTy03WVgwZ08tNVJZU0VKRDFMV3VCMmZCTFBFMFZNcVVQS1NIUW1jTWc0ZGxqS1o0TVE?oc=5",
@@ -3977,6 +3944,18 @@
       "source": "Bloomberg Government News",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNXpScHRTVlN2ZGZQbHVva3FlM19RZFRjNWlJc1I1QS1xSHNsc0FTTEE5TUstZEVrYnhjeHp1Q05WZjVMR2pNVjVuZ1NieWF4Rzk3WVlnekMtTDBMUy1EWmU1dEdVaFZhQzBWY1Izc3JCTXpBdTVVZXNUQTZab3dVUzB3d1lvaFR5WTNDa1Y5M0JZejVLNTV3MlJhVVN4aXY1N3YteURJRXRYR3g0TFI3bw?oc=5",
       "published_at": "2026-12-10T10:00:00+00:00"
+    },
+    {
+      "title": "Donald Trump says US and China will extend trade truce",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYk1tRElOUlpkWEljYVltUF8ycENWcnhsNzB3Mnlod0hvd3k3TTRFNE92a2puMkdMb05WY1BWdk9IckYxMmd1WHdWY29xZ3BUVWpUMzBsYi1rZlJRdnFkdmwyR2lzbWJhVnBPRGFsbmVKQ0t2cGxFMzNPV0xfVWRiYXEzcHM?oc=5",
+      "published_at": "2026-12-10T08:00:00+00:00"
+    },
+    {
+      "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5",
+      "published_at": "2026-12-10T08:00:00+00:00"
     },
     {
       "title": "8.7 million in South Sudan face hunger as famine risk rises in five counties",
@@ -4865,35 +4844,53 @@
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnl5LXlEZGI0bERSN3owTUJEeHpidk95UzNhYzlSaFE0XzZ4VnNXekY4NURUYmNEMjZPZ3BnVkdfYjZpcHFPUUpJT3BodnRwdzFYdmlodG1LVXR0SUY5SVZPb2sxanZIU3VWZVFEd0JqbHlFRWxrWFJodE1UU2xMYy0yU2VJcDJ3?oc=5",
       "published_at": "2026-12-04T18:55:00+00:00"
-    },
-    {
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tbUlROWhhVDBPNHBacmtrWTJ2ZE9wRGd2dmwydkdiUHJmbXd3S1NQWUJDWFNuN25tQnRMVHdtQ0d6dGdaajZTMld4bzBCVll6MWJzWWtPYzBpbHc?oc=5",
-      "published_at": "2026-12-04T18:19:52+00:00"
-    },
-    {
-      "title": "EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUDktQjZKQmZEdy1PZWdLaFhaeTUxdDJqY0NsTjJrcnFaVE9VNC1hTHI0Z285LTk1LURHNkY5NzM1eFlFb1dGQlpaZzdTNjM5bF9CZ3hVZXBIeHV3N2ZXbHd2X0NiMVpLeXUxaDZpYTRlbDRQbnQ2V2UwNkdDcWRtTmxIUG9DeGdjOEIxSXMwckQ1MzlFUHVZRjNLbWVZVldjeHhnczdET2FsSHdEa0E?oc=5",
-      "published_at": "2026-12-04T18:02:38+00:00"
-    },
-    {
-      "title": "Global News Podcast | Five killed in explosion at Russian nuclear facility",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBOa05FS0piVjhSS1lPVzJOM016em44X0tWcERtOEN5UjFuQ2JuRVlxLXluNmhjeEZfSTNkbUxOWTEwcnduX3VWOF9oUWhneWhz?oc=5",
-      "published_at": "2026-12-04T16:17:51+00:00"
     }
   ],
   "context_checks": {
     "344cec232ff7": {
       "version": 4,
       "query": "south africa crash",
-      "at": "2026-12-24T07:22:06.778019+00:00",
+      "at": "2026-12-24T08:17:18.275167+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "21485c7cdcf6": {
+      "version": 4,
+      "query": "police west el crash",
+      "at": "2026-12-24T08:17:18.275167+00:00",
       "stage": 3,
       "matched": false,
       "exhausted": false,
       "searched_days": 365
+    },
+    "6be64435020b": {
+      "version": 4,
+      "query": "cdc sharp rise outbreak",
+      "at": "2026-12-24T08:17:18.275167+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "9d717f120c0d": {
+      "version": 4,
+      "query": "malaysia resignation king",
+      "at": "2026-12-24T08:17:18.275167+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "b0f08164501f": {
+      "version": 4,
+      "query": "bomb pakistan funeral",
+      "at": "2026-12-24T08:17:18.275167+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
     },
     "1766f401f6f8": {
       "version": 4,
@@ -5002,15 +4999,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "21485c7cdcf6": {
-      "version": 4,
-      "query": "police west el crash",
-      "at": "2026-12-23T22:27:20.856142+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
     },
     "7806b58f3649": {
       "version": 4,
@@ -5240,15 +5228,6 @@
     "5ea60bd491c7": {
       "version": 4,
       "query": "pakistani afghanistan taliban",
-      "at": "2026-12-23T08:03:00.283379+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "6be64435020b": {
-      "version": 4,
-      "query": "cdc sharp rise outbreak",
       "at": "2026-12-23T08:03:00.283379+00:00",
       "stage": 3,
       "matched": false,
@@ -9367,24 +9346,6 @@
       "matched": false,
       "exhausted": false,
       "searched_days": 365
-    },
-    "93dcf33f026f": {
-      "version": 4,
-      "query": "massive southern california flood",
-      "at": "2026-12-02T06:07:05.534794+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "f477ed7f2009": {
-      "version": 4,
-      "query": "trump us china",
-      "at": "2026-12-02T05:12:23.386436+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
     }
   }
 }
