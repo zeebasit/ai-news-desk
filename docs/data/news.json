@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T08:44:50.396583+00:00",
+  "generated_at": "2026-12-24T09:37:05.209288+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -10,9 +10,9 @@
       "category": "Europe/UK",
       "importance": "Critical",
       "background_only": false,
-      "score": 88.3,
-      "published_at": "2026-12-24T08:44:03+00:00",
-      "source_count": 3,
+      "score": 96.3,
+      "published_at": "2026-12-24T09:31:29+00:00",
+      "source_count": 5,
       "reasons": [
         "high-impact event",
         "reported fatalities",
@@ -37,17 +37,30 @@
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVkxWOG53Zzg0VmY1WTRTcUxYZjB2OFp0UHk5WjMwN1RVQXdpd3FPTjJmZHFpX3VUS21lNWZ2QmFBMzhiejJhNVVYYmozejN3U0RJVk9HQ1FGMll1aTQxYzd1X2hHdlowWU5rYk1Xck5mWmpreUNHbEhkcV9IejRob1d2eFUycUN1Tmt5NjBmdXUxNmN4aEJVOE9EdHhrUVVaUktGNHJCMGZuZU1aUm1PZ3Vn0gG3AUFVX3lxTE14VUMwdDRteVhIUmdtWUtwQmhqaHZqb2VuRjhsd2dkZEp6enFsOTVYOWF5cmFkRFNTSlhrUUFxNHl2czkxNk9pek50LVR5M1ByTUFoLTNsVzg5SWc0T3h4MjE4cDZNVHJwejdTMnhZWktYQ3FkWmQzWTFULVFzWmZiX1VHRGQ2VGpvY2xCcnN5cHNmQTFaVklEckRkMVNFSlFYNV96TDBoZWdSMXZfcExXQ09keURBbw?oc=5",
           "published_at": "2026-12-24T05:52:39+00:00",
           "paywalled": false
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
+          "published_at": "2026-12-24T09:31:29+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORDVpRmlwRmdXaEt6M2g1S2NXUmVlWVBzd3FGeXZONDNjQzQ1TGdOVkFSZER6T3M0UFdMejVSVnF1SUpfNnhTZ3lYcmJOXzhMZ0pham9ia201NmdXcThCYUt1Y3dOMkNOMXo0aHl3WkV3TGlZUVZXdGNmcFhnMEpsbHVHMWg?oc=5",
+          "published_at": "2026-12-23T14:37:33+00:00",
+          "paywalled": true
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYllYWmo5X19PdFdLZ1BEMndleENNUjdVVzJCVVFGcXVzTjRTYXVWRzlZVWR2eHd1cVNxakdBeHNqSnowNjc4dGJyU1VuQ1VTWUNKSFZDWXdTNVhFVEdONWRXSTYybzhCWGloeDN0bGY4QmozN1ZiLUgtUVFEZHRVUjlKWjRDdVc1cEpsempvakxsZzQzSUZUeUNmdGZfdkRE?oc=5",
       "first_reported_at": "2026-12-23T10:15:38+00:00",
-      "update_count": 19,
+      "update_count": 20,
       "updated": true,
+      "coverage_momentum": {
+        "new_sources": 3,
+        "hours": 2.25,
+        "bonus": 8.0
+      },
       "coverage_history": [
-        {
-          "at": "2026-12-23T23:22:15.408963+00:00",
-          "source_count": 4
-        },
         {
           "at": "2026-12-24T00:17:17.295868+00:00",
           "source_count": 3
@@ -91,6 +104,10 @@
         {
           "at": "2026-12-24T08:44:50.396583+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-24T09:37:05.209288+00:00",
+          "source_count": 5
         }
       ],
       "context": {
@@ -98,7 +115,57 @@
         "coverage_from": null,
         "search_query": "russian christmas ukraine ceasefire",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "b0f08164501f",
+      "title": "Bomb kills at least 18 people at funeral ceremony in northwestern Pakistan",
+      "summary": "At least 52 wounded in blast in Qambar Khel village in Khyber Pakhtunkhwa province.",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 60.4,
+      "published_at": "2026-12-24T08:46:50+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
+          "published_at": "2026-12-24T08:46:50+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
+      "first_reported_at": "2026-12-24T07:41:07+00:00",
+      "update_count": 1,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-12-24T08:17:18.275167+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T08:44:50.396583+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T09:37:05.209288+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "bomb pakistan funeral",
+        "search_days": 730,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -138,10 +205,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T23:22:15.408963+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-24T00:17:17.295868+00:00",
           "source_count": 2
         },
@@ -184,6 +247,10 @@
         {
           "at": "2026-12-24T08:44:50.396583+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-24T09:37:05.209288+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -204,24 +271,24 @@
       "importance": "Major",
       "background_only": false,
       "score": 57.1,
-      "published_at": "2026-12-24T07:46:59+00:00",
-      "source_count": 6,
+      "published_at": "2026-12-24T08:53:00+00:00",
+      "source_count": 7,
       "reasons": [
         "high-impact event",
-        "6 trusted sources",
+        "7 trusted sources",
         "broad recent coverage"
       ],
       "sources": [
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-          "published_at": "2026-12-24T07:46:59+00:00",
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5",
+          "published_at": "2026-12-24T08:53:00+00:00",
           "paywalled": false
         },
         {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5",
-          "published_at": "2026-12-24T05:05:00+00:00",
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+          "published_at": "2026-12-24T07:46:59+00:00",
           "paywalled": false
         },
         {
@@ -247,16 +314,26 @@
           "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
           "published_at": "2026-12-24T00:30:20+00:00",
           "paywalled": false
+        },
+        {
+          "name": "Axios",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZQmxCVWZSVjhGeVF1VFZKMHRMc1NORW83cDZfVmZldjdFOGlFS2Z3eE5SbV9JX1BCWkJmZGZSUFZ5LWVKRnh6dll4RVJXVk9YUm1hZDN4Y25ibGFfR1pJTUJyX2Q5N1E?oc=5",
+          "published_at": "2026-12-23T21:46:47+00:00",
+          "paywalled": false
         }
       ],
       "lead_url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
       "first_reported_at": "2026-12-24T07:46:59+00:00",
-      "update_count": 0,
-      "updated": false,
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-24T08:44:50.396583+00:00",
           "source_count": 6
+        },
+        {
+          "at": "2026-12-24T09:37:05.209288+00:00",
+          "source_count": 7
         }
       ],
       "context": {
@@ -297,6 +374,85 @@
         "search_days": 730,
         "searched_days": null,
         "search_status": "matched"
+      }
+    },
+    {
+      "id": "c80a1cc43669",
+      "title": "Gaganyaan: India's First Uncrewed Mission Targeted For Early 2027, Crewed Spaceflight In 2028",
+      "summary": "Gaganyaan: India's First Uncrewed Mission Targeted For Early 2027, Crewed Spaceflight In 2028 Swarajya",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 56.9,
+      "published_at": "2026-12-24T08:06:49+00:00",
+      "source_count": 7,
+      "reasons": [
+        "high-impact event",
+        "historic space milestone",
+        "significant public impact"
+      ],
+      "sources": [
+        {
+          "name": "Swarajya",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUDBtc01ZYm5GMTVycFZJd0s4MzF4ZUNZclVqT0VEZjl3Wk9nRHdzWEhGNE1md1Q3aFI4bEktY01ZVTFRTjBSdnJlY3JWZWoySjdJS2s3aEQ0dW91TjhvU1FsSWlvMUd2SDdFQUxMd213UUlfUklYM0NmbXZzR0ZsaV85bG1qYzF0eXVDSTlqaVZzSTRWRmZCME41VzJ6RlQ5RkVhWDRNdUEtdC1XQzV1cWpFVC1CWGdpeE840gHLAUFVX3lxTE5DNGhJdnZJZlBpN2tRcDJnWS1tUnJETHdSUlVvOEV6a0ZRVmZrTEFBWXV4anIzcFRwcFlxejdTZ2RiMTJjQ3dld3k2T1FIV2UyNk41ZkstVElTR3NfR2Z0azJSNDdFOGVHQ1VnMVgtVWc5TGJRSkh0MzRiMUI2alF6RWtsUmFYTmNkTDVnWjFadVh3cWFuTWhZRUx2WW5FbVNlWkRTb09RWmg3bjNDdEF5bDNKdkNzcHNwQUVPX0owNkhGSGF1dUJRZmtJ?oc=5",
+          "published_at": "2026-12-24T08:06:49+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "StratNews Global",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVmdkci1JaDVaVS1tbWhzNkNSNjlQNTMzZEI0T1FvUG56MTdKWlI5Rk9NNzVOZzlPdFBHMnVRUWxybVpXZzhvSUJBanZqdm91TWh3Q0Mtd3dBTFg1Ul9ETzFmajNNOVNDNnNlUTZTbWFBM04zeG1pQkNxZ1hOckcyS0M5ZU00dUttYTlnVmxZYUhaUkJsXzBfNQ?oc=5",
+          "published_at": "2026-12-24T04:58:47+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "INDIA New England News",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWE5JX2diRjE5Yk41Q1o0UnhZRFYyT1Q5bGh3YkhRU0M0NngtaF9TRGRMcWxrM3dxWFZ5S2hNcDViZE5mdVlVaDJOenpMWWJkcHpaalQxYk5sTGY1Q1RoS2hNeUo0UV92ajNkWEp1Z1VWMHREZmdaWTZwMEd4MGZCZUVQVjk?oc=5",
+          "published_at": "2026-12-23T16:03:58+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "thekabultribune.com",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkdEZnSTlMWVhVaURHWk5xNHY1LUZBbU9HVkhZWXduMHFMTjd4SHl3Z3JTZm9rVE1YTHVxXzlmZllRb0tBbk1UNTJWSTJjZ2M?oc=5",
+          "published_at": "2026-12-23T16:46:06+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Latin Times",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPckpJTXNYNmNIT2RGNkg4V0x2ZmZ1cVJhejdWaV81YzFuWFFhOEgtdUtOQmhNU0hUSU5FNWl0azA4YkZFOF90TWJVYnVmV18tRVpTM2ctVjhjekdDUEU2aFVVbHcwMGMta0x6LU9Bc2JyMkJtSUUtcVJNWHU5c1JCYUhLOUVwQXczT3J3aURWNVMwZw?oc=5",
+          "published_at": "2026-12-23T15:19:05+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "CGTN",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUzh3dGdqNGMxbjBJQW5BeUloWDBkbFRaVkNDMi1meU1VbXNRLWNHQTNjdEllUG1Nc3J3VUlvTWNjVkpoUnoyWXNWSE9uUTMwcGlBMWpsd1NXT2E3YmlrbU40alZ5VUd4bFdLa0dqZzRPeHB3b0tSUEFWQldha1pMZjVsNGdWdUtoclo0Tmk3ZXRNRGtaMWh5X0VXWDJCdmVvZ3FFU3FLTE9yNkNvR0FKVFNxZGhiTkxWN0lxQXpwbw?oc=5",
+          "published_at": "2026-12-23T08:49:05+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "News On Japan",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCWTZCQTdNRFlFVE9mdGJoUlY5NFBQN1p6VzBybEtDcGVkV3YyZl9QUHhoalpfUWNZdFg2WFZsbEtrOE9qdE9oUGVSMktKTTlNUDNmWQ?oc=5",
+          "published_at": "2026-12-24T01:58:27+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUDBtc01ZYm5GMTVycFZJd0s4MzF4ZUNZclVqT0VEZjl3Wk9nRHdzWEhGNE1md1Q3aFI4bEktY01ZVTFRTjBSdnJlY3JWZWoySjdJS2s3aEQ0dW91TjhvU1FsSWlvMUd2SDdFQUxMd213UUlfUklYM0NmbXZzR0ZsaV85bG1qYzF0eXVDSTlqaVZzSTRWRmZCME41VzJ6RlQ5RkVhWDRNdUEtdC1XQzV1cWpFVC1CWGdpeE840gHLAUFVX3lxTE5DNGhJdnZJZlBpN2tRcDJnWS1tUnJETHdSUlVvOEV6a0ZRVmZrTEFBWXV4anIzcFRwcFlxejdTZ2RiMTJjQ3dld3k2T1FIV2UyNk41ZkstVElTR3NfR2Z0azJSNDdFOGVHQ1VnMVgtVWc5TGJRSkh0MzRiMUI2alF6RWtsUmFYTmNkTDVnWjFadVh3cWFuTWhZRUx2WW5FbVNlWkRTb09RWmg3bjNDdEF5bDNKdkNzcHNwQUVPX0owNkhGSGF1dUJRZmtJ?oc=5",
+      "first_reported_at": "2026-12-24T08:06:49+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-24T09:37:05.209288+00:00",
+          "source_count": 7
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "gaganyaan india uncrewed spaceflight",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
       }
     },
     {
@@ -358,6 +514,10 @@
         {
           "at": "2026-12-24T08:44:50.396583+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T09:37:05.209288+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -407,12 +567,8 @@
       "lead_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnVyaU1OX2xld1I5SVFSZzR4djllZF9hVF91djNYYlNqbXNYTXRHbnFYM0VxM0pZM0taeDQ4Q2Z3c3U0V011Nk9YZkt0OUhtSnk3QkFjLTNVOXUyR3NnRGN0TnlselNVUVpiUG9NenhqTEdNZjdNb1Q2dUtYSUhsQW45X1Vnb3dwNGpKVXNJaW5ucmh1WmE3dEhnUXVnMmN2QnpOQ3NYLUE?oc=5",
       "first_reported_at": "2026-12-23T16:07:21+00:00",
       "update_count": 7,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-23T23:22:15.408963+00:00",
-          "source_count": 4
-        },
         {
           "at": "2026-12-24T00:17:17.295868+00:00",
           "source_count": 4
@@ -455,6 +611,10 @@
         },
         {
           "at": "2026-12-24T08:44:50.396583+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-24T09:37:05.209288+00:00",
           "source_count": 3
         }
       ],
@@ -496,10 +656,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T23:22:15.408963+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-24T00:17:17.295868+00:00",
           "source_count": 2
         },
@@ -542,6 +698,10 @@
         {
           "at": "2026-12-24T08:44:50.396583+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T09:37:05.209288+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -562,7 +722,7 @@
       "importance": "Major",
       "background_only": false,
       "score": 53.9,
-      "published_at": "2026-12-24T08:23:01+00:00",
+      "published_at": "2026-12-24T09:30:00+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -573,7 +733,7 @@
         {
           "name": "Financial Times",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOWlab1VGMFBPUzJNVDFoTmJ6QU1GSndDNWZROG5PSFF5bzRSV2NxeDZ5Q2lrbGlweGt5MEZ3dE9lbzdMOFVYSC1QV1pXZzNORFpjVVp2Mjc0NG05cnpORTh5RWUteUtmNDZsX2NIQ2JoSFRpamFXaVpFOHZGeU5CRGwzVEo?oc=5",
-          "published_at": "2026-12-24T07:18:54+00:00",
+          "published_at": "2026-12-24T07:24:20+00:00",
           "paywalled": true
         },
         {
@@ -585,7 +745,7 @@
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOWlab1VGMFBPUzJNVDFoTmJ6QU1GSndDNWZROG5PSFF5bzRSV2NxeDZ5Q2lrbGlweGt5MEZ3dE9lbzdMOFVYSC1QV1pXZzNORFpjVVp2Mjc0NG05cnpORTh5RWUteUtmNDZsX2NIQ2JoSFRpamFXaVpFOHZGeU5CRGwzVEo?oc=5",
       "first_reported_at": "2026-12-24T07:07:43+00:00",
-      "update_count": 2,
+      "update_count": 3,
       "updated": true,
       "coverage_history": [
         {
@@ -598,6 +758,10 @@
         },
         {
           "at": "2026-12-24T08:44:50.396583+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-24T09:37:05.209288+00:00",
           "source_count": 2
         }
       ],
@@ -676,10 +840,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T23:22:15.408963+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-24T00:17:17.295868+00:00",
           "source_count": 1
         },
@@ -721,6 +881,10 @@
         },
         {
           "at": "2026-12-24T08:44:50.396583+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T09:37:05.209288+00:00",
           "source_count": 1
         }
       ],
@@ -784,6 +948,10 @@
         {
           "at": "2026-12-24T08:44:50.396583+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T09:37:05.209288+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -837,6 +1005,10 @@
         {
           "at": "2026-12-24T08:44:50.396583+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T09:37:05.209288+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -844,7 +1016,7 @@
         "coverage_from": null,
         "search_query": "police west el crash",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -877,10 +1049,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T23:22:15.408963+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-24T00:17:17.295868+00:00",
           "source_count": 1
         },
@@ -922,6 +1090,10 @@
         },
         {
           "at": "2026-12-24T08:44:50.396583+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T09:37:05.209288+00:00",
           "source_count": 1
         }
       ],
@@ -939,152 +1111,6 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "matched"
-      }
-    },
-    {
-      "id": "51d93f2ea104",
-      "title": "Procurement of SAMP/T NG air defense systems for Ukraine: parliament ratifies framework agreement",
-      "summary": "Procurement of SAMP/T NG air defense systems for Ukraine: parliament ratifies framework agreement Цензор.НЕТ",
-      "image": "",
-      "category": "Europe/UK",
-      "importance": "Major",
-      "background_only": false,
-      "score": 52.1,
-      "published_at": "2026-12-22T14:56:00+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event",
-        "defence industrial agreement"
-      ],
-      "sources": [
-        {
-          "name": "Цензор.НЕТ",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUENsQmxWWkxKa2V5LTRFMUpiYlIzRjgwc2xYdzVHeWpqVkdYTWpzbDkzSFdWVjVadk5WMTBzYWk3RktIbmJOX1BKSERwaFdYVTNGeXRhbjhQYXJtS0JYeGc4ZEI4S2R3RTRKd0g2Q3VMRWR4eUpnUHNqVnYwY2IyYkFteWlwR0RCOFp3dUwyMklxVkFmZ2ZPcE54QlJ2MWZISUlkZE5Xa1ZhNVByQmFuUVdGTVFVRjNyYUxwNVoxV2ZfaERiQ1lLVUdINA?oc=5",
-          "published_at": "2026-12-22T14:56:00+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUENsQmxWWkxKa2V5LTRFMUpiYlIzRjgwc2xYdzVHeWpqVkdYTWpzbDkzSFdWVjVadk5WMTBzYWk3RktIbmJOX1BKSERwaFdYVTNGeXRhbjhQYXJtS0JYeGc4ZEI4S2R3RTRKd0g2Q3VMRWR4eUpnUHNqVnYwY2IyYkFteWlwR0RCOFp3dUwyMklxVkFmZ2ZPcE54QlJ2MWZISUlkZE5Xa1ZhNVByQmFuUVdGTVFVRjNyYUxwNVoxV2ZfaERiQ1lLVUdINA?oc=5",
-      "first_reported_at": "2026-12-22T14:56:00+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-24T08:44:50.396583+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "procurement samp ng framework",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "646ab8e427b6",
-      "title": "Pakistan’s First Astronaut Set to Join Chinese Mission to Tiangong Space Station",
-      "summary": "Pakistan’s First Astronaut Set to Join Chinese Mission to Tiangong Space Station thekabultribune.com",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 48.5,
-      "published_at": "2026-12-24T01:58:27+00:00",
-      "source_count": 4,
-      "reasons": [
-        "significant public impact",
-        "historic space milestone"
-      ],
-      "sources": [
-        {
-          "name": "thekabultribune.com",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkdEZnSTlMWVhVaURHWk5xNHY1LUZBbU9HVkhZWXduMHFMTjd4SHl3Z3JTZm9rVE1YTHVxXzlmZllRb0tBbk1UNTJWSTJjZ2M?oc=5",
-          "published_at": "2026-12-23T16:46:06+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Latin Times",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPckpJTXNYNmNIT2RGNkg4V0x2ZmZ1cVJhejdWaV81YzFuWFFhOEgtdUtOQmhNU0hUSU5FNWl0azA4YkZFOF90TWJVYnVmV18tRVpTM2ctVjhjekdDUEU2aFVVbHcwMGMta0x6LU9Bc2JyMkJtSUUtcVJNWHU5c1JCYUhLOUVwQXczT3J3aURWNVMwZw?oc=5",
-          "published_at": "2026-12-23T15:19:05+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "CGTN",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUzh3dGdqNGMxbjBJQW5BeUloWDBkbFRaVkNDMi1meU1VbXNRLWNHQTNjdEllUG1Nc3J3VUlvTWNjVkpoUnoyWXNWSE9uUTMwcGlBMWpsd1NXT2E3YmlrbU40alZ5VUd4bFdLa0dqZzRPeHB3b0tSUEFWQldha1pMZjVsNGdWdUtoclo0Tmk3ZXRNRGtaMWh5X0VXWDJCdmVvZ3FFU3FLTE9yNkNvR0FKVFNxZGhiTkxWN0lxQXpwbw?oc=5",
-          "published_at": "2026-12-23T08:49:05+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "News On Japan",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCWTZCQTdNRFlFVE9mdGJoUlY5NFBQN1p6VzBybEtDcGVkV3YyZl9QUHhoalpfUWNZdFg2WFZsbEtrOE9qdE9oUGVSMktKTTlNUDNmWQ?oc=5",
-          "published_at": "2026-12-24T01:58:27+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkdEZnSTlMWVhVaURHWk5xNHY1LUZBbU9HVkhZWXduMHFMTjd4SHl3Z3JTZm9rVE1YTHVxXzlmZllRb0tBbk1UNTJWSTJjZ2M?oc=5",
-      "first_reported_at": "2026-12-23T16:46:06+00:00",
-      "update_count": 3,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-23T23:22:15.408963+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-24T00:17:17.295868+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-24T01:12:17.652960+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-24T01:51:06.222660+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-24T02:47:29.644765+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-24T03:42:30.674915+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-24T04:37:19.148572+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-24T05:32:13.157333+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-24T06:27:39.105709+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-24T07:22:06.778019+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-24T08:17:18.275167+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-24T08:44:50.396583+00:00",
-          "source_count": 4
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "pakistan set join astronaut",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
       }
     },
     {
@@ -1116,10 +1142,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T23:22:15.408963+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-24T00:17:17.295868+00:00",
           "source_count": 2
         },
@@ -1161,6 +1183,10 @@
         },
         {
           "at": "2026-12-24T08:44:50.396583+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T09:37:05.209288+00:00",
           "source_count": 1
         }
       ],
@@ -1202,10 +1228,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T23:22:15.408963+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-24T00:17:17.295868+00:00",
           "source_count": 1
         },
@@ -1247,6 +1269,10 @@
         },
         {
           "at": "2026-12-24T08:44:50.396583+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T09:37:05.209288+00:00",
           "source_count": 1
         }
       ],
@@ -1288,10 +1314,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T23:22:15.408963+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-24T00:17:17.295868+00:00",
           "source_count": 1
         },
@@ -1333,6 +1355,10 @@
         },
         {
           "at": "2026-12-24T08:44:50.396583+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T09:37:05.209288+00:00",
           "source_count": 1
         }
       ],
@@ -1391,6 +1417,10 @@
         {
           "at": "2026-12-24T08:44:50.396583+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T09:37:05.209288+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1399,6 +1429,137 @@
         "search_query": "south africa crash",
         "search_days": 730,
         "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "c45ca3cc505b",
+      "title": "Nepal flood death toll reaches 4,568 as hundreds missing declared dead",
+      "summary": "Nepal flood death toll reaches 4,568 as hundreds missing declared dead Reuters",
+      "image": "",
+      "category": "World",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 41.9,
+      "published_at": "2026-12-24T09:00:00+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcHEtQzhkRFNrY1lZTWE0cXZidll5eWFvRUFoaUp6T3JDRlUzMS1LWVB6c2FEREY2cEZZR2pobWt2OEVBdlRyd1Q0VXdRWGt0VE51STYtVmdwUjlrLXdjWXBqb1FDYmt4Ymp1UDg2anJ5QlFuNW8tajBFMFh5Z0xfdnc4UnhBbENyQnc5UlY5VlhtSFFySEx6SS1mZjhUamZ5QTVvb2ZYM0xPSjdvdVROLVRiV0tSRHNsTWxoSUdfSHE?oc=5",
+          "published_at": "2026-12-24T04:19:43+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbGo2T1kxRFV2Y29TcEI1SlZ5VXBKVU81TW1xell4Q1NSd2UxcEJUSTEwSWxjNVVhazNQdHU4cVAtdHZqSXBRWHlSRThxcFBaSjktdHRpaWszbVJCMDlQRXlUOWY5MWRWUFQxZzF6UmZCWGw5dUswRmVCX2FGUzI4Ynphc0M3cWpLOXBxS1pieFR1M043LS1v0gGcAUFVX3lxTE1mVmNWUW5zODdzb285YjV2amM0bWdpZWlKUHgzUG05bE1oci13a0M0VFZ2VmItMFM3Yk1TVEJOQ3c2Zk9meEZfQlZRLW9lTEx3czU5aEVfaVJlODZRUVdnRTYzdjZSM0dQbXUwc1MybExYdGdIdk03ZWNMWTZVSEhUUXlLQ3kyTHFVRHZaM3lVSUlyWnpSSHZ4VEctVQ?oc=5",
+          "published_at": "2026-12-24T09:00:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcHEtQzhkRFNrY1lZTWE0cXZidll5eWFvRUFoaUp6T3JDRlUzMS1LWVB6c2FEREY2cEZZR2pobWt2OEVBdlRyd1Q0VXdRWGt0VE51STYtVmdwUjlrLXdjWXBqb1FDYmt4Ymp1UDg2anJ5QlFuNW8tajBFMFh5Z0xfdnc4UnhBbENyQnc5UlY5VlhtSFFySEx6SS1mZjhUamZ5QTVvb2ZYM0xPSjdvdVROLVRiV0tSRHNsTWxoSUdfSHE?oc=5",
+      "first_reported_at": "2026-12-24T09:00:00+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-24T09:37:05.209288+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "nepal flood toll",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "8cb6881b1d1c",
+      "title": "At least 13 killed in bombing in northwest Pakistan, police say",
+      "summary": "At least 13 killed in bombing in northwest Pakistan, police say Reuters",
+      "image": "",
+      "category": "World",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 41.7,
+      "published_at": "2026-12-24T08:51:25+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "mass-casualty attack"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5",
+          "published_at": "2026-12-24T08:51:25+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5",
+      "first_reported_at": "2026-12-24T08:51:25+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-24T09:37:05.209288+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "pakistan bombing northwest",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "8418c473e23d",
+      "title": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds",
+      "summary": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds Financial Times",
+      "image": "",
+      "category": "Tech",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 41.5,
+      "published_at": "2026-12-23T12:26:55+00:00",
+      "source_count": 1,
+      "reasons": [
+        "frontier AI safety development"
+      ],
+      "sources": [
+        {
+          "name": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUXN3RnVwZ08tVC1nXzdFQ2phQ2IwYmloZlpiMkRWY0xkTk1PcHYxbWxoMnhrMHcwUEMtaVoyRzRVSnZkLW02OXdoMDB2bUVOTkR6YXI3aUJHWm5PakcxZmVHWjBNOXZSMW1la0xJbVZJRko2UkhGd0ZBQ1FjUWp0TWFXNC0?oc=5",
+          "published_at": "2026-12-22T19:00:15+00:00",
+          "paywalled": true
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUXN3RnVwZ08tVC1nXzdFQ2phQ2IwYmloZlpiMkRWY0xkTk1PcHYxbWxoMnhrMHcwUEMtaVoyRzRVSnZkLW02OXdoMDB2bUVOTkR6YXI3aUJHWm5PakcxZmVHWjBNOXZSMW1la0xJbVZJRko2UkhGd0ZBQ1FjUWp0TWFXNC0?oc=5",
+      "first_reported_at": "2026-12-23T12:26:55+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-24T09:37:05.209288+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "anthropic ai internal",
+        "search_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -1443,6 +1604,10 @@
         {
           "at": "2026-12-24T08:44:50.396583+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-24T09:37:05.209288+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1450,52 +1615,7 @@
         "coverage_from": null,
         "search_query": "malaysia resignation king",
         "search_days": 730,
-        "searched_days": 30,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "b0f08164501f",
-      "title": "Bomb kills at least 12 people at funeral ceremony in northwestern Pakistan",
-      "summary": "At least 30 wounded in blast in Qambar Khel village in Khyber Pakhtunkhwa province, sources tell Al Jazeera.",
-      "image": "",
-      "category": "World",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 40.3,
-      "published_at": "2026-12-24T07:41:07+00:00",
-      "source_count": 1,
-      "reasons": [
-        "significant accident with human impact"
-      ],
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
-          "published_at": "2026-12-24T07:41:07+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
-      "first_reported_at": "2026-12-24T07:41:07+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-24T08:17:18.275167+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-24T08:44:50.396583+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "bomb pakistan funeral",
-        "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -1534,10 +1654,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T23:22:15.408963+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-24T00:17:17.295868+00:00",
           "source_count": 2
         },
@@ -1580,6 +1696,10 @@
         {
           "at": "2026-12-24T08:44:50.396583+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-24T09:37:05.209288+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1608,6 +1728,47 @@
         "search_days": 730,
         "searched_days": null,
         "search_status": "matched"
+      }
+    },
+    {
+      "id": "6fa29c27e4e7",
+      "title": "Bangladesh Becomes Latest Customer of China’s J-10 Fighter Jet",
+      "summary": "Bangladesh Becomes Latest Customer of China’s J-10 Fighter Jet Bloomberg.com",
+      "image": "",
+      "category": "World",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 39.9,
+      "published_at": "2026-12-24T07:10:00+00:00",
+      "source_count": 1,
+      "reasons": [
+        "defence industrial agreement"
+      ],
+      "sources": [
+        {
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOWpyZU1KV0p2VEFrQVQ3ZnloNk5oOHFFcjl0aHppbldqV1VOc0NfMDFHelRNc0dyTE5qdUZuYUVZUUNNbHJ3NTlmT0E1UjJ0dE83cHdhRGNoOGItcjRqT29YQVNtMWc0TlMtckNRRTFTWHU4d2U1TjJzOVIzem13OF9jRGViLWxFRW9PTk4wR3pxMDBkYWt6UmhnZjBuQWlHdGdZSlJvbWpXcnJUb3dYX1JHVQ?oc=5",
+          "published_at": "2026-12-24T07:10:00+00:00",
+          "paywalled": true
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOWpyZU1KV0p2VEFrQVQ3ZnloNk5oOHFFcjl0aHppbldqV1VOc0NfMDFHelRNc0dyTE5qdUZuYUVZUUNNbHJ3NTlmT0E1UjJ0dE83cHdhRGNoOGItcjRqT29YQVNtMWc0TlMtckNRRTFTWHU4d2U1TjJzOVIzem13OF9jRGViLWxFRW9PTk4wR3pxMDBkYWt6UmhnZjBuQWlHdGdZSlJvbWpXcnJUb3dYX1JHVQ?oc=5",
+      "first_reported_at": "2026-12-24T07:10:00+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-24T09:37:05.209288+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "bangladesh becomes customer",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
       }
     },
     {
@@ -1645,10 +1806,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T23:22:15.408963+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-24T00:17:17.295868+00:00",
           "source_count": 2
         },
@@ -1690,6 +1847,10 @@
         },
         {
           "at": "2026-12-24T08:44:50.396583+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-24T09:37:05.209288+00:00",
           "source_count": 2
         }
       ],
@@ -1755,6 +1916,10 @@
         {
           "at": "2026-12-24T08:44:50.396583+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-24T09:37:05.209288+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1815,6 +1980,10 @@
         {
           "at": "2026-12-24T08:44:50.396583+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T09:37:05.209288+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1853,10 +2022,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-23T23:22:15.408963+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-24T00:17:17.295868+00:00",
           "source_count": 1
@@ -1899,6 +2064,10 @@
         },
         {
           "at": "2026-12-24T08:44:50.396583+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T09:37:05.209288+00:00",
           "source_count": 1
         }
       ],
@@ -2048,6 +2217,12 @@
       "published_at": "2026-09-22T07:00:00+00:00"
     },
     {
+      "title": "At least 13 killed in bombing in northwest Pakistan, police say",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5",
+      "published_at": "2026-12-24T08:51:25+00:00"
+    },
+    {
       "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
@@ -2063,7 +2238,7 @@
       "title": "Imperial Brands board ‘minded’ to back £30bn takeover bid",
       "source": "Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOWlab1VGMFBPUzJNVDFoTmJ6QU1GSndDNWZROG5PSFF5bzRSV2NxeDZ5Q2lrbGlweGt5MEZ3dE9lbzdMOFVYSC1QV1pXZzNORFpjVVp2Mjc0NG05cnpORTh5RWUteUtmNDZsX2NIQ2JoSFRpamFXaVpFOHZGeU5CRGwzVEo?oc=5",
-      "published_at": "2026-12-24T07:18:54+00:00"
+      "published_at": "2026-12-24T07:24:20+00:00"
     },
     {
       "title": "Malaysia king orders ministers who resigned to stay on amid political row",
@@ -2072,10 +2247,22 @@
       "published_at": "2026-12-24T07:13:41+00:00"
     },
     {
+      "title": "Bangladesh Becomes Latest Customer of China’s J-10 Fighter Jet",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOWpyZU1KV0p2VEFrQVQ3ZnloNk5oOHFFcjl0aHppbldqV1VOc0NfMDFHelRNc0dyTE5qdUZuYUVZUUNNbHJ3NTlmT0E1UjJ0dE83cHdhRGNoOGItcjRqT29YQVNtMWc0TlMtckNRRTFTWHU4d2U1TjJzOVIzem13OF9jRGViLWxFRW9PTk4wR3pxMDBkYWt6UmhnZjBuQWlHdGdZSlJvbWpXcnJUb3dYX1JHVQ?oc=5",
+      "published_at": "2026-12-24T07:10:00+00:00"
+    },
+    {
       "title": "Imperial Brands to consider $38 billion takeover offer from Altria, Japan Tobacco",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYmxQZHRjZEJzTGs2dVpZTHlySXZrZ3JYalFOV2dXcEFYVVVTUDZSNFZKZkpXVlllRTNGdUY4R1pQbHB1NV9FdXhpQW4yYkFmaVVmaTVCcU56bGliejV3N25ldlMyMlN2azlXYlJOOEtPc19rMVY5X2owbTljcjV5R0dSOUlzV2t2ejl4VWppamtqLUdXVzJhLW5RODJ2V3pER19IWWZXME5rWjA0emd5eUpIUjdqWkFvVUZhbWZUaldVLThfTWc?oc=5",
       "published_at": "2026-12-24T07:07:43+00:00"
+    },
+    {
+      "title": "Nepal flood death toll reaches 4,568 as hundreds missing declared dead",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcHEtQzhkRFNrY1lZTWE0cXZidll5eWFvRUFoaUp6T3JDRlUzMS1LWVB6c2FEREY2cEZZR2pobWt2OEVBdlRyd1Q0VXdRWGt0VE51STYtVmdwUjlrLXdjWXBqb1FDYmt4Ymp1UDg2anJ5QlFuNW8tajBFMFh5Z0xfdnc4UnhBbENyQnc5UlY5VlhtSFFySEx6SS1mZjhUamZ5QTVvb2ZYM0xPSjdvdVROLVRiV0tSRHNsTWxoSUdfSHE?oc=5",
+      "published_at": "2026-12-24T04:19:43+00:00"
     },
     {
       "title": "US and China extend trade truce by 6 months",
@@ -4914,31 +5101,85 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ3RTRjlyWjI5MkhxNGJENXJKWFB5VHpVQjFiVFNsM0hIaDM2NmZqMEJ4VTNOUmZpWEJYQWtsTDhTRm1uNWotSEpMR0VIVTY3ZExoV3pkOUJMdXBFZ0xKR3k3b1NCSHNKMl91NHpuT2w0Yzg0TmtYWGkzT3I0YVNVOVhEbmlFRUQ3VUVLMnBzdjBxSXdjTlFFX0xmYWU4b3NwQ3pmU0ZYdFbSAa4BQVVfeXFMTnlSRjZvOTdTaGR0UWhOSkV4WVM4VnhPSTVLUnkzNi05U1RiV3MzRnRzYVpVY2NvUU5uOFpYazdBSzdMcDhKOWNMSnp4NkoyVmR6cjlOdWNrMmh5NWFIdTBXNFhrU1pIYTRIUDU5NC1DOUhiVXRGSjk4bkQ5bDNoUXJSSHdnTVFvRmlaWXZKQnJYQmlzcUU3T0RnbUhQc2hLVG55UVk1d0dSeHFiZkdR?oc=5",
       "published_at": "2026-12-04T20:10:29+00:00"
-    },
-    {
-      "title": "Supreme Court clears way for first U.S. military execution in 65 years",
-      "source": "Axios",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONDAydWFxSWdmVEpTcldoZURwLUVLUVlMNi1lTnYtcklDQm92d015YkI0aWdLMUhvOTdTaDNFemNrVVJvek40RW8zRkFyU20yaVlrSFprSGpkWUdfN01iMl9oV29uOVhUUE9CQ2ZSZnBId0pWZXpneVFsSGJRVDRweFJ2QVU?oc=5",
-      "published_at": "2026-12-04T20:06:45+00:00"
-    },
-    {
-      "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
-      "published_at": "2026-12-04T20:05:19+00:00"
-    },
-    {
-      "title": "Crypto market value plunges below $2 trillion after big tech encryption warning",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5",
-      "published_at": "2026-12-04T19:32:45+00:00"
     }
   ],
   "context_checks": {
     "8a198e70d322": {
       "version": 4,
       "query": "russian christmas ukraine ceasefire",
-      "at": "2026-12-24T08:44:50.396583+00:00",
+      "at": "2026-12-24T09:37:05.209288+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "21485c7cdcf6": {
+      "version": 4,
+      "query": "police west el crash",
+      "at": "2026-12-24T09:37:05.209288+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "9d717f120c0d": {
+      "version": 4,
+      "query": "malaysia resignation king",
+      "at": "2026-12-24T09:37:05.209288+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "b0f08164501f": {
+      "version": 4,
+      "query": "bomb pakistan funeral",
+      "at": "2026-12-24T09:37:05.209288+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "c80a1cc43669": {
+      "version": 4,
+      "query": "gaganyaan india uncrewed spaceflight",
+      "at": "2026-12-24T09:37:05.209288+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "c45ca3cc505b": {
+      "version": 4,
+      "query": "nepal flood toll",
+      "at": "2026-12-24T09:37:05.209288+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "8cb6881b1d1c": {
+      "version": 4,
+      "query": "pakistan bombing northwest",
+      "at": "2026-12-24T09:37:05.209288+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "8418c473e23d": {
+      "version": 4,
+      "query": "anthropic ai internal",
+      "at": "2026-12-24T09:37:05.209288+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "6fa29c27e4e7": {
+      "version": 4,
+      "query": "bangladesh becomes customer",
+      "at": "2026-12-24T09:37:05.209288+00:00",
       "stage": 1,
       "matched": false,
       "exhausted": false,
@@ -4953,15 +5194,6 @@
       "exhausted": true,
       "searched_days": 730
     },
-    "21485c7cdcf6": {
-      "version": 4,
-      "query": "police west el crash",
-      "at": "2026-12-24T08:17:18.275167+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 365
-    },
     "6be64435020b": {
       "version": 4,
       "query": "cdc sharp rise outbreak",
@@ -4970,24 +5202,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "9d717f120c0d": {
-      "version": 4,
-      "query": "malaysia resignation king",
-      "at": "2026-12-24T08:17:18.275167+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "b0f08164501f": {
-      "version": 4,
-      "query": "bomb pakistan funeral",
-      "at": "2026-12-24T08:17:18.275167+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
     },
     "1766f401f6f8": {
       "version": 4,
@@ -9389,51 +9603,6 @@
       "matched": false,
       "exhausted": false,
       "searched_days": 30
-    },
-    "b8e03bdc39ae": {
-      "version": 4,
-      "query": "uae sudan war",
-      "at": "2026-12-02T15:17:17.869003+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "99db83c60943": {
-      "version": 4,
-      "query": "deepseek commissions ai safety",
-      "at": "2026-12-02T14:22:28.046479+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "7b71dc6a4a04": {
-      "version": 4,
-      "query": "eu russian arabian",
-      "at": "2026-12-02T14:22:28.046479+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "64cf14391b31": {
-      "version": 4,
-      "query": "karachi collapse building",
-      "at": "2026-12-02T08:52:03.604401+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "b06d51179b5a": {
-      "version": 4,
-      "query": "michael caine oscar",
-      "at": "2026-12-02T07:02:05.917673+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 365
     }
   }
 }
