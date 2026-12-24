@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T05:32:13.157333+00:00",
+  "generated_at": "2026-12-24T06:27:39.105709+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -55,10 +55,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T20:12:09.972060+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-23T21:07:16.843536+00:00",
           "source_count": 3
         },
@@ -100,6 +96,10 @@
         },
         {
           "at": "2026-12-24T05:32:13.157333+00:00",
+          "source_count": 5
+        },
+        {
+          "at": "2026-12-24T06:27:39.105709+00:00",
           "source_count": 5
         }
       ],
@@ -189,6 +189,10 @@
         {
           "at": "2026-12-24T05:32:13.157333+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-24T06:27:39.105709+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -198,6 +202,116 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
+      }
+    },
+    {
+      "id": "2f757d11e964",
+      "title": "US and China extend trade truce by 6 months",
+      "summary": "Washington and Beijing agree to extend pause in US-China trade war to July 10, 2027.",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 57.1,
+      "published_at": "2026-12-24T05:15:12+00:00",
+      "source_count": 6,
+      "reasons": [
+        "high-impact event",
+        "6 trusted sources",
+        "broad recent coverage"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+          "published_at": "2026-12-24T05:15:12+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5",
+          "published_at": "2026-12-24T05:05:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcV91OW9PLWMyN3NkRWtnR1k0eUpBN3h6YkV4U1B1MDdCMXBtNW0tczYtYTR5eVJUd0xKLUJlUWlZaDR1RENoZ2YtWDNuRTNQQkpaaGVCdHpVXzlhTjl5dmNlZXdYbzhweEIzVFpia0JmNl9DSlphMkVMNFBWb204MmViR3pMdkE0aWlwRTA4Q3lnTkd5TDRyV1dJaG9Pck1ld1lYQlA1clpoSDVv?oc=5",
+          "published_at": "2026-12-24T04:45:00+00:00",
+          "paywalled": true
+        },
+        {
+          "name": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZUNrTVNfbVBTRzk4dE9ueEFmMnhMQS1IdERYbmJfUWFjOWIzeV9qbG9Rak5LV244VktQUnVpY2lJOGU1TG43TzU2YUhOUWlReWYyN2U0RTgySjZrX1NySjVIZEFzS1VkdHowSjVXeXNTVmVwZ0F1SlNoSms5TklwX2ZrZGY?oc=5",
+          "published_at": "2026-12-23T21:04:43+00:00",
+          "paywalled": true
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-24T04:50:47+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd0ZWUlFiWkFRc3d3RVBlbVJEbUxUeWtPX3Q4MWpIMkNuc2FiYi1DUTQ4MzNlb1BPWXkxZUhxQWZ1ZWVZUHctRzdDc2kxWmVXUk1Fb0lzSzczV3Z6WjJxdGhhb2F2cU1kUXVyTVRUOHI5Yk5icHhqUjQyVEpwUkJiRGlvVDU2MGZaTzV5OHo1ZWhiaVVsZFNON0szMTdQV2piZkF5MkFJcHowMXFqTExmMDJJNDnSAboBQVVfeXFMTnM5eFhqeUFSSnhBV2htMFp4bnV2alJBNFVuZTZTLWJEMzF1Y3FaUDFLc29aOGltcXB1ekIwbGFkZTM2Y3p0N1pfQ09JZk56R0V3TE5DRzZCaXJVUzk0RDFTZVNqVjNVMFA2YnhMV1ZkdFNQamJHZEwtMDVTYzhDTlVPRmpDQ25lb0F5SDhRZG9Gb0YwMVAyd091X24zZ1RjdEhlOGVoNC1ka3ByZlJ1eGtYUDRBUy1sYUtn?oc=5",
+          "published_at": "2026-12-24T02:20:16+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+      "first_reported_at": "2026-12-24T05:15:12+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-24T06:27:39.105709+00:00",
+          "source_count": 6
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Trump says US will extend trade truce with China",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
+            "published_at": "2026-12-10T08:00:00+00:00"
+          },
+          {
+            "title": "Donald Trump says US and China will extend trade truce",
+            "source": "Financial Times",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYk1tRElOUlpkWEljYVltUF8ycENWcnhsNzB3Mnlod0hvd3k3TTRFNE92a2puMkdMb05WY1BWdk9IckYxMmd1WHdWY29xZ3BUVWpUMzBsYi1rZlJRdnFkdmwyR2lzbWJhVnBPRGFsbmVKQ0t2cGxFMzNPV0xfVWRiYXEzcHM?oc=5",
+            "published_at": "2026-12-10T08:00:00+00:00"
+          },
+          {
+            "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5",
+            "published_at": "2026-12-10T08:00:00+00:00"
+          },
+          {
+            "title": "US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd3hHRDVDamxwdDRRWDNhME5lSmtiN1A0Q0lfeTNXOE10bF80V09kWTJBWjdxNzNmVXktNU9NWkczUTJsc1M0a2lzSjV1QUZ0dkt2dWY5RE81UDNzNzVHZVdpQ2M4bFBlU3RBVXRxY2w0UEhycU01S1I4N1lScjRrUHRsOUFFYWRub2pMR0twRmhtRVoxOHJKQmxkMldzRjBoRFd2aWlXNWlVTlo1Mjk3NDZJZFpKM2JXbFNKZnZZRQ?oc=5",
+            "published_at": "2026-12-15T08:00:00+00:00"
+          },
+          {
+            "title": "G20 leaders diverge from Trump, US and China discuss trade",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
+            "published_at": "2026-12-16T18:30:45+00:00"
+          },
+          {
+            "title": "U.S. and China agree to extend trade truce by 6 months",
+            "source": "Axios",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZQmxCVWZSVjhGeVF1VFZKMHRMc1NORW83cDZfVmZldjdFOGlFS2Z3eE5SbV9JX1BCWkJmZGZSUFZ5LWVKRnh6dll4RVJXVk9YUm1hZDN4Y25ibGFfR1pJTUJyX2Q5N1E?oc=5",
+            "published_at": "2026-12-23T21:46:47+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-10T08:00:00+00:00",
+        "search_query": "us china extend",
+        "search_days": 730,
+        "searched_days": null,
+        "search_status": "matched"
       }
     },
     {
@@ -243,6 +357,10 @@
         {
           "at": "2026-12-24T05:32:13.157333+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T06:27:39.105709+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -282,10 +400,6 @@
       "update_count": 4,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-23T20:12:09.972060+00:00",
-          "source_count": 3
-        },
         {
           "at": "2026-12-23T21:07:16.843536+00:00",
           "source_count": 3
@@ -328,6 +442,10 @@
         },
         {
           "at": "2026-12-24T05:32:13.157333+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T06:27:39.105709+00:00",
           "source_count": 1
         }
       ],
@@ -369,10 +487,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T20:12:09.972060+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-23T21:07:16.843536+00:00",
           "source_count": 1
         },
@@ -414,6 +528,10 @@
         },
         {
           "at": "2026-12-24T05:32:13.157333+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T06:27:39.105709+00:00",
           "source_count": 1
         }
       ],
@@ -460,6 +578,10 @@
         },
         {
           "at": "2026-12-24T05:32:13.157333+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T06:27:39.105709+00:00",
           "source_count": 1
         }
       ],
@@ -508,10 +630,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T20:12:09.972060+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-23T21:07:16.843536+00:00",
           "source_count": 1
         },
@@ -554,6 +672,10 @@
         {
           "at": "2026-12-24T05:32:13.157333+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T06:27:39.105709+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -573,69 +695,75 @@
       }
     },
     {
-      "id": "e1992b5fd679",
-      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-      "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4382/live/facc99a0-fee3-11f1-9f6b-0f12987c0a22.jpg",
+      "id": "8a198e70d322",
+      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+      "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg",
       "category": "Europe/UK",
       "importance": "Major",
       "background_only": false,
-      "score": 49.1,
-      "published_at": "2026-12-24T03:50:05+00:00",
-      "source_count": 3,
+      "score": 49.7,
+      "published_at": "2026-12-24T05:48:45+00:00",
+      "source_count": 2,
       "reasons": [
         "high-impact event",
-        "3 trusted sources",
-        "broad recent coverage"
+        "large scale",
+        "2 trusted sources"
       ],
       "sources": [
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNlF1Y01QVDJnMjNvMl9HYkhqWHpEazBkdjFDSmllUjhCeDJVbGZjWUotVm9mczhjaXFBeDdSUmV4WkVxbG5UbkhpeTRVWGw3VWlLaVlDLXhWWUZ2R3NwRHBpUExfQ1I3Z3VCaFBXVUF5eWNGTlJnenMwMUM4YTdBYjdrYk1fVGc5aWloREt3NGRnejVFdEcwVGV3b19tMEhXOUVKbV9kdW16QWxUZkI4bDFwZ0VWMGxZcEhtbA?oc=5",
-          "published_at": "2026-12-23T23:06:32+00:00",
-          "paywalled": false
-        },
-        {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-23T16:54:36+00:00",
+          "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-24T05:21:40+00:00",
           "paywalled": false
         },
         {
           "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRDh4ekw1eWRNZkdnRjhDQUthS3c4LVY3ZW5sSXo3TWJYLU5BakVCSXk5WVA3Z3FnNGJaQUpaOFhNRVZpOXRwX3NsWEJGYjNEZnhyZW5uZURxRDlqSGlWM0hzV3JNT1FhdmxMT1lXX1lyX1YybjMwMDhuX3Bia3F2NVRpVzBPSFhVOGYzUXdYNnZQVURvMjFidEVWb3hOTlc0REVfVUlfVnFCdmptT2E1WNIBtgFBVV95cUxPM0dKdmZnWmZqUWNXd0JocExaWmtITU55aHFaWkQ3YXl2N0V5NXhHSnNmV20tRFhuNng4a2FRNk85dFp3VGNWd3NvRjRmVldlWGl4Nm5ER3NSRHRhQUpBR0RLUXRjN1pNdmFoMFhQdVVYMlVFYVV2Z3ZtcVhGV01HY0xpcmlIdXF1eGtua3ZPc1g4eGVhb1lZUWpBaWVzd3JaUWFGZkJLaEpUb0FabkJhdmN0U3Q1Zw?oc=5",
-          "published_at": "2026-12-24T03:50:05+00:00",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVkxWOG53Zzg0VmY1WTRTcUxYZjB2OFp0UHk5WjMwN1RVQXdpd3FPTjJmZHFpX3VUS21lNWZ2QmFBMzhiejJhNVVYYmozejN3U0RJVk9HQ1FGMll1aTQxYzd1X2hHdlowWU5rYk1Xck5mWmpreUNHbEhkcV9IejRob1d2eFUycUN1Tmt5NjBmdXUxNmN4aEJVOE9EdHhrUVVaUktGNHJCMGZuZU1aUm1PZ3Vn0gG3AUFVX3lxTE14VUMwdDRteVhIUmdtWUtwQmhqaHZqb2VuRjhsd2dkZEp6enFsOTVYOWF5cmFkRFNTSlhrUUFxNHl2czkxNk9pek50LVR5M1ByTUFoLTNsVzg5SWc0T3h4MjE4cDZNVHJwejdTMnhZWktYQ3FkWmQzWTFULVFzWmZiX1VHRGQ2VGpvY2xCcnN5cHNmQTFaVklEckRkMVNFSlFYNV96TDBoZWdSMXZfcExXQ09keURBbw?oc=5",
+          "published_at": "2026-12-24T05:48:45+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-      "first_reported_at": "2026-12-23T20:27:51+00:00",
-      "update_count": 2,
-      "updated": false,
+      "lead_url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+      "first_reported_at": "2026-12-23T10:15:38+00:00",
+      "update_count": 16,
+      "updated": true,
       "coverage_history": [
         {
+          "at": "2026-12-23T21:07:16.843536+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-23T21:31:59.226390+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-23T22:27:20.856142+00:00",
+          "source_count": 4
+        },
+        {
           "at": "2026-12-23T23:22:15.408963+00:00",
-          "source_count": 2
+          "source_count": 4
         },
         {
           "at": "2026-12-24T00:17:17.295868+00:00",
-          "source_count": 2
+          "source_count": 3
         },
         {
           "at": "2026-12-24T01:12:17.652960+00:00",
-          "source_count": 2
+          "source_count": 4
         },
         {
           "at": "2026-12-24T01:51:06.222660+00:00",
-          "source_count": 2
+          "source_count": 3
         },
         {
           "at": "2026-12-24T02:47:29.644765+00:00",
-          "source_count": 2
+          "source_count": 3
         },
         {
           "at": "2026-12-24T03:42:30.674915+00:00",
-          "source_count": 2
+          "source_count": 3
         },
         {
           "at": "2026-12-24T04:37:19.148572+00:00",
@@ -644,15 +772,38 @@
         {
           "at": "2026-12-24T05:32:13.157333+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-24T06:27:39.105709+00:00",
+          "source_count": 2
         }
       ],
       "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "finland russia unmanned",
+        "earlier_reporting": [
+          {
+            "title": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTEZxcS0yaE4wN0FGZ3d0YWxHYnU1c2pGWjlWVzJkLWxhZWQxNlduVC1RZEJCSnZMWG42OW05b09DaXNQaU5rdXZhZTlGZDZTcWFUanE1WHM5Ymh5X2Z1aGJ4RE02OXlIc1FvM0Z2U0VheHY2dk94aklpNFpCVnFHa2FMeWZoUWhjamhyNUktUjVnLS13eHVhWFhQNE1CdTk4RFYwdHViTElSQzc4X0xCU3c3WVkwQ3prUG1MclpwUDNSdFdkRVE?oc=5",
+            "published_at": "2026-12-14T18:50:27+00:00"
+          },
+          {
+            "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+            "source": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NT0JGOGQwWk9vWVk4S3RWNmJnempiUFFNOXVjdkpEWTBGdU04c0l1Q1pkZHFnY2pZWmI2Wnc1TlNBR1ZsS3JXXzZJeG96bUJJV0tERXJTaE5JRlU?oc=5",
+            "published_at": "2026-12-22T21:32:03+00:00"
+          },
+          {
+            "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeTNwWkFpYnhubTJ2bEUxSVZxdVoyNjE4NGhiQy1LdFpRT3VHYm5wQk1VUXcxbUpCMFNSNnMwSEtvdDdrdkRFdE1RWDFOLU5LZVZaa0lxTTRNLW16dDJEYzZyVm1IY25CRllnMnFYRjZtMlg4ang1aG52LVpBNEt1OHk3Yy1IWWtmZXF3Vks2OEM1R05wSTJxNEhkYm9UNjhWRUxRVXloT1VKa0RnQ0hHYtIBtgFBVV95cUxOTnFaMXowOVk1YjFwTXVqU09QSFFqOEIzSUViNEdTOG9yYXk5Unk2OHhNZWZKTk13YzNXSldKdWNlNXJoVUNBSDdkM2J2dE1IX19NVXpkYWVtMW54Tkp0WWhUcGQ2MmxqcWc4V0Vpb3FyMFVzUXgzS2lOZ1gtWkZWcVhHaXJJajE3UnljOFNiRzBqR1RrakViXzJEQjFxMk5TdXZjRjR2ZmdGQ09BRW5jbVR2ZXV4UQ?oc=5",
+            "published_at": "2026-12-23T11:09:31+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-14T18:50:27+00:00",
+        "search_query": "christmas ukraine russia ceasefire",
         "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
+        "searched_days": 30,
+        "search_status": "matched"
       }
     },
     {
@@ -736,6 +887,10 @@
         {
           "at": "2026-12-24T05:32:13.157333+00:00",
           "source_count": 4
+        },
+        {
+          "at": "2026-12-24T06:27:39.105709+00:00",
+          "source_count": 4
         }
       ],
       "context": {
@@ -782,10 +937,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T20:12:09.972060+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-23T21:07:16.843536+00:00",
           "source_count": 2
         },
@@ -828,6 +979,10 @@
         {
           "at": "2026-12-24T05:32:13.157333+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-24T06:27:39.105709+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -837,125 +992,6 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
-      }
-    },
-    {
-      "id": "8a198e70d322",
-      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
-      "category": "Europe/UK",
-      "importance": "Major",
-      "background_only": false,
-      "score": 48.3,
-      "published_at": "2026-12-24T03:08:34+00:00",
-      "source_count": 3,
-      "reasons": [
-        "high-impact event",
-        "3 trusted sources",
-        "broad recent coverage",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-23T18:43:15+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
-          "published_at": "2026-12-24T03:08:34+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDF5Um1lWmFIYVlpTFVIUVNZbk4tenduX2VFWnRxa1U1RklDcnZzeXF2aXFjbklaa1hyMmVfOE9tcGwyLVJyUU9ITkduSDN2R2xhajk3MGwtM0EwVXJZTEtnT3pLRm9pMzRveVZkckx6ZzFKU0JZQXpWUmV5N3B6eDBPVFpwWUx6bGN2ZkIwMU9INWl2Y2llMEFUN2EyVmVuYWp6MllDRFdxa0ROdHdTUDdjQnfSAboBQVVfeXFMTVB4cDlTX1JFeWV2S0U1VG16VDVyTTg4d25CSkdKdnEwZzJUX2RiTllFQ3RfS3NGTTRvbzZzQVlyRGpWMVdWcnhBUWNGQ1RqMENrVl9YLTg2MzF3MXNHNk9sdDY4cmVzSjJvSzN0Z1VmT0ZleEhQOEFqa0VxQVhPZGRIZV9yRHBxTTM4d3VmbXByczNQNFVLMmF1d0RXd3E1MEFOUEVVVVBWR3V4WkJWQzlQUTR1ZU9kVkV3?oc=5",
-          "published_at": "2026-12-23T22:38:37+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "first_reported_at": "2026-12-23T10:15:38+00:00",
-      "update_count": 15,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-23T20:12:09.972060+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-23T21:07:16.843536+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-23T21:31:59.226390+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-23T22:27:20.856142+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-23T23:22:15.408963+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-24T00:17:17.295868+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-24T01:12:17.652960+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-24T01:51:06.222660+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-24T02:47:29.644765+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-24T03:42:30.674915+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-24T04:37:19.148572+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-24T05:32:13.157333+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "At least 12 people killed in Russian attacks across Ukraine",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWZ3SVNmQUljS2lrNW13ZDl5QndySWJMTWFqdzZHRlJmLWNxbkROSnA1My1YTlVma05rYlB1dVZUcmNoWWpYd2l2M2NldXo5azlzeGpOTHh5cDJYSTk2c2doZklBZ2h5ZExUcGl6ZHRBSW8yaGZrOXJLZDJwZzUwLUNsWkE5LVFqTmEwckR2VG91dkFaV0o3Z3gxVks3eEkwR1puOE1KZFVkQ25Cc2fSAbMBQVVfeXFMTTMzWEVwRElUdlk1Z1FyWlNPQW5ncEZ0dnNnLW1ielZHLXNlZjRWY1NQMkN0dDJsRS1oSlBaYjlnZnFNU2dob21hUWNZNi1nUDc3dUV2bjA1RHRqWHV5SHRLbnBjWHpXS21hM01Td1BHUzVuLVhqMlh0OFZSZERHUjVEMjdicUhMTVhFNUZmWU5uQXBvRHF5TUZZaktJeUpKTTFTSkRCTzNGU0F6YU5CV0haUms?oc=5",
-            "published_at": "2026-12-05T20:35:20+00:00"
-          },
-          {
-            "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
-            "source": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
-            "published_at": "2026-12-17T12:30:24+00:00"
-          },
-          {
-            "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5",
-            "published_at": "2026-12-19T08:00:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-05T20:35:20+00:00",
-        "search_query": "russian ukraine christmas ceasefire",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "matched"
       }
     },
     {
@@ -987,10 +1023,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T20:12:09.972060+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-23T21:07:16.843536+00:00",
           "source_count": 2
         },
@@ -1032,6 +1064,10 @@
         },
         {
           "at": "2026-12-24T05:32:13.157333+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T06:27:39.105709+00:00",
           "source_count": 1
         }
       ],
@@ -1088,6 +1124,10 @@
         },
         {
           "at": "2026-12-24T05:32:13.157333+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-24T06:27:39.105709+00:00",
           "source_count": 2
         }
       ],
@@ -1170,6 +1210,10 @@
         {
           "at": "2026-12-24T05:32:13.157333+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T06:27:39.105709+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1211,6 +1255,10 @@
         {
           "at": "2026-12-24T05:32:13.157333+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T06:27:39.105709+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1218,7 +1266,7 @@
         "coverage_from": null,
         "search_query": "south africa crash",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -1291,6 +1339,10 @@
         {
           "at": "2026-12-24T05:32:13.157333+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-24T06:27:39.105709+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1350,10 +1402,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T20:12:09.972060+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-23T21:07:16.843536+00:00",
           "source_count": 3
         },
@@ -1395,6 +1443,10 @@
         },
         {
           "at": "2026-12-24T05:32:13.157333+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-24T06:27:39.105709+00:00",
           "source_count": 2
         }
       ],
@@ -1495,6 +1547,10 @@
         {
           "at": "2026-12-24T05:32:13.157333+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-24T06:27:39.105709+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1531,7 +1587,7 @@
         {
           "name": "Axios",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PSVJuV29fdDBmRUNuZ2syU2xYb1c5ODV3ZS1wT1JfOTdhYVh6dHpQV3RuZXM0ZWNhUGxTX0dtMEUzZTU4akRoYlpTbkM2NTRLM2laN09sY0ZvT2pub1Ayc204cm5LZw?oc=5",
-          "published_at": "2026-12-23T12:55:44+00:00",
+          "published_at": "2026-12-23T12:12:19+00:00",
           "paywalled": false
         }
       ],
@@ -1542,6 +1598,10 @@
       "coverage_history": [
         {
           "at": "2026-12-24T05:32:13.157333+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-24T06:27:39.105709+00:00",
           "source_count": 2
         }
       ],
@@ -1559,6 +1619,47 @@
         "search_days": 730,
         "searched_days": 30,
         "search_status": "matched"
+      }
+    },
+    {
+      "id": "f28418161f92",
+      "title": "About 20 people die in landslides caused by torrential rain in Congo’s capital",
+      "summary": "About 20 people die in landslides caused by torrential rain in Congo’s capital AP News",
+      "image": "",
+      "category": "World",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 38.3,
+      "published_at": "2026-12-21T15:08:00+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZUVBT0lDRTV4WGxWQ2Y0akl5dHZ0ei1WUFJEQUNzRzFPRGJQSWJJWm90TXhHa25wVG9LMGdia3BMdWZLQVpfMjRiTk1oR29MUEN1d2dMTXJuYkx4djRSRG5BRkdWem9hNG1sY2hldmJFN2FvT09YYmZRR3U3eUlQZ09zc2g3RjQ0MnhBRXpPX1NTbUQ1?oc=5",
+          "published_at": "2026-12-21T15:08:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZUVBT0lDRTV4WGxWQ2Y0akl5dHZ0ei1WUFJEQUNzRzFPRGJQSWJJWm90TXhHa25wVG9LMGdia3BMdWZLQVpfMjRiTk1oR29MUEN1d2dMTXJuYkx4djRSRG5BRkdWem9hNG1sY2hldmJFN2FvT09YYmZRR3U3eUlQZ09zc2g3RjQ0MnhBRXpPX1NTbUQ1?oc=5",
+      "first_reported_at": "2026-12-21T15:08:00+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-24T06:27:39.105709+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "congo die landslides",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
       }
     },
     {
@@ -1588,10 +1689,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-23T20:12:09.972060+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-23T21:07:16.843536+00:00",
           "source_count": 1
@@ -1635,6 +1732,10 @@
         {
           "at": "2026-12-24T05:32:13.157333+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T06:27:39.105709+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1675,6 +1776,42 @@
       "published_at": "2026-12-23T02:55:23+00:00"
     },
     {
+      "title": "Trump says US will extend trade truce with China",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
+      "published_at": "2026-12-10T08:00:00+00:00"
+    },
+    {
+      "title": "Donald Trump says US and China will extend trade truce",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYk1tRElOUlpkWEljYVltUF8ycENWcnhsNzB3Mnlod0hvd3k3TTRFNE92a2puMkdMb05WY1BWdk9IckYxMmd1WHdWY29xZ3BUVWpUMzBsYi1rZlJRdnFkdmwyR2lzbWJhVnBPRGFsbmVKQ0t2cGxFMzNPV0xfVWRiYXEzcHM?oc=5",
+      "published_at": "2026-12-10T08:00:00+00:00"
+    },
+    {
+      "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5",
+      "published_at": "2026-12-10T08:00:00+00:00"
+    },
+    {
+      "title": "US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd3hHRDVDamxwdDRRWDNhME5lSmtiN1A0Q0lfeTNXOE10bF80V09kWTJBWjdxNzNmVXktNU9NWkczUTJsc1M0a2lzSjV1QUZ0dkt2dWY5RE81UDNzNzVHZVdpQ2M4bFBlU3RBVXRxY2w0UEhycU01S1I4N1lScjRrUHRsOUFFYWRub2pMR0twRmhtRVoxOHJKQmxkMldzRjBoRFd2aWlXNWlVTlo1Mjk3NDZJZFpKM2JXbFNKZnZZRQ?oc=5",
+      "published_at": "2026-12-15T08:00:00+00:00"
+    },
+    {
+      "title": "G20 leaders diverge from Trump, US and China discuss trade",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
+      "published_at": "2026-12-16T18:30:45+00:00"
+    },
+    {
+      "title": "U.S. and China agree to extend trade truce by 6 months",
+      "source": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZQmxCVWZSVjhGeVF1VFZKMHRMc1NORW83cDZfVmZldjdFOGlFS2Z3eE5SbV9JX1BCWkJmZGZSUFZ5LWVKRnh6dll4RVJXVk9YUm1hZDN4Y25ibGFfR1pJTUJyX2Q5N1E?oc=5",
+      "published_at": "2026-12-23T21:46:47+00:00"
+    },
+    {
       "title": "US CDC reports 13 measles-related deaths in 2026 as nationwide outbreak surges",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQTR4S1JGVXhYSjNfOXMxZ2V6TUdSQVlmYUdtUXpPMEQxWl9BUFlqMXo0NGZ6ZVJzc3lMMmEybUtZREJtMlp2T3c5UXRXRG5BQ1VZeS1udFNXOFJpbVlMSEE2VUpoNzVKTXdfQlYyT2hobkppZEx2QjE4QmxwWXdVeHV3WkRpSnpZUzlsWWZxSHIyZnYyQWtUVFFOZkVnZ3p6LXhzckZOUmIyZnJwTHpKVGlRam5vRUhPY09PWktqNFNkUXBLa19BbHAtU1gzUGNOUWdIR1ZVX3RYZnpz?oc=5",
@@ -1687,22 +1824,22 @@
       "published_at": "2026-12-19T19:26:00+00:00"
     },
     {
-      "title": "At least 12 people killed in Russian attacks across Ukraine",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWZ3SVNmQUljS2lrNW13ZDl5QndySWJMTWFqdzZHRlJmLWNxbkROSnA1My1YTlVma05rYlB1dVZUcmNoWWpYd2l2M2NldXo5azlzeGpOTHh5cDJYSTk2c2doZklBZ2h5ZExUcGl6ZHRBSW8yaGZrOXJLZDJwZzUwLUNsWkE5LVFqTmEwckR2VG91dkFaV0o3Z3gxVks3eEkwR1puOE1KZFVkQ25Cc2fSAbMBQVVfeXFMTTMzWEVwRElUdlk1Z1FyWlNPQW5ncEZ0dnNnLW1ielZHLXNlZjRWY1NQMkN0dDJsRS1oSlBaYjlnZnFNU2dob21hUWNZNi1nUDc3dUV2bjA1RHRqWHV5SHRLbnBjWHpXS21hM01Td1BHUzVuLVhqMlh0OFZSZERHUjVEMjdicUhMTVhFNUZmWU5uQXBvRHF5TUZZaktJeUpKTTFTSkRCTzNGU0F6YU5CV0haUms?oc=5",
-      "published_at": "2026-12-05T20:35:20+00:00"
+      "title": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTEZxcS0yaE4wN0FGZ3d0YWxHYnU1c2pGWjlWVzJkLWxhZWQxNlduVC1RZEJCSnZMWG42OW05b09DaXNQaU5rdXZhZTlGZDZTcWFUanE1WHM5Ymh5X2Z1aGJ4RE02OXlIc1FvM0Z2U0VheHY2dk94aklpNFpCVnFHa2FMeWZoUWhjamhyNUktUjVnLS13eHVhWFhQNE1CdTk4RFYwdHViTElSQzc4X0xCU3c3WVkwQ3prUG1MclpwUDNSdFdkRVE?oc=5",
+      "published_at": "2026-12-14T18:50:27+00:00"
     },
     {
-      "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
-      "published_at": "2026-12-17T12:30:24+00:00"
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NT0JGOGQwWk9vWVk4S3RWNmJnempiUFFNOXVjdkpEWTBGdU04c0l1Q1pkZHFnY2pZWmI2Wnc1TlNBR1ZsS3JXXzZJeG96bUJJV0tERXJTaE5JRlU?oc=5",
+      "published_at": "2026-12-22T21:32:03+00:00"
     },
     {
-      "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+      "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
       "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5",
-      "published_at": "2026-12-19T08:00:00+00:00"
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeTNwWkFpYnhubTJ2bEUxSVZxdVoyNjE4NGhiQy1LdFpRT3VHYm5wQk1VUXcxbUpCMFNSNnMwSEtvdDdrdkRFdE1RWDFOLU5LZVZaa0lxTTRNLW16dDJEYzZyVm1IY25CRllnMnFYRjZtMlg4ang1aG52LVpBNEt1OHk3Yy1IWWtmZXF3Vks2OEM1R05wSTJxNEhkYm9UNjhWRUxRVXloT1VKa0RnQ0hHYtIBtgFBVV95cUxOTnFaMXowOVk1YjFwTXVqU09QSFFqOEIzSUViNEdTOG9yYXk5Unk2OHhNZWZKTk13YzNXSldKdWNlNXJoVUNBSDdkM2J2dE1IX19NVXpkYWVtMW54Tkp0WWhUcGQ2MmxqcWc4V0Vpb3FyMFVzUXgzS2lOZ1gtWkZWcVhHaXJJajE3UnljOFNiRzBqR1RrakViXzJEQjFxMk5TdXZjRjR2ZmdGQ09BRW5jbVR2ZXV4UQ?oc=5",
+      "published_at": "2026-12-23T11:09:31+00:00"
     },
     {
       "title": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
@@ -1741,12 +1878,6 @@
       "published_at": "2026-12-07T12:13:11+00:00"
     },
     {
-      "title": "Trump says US will extend trade truce with China",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
-      "published_at": "2026-12-10T08:00:00+00:00"
-    },
-    {
       "title": "Gold mine collapse kills at least 70 people in Sudan’s West Kordofan",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMktYQ2hUMEU5N0ZPUE95ZEdwd3hUUXU4VHI1MU9VODZWTzZBVGR0UHMwVG42ZUZ6NUwwWGRKaDFuZGZBR1diRWZBaGVBeW5FTkxTMXRVSXJ1MURFOGdjWFpLdkpkZ2QxLU0wLXRvbFJQalJuUkYwYmE0YjF5N004dTFqS080eUJESFowQUdjX3pJUS0tRE9mSFdzaUw0SVRwemFMNTJkbTVaOFNq0gGyAUFVX3lxTE05UGhrVVhFYTJnRERoUTZWcmxwM1kxVlVQNU1zWGJUNk5HSV9ESmt0QVRhM05JOEZXNXpPTU95RkxhRU1FQlhwUmFWWFR0b3VXdkRxVlZ3azBmaHVRclM3aEtfQ2tBeDFUWEN5VmtHZVN4dXpsTnBrLVB0aUpIS1pONzZiaXItU05QaUhtOVFaZ3lXMVd1NHhEcEZaVGZQV25RWnAxczJzUFpTODB5aThGcEE?oc=5",
@@ -1763,6 +1894,12 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYl9ZRFd6bkE0NF9zbk9YS18ycVRxTVBaZ1NxdU4ySlFJenRjY3JaQWowV2FPaGE3YnZ3eVluU2Jzak1XOGFrZjY0b0FkS2pKdHoyOTdVYmdDWHR4TW12THFORmJtbkg4X0hIZVZtWURpOVNsd2JWUC1ld2gxeEx5bDN3YjBJTnpxc2lVSEVnRlBjbV9XbndNTTZENlNoYVVuanBKN2VRVk8tdjZfNXfSAbMBQVVfeXFMTlR1bUZYdjB5dWNCNnl1N1pTR0JMMGltb09Oc0pBNFYxelNzU0dwendZVUtnQ3JoMy15dkQ0aXBrSjVMdzlubjRsa0pQc1R0ZnVPbl9YMzB5OThza0k1UkdMOHpha0JaUFlYM2NFNnM5aVZCeDZjSlJJUVVLdzBpU0RZRFU5STNkY0ZPandlWUtrMlhYX1MzUlJIdTVwV1hvdmFWcHEwVXFrajlPX3VRUkJrWFE?oc=5",
       "published_at": "2026-09-22T07:00:00+00:00"
+    },
+    {
+      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T05:21:40+00:00"
     },
     {
       "title": "SpaceX Acknowledges Slowing Starlink Over Ukraine Drone Use",
@@ -1837,12 +1974,6 @@
       "published_at": "2026-12-23T14:21:00+00:00"
     },
     {
-      "title": "Trump warns China chip curbs could force trade war, hinting at veto",
-      "source": "Axios",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PSVJuV29fdDBmRUNuZ2syU2xYb1c5ODV3ZS1wT1JfOTdhYVh6dHpQV3RuZXM0ZWNhUGxTX0dtMEUzZTU4akRoYlpTbkM2NTRLM2laN09sY0ZvT2pub1Ayc204cm5LZw?oc=5",
-      "published_at": "2026-12-23T12:55:44+00:00"
-    },
-    {
       "title": "Kremlin says Russia will stick to holiday ceasefire if Kyiv does too",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYjlRMFd2bl9VdE1hVVJkV0Y0VEx4RFphemNtNzhUV0VzTG1zZUJkdzQwbVN1WUctNU1kTHB1NkxjMzVNcDdGSkZ6SUx4MUJvLTNxZEttM3Y0SWVneHFfaFlKaG9KNmxaZHJNMWg1STIwQWJXS2FYY3Jfb1JoS1k0WG9LdG5IcE5BVmRZQUJzUjJYYjFUMnJoRHZmWTdnQQ?oc=5",
@@ -1859,6 +1990,12 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMEVVYkN2UHZCOTkzTVhHZDBUOElUTXlqaElKWTBxcnN2VVJ5X1VRNy1HQW5zcUxnYlZ4NGpsTDlQYjBmLXlJM1B2QzhiZnUwVVVaclBGcUM0bUlxNm9uOUhWMjhpckEtLVFxSURfMF9lUTBCNGxCakZzTnFjdzJxV1FpN1lWbFZtN3VzTmpEcWxCWXNaQ1d4aFBDN1FQVXJpRWIwdTl5WHlJTzFwTGpzSGN6eWt2OF9VeUg4?oc=5",
       "published_at": "2026-12-23T12:16:56+00:00"
+    },
+    {
+      "title": "Trump warns China chip curbs could force trade war, hinting at veto",
+      "source": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PSVJuV29fdDBmRUNuZ2syU2xYb1c5ODV3ZS1wT1JfOTdhYVh6dHpQV3RuZXM0ZWNhUGxTX0dtMEUzZTU4akRoYlpTbkM2NTRLM2laN09sY0ZvT2pub1Ayc204cm5LZw?oc=5",
+      "published_at": "2026-12-23T12:12:19+00:00"
     },
     {
       "title": "Switzerland's Basel quarantines dozens after measles outbreak",
@@ -2347,6 +2484,12 @@
       "published_at": "2026-12-19T10:17:20+00:00"
     },
     {
+      "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5",
+      "published_at": "2026-12-19T08:00:00+00:00"
+    },
+    {
       "title": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNV9lX3NQZFhmcF9RY1Exa1JTNGNManZvZ1FzTG9QYllNb09LZmFONDNTSnJNcEVTZ0pWY29sekFObF9oUHZtaU5FVTJmZkVKRXVFMlFsUFdIdXFmYVhCQnRCajM4eEkwS2pXNVRxMmF0cUJCb2doblNiQ01oUHJYLU1EbUpoQkU2ZXh1ZEZVN2ZkVVd0ZktPT1llX2xINXM3bm9WSENkalJzdw?oc=5",
@@ -2647,6 +2790,12 @@
       "published_at": "2026-12-17T13:52:29+00:00"
     },
     {
+      "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
+      "published_at": "2026-12-17T12:30:24+00:00"
+    },
+    {
       "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
@@ -2813,12 +2962,6 @@
       "source": "Stavanger Aftenblad",
       "url": "https://www.aftenbladet.no/lokalt/i/n9qmyB/endrer-planene-etter-naboprotester?utm_medium=rss",
       "published_at": "2026-12-16T19:18:21+00:00"
-    },
-    {
-      "title": "G20 leaders diverge from Trump, US and China discuss trade",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
-      "published_at": "2026-12-16T18:30:45+00:00"
     },
     {
       "title": "India coal mine blast toll rises to 18, hopes of survivors fade",
@@ -3083,12 +3226,6 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGdvOXJsQ3pnd0g2UzFLRVhmMERkdVNQMUFUTE9Ed1JLc2dSQ0NHc1poWWNLN2FNMmtuZmh4dkV4SGgyMlo5MU9GWkU1RGxjWUd2MUJNWWh5Q2pXVVlpVFJ2T3poMVBQZ2FscXYya09tMk1iSGpBODF2clZZY1VvR2hSa3ZaUHRINU9wT2VhekJwVVE1aDBRWjZ6emVWcTlhQk1Nd2pVcU4wX3M?oc=5",
       "published_at": "2026-12-15T08:25:10+00:00"
-    },
-    {
-      "title": "US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd3hHRDVDamxwdDRRWDNhME5lSmtiN1A0Q0lfeTNXOE10bF80V09kWTJBWjdxNzNmVXktNU9NWkczUTJsc1M0a2lzSjV1QUZ0dkt2dWY5RE81UDNzNzVHZVdpQ2M4bFBlU3RBVXRxY2w0UEhycU01S1I4N1lScjRrUHRsOUFFYWRub2pMR0twRmhtRVoxOHJKQmxkMldzRjBoRFd2aWlXNWlVTlo1Mjk3NDZJZFpKM2JXbFNKZnZZRQ?oc=5",
-      "published_at": "2026-12-15T08:00:00+00:00"
     },
     {
       "title": "AstraZeneca to buy biotech Rhythm for $11.2bn",
@@ -3719,18 +3856,6 @@
       "source": "Bloomberg Government News",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNXpScHRTVlN2ZGZQbHVva3FlM19RZFRjNWlJc1I1QS1xSHNsc0FTTEE5TUstZEVrYnhjeHp1Q05WZjVMR2pNVjVuZ1NieWF4Rzk3WVlnekMtTDBMUy1EWmU1dEdVaFZhQzBWY1Izc3JCTXpBdTVVZXNUQTZab3dVUzB3d1lvaFR5WTNDa1Y5M0JZejVLNTV3MlJhVVN4aXY1N3YteURJRXRYR3g0TFI3bw?oc=5",
       "published_at": "2026-12-10T10:00:00+00:00"
-    },
-    {
-      "title": "Donald Trump says US and China will extend trade truce",
-      "source": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYk1tRElOUlpkWEljYVltUF8ycENWcnhsNzB3Mnlod0hvd3k3TTRFNE92a2puMkdMb05WY1BWdk9IckYxMmd1WHdWY29xZ3BUVWpUMzBsYi1rZlJRdnFkdmwyR2lzbWJhVnBPRGFsbmVKQ0t2cGxFMzNPV0xfVWRiYXEzcHM?oc=5",
-      "published_at": "2026-12-10T08:00:00+00:00"
-    },
-    {
-      "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5",
-      "published_at": "2026-12-10T08:00:00+00:00"
     },
     {
       "title": "8.7 million in South Sudan face hunger as famine risk rises in five counties",
@@ -4417,6 +4542,12 @@
       "published_at": "2026-12-05T22:18:40+00:00"
     },
     {
+      "title": "At least 12 people killed in Russian attacks across Ukraine",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWZ3SVNmQUljS2lrNW13ZDl5QndySWJMTWFqdzZHRlJmLWNxbkROSnA1My1YTlVma05rYlB1dVZUcmNoWWpYd2l2M2NldXo5azlzeGpOTHh5cDJYSTk2c2doZklBZ2h5ZExUcGl6ZHRBSW8yaGZrOXJLZDJwZzUwLUNsWkE5LVFqTmEwckR2VG91dkFaV0o3Z3gxVks3eEkwR1puOE1KZFVkQ25Cc2fSAbMBQVVfeXFMTTMzWEVwRElUdlk1Z1FyWlNPQW5ncEZ0dnNnLW1ielZHLXNlZjRWY1NQMkN0dDJsRS1oSlBaYjlnZnFNU2dob21hUWNZNi1nUDc3dUV2bjA1RHRqWHV5SHRLbnBjWHpXS21hM01Td1BHUzVuLVhqMlh0OFZSZERHUjVEMjdicUhMTVhFNUZmWU5uQXBvRHF5TUZZaktJeUpKTTFTSkRCTzNGU0F6YU5CV0haUms?oc=5",
+      "published_at": "2026-12-05T20:35:20+00:00"
+    },
+    {
       "title": "Luigi Mangione says he’s ‘not a hero’ as he requests 25 year jail sentence",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/5/luigi-mangione-says-hes-not-a-hero-as-he-requests-25-year-jail-sentence?traffic_source=rss",
@@ -4637,39 +4768,36 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWjRRZU9oOWdBVjluaUtFUjRKYWctR25lQ1R0SFp2bXVnbWhiRUNxd1Y5dlFSa05XbmxpSFZOVjNuWFp2TUludzJmQkVyY3IwSExxaWgxM2QwRUJZaGN5OUtNTDhBZmtWT0hlUWZsWmU1ZmQyR3ZkVGUwVm5ZNWhMblhnMmNlenBBRFRudW1jdUhYU05ZSEh5cEhhRWlRd09BMldxc2hjaFI3S3BveXJQZFh4NGQ0V2dDTkwtaw?oc=5",
       "published_at": "2026-12-04T14:59:19+00:00"
-    },
-    {
-      "title": "Russia Says Five Killed in Fire at Nuclear Research Center",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUzd3a0ZOWUF2WWZndUtCMEJYTXFMTGl3MHhNaGkzVlNROVhwNC03Q25RVHNqWXA0bFphN1o2TmpDOFpnVlZ5c2Z5aTJTTzR1OGFHZDYxNDhNZHd5dFFMYXBwbWpxbUsyQ2VpSDMtNHpLMXI2VjNqY1FtNWRMUjlMOUV1blk5c3NXNDY4dU1icGRsZU1XLXQteDRhV21RX1JVZUxLVE9HZFlld3pocEE?oc=5",
-      "published_at": "2026-12-04T12:32:41+00:00"
-    },
-    {
-      "title": "Explosion at Russia’s secretive nuclear weapons centre kills five",
-      "source": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS0wzSENUQjNPb1BwcThqZFEtZlRqOWRiYWQ0REdJZDlacXJxMWRvellsdUdZelhtOEtyY2x3TTl4SnE0TC1UbUlDTDg3MzlnV1AxaDNLOWFyeTFfbXZHMVpJSlRKSmZaVEFxcEZvajBFSzJRTnV2dzdkUmotYVZyNG54QmQ?oc=5",
-      "published_at": "2026-12-04T11:04:42+00:00"
-    },
-    {
-      "title": "Death toll rises to 62 in unrest in Indonesia’s Papua region after independence anniversary",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWWRQVm84VFpCTW1ERFVNRktCRFl3ZVdiaEJ2YUl1WFNNN2I3LVREeFVyakJ3VnpMZUhGUmI5MnB2ZWM0bjJBbDB6ak1nWTRsYmFjbU9hdlJTMXBJYXEweURwQkpqeDk3aU9jWHl6U0xDUFJoaldiQ19LUXVDSUNjTWwzb0FFM3VKNDlzZUUyT08xeW53NlIxbG5WM3JtOGNFRWNKUjIxckxXd3c?oc=5",
-      "published_at": "2026-12-04T10:23:00+00:00"
-    },
-    {
-      "title": "Five dead in serious incident at Russian nuclear centre, officials say",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-04T09:21:24+00:00"
-    },
-    {
-      "title": "At least 62 killed in Indonesia's Papua riots since Tuesday, police say",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVU1xY1FpeG03SjZiWE9KanhoelZMem5yVklidEFCOGUzTndHN2ZsdFJ2alcwU1BiVmVVdEFiWERhcUhlbWM0ZWQyU21Xc2JOdGxXTFZsUFk0RlhMVTl5ZFFpVE9lUFlpM0dnUXF5UGxRM3cyR2xiSWlqdjhHRnF0N2tFMWZ6WXAyeHJGQVJ4azkzRzZVenZiWHYwRlJqc0VFakxhLUktYzI?oc=5",
-      "published_at": "2026-12-04T09:04:28+00:00"
     }
   ],
   "context_checks": {
+    "344cec232ff7": {
+      "version": 4,
+      "query": "south africa crash",
+      "at": "2026-12-24T06:27:39.105709+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "f28418161f92": {
+      "version": 4,
+      "query": "congo die landslides",
+      "at": "2026-12-24T06:27:39.105709+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "8a198e70d322": {
+      "version": 4,
+      "query": "christmas ukraine russia ceasefire",
+      "at": "2026-12-24T06:27:39.105709+00:00",
+      "stage": 0,
+      "matched": true,
+      "exhausted": false,
+      "searched_days": 30
+    },
     "9a0ca5a3d88f": {
       "version": 4,
       "query": "ai watchdog warns safety",
@@ -4678,15 +4806,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "344cec232ff7": {
-      "version": 4,
-      "query": "south africa crash",
-      "at": "2026-12-24T05:32:13.157333+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
     },
     "4ec8f9cad5a3": {
       "version": 4,
@@ -4750,15 +4869,6 @@
       "matched": true,
       "exhausted": false,
       "searched_days": 30
-    },
-    "f28418161f92": {
-      "version": 4,
-      "query": "congo die landslides",
-      "at": "2026-12-24T00:17:17.295868+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 365
     },
     "8c08421cb6d8": {
       "version": 4,
@@ -4926,15 +5036,6 @@
       "version": 4,
       "query": "afghan pakistani pakistan",
       "at": "2026-12-23T14:12:18.274791+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "8a198e70d322": {
-      "version": 4,
-      "query": "russian ukraine christmas ceasefire",
-      "at": "2026-12-23T13:17:50.563044+00:00",
       "stage": 3,
       "matched": false,
       "exhausted": true,
