@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T04:37:19.148572+00:00",
+  "generated_at": "2026-12-24T05:32:13.157333+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -19,7 +19,7 @@
       ],
       "sources": [
         {
-          "name": "BBC Technology",
+          "name": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-23T12:36:17+00:00",
           "paywalled": false
@@ -54,10 +54,6 @@
       "update_count": 6,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-23T19:17:21.807658+00:00",
-          "source_count": 3
-        },
         {
           "at": "2026-12-23T20:12:09.972060+00:00",
           "source_count": 3
@@ -100,6 +96,10 @@
         },
         {
           "at": "2026-12-24T04:37:19.148572+00:00",
+          "source_count": 5
+        },
+        {
+          "at": "2026-12-24T05:32:13.157333+00:00",
           "source_count": 5
         }
       ],
@@ -185,6 +185,10 @@
         {
           "at": "2026-12-24T04:37:19.148572+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-24T05:32:13.157333+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -235,6 +239,10 @@
         {
           "at": "2026-12-24T04:37:19.148572+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T05:32:13.157333+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -243,71 +251,6 @@
         "search_query": "ai watchdog warns safety",
         "search_days": 730,
         "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "4ec8f9cad5a3",
-      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-      "summary": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use Reuters",
-      "image": "",
-      "category": "Europe/UK",
-      "importance": "Major",
-      "background_only": false,
-      "score": 55.3,
-      "published_at": "2026-12-24T02:46:00+00:00",
-      "source_count": 4,
-      "reasons": [
-        "high-impact event",
-        "4 trusted sources",
-        "rapid cross-source coverage"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5",
-          "published_at": "2026-12-23T22:40:26+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS2FyQ0k4LWk3Z2RqRmlFZDRTek50SWZHUkVBYUZROUl2Z291Tmk1bHp2R2VheV9fZGFHWUF4bWd2NE5QcUZqZEVtZkVlQTltb2p5MG5xNkxPWG5zU3VYQjZPYjhXM25MdXNjMkdGWmhnaHB3ZWc4cE02Z3U2dDZoRzJBWnFxbWNLMUFTdzdaOVUzMUJ2Z3NkeWFPT0s5eVA5ekVja1p4YzRJV2d6MlE?oc=5",
-          "published_at": "2026-12-24T00:05:00+00:00",
-          "paywalled": true
-        },
-        {
-          "name": "BBC Technology",
-          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-23T23:54:02+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
-          "published_at": "2026-12-24T02:10:17+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5",
-      "first_reported_at": "2026-12-24T02:46:00+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-24T03:42:30.674915+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-24T04:37:19.148572+00:00",
-          "source_count": 4
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "spacex starlink ukraine",
-        "search_days": 730,
-        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -339,10 +282,6 @@
       "update_count": 4,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-23T19:17:21.807658+00:00",
-          "source_count": 3
-        },
         {
           "at": "2026-12-23T20:12:09.972060+00:00",
           "source_count": 3
@@ -385,6 +324,10 @@
         },
         {
           "at": "2026-12-24T04:37:19.148572+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T05:32:13.157333+00:00",
           "source_count": 1
         }
       ],
@@ -426,10 +369,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T19:17:21.807658+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-23T20:12:09.972060+00:00",
           "source_count": 1
         },
@@ -471,6 +410,10 @@
         },
         {
           "at": "2026-12-24T04:37:19.148572+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T05:32:13.157333+00:00",
           "source_count": 1
         }
       ],
@@ -513,6 +456,10 @@
       "coverage_history": [
         {
           "at": "2026-12-24T04:37:19.148572+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T05:32:13.157333+00:00",
           "source_count": 1
         }
       ],
@@ -561,10 +508,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T19:17:21.807658+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-23T20:12:09.972060+00:00",
           "source_count": 1
         },
@@ -606,6 +549,10 @@
         },
         {
           "at": "2026-12-24T04:37:19.148572+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T05:32:13.157333+00:00",
           "source_count": 1
         }
       ],
@@ -664,7 +611,7 @@
       "lead_url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
       "first_reported_at": "2026-12-23T20:27:51+00:00",
       "update_count": 2,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-23T23:22:15.408963+00:00",
@@ -692,6 +639,10 @@
         },
         {
           "at": "2026-12-24T04:37:19.148572+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-24T05:32:13.157333+00:00",
           "source_count": 3
         }
       ],
@@ -781,6 +732,10 @@
         {
           "at": "2026-12-24T04:37:19.148572+00:00",
           "source_count": 4
+        },
+        {
+          "at": "2026-12-24T05:32:13.157333+00:00",
+          "source_count": 4
         }
       ],
       "context": {
@@ -827,10 +782,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T19:17:21.807658+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-23T20:12:09.972060+00:00",
           "source_count": 2
         },
@@ -872,6 +823,10 @@
         },
         {
           "at": "2026-12-24T04:37:19.148572+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-24T05:32:13.157333+00:00",
           "source_count": 2
         }
       ],
@@ -927,10 +882,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T19:17:21.807658+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-23T20:12:09.972060+00:00",
           "source_count": 3
         },
@@ -972,6 +923,10 @@
         },
         {
           "at": "2026-12-24T04:37:19.148572+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-24T05:32:13.157333+00:00",
           "source_count": 3
         }
       ],
@@ -1032,10 +987,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-23T19:17:21.807658+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-23T20:12:09.972060+00:00",
           "source_count": 2
         },
@@ -1077,6 +1028,10 @@
         },
         {
           "at": "2026-12-24T04:37:19.148572+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T05:32:13.157333+00:00",
           "source_count": 1
         }
       ],
@@ -1129,6 +1084,10 @@
         },
         {
           "at": "2026-12-24T04:37:19.148572+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-24T05:32:13.157333+00:00",
           "source_count": 2
         }
       ],
@@ -1207,6 +1166,10 @@
         {
           "at": "2026-12-24T04:37:19.148572+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-24T05:32:13.157333+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1215,6 +1178,47 @@
         "search_query": "attack sanaa houthis",
         "search_days": 730,
         "searched_days": 180,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "344cec232ff7",
+      "title": "2 separate bus crashes in South Africa kill at least 21 people",
+      "summary": "2 separate bus crashes in South Africa kill at least 21 people AP News",
+      "image": "",
+      "category": "World",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 42.9,
+      "published_at": "2026-12-21T16:45:00+00:00",
+      "source_count": 1,
+      "reasons": [
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdFBGUVNvU1pDY3pKeU1jcDhzVWtkT25mSXhpM1FCeTRVNVI0QkdXRGlEdFRTTTBEYVRwQWluQU4tNlRBUS1Id2tKT0pybEhxLU00VHgzcVF4MFBDcklCUVBIcDk1emdKam1aWHlsYjMyaWo2VDJGV3lvWkFyREw2UVdaY0FaS21PdWlpbHpzMmJVUFlCdFhWd2NLV2hKczRq?oc=5",
+          "published_at": "2026-12-21T16:45:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdFBGUVNvU1pDY3pKeU1jcDhzVWtkT25mSXhpM1FCeTRVNVI0QkdXRGlEdFRTTTBEYVRwQWluQU4tNlRBUS1Id2tKT0pybEhxLU00VHgzcVF4MFBDcklCUVBIcDk1emdKam1aWHlsYjMyaWo2VDJGV3lvWkFyREw2UVdaY0FaS21PdWlpbHpzMmJVUFlCdFhWd2NLV2hKczRq?oc=5",
+      "first_reported_at": "2026-12-21T16:45:00+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-24T05:32:13.157333+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "south africa crash",
+        "search_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -1282,6 +1286,10 @@
         },
         {
           "at": "2026-12-24T04:37:19.148572+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-24T05:32:13.157333+00:00",
           "source_count": 2
         }
       ],
@@ -1384,6 +1392,10 @@
         {
           "at": "2026-12-24T04:37:19.148572+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-24T05:32:13.157333+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1479,6 +1491,10 @@
         {
           "at": "2026-12-24T04:37:19.148572+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-24T05:32:13.157333+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1491,90 +1507,42 @@
       }
     },
     {
-      "id": "cb11b3cb3df7",
-      "title": "Trump administration says the US and China agree to extend their trade truce for 6 months",
-      "summary": "Trump administration says the US and China agree to extend their trade truce for 6 months AP News",
+      "id": "b9b254fa38b5",
+      "title": "Trump warns China chip curbs could force trade war, hinting at veto",
+      "summary": "Trump warns China chip curbs could force trade war, hinting at veto Axios",
       "image": "",
-      "category": "World",
+      "category": "Tech",
       "importance": "Notable",
       "background_only": false,
       "score": 39.7,
-      "published_at": "2026-12-24T02:29:16+00:00",
-      "source_count": 7,
+      "published_at": "2026-12-23T16:45:49+00:00",
+      "source_count": 2,
       "reasons": [
-        "6 trusted sources",
-        "rapid cross-source coverage",
         "high-impact event",
         "2 trusted sources"
       ],
       "sources": [
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-          "published_at": "2026-12-24T02:29:16+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5",
-          "published_at": "2026-12-23T23:34:00+00:00",
-          "paywalled": false
-        },
-        {
           "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcV91OW9PLWMyN3NkRWtnR1k0eUpBN3h6YkV4U1B1MDdCMXBtNW0tczYtYTR5eVJUd0xKLUJlUWlZaDR1RENoZ2YtWDNuRTNQQkpaaGVCdHpVXzlhTjl5dmNlZXdYbzhweEIzVFpia0JmNl9DSlphMkVMNFBWb204MmViR3pMdkE0aWlwRTA4Q3lnTkd5TDRyV1dJaG9Pck1ld1lYQlA1clpoSDVv?oc=5",
-          "published_at": "2026-12-23T22:12:56+00:00",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNHhyLXB5aUV0bHY3TEVqRWtjcHozaU1OUWFFQkxXZGNmbFBQdkRkcjNHc3hUa1FzZEx2UzJPcVpIXy04dThwNjBoOXZxUUlMNWszVmx3andPdjB3Z2FJekVzY195VkxYZWdHNlVNZ1lMaC0zaEtVZG5xN3pBZGZQSGtHb2dRM2JQN3FoVGNyUFdka3dfMDFRa1lCR2RoT0lBbGlxbEh1WG9nMzdnMXV5Ym1WQWsydw?oc=5",
+          "published_at": "2026-12-23T16:45:49+00:00",
           "paywalled": true
-        },
-        {
-          "name": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZUNrTVNfbVBTRzk4dE9ueEFmMnhMQS1IdERYbmJfUWFjOWIzeV9qbG9Rak5LV244VktQUnVpY2lJOGU1TG43TzU2YUhOUWlReWYyN2U0RTgySjZrX1NySjVIZEFzS1VkdHowSjVXeXNTVmVwZ0F1SlNoSms5TklwX2ZrZGY?oc=5",
-          "published_at": "2026-12-23T21:04:43+00:00",
-          "paywalled": true
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-24T00:39:29+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
-          "published_at": "2026-12-24T00:30:20+00:00",
-          "paywalled": false
         },
         {
           "name": "Axios",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PSVJuV29fdDBmRUNuZ2syU2xYb1c5ODV3ZS1wT1JfOTdhYVh6dHpQV3RuZXM0ZWNhUGxTX0dtMEUzZTU4akRoYlpTbkM2NTRLM2laN09sY0ZvT2pub1Ayc204cm5LZw?oc=5",
-          "published_at": "2026-12-23T12:39:09+00:00",
+          "published_at": "2026-12-23T12:55:44+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5",
-      "first_reported_at": "2026-12-24T00:39:29+00:00",
-      "update_count": 2,
+      "lead_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PSVJuV29fdDBmRUNuZ2syU2xYb1c5ODV3ZS1wT1JfOTdhYVh6dHpQV3RuZXM0ZWNhUGxTX0dtMEUzZTU4akRoYlpTbkM2NTRLM2laN09sY0ZvT2pub1Ayc204cm5LZw?oc=5",
+      "first_reported_at": "2026-12-23T16:45:49+00:00",
+      "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-24T01:12:17.652960+00:00",
-          "source_count": 7
-        },
-        {
-          "at": "2026-12-24T01:51:06.222660+00:00",
-          "source_count": 6
-        },
-        {
-          "at": "2026-12-24T02:47:29.644765+00:00",
-          "source_count": 7
-        },
-        {
-          "at": "2026-12-24T03:42:30.674915+00:00",
-          "source_count": 7
-        },
-        {
-          "at": "2026-12-24T04:37:19.148572+00:00",
-          "source_count": 7
+          "at": "2026-12-24T05:32:13.157333+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1584,40 +1552,10 @@
             "source": "Reuters",
             "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
             "published_at": "2026-12-10T08:00:00+00:00"
-          },
-          {
-            "title": "Donald Trump says US and China will extend trade truce",
-            "source": "Financial Times",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYk1tRElOUlpkWEljYVltUF8ycENWcnhsNzB3Mnlod0hvd3k3TTRFNE92a2puMkdMb05WY1BWdk9IckYxMmd1WHdWY29xZ3BUVWpUMzBsYi1rZlJRdnFkdmwyR2lzbWJhVnBPRGFsbmVKQ0t2cGxFMzNPV0xfVWRiYXEzcHM?oc=5",
-            "published_at": "2026-12-10T08:00:00+00:00"
-          },
-          {
-            "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5",
-            "published_at": "2026-12-10T08:00:00+00:00"
-          },
-          {
-            "title": "US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd3hHRDVDamxwdDRRWDNhME5lSmtiN1A0Q0lfeTNXOE10bF80V09kWTJBWjdxNzNmVXktNU9NWkczUTJsc1M0a2lzSjV1QUZ0dkt2dWY5RE81UDNzNzVHZVdpQ2M4bFBlU3RBVXRxY2w0UEhycU01S1I4N1lScjRrUHRsOUFFYWRub2pMR0twRmhtRVoxOHJKQmxkMldzRjBoRFd2aWlXNWlVTlo1Mjk3NDZJZFpKM2JXbFNKZnZZRQ?oc=5",
-            "published_at": "2026-12-15T08:00:00+00:00"
-          },
-          {
-            "title": "G20 leaders diverge from Trump, US and China discuss trade",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
-            "published_at": "2026-12-16T18:30:45+00:00"
-          },
-          {
-            "title": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
-            "published_at": "2026-12-16T21:20:00+00:00"
           }
         ],
         "coverage_from": "2026-12-10T08:00:00+00:00",
-        "search_query": "trump us china",
+        "search_query": "trump china war",
         "search_days": 730,
         "searched_days": 30,
         "search_status": "matched"
@@ -1650,10 +1588,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-23T19:17:21.807658+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-23T20:12:09.972060+00:00",
           "source_count": 1
@@ -1696,6 +1630,10 @@
         },
         {
           "at": "2026-12-24T04:37:19.148572+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T05:32:13.157333+00:00",
           "source_count": 1
         }
       ],
@@ -1809,36 +1747,6 @@
       "published_at": "2026-12-10T08:00:00+00:00"
     },
     {
-      "title": "Donald Trump says US and China will extend trade truce",
-      "source": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYk1tRElOUlpkWEljYVltUF8ycENWcnhsNzB3Mnlod0hvd3k3TTRFNE92a2puMkdMb05WY1BWdk9IckYxMmd1WHdWY29xZ3BUVWpUMzBsYi1rZlJRdnFkdmwyR2lzbWJhVnBPRGFsbmVKQ0t2cGxFMzNPV0xfVWRiYXEzcHM?oc=5",
-      "published_at": "2026-12-10T08:00:00+00:00"
-    },
-    {
-      "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5",
-      "published_at": "2026-12-10T08:00:00+00:00"
-    },
-    {
-      "title": "US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd3hHRDVDamxwdDRRWDNhME5lSmtiN1A0Q0lfeTNXOE10bF80V09kWTJBWjdxNzNmVXktNU9NWkczUTJsc1M0a2lzSjV1QUZ0dkt2dWY5RE81UDNzNzVHZVdpQ2M4bFBlU3RBVXRxY2w0UEhycU01S1I4N1lScjRrUHRsOUFFYWRub2pMR0twRmhtRVoxOHJKQmxkMldzRjBoRFd2aWlXNWlVTlo1Mjk3NDZJZFpKM2JXbFNKZnZZRQ?oc=5",
-      "published_at": "2026-12-15T08:00:00+00:00"
-    },
-    {
-      "title": "G20 leaders diverge from Trump, US and China discuss trade",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
-      "published_at": "2026-12-16T18:30:45+00:00"
-    },
-    {
-      "title": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
-      "published_at": "2026-12-16T21:20:00+00:00"
-    },
-    {
       "title": "Gold mine collapse kills at least 70 people in Sudan’s West Kordofan",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMktYQ2hUMEU5N0ZPUE95ZEdwd3hUUXU4VHI1MU9VODZWTzZBVGR0UHMwVG42ZUZ6NUwwWGRKaDFuZGZBR1diRWZBaGVBeW5FTkxTMXRVSXJ1MURFOGdjWFpLdkpkZ2QxLU0wLXRvbFJQalJuUkYwYmE0YjF5N004dTFqS080eUJESFowQUdjX3pJUS0tRE9mSFdzaUw0SVRwemFMNTJkbTVaOFNq0gGyAUFVX3lxTE05UGhrVVhFYTJnRERoUTZWcmxwM1kxVlVQNU1zWGJUNk5HSV9ESmt0QVRhM05JOEZXNXpPTU95RkxhRU1FQlhwUmFWWFR0b3VXdkRxVlZ3azBmaHVRclM3aEtfQ2tBeDFUWEN5VmtHZVN4dXpsTnBrLVB0aUpIS1pONzZiaXItU05QaUhtOVFaZ3lXMVd1NHhEcEZaVGZQV25RWnAxczJzUFpTODB5aThGcEE?oc=5",
@@ -1929,16 +1837,16 @@
       "published_at": "2026-12-23T14:21:00+00:00"
     },
     {
+      "title": "Trump warns China chip curbs could force trade war, hinting at veto",
+      "source": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PSVJuV29fdDBmRUNuZ2syU2xYb1c5ODV3ZS1wT1JfOTdhYVh6dHpQV3RuZXM0ZWNhUGxTX0dtMEUzZTU4akRoYlpTbkM2NTRLM2laN09sY0ZvT2pub1Ayc204cm5LZw?oc=5",
+      "published_at": "2026-12-23T12:55:44+00:00"
+    },
+    {
       "title": "Kremlin says Russia will stick to holiday ceasefire if Kyiv does too",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYjlRMFd2bl9VdE1hVVJkV0Y0VEx4RFphemNtNzhUV0VzTG1zZUJkdzQwbVN1WUctNU1kTHB1NkxjMzVNcDdGSkZ6SUx4MUJvLTNxZEttM3Y0SWVneHFfaFlKaG9KNmxaZHJNMWg1STIwQWJXS2FYY3Jfb1JoS1k0WG9LdG5IcE5BVmRZQUJzUjJYYjFUMnJoRHZmWTdnQQ?oc=5",
       "published_at": "2026-12-23T12:45:16+00:00"
-    },
-    {
-      "title": "Trump warns China chip curbs could force trade war, hinting at veto",
-      "source": "Axios",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PSVJuV29fdDBmRUNuZ2syU2xYb1c5ODV3ZS1wT1JfOTdhYVh6dHpQV3RuZXM0ZWNhUGxTX0dtMEUzZTU4akRoYlpTbkM2NTRLM2laN09sY0ZvT2pub1Ayc204cm5LZw?oc=5",
-      "published_at": "2026-12-23T12:32:54+00:00"
     },
     {
       "title": "Kenya declares end of Ebola outbreak after 42-day countdown",
@@ -2185,6 +2093,12 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ19rTXNjVDZJcVVhbHRzS0lZazE1bjZQazh4cDJtZlpzTlBTTGRqSkZ2NzR2M3R6TkNpYWpEVXJDb2hCVXVCZ2pocVNOMTFGUmxKX1pKTENKbU5taWhfOFNQRVFHWlRUTXRHYjk1Q0lwUlFoNmgtUy02OGJhTGc5UGxnNFg1TzR2OEItZjQzVXRYWTJlbEtJRnhsQzdLSFdjeDFJXzNpckRPSS1GSWpnNnVxbnJZYnFQ?oc=5",
       "published_at": "2026-12-21T17:01:17+00:00"
+    },
+    {
+      "title": "2 separate bus crashes in South Africa kill at least 21 people",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdFBGUVNvU1pDY3pKeU1jcDhzVWtkT25mSXhpM1FCeTRVNVI0QkdXRGlEdFRTTTBEYVRwQWluQU4tNlRBUS1Id2tKT0pybEhxLU00VHgzcVF4MFBDcklCUVBIcDk1emdKam1aWHlsYjMyaWo2VDJGV3lvWkFyREw2UVdaY0FaS21PdWlpbHpzMmJVUFlCdFhWd2NLV2hKczRq?oc=5",
+      "published_at": "2026-12-21T16:45:00+00:00"
     },
     {
       "title": "About 20 people die in landslides caused by torrential rain in Congo’s capital",
@@ -2877,6 +2791,12 @@
       "published_at": "2026-12-16T21:45:43+00:00"
     },
     {
+      "title": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
+      "published_at": "2026-12-16T21:20:00+00:00"
+    },
+    {
       "title": "Law requiring release of Epstein files takes effect at midnight without Trump action",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNczBzc3ljMm0wR3drM2tlSG9Nc0ZNS0NjU1N4REY5WUZsZDVmSHdzTTMzdmJyaDRVVFlRbG5ZaEJyN1JDV1Y4ZThoVDFwcGRDTThsd1BhaVR1SWxuOGhkY2FYWG5yTTkxbGJ3Nm95dkhHQXdsdkZaWUg3aENyTzF2RkViR2Q4ZmhZcC11ZkxZS1FNTC1rYUhyZk9xWnJuR1AyWmV3a3ZaWDVXV2J6Z3ZfUjg5eUt5RURWMGN5ag?oc=5",
@@ -2893,6 +2813,12 @@
       "source": "Stavanger Aftenblad",
       "url": "https://www.aftenbladet.no/lokalt/i/n9qmyB/endrer-planene-etter-naboprotester?utm_medium=rss",
       "published_at": "2026-12-16T19:18:21+00:00"
+    },
+    {
+      "title": "G20 leaders diverge from Trump, US and China discuss trade",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
+      "published_at": "2026-12-16T18:30:45+00:00"
     },
     {
       "title": "India coal mine blast toll rises to 18, hopes of survivors fade",
@@ -3157,6 +3083,12 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGdvOXJsQ3pnd0g2UzFLRVhmMERkdVNQMUFUTE9Ed1JLc2dSQ0NHc1poWWNLN2FNMmtuZmh4dkV4SGgyMlo5MU9GWkU1RGxjWUd2MUJNWWh5Q2pXVVlpVFJ2T3poMVBQZ2FscXYya09tMk1iSGpBODF2clZZY1VvR2hSa3ZaUHRINU9wT2VhekJwVVE1aDBRWjZ6emVWcTlhQk1Nd2pVcU4wX3M?oc=5",
       "published_at": "2026-12-15T08:25:10+00:00"
+    },
+    {
+      "title": "US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd3hHRDVDamxwdDRRWDNhME5lSmtiN1A0Q0lfeTNXOE10bF80V09kWTJBWjdxNzNmVXktNU9NWkczUTJsc1M0a2lzSjV1QUZ0dkt2dWY5RE81UDNzNzVHZVdpQ2M4bFBlU3RBVXRxY2w0UEhycU01S1I4N1lScjRrUHRsOUFFYWRub2pMR0twRmhtRVoxOHJKQmxkMldzRjBoRFd2aWlXNWlVTlo1Mjk3NDZJZFpKM2JXbFNKZnZZRQ?oc=5",
+      "published_at": "2026-12-15T08:00:00+00:00"
     },
     {
       "title": "AstraZeneca to buy biotech Rhythm for $11.2bn",
@@ -3787,6 +3719,18 @@
       "source": "Bloomberg Government News",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNXpScHRTVlN2ZGZQbHVva3FlM19RZFRjNWlJc1I1QS1xSHNsc0FTTEE5TUstZEVrYnhjeHp1Q05WZjVMR2pNVjVuZ1NieWF4Rzk3WVlnekMtTDBMUy1EWmU1dEdVaFZhQzBWY1Izc3JCTXpBdTVVZXNUQTZab3dVUzB3d1lvaFR5WTNDa1Y5M0JZejVLNTV3MlJhVVN4aXY1N3YteURJRXRYR3g0TFI3bw?oc=5",
       "published_at": "2026-12-10T10:00:00+00:00"
+    },
+    {
+      "title": "Donald Trump says US and China will extend trade truce",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYk1tRElOUlpkWEljYVltUF8ycENWcnhsNzB3Mnlod0hvd3k3TTRFNE92a2puMkdMb05WY1BWdk9IckYxMmd1WHdWY29xZ3BUVWpUMzBsYi1rZlJRdnFkdmwyR2lzbWJhVnBPRGFsbmVKQ0t2cGxFMzNPV0xfVWRiYXEzcHM?oc=5",
+      "published_at": "2026-12-10T08:00:00+00:00"
+    },
+    {
+      "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5",
+      "published_at": "2026-12-10T08:00:00+00:00"
     },
     {
       "title": "8.7 million in South Sudan face hunger as famine risk rises in five counties",
@@ -4723,15 +4667,27 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVU1xY1FpeG03SjZiWE9KanhoelZMem5yVklidEFCOGUzTndHN2ZsdFJ2alcwU1BiVmVVdEFiWERhcUhlbWM0ZWQyU21Xc2JOdGxXTFZsUFk0RlhMVTl5ZFFpVE9lUFlpM0dnUXF5UGxRM3cyR2xiSWlqdjhHRnF0N2tFMWZ6WXAyeHJGQVJ4azkzRzZVenZiWHYwRlJqc0VFakxhLUktYzI?oc=5",
       "published_at": "2026-12-04T09:04:28+00:00"
-    },
-    {
-      "title": "Indonesian police report at least 62 people killed in Papua unrest",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbFRzNjlsRzZLNmN0enJyYmZKNUxXU1BaQTMxOFNzdXN5ZFJsdmc0TGg3Z1BWVERGUUVHUHVXWHZJZ2Jfb1lQZHFSa1hSWU1INVp2N2RJQlRITC1fNndxaW9YZHRmMGN2SzRZV0V0UVRHazRPUXQzRnZ1Z0w5OW5TQXdwQjJvdmxvTzB1MnIxV1ZjS2JJdndfUmtxNm4zbFRub2VMTnNqUzZiNmfSAbABQVVfeXFMT0k1eXRJM2NZaXhUdGJ1Yy1hZHF2LS1GZHpMdjRoWXJNX3hzT25mS19BNklzaWg0NWd2NkNwUVZibmF0c0VsbjdpbE9sblZkWmxmNzJKekdMSnYtWlFYYzB4N3hjcFU4WVVsam5iYW1EeFJNRlU2d0Rtb3hkX0NlUHVQRllXbFBZTllCd1lfQ0dWOGpDSDQyS2ZXUnMyRF8tUkZXeFAtcHFFbU9PR0I1QWw?oc=5",
-      "published_at": "2026-12-04T08:08:17+00:00"
     }
   ],
   "context_checks": {
+    "9a0ca5a3d88f": {
+      "version": 4,
+      "query": "ai watchdog warns safety",
+      "at": "2026-12-24T05:32:13.157333+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "344cec232ff7": {
+      "version": 4,
+      "query": "south africa crash",
+      "at": "2026-12-24T05:32:13.157333+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
     "4ec8f9cad5a3": {
       "version": 4,
       "query": "spacex starlink ukraine",
@@ -5078,15 +5034,6 @@
       "version": 4,
       "query": "google ai safety",
       "at": "2026-12-23T07:07:15.493545+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "9a0ca5a3d88f": {
-      "version": 4,
-      "query": "ai watchdog warns safety",
-      "at": "2026-12-23T05:17:33.161427+00:00",
       "stage": 3,
       "matched": false,
       "exhausted": true,
@@ -9222,15 +9169,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "4df04ed1b947": {
-      "version": 4,
-      "query": "uk channel huw",
-      "at": "2026-12-02T04:20:19.030259+00:00",
-      "stage": 0,
-      "matched": true,
-      "exhausted": false,
-      "searched_days": 30
     }
   }
 }
