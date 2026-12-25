@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T16:16:57.408775+00:00",
+  "generated_at": "2026-12-25T16:30:18.404980+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -42,12 +42,8 @@
       "lead_url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
       "first_reported_at": "2026-12-24T18:47:00+00:00",
       "update_count": 3,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-25T04:27:10.823012+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-12-25T05:22:18.634112+00:00",
           "source_count": 2
@@ -66,6 +62,10 @@
         },
         {
           "at": "2026-12-25T16:16:57.408775+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-25T16:30:18.404980+00:00",
           "source_count": 3
         }
       ],
@@ -108,10 +108,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-25T04:27:10.823012+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-25T05:22:18.634112+00:00",
           "source_count": 2
         },
@@ -129,6 +125,10 @@
         },
         {
           "at": "2026-12-25T16:16:57.408775+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-25T16:30:18.404980+00:00",
           "source_count": 1
         }
       ],
@@ -178,10 +178,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-25T04:27:10.823012+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-25T05:22:18.634112+00:00",
           "source_count": 2
         },
@@ -199,6 +195,10 @@
         },
         {
           "at": "2026-12-25T16:16:57.408775+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-25T16:30:18.404980+00:00",
           "source_count": 2
         }
       ],
@@ -231,6 +231,48 @@
       }
     },
     {
+      "id": "6fa29c27e4e7",
+      "title": "Bangladesh Becomes Latest Customer of China’s J-10 Fighter Jet",
+      "summary": "Bangladesh Becomes Latest Customer of China’s J-10 Fighter Jet Bloomberg.com",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 59.9,
+      "published_at": "2026-12-24T14:18:00+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "defence industrial agreement"
+      ],
+      "sources": [
+        {
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOWpyZU1KV0p2VEFrQVQ3ZnloNk5oOHFFcjl0aHppbldqV1VOc0NfMDFHelRNc0dyTE5qdUZuYUVZUUNNbHJ3NTlmT0E1UjJ0dE83cHdhRGNoOGItcjRqT29YQVNtMWc0TlMtckNRRTFTWHU4d2U1TjJzOVIzem13OF9jRGViLWxFRW9PTk4wR3pxMDBkYWt6UmhnZjBuQWlHdGdZSlJvbWpXcnJUb3dYX1JHVQ?oc=5",
+          "published_at": "2026-12-24T07:10:00+00:00",
+          "paywalled": true
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOWpyZU1KV0p2VEFrQVQ3ZnloNk5oOHFFcjl0aHppbldqV1VOc0NfMDFHelRNc0dyTE5qdUZuYUVZUUNNbHJ3NTlmT0E1UjJ0dE83cHdhRGNoOGItcjRqT29YQVNtMWc0TlMtckNRRTFTWHU4d2U1TjJzOVIzem13OF9jRGViLWxFRW9PTk4wR3pxMDBkYWt6UmhnZjBuQWlHdGdZSlJvbWpXcnJUb3dYX1JHVQ?oc=5",
+      "first_reported_at": "2026-12-24T14:18:00+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-25T16:30:18.404980+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "bangladesh becomes customer",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
       "id": "16005a0ee5cb",
       "title": "A fire at a garment factory and an adjacent chemical warehouse in Dhaka, Bangladesh, killed at least 16 people.",
       "summary": "A fire at a garment factory and an adjacent chemical warehouse in Dhaka, Bangladesh, killed at least 16 people. ChemNet News",
@@ -259,10 +301,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-25T04:27:10.823012+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-25T05:22:18.634112+00:00",
           "source_count": 1
         },
@@ -280,6 +318,10 @@
         },
         {
           "at": "2026-12-25T16:16:57.408775+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-25T16:30:18.404980+00:00",
           "source_count": 1
         }
       ],
@@ -321,10 +363,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-25T04:27:10.823012+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-25T05:22:18.634112+00:00",
           "source_count": 1
         },
@@ -342,6 +380,10 @@
         },
         {
           "at": "2026-12-25T16:16:57.408775+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-25T16:30:18.404980+00:00",
           "source_count": 1
         }
       ],
@@ -401,10 +443,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-25T04:27:10.823012+00:00",
-          "source_count": 4
-        },
-        {
           "at": "2026-12-25T05:22:18.634112+00:00",
           "source_count": 4
         },
@@ -422,6 +460,10 @@
         },
         {
           "at": "2026-12-25T16:16:57.408775+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-25T16:30:18.404980+00:00",
           "source_count": 4
         }
       ],
@@ -443,7 +485,7 @@
       "importance": "Major",
       "background_only": false,
       "score": 55.3,
-      "published_at": "2026-12-25T16:03:23+00:00",
+      "published_at": "2026-12-25T15:11:15+00:00",
       "source_count": 4,
       "reasons": [
         "high-impact event",
@@ -464,15 +506,15 @@
           "paywalled": false
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcXdfZEEtWDRUR2JNZzlZZGdsSVdhWDd6azl4X2MxWlEyTXRySUtBLVlFM0NJaEFRTUtXQnZURmdEbnUwd3p3N1ZZZ09FWU9VODVFR3hERHFiRlJWYVZIVEZfbjh4VldTemR0MjVqOUhBYmJZQjVYd0xuX3FxaVhuTTMzcjFxWUhfbnlNc1hpbURSVnNXRG52blZvbTB3dkNULUdidHNYNlpId9IBrwFBVV95cUxNc04wcERMVzRyMk5VOVNtQmZORENxdTAtSkxyem5ycnFUaTVfdEwyMU5hT0NuVG1Jbk5BTG1ZMVVsV2JDNFNDLUIwV2NSVHNucGl6ME95WmxmU1lWZkFYLW1xWmJ5TG91MlEzS1l3eWtObWFhclNsR3dIeWhwOG1NQzhxTXY3ZTUtSjByUUVsQmdQMk1scDZrUEh5X0s5NU1YMXVDWWFPWHIxXzZXUkpB?oc=5",
-          "published_at": "2026-12-25T15:11:15+00:00",
-          "paywalled": false
-        },
-        {
           "name": "Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRlk5M0NOcS0xRDFrM3lMclR2OTBsYnNZenNrOHF4SXJZeGFoS0xScmNUelR1U2JLdV9jcE5CYUE2bzhaWjdyV1JIVnA1V2Z2b0x4Z0JBaUFSNmVpX04yZlpET21qTHpLNDZxTVhnZlk1aEFfX0tZTUh1dFRKa3FDQXdSc0hITmZoeHQtT0VydXJkOFdFNHBYN3Rrbml4MFBuY3M0emQwTHdha2tiSmtlODVnUl8?oc=5",
           "published_at": "2026-12-25T14:00:45+00:00",
+          "paywalled": true
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcXdfZEEtWDRUR2JNZzlZZGdsSVdhWDd6azl4X2MxWlEyTXRySUtBLVlFM0NJaEFRTUtXQnZURmdEbnUwd3p3N1ZZZ09FWU9VODVFR3hERHFiRlJWYVZIVEZfbjh4VldTemR0MjVqOUhBYmJZQjVYd0xuX3FxaVhuTTMzcjFxWUhfbnlNc1hpbURSVnNXRG52blZvbTB3dkNULUdidHNYNlpId9IBrwFBVV95cUxNc04wcERMVzRyMk5VOVNtQmZORENxdTAtSkxyem5ycnFUaTVfdEwyMU5hT0NuVG1Jbk5BTG1ZMVVsV2JDNFNDLUIwV2NSVHNucGl6ME95WmxmU1lWZkFYLW1xWmJ5TG91MlEzS1l3eWtObWFhclNsR3dIeWhwOG1NQzhxTXY3ZTUtSjByUUVsQmdQMk1scDZrUEh5X0s5NU1YMXVDWWFPWHIxXzZXUkpB?oc=5",
+          "published_at": "2026-12-25T15:11:15+00:00",
           "paywalled": false
         }
       ],
@@ -484,60 +526,16 @@
         {
           "at": "2026-12-25T16:16:57.408775+00:00",
           "source_count": 4
+        },
+        {
+          "at": "2026-12-25T16:30:18.404980+00:00",
+          "source_count": 4
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "finnish russian downed",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "2f804d7cd436",
-      "title": "Bangladesh moves forward with J-10CE fighter jet procurement deal; Chinese experts weigh in on decision and export prospects",
-      "summary": "Bangladesh moves forward with J-10CE fighter jet procurement deal; Chinese experts weigh in on decision and export prospects Global Times",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 53.9,
-      "published_at": "2026-12-24T14:18:00+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "defence industrial agreement"
-      ],
-      "sources": [
-        {
-          "name": "Global Times",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wRlpnMGZKc1ZiTGkyS0ZrckN2OFFFLXN6TWN0LWlLSjh1amFHZUQtUTVuelpUVGxUMUFldnFUSHEyMDNYSzBYZ1lKMjdLVncwLVhzcjhoR3Jmd1NfcGVJN0RB?oc=5",
-          "published_at": "2026-12-24T14:18:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "The Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZ2NFRHlhT3NSYllCTjJZU0NXWGE0SmJoTGY2cjV3ZWd6Q1JVdmlxMmp5d1NJZ2ptT0habHVqaVRNT1lsWXI5Z0dSZEVlT1U0ZEpoVVJFLWZCRHlWX2VQVlhSaHg2bFZMalZoS0dDNFpoUHByb0FqcGJ0NVJxLW1NYXpTa0FJV1JQeHpURUtHWkV2eEFNanN1Y0VBNjdnWXRQQ0RZYzhpMTBFRlFQT29v?oc=5",
-          "published_at": "2026-12-24T03:53:57+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wRlpnMGZKc1ZiTGkyS0ZrckN2OFFFLXN6TWN0LWlLSjh1amFHZUQtUTVuelpUVGxUMUFldnFUSHEyMDNYSzBYZ1lKMjdLVncwLVhzcjhoR3Jmd1NfcGVJN0RB?oc=5",
-      "first_reported_at": "2026-12-24T14:18:00+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-25T16:16:57.408775+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "bangladesh chinese moves",
         "search_days": 730,
         "searched_days": 30,
         "search_status": "searched"
@@ -572,10 +570,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-25T04:27:10.823012+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-25T05:22:18.634112+00:00",
           "source_count": 1
         },
@@ -593,6 +587,10 @@
         },
         {
           "at": "2026-12-25T16:16:57.408775+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-25T16:30:18.404980+00:00",
           "source_count": 1
         }
       ],
@@ -644,6 +642,10 @@
         {
           "at": "2026-12-25T16:16:57.408775+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-25T16:30:18.404980+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -651,7 +653,7 @@
         "coverage_from": null,
         "search_query": "benue explosion fuel",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -686,61 +688,16 @@
         {
           "at": "2026-12-25T16:16:57.408775+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-25T16:30:18.404980+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "south korea ai safety",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "4eca84ddb828",
-      "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
-      "summary": "Winter storms threaten holiday celebrations as heavy rain, snow and winds cause flight disruptions and flood roads.",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 52.3,
-      "published_at": "2026-12-25T16:07:43+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "large human impact",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-25T16:07:43+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
-          "published_at": "2026-12-25T12:38:55+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
-      "first_reported_at": "2026-12-25T16:07:43+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-25T16:16:57.408775+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "christmas us travel",
         "search_days": 730,
         "searched_days": 30,
         "search_status": "searched"
@@ -776,6 +733,10 @@
       "coverage_history": [
         {
           "at": "2026-12-25T16:16:57.408775+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-25T16:30:18.404980+00:00",
           "source_count": 1
         }
       ],
@@ -818,6 +779,10 @@
       "coverage_history": [
         {
           "at": "2026-12-25T16:16:57.408775+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-25T16:30:18.404980+00:00",
           "source_count": 1
         }
       ],
@@ -862,12 +827,8 @@
       "lead_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWEFhaGRaYkU4S3NzRDVjWHh6MkpKMEh2aHV5NUJmRlJCT2VXWW1JSWRWaHR3ZkhXMlR1S3lEcmNuYWNNZGJBUlRoUzhVSDRPVVNYS3VTS21aWHVmdnV1cmcteTZVRmNYTzd1aUNreV9Qa0FuTTFGNjZFa3JpcEJZbHJZb0h5VURFZlpXNDRhbmhtVENiRXNjWlNvVHdCc2RyamxwRmpkNm1Dc1FpR2lvMW1ld1dmb056eDFF?oc=5",
       "first_reported_at": "2026-12-23T16:46:06+00:00",
       "update_count": 3,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-25T04:27:10.823012+00:00",
-          "source_count": 3
-        },
         {
           "at": "2026-12-25T05:22:18.634112+00:00",
           "source_count": 3
@@ -886,6 +847,10 @@
         },
         {
           "at": "2026-12-25T16:16:57.408775+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-25T16:30:18.404980+00:00",
           "source_count": 2
         }
       ],
@@ -931,12 +896,8 @@
       "lead_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPckpJTXNYNmNIT2RGNkg4V0x2ZmZ1cVJhejdWaV81YzFuWFFhOEgtdUtOQmhNU0hUSU5FNWl0azA4YkZFOF90TWJVYnVmV18tRVpTM2ctVjhjekdDUEU2aFVVbHcwMGMta0x6LU9Bc2JyMkJtSUUtcVJNWHU5c1JCYUhLOUVwQXczT3J3aURWNVMwZw?oc=5",
       "first_reported_at": "2026-12-23T16:46:06+00:00",
       "update_count": 3,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-25T04:27:10.823012+00:00",
-          "source_count": 3
-        },
         {
           "at": "2026-12-25T05:22:18.634112+00:00",
           "source_count": 3
@@ -955,6 +916,10 @@
         },
         {
           "at": "2026-12-25T16:16:57.408775+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-25T16:30:18.404980+00:00",
           "source_count": 1
         }
       ],
@@ -997,6 +962,10 @@
       "coverage_history": [
         {
           "at": "2026-12-25T16:16:57.408775+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-25T16:30:18.404980+00:00",
           "source_count": 1
         }
       ],
@@ -1051,6 +1020,10 @@
       "coverage_history": [
         {
           "at": "2026-12-25T16:16:57.408775+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-25T16:30:18.404980+00:00",
           "source_count": 3
         }
       ],
@@ -1118,6 +1091,10 @@
       "coverage_history": [
         {
           "at": "2026-12-25T16:16:57.408775+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-25T16:30:18.404980+00:00",
           "source_count": 1
         }
       ],
@@ -1196,10 +1173,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-25T04:27:10.823012+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-25T05:22:18.634112+00:00",
           "source_count": 1
         },
@@ -1218,6 +1191,10 @@
         {
           "at": "2026-12-25T16:16:57.408775+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-25T16:30:18.404980+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1234,6 +1211,54 @@
         "search_days": 730,
         "searched_days": 180,
         "search_status": "matched"
+      }
+    },
+    {
+      "id": "a4d50a578b1f",
+      "title": "Warnings of cyber disruptions spur demand for cash at Canadian ATMs",
+      "summary": "Warnings of cyber disruptions spur demand for cash at Canadian ATMs Reuters",
+      "image": "",
+      "category": "Tech",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 41.8,
+      "published_at": "2026-12-24T19:16:27+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOT3hvZ2xNeG5CRlloUzcyY1k4WC1RVV93NHdHYVUtMENTYkFwLTQwYU1mbkJCZDh0bVJuTVFZVzBIZkhWdndlczYtdWNGWDRLQjB5MG5RUlVOR0JZV1FOZHdUM3dOLWJuZEFGMU1ubk94czF3QnluenVrWGx6TUZOam1kTlFtNm9jdFVUNjBVRy1KVnRpRTBuZ1JocDEyVFZRaUhPUW1xUDVIMlhpX05EemFzSDI1cXNtSjgtaXlKS2RVVzFGdmRaak0yWHY?oc=5",
+          "published_at": "2026-12-23T21:57:51+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-24T19:16:27+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOT3hvZ2xNeG5CRlloUzcyY1k4WC1RVV93NHdHYVUtMENTYkFwLTQwYU1mbkJCZDh0bVJuTVFZVzBIZkhWdndlczYtdWNGWDRLQjB5MG5RUlVOR0JZV1FOZHdUM3dOLWJuZEFGMU1ubk94czF3QnluenVrWGx6TUZOam1kTlFtNm9jdFVUNjBVRy1KVnRpRTBuZ1JocDEyVFZRaUhPUW1xUDVIMlhpX05EemFzSDI1cXNtSjgtaXlKS2RVVzFGdmRaak0yWHY?oc=5",
+      "first_reported_at": "2026-12-24T19:16:27+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-25T16:30:18.404980+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "warnings canadian atms",
+        "search_days": 730,
+        "searched_days": 180,
+        "search_status": "searched"
       }
     },
     {
@@ -1268,7 +1293,7 @@
       "lead_url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
       "first_reported_at": "2026-12-25T07:30:52+00:00",
       "update_count": 1,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-25T08:55:38.371985+00:00",
@@ -1276,6 +1301,10 @@
         },
         {
           "at": "2026-12-25T16:16:57.408775+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-25T16:30:18.404980+00:00",
           "source_count": 2
         }
       ],
@@ -1290,6 +1319,128 @@
         ],
         "coverage_from": "2026-12-24T21:43:11+00:00",
         "search_query": "sudan rsf ethiopia",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "b9b254fa38b5",
+      "title": "Trump warns China chip curbs could force trade war, hinting at veto",
+      "summary": "Trump warns China chip curbs could force trade war, hinting at veto Axios",
+      "image": "",
+      "category": "Tech",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 39.7,
+      "published_at": "2026-12-23T16:45:49+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNHhyLXB5aUV0bHY3TEVqRWtjcHozaU1OUWFFQkxXZGNmbFBQdkRkcjNHc3hUa1FzZEx2UzJPcVpIXy04dThwNjBoOXZxUUlMNWszVmx3andPdjB3Z2FJekVzY195VkxYZWdHNlVNZ1lMaC0zaEtVZG5xN3pBZGZQSGtHb2dRM2JQN3FoVGNyUFdka3dfMDFRa1lCR2RoT0lBbGlxbEh1WG9nMzdnMXV5Ym1WQWsydw?oc=5",
+          "published_at": "2026-12-23T16:45:49+00:00",
+          "paywalled": true
+        },
+        {
+          "name": "Axios",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PSVJuV29fdDBmRUNuZ2syU2xYb1c5ODV3ZS1wT1JfOTdhYVh6dHpQV3RuZXM0ZWNhUGxTX0dtMEUzZTU4akRoYlpTbkM2NTRLM2laN09sY0ZvT2pub1Ayc204cm5LZw?oc=5",
+          "published_at": "2026-12-23T12:17:11+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PSVJuV29fdDBmRUNuZ2syU2xYb1c5ODV3ZS1wT1JfOTdhYVh6dHpQV3RuZXM0ZWNhUGxTX0dtMEUzZTU4akRoYlpTbkM2NTRLM2laN09sY0ZvT2pub1Ayc204cm5LZw?oc=5",
+      "first_reported_at": "2026-12-23T16:45:49+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-25T16:30:18.404980+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Trump says US will extend trade truce with China",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
+            "published_at": "2026-12-10T08:00:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-10T08:00:00+00:00",
+        "search_query": "trump china war",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "caab5b57414f",
+      "title": "Kenya declared Ebola-free after 42 days with no new infections",
+      "summary": "Kenya declared Ebola-free after 42 days with no new infections AP News",
+      "image": "",
+      "category": "World",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 39.7,
+      "published_at": "2026-12-23T15:59:00+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTGQzckF4N1NyaDM3bmpXUlRNUWFEcTUtcHIzSmRxU011ZG9XeGhaZE16dWJsVjQ2Z3VveEthaTc0aUx3d194WDc0ZlZhVllTVHEwQkZWZnJycWhtbDAwNWE4bkJuenZycDdIdlhvSEl2U2lEd2ZzdHRjY2EtS1hCN1JKZTRKNzlnMk1CVg?oc=5",
+          "published_at": "2026-12-23T15:59:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3RFBKbl9TUmNEUGdvcGtIRndWVVhRczF1YXFRSklVN3JOTTVHQi0zQ2U3N1hxUTVwb25lb0FaZmZhVFZFMHlQRnl4RE9faGVFVFVrNEJ5RzE1bjA?oc=5",
+          "published_at": "2026-12-23T11:09:01+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTGQzckF4N1NyaDM3bmpXUlRNUWFEcTUtcHIzSmRxU011ZG9XeGhaZE16dWJsVjQ2Z3VveEthaTc0aUx3d194WDc0ZlZhVllTVHEwQkZWZnJycWhtbDAwNWE4bkJuenZycDdIdlhvSEl2U2lEd2ZzdHRjY2EtS1hCN1JKZTRKNzlnMk1CVg?oc=5",
+      "first_reported_at": "2026-12-23T15:59:00+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-25T16:30:18.404980+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Nigerian government declares the country Ebola-free after 42 days with no new infections",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQlo0OWdmVGZzQThDTTRmT3V5eDVRcDVBRDRYbE55Vy1obkpOVk9mcDg4UzRuSVNISzFZakdPd2dMNEpUMHlZU2Qwc3FweVBfc1NVOEs4bmNIZ3lTQ25FX3BLN2lYX2RWZWU5aFpXakZRU3dhTWt1SzRtRXN6SXdJTkJJcEZCZkpWeWJrbWQ1NkpKWGppTkE?oc=5",
+            "published_at": "2026-12-07T12:03:00+00:00"
+          },
+          {
+            "title": "Nigeria declared Ebola-free after no new cases found",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN3JnRWdJaG1ZTUttYXB3dzAzVGFfOFhmMFJFdXJYbFhkdEU3dnJfTW1BTTlqemp0X0tyUmVQb0J3ZllfN0FOY0lFNUo4OFZydzVQNzlXVnJTS1BKWUVGRnlkWW9KWVRNWFhndFF5b2hJcEVleWNIQWo4X1FIVjdpRzhYR0dGMklJMU9pRVNSa242OU1NU2VacnJ6XzdRdTlJTmRpNU9ieGlVY1dBdHZjWUFxMVByeXpEN0tzNk5jZExpZw?oc=5",
+            "published_at": "2026-12-07T12:13:11+00:00"
+          },
+          {
+            "title": "Kenya Declares Itself Ebola-Free After 42 Days of No Infections",
+            "source": "Bloomberg.com",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPajBBbm1OYlA2LVlKYU1tNy12Y2VCQXFrOXF3WDNZdjQ5a01tTFR0SHNIM001VG5OMUQtYnZvRkVtMXVma043a2dyWUJUTTJPcFZRd2ZtTzkwcjNmVU5ZUV9UbnViNk1hOTRlT2swRVFRZDVZS2JpaVNhMzV3WG1wSHhubV9rbVkxRTdKX0ZzSDc2bEIxZThfOC1LeWtleGVRU0RDZEpUUE5nT0szVEw3d0Rldjk?oc=5",
+            "published_at": "2026-12-23T08:47:07+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-07T12:03:00+00:00",
+        "search_query": "kenya declared ebola",
         "search_days": 730,
         "searched_days": 30,
         "search_status": "matched"
@@ -1330,10 +1481,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-25T04:27:10.823012+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-25T05:22:18.634112+00:00",
           "source_count": 2
         },
@@ -1351,6 +1498,10 @@
         },
         {
           "at": "2026-12-25T16:16:57.408775+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-25T16:30:18.404980+00:00",
           "source_count": 2
         }
       ],
@@ -1391,10 +1542,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-25T04:27:10.823012+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-25T05:22:18.634112+00:00",
           "source_count": 1
         },
@@ -1412,6 +1559,10 @@
         },
         {
           "at": "2026-12-25T16:16:57.408775+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-25T16:30:18.404980+00:00",
           "source_count": 1
         }
       ],
@@ -1522,6 +1673,30 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX203UEJ0bkh0Y21BV3pWRFFFcGZ0bFcwa0NfR2VxYmVjYVRweTE3MEgxTENheDUtTjhfRFpOVHBxX2VIazFXNjU0N0RYOGJDM291Qk9pVE9tWWRkVkxJMzQyejRvdE5DSm12OV96QjBjeElpZ0VwZHJHcE1naURUMjRNV1M2REdGQjlPb3ZCQldjU3JscF93bDFNZjlqTzdzMmxLRW5mTHNXRFFWRi1WVtIBtgFBVV95cUxOb01DR1NwZzNvbk9NSE5yTE1lR2ozTlRwWnAxV2RJMFZLbG9YRkpZMnpUclRJak16R1Nna3laTWNPbDlYTWFUd2dic3J1MjRKRThkR3hsM0x0T01lZXR6eDkyQzFiUkRkRm1yZW5xNnZXS09rTVN6aVA5a05JZFpaOHNXZnFkdkJjaUYtUzludDVVZk1fRXFkd1c4TEJCa19CWW5xVTZWclAwT0tuNU1yd2tQdThMdw?oc=5",
       "published_at": "2026-12-24T21:43:11+00:00"
+    },
+    {
+      "title": "Trump says US will extend trade truce with China",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
+      "published_at": "2026-12-10T08:00:00+00:00"
+    },
+    {
+      "title": "Nigerian government declares the country Ebola-free after 42 days with no new infections",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQlo0OWdmVGZzQThDTTRmT3V5eDVRcDVBRDRYbE55Vy1obkpOVk9mcDg4UzRuSVNISzFZakdPd2dMNEpUMHlZU2Qwc3FweVBfc1NVOEs4bmNIZ3lTQ25FX3BLN2lYX2RWZWU5aFpXakZRU3dhTWt1SzRtRXN6SXdJTkJJcEZCZkpWeWJrbWQ1NkpKWGppTkE?oc=5",
+      "published_at": "2026-12-07T12:03:00+00:00"
+    },
+    {
+      "title": "Nigeria declared Ebola-free after no new cases found",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN3JnRWdJaG1ZTUttYXB3dzAzVGFfOFhmMFJFdXJYbFhkdEU3dnJfTW1BTTlqemp0X0tyUmVQb0J3ZllfN0FOY0lFNUo4OFZydzVQNzlXVnJTS1BKWUVGRnlkWW9KWVRNWFhndFF5b2hJcEVleWNIQWo4X1FIVjdpRzhYR0dGMklJMU9pRVNSa242OU1NU2VacnJ6XzdRdTlJTmRpNU9ieGlVY1dBdHZjWUFxMVByeXpEN0tzNk5jZExpZw?oc=5",
+      "published_at": "2026-12-07T12:13:11+00:00"
+    },
+    {
+      "title": "Kenya Declares Itself Ebola-Free After 42 Days of No Infections",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPajBBbm1OYlA2LVlKYU1tNy12Y2VCQXFrOXF3WDNZdjQ5a01tTFR0SHNIM001VG5OMUQtYnZvRkVtMXVma043a2dyWUJUTTJPcFZRd2ZtTzkwcjNmVU5ZUV9UbnViNk1hOTRlT2swRVFRZDVZS2JpaVNhMzV3WG1wSHhubV9rbVkxRTdKX0ZzSDc2bEIxZThfOC1LeWtleGVRU0RDZEpUUE5nT0szVEw3d0Rldjk?oc=5",
+      "published_at": "2026-12-23T08:47:07+00:00"
     },
     {
       "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
@@ -3780,12 +3955,6 @@
       "published_at": "2026-12-10T10:00:00+00:00"
     },
     {
-      "title": "Trump says US will extend trade truce with China",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
-      "published_at": "2026-12-10T08:00:00+00:00"
-    },
-    {
       "title": "Donald Trump says US and China will extend trade truce",
       "source": "Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYk1tRElOUlpkWEljYVltUF8ycENWcnhsNzB3Mnlod0hvd3k3TTRFNE92a2puMkdMb05WY1BWdk9IckYxMmd1WHdWY29xZ3BUVWpUMzBsYi1rZlJRdnFkdmwyR2lzbWJhVnBPRGFsbmVKQ0t2cGxFMzNPV0xfVWRiYXEzcHM?oc=5",
@@ -4242,22 +4411,10 @@
       "published_at": "2026-12-07T13:47:00+00:00"
     },
     {
-      "title": "Nigeria declared Ebola-free after no new cases found",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN3JnRWdJaG1ZTUttYXB3dzAzVGFfOFhmMFJFdXJYbFhkdEU3dnJfTW1BTTlqemp0X0tyUmVQb0J3ZllfN0FOY0lFNUo4OFZydzVQNzlXVnJTS1BKWUVGRnlkWW9KWVRNWFhndFF5b2hJcEVleWNIQWo4X1FIVjdpRzhYR0dGMklJMU9pRVNSa242OU1NU2VacnJ6XzdRdTlJTmRpNU9ieGlVY1dBdHZjWUFxMVByeXpEN0tzNk5jZExpZw?oc=5",
-      "published_at": "2026-12-07T12:13:11+00:00"
-    },
-    {
       "title": "Ingenia shares tumble as Warburg Pincus scraps $1.5 billion takeover bid",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTm1mQ2ZqMnJHTlpRSnRzYWJRdUYyUkJIcFZXQWYxTFFIemxwV1lJQzUwOEZEQWpfTjU0eDlNUm9PZ0ZtMXpWYVBaU1dyTDZOaTFZWmpfd1l5ZFVBN3dhdTY3dEZtRlIxcTQxRTV2YmQ2WFJLR1RXZldzZGRuOFE4dVBlR0pMbHpFZGpHRE9MY0YtaGpkd1F0Z0l2M2EzNE5GYmZ5azkwNGtHbzNveXJMcGhLd3laZjU2TXJsQXpvOGo?oc=5",
       "published_at": "2026-12-07T12:04:03+00:00"
-    },
-    {
-      "title": "Nigerian government declares the country Ebola-free after 42 days with no new infections",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQlo0OWdmVGZzQThDTTRmT3V5eDVRcDVBRDRYbE55Vy1obkpOVk9mcDg4UzRuSVNISzFZakdPd2dMNEpUMHlZU2Qwc3FweVBfc1NVOEs4bmNIZ3lTQ25FX3BLN2lYX2RWZWU5aFpXakZRU3dhTWt1SzRtRXN6SXdJTkJJcEZCZkpWeWJrbWQ1NkpKWGppTkE?oc=5",
-      "published_at": "2026-12-07T12:03:00+00:00"
     },
     {
       "title": "Bomb threat against Turkish Airlines flight forces temporary closure of airport in Croatia",
@@ -4420,21 +4577,51 @@
       "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa1g3Ujcwb3R2a3dzNWlTRlNJVno3WEc5WEYxNVRpSkt1TWdLNFBqNDV5SHV0VlFkX0xHcy1Qamp3R0NVZjBrM2gxWF80WDNqNnR3RXZyOWI5aWhNN0E3bGgzSnA0T0R4UE5MNE9FU2VIcEZJM2k0ZGVfMWk5NjQzSF9USlQ4X00yMW9ic3E5NzdkZ1dDeHFCOUNxN0dKRUlQM2NDTGp3QkI2UFBCSU1FblpQaw?oc=5",
       "published_at": "2026-12-06T14:34:18+00:00"
-    },
-    {
-      "title": "Senator Chuck Schumer Won’t Seek Re-Election in 2028, NYT Says",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS0ZTYmtZUGRFX0RSY3o0LUxoY3dtbUJMeXkzNEdlVld3NXQ4Rnh2ZUJpMGw5eUF3bGtrc2xxQlFlWEp6UXJQWjAzak80VHV6OEdaVDdkckNpTjhpRUdkdkc1Tl82WVVSZFpIekZiMFhtanRWNDlzOER2eVhUX3VoVkIyRUoxVks4M1NfdlVSQ2JDNkE0eW1mRVBWLUtpQWwxOTFzcl9hZnpMRlREVXhxb0hB?oc=5",
-      "published_at": "2026-12-06T13:26:15+00:00"
     }
   ],
   "context_checks": {
     "646ab8e427b6": {
       "version": 4,
-      "query": "pakistan tiangong astronaut",
-      "at": "2026-12-25T16:16:57.408775+00:00",
-      "stage": 1,
+      "query": "china launches historic astronaut",
+      "at": "2026-12-25T16:30:18.404980+00:00",
+      "stage": 0,
+      "matched": true,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "edb9003868df": {
+      "version": 4,
+      "query": "benue explosion fuel",
+      "at": "2026-12-25T16:30:18.404980+00:00",
+      "stage": 3,
       "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "a4d50a578b1f": {
+      "version": 4,
+      "query": "warnings canadian atms",
+      "at": "2026-12-25T16:30:18.404980+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "6fa29c27e4e7": {
+      "version": 4,
+      "query": "bangladesh becomes customer",
+      "at": "2026-12-25T16:30:18.404980+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "caab5b57414f": {
+      "version": 4,
+      "query": "kenya declared ebola",
+      "at": "2026-12-25T16:30:18.404980+00:00",
+      "stage": 0,
+      "matched": true,
       "exhausted": false,
       "searched_days": 30
     },
@@ -4528,15 +4715,6 @@
       "exhausted": false,
       "searched_days": 30
     },
-    "edb9003868df": {
-      "version": 4,
-      "query": "benue explosion fuel",
-      "at": "2026-12-25T08:55:38.371985+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
-    },
     "f24b040df5c1": {
       "version": 4,
       "query": "peru landslide toll",
@@ -4581,15 +4759,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "a4d50a578b1f": {
-      "version": 4,
-      "query": "warnings canadian atms",
-      "at": "2026-12-25T06:17:24.587695+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
     },
     "28d376bd20ce": {
       "version": 4,
@@ -4864,15 +5033,6 @@
     "8418c473e23d": {
       "version": 4,
       "query": "anthropic ai internal",
-      "at": "2026-12-24T12:22:45.413011+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "6fa29c27e4e7": {
-      "version": 4,
-      "query": "bangladesh becomes customer",
       "at": "2026-12-24T12:22:45.413011+00:00",
       "stage": 3,
       "matched": false,
@@ -8919,15 +9079,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "8b041a734392": {
-      "version": 4,
-      "query": "crypto market value",
-      "at": "2026-12-04T10:07:09.904671+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
     }
   }
 }
