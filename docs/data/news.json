@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T07:12:21.480198+00:00",
+  "generated_at": "2026-12-25T08:55:38.371985+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -23,7 +23,7 @@
         {
           "name": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5",
-          "published_at": "2026-12-24T14:18:03+00:00",
+          "published_at": "2026-12-24T07:30:00+00:00",
           "paywalled": false
         },
         {
@@ -38,10 +38,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-24T21:30:06.072076+00:00",
-          "source_count": 2
-        },
         {
           "at": "2026-12-24T22:22:20.247144+00:00",
           "source_count": 2
@@ -85,12 +81,116 @@
         {
           "at": "2026-12-25T07:12:21.480198+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-25T08:55:38.371985+00:00",
+          "source_count": 2
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "pakistan suicide bombing",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "c4b0105c3039",
+      "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+      "summary": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa AP News",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 71.0,
+      "published_at": "2026-12-25T05:24:50+00:00",
+      "source_count": 3,
+      "reasons": [
+        "high-impact event",
+        "reported fatalities",
+        "3 trusted sources",
+        "broad recent coverage"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdC1OZUVfUks3c29DMUkyR2MzNnItazJzbHA1cVg1VUdTUXBpRU9MSWUteDRDa3dJQjdkYmJKdFVPS3lITzRVN3FDZFY4T0NzNjFHREhSRXlOWWczcE1Eb2VIS0lwVjdmSUg5ZEtDeFl4NE5JTnhyTWpYdFpYeERLSUtaTngxZVZwVUtj?oc=5",
+          "published_at": "2026-12-24T22:21:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SUHlKTEx5UndnYW5tbXpWc25CY2NYSV92WnhBNE9PYzB6OFVzQ0lGV2VVd0VSODF4QXBQX2JQd1dwOU1jU2N6Y0k5cTh3WmRaT3ZjZ1QyQkkydmM?oc=5",
+          "published_at": "2026-12-24T23:14:26+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUmY3MzdLLVJzeWJrVmVTSWs1Z3hwTUhMTXJqYy1rSGFzalNyTUZzSHhlY3lscTJIQkhhY0E0VXBQQUdTbTNKQk5jdG4tSjZWcEFqY09kU1NOWHhUUUhNNHVmd1puclpkVFBEelNLMTBjU3RVWUVuT2F5WDVoMVpIVzd3cEVDdm5NckpoUVl3ZDNoTnp3MGRYOWFQdWpTZW9BNTg5SGRRN19VU29MMnpma1JqNNIBuAFBVV95cUxQcjJZZnB0N1N6NDd3UjFOUnliTDBCZTZvUS14SG14Z00yYUgxRVBNaG84eXhGYTlCbFhJVEc2WW9JVEZDNmhkSk1SU0F3WGZnWTd3ZzR2TU1DR0lXYjBUdm9pYnl6b1VqQWVsNVBQUVNHR2pTQW9LNUQ4R2w4YVdiNG9FZjlka0g5RjVvRjRFVnFuRXJiLWl4UVRrdjlaZ0w1Ukx3RWN6ZWZvTS1RVW5nTm9rVng4N29N?oc=5",
+          "published_at": "2026-12-25T05:24:50+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdC1OZUVfUks3c29DMUkyR2MzNnItazJzbHA1cVg1VUdTUXBpRU9MSWUteDRDa3dJQjdkYmJKdFVPS3lITzRVN3FDZFY4T0NzNjFHREhSRXlOWWczcE1Eb2VIS0lwVjdmSUg5ZEtDeFl4NE5JTnhyTWpYdFpYeERLSUtaTngxZVZwVUtj?oc=5",
+      "first_reported_at": "2026-12-24T18:47:00+00:00",
+      "update_count": 2,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-12-24T22:22:20.247144+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-24T23:17:34.429156+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-25T00:12:28.479930+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-25T01:08:03.625395+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-25T01:45:01.250129+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-25T02:37:45.515926+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-25T03:32:27.641592+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-25T04:27:10.823012+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-25T05:22:18.634112+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-25T06:17:24.587695+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-25T07:12:21.480198+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-25T08:55:38.371985+00:00",
+          "source_count": 3
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "congo kinshasa flood",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -133,10 +233,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-24T21:30:06.072076+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-24T22:22:20.247144+00:00",
           "source_count": 3
         },
@@ -178,6 +274,10 @@
         },
         {
           "at": "2026-12-25T07:12:21.480198+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-25T08:55:38.371985+00:00",
           "source_count": 2
         }
       ],
@@ -210,93 +310,42 @@
       }
     },
     {
-      "id": "c4b0105c3039",
-      "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
-      "summary": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa AP News",
+      "id": "6fa29c27e4e7",
+      "title": "Bangladesh Becomes Latest Customer of China’s J-10 Fighter Jet",
+      "summary": "Bangladesh Becomes Latest Customer of China’s J-10 Fighter Jet Bloomberg.com",
       "image": "",
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 61.6,
-      "published_at": "2026-12-24T23:14:26+00:00",
-      "source_count": 2,
+      "score": 59.9,
+      "published_at": "2026-12-24T14:18:00+00:00",
+      "source_count": 1,
       "reasons": [
         "high-impact event",
-        "reported fatalities",
-        "2 trusted sources"
+        "defence industrial agreement"
       ],
       "sources": [
         {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdC1OZUVfUks3c29DMUkyR2MzNnItazJzbHA1cVg1VUdTUXBpRU9MSWUteDRDa3dJQjdkYmJKdFVPS3lITzRVN3FDZFY4T0NzNjFHREhSRXlOWWczcE1Eb2VIS0lwVjdmSUg5ZEtDeFl4NE5JTnhyTWpYdFpYeERLSUtaTngxZVZwVUtj?oc=5",
-          "published_at": "2026-12-24T22:21:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SUHlKTEx5UndnYW5tbXpWc25CY2NYSV92WnhBNE9PYzB6OFVzQ0lGV2VVd0VSODF4QXBQX2JQd1dwOU1jU2N6Y0k5cTh3WmRaT3ZjZ1QyQkkydmM?oc=5",
-          "published_at": "2026-12-24T23:14:26+00:00",
-          "paywalled": false
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOWpyZU1KV0p2VEFrQVQ3ZnloNk5oOHFFcjl0aHppbldqV1VOc0NfMDFHelRNc0dyTE5qdUZuYUVZUUNNbHJ3NTlmT0E1UjJ0dE83cHdhRGNoOGItcjRqT29YQVNtMWc0TlMtckNRRTFTWHU4d2U1TjJzOVIzem13OF9jRGViLWxFRW9PTk4wR3pxMDBkYWt6UmhnZjBuQWlHdGdZSlJvbWpXcnJUb3dYX1JHVQ?oc=5",
+          "published_at": "2026-12-24T07:10:00+00:00",
+          "paywalled": true
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdC1OZUVfUks3c29DMUkyR2MzNnItazJzbHA1cVg1VUdTUXBpRU9MSWUteDRDa3dJQjdkYmJKdFVPS3lITzRVN3FDZFY4T0NzNjFHREhSRXlOWWczcE1Eb2VIS0lwVjdmSUg5ZEtDeFl4NE5JTnhyTWpYdFpYeERLSUtaTngxZVZwVUtj?oc=5",
-      "first_reported_at": "2026-12-24T18:47:00+00:00",
-      "update_count": 1,
+      "lead_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOWpyZU1KV0p2VEFrQVQ3ZnloNk5oOHFFcjl0aHppbldqV1VOc0NfMDFHelRNc0dyTE5qdUZuYUVZUUNNbHJ3NTlmT0E1UjJ0dE83cHdhRGNoOGItcjRqT29YQVNtMWc0TlMtckNRRTFTWHU4d2U1TjJzOVIzem13OF9jRGViLWxFRW9PTk4wR3pxMDBkYWt6UmhnZjBuQWlHdGdZSlJvbWpXcnJUb3dYX1JHVQ?oc=5",
+      "first_reported_at": "2026-12-24T14:18:00+00:00",
+      "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-24T21:30:06.072076+00:00",
+          "at": "2026-12-25T08:55:38.371985+00:00",
           "source_count": 1
-        },
-        {
-          "at": "2026-12-24T22:22:20.247144+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-24T23:17:34.429156+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-25T00:12:28.479930+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-25T01:08:03.625395+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-25T01:45:01.250129+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-25T02:37:45.515926+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-25T03:32:27.641592+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-25T04:27:10.823012+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-25T05:22:18.634112+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-25T06:17:24.587695+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-25T07:12:21.480198+00:00",
-          "source_count": 2
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "congo kinshasa flood",
+        "search_query": "bangladesh becomes customer",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -361,6 +410,10 @@
         {
           "at": "2026-12-25T07:12:21.480198+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-25T08:55:38.371985+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -400,10 +453,6 @@
       "update_count": 0,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-24T21:30:06.072076+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-24T22:22:20.247144+00:00",
           "source_count": 1
@@ -446,6 +495,10 @@
         },
         {
           "at": "2026-12-25T07:12:21.480198+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-25T08:55:38.371985+00:00",
           "source_count": 1
         }
       ],
@@ -505,10 +558,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-24T21:30:06.072076+00:00",
-          "source_count": 4
-        },
-        {
           "at": "2026-12-24T22:22:20.247144+00:00",
           "source_count": 4
         },
@@ -551,6 +600,10 @@
         {
           "at": "2026-12-25T07:12:21.480198+00:00",
           "source_count": 4
+        },
+        {
+          "at": "2026-12-25T08:55:38.371985+00:00",
+          "source_count": 4
         }
       ],
       "context": {
@@ -563,50 +616,145 @@
       }
     },
     {
-      "id": "2f804d7cd436",
-      "title": "Bangladesh moves forward with J-10CE fighter jet procurement deal; Chinese experts weigh in on decision and export prospects",
-      "summary": "Bangladesh moves forward with J-10CE fighter jet procurement deal; Chinese experts weigh in on decision and export prospects Global Times",
+      "id": "e3a5c763ab92",
+      "title": "'AI Chernobyl' warning as second Google engineer quits over AI safety fears",
+      "summary": "'AI Chernobyl' warning as second Google engineer quits over AI safety fears Daily Star",
       "image": "",
-      "category": "World",
+      "category": "Tech",
       "importance": "Major",
       "background_only": false,
-      "score": 53.9,
-      "published_at": "2026-12-24T14:18:00+00:00",
-      "source_count": 2,
+      "score": 54.8,
+      "published_at": "2026-12-24T12:05:12+00:00",
+      "source_count": 3,
       "reasons": [
         "high-impact event",
-        "defence industrial agreement"
+        "frontier AI safety development"
       ],
       "sources": [
         {
-          "name": "Global Times",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wRlpnMGZKc1ZiTGkyS0ZrckN2OFFFLXN6TWN0LWlLSjh1amFHZUQtUTVuelpUVGxUMUFldnFUSHEyMDNYSzBYZ1lKMjdLVncwLVhzcjhoR3Jmd1NfcGVJN0RB?oc=5",
-          "published_at": "2026-12-24T14:18:00+00:00",
+          "name": "Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOXBnQWNyekpSLUd2eGF6TFhOTFpFczRlcEhWNHJhQ3FaeFg3ZGxhSFlrcVlnUXJGaGlwRnhyNFRSZVdYS0hWUkZsR1FTVjY3a2tpZ3lZR0s5ZXlhcENpMXVQUDlEMjFGTE1RUlQwdXJHVkwxVTQwTHNKNTRybGJGWmFXdW1PLU1JLTJqckg4THc3dw?oc=5",
+          "published_at": "2026-12-22T08:56:00+00:00",
           "paywalled": false
         },
         {
-          "name": "The Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZ2NFRHlhT3NSYllCTjJZU0NXWGE0SmJoTGY2cjV3ZWd6Q1JVdmlxMmp5d1NJZ2ptT0habHVqaVRNT1lsWXI5Z0dSZEVlT1U0ZEpoVVJFLWZCRHlWX2VQVlhSaHg2bFZMalZoS0dDNFpoUHByb0FqcGJ0NVJxLW1NYXpTa0FJV1JQeHpURUtHWkV2eEFNanN1Y0VBNjdnWXRQQ0RZYzhpMTBFRlFQT29v?oc=5",
-          "published_at": "2026-12-24T03:53:57+00:00",
+          "name": "NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOTBBNFdYdVRfbGJ4QW1wMGEwbFVXTnlfbkRDUWN4eWtjVUQtWlExUXdBZmZsNEdmRm9UaFlCbGxUeEhDMGRBTmpkZ3VwaUdmbHlsZzVwd3R0Q1RFVUx4cHpmQUNqblctWXR2WlpaSFpIZ0Y2Y0ZoOWEwY0xBbldodlVMWVl1WTNUOF8yYjFCbU5PbzJ3VFB6R3ZFcTVGeUUwRGRIRjRCRDU0QjdURTd0UC14aTI2eDEtWEhPM1dxWlZZTkZTeXFuWlMxYUFSSDRTRWhTTVFwWllPQTV5VTFV?oc=5",
+          "published_at": "2026-12-23T09:32:58+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16S2c1TGRVSjdFY2tFeklBbmFqTGxjYUszVDhHUmxZWEtENDRHS1d6RDd4bTBwVWtqUzBMRG1nTE1FQlE0RmxZTDVuN1VoVWRYNldxaFliYVgzWmJvR0MyZlhZNVpIMlR3bU16VXBRRUJoOUp6eWc?oc=5",
+          "published_at": "2026-12-24T12:05:12+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wRlpnMGZKc1ZiTGkyS0ZrckN2OFFFLXN6TWN0LWlLSjh1amFHZUQtUTVuelpUVGxUMUFldnFUSHEyMDNYSzBYZ1lKMjdLVncwLVhzcjhoR3Jmd1NfcGVJN0RB?oc=5",
-      "first_reported_at": "2026-12-24T14:18:00+00:00",
+      "lead_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOXBnQWNyekpSLUd2eGF6TFhOTFpFczRlcEhWNHJhQ3FaeFg3ZGxhSFlrcVlnUXJGaGlwRnhyNFRSZVdYS0hWUkZsR1FTVjY3a2tpZ3lZR0s5ZXlhcENpMXVQUDlEMjFGTE1RUlQwdXJHVkwxVTQwTHNKNTRybGJGWmFXdW1PLU1JLTJqckg4THc3dw?oc=5",
+      "first_reported_at": "2026-12-24T12:05:12+00:00",
       "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
+          "at": "2026-12-25T08:55:38.371985+00:00",
+          "source_count": 3
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
+            "source": "Axios",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVklZQTJZaFlabEhSMlBsR1BJZFJNaDF4UGxEd1dXUFZQUHVMLTRsUmViZTVjWU1QMFltT1Z6R0tnWExlTW1IT21Ja2VXRTRTbUZuS0lCdVNmX0NTMC0xNDdLRE9lNl9QQndXbHpXeEZ2dXZQVV8ycGlzVzg3UmNyM2U2WnE?oc=5",
+            "published_at": "2026-12-19T15:09:19+00:00"
+          },
+          {
+            "title": "Second Google engineer resigns publicly amid AI concerns",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
+            "published_at": "2026-12-19T19:26:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-19T15:09:19+00:00",
+        "search_query": "ai chernobyl google safety",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "646ab8e427b6",
+      "title": "Pakistan’s First Astronaut Set to Join Chinese Mission to Tiangong Space Station",
+      "summary": "Pakistan’s First Astronaut Set to Join Chinese Mission to Tiangong Space Station thekabultribune.com",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 54.5,
+      "published_at": "2026-12-23T16:46:06+00:00",
+      "source_count": 3,
+      "reasons": [
+        "significant public impact",
+        "historic space milestone",
+        "rapid coverage growth"
+      ],
+      "sources": [
+        {
+          "name": "thekabultribune.com",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkdEZnSTlMWVhVaURHWk5xNHY1LUZBbU9HVkhZWXduMHFMTjd4SHl3Z3JTZm9rVE1YTHVxXzlmZllRb0tBbk1UNTJWSTJjZ2M?oc=5",
+          "published_at": "2026-12-23T16:46:06+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Latin Times",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPckpJTXNYNmNIT2RGNkg4V0x2ZmZ1cVJhejdWaV81YzFuWFFhOEgtdUtOQmhNU0hUSU5FNWl0azA4YkZFOF90TWJVYnVmV18tRVpTM2ctVjhjekdDUEU2aFVVbHcwMGMta0x6LU9Bc2JyMkJtSUUtcVJNWHU5c1JCYUhLOUVwQXczT3J3aURWNVMwZw?oc=5",
+          "published_at": "2026-12-23T15:19:05+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "CGTN",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUzh3dGdqNGMxbjBJQW5BeUloWDBkbFRaVkNDMi1meU1VbXNRLWNHQTNjdEllUG1Nc3J3VUlvTWNjVkpoUnoyWXNWSE9uUTMwcGlBMWpsd1NXT2E3YmlrbU40alZ5VUd4bFdLa0dqZzRPeHB3b0tSUEFWQldha1pMZjVsNGdWdUtoclo0Tmk3ZXRNRGtaMWh5X0VXWDJCdmVvZ3FFU3FLTE9yNkNvR0FKVFNxZGhiTkxWN0lxQXpwbw?oc=5",
+          "published_at": "2026-12-23T08:49:05+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkdEZnSTlMWVhVaURHWk5xNHY1LUZBbU9HVkhZWXduMHFMTjd4SHl3Z3JTZm9rVE1YTHVxXzlmZllRb0tBbk1UNTJWSTJjZ2M?oc=5",
+      "first_reported_at": "2026-12-23T16:46:06+00:00",
+      "update_count": 2,
+      "updated": false,
+      "coverage_momentum": {
+        "new_sources": 2,
+        "hours": 2.64,
+        "bonus": 6.0
+      },
+      "coverage_history": [
+        {
+          "at": "2026-12-25T04:27:10.823012+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-25T05:22:18.634112+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-25T06:17:24.587695+00:00",
+          "source_count": 1
+        },
+        {
           "at": "2026-12-25T07:12:21.480198+00:00",
-          "source_count": 2
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-25T08:55:38.371985+00:00",
+          "source_count": 3
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "bangladesh chinese moves",
+        "search_query": "pakistan set join astronaut",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -661,6 +809,10 @@
         },
         {
           "at": "2026-12-25T07:12:21.480198+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-25T08:55:38.371985+00:00",
           "source_count": 3
         }
       ],
@@ -739,10 +891,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-24T21:30:06.072076+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-24T22:22:20.247144+00:00",
           "source_count": 1
         },
@@ -784,6 +932,10 @@
         },
         {
           "at": "2026-12-25T07:12:21.480198+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-25T08:55:38.371985+00:00",
           "source_count": 1
         }
       ],
@@ -827,6 +979,10 @@
         {
           "at": "2026-12-25T07:12:21.480198+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-25T08:55:38.371985+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -834,172 +990,7 @@
         "coverage_from": null,
         "search_query": "benue explosion fuel",
         "search_days": 730,
-        "searched_days": 30,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "bf14187557d9",
-      "title": "Google DeepMind Researcher Resigns Over AI Safety Concerns, Calls For Slower Development",
-      "summary": "Google DeepMind Researcher Resigns Over AI Safety Concerns, Calls For Slower Development NewsBreak: Local News & Alerts",
-      "image": "",
-      "category": "Tech",
-      "importance": "Major",
-      "background_only": false,
-      "score": 52.4,
-      "published_at": "2026-12-24T12:05:12+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "frontier AI safety development"
-      ],
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOTBBNFdYdVRfbGJ4QW1wMGEwbFVXTnlfbkRDUWN4eWtjVUQtWlExUXdBZmZsNEdmRm9UaFlCbGxUeEhDMGRBTmpkZ3VwaUdmbHlsZzVwd3R0Q1RFVUx4cHpmQUNqblctWXR2WlpaSFpIZ0Y2Y0ZoOWEwY0xBbldodlVMWVl1WTNUOF8yYjFCbU5PbzJ3VFB6R3ZFcTVGeUUwRGRIRjRCRDU0QjdURTd0UC14aTI2eDEtWEhPM1dxWlZZTkZTeXFuWlMxYUFSSDRTRWhTTVFwWllPQTV5VTFV?oc=5",
-          "published_at": "2026-12-23T09:32:58+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16S2c1TGRVSjdFY2tFeklBbmFqTGxjYUszVDhHUmxZWEtENDRHS1d6RDd4bTBwVWtqUzBMRG1nTE1FQlE0RmxZTDVuN1VoVWRYNldxaFliYVgzWmJvR0MyZlhZNVpIMlR3bU16VXBRRUJoOUp6eWc?oc=5",
-          "published_at": "2026-12-24T12:05:12+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOTBBNFdYdVRfbGJ4QW1wMGEwbFVXTnlfbkRDUWN4eWtjVUQtWlExUXdBZmZsNEdmRm9UaFlCbGxUeEhDMGRBTmpkZ3VwaUdmbHlsZzVwd3R0Q1RFVUx4cHpmQUNqblctWXR2WlpaSFpIZ0Y2Y0ZoOWEwY0xBbldodlVMWVl1WTNUOF8yYjFCbU5PbzJ3VFB6R3ZFcTVGeUUwRGRIRjRCRDU0QjdURTd0UC14aTI2eDEtWEhPM1dxWlZZTkZTeXFuWlMxYUFSSDRTRWhTTVFwWllPQTV5VTFV?oc=5",
-      "first_reported_at": "2026-12-24T12:05:12+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-24T21:30:06.072076+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-24T22:22:20.247144+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-24T23:17:34.429156+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-25T00:12:28.479930+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-25T01:08:03.625395+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-25T01:45:01.250129+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-25T02:37:45.515926+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-25T03:32:27.641592+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-25T04:27:10.823012+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-25T05:22:18.634112+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-25T06:17:24.587695+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-25T07:12:21.480198+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Second Google engineer resigns publicly amid AI concerns",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
-            "published_at": "2026-12-19T19:26:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-19T19:26:00+00:00",
-        "search_query": "google deepmind researcher resignation safety",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "matched"
-      }
-    },
-    {
-      "id": "646ab8e427b6",
-      "title": "Pakistan’s First Astronaut Set to Join Chinese Mission to Tiangong Space Station",
-      "summary": "Pakistan’s First Astronaut Set to Join Chinese Mission to Tiangong Space Station thekabultribune.com",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 48.5,
-      "published_at": "2026-12-23T16:46:06+00:00",
-      "source_count": 3,
-      "reasons": [
-        "significant public impact",
-        "historic space milestone"
-      ],
-      "sources": [
-        {
-          "name": "thekabultribune.com",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkdEZnSTlMWVhVaURHWk5xNHY1LUZBbU9HVkhZWXduMHFMTjd4SHl3Z3JTZm9rVE1YTHVxXzlmZllRb0tBbk1UNTJWSTJjZ2M?oc=5",
-          "published_at": "2026-12-23T16:46:06+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Latin Times",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPckpJTXNYNmNIT2RGNkg4V0x2ZmZ1cVJhejdWaV81YzFuWFFhOEgtdUtOQmhNU0hUSU5FNWl0azA4YkZFOF90TWJVYnVmV18tRVpTM2ctVjhjekdDUEU2aFVVbHcwMGMta0x6LU9Bc2JyMkJtSUUtcVJNWHU5c1JCYUhLOUVwQXczT3J3aURWNVMwZw?oc=5",
-          "published_at": "2026-12-23T15:19:05+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "CGTN",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUzh3dGdqNGMxbjBJQW5BeUloWDBkbFRaVkNDMi1meU1VbXNRLWNHQTNjdEllUG1Nc3J3VUlvTWNjVkpoUnoyWXNWSE9uUTMwcGlBMWpsd1NXT2E3YmlrbU40alZ5VUd4bFdLa0dqZzRPeHB3b0tSUEFWQldha1pMZjVsNGdWdUtoclo0Tmk3ZXRNRGtaMWh5X0VXWDJCdmVvZ3FFU3FLTE9yNkNvR0FKVFNxZGhiTkxWN0lxQXpwbw?oc=5",
-          "published_at": "2026-12-23T08:49:05+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkdEZnSTlMWVhVaURHWk5xNHY1LUZBbU9HVkhZWXduMHFMTjd4SHl3Z3JTZm9rVE1YTHVxXzlmZllRb0tBbk1UNTJWSTJjZ2M?oc=5",
-      "first_reported_at": "2026-12-23T16:46:06+00:00",
-      "update_count": 2,
-      "updated": true,
-      "coverage_history": [
-        {
-          "at": "2026-12-25T04:27:10.823012+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-25T05:22:18.634112+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-25T06:17:24.587695+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-25T07:12:21.480198+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "pakistan set join astronaut",
-        "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -1032,10 +1023,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-24T21:30:06.072076+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-24T22:22:20.247144+00:00",
           "source_count": 1
         },
@@ -1077,6 +1064,10 @@
         },
         {
           "at": "2026-12-25T07:12:21.480198+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-25T08:55:38.371985+00:00",
           "source_count": 1
         }
       ],
@@ -1084,104 +1075,6 @@
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "peru landslide sweeps",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "42e2c747ecaa",
-      "title": "Death toll from landslide in southern Peru climbs to 64",
-      "summary": "Death toll from landslide in southern Peru climbs to 64 Reuters",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 46.9,
-      "published_at": "2026-12-25T06:55:02+00:00",
-      "source_count": 3,
-      "reasons": [
-        "high-impact event",
-        "3 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONi1XY090WFE4a3hsNlVCU2t3b0wzaGFKNGZRYWZsVWd1bk5sZWRxVXNudWQ1RE1LZEJuTjNJbEUwQVZfYTB5NzdMMENOZlpRc3M0NFp2emRjVTJiUHJoa2RKd3gzVHFiNDQ5YV9tYnVpYkV3dm9ldlhSamVjLUpmRFdNSWk0LTBmSDk4WUdpUGdKaDR5NE9vb0gzS3lydTM1SFFv?oc=5",
-          "published_at": "2026-12-24T19:48:19+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-24T13:07:54+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
-          "published_at": "2026-12-25T06:55:02+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONi1XY090WFE4a3hsNlVCU2t3b0wzaGFKNGZRYWZsVWd1bk5sZWRxVXNudWQ1RE1LZEJuTjNJbEUwQVZfYTB5NzdMMENOZlpRc3M0NFp2emRjVTJiUHJoa2RKd3gzVHFiNDQ5YV9tYnVpYkV3dm9ldlhSamVjLUpmRFdNSWk0LTBmSDk4WUdpUGdKaDR5NE9vb0gzS3lydTM1SFFv?oc=5",
-      "first_reported_at": "2026-12-24T13:07:54+00:00",
-      "update_count": 2,
-      "updated": true,
-      "coverage_history": [
-        {
-          "at": "2026-12-24T21:30:06.072076+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-24T22:22:20.247144+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-24T23:17:34.429156+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-25T00:12:28.479930+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-25T01:08:03.625395+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-25T01:45:01.250129+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-25T02:37:45.515926+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-25T03:32:27.641592+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-25T04:27:10.823012+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-25T05:22:18.634112+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-25T06:17:24.587695+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-25T07:12:21.480198+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "peru landslide toll",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -1234,6 +1127,10 @@
         {
           "at": "2026-12-25T07:12:21.480198+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-25T08:55:38.371985+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1274,10 +1171,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-24T21:30:06.072076+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-24T22:22:20.247144+00:00",
           "source_count": 1
         },
@@ -1319,6 +1212,10 @@
         },
         {
           "at": "2026-12-25T07:12:21.480198+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-25T08:55:38.371985+00:00",
           "source_count": 1
         }
       ],
@@ -1335,129 +1232,6 @@
         "search_query": "attack sanaa houthis",
         "search_days": 730,
         "searched_days": 180,
-        "search_status": "matched"
-      }
-    },
-    {
-      "id": "eaeabc03616c",
-      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-      "summary": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover BBC",
-      "image": "",
-      "category": "World",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 43.3,
-      "published_at": "2026-12-24T15:28:06+00:00",
-      "source_count": 1,
-      "reasons": [
-        "significant public impact",
-        "major transaction"
-      ],
-      "sources": [
-        {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pcU5FdTNKUDVEWVJVSTlPQ3J1VmxZcllxa21kOHB2YWpRVVUxbWszcU1HNEZMdXhFTFpyR19wcUF6VDU5ZXZ0dnQya0gwaW5FTFV4Nndka1N4VWs?oc=5",
-          "published_at": "2026-12-24T15:28:06+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pcU5FdTNKUDVEWVJVSTlPQ3J1VmxZcllxa21kOHB2YWpRVVUxbWszcU1HNEZMdXhFTFpyR19wcUF6VDU5ZXZ0dnQya0gwaW5FTFV4Nndka1N4VWs?oc=5",
-      "first_reported_at": "2026-12-24T11:59:46+00:00",
-      "update_count": 2,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-24T21:30:06.072076+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-24T22:22:20.247144+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-24T23:17:34.429156+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-25T00:12:28.479930+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-25T01:08:03.625395+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-25T01:45:01.250129+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-25T02:37:45.515926+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-25T03:32:27.641592+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-25T04:27:10.823012+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-25T05:22:18.634112+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-25T06:17:24.587695+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-25T07:12:21.480198+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Altria, Japan Tobacco plan joint takeover bid for UK's Imperial Brands, Nikkei Asia reports",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcFNseGRmWnoyZjBIaWFnZkhUdG5BZVBXOHM5VnNRZlhRdVl5TUFjcF8tMDY5Q0JQbjhraDllR0xrbkt5LXNpVU5aSEZyTzF1VHVNUmVHMzBkZndFQjdibW9hbVBVQy1GekJPUVFDSzJwcjV4RU85ZU42dVVOYmZvUVBVOGppNWVLbkpRUzkwTnBFa1FtaVM1WExZSDBJbHhRSV9jVU5XSmp4TWM0N0ptRVUxTGhSbVpkRlo4eUFKYUltdjVNa1RWRG9Zcmc?oc=5",
-            "published_at": "2026-12-11T13:02:33+00:00"
-          },
-          {
-            "title": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQW9UM0ZBRWZaS3MyN0lHWkliVmpRRGJ6TlZlTGg3WktOd1R3bDlBM04xb1lieW1FV3I1cHJ2MTN3SXZQc3N5clJ1V2JFTXJfR2Q3aVhsMmRtQXBwanBic3BhVmZKYkNrS1I4V1JZTmpRalBYS29Ib205TUk3Yi1QMU5pUkxBMTZObkxCVmtvZ3dvNUMtRDM2eEs2M0lWSERXZVZpNzZzNHRQVUVoY2lNckhTTFVNT0hT?oc=5",
-            "published_at": "2026-12-15T21:55:02+00:00"
-          },
-          {
-            "title": "Imperial Brands receives new £28.5bn takeover offer",
-            "source": "Financial Times",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUmtRaGVjbUFVX0VMN2MyRzdxS3VEaGZHVHlpNjJRLTVRSG55OHJ4bVVvTWlUR01HTEM1MlVkS19FeFVNQ29Bb21hSUxZQ0VJQUxqMUR3VnA4U1FlTUx6YnZRX0stVzRGSnJJOUJ2cXYzMTcwXzctQ2JMb3p4YkJxN0drNEo?oc=5",
-            "published_at": "2026-12-16T16:20:05+00:00"
-          },
-          {
-            "title": "Imperial Brands rejects new £29bn takeover proposal",
-            "source": "Financial Times",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOVRDTjNMSWFEWVJ4cHdxVlJFbnRlSkt2c0QtblRaaVhrQnNXYXllaU93YnMwdGswdHdKWDF4aFhROU50UGFiQ3ZaYkdwcDJNRzBHNDNjVW5vNkQ3SkxBTjVEdm0zTHBmQ1RNN1NDMGpJR216U09KRGpFUnRYQV80WDlteTY?oc=5",
-            "published_at": "2026-12-21T07:50:02+00:00"
-          },
-          {
-            "title": "Imperial Brands rejects sweetened $38 billion takeover proposal from Altria, Japan Tobacco",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREtKNVpsOEZVMjdvTUpvZDU5cEFoY3lROHVaVGhZa01WTzB1VkZrNUJvOHViNkZOYVd1eGhrbHE4Vzk5MFJPM3JSVUhnZHZhMndBZi10T1BWSk0wd0wtUGhsN3ljRTNxemN2aXBfRVlUMEJ5bTNkTXVrczVyMVdyWjVCUGJEc21KM0VWS0NlWjZLV2ZyQ1N1NlNPY0YtY1FWalhwVFZmc1ZfVG9IT3Mtc3IyVklNZnlKRmlwTHZHZVpDUQ?oc=5",
-            "published_at": "2026-12-21T16:14:18+00:00"
-          },
-          {
-            "title": "Imperial Brands board ‘minded’ to back £30bn takeover bid",
-            "source": "Financial Times",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOWlab1VGMFBPUzJNVDFoTmJ6QU1GSndDNWZROG5PSFF5bzRSV2NxeDZ5Q2lrbGlweGt5MEZ3dE9lbzdMOFVYSC1QV1pXZzNORFpjVVp2Mjc0NG05cnpORTh5RWUteUtmNDZsX2NIQ2JoSFRpamFXaVpFOHZGeU5CRGwzVEo?oc=5",
-            "published_at": "2026-12-24T07:17:24+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-11T13:02:33+00:00",
-        "search_query": "tobacco imperial brands market takeover",
-        "search_days": 730,
-        "searched_days": null,
         "search_status": "matched"
       }
     },
@@ -1524,6 +1298,10 @@
         {
           "at": "2026-12-25T07:12:21.480198+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-25T08:55:38.371985+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1583,6 +1361,10 @@
         {
           "at": "2026-12-25T07:12:21.480198+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-25T08:55:38.371985+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1595,63 +1377,98 @@
       }
     },
     {
-      "id": "8418c473e23d",
-      "title": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds",
-      "summary": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds Financial Times",
-      "image": "",
-      "category": "Tech",
+      "id": "f24b040df5c1",
+      "title": "Peru landslide death toll jumps as rescue efforts continue",
+      "summary": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e401/live/e9c19830-ff3e-11f1-80f6-8de9d6d309d6.jpg",
+      "category": "World",
       "importance": "Notable",
       "background_only": false,
-      "score": 41.5,
-      "published_at": "2026-12-23T12:26:55+00:00",
-      "source_count": 1,
+      "score": 40.9,
+      "published_at": "2026-12-25T06:55:02+00:00",
+      "source_count": 2,
       "reasons": [
-        "frontier AI safety development"
+        "high-impact event",
+        "2 trusted sources"
       ],
       "sources": [
         {
-          "name": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUXN3RnVwZ08tVC1nXzdFQ2phQ2IwYmloZlpiMkRWY0xkTk1PcHYxbWxoMnhrMHcwUEMtaVoyRzRVSnZkLW02OXdoMDB2bUVOTkR6YXI3aUJHWm5PakcxZmVHWjBNOXZSMW1la0xJbVZJRko2UkhGd0ZBQ1FjUWp0TWFXNC0?oc=5",
-          "published_at": "2026-12-22T19:00:15+00:00",
-          "paywalled": true
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-24T13:07:54+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
+          "published_at": "2026-12-25T06:55:02+00:00",
+          "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUXN3RnVwZ08tVC1nXzdFQ2phQ2IwYmloZlpiMkRWY0xkTk1PcHYxbWxoMnhrMHcwUEMtaVoyRzRVSnZkLW02OXdoMDB2bUVOTkR6YXI3aUJHWm5PakcxZmVHWjBNOXZSMW1la0xJbVZJRko2UkhGd0ZBQ1FjUWp0TWFXNC0?oc=5",
-      "first_reported_at": "2026-12-23T12:26:55+00:00",
+      "lead_url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+      "first_reported_at": "2026-12-25T06:55:02+00:00",
       "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-25T02:37:45.515926+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-25T03:32:27.641592+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-25T04:27:10.823012+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-25T05:22:18.634112+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-25T06:17:24.587695+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-25T07:12:21.480198+00:00",
-          "source_count": 1
+          "at": "2026-12-25T08:55:38.371985+00:00",
+          "source_count": 2
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "anthropic ai internal",
+        "search_query": "peru landslide toll",
         "search_days": 730,
-        "searched_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "7a920b4152b6",
+      "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
+      "summary": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border Al Jazeera",
+      "image": "",
+      "category": "World",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 40.0,
+      "published_at": "2026-12-25T07:30:52+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5",
+          "published_at": "2026-12-25T07:30:52+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX203UEJ0bkh0Y21BV3pWRFFFcGZ0bFcwa0NfR2VxYmVjYVRweTE3MEgxTENheDUtTjhfRFpOVHBxX2VIazFXNjU0N0RYOGJDM291Qk9pVE9tWWRkVkxJMzQyejRvdE5DSm12OV96QjBjeElpZ0VwZHJHcE1naURUMjRNV1M2REdGQjlPb3ZCQldjU3JscF93bDFNZjlqTzdzMmxLRW5mTHNXRFFWRi1WVtIBtgFBVV95cUxOb01DR1NwZzNvbk9NSE5yTE1lR2ozTlRwWnAxV2RJMFZLbG9YRkpZMnpUclRJak16R1Nna3laTWNPbDlYTWFUd2dic3J1MjRKRThkR3hsM0x0T01lZXR6eDkyQzFiUkRkRm1yZW5xNnZXS09rTVN6aVA5a05JZFpaOHNXZnFkdkJjaUYtUzludDVVZk1fRXFkd1c4TEJCa19CWW5xVTZWclAwT0tuNU1yd2tQdThMdw?oc=5",
+          "published_at": "2026-12-24T21:43:11+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX203UEJ0bkh0Y21BV3pWRFFFcGZ0bFcwa0NfR2VxYmVjYVRweTE3MEgxTENheDUtTjhfRFpOVHBxX2VIazFXNjU0N0RYOGJDM291Qk9pVE9tWWRkVkxJMzQyejRvdE5DSm12OV96QjBjeElpZ0VwZHJHcE1naURUMjRNV1M2REdGQjlPb3ZCQldjU3JscF93bDFNZjlqTzdzMmxLRW5mTHNXRFFWRi1WVtIBtgFBVV95cUxOb01DR1NwZzNvbk9NSE5yTE1lR2ozTlRwWnAxV2RJMFZLbG9YRkpZMnpUclRJak16R1Nna3laTWNPbDlYTWFUd2dic3J1MjRKRThkR3hsM0x0T01lZXR6eDkyQzFiUkRkRm1yZW5xNnZXS09rTVN6aVA5a05JZFpaOHNXZnFkdkJjaUYtUzludDVVZk1fRXFkd1c4TEJCa19CWW5xVTZWclAwT0tuNU1yd2tQdThMdw?oc=5",
+      "first_reported_at": "2026-12-25T07:30:52+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-25T08:55:38.371985+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "ethiopia abiy sudan",
+        "search_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -1664,7 +1481,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 39.7,
-      "published_at": "2026-12-23T22:50:55+00:00",
+      "published_at": "2026-12-23T16:45:49+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -1673,9 +1490,9 @@
       "sources": [
         {
           "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeFdJT3lSY3VUT1lNN3ptMUc1ZzJFRkdrdnQ1TXF5NWtwTTBHdjM2Yndqd1YwcG1vWU1TMmZIVC1jQWZ4YVN3ZjFDZVBNQWQwV1Bhd05PakdWYmJ5WG9EVXQxU3dNZHh1R0dWcFZDV0R3RktrczNMcnVtak45bWFZWU9teWNjeFBoeWt1VGhmVW0wU1VZY01FWWIwQzNhUXRYZ3RWRXp2cVdZajFwd1VNa0hyZW1Idw?oc=5",
-          "published_at": "2026-12-23T22:50:55+00:00",
-          "paywalled": false
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNHhyLXB5aUV0bHY3TEVqRWtjcHozaU1OUWFFQkxXZGNmbFBQdkRkcjNHc3hUa1FzZEx2UzJPcVpIXy04dThwNjBoOXZxUUlMNWszVmx3andPdjB3Z2FJekVzY195VkxYZWdHNlVNZ1lMaC0zaEtVZG5xN3pBZGZQSGtHb2dRM2JQN3FoVGNyUFdka3dfMDFRa1lCR2RoT0lBbGlxbEh1WG9nMzdnMXV5Ym1WQWsydw?oc=5",
+          "published_at": "2026-12-23T16:45:49+00:00",
+          "paywalled": true
         },
         {
           "name": "Axios",
@@ -1687,12 +1504,8 @@
       "lead_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PSVJuV29fdDBmRUNuZ2syU2xYb1c5ODV3ZS1wT1JfOTdhYVh6dHpQV3RuZXM0ZWNhUGxTX0dtMEUzZTU4akRoYlpTbkM2NTRLM2laN09sY0ZvT2pub1Ayc204cm5LZw?oc=5",
       "first_reported_at": "2026-12-23T16:45:49+00:00",
       "update_count": 4,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-24T21:30:06.072076+00:00",
-          "source_count": 3
-        },
         {
           "at": "2026-12-24T22:22:20.247144+00:00",
           "source_count": 3
@@ -1735,6 +1548,10 @@
         },
         {
           "at": "2026-12-25T07:12:21.480198+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-25T08:55:38.371985+00:00",
           "source_count": 2
         }
       ],
@@ -1789,10 +1606,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-24T21:30:06.072076+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-24T22:22:20.247144+00:00",
           "source_count": 2
         },
@@ -1835,6 +1648,10 @@
         {
           "at": "2026-12-25T07:12:21.480198+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-25T08:55:38.371985+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1866,58 +1683,6 @@
       }
     },
     {
-      "id": "75351637a277",
-      "title": "China warns US to stop disrupting its ties with Latin America after visa revocations",
-      "summary": "China warns US to stop disrupting its ties with Latin America after visa revocations Reuters",
-      "image": "",
-      "category": "World",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 39.6,
-      "published_at": "2026-12-22T11:55:25+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdExlOHM3YzE4SHZnbUVTT184d1FXNTJ3Y0ppVkRDS281NlRXTGNCVXEyYU52Tm9IZnNmQ1AxNnRKeGNuN2RnalFBTS1VT0ZtMFJ1WU9sYnRPVndKSnZ5c0xELXN6LXpOelhILVlIRFBSaWl3eERBTUMxU1dnZDNtSE11b19EYmI4T0dDcnc3d0hxZF9nUWk4T0NEeFoxSldrdDNGMjNtTXRaS19qbF8wVGtDM2NqWjNF?oc=5",
-          "published_at": "2026-12-22T08:22:16+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT3daWmdQZlc4NjhuNnY3MHl5MURXMUdQcjFZcnFpbWxYLWZhenRYQXZ6dlp6LVRqN21kR2M1STcxemtjWUI0NzRnd1VuZURfZ0ZHTE1aeGN3N1F4MXpEeGRWeXR5TnRxcWd5ZXJ0MU5PRFdkRGFWRER4MkF3RDlOcjExYmgyV181RnFNY1NzeXpIVVE3TDhBcTFfQWtZb3FMU244WEVfUk50REFZUnhra0VMZ0x2d9IBuwFBVV95cUxOX0pPVk1Wc3VYNHdBdTQ0YXMxZUdIZHBXYW5obEozcDRTTWpzVm40NnVhOEdMNnJBaHBIbXBwTzdWN3FHUG5QalBYZ1ZSUFdyZWNET21rbjJZaTZVVk1qZUoyRE1wQVEyMDBiTWp4UVNWbTBCZUNDRXBJb1Z4LUdGQTA5OXNwdXlSb2prd2ZnS3VTRHBzSkNMZFFPck9ublZQYU1meEx4UHFuWm94OVl5aEdRbEFvMnFJX1kw?oc=5",
-          "published_at": "2026-12-22T11:55:25+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdExlOHM3YzE4SHZnbUVTT184d1FXNTJ3Y0ppVkRDS281NlRXTGNCVXEyYU52Tm9IZnNmQ1AxNnRKeGNuN2RnalFBTS1VT0ZtMFJ1WU9sYnRPVndKSnZ5c0xELXN6LXpOelhILVlIRFBSaWl3eERBTUMxU1dnZDNtSE11b19EYmI4T0dDcnc3d0hxZF9nUWk4T0NEeFoxSldrdDNGMjNtTXRaS19qbF8wVGtDM2NqWjNF?oc=5",
-      "first_reported_at": "2026-12-22T11:55:25+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-25T06:17:24.587695+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-25T07:12:21.480198+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "china us latin",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
       "id": "ee3b302e7fa2",
       "title": "Judge throws out lawsuit challenging Donald Trump’s planned presidential library tower in Miami",
       "summary": "Judge throws out lawsuit challenging Donald Trump’s planned presidential library tower in Miami AP News",
@@ -1942,7 +1707,7 @@
         {
           "name": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOHdFRW9kb3BTWnhJSlFyVmUtU3ZHVUljN0hsbU5RVm81bXI3dU1oOWdSSlJBeGgzNDhBWGNOQWM4SXNXbzlUVUhBc0syT0NhQVJmVEV4UV9CNjNSQlJKMUV4d3hMY0lUT2VSQkxkVFN2SVNvSTNYTEpZSVN4M2ZmVDEwY2hySkQxWHZXam5jbjBKcm9FZEEzMzN6WVNERUM1UzJTVms3VmJlSFRFTUJDRVBQVU9GT3RzOEZOVk5B?oc=5",
-          "published_at": "2026-12-24T10:24:27+00:00",
+          "published_at": "2026-12-24T04:44:00+00:00",
           "paywalled": false
         }
       ],
@@ -1966,6 +1731,10 @@
         {
           "at": "2026-12-25T07:12:21.480198+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-25T08:55:38.371985+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1975,6 +1744,91 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
+      }
+    },
+    {
+      "id": "49139bd69eff",
+      "title": "Imperial Brands board ‘minded’ to back £30bn takeover bid",
+      "summary": "Imperial Brands board ‘minded’ to back £30bn takeover bid Financial Times",
+      "image": "",
+      "category": "World",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 39.1,
+      "published_at": "2026-12-24T13:21:22+00:00",
+      "source_count": 2,
+      "reasons": [
+        "major transaction",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOWlab1VGMFBPUzJNVDFoTmJ6QU1GSndDNWZROG5PSFF5bzRSV2NxeDZ5Q2lrbGlweGt5MEZ3dE9lbzdMOFVYSC1QV1pXZzNORFpjVVp2Mjc0NG05cnpORTh5RWUteUtmNDZsX2NIQ2JoSFRpamFXaVpFOHZGeU5CRGwzVEo?oc=5",
+          "published_at": "2026-12-24T07:24:20+00:00",
+          "paywalled": true
+        },
+        {
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMkVJWmttbE45SzhSQ2w3Y0t2TFBlTExra2lPcmxBTzJUNTRqdzBHWG9XNWtsbU1QUVFYMEVuU3dobEp2VjBDSy1ESHpTa2Q3RDdYbTlXczRCSDRMeFhWLW5SZExjYXdzcjlFQmxmVEJ2aTlXN3c1R3gwVC1saTFoTw?oc=5",
+          "published_at": "2026-12-24T13:21:22+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOWlab1VGMFBPUzJNVDFoTmJ6QU1GSndDNWZROG5PSFF5bzRSV2NxeDZ5Q2lrbGlweGt5MEZ3dE9lbzdMOFVYSC1QV1pXZzNORFpjVVp2Mjc0NG05cnpORTh5RWUteUtmNDZsX2NIQ2JoSFRpamFXaVpFOHZGeU5CRGwzVEo?oc=5",
+      "first_reported_at": "2026-12-24T13:21:22+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-25T08:55:38.371985+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Altria, Japan Tobacco plan joint takeover bid for UK's Imperial Brands, Nikkei Asia reports",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcFNseGRmWnoyZjBIaWFnZkhUdG5BZVBXOHM5VnNRZlhRdVl5TUFjcF8tMDY5Q0JQbjhraDllR0xrbkt5LXNpVU5aSEZyTzF1VHVNUmVHMzBkZndFQjdibW9hbVBVQy1GekJPUVFDSzJwcjV4RU85ZU42dVVOYmZvUVBVOGppNWVLbkpRUzkwTnBFa1FtaVM1WExZSDBJbHhRSV9jVU5XSmp4TWM0N0ptRVUxTGhSbVpkRlo4eUFKYUltdjVNa1RWRG9Zcmc?oc=5",
+            "published_at": "2026-12-11T13:02:33+00:00"
+          },
+          {
+            "title": "Imperial Brands rejects takeover bid from Altria and Japan Tobacco",
+            "source": "Financial Times",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSFJMYWxtWFBWUTZDcjlyNE1YN1UyWGQxZFZLTVBvWXNsTGYta1dSZjZOaWRTdjRfLWtONnA3MGo3STh2clhnUEd5NTNCLXJySENTRUpGazNtdHRsSnFQWjFOaDFYdVhBcmJyZlA4ZGpFYnpBa0UwcHRpVXBHOXgtMjZkbmc?oc=5",
+            "published_at": "2026-12-15T17:11:47+00:00"
+          },
+          {
+            "title": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQW9UM0ZBRWZaS3MyN0lHWkliVmpRRGJ6TlZlTGg3WktOd1R3bDlBM04xb1lieW1FV3I1cHJ2MTN3SXZQc3N5clJ1V2JFTXJfR2Q3aVhsMmRtQXBwanBic3BhVmZKYkNrS1I4V1JZTmpRalBYS29Ib205TUk3Yi1QMU5pUkxBMTZObkxCVmtvZ3dvNUMtRDM2eEs2M0lWSERXZVZpNzZzNHRQVUVoY2lNckhTTFVNT0hT?oc=5",
+            "published_at": "2026-12-15T21:55:02+00:00"
+          },
+          {
+            "title": "Imperial Brands receives new £28.5bn takeover offer",
+            "source": "Financial Times",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUmtRaGVjbUFVX0VMN2MyRzdxS3VEaGZHVHlpNjJRLTVRSG55OHJ4bVVvTWlUR01HTEM1MlVkS19FeFVNQ29Bb21hSUxZQ0VJQUxqMUR3VnA4U1FlTUx6YnZRX0stVzRGSnJJOUJ2cXYzMTcwXzctQ2JMb3p4YkJxN0drNEo?oc=5",
+            "published_at": "2026-12-16T16:20:05+00:00"
+          },
+          {
+            "title": "Imperial Brands rejects latest $37 billion takeover bid",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRm9LRS1oR1paam1wNDZPRTNCWVFNdjJiamZvRTFWUHg0SmZjbzR2T1hzdEgwbjNKcTNsMGhhYjFlRndGVVZveWVCWU43d2pLRjhCNXN4ZzVvbGJwY2ltS3hkTDNEZVdSaU5ZZ3Q5LS1qX3dNNGI3YWRjRko3Ql9tYkR5S1hVU2s2dDFCYy1VUmJETFl6RUlycXBQUHBrZUd4SVlyaVhoc2Y4bjBoS21TUS03dm9OZDAtSV9OV2Z4NC1uWXl6U1BCem54dw?oc=5",
+            "published_at": "2026-12-17T17:18:59+00:00"
+          },
+          {
+            "title": "Imperial Brands rejects new £29bn takeover proposal",
+            "source": "Financial Times",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOVRDTjNMSWFEWVJ4cHdxVlJFbnRlSkt2c0QtblRaaVhrQnNXYXllaU93YnMwdGswdHdKWDF4aFhROU50UGFiQ3ZaYkdwcDJNRzBHNDNjVW5vNkQ3SkxBTjVEdm0zTHBmQ1RNN1NDMGpJR216U09KRGpFUnRYQV80WDlteTY?oc=5",
+            "published_at": "2026-12-21T07:50:02+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-11T13:02:33+00:00",
+        "search_query": "imperial brands takeover",
+        "search_days": 730,
+        "searched_days": null,
+        "search_status": "matched"
       }
     },
     {
@@ -2019,6 +1873,10 @@
         {
           "at": "2026-12-25T07:12:21.480198+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-25T08:55:38.371985+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -2052,6 +1910,18 @@
       "published_at": "2026-12-23T19:54:00+00:00"
     },
     {
+      "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
+      "source": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVklZQTJZaFlabEhSMlBsR1BJZFJNaDF4UGxEd1dXUFZQUHVMLTRsUmViZTVjWU1QMFltT1Z6R0tnWExlTW1IT21Ja2VXRTRTbUZuS0lCdVNmX0NTMC0xNDdLRE9lNl9QQndXbHpXeEZ2dXZQVV8ycGlzVzg3UmNyM2U2WnE?oc=5",
+      "published_at": "2026-12-19T15:09:19+00:00"
+    },
+    {
+      "title": "Second Google engineer resigns publicly amid AI concerns",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
+      "published_at": "2026-12-19T19:26:00+00:00"
+    },
+    {
       "title": "Trump says US will extend trade truce with China",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
@@ -2082,52 +1952,10 @@
       "published_at": "2026-12-24T14:25:11+00:00"
     },
     {
-      "title": "Second Google engineer resigns publicly amid AI concerns",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
-      "published_at": "2026-12-19T19:26:00+00:00"
-    },
-    {
       "title": "Saudi Arabia intercepts drone, missile as Houthis report attack on Sanaa",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcndOTTl3bzZwNVZ4ZWstZXBZdnVkbUhPanQ5VlhUVEJaSTRVdnc1YzVUdEhEd2M0QXdFVGxzRFVLeThYd0FfaGEzMnQzbWIzemFuZzRqSGJCQ2M5LVBzV0dadVlwUXpXR1hfMTllR2NsWmNuRnk4RmRSVVlraElfS3NjNFlJa0FWTGNRRS1XQTFxM3JoTVRYZEluNkVJUXZSdk1TSmFfWUfSAa4BQVVfeXFMTmplOTVHYzVsandyeWw3aS1QcWJiLWt5NXNnWHhYazFVV1pMZmdWdFdIdWxYSTRXNDJkWlYxdXJpOW1scUJTVUxJOWlqbDVST3VZcmR4U2RSdXVpc3NZczU2RVlZc0Jrd3BFcVQ3djE0TldnZk9KWi1ybXlwM0Ryb2NvWmJCRFZOX19xd0JDT2xPQy1VSDZBQ283ZUF1Z3JRaTRJd0VoYzF1SXVDdktn?oc=5",
       "published_at": "2026-11-22T08:00:00+00:00"
-    },
-    {
-      "title": "Altria, Japan Tobacco plan joint takeover bid for UK's Imperial Brands, Nikkei Asia reports",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcFNseGRmWnoyZjBIaWFnZkhUdG5BZVBXOHM5VnNRZlhRdVl5TUFjcF8tMDY5Q0JQbjhraDllR0xrbkt5LXNpVU5aSEZyTzF1VHVNUmVHMzBkZndFQjdibW9hbVBVQy1GekJPUVFDSzJwcjV4RU85ZU42dVVOYmZvUVBVOGppNWVLbkpRUzkwTnBFa1FtaVM1WExZSDBJbHhRSV9jVU5XSmp4TWM0N0ptRVUxTGhSbVpkRlo4eUFKYUltdjVNa1RWRG9Zcmc?oc=5",
-      "published_at": "2026-12-11T13:02:33+00:00"
-    },
-    {
-      "title": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQW9UM0ZBRWZaS3MyN0lHWkliVmpRRGJ6TlZlTGg3WktOd1R3bDlBM04xb1lieW1FV3I1cHJ2MTN3SXZQc3N5clJ1V2JFTXJfR2Q3aVhsMmRtQXBwanBic3BhVmZKYkNrS1I4V1JZTmpRalBYS29Ib205TUk3Yi1QMU5pUkxBMTZObkxCVmtvZ3dvNUMtRDM2eEs2M0lWSERXZVZpNzZzNHRQVUVoY2lNckhTTFVNT0hT?oc=5",
-      "published_at": "2026-12-15T21:55:02+00:00"
-    },
-    {
-      "title": "Imperial Brands receives new £28.5bn takeover offer",
-      "source": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUmtRaGVjbUFVX0VMN2MyRzdxS3VEaGZHVHlpNjJRLTVRSG55OHJ4bVVvTWlUR01HTEM1MlVkS19FeFVNQ29Bb21hSUxZQ0VJQUxqMUR3VnA4U1FlTUx6YnZRX0stVzRGSnJJOUJ2cXYzMTcwXzctQ2JMb3p4YkJxN0drNEo?oc=5",
-      "published_at": "2026-12-16T16:20:05+00:00"
-    },
-    {
-      "title": "Imperial Brands rejects new £29bn takeover proposal",
-      "source": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOVRDTjNMSWFEWVJ4cHdxVlJFbnRlSkt2c0QtblRaaVhrQnNXYXllaU93YnMwdGswdHdKWDF4aFhROU50UGFiQ3ZaYkdwcDJNRzBHNDNjVW5vNkQ3SkxBTjVEdm0zTHBmQ1RNN1NDMGpJR216U09KRGpFUnRYQV80WDlteTY?oc=5",
-      "published_at": "2026-12-21T07:50:02+00:00"
-    },
-    {
-      "title": "Imperial Brands rejects sweetened $38 billion takeover proposal from Altria, Japan Tobacco",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREtKNVpsOEZVMjdvTUpvZDU5cEFoY3lROHVaVGhZa01WTzB1VkZrNUJvOHViNkZOYVd1eGhrbHE4Vzk5MFJPM3JSVUhnZHZhMndBZi10T1BWSk0wd0wtUGhsN3ljRTNxemN2aXBfRVlUMEJ5bTNkTXVrczVyMVdyWjVCUGJEc21KM0VWS0NlWjZLV2ZyQ1N1NlNPY0YtY1FWalhwVFZmc1ZfVG9IT3Mtc3IyVklNZnlKRmlwTHZHZVpDUQ?oc=5",
-      "published_at": "2026-12-21T16:14:18+00:00"
-    },
-    {
-      "title": "Imperial Brands board ‘minded’ to back £30bn takeover bid",
-      "source": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOWlab1VGMFBPUzJNVDFoTmJ6QU1GSndDNWZROG5PSFF5bzRSV2NxeDZ5Q2lrbGlweGt5MEZ3dE9lbzdMOFVYSC1QV1pXZzNORFpjVVp2Mjc0NG05cnpORTh5RWUteUtmNDZsX2NIQ2JoSFRpamFXaVpFOHZGeU5CRGwzVEo?oc=5",
-      "published_at": "2026-12-24T07:17:24+00:00"
     },
     {
       "title": "Ford recalls 800,000 Bronco, Escape SUVs over exhaust issue tied to two deaths",
@@ -2152,6 +1980,42 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN3JnRWdJaG1ZTUttYXB3dzAzVGFfOFhmMFJFdXJYbFhkdEU3dnJfTW1BTTlqemp0X0tyUmVQb0J3ZllfN0FOY0lFNUo4OFZydzVQNzlXVnJTS1BKWUVGRnlkWW9KWVRNWFhndFF5b2hJcEVleWNIQWo4X1FIVjdpRzhYR0dGMklJMU9pRVNSa242OU1NU2VacnJ6XzdRdTlJTmRpNU9ieGlVY1dBdHZjWUFxMVByeXpEN0tzNk5jZExpZw?oc=5",
       "published_at": "2026-12-07T12:13:11+00:00"
+    },
+    {
+      "title": "Altria, Japan Tobacco plan joint takeover bid for UK's Imperial Brands, Nikkei Asia reports",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcFNseGRmWnoyZjBIaWFnZkhUdG5BZVBXOHM5VnNRZlhRdVl5TUFjcF8tMDY5Q0JQbjhraDllR0xrbkt5LXNpVU5aSEZyTzF1VHVNUmVHMzBkZndFQjdibW9hbVBVQy1GekJPUVFDSzJwcjV4RU85ZU42dVVOYmZvUVBVOGppNWVLbkpRUzkwTnBFa1FtaVM1WExZSDBJbHhRSV9jVU5XSmp4TWM0N0ptRVUxTGhSbVpkRlo4eUFKYUltdjVNa1RWRG9Zcmc?oc=5",
+      "published_at": "2026-12-11T13:02:33+00:00"
+    },
+    {
+      "title": "Imperial Brands rejects takeover bid from Altria and Japan Tobacco",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSFJMYWxtWFBWUTZDcjlyNE1YN1UyWGQxZFZLTVBvWXNsTGYta1dSZjZOaWRTdjRfLWtONnA3MGo3STh2clhnUEd5NTNCLXJySENTRUpGazNtdHRsSnFQWjFOaDFYdVhBcmJyZlA4ZGpFYnpBa0UwcHRpVXBHOXgtMjZkbmc?oc=5",
+      "published_at": "2026-12-15T17:11:47+00:00"
+    },
+    {
+      "title": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQW9UM0ZBRWZaS3MyN0lHWkliVmpRRGJ6TlZlTGg3WktOd1R3bDlBM04xb1lieW1FV3I1cHJ2MTN3SXZQc3N5clJ1V2JFTXJfR2Q3aVhsMmRtQXBwanBic3BhVmZKYkNrS1I4V1JZTmpRalBYS29Ib205TUk3Yi1QMU5pUkxBMTZObkxCVmtvZ3dvNUMtRDM2eEs2M0lWSERXZVZpNzZzNHRQVUVoY2lNckhTTFVNT0hT?oc=5",
+      "published_at": "2026-12-15T21:55:02+00:00"
+    },
+    {
+      "title": "Imperial Brands receives new £28.5bn takeover offer",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUmtRaGVjbUFVX0VMN2MyRzdxS3VEaGZHVHlpNjJRLTVRSG55OHJ4bVVvTWlUR01HTEM1MlVkS19FeFVNQ29Bb21hSUxZQ0VJQUxqMUR3VnA4U1FlTUx6YnZRX0stVzRGSnJJOUJ2cXYzMTcwXzctQ2JMb3p4YkJxN0drNEo?oc=5",
+      "published_at": "2026-12-16T16:20:05+00:00"
+    },
+    {
+      "title": "Imperial Brands rejects latest $37 billion takeover bid",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRm9LRS1oR1paam1wNDZPRTNCWVFNdjJiamZvRTFWUHg0SmZjbzR2T1hzdEgwbjNKcTNsMGhhYjFlRndGVVZveWVCWU43d2pLRjhCNXN4ZzVvbGJwY2ltS3hkTDNEZVdSaU5ZZ3Q5LS1qX3dNNGI3YWRjRko3Ql9tYkR5S1hVU2s2dDFCYy1VUmJETFl6RUlycXBQUHBrZUd4SVlyaVhoc2Y4bjBoS21TUS03dm9OZDAtSV9OV2Z4NC1uWXl6U1BCem54dw?oc=5",
+      "published_at": "2026-12-17T17:18:59+00:00"
+    },
+    {
+      "title": "Imperial Brands rejects new £29bn takeover proposal",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOVRDTjNMSWFEWVJ4cHdxVlJFbnRlSkt2c0QtblRaaVhrQnNXYXllaU93YnMwdGswdHdKWDF4aFhROU50UGFiQ3ZaYkdwcDJNRzBHNDNjVW5vNkQ3SkxBTjVEdm0zTHBmQ1RNN1NDMGpJR216U09KRGpFUnRYQV80WDlteTY?oc=5",
+      "published_at": "2026-12-21T07:50:02+00:00"
     },
     {
       "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
@@ -2182,6 +2046,12 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
       "published_at": "2026-12-24T21:50:57+00:00"
+    },
+    {
+      "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX203UEJ0bkh0Y21BV3pWRFFFcGZ0bFcwa0NfR2VxYmVjYVRweTE3MEgxTENheDUtTjhfRFpOVHBxX2VIazFXNjU0N0RYOGJDM291Qk9pVE9tWWRkVkxJMzQyejRvdE5DSm12OV96QjBjeElpZ0VwZHJHcE1naURUMjRNV1M2REdGQjlPb3ZCQldjU3JscF93bDFNZjlqTzdzMmxLRW5mTHNXRFFWRi1WVtIBtgFBVV95cUxOb01DR1NwZzNvbk9NSE5yTE1lR2ozTlRwWnAxV2RJMFZLbG9YRkpZMnpUclRJak16R1Nna3laTWNPbDlYTWFUd2dic3J1MjRKRThkR3hsM0x0T01lZXR6eDkyQzFiUkRkRm1yZW5xNnZXS09rTVN6aVA5a05JZFpaOHNXZnFkdkJjaUYtUzludDVVZk1fRXFkd1c4TEJCa19CWW5xVTZWclAwT0tuNU1yd2tQdThMdw?oc=5",
+      "published_at": "2026-12-24T21:43:11+00:00"
     },
     {
       "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
@@ -2238,6 +2108,12 @@
       "published_at": "2026-12-24T14:53:43+00:00"
     },
     {
+      "title": "Peru landslide death toll jumps as rescue efforts continue",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T13:07:54+00:00"
+    },
+    {
       "title": "Christmas truce takes hold in war-weary Ukraine, West calls for longer ceasefire",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
@@ -2284,6 +2160,12 @@
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
       "published_at": "2026-12-24T07:41:07+00:00"
+    },
+    {
+      "title": "Imperial Brands board ‘minded’ to back £30bn takeover bid",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOWlab1VGMFBPUzJNVDFoTmJ6QU1GSndDNWZROG5PSFF5bzRSV2NxeDZ5Q2lrbGlweGt5MEZ3dE9lbzdMOFVYSC1QV1pXZzNORFpjVVp2Mjc0NG05cnpORTh5RWUteUtmNDZsX2NIQ2JoSFRpamFXaVpFOHZGeU5CRGwzVEo?oc=5",
+      "published_at": "2026-12-24T07:24:20+00:00"
     },
     {
       "title": "Malaysia king orders ministers who resigned to stay on amid political row",
@@ -2736,6 +2618,12 @@
       "published_at": "2026-12-21T16:45:00+00:00"
     },
     {
+      "title": "Imperial Brands rejects sweetened $38 billion takeover proposal from Altria, Japan Tobacco",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREtKNVpsOEZVMjdvTUpvZDU5cEFoY3lROHVaVGhZa01WTzB1VkZrNUJvOHViNkZOYVd1eGhrbHE4Vzk5MFJPM3JSVUhnZHZhMndBZi10T1BWSk0wd0wtUGhsN3ljRTNxemN2aXBfRVlUMEJ5bTNkTXVrczVyMVdyWjVCUGJEc21KM0VWS0NlWjZLV2ZyQ1N1NlNPY0YtY1FWalhwVFZmc1ZfVG9IT3Mtc3IyVklNZnlKRmlwTHZHZVpDUQ?oc=5",
+      "published_at": "2026-12-21T16:14:18+00:00"
+    },
+    {
       "title": "European investigators visit Serbia after explosives factory blasts kill 16 people",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaUttS2J6YzNFTXJNWUpZUkx6YWg2Mnc5c0l1a2NfN1lRS2JmSDlHM2F6WllORE5jT3hBd1FCNzRzeW1SVWZFSTNudGJHUnJJOE9IY29uVmdOazVwZ00talA2d0pjaWtfUTVnSzg5b1ZJMGJWNlVRajNRM0RRZG1MeVFBLXIxak1JNHBZYVkwODFhMC1SQUF1alpKaw?oc=5",
@@ -2962,12 +2850,6 @@
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
       "published_at": "2026-12-19T17:19:35+00:00"
-    },
-    {
-      "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
-      "source": "Axios",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVklZQTJZaFlabEhSMlBsR1BJZFJNaDF4UGxEd1dXUFZQUHVMLTRsUmViZTVjWU1QMFltT1Z6R0tnWExlTW1IT21Ja2VXRTRTbUZuS0lCdVNmX0NTMC0xNDdLRE9lNl9QQndXbHpXeEZ2dXZQVV8ycGlzVzg3UmNyM2U2WnE?oc=5",
-      "published_at": "2026-12-19T15:09:19+00:00"
     },
     {
       "title": "France deploys 70,000 police nationwide ahead of cost-of-living protests",
@@ -3256,12 +3138,6 @@
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T17:46:04+00:00"
-    },
-    {
-      "title": "Imperial Brands rejects latest $37 billion takeover bid",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRm9LRS1oR1paam1wNDZPRTNCWVFNdjJiamZvRTFWUHg0SmZjbzR2T1hzdEgwbjNKcTNsMGhhYjFlRndGVVZveWVCWU43d2pLRjhCNXN4ZzVvbGJwY2ltS3hkTDNEZVdSaU5ZZ3Q5LS1qX3dNNGI3YWRjRko3Ql9tYkR5S1hVU2s2dDFCYy1VUmJETFl6RUlycXBQUHBrZUd4SVlyaVhoc2Y4bjBoS21TUS03dm9OZDAtSV9OV2Z4NC1uWXl6U1BCem54dw?oc=5",
-      "published_at": "2026-12-17T17:18:59+00:00"
     },
     {
       "title": "Heavy rains trigger landslide in Peru's Andes, killing at least 13",
@@ -3670,12 +3546,6 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRnZ3Rkp4UW1rQ0ZCWS1qelFidTBkeGE4cGp1Z1BpM0xvcmRUUXdkOXltcU10Mk5Kc3gxc2ZDelpGcWZzbUhEeTZDN3BRZHFFUGF2QnY4QXlyNThxSFdxMjBRRGoycFE2WE9WWndpTVdsRXk1bzFNT3J4X1Z2WnNZTU1BZUxuZlhsdTQ4Z0FramhfMHRKM0oyeFE4Q1NkYTg?oc=5",
       "published_at": "2026-12-15T18:03:39+00:00"
-    },
-    {
-      "title": "Imperial Brands rejects takeover bid from Altria and Japan Tobacco",
-      "source": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSFJMYWxtWFBWUTZDcjlyNE1YN1UyWGQxZFZLTVBvWXNsTGYta1dSZjZOaWRTdjRfLWtONnA3MGo3STh2clhnUEd5NTNCLXJySENTRUpGazNtdHRsSnFQWjFOaDFYdVhBcmJyZlA4ZGpFYnpBa0UwcHRpVXBHOXgtMjZkbmc?oc=5",
-      "published_at": "2026-12-15T17:11:47+00:00"
     },
     {
       "title": "More than 50 injured in explosion at concert in Colombia",
@@ -5020,25 +4890,40 @@
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlQWVZZ0oxb2FjYkxtUmdzcFR5UEtPZk1xdDlKa1kzZ3RfZlpqcVZVbWpCdno5SnVPMzN1bGtPN1hwRVp6VlFiWXR3UHV5cmROSnBvZkxXeFZIb3c?oc=5",
       "published_at": "2026-12-06T12:17:02+00:00"
-    },
-    {
-      "title": "South Africa’s Transnet Declares Force Majeure After Cyberattack",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObV96Q2NMOG9hODkwcFpFc0hZZlJzYVFmRDV4WUxER1IzMlQ0STFMc0ZnczZIQ0NrZTY3MXRFamd1UUJBc3RUYWdXMmY0VU9IOXdOOGVFSUwyZTV6OG81TVRLbHBKTlRxRmZweEdncTJxOFNINUZuN2hWenZMUE5LMDRoR0Z4ZnFEQ1V6elEtOXdQT1VxWjBka2JuOTFZVk1aNkdZbk9UTHRoamJBa2NtNENSMWZoZw?oc=5",
-      "published_at": "2026-12-06T12:15:19+00:00"
-    },
-    {
-      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/c9143m34epz2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-06T12:09:25+00:00"
     }
   ],
   "context_checks": {
     "646ab8e427b6": {
       "version": 4,
       "query": "pakistan set join astronaut",
-      "at": "2026-12-25T07:12:21.480198+00:00",
+      "at": "2026-12-25T08:55:38.371985+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "edb9003868df": {
+      "version": 4,
+      "query": "benue explosion fuel",
+      "at": "2026-12-25T08:55:38.371985+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "f24b040df5c1": {
+      "version": 4,
+      "query": "peru landslide toll",
+      "at": "2026-12-25T08:55:38.371985+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "7a920b4152b6": {
+      "version": 4,
+      "query": "ethiopia abiy sudan",
+      "at": "2026-12-25T08:55:38.371985+00:00",
       "stage": 1,
       "matched": false,
       "exhausted": false,
@@ -5047,15 +4932,6 @@
     "2f804d7cd436": {
       "version": 4,
       "query": "bangladesh chinese moves",
-      "at": "2026-12-25T07:12:21.480198+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "edb9003868df": {
-      "version": 4,
-      "query": "benue explosion fuel",
       "at": "2026-12-25T07:12:21.480198+00:00",
       "stage": 1,
       "matched": false,
@@ -9511,24 +9387,6 @@
     "1cf8ef2344d2": {
       "version": 4,
       "query": "italy vehicle pile",
-      "at": "2026-12-04T01:22:12.685588+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "948b7b0108fc": {
-      "version": 4,
-      "query": "china returns spaceflight",
-      "at": "2026-12-04T01:22:12.685588+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "e680c96d4dda": {
-      "version": 4,
-      "query": "ghost ship oakland fire",
       "at": "2026-12-04T01:22:12.685588+00:00",
       "stage": 3,
       "matched": false,
