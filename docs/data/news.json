@@ -1,22 +1,21 @@
 {
-  "generated_at": "2026-12-27T02:52:20.719487+00:00",
+  "generated_at": "2026-12-27T08:45:24.300945+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
       "id": "c4b0105c3039",
-      "title": "DR Congo floods kill at least 115 in Kinshasa",
-      "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18ac/live/65202da0-0009-11f2-83aa-1be806eb3ef7.jpg",
+      "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+      "summary": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa AP News",
+      "image": "",
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 92.0,
+      "score": 66.0,
       "published_at": "2026-12-25T05:24:50+00:00",
       "source_count": 3,
       "reasons": [
         "high-impact event",
         "reported fatalities",
-        "significant accident with human impact",
         "3 trusted sources"
       ],
       "sources": [
@@ -27,8 +26,8 @@
           "paywalled": false
         },
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SUHlKTEx5UndnYW5tbXpWc25CY2NYSV92WnhBNE9PYzB6OFVzQ0lGV2VVd0VSODF4QXBQX2JQd1dwOU1jU2N6Y0k5cTh3WmRaT3ZjZ1QyQkkydmM?oc=5",
           "published_at": "2026-12-24T23:14:26+00:00",
           "paywalled": false
         },
@@ -39,23 +38,11 @@
           "paywalled": false
         }
       ],
-      "lead_url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+      "lead_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdC1OZUVfUks3c29DMUkyR2MzNnItazJzbHA1cVg1VUdTUXBpRU9MSWUteDRDa3dJQjdkYmJKdFVPS3lITzRVN3FDZFY4T0NzNjFHREhSRXlOWWczcE1Eb2VIS0lwVjdmSUg5ZEtDeFl4NE5JTnhyTWpYdFpYeERLSUtaTngxZVZwVUtj?oc=5",
       "first_reported_at": "2026-12-24T18:47:00+00:00",
-      "update_count": 3,
-      "updated": false,
+      "update_count": 4,
+      "updated": true,
       "coverage_history": [
-        {
-          "at": "2026-12-26T15:15:11.425142+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-26T19:07:00.302644+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-26T19:41:02.437214+00:00",
-          "source_count": 3
-        },
         {
           "at": "2026-12-26T22:46:26.666275+00:00",
           "source_count": 3
@@ -71,229 +58,18 @@
         {
           "at": "2026-12-27T02:52:20.719487+00:00",
           "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "dr congo kinshasa",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "6dc509ddcacc",
-      "title": "Fire in a Brazilian retirement home kills 14 people, officials say",
-      "summary": "Fire in a Brazilian retirement home kills 14 people, officials say AP News",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 64.7,
-      "published_at": "2026-12-27T00:30:00+00:00",
-      "source_count": 3,
-      "reasons": [
-        "reported fatalities",
-        "significant accident with human impact",
-        "3 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT1FBU01MMTRvOGJ4aFRJOEZlMUE1RHVDNzF3X0NqLTlMM2dzcXFKVG8wdEZLbGFVdGRJOHJMVHFvS0dEX3RZYUZ1NUR6LWVhQXFZb3JRMGdXbHppNTljUTZYRHMyXzBHZ09qVUpHLWt6UnN6YmQ2SlJRR2VNT29sYkhjZVJTd0ZzVzIxaHlGV21SSzRTaFRLUDlWZG9IanB3ZlN5eU1qSHM?oc=5",
-          "published_at": "2026-12-27T00:30:00+00:00",
-          "paywalled": false
         },
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHpSUGhxeXVpRWNvVzNPT0VXSl85am8tcFl6SlRwdmh1anNZU3Via2U0LTAxMFRuODM1akJGY1dKN2huQVUxV0tfcGRzMm4zRUNFUXJkNllHT0VIUVZCd3cxNjB5aDlWQVNEWXBTX0pteHFGV1pBRDUtazRkc0pUMlI5YnpnUzljMTdkQmtMUEJaTUQ2TzRBekN2UUhFRWNiZG1xMGdYMUFsNXJCNTB1T29zWEFUbnM?oc=5",
-          "published_at": "2026-12-26T19:35:43+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-26T12:10:29+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT1FBU01MMTRvOGJ4aFRJOEZlMUE1RHVDNzF3X0NqLTlMM2dzcXFKVG8wdEZLbGFVdGRJOHJMVHFvS0dEX3RZYUZ1NUR6LWVhQXFZb3JRMGdXbHppNTljUTZYRHMyXzBHZ09qVUpHLWt6UnN6YmQ2SlJRR2VNT29sYkhjZVJTd0ZzVzIxaHlGV21SSzRTaFRLUDlWZG9IanB3ZlN5eU1qSHM?oc=5",
-      "first_reported_at": "2026-12-26T18:00:00+00:00",
-      "update_count": 2,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-26T19:07:00.302644+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-26T19:41:02.437214+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-26T22:46:26.666275+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-26T23:37:17.180621+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-27T02:05:54.209947+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-27T02:52:20.719487+00:00",
+          "at": "2026-12-27T08:45:24.300945+00:00",
           "source_count": 3
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "brazilian fire retirement",
+        "search_query": "congo kinshasa flood",
         "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "6fa29c27e4e7",
-      "title": "Bangladesh Becomes Latest Customer of China’s J-10 Fighter Jet",
-      "summary": "Bangladesh Becomes Latest Customer of China’s J-10 Fighter Jet Bloomberg.com",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 58.9,
-      "published_at": "2026-12-24T14:18:00+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event",
-        "defence industrial agreement"
-      ],
-      "sources": [
-        {
-          "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOWpyZU1KV0p2VEFrQVQ3ZnloNk5oOHFFcjl0aHppbldqV1VOc0NfMDFHelRNc0dyTE5qdUZuYUVZUUNNbHJ3NTlmT0E1UjJ0dE83cHdhRGNoOGItcjRqT29YQVNtMWc0TlMtckNRRTFTWHU4d2U1TjJzOVIzem13OF9jRGViLWxFRW9PTk4wR3pxMDBkYWt6UmhnZjBuQWlHdGdZSlJvbWpXcnJUb3dYX1JHVQ?oc=5",
-          "published_at": "2026-12-24T07:10:00+00:00",
-          "paywalled": true
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOWpyZU1KV0p2VEFrQVQ3ZnloNk5oOHFFcjl0aHppbldqV1VOc0NfMDFHelRNc0dyTE5qdUZuYUVZUUNNbHJ3NTlmT0E1UjJ0dE83cHdhRGNoOGItcjRqT29YQVNtMWc0TlMtckNRRTFTWHU4d2U1TjJzOVIzem13OF9jRGViLWxFRW9PTk4wR3pxMDBkYWt6UmhnZjBuQWlHdGdZSlJvbWpXcnJUb3dYX1JHVQ?oc=5",
-      "first_reported_at": "2026-12-24T14:18:00+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-26T15:15:11.425142+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-26T19:07:00.302644+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-26T19:41:02.437214+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-26T22:46:26.666275+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-26T23:37:17.180621+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-27T02:05:54.209947+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-27T02:52:20.719487+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "bangladesh becomes customer",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "c80a1cc43669",
-      "title": "Gaganyaan: India's First Uncrewed Mission Targeted For Early 2027, Crewed Spaceflight In 2028",
-      "summary": "Gaganyaan: India's First Uncrewed Mission Targeted For Early 2027, Crewed Spaceflight In 2028 Swarajya",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 56.9,
-      "published_at": "2026-12-24T08:06:49+00:00",
-      "source_count": 3,
-      "reasons": [
-        "high-impact event",
-        "historic space milestone"
-      ],
-      "sources": [
-        {
-          "name": "Swarajya",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUDBtc01ZYm5GMTVycFZJd0s4MzF4ZUNZclVqT0VEZjl3Wk9nRHdzWEhGNE1md1Q3aFI4bEktY01ZVTFRTjBSdnJlY3JWZWoySjdJS2s3aEQ0dW91TjhvU1FsSWlvMUd2SDdFQUxMd213UUlfUklYM0NmbXZzR0ZsaV85bG1qYzF0eXVDSTlqaVZzSTRWRmZCME41VzJ6RlQ5RkVhWDRNdUEtdC1XQzV1cWpFVC1CWGdpeE840gHLAUFVX3lxTE5DNGhJdnZJZlBpN2tRcDJnWS1tUnJETHdSUlVvOEV6a0ZRVmZrTEFBWXV4anIzcFRwcFlxejdTZ2RiMTJjQ3dld3k2T1FIV2UyNk41ZkstVElTR3NfR2Z0azJSNDdFOGVHQ1VnMVgtVWc5TGJRSkh0MzRiMUI2alF6RWtsUmFYTmNkTDVnWjFadVh3cWFuTWhZRUx2WW5FbVNlWkRTb09RWmg3bjNDdEF5bDNKdkNzcHNwQUVPX0owNkhGSGF1dUJRZmtJ?oc=5",
-          "published_at": "2026-12-24T08:06:49+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV1ZBalJvaWNzOGdwS3JsRk84WXlsVTF4LTg0Umx3Nk1PaFJES0VVYTdBZjJNUUlpNWFNeE1hX05WYUlySU13ZUJMWThHZTZaWjNKZmMxSHFlcG9PSkdWMEE1cEJxQzFhUVhOczB0eFNrc2lBanpiRlZ1bERrYTNhWWkxMkkzRGp4VlF3MWNtajZRcndzczFLM0Z6WnZNaHV4M2VzRFZZS2ZjR0ZRZ1JGd1dPd1ljMDZYRUHSAcABQVVfeXFMUHRNUFRmSWQyUnZSYnF6WjVIel9ZeTc2bkN3OWxpdWlqU0g3VHktYlhTNVlDRnFCSHBiby0wdHJWM2toNW1vVDlBUDdlTGNaWXk4Z3c5UEdyWW9iYV9makxibDYwRnc3MjVkcVM5ZzdRSmhjS2tUbUNWVC1WaTJKU3JiUzRERHJUaHBNRU81RVo4N0Q3YnZZZUVnUjA4UTIyY3VCM3BSbHJjUXNEZ3FTSWowZmxfdXFWSUtURmIyanE5?oc=5",
-          "published_at": "2026-12-24T07:45:19+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "StratNews Global",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVmdkci1JaDVaVS1tbWhzNkNSNjlQNTMzZEI0T1FvUG56MTdKWlI5Rk9NNzVOZzlPdFBHMnVRUWxybVpXZzhvSUJBanZqdm91TWh3Q0Mtd3dBTFg1Ul9ETzFmajNNOVNDNnNlUTZTbWFBM04zeG1pQkNxZ1hOckcyS0M5ZU00dUttYTlnVmxZYUhaUkJsXzBfNQ?oc=5",
-          "published_at": "2026-12-24T04:58:47+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUDBtc01ZYm5GMTVycFZJd0s4MzF4ZUNZclVqT0VEZjl3Wk9nRHdzWEhGNE1md1Q3aFI4bEktY01ZVTFRTjBSdnJlY3JWZWoySjdJS2s3aEQ0dW91TjhvU1FsSWlvMUd2SDdFQUxMd213UUlfUklYM0NmbXZzR0ZsaV85bG1qYzF0eXVDSTlqaVZzSTRWRmZCME41VzJ6RlQ5RkVhWDRNdUEtdC1XQzV1cWpFVC1CWGdpeE840gHLAUFVX3lxTE5DNGhJdnZJZlBpN2tRcDJnWS1tUnJETHdSUlVvOEV6a0ZRVmZrTEFBWXV4anIzcFRwcFlxejdTZ2RiMTJjQ3dld3k2T1FIV2UyNk41ZkstVElTR3NfR2Z0azJSNDdFOGVHQ1VnMVgtVWc5TGJRSkh0MzRiMUI2alF6RWtsUmFYTmNkTDVnWjFadVh3cWFuTWhZRUx2WW5FbVNlWkRTb09RWmg3bjNDdEF5bDNKdkNzcHNwQUVPX0owNkhGSGF1dUJRZmtJ?oc=5",
-      "first_reported_at": "2026-12-24T08:06:49+00:00",
-      "update_count": 1,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-26T19:07:00.302644+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-26T19:41:02.437214+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-26T22:46:26.666275+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-26T23:37:17.180621+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-27T02:05:54.209947+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-27T02:52:20.719487+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "gaganyaan india uncrewed spaceflight",
-        "search_days": 730,
-        "searched_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -326,18 +102,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-26T15:15:11.425142+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-26T19:07:00.302644+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-26T19:41:02.437214+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-26T22:46:26.666275+00:00",
           "source_count": 1
         },
@@ -352,6 +116,10 @@
         {
           "at": "2026-12-27T02:52:20.719487+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-27T08:45:24.300945+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -364,44 +132,44 @@
       }
     },
     {
-      "id": "edb9003868df",
-      "title": "Benue fuel tanker explosion: 35 dead, 135 others affected",
-      "summary": "Benue fuel tanker explosion: 35 dead, 135 others affected Galaxy Television",
+      "id": "2f804d7cd436",
+      "title": "Bangladesh moves forward with J-10CE fighter jet procurement deal; Chinese experts weigh in on decision and export prospects",
+      "summary": "Bangladesh moves forward with J-10CE fighter jet procurement deal; Chinese experts weigh in on decision and export prospects Global Times",
       "image": "",
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 52.7,
-      "published_at": "2026-12-25T05:23:08+00:00",
+      "score": 52.9,
+      "published_at": "2026-12-24T14:18:00+00:00",
       "source_count": 1,
       "reasons": [
-        "reported fatalities",
-        "significant accident with human impact"
+        "high-impact event",
+        "defence industrial agreement"
       ],
       "sources": [
         {
-          "name": "Galaxy Television",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTVU0dkEwNUNINTg1c28tZDVfbm1TRGJ4XzBYNWpoeU96QW5zTXl5eVpLamQ4RVBGXy1PZ1IyNEhvSmpucVMzTEY5ZS1VbkxOdUxpdjRDdG5nV1ZLY0oxamNnR3dUS2FOS0p4ZjVwNXhRME04eDktMV95YzBUbjJhTkxUaDdvQ2hhbHR2VHpScTB5Z3F2UENpejBWZnB5Y2lwejIwSg?oc=5",
-          "published_at": "2026-12-25T05:23:08+00:00",
+          "name": "Global Times",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wRlpnMGZKc1ZiTGkyS0ZrckN2OFFFLXN6TWN0LWlLSjh1amFHZUQtUTVuelpUVGxUMUFldnFUSHEyMDNYSzBYZ1lKMjdLVncwLVhzcjhoR3Jmd1NfcGVJN0RB?oc=5",
+          "published_at": "2026-12-24T14:18:00+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTVU0dkEwNUNINTg1c28tZDVfbm1TRGJ4XzBYNWpoeU96QW5zTXl5eVpLamQ4RVBGXy1PZ1IyNEhvSmpucVMzTEY5ZS1VbkxOdUxpdjRDdG5nV1ZLY0oxamNnR3dUS2FOS0p4ZjVwNXhRME04eDktMV95YzBUbjJhTkxUaDdvQ2hhbHR2VHpScTB5Z3F2UENpejBWZnB5Y2lwejIwSg?oc=5",
-      "first_reported_at": "2026-12-25T05:23:08+00:00",
+      "lead_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wRlpnMGZKc1ZiTGkyS0ZrckN2OFFFLXN6TWN0LWlLSjh1amFHZUQtUTVuelpUVGxUMUFldnFUSHEyMDNYSzBYZ1lKMjdLVncwLVhzcjhoR3Jmd1NfcGVJN0RB?oc=5",
+      "first_reported_at": "2026-12-24T14:18:00+00:00",
       "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-27T02:52:20.719487+00:00",
+          "at": "2026-12-27T08:45:24.300945+00:00",
           "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "benue explosion fuel",
+        "search_query": "bangladesh chinese moves",
         "search_days": 730,
-        "searched_days": 730,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -434,18 +202,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-26T15:15:11.425142+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-26T19:07:00.302644+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-26T19:41:02.437214+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-26T22:46:26.666275+00:00",
           "source_count": 1
         },
@@ -459,6 +215,10 @@
         },
         {
           "at": "2026-12-27T02:52:20.719487+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-27T08:45:24.300945+00:00",
           "source_count": 1
         }
       ],
@@ -480,7 +240,7 @@
       "importance": "Major",
       "background_only": false,
       "score": 51.7,
-      "published_at": "2026-12-26T23:23:24+00:00",
+      "published_at": "2026-12-27T06:39:59+00:00",
       "source_count": 5,
       "reasons": [
         "high-impact event",
@@ -521,8 +281,8 @@
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNlBWRk9ZREZ2czdsdDNWNXh5VGplZFZkUW10c1JucWd0V2xGY3psOUczZlY1NkxWMng4c0NCQWxWWEdRT1Q0R2s0Rk9QRGRGOUVjbE1IWFgtTnVSX3ZnUnZ2dm5jSE03dVZVdjV2VXRwVG1scUJkN1FnOHlQMUM2T2ljZDVGZmI2QU43QzdmMFB4ampLbXdYbTdYZ2g0c2dCaElwRmJkQ2tVSzgxWi1XRVV3?oc=5",
       "first_reported_at": "2026-12-26T23:23:24+00:00",
-      "update_count": 0,
-      "updated": false,
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-27T02:05:54.209947+00:00",
@@ -530,6 +290,10 @@
         },
         {
           "at": "2026-12-27T02:52:20.719487+00:00",
+          "source_count": 5
+        },
+        {
+          "at": "2026-12-27T08:45:24.300945+00:00",
           "source_count": 5
         }
       ],
@@ -538,101 +302,63 @@
         "coverage_from": null,
         "search_query": "ebola outbreak toll",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
     {
-      "id": "0013273a4038",
-      "title": "Russian missile attack kills one in Ukraine after Christmas truce ends",
-      "summary": "Russian missile attack kills one in Ukraine after Christmas truce ends Al Jazeera",
-      "image": "",
-      "category": "Europe/UK",
+      "id": "d8700b4fc896",
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a24/live/58f0f0b0-01cf-11f2-857b-116d6e26972c.jpg",
+      "category": "Middle East",
       "importance": "Major",
       "background_only": false,
-      "score": 51.5,
-      "published_at": "2026-12-26T21:45:51+00:00",
-      "source_count": 5,
+      "score": 50.3,
+      "published_at": "2026-12-27T06:48:17+00:00",
+      "source_count": 3,
       "reasons": [
         "high-impact event",
         "3 trusted sources",
-        "broad recent coverage",
-        "5 trusted sources"
+        "rapid cross-source coverage"
       ],
       "sources": [
         {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQenNJRk44cHVtdG9EdmVMOWtsQVhKN3FmbS1DajBHcjlzVU5mS2h3TVRtZFpVdkhMbFAwclhwN2ViWUNlNG95VDQ2WmMteGZEejR6NFZHVWExYnV5WlJRcEY5MUc4Z2NzTW04aC1TNDZSMGpxY1V4ZUlvWkNRZDdCOGdrRjU2RXp4alNuRG5WOFFnSmdhdnF2QWFic0pReFQxakZiOHpYdmZadl9IZ0RyZjg0MmJNUGlET3BYSXN3OUo?oc=5",
-          "published_at": "2026-12-26T16:14:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVldKaXhQV2Q2QjRxbFd1T3l5RU5wRlAtSTZJSFVrSmJKRzFXbEFrbzNZYVUzVnJCN1Nhb3luMktyRFROMWgtV1dyRDVIamFVTklqWFAtQlJFVHRRb0lZZmFpRktQU0RuSmNGRm52LTFMRjAzTDVBU2dsY1NCc0lnWEVYZTh3cHJZYURqRU8wOW1naXc1YUpiWE1YeDBPR2trNm9rb3lwcGlnR09SRWlGNUpVS3o?oc=5",
-          "published_at": "2026-12-26T21:45:51+00:00",
-          "paywalled": true
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV3k4ODFxZUZGMzNuTHZZOG5KdDZaNmNxVmxBNnA4NDczQXphZGJ2dFJsUkZ1dXk2WnJDbl9KTkJiN0I3ODdIOXZHRGctQnZjVmhGNVdDd2ZpQlpVSXZkaWZQNlcweklTSGtHY0IzdTkwNWUwaU9RM1VoU293RnI0R2ZmckhnUGVCczROODFJektXeEZxejN0elA3cjBDcS15MjBEMkxnWHI5akh4alo3b1Bn0gG3AUFVX3lxTE5SbTNrODZaaXh5c2kwTUQwWXpkY0pNVF9GME9jZ3ByYmdOT0JHYjRNWHNZeHZlX0dERnJSdHdGbkFHbEpNTGJfVy03VU9XUjFiVGUzMkZpSGJ1Y0pTNzdWNTluUlhFUFdaY3JsOGRpV2ozX1RNaDNtcDU0TXp3cGVDdmJPTDYybG9qOHZvTGI2NXZBSXBZOG96bHZkcGg0MFpldzhsTFBWYXhacmhGVm1MNncwQjFrYw?oc=5",
-          "published_at": "2026-12-26T10:35:17+00:00",
-          "paywalled": false
-        },
-        {
           "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-          "published_at": "2026-12-25T10:58:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
+          "published_at": "2026-12-27T06:09:21+00:00",
           "paywalled": false
         },
         {
-          "name": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZzJTazRBUEo0M0c4QUpTZ2dVTXdvLUk1a2VVMEV4T0NvSFNzUFd2N3VNN05fUnlHeUVscnRlc21VUUd2MDlhdXpsWGZBRFVSUF9QYlBYSGZnNnVIczFGLWFtQm4zZTlRN0RYUFB1WkJqY0NUVktRaUNmbC1DWkF2ZzVlaXM?oc=5",
-          "published_at": "2026-12-25T18:54:11+00:00",
-          "paywalled": true
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-27T06:48:17+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Axios",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wZXJtaDdzeE1aLXJ2TTBxOWEwbU1iV0ZnMW15NS0xdzhQOGYweXBJNHp2a3l5WkVvNXpKY3NTN1BZSlJhT1dhaGxFQzZSQk5vSC1KbTdTaVF3Z2gtZGNmTzlvenlITk13TTc5akh1bWNXdjBpMEE?oc=5",
+          "published_at": "2026-12-27T04:09:36+00:00",
+          "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV3k4ODFxZUZGMzNuTHZZOG5KdDZaNmNxVmxBNnA4NDczQXphZGJ2dFJsUkZ1dXk2WnJDbl9KTkJiN0I3ODdIOXZHRGctQnZjVmhGNVdDd2ZpQlpVSXZkaWZQNlcweklTSGtHY0IzdTkwNWUwaU9RM1VoU293RnI0R2ZmckhnUGVCczROODFJektXeEZxejN0elA3cjBDcS15MjBEMkxnWHI5akh4alo3b1Bn0gG3AUFVX3lxTE5SbTNrODZaaXh5c2kwTUQwWXpkY0pNVF9GME9jZ3ByYmdOT0JHYjRNWHNZeHZlX0dERnJSdHdGbkFHbEpNTGJfVy03VU9XUjFiVGUzMkZpSGJ1Y0pTNzdWNTluUlhFUFdaY3JsOGRpV2ozX1RNaDNtcDU0TXp3cGVDdmJPTDYybG9qOHZvTGI2NXZBSXBZOG96bHZkcGg0MFpldzhsTFBWYXhacmhGVm1MNncwQjFrYw?oc=5",
-      "first_reported_at": "2026-12-26T21:45:51+00:00",
+      "lead_url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "first_reported_at": "2026-12-27T06:48:17+00:00",
       "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-26T22:46:26.666275+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-12-26T23:37:17.180621+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-12-27T02:05:54.209947+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-12-27T02:52:20.719487+00:00",
-          "source_count": 5
+          "at": "2026-12-27T08:45:24.300945+00:00",
+          "source_count": 3
         }
       ],
       "context": {
-        "earlier_reporting": [
-          {
-            "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
-            "published_at": "2026-12-23T09:06:00+00:00"
-          },
-          {
-            "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGtFbkhqOXFFN0J2eUxYZnlRaUxwY1hseDZmNVlnOTVGVlprSUpJb1VEbDJ5WmRLakNxTjBPejhaYURVbnltaXRBeng1Y2t5c0ExN1NobGY0Z01pQVJsQ2ZqY0dPNjJmZEFpQmtVRFUwWUx1XzF5MlZ1ejN5UUVqdzJUNHU3MGdkVmRkWlB1Rnc1aWcxU081ZGJxRkxtRGc?oc=5",
-            "published_at": "2026-12-25T12:52:45+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-23T09:06:00+00:00",
-        "search_query": "russian ukraine christmas",
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "hezbollah israeli military strike",
         "search_days": 730,
         "searched_days": 30,
-        "search_status": "matched"
+        "search_status": "searched"
       }
     },
     {
@@ -644,7 +370,7 @@
       "importance": "Major",
       "background_only": false,
       "score": 50.2,
-      "published_at": "2026-12-26T16:47:30+00:00",
+      "published_at": "2026-12-26T15:19:58+00:00",
       "source_count": 2,
       "reasons": [
         "reported fatalities",
@@ -655,7 +381,7 @@
         {
           "name": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5",
-          "published_at": "2026-12-26T16:47:30+00:00",
+          "published_at": "2026-12-26T06:14:00+00:00",
           "paywalled": false
         },
         {
@@ -671,18 +397,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-26T15:15:11.425142+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-26T19:07:00.302644+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-26T19:41:02.437214+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-26T22:46:26.666275+00:00",
           "source_count": 4
         },
@@ -697,6 +411,10 @@
         {
           "at": "2026-12-27T02:52:20.719487+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-27T08:45:24.300945+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -704,7 +422,334 @@
         "coverage_from": null,
         "search_query": "boko haram chad",
         "search_days": 730,
+        "searched_days": 365,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "4eeb1a7d1873",
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+      "summary": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1 AP News",
+      "image": "",
+      "category": "Europe/UK",
+      "importance": "Major",
+      "background_only": false,
+      "score": 48.8,
+      "published_at": "2026-12-26T20:29:00+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "reported fatalities",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
+          "published_at": "2026-12-26T20:29:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
+          "published_at": "2026-12-25T23:42:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
+      "first_reported_at": "2026-12-26T20:29:00+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-27T08:45:24.300945+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJvMEpja2g1SHE0WEJ4akJpSXZsWW0zY0Z6T0RJc0FfcGtXNHVfaWZ6YV9VSUVJWHJxRlF3SmY2WXRyZ2Q5WjdPTVpUQlJldmV1S0pXanVyVVV3SkVJMUQ1cjVILXRBcjJ0bjE1RnBBSW15TEdNX1B5LUVqWTBHMVlQS3g3M2VrV05oeGw5YmZNSmJJbTQ1eXFWdXFUMktXWTdSczRNWHXSAa4BQVVfeXFMT1dWem1EeU0zVDd2eUFIQk9IeVFJQmpubndmNTBmbWtQZ2xwckJpcmpaaUN0U2ZwNzYxRG1CUTFLT0lkYXAyRk02S01GbkxwbFlrU2J1LUdIZnZ1aE80MG9YMXdWbTdYT0p2S3ZSb2toOUYxd0ZRaEZvQ2hNM2JWZzRReUQyOUIyNkdDdGVXV2I1OVVvNUdIZW9LTnNhaWVmbF9ZaWkwM0QxY3NHUEVn?oc=5",
+            "published_at": "2026-12-26T03:32:50+00:00"
+          },
+          {
+            "title": "Russia strikes Kyiv as Christmas ceasefire ends",
+            "source": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtUXRfYi1BUnA3NF9CZC1wNVZSbzhVQmVoUEtVNnlCMkQyU1ZITHhqMW1Lb0JfVEZEa2dacVpYMmtvQ00tcmxYZTcwbHBHWWJEc3BmU0pWX2U?oc=5",
+            "published_at": "2026-12-26T09:00:25+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-26T03:32:50+00:00",
+        "search_query": "russia kyiv christmas",
+        "search_days": 730,
         "searched_days": 180,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "9b201ed1b2e1",
+      "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
+      "summary": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed AP News",
+      "image": "",
+      "category": "Middle East",
+      "importance": "Major",
+      "background_only": false,
+      "score": 47.7,
+      "published_at": "2026-12-26T18:01:13+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "reported fatalities",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5",
+          "published_at": "2026-12-26T16:18:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLUJCN1o5cXdVZ3FsSFY0Tlc3TW1KeHNkbjVfV21PRmlkQ3FfNkVFa2tHcGxMQjl2STJEQTVNVG9HNXFQcW5ERGtwaU5fajRJMC04V1BUSG1pRHUtVjRjRnZTY1RWdXdYQnlYYTBER3k0QmJHTjVnMXZzYkF1YTc1WVM3U2tsZGhNZjBySDFSRFR2Q1p6SHAyUXNQbE1CWjdHUHF3eElXRWxacWJsWW5zYzh30gG3AUFVX3lxTE5aV3VzTGYtc0EtZTZYalEwc3NIT3NJQ1cwd1hOSG43SDI5UVczdmgzSjFoUzdzVS04YmJuRE5iTzlFaFRhY2Q4cmpkMUhRX3hqYWh1NERUeC11NEpnU2NhT2ROWEVDX19uQWNCRVJwTFZ1ZU0zVjhQdFFiRHVjbkV4QUJzSGw3UnpneTNLMW95dE1vSmxxcFZRUEdpeDc4UTZwUE4wU0xwZG9acGVmQUtFMjZRdkJRVQ?oc=5",
+          "published_at": "2026-12-26T18:01:13+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5",
+      "first_reported_at": "2026-12-26T17:54:47+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-26T22:46:26.666275+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-26T23:37:17.180621+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-27T02:05:54.209947+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-27T02:52:20.719487+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-27T08:45:24.300945+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "debris saudi houthis",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "23eb0ea13be0",
+      "title": "Finnish president says downed object was likely a Russian cruise missile",
+      "summary": "Finnish president says downed object was likely a Russian cruise missile AP News",
+      "image": "",
+      "category": "Europe/UK",
+      "importance": "Major",
+      "background_only": false,
+      "score": 47.4,
+      "published_at": "2026-12-25T21:22:51+00:00",
+      "source_count": 4,
+      "reasons": [
+        "high-impact event",
+        "4 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMnUtVWFuX0NueGllZlluVmNpZ1VoZ19uQkVYVXBSMnRYSnNRTVVEajJOU3dqV2NTVUw3SVVfUWFOQWNtbk9RVHBTTUJkSXNIMG5CR3lKNzE0THltaFpSdElyQVU2d24xUjFBYVFMaTlLckY0Zk15UWxaUTVJaG4wbzFFbFhVaWdDRG9BYzNfOWxVMFI1TmVzUVVmNA?oc=5",
+          "published_at": "2026-12-25T15:15:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRlk5M0NOcS0xRDFrM3lMclR2OTBsYnNZenNrOHF4SXJZeGFoS0xScmNUelR1U2JLdV9jcE5CYUE2bzhaWjdyV1JIVnA1V2Z2b0x4Z0JBaUFSNmVpX04yZlpET21qTHpLNDZxTVhnZlk1aEFfX0tZTUh1dFRKa3FDQXdSc0hITmZoeHQtT0VydXJkOFdFNHBYN3Rrbml4MFBuY3M0emQwTHdha2tiSmtlODVnUl8?oc=5",
+          "published_at": "2026-12-25T21:22:51+00:00",
+          "paywalled": true
+        },
+        {
+          "name": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZzJTazRBUEo0M0c4QUpTZ2dVTXdvLUk1a2VVMEV4T0NvSFNzUFd2N3VNN05fUnlHeUVscnRlc21VUUd2MDlhdXpsWGZBRFVSUF9QYlBYSGZnNnVIczFGLWFtQm4zZTlRN0RYUFB1WkJqY0NUVktRaUNmbC1DWkF2ZzVlaXM?oc=5",
+          "published_at": "2026-12-25T18:54:11+00:00",
+          "paywalled": true
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcXdfZEEtWDRUR2JNZzlZZGdsSVdhWDd6azl4X2MxWlEyTXRySUtBLVlFM0NJaEFRTUtXQnZURmdEbnUwd3p3N1ZZZ09FWU9VODVFR3hERHFiRlJWYVZIVEZfbjh4VldTemR0MjVqOUhBYmJZQjVYd0xuX3FxaVhuTTMzcjFxWUhfbnlNc1hpbURSVnNXRG52blZvbTB3dkNULUdidHNYNlpId9IBrwFBVV95cUxNc04wcERMVzRyMk5VOVNtQmZORENxdTAtSkxyem5ycnFUaTVfdEwyMU5hT0NuVG1Jbk5BTG1ZMVVsV2JDNFNDLUIwV2NSVHNucGl6ME95WmxmU1lWZkFYLW1xWmJ5TG91MlEzS1l3eWtObWFhclNsR3dIeWhwOG1NQzhxTXY3ZTUtSjByUUVsQmdQMk1scDZrUEh5X0s5NU1YMXVDWWFPWHIxXzZXUkpB?oc=5",
+          "published_at": "2026-12-25T15:17:09+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMnUtVWFuX0NueGllZlluVmNpZ1VoZ19uQkVYVXBSMnRYSnNRTVVEajJOU3dqV2NTVUw3SVVfUWFOQWNtbk9RVHBTTUJkSXNIMG5CR3lKNzE0THltaFpSdElyQVU2d24xUjFBYVFMaTlLckY0Zk15UWxaUTVJaG4wbzFFbFhVaWdDRG9BYzNfOWxVMFI1TmVzUVVmNA?oc=5",
+      "first_reported_at": "2026-12-25T21:22:51+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-27T08:45:24.300945+00:00",
+          "source_count": 4
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "finnish russian downed",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "883458cab814",
+      "title": "India’s First Human Space Mission Gaganyaan Scheduled for 2028: Jitendra Singh",
+      "summary": "India’s First Human Space Mission Gaganyaan Scheduled for 2028: Jitendra Singh DD News",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 46.5,
+      "published_at": "2026-12-27T05:03:59+00:00",
+      "source_count": 2,
+      "reasons": [
+        "significant public impact",
+        "historic space milestone"
+      ],
+      "sources": [
+        {
+          "name": "DD News",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMmVlcnVVbEJuMzVJcXVZVFNEVVE1MlV3RUZwSldKRlJ1bDVab2dOYVRQNkkxUmN0b0paZl9sa3pxaDBuODRjeE1Qbi1weTJDM0c5eUFfS0t3WThsdlExbkdBRXc0QnV5cmFubmUxd042bFQxRWhoNllDS04wMG1NR3Nya0pBeEljUTVIT09SWHVfQmhFM0RSejJ1T2NhQ20tWVNkRA?oc=5",
+          "published_at": "2026-12-26T18:56:06+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "aviationtoday.in",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPR3ZLdG1HcWttS2l6NnhaV0gtb211bm5EblJzUXhyZFl2Wk04a0N1TVdYQ3JsamxieGs3M0tNUUJEU3NVRGw3N1ZNZXAxakF5TU4zVks1UlIxRk9paFJhVU83Sk1MRU8zRFowNUppSjhubVRXalBnSHhrUnFqTDVVMko4d2VzWFpoZnpPSFFaZjFmZDVnRWJ3cXVSeUVLUzZBSi1Yem1oSzdTclF4U2JMa1N4al9ocGJYcEE?oc=5",
+          "published_at": "2026-12-27T05:03:59+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMmVlcnVVbEJuMzVJcXVZVFNEVVE1MlV3RUZwSldKRlJ1bDVab2dOYVRQNkkxUmN0b0paZl9sa3pxaDBuODRjeE1Qbi1weTJDM0c5eUFfS0t3WThsdlExbkdBRXc0QnV5cmFubmUxd042bFQxRWhoNllDS04wMG1NR3Nya0pBeEljUTVIT09SWHVfQmhFM0RSejJ1T2NhQ20tWVNkRA?oc=5",
+      "first_reported_at": "2026-12-27T05:03:59+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-27T08:45:24.300945+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "india human space",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "a19b1908f998",
+      "title": "NASA launches four astronauts on world’s first crewed lunar mission in half a century",
+      "summary": "NASA launches four astronauts on world’s first crewed lunar mission in half a century DD News",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 46.4,
+      "published_at": "2026-12-25T04:46:40+00:00",
+      "source_count": 1,
+      "reasons": [
+        "significant public impact",
+        "historic space milestone"
+      ],
+      "sources": [
+        {
+          "name": "DD News",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObjZOQzB5UldnOFhlTnEwTjZScDV4QmVCekdiN2JPcWgzWF85cGdLRTMwSHdMMGhnRU5peU92OWNTeVNCV0xwTi1OWHFrX0c0UWtVb1dORDlmVUV2eWsyV3l5TjFlVWlfbk5GTWFnU0ZJZVlZYjRDSWtMaFJYVktRVjZlSFg1RW9tMC12Vld6cktmdWU1SDRHMHl2azNROF9lRFowdWw3WWhZaFpSM2kw?oc=5",
+          "published_at": "2026-12-25T04:46:40+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObjZOQzB5UldnOFhlTnEwTjZScDV4QmVCekdiN2JPcWgzWF85cGdLRTMwSHdMMGhnRU5peU92OWNTeVNCV0xwTi1OWHFrX0c0UWtVb1dORDlmVUV2eWsyV3l5TjFlVWlfbk5GTWFnU0ZJZVlZYjRDSWtMaFJYVktRVjZlSFg1RW9tMC12Vld6cktmdWU1SDRHMHl2azNROF9lRFowdWw3WWhZaFpSM2kw?oc=5",
+      "first_reported_at": "2026-12-25T04:46:40+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-27T02:52:20.719487+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-27T08:45:24.300945+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "nasa launches astronauts",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "db1c7bcaa121",
+      "title": "8 dead, including 2 children, after building collapses in Brooklyn, New York - ABC News",
+      "summary": "8 dead, including 2 children, after building collapses in Brooklyn, New York ABC News - Breaking News, Latest News and Videos",
+      "image": "",
+      "category": "US/Canada",
+      "importance": "Major",
+      "background_only": false,
+      "score": 46.4,
+      "published_at": "2026-12-25T03:42:00+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdEhCWmZSQ1V3UmRDMV8yRG40V2RuQXAzZThVS3Z5OTFTdjNzMEpISW40Z20yT3hqZ1M1c05OUTZNTVpkV1Ywd2d1eGo2aWlvM3lhRHotNk1SRnZvU0VlUGNjNmQwNTYzM1RPVnVaTDUtYk1NZUVISmVKSDhaMzBPYnFSSWo1UDZ1Y29wd3NUSlNQMWtMZGF2eGZIQWxqN3Awb2c5YlR3WEsxQdIBrwFBVV95cUxOSFhfOVd3aXI3WW1pSnRJdkI1WUtpNzljTFFIWlhOODByS3BXZGFJbHFHSHlpdDh6eVZlZFJsdkNuWUw2NHNOR2VRUVZwV21UQUd5ZnYybWRjWTREVUdqRkZNRk9Pc0xVLWp2dG5Tb21paUlSQUpHbTIzZ3QxaEQ5WGc5dkJlODFxaGNoem9OUzBrNzVIMzJYSmdHN0pBYlpPOXdvLWU5bkdmcnFfWlVz?oc=5",
+          "published_at": "2026-12-25T03:42:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdEhCWmZSQ1V3UmRDMV8yRG40V2RuQXAzZThVS3Z5OTFTdjNzMEpISW40Z20yT3hqZ1M1c05OUTZNTVpkV1Ywd2d1eGo2aWlvM3lhRHotNk1SRnZvU0VlUGNjNmQwNTYzM1RPVnVaTDUtYk1NZUVISmVKSDhaMzBPYnFSSWo1UDZ1Y29wd3NUSlNQMWtMZGF2eGZIQWxqN3Awb2c5YlR3WEsxQdIBrwFBVV95cUxOSFhfOVd3aXI3WW1pSnRJdkI1WUtpNzljTFFIWlhOODByS3BXZGFJbHFHSHlpdDh6eVZlZFJsdkNuWUw2NHNOR2VRUVZwV21UQUd5ZnYybWRjWTREVUdqRkZNRk9Pc0xVLWp2dG5Tb21paUlSQUpHbTIzZ3QxaEQ5WGc5dkJlODFxaGNoem9OUzBrNzVIMzJYSmdHN0pBYlpPOXdvLWU5bkdmcnFfWlVz?oc=5",
+      "first_reported_at": "2026-12-25T00:57:16+00:00",
+      "update_count": 1,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-12-27T02:52:20.719487+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-27T08:45:24.300945+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "brooklyn york dead",
+        "search_days": 730,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -714,15 +759,15 @@
       "summary": "At least 21 people killed in crowd crush in northern Nigeria BBC",
       "image": "",
       "category": "World",
-      "importance": "Major",
+      "importance": "Notable",
       "background_only": false,
-      "score": 48.0,
+      "score": 45.0,
       "published_at": "2026-12-26T21:27:11+00:00",
       "source_count": 3,
       "reasons": [
         "reported fatalities",
         "3 trusted sources",
-        "rapid cross-source coverage"
+        "broad recent coverage"
       ],
       "sources": [
         {
@@ -764,231 +809,16 @@
         {
           "at": "2026-12-27T02:52:20.719487+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-27T08:45:24.300945+00:00",
+          "source_count": 3
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "nigeria crowd crush",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "9b201ed1b2e1",
-      "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
-      "summary": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed AP News",
-      "image": "",
-      "category": "Middle East",
-      "importance": "Major",
-      "background_only": false,
-      "score": 47.7,
-      "published_at": "2026-12-26T18:01:13+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "reported fatalities",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5",
-          "published_at": "2026-12-26T17:32:20+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLUJCN1o5cXdVZ3FsSFY0Tlc3TW1KeHNkbjVfV21PRmlkQ3FfNkVFa2tHcGxMQjl2STJEQTVNVG9HNXFQcW5ERGtwaU5fajRJMC04V1BUSG1pRHUtVjRjRnZTY1RWdXdYQnlYYTBER3k0QmJHTjVnMXZzYkF1YTc1WVM3U2tsZGhNZjBySDFSRFR2Q1p6SHAyUXNQbE1CWjdHUHF3eElXRWxacWJsWW5zYzh30gG3AUFVX3lxTE5aV3VzTGYtc0EtZTZYalEwc3NIT3NJQ1cwd1hOSG43SDI5UVczdmgzSjFoUzdzVS04YmJuRE5iTzlFaFRhY2Q4cmpkMUhRX3hqYWh1NERUeC11NEpnU2NhT2ROWEVDX19uQWNCRVJwTFZ1ZU0zVjhQdFFiRHVjbkV4QUJzSGw3UnpneTNLMW95dE1vSmxxcFZRUEdpeDc4UTZwUE4wU0xwZG9acGVmQUtFMjZRdkJRVQ?oc=5",
-          "published_at": "2026-12-26T18:01:13+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5",
-      "first_reported_at": "2026-12-26T17:54:47+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-26T19:07:00.302644+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-26T19:41:02.437214+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-26T22:46:26.666275+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-26T23:37:17.180621+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-27T02:05:54.209947+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-27T02:52:20.719487+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "debris saudi houthis",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "a19b1908f998",
-      "title": "NASA launches four astronauts on world’s first crewed lunar mission in half a century",
-      "summary": "NASA launches four astronauts on world’s first crewed lunar mission in half a century DD News",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 46.4,
-      "published_at": "2026-12-25T04:46:40+00:00",
-      "source_count": 1,
-      "reasons": [
-        "significant public impact",
-        "historic space milestone"
-      ],
-      "sources": [
-        {
-          "name": "DD News",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObjZOQzB5UldnOFhlTnEwTjZScDV4QmVCekdiN2JPcWgzWF85cGdLRTMwSHdMMGhnRU5peU92OWNTeVNCV0xwTi1OWHFrX0c0UWtVb1dORDlmVUV2eWsyV3l5TjFlVWlfbk5GTWFnU0ZJZVlZYjRDSWtMaFJYVktRVjZlSFg1RW9tMC12Vld6cktmdWU1SDRHMHl2azNROF9lRFowdWw3WWhZaFpSM2kw?oc=5",
-          "published_at": "2026-12-25T04:46:40+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObjZOQzB5UldnOFhlTnEwTjZScDV4QmVCekdiN2JPcWgzWF85cGdLRTMwSHdMMGhnRU5peU92OWNTeVNCV0xwTi1OWHFrX0c0UWtVb1dORDlmVUV2eWsyV3l5TjFlVWlfbk5GTWFnU0ZJZVlZYjRDSWtMaFJYVktRVjZlSFg1RW9tMC12Vld6cktmdWU1SDRHMHl2azNROF9lRFowdWw3WWhZaFpSM2kw?oc=5",
-      "first_reported_at": "2026-12-25T04:46:40+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-27T02:52:20.719487+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "nasa launches astronauts",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "db1c7bcaa121",
-      "title": "8 dead, including 2 children, after building collapses in Brooklyn, New York - ABC News",
-      "summary": "8 dead, including 2 children, after building collapses in Brooklyn, New York ABC News - Breaking News, Latest News and Videos",
-      "image": "",
-      "category": "US/Canada",
-      "importance": "Major",
-      "background_only": false,
-      "score": 46.4,
-      "published_at": "2026-12-25T00:57:16+00:00",
-      "source_count": 1,
-      "reasons": [
-        "reported fatalities",
-        "significant accident with human impact"
-      ],
-      "sources": [
-        {
-          "name": "ABC News - Breaking News, Latest News and Videos",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdEhCWmZSQ1V3UmRDMV8yRG40V2RuQXAzZThVS3Z5OTFTdjNzMEpISW40Z20yT3hqZ1M1c05OUTZNTVpkV1Ywd2d1eGo2aWlvM3lhRHotNk1SRnZvU0VlUGNjNmQwNTYzM1RPVnVaTDUtYk1NZUVISmVKSDhaMzBPYnFSSWo1UDZ1Y29wd3NUSlNQMWtMZGF2eGZIQWxqN3Awb2c5YlR3WEsxQdIBrwFBVV95cUxOSFhfOVd3aXI3WW1pSnRJdkI1WUtpNzljTFFIWlhOODByS3BXZGFJbHFHSHlpdDh6eVZlZFJsdkNuWUw2NHNOR2VRUVZwV21UQUd5ZnYybWRjWTREVUdqRkZNRk9Pc0xVLWp2dG5Tb21paUlSQUpHbTIzZ3QxaEQ5WGc5dkJlODFxaGNoem9OUzBrNzVIMzJYSmdHN0pBYlpPOXdvLWU5bkdmcnFfWlVz?oc=5",
-          "published_at": "2026-12-25T00:57:16+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdEhCWmZSQ1V3UmRDMV8yRG40V2RuQXAzZThVS3Z5OTFTdjNzMEpISW40Z20yT3hqZ1M1c05OUTZNTVpkV1Ywd2d1eGo2aWlvM3lhRHotNk1SRnZvU0VlUGNjNmQwNTYzM1RPVnVaTDUtYk1NZUVISmVKSDhaMzBPYnFSSWo1UDZ1Y29wd3NUSlNQMWtMZGF2eGZIQWxqN3Awb2c5YlR3WEsxQdIBrwFBVV95cUxOSFhfOVd3aXI3WW1pSnRJdkI1WUtpNzljTFFIWlhOODByS3BXZGFJbHFHSHlpdDh6eVZlZFJsdkNuWUw2NHNOR2VRUVZwV21UQUd5ZnYybWRjWTREVUdqRkZNRk9Pc0xVLWp2dG5Tb21paUlSQUpHbTIzZ3QxaEQ5WGc5dkJlODFxaGNoem9OUzBrNzVIMzJYSmdHN0pBYlpPOXdvLWU5bkdmcnFfWlVz?oc=5",
-      "first_reported_at": "2026-12-25T00:57:16+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-27T02:52:20.719487+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "brooklyn york dead",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "68a643a77b12",
-      "title": "3 killed, 3 injured in Texas after warehouse under construction collapses",
-      "summary": "3 killed, 3 injured in Texas after warehouse under construction collapses AP News",
-      "image": "",
-      "category": "US/Canada",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 45.6,
-      "published_at": "2026-12-24T05:52:00+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event",
-        "reported fatalities"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaGtndEhpSjdkNnFtWHZlb2J5MVk3a3ZBWmtoemVsUjVFbFdxV0JWY1d3dGtvTWtUeEN2Qm9YU1llTGU5ZmlOMmNULWZMODFWTlBaSW8wT09YU3VLTXBCUWM1LVlXcDVkbHlKRVRtU3J5YUhHZmVLOUVYMkozRW1IVHNib2Utd2Q2V0p2RQ?oc=5",
-          "published_at": "2026-12-24T05:52:00+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaGtndEhpSjdkNnFtWHZlb2J5MVk3a3ZBWmtoemVsUjVFbFdxV0JWY1d3dGtvTWtUeEN2Qm9YU1llTGU5ZmlOMmNULWZMODFWTlBaSW8wT09YU3VLTXBCUWM1LVlXcDVkbHlKRVRtU3J5YUhHZmVLOUVYMkozRW1IVHNib2Utd2Q2V0p2RQ?oc=5",
-      "first_reported_at": "2026-12-24T05:52:00+00:00",
-      "update_count": 2,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-26T15:15:11.425142+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-26T19:07:00.302644+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-26T19:41:02.437214+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-26T22:46:26.666275+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-26T23:37:17.180621+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-27T02:05:54.209947+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-27T02:52:20.719487+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "texas injured warehouse",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -1023,18 +853,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-26T15:15:11.425142+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-26T19:07:00.302644+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-26T19:41:02.437214+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-26T22:46:26.666275+00:00",
           "source_count": 1
         },
@@ -1048,6 +866,10 @@
         },
         {
           "at": "2026-12-27T02:52:20.719487+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-27T08:45:24.300945+00:00",
           "source_count": 1
         }
       ],
@@ -1139,6 +961,10 @@
         {
           "at": "2026-12-27T02:52:20.719487+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-27T08:45:24.300945+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1158,62 +984,60 @@
       }
     },
     {
-      "id": "2d81aab76abd",
-      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
-      "summary": "Beirut suspends all flights as protests block roads again after Christmas pause BBC",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
+      "id": "6dc509ddcacc",
+      "title": "Brazil retirement home fire kills at least 14 on Christmas Day",
+      "summary": "Brazil retirement home fire kills at least 14 on Christmas Day Reuters",
+      "image": "",
       "category": "World",
       "importance": "Notable",
       "background_only": false,
       "score": 41.6,
-      "published_at": "2026-12-26T23:03:13+00:00",
-      "source_count": 2,
+      "published_at": "2026-12-26T03:02:00+00:00",
+      "source_count": 1,
       "reasons": [
-        "high-impact event",
-        "2 trusted sources"
+        "significant accident with human impact"
       ],
       "sources": [
         {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWG0xdE5Dd05FSWRxTm9EbkZMSV9tR3hzTnhnR0R3NjlGS253M2g3aWg0cXZSM09BdlhReTNsMVlNXzFtaFg1SmVxYWFJOW55d0ZuRnlOZUhvbWx6RlJlcGpKaW5CQks5cm1uZ2hmRURBU2lSckEtTGo4UkE5YTB3aWVyQ3c4NjQ4aG9uU1B2YjVhU2lXdmpJUXlFWU4taVF2ZXJYVXY3bzE1WWtuNHhnSVp0d1RHc1VIM2k3eEVscEJWTGQ2NVhZSmNzOFo?oc=5",
-          "published_at": "2026-12-26T16:47:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-26T23:03:13+00:00",
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHpSUGhxeXVpRWNvVzNPT0VXSl85am8tcFl6SlRwdmh1anNZU3Via2U0LTAxMFRuODM1akJGY1dKN2huQVUxV0tfcGRzMm4zRUNFUXJkNllHT0VIUVZCd3cxNjB5aDlWQVNEWXBTX0pteHFGV1pBRDUtazRkc0pUMlI5YnpnUzljMTdkQmtMUEJaTUQ2TzRBekN2UUhFRWNiZG1xMGdYMUFsNXJCNTB1T29zWEFUbnM?oc=5",
+          "published_at": "2026-12-26T03:02:00+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4ZGxoWUpUTWpNUHU2RFVudDlDS2steElRN01CVHFkWE05dmptWnBpWG8tT1JuOXZZYjlXOU81cmYtQ3FPRU9yZ1NMNFVDaGFhbkhRMVFIX2o4LVE?oc=5",
-      "first_reported_at": "2026-12-26T23:03:13+00:00",
-      "update_count": 0,
-      "updated": false,
+      "lead_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHpSUGhxeXVpRWNvVzNPT0VXSl85am8tcFl6SlRwdmh1anNZU3Via2U0LTAxMFRuODM1akJGY1dKN2huQVUxV0tfcGRzMm4zRUNFUXJkNllHT0VIUVZCd3cxNjB5aDlWQVNEWXBTX0pteHFGV1pBRDUtazRkc0pUMlI5YnpnUzljMTdkQmtMUEJaTUQ2TzRBekN2UUhFRWNiZG1xMGdYMUFsNXJCNTB1T29zWEFUbnM?oc=5",
+      "first_reported_at": "2026-12-26T18:00:00+00:00",
+      "update_count": 3,
+      "updated": true,
       "coverage_history": [
         {
-          "at": "2026-12-27T02:05:54.209947+00:00",
+          "at": "2026-12-26T22:46:26.666275+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-26T23:37:17.180621+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-27T02:05:54.209947+00:00",
+          "source_count": 3
         },
         {
           "at": "2026-12-27T02:52:20.719487+00:00",
-          "source_count": 2
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-27T08:45:24.300945+00:00",
+          "source_count": 1
         }
       ],
       "context": {
-        "earlier_reporting": [
-          {
-            "title": "A Beirut Christmas tree was torched as Hezbollah supporters block roads",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeVBqb3ZnMm5LRGFENzh5cXU1dDBxN2hWblVTNS1RM1Rwcm9CWXc3SktMV0Iydk9nNkRFemFkRHRRNjF6a09WSmJNMEpaUk5CbnY5SWU4eElQVnZIZEcwaTBWendIY19Mbnp1d2UyTlpTRlRQeUJLNnQ2cVpMdlNXQUM2a0loMEJVejJEbnpDRnRXdzlqRjFvbnJwS0h2YjlQdmd0RnpScDQtQW9FaHhXTC1odXVSdm8?oc=5",
-            "published_at": "2026-12-23T19:23:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-23T19:23:00+00:00",
-        "search_query": "beirut christmas protest",
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "brazil christmas fire",
         "search_days": 730,
         "searched_days": 30,
-        "search_status": "matched"
+        "search_status": "searched"
       }
     },
     {
@@ -1251,18 +1075,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-26T15:15:11.425142+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-26T19:07:00.302644+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-26T19:41:02.437214+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-26T22:46:26.666275+00:00",
           "source_count": 2
         },
@@ -1277,6 +1089,10 @@
         {
           "at": "2026-12-27T02:52:20.719487+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-27T08:45:24.300945+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1286,77 +1102,6 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
-      }
-    },
-    {
-      "id": "e9c25b22a996",
-      "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-      "summary": "Russia and Ukraine accuse each other of violating Christmas ceasefire AP News",
-      "image": "",
-      "category": "Europe/UK",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 41.3,
-      "published_at": "2026-12-24T17:55:00+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5",
-          "published_at": "2026-12-24T11:24:58+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVkxWOG53Zzg0VmY1WTRTcUxYZjB2OFp0UHk5WjMwN1RVQXdpd3FPTjJmZHFpX3VUS21lNWZ2QmFBMzhiejJhNVVYYmozejN3U0RJVk9HQ1FGMll1aTQxYzd1X2hHdlowWU5rYk1Xck5mWmpreUNHbEhkcV9IejRob1d2eFUycUN1Tmt5NjBmdXUxNmN4aEJVOE9EdHhrUVVaUktGNHJCMGZuZU1aUm1PZ3Vn0gG3AUFVX3lxTE14VUMwdDRteVhIUmdtWUtwQmhqaHZqb2VuRjhsd2dkZEp6enFsOTVYOWF5cmFkRFNTSlhrUUFxNHl2czkxNk9pek50LVR5M1ByTUFoLTNsVzg5SWc0T3h4MjE4cDZNVHJwejdTMnhZWktYQ3FkWmQzWTFULVFzWmZiX1VHRGQ2VGpvY2xCcnN5cHNmQTFaVklEckRkMVNFSlFYNV96TDBoZWdSMXZfcExXQ09keURBbw?oc=5",
-          "published_at": "2026-12-24T17:55:00+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5",
-      "first_reported_at": "2026-12-24T17:55:00+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-27T02:05:54.209947+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-27T02:52:20.719487+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTEZxcS0yaE4wN0FGZ3d0YWxHYnU1c2pGWjlWVzJkLWxhZWQxNlduVC1RZEJCSnZMWG42OW05b09DaXNQaU5rdXZhZTlGZDZTcWFUanE1WHM5Ymh5X2Z1aGJ4RE02OXlIc1FvM0Z2U0VheHY2dk94aklpNFpCVnFHa2FMeWZoUWhjamhyNUktUjVnLS13eHVhWFhQNE1CdTk4RFYwdHViTElSQzc4X0xCU3c3WVkwQ3prUG1MclpwUDNSdFdkRVE?oc=5",
-            "published_at": "2026-12-14T18:50:27+00:00"
-          },
-          {
-            "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NT0JGOGQwWk9vWVk4S3RWNmJnempiUFFNOXVjdkpEWTBGdU04c0l1Q1pkZHFnY2pZWmI2Wnc1TlNBR1ZsS3JXXzZJeG96bUJJV0tERXJTaE5JRlU?oc=5",
-            "published_at": "2026-12-22T21:32:03+00:00"
-          },
-          {
-            "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeTNwWkFpYnhubTJ2bEUxSVZxdVoyNjE4NGhiQy1LdFpRT3VHYm5wQk1VUXcxbUpCMFNSNnMwSEtvdDdrdkRFdE1RWDFOLU5LZVZaa0lxTTRNLW16dDJEYzZyVm1IY25CRllnMnFYRjZtMlg4ang1aG52LVpBNEt1OHk3Yy1IWWtmZXF3Vks2OEM1R05wSTJxNEhkYm9UNjhWRUxRVXloT1VKa0RnQ0hHYtIBtgFBVV95cUxOTnFaMXowOVk1YjFwTXVqU09QSFFqOEIzSUViNEdTOG9yYXk5Unk2OHhNZWZKTk13YzNXSldKdWNlNXJoVUNBSDdkM2J2dE1IX19NVXpkYWVtMW54Tkp0WWhUcGQ2MmxqcWc4V0Vpb3FyMFVzUXgzS2lOZ1gtWkZWcVhHaXJJajE3UnljOFNiRzBqR1RrakViXzJEQjFxMk5TdXZjRjR2ZmdGQ09BRW5jbVR2ZXV4UQ?oc=5",
-            "published_at": "2026-12-23T11:09:31+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-14T18:50:27+00:00",
-        "search_query": "russia ukraine christmas ceasefire",
-        "search_days": 730,
-        "searched_days": null,
-        "search_status": "matched"
       }
     },
     {
@@ -1394,14 +1139,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-26T19:07:00.302644+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-26T19:41:02.437214+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-26T22:46:26.666275+00:00",
           "source_count": 2
         },
@@ -1415,6 +1152,10 @@
         },
         {
           "at": "2026-12-27T02:52:20.719487+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-27T08:45:24.300945+00:00",
           "source_count": 2
         }
       ],
@@ -1437,6 +1178,79 @@
         "search_query": "spacex ukraine satellite",
         "search_days": 730,
         "searched_days": 30,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "fc3eae83f37d",
+      "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
+      "summary": "More than two years after her government was toppled, ex-PM plans return from India as Dhaka warns of immediate arrest.",
+      "image": "",
+      "category": "World",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 39.5,
+      "published_at": "2026-12-27T07:17:03+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ZUaHRtT01fZl9XUXdtWmx4QllRTXNaanNlSXZJYUZIRlBjQUF3X1JVcEYzOW5lWGVJaFo1WEQyNVdrV1JMWjNPQUlHSGJNa01VUjFHYnlKU1ctMFpobWFYTzZVR2REVUVLMFdxbkxmUHpRMVJJb0Y0R2RqM0xIWF83djJGWE9uZWtGSVd5WE1MVGVpSWJMR1dtMWJKOG5ia3hDeHJ1di02UlltQ29QWTBNZw?oc=5",
+          "published_at": "2026-12-25T13:10:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss",
+          "published_at": "2026-12-27T07:17:03+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss",
+      "first_reported_at": "2026-12-27T07:17:03+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-27T08:45:24.300945+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+            "source": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tblZTVmFpd0UtOVU2MDFYV21GbzNNY1BDdHNabXpvZXNtTXQ4aG1hSlVLMm01eWRjb1Y4eVhtOGxmcFBxSzFqRW8zTVBiajAyXzE2R2x0cnNNeFE?oc=5",
+            "published_at": "2026-12-24T12:46:02+00:00"
+          },
+          {
+            "title": "Why is Sheikh Hasina's planned return to Bangladesh contentious?",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNam9zTlNfWHExZy1HODQyR2Q4OGJVMThjRHVxeUp5Zk1xTGs4X21wbFdSSWoxVnhabU5ZNVdsTkxvLV9uT2FkMW9zaGRjbmktZ3VzNUV2enNQc1ZXeHRRYzFnR3pfblo2MXEzUFVhTVlMRjF4RnFqekY3cVlMOXJ0dUFHMXlfbWdUdVhaVEVPYmEtdXJBZlE3NzF2ZkJ4Nkh0eXdjQnFMMUpjMDZubnlIYUR0ako?oc=5",
+            "published_at": "2026-12-25T08:32:00+00:00"
+          },
+          {
+            "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYy1YM0Q1WWtBMTAtQUx0OXlVbmE2X2piSjU5QXkzaW03VW5qVklEeS1CUU80dUpkVFh1cFhvOURxRG5GclR3MXg0a09jT09LTmRzR0sxZ08zRFlyLU4yYkFOUGU3N2ZRd1B6dy1xRTIyTDVRMkI4V1F1UmI1Mm1qc2Y5YTFHc3A0WjJ3ejRWb2xDYWZkb2RUbTZ3a21PSDhHUFBZZGo4VVo1UE5MTHJwUDJNRdIBuAFBVV95cUxPbE9oRHVTaUdaVTN0NGRVaHpaWlMtY2RBRzhrUVVQQmdsRFdFdFRKWG0tRm82VWZCalBWQTYzanAwclZYNUdMUzl2Z3pfVnY5d3Fwa0ZDSUdMNGZmOXV0MnBGQzA2LVNWa2FUckxxN2lpTWpxVzJhTU84N203M0UycEdaU3BESUZ4LWliVmZ6ZFdWSnpaVGNSdEpVMFhkS0hRWHJaUEZJeWlxS2JNR0dxUV8zZDBCOXVf?oc=5",
+            "published_at": "2026-12-26T16:04:54+00:00"
+          },
+          {
+            "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+            "source": "BBC World",
+            "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-12-26T16:14:23+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-24T12:46:02+00:00",
+        "search_query": "sheikh hasina bangladesh returns",
+        "search_days": 730,
+        "searched_days": null,
         "search_status": "matched"
       }
     },
@@ -1475,6 +1289,10 @@
         {
           "at": "2026-12-27T02:52:20.719487+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-27T08:45:24.300945+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1500,15 +1318,15 @@
       }
     },
     {
-      "id": "ee3b302e7fa2",
-      "title": "Judge throws out lawsuit challenging Donald Trump’s planned presidential library tower in Miami",
-      "summary": "Judge throws out lawsuit challenging Donald Trump’s planned presidential library tower in Miami AP News",
+      "id": "d77bf9c8eb3b",
+      "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+      "summary": "Serbia votes in presidential election in the wake of deadly factory blasts AP News",
       "image": "",
-      "category": "US/Canada",
+      "category": "World",
       "importance": "Notable",
       "background_only": false,
       "score": 39.1,
-      "published_at": "2026-12-24T18:32:00+00:00",
+      "published_at": "2026-12-27T07:31:29+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -1517,57 +1335,33 @@
       "sources": [
         {
           "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdGE0azJHVWZEeXZJTUtxa1pMbkdiZDFvSloyVVItcVVabktORDlHQzVDRjZPaWM0M0JDNVRiYTRmLXdEQmN4MVcwbXYwRjFzRjhDM18zX1AxRGI2ZzhOZ3NhY3Q3WjFvenlzMk1BVUVJdW81VzNELWNhaTJmX0NiQzZNM3c5VzdWSnJ2WVhNcUk?oc=5",
-          "published_at": "2026-12-24T18:32:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5",
+          "published_at": "2026-12-27T06:03:00+00:00",
           "paywalled": false
         },
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOHdFRW9kb3BTWnhJSlFyVmUtU3ZHVUljN0hsbU5RVm81bXI3dU1oOWdSSlJBeGgzNDhBWGNOQWM4SXNXbzlUVUhBc0syT0NhQVJmVEV4UV9CNjNSQlJKMUV4d3hMY0lUT2VSQkxkVFN2SVNvSTNYTEpZSVN4M2ZmVDEwY2hySkQxWHZXam5jbjBKcm9FZEEzMzN6WVNERUM1UzJTVms3VmJlSFRFTUJDRVBQVU9GT3RzOEZOVk5B?oc=5",
-          "published_at": "2026-12-24T04:46:41+00:00",
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTlAyeWl5eC1QMTEzRkZ2V1hyWTZjRVBjTGZjRUtFdXJFYkllU3BpVnM5QnZEWG5tejNxTUFxNHlaVmxmZWk3UWZPS09EVkQ3cFpxNnEwM1JMandBX2psUlhCMDQtZzVfVnJEQzM0ZEhJdTZPR0wta1owdkJCTUk2TGdQRDdITmg2VGJJWWJUUGR4THo5clM1RTlNZnBWYnpYZklfaUY5cHhyeWFfd1R4NdIBtgFBVV95cUxQQ3hNUnF1bnp0eDhLWnZncUNyQnZROHJZVWpxS25Fa01CSDVQaUVaMTE4dGRwWld6TUZYaldzY0g4RTNxY09oeGV6NC1ZYml1Vm14cURvMTNDXzE5N1UtMHNyTkVKNkVZX2pXWGFzai1lTTNITU9ibm42NHE0NmVSelpWdkE1ei0tMUVBclpTdEtJdEc0U1I1Q2o4cEJwU1FzTlR6Y3pJX1V1MFhyTXNaUy1ONmYyZw?oc=5",
+          "published_at": "2026-12-27T04:23:55+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdGE0azJHVWZEeXZJTUtxa1pMbkdiZDFvSloyVVItcVVabktORDlHQzVDRjZPaWM0M0JDNVRiYTRmLXdEQmN4MVcwbXYwRjFzRjhDM18zX1AxRGI2ZzhOZ3NhY3Q3WjFvenlzMk1BVUVJdW81VzNELWNhaTJmX0NiQzZNM3c5VzdWSnJ2WVhNcUk?oc=5",
-      "first_reported_at": "2026-12-24T18:32:00+00:00",
-      "update_count": 1,
+      "lead_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5",
+      "first_reported_at": "2026-12-27T07:31:29+00:00",
+      "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-26T15:15:11.425142+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-26T19:07:00.302644+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-26T19:41:02.437214+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-26T22:46:26.666275+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-26T23:37:17.180621+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-27T02:05:54.209947+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-27T02:52:20.719487+00:00",
+          "at": "2026-12-27T08:45:24.300945+00:00",
           "source_count": 2
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "judge donald trump lawsuit",
+        "search_query": "serbia election votes",
         "search_days": 730,
-        "searched_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -1606,18 +1400,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-26T15:15:11.425142+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-26T19:07:00.302644+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-26T19:41:02.437214+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-26T22:46:26.666275+00:00",
           "source_count": 2
         },
@@ -1631,6 +1413,10 @@
         },
         {
           "at": "2026-12-27T02:52:20.719487+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-27T08:45:24.300945+00:00",
           "source_count": 2
         }
       ],
@@ -1677,7 +1463,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 38.4,
-      "published_at": "2026-12-27T00:00:00+00:00",
+      "published_at": "2026-12-27T04:25:47+00:00",
       "source_count": 1,
       "reasons": [
         "high-impact event"
@@ -1686,14 +1472,14 @@
         {
           "name": "AP News",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMjUtS3hrMmkzZVNaWWRjNUFuX3YtN0U0QUxpaTZJMzJ5Mlh3VVhXRDYwZzBEekE4RnFpN1pWZGYtN1lrNW1GQk9sVmFHTWNXbWpCS3NpV1Y3bVlrWExQaHNoTkhVRzBmSmpLVzFXY2tHUkR4a0p0RzNxRUZQQ01QeWdRNGNoT0pBSnV3UEJiajB2MjhxZnhGN2xVR01lYjMx?oc=5",
-          "published_at": "2026-12-27T00:00:00+00:00",
+          "published_at": "2026-12-27T02:31:00+00:00",
           "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMjUtS3hrMmkzZVNaWWRjNUFuX3YtN0U0QUxpaTZJMzJ5Mlh3VVhXRDYwZzBEekE4RnFpN1pWZGYtN1lrNW1GQk9sVmFHTWNXbWpCS3NpV1Y3bVlrWExQaHNoTkhVRzBmSmpLVzFXY2tHUkR4a0p0RzNxRUZQQ01QeWdRNGNoT0pBSnV3UEJiajB2MjhxZnhGN2xVR01lYjMx?oc=5",
       "first_reported_at": "2026-12-26T22:25:00+00:00",
-      "update_count": 1,
-      "updated": false,
+      "update_count": 2,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-26T22:46:26.666275+00:00",
@@ -1709,6 +1495,10 @@
         },
         {
           "at": "2026-12-27T02:52:20.719487+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-27T08:45:24.300945+00:00",
           "source_count": 1
         }
       ],
@@ -1744,16 +1534,16 @@
   "watchlist": [],
   "context_archive": [
     {
-      "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
-      "published_at": "2026-12-23T09:06:00+00:00"
+      "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJvMEpja2g1SHE0WEJ4akJpSXZsWW0zY0Z6T0RJc0FfcGtXNHVfaWZ6YV9VSUVJWHJxRlF3SmY2WXRyZ2Q5WjdPTVpUQlJldmV1S0pXanVyVVV3SkVJMUQ1cjVILXRBcjJ0bjE1RnBBSW15TEdNX1B5LUVqWTBHMVlQS3g3M2VrV05oeGw5YmZNSmJJbTQ1eXFWdXFUMktXWTdSczRNWHXSAa4BQVVfeXFMT1dWem1EeU0zVDd2eUFIQk9IeVFJQmpubndmNTBmbWtQZ2xwckJpcmpaaUN0U2ZwNzYxRG1CUTFLT0lkYXAyRk02S01GbkxwbFlrU2J1LUdIZnZ1aE80MG9YMXdWbTdYT0p2S3ZSb2toOUYxd0ZRaEZvQ2hNM2JWZzRReUQyOUIyNkdDdGVXV2I1OVVvNUdIZW9LTnNhaWVmbF9ZaWkwM0QxY3NHUEVn?oc=5",
+      "published_at": "2026-12-26T03:32:50+00:00"
     },
     {
-      "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGtFbkhqOXFFN0J2eUxYZnlRaUxwY1hseDZmNVlnOTVGVlprSUpJb1VEbDJ5WmRLakNxTjBPejhaYURVbnltaXRBeng1Y2t5c0ExN1NobGY0Z01pQVJsQ2ZqY0dPNjJmZEFpQmtVRFUwWUx1XzF5MlZ1ejN5UUVqdzJUNHU3MGdkVmRkWlB1Rnc1aWcxU081ZGJxRkxtRGc?oc=5",
-      "published_at": "2026-12-25T12:52:45+00:00"
+      "title": "Russia strikes Kyiv as Christmas ceasefire ends",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtUXRfYi1BUnA3NF9CZC1wNVZSbzhVQmVoUEtVNnlCMkQyU1ZITHhqMW1Lb0JfVEZEa2dacVpYMmtvQ00tcmxYZTcwbHBHWWJEc3BmU0pWX2U?oc=5",
+      "published_at": "2026-12-26T09:00:25+00:00"
     },
     {
       "title": "Altria, Japan Tobacco plan joint takeover bid for UK's Imperial Brands, Nikkei Asia reports",
@@ -1798,30 +1588,6 @@
       "published_at": "2026-12-24T12:04:56+00:00"
     },
     {
-      "title": "A Beirut Christmas tree was torched as Hezbollah supporters block roads",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeVBqb3ZnMm5LRGFENzh5cXU1dDBxN2hWblVTNS1RM1Rwcm9CWXc3SktMV0Iydk9nNkRFemFkRHRRNjF6a09WSmJNMEpaUk5CbnY5SWU4eElQVnZIZEcwaTBWendIY19Mbnp1d2UyTlpTRlRQeUJLNnQ2cVpMdlNXQUM2a0loMEJVejJEbnpDRnRXdzlqRjFvbnJwS0h2YjlQdmd0RnpScDQtQW9FaHhXTC1odXVSdm8?oc=5",
-      "published_at": "2026-12-23T19:23:00+00:00"
-    },
-    {
-      "title": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTEZxcS0yaE4wN0FGZ3d0YWxHYnU1c2pGWjlWVzJkLWxhZWQxNlduVC1RZEJCSnZMWG42OW05b09DaXNQaU5rdXZhZTlGZDZTcWFUanE1WHM5Ymh5X2Z1aGJ4RE02OXlIc1FvM0Z2U0VheHY2dk94aklpNFpCVnFHa2FMeWZoUWhjamhyNUktUjVnLS13eHVhWFhQNE1CdTk4RFYwdHViTElSQzc4X0xCU3c3WVkwQ3prUG1MclpwUDNSdFdkRVE?oc=5",
-      "published_at": "2026-12-14T18:50:27+00:00"
-    },
-    {
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NT0JGOGQwWk9vWVk4S3RWNmJnempiUFFNOXVjdkpEWTBGdU04c0l1Q1pkZHFnY2pZWmI2Wnc1TlNBR1ZsS3JXXzZJeG96bUJJV0tERXJTaE5JRlU?oc=5",
-      "published_at": "2026-12-22T21:32:03+00:00"
-    },
-    {
-      "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeTNwWkFpYnhubTJ2bEUxSVZxdVoyNjE4NGhiQy1LdFpRT3VHYm5wQk1VUXcxbUpCMFNSNnMwSEtvdDdrdkRFdE1RWDFOLU5LZVZaa0lxTTRNLW16dDJEYzZyVm1IY25CRllnMnFYRjZtMlg4ang1aG52LVpBNEt1OHk3Yy1IWWtmZXF3Vks2OEM1R05wSTJxNEhkYm9UNjhWRUxRVXloT1VKa0RnQ0hHYtIBtgFBVV95cUxOTnFaMXowOVk1YjFwTXVqU09QSFFqOEIzSUViNEdTOG9yYXk5Unk2OHhNZWZKTk13YzNXSldKdWNlNXJoVUNBSDdkM2J2dE1IX19NVXpkYWVtMW54Tkp0WWhUcGQ2MmxqcWc4V0Vpb3FyMFVzUXgzS2lOZ1gtWkZWcVhHaXJJajE3UnljOFNiRzBqR1RrakViXzJEQjFxMk5TdXZjRjR2ZmdGQ09BRW5jbVR2ZXV4UQ?oc=5",
-      "published_at": "2026-12-23T11:09:31+00:00"
-    },
-    {
       "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5",
@@ -1832,6 +1598,30 @@
       "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS2FyQ0k4LWk3Z2RqRmlFZDRTek50SWZHUkVBYUZROUl2Z291Tmk1bHp2R2VheV9fZGFHWUF4bWd2NE5QcUZqZEVtZkVlQTltb2p5MG5xNkxPWG5zU3VYQjZPYjhXM25MdXNjMkdGWmhnaHB3ZWc4cE02Z3U2dDZoRzJBWnFxbWNLMUFTdzdaOVUzMUJ2Z3NkeWFPT0s5eVA5ekVja1p4YzRJV2d6MlE?oc=5",
       "published_at": "2026-12-24T00:05:00+00:00"
+    },
+    {
+      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tblZTVmFpd0UtOVU2MDFYV21GbzNNY1BDdHNabXpvZXNtTXQ4aG1hSlVLMm01eWRjb1Y4eVhtOGxmcFBxSzFqRW8zTVBiajAyXzE2R2x0cnNNeFE?oc=5",
+      "published_at": "2026-12-24T12:46:02+00:00"
+    },
+    {
+      "title": "Why is Sheikh Hasina's planned return to Bangladesh contentious?",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNam9zTlNfWHExZy1HODQyR2Q4OGJVMThjRHVxeUp5Zk1xTGs4X21wbFdSSWoxVnhabU5ZNVdsTkxvLV9uT2FkMW9zaGRjbmktZ3VzNUV2enNQc1ZXeHRRYzFnR3pfblo2MXEzUFVhTVlMRjF4RnFqekY3cVlMOXJ0dUFHMXlfbWdUdVhaVEVPYmEtdXJBZlE3NzF2ZkJ4Nkh0eXdjQnFMMUpjMDZubnlIYUR0ako?oc=5",
+      "published_at": "2026-12-25T08:32:00+00:00"
+    },
+    {
+      "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYy1YM0Q1WWtBMTAtQUx0OXlVbmE2X2piSjU5QXkzaW03VW5qVklEeS1CUU80dUpkVFh1cFhvOURxRG5GclR3MXg0a09jT09LTmRzR0sxZ08zRFlyLU4yYkFOUGU3N2ZRd1B6dy1xRTIyTDVRMkI4V1F1UmI1Mm1qc2Y5YTFHc3A0WjJ3ejRWb2xDYWZkb2RUbTZ3a21PSDhHUFBZZGo4VVo1UE5MTHJwUDJNRdIBuAFBVV95cUxPbE9oRHVTaUdaVTN0NGRVaHpaWlMtY2RBRzhrUVVQQmdsRFdFdFRKWG0tRm82VWZCalBWQTYzanAwclZYNUdMUzl2Z3pfVnY5d3Fwa0ZDSUdMNGZmOXV0MnBGQzA2LVNWa2FUckxxN2lpTWpxVzJhTU84N203M0UycEdaU3BESUZ4LWliVmZ6ZFdWSnpaVGNSdEpVMFhkS0hRWHJaUEZJeWlxS2JNR0dxUV8zZDBCOXVf?oc=5",
+      "published_at": "2026-12-26T16:04:54+00:00"
+    },
+    {
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T16:14:23+00:00"
     },
     {
       "title": "Iran issues orders aimed at breaking the US naval blockade, top security official says",
@@ -1888,16 +1678,34 @@
       "published_at": "2026-12-20T11:14:22+00:00"
     },
     {
-      "title": "Fire in a Brazilian retirement home kills 14 people, officials say",
+      "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss",
+      "published_at": "2026-12-27T07:17:03+00:00"
+    },
+    {
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T06:48:17+00:00"
+    },
+    {
+      "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
       "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT1FBU01MMTRvOGJ4aFRJOEZlMUE1RHVDNzF3X0NqLTlMM2dzcXFKVG8wdEZLbGFVdGRJOHJMVHFvS0dEX3RZYUZ1NUR6LWVhQXFZb3JRMGdXbHppNTljUTZYRHMyXzBHZ09qVUpHLWt6UnN6YmQ2SlJRR2VNT29sYkhjZVJTd0ZzVzIxaHlGV21SSzRTaFRLUDlWZG9IanB3ZlN5eU1qSHM?oc=5",
-      "published_at": "2026-12-27T00:30:00+00:00"
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5",
+      "published_at": "2026-12-27T06:03:00+00:00"
     },
     {
       "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMjUtS3hrMmkzZVNaWWRjNUFuX3YtN0U0QUxpaTZJMzJ5Mlh3VVhXRDYwZzBEekE4RnFpN1pWZGYtN1lrNW1GQk9sVmFHTWNXbWpCS3NpV1Y3bVlrWExQaHNoTkhVRzBmSmpLVzFXY2tHUkR4a0p0RzNxRUZQQ01QeWdRNGNoT0pBSnV3UEJiajB2MjhxZnhGN2xVR01lYjMx?oc=5",
-      "published_at": "2026-12-27T00:00:00+00:00"
+      "published_at": "2026-12-27T02:31:00+00:00"
+    },
+    {
+      "title": "Fire in a Brazilian retirement home kills 14 people, officials say",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT1FBU01MMTRvOGJ4aFRJOEZlMUE1RHVDNzF3X0NqLTlMM2dzcXFKVG8wdEZLbGFVdGRJOHJMVHFvS0dEX3RZYUZ1NUR6LWVhQXFZb3JRMGdXbHppNTljUTZYRHMyXzBHZ09qVUpHLWt6UnN6YmQ2SlJRR2VNT29sYkhjZVJTd0ZzVzIxaHlGV21SSzRTaFRLUDlWZG9IanB3ZlN5eU1qSHM?oc=5",
+      "published_at": "2026-12-27T00:30:00+00:00"
     },
     {
       "title": "Israeli fire kills at least 10 people in Gaza, and other Mideast news",
@@ -1912,6 +1720,12 @@
       "published_at": "2026-12-26T20:45:16+00:00"
     },
     {
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
+      "published_at": "2026-12-26T20:29:00+00:00"
+    },
+    {
       "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
@@ -1921,19 +1735,7 @@
       "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5",
-      "published_at": "2026-12-26T17:32:20+00:00"
-    },
-    {
-      "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
-      "published_at": "2026-12-26T16:14:00+00:00"
-    },
-    {
-      "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYy1YM0Q1WWtBMTAtQUx0OXlVbmE2X2piSjU5QXkzaW03VW5qVklEeS1CUU80dUpkVFh1cFhvOURxRG5GclR3MXg0a09jT09LTmRzR0sxZ08zRFlyLU4yYkFOUGU3N2ZRd1B6dy1xRTIyTDVRMkI4V1F1UmI1Mm1qc2Y5YTFHc3A0WjJ3ejRWb2xDYWZkb2RUbTZ3a21PSDhHUFBZZGo4VVo1UE5MTHJwUDJNRdIBuAFBVV95cUxPbE9oRHVTaUdaVTN0NGRVaHpaWlMtY2RBRzhrUVVQQmdsRFdFdFRKWG0tRm82VWZCalBWQTYzanAwclZYNUdMUzl2Z3pfVnY5d3Fwa0ZDSUdMNGZmOXV0MnBGQzA2LVNWa2FUckxxN2lpTWpxVzJhTU84N203M0UycEdaU3BESUZ4LWliVmZ6ZFdWSnpaVGNSdEpVMFhkS0hRWHJaUEZJeWlxS2JNR0dxUV8zZDBCOXVf?oc=5",
-      "published_at": "2026-12-26T16:04:54+00:00"
+      "published_at": "2026-12-26T16:18:00+00:00"
     },
     {
       "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
@@ -1972,12 +1774,6 @@
       "published_at": "2026-12-26T10:35:17+00:00"
     },
     {
-      "title": "Russia strikes Kyiv as Christmas ceasefire ends",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtUXRfYi1BUnA3NF9CZC1wNVZSbzhVQmVoUEtVNnlCMkQyU1ZITHhqMW1Lb0JfVEZEa2dacVpYMmtvQ00tcmxYZTcwbHBHWWJEc3BmU0pWX2U?oc=5",
-      "published_at": "2026-12-26T09:00:25+00:00"
-    },
-    {
       "title": "At least 14 people killed in retirement home fire in southern Brazil",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
@@ -1996,22 +1792,16 @@
       "published_at": "2026-12-26T06:13:54+00:00"
     },
     {
-      "title": "At least 13 killed, 7 injured in Brazil retirement home fire, AFP reports",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHpSUGhxeXVpRWNvVzNPT0VXSl85am8tcFl6SlRwdmh1anNZU3Via2U0LTAxMFRuODM1akJGY1dKN2huQVUxV0tfcGRzMm4zRUNFUXJkNllHT0VIUVZCd3cxNjB5aDlWQVNEWXBTX0pteHFGV1pBRDUtazRkc0pUMlI5YnpnUzljMTdkQmtMUEJaTUQ2TzRBekN2UUhFRWNiZG1xMGdYMUFsNXJCNTB1T29zWEFUbnM?oc=5",
-      "published_at": "2026-12-26T04:45:22+00:00"
-    },
-    {
       "title": "At least 17 dead in Ecuador after El Nino-linked floods and landslides",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY3dkMjAtdjFjZ2RDRVJkNEZFb1FXX1VHY1FURXJYNHAwSGxtV2o2TVk2clJUZDcteFBsMGp0QkFXWTBnX2x4OFZRRUx1X0h2WGJFd2liQ2ZtSUFoMXRFejVqbnlybXFIZEpBYlc2R0VkY21OWTlYT3J2WUZaaTRUVjZKWUNLLVZiUXd0U2d5Y1AtQlVXa3pteEZhR2hIYkhFVjJKRTVB0gGrAUFVX3lxTE9EUFBIMDROTjExSEFVSE5lcnFZRERyb19sSXNJZVhubDdmTGs3WHg4UlBFUXAzaHRzSGtsLW5GS1RfWXMtU3NGQ0ZIV1hsUGkydGtJWTJxVXpTb0J3b2tlUDV1LTNpZFZGYUo4VHBLM2VJSkotR1NoTFNSdElrTl9keW9oYmgtWFUtV05hbU5zVXE4WG00VXZ0cTdqdTZNVEp2bVpOUE9EVXZ3SQ?oc=5",
       "published_at": "2026-12-26T03:35:37+00:00"
     },
     {
-      "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJvMEpja2g1SHE0WEJ4akJpSXZsWW0zY0Z6T0RJc0FfcGtXNHVfaWZ6YV9VSUVJWHJxRlF3SmY2WXRyZ2Q5WjdPTVpUQlJldmV1S0pXanVyVVV3SkVJMUQ1cjVILXRBcjJ0bjE1RnBBSW15TEdNX1B5LUVqWTBHMVlQS3g3M2VrV05oeGw5YmZNSmJJbTQ1eXFWdXFUMktXWTdSczRNWHXSAa4BQVVfeXFMT1dWem1EeU0zVDd2eUFIQk9IeVFJQmpubndmNTBmbWtQZ2xwckJpcmpaaUN0U2ZwNzYxRG1CUTFLT0lkYXAyRk02S01GbkxwbFlrU2J1LUdIZnZ1aE80MG9YMXdWbTdYT0p2S3ZSb2toOUYxd0ZRaEZvQ2hNM2JWZzRReUQyOUIyNkdDdGVXV2I1OVVvNUdIZW9LTnNhaWVmbF9ZaWkwM0QxY3NHUEVn?oc=5",
-      "published_at": "2026-12-26T03:32:50+00:00"
+      "title": "Brazil retirement home fire kills at least 14 on Christmas Day",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHpSUGhxeXVpRWNvVzNPT0VXSl85am8tcFl6SlRwdmh1anNZU3Via2U0LTAxMFRuODM1akJGY1dKN2huQVUxV0tfcGRzMm4zRUNFUXJkNllHT0VIUVZCd3cxNjB5aDlWQVNEWXBTX0pteHFGV1pBRDUtazRkc0pUMlI5YnpnUzljMTdkQmtMUEJaTUQ2TzRBekN2UUhFRWNiZG1xMGdYMUFsNXJCNTB1T29zWEFUbnM?oc=5",
+      "published_at": "2026-12-26T03:02:00+00:00"
     },
     {
       "title": "US warship spotted off Cuba as fears of military strike mount",
@@ -2044,16 +1834,16 @@
       "published_at": "2026-12-25T14:01:20+00:00"
     },
     {
+      "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGtFbkhqOXFFN0J2eUxYZnlRaUxwY1hseDZmNVlnOTVGVlprSUpJb1VEbDJ5WmRLakNxTjBPejhaYURVbnltaXRBeng1Y2t5c0ExN1NobGY0Z01pQVJsQ2ZqY0dPNjJmZEFpQmtVRFUwWUx1XzF5MlZ1ejN5UUVqdzJUNHU3MGdkVmRkWlB1Rnc1aWcxU081ZGJxRkxtRGc?oc=5",
+      "published_at": "2026-12-25T12:52:45+00:00"
+    },
+    {
       "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
       "published_at": "2026-12-25T12:38:55+00:00"
-    },
-    {
-      "title": "Why is Sheikh Hasina's planned return to Bangladesh contentious?",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNam9zTlNfWHExZy1HODQyR2Q4OGJVMThjRHVxeUp5Zk1xTGs4X21wbFdSSWoxVnhabU5ZNVdsTkxvLV9uT2FkMW9zaGRjbmktZ3VzNUV2enNQc1ZXeHRRYzFnR3pfblo2MXEzUFVhTVlMRjF4RnFqekY3cVlMOXJ0dUFHMXlfbWdUdVhaVEVPYmEtdXJBZlE3NzF2ZkJ4Nkh0eXdjQnFMMUpjMDZubnlIYUR0ako?oc=5",
-      "published_at": "2026-12-25T08:32:00+00:00"
     },
     {
       "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
@@ -2168,12 +1958,6 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
       "published_at": "2026-12-24T12:53:50+00:00"
-    },
-    {
-      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tblZTVmFpd0UtOVU2MDFYV21GbzNNY1BDdHNabXpvZXNtTXQ4aG1hSlVLMm01eWRjb1Y4eVhtOGxmcFBxSzFqRW8zTVBiajAyXzE2R2x0cnNNeFE?oc=5",
-      "published_at": "2026-12-24T12:46:02+00:00"
     },
     {
       "title": "US plans $45 billion in LNG sales to Europe over next 13 years, FT says",
@@ -2308,6 +2092,12 @@
       "published_at": "2026-12-23T19:37:31+00:00"
     },
     {
+      "title": "A Beirut Christmas tree was torched as Hezbollah supporters block roads",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeVBqb3ZnMm5LRGFENzh5cXU1dDBxN2hWblVTNS1RM1Rwcm9CWXc3SktMV0Iydk9nNkRFemFkRHRRNjF6a09WSmJNMEpaUk5CbnY5SWU4eElQVnZIZEcwaTBWendIY19Mbnp1d2UyTlpTRlRQeUJLNnQ2cVpMdlNXQUM2a0loMEJVejJEbnpDRnRXdzlqRjFvbnJwS0h2YjlQdmd0RnpScDQtQW9FaHhXTC1odXVSdm8?oc=5",
+      "published_at": "2026-12-23T19:23:00+00:00"
+    },
+    {
       "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
@@ -2410,10 +2200,22 @@
       "published_at": "2026-12-23T12:16:56+00:00"
     },
     {
+      "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeTNwWkFpYnhubTJ2bEUxSVZxdVoyNjE4NGhiQy1LdFpRT3VHYm5wQk1VUXcxbUpCMFNSNnMwSEtvdDdrdkRFdE1RWDFOLU5LZVZaa0lxTTRNLW16dDJEYzZyVm1IY25CRllnMnFYRjZtMlg4ang1aG52LVpBNEt1OHk3Yy1IWWtmZXF3Vks2OEM1R05wSTJxNEhkYm9UNjhWRUxRVXloT1VKa0RnQ0hHYtIBtgFBVV95cUxOTnFaMXowOVk1YjFwTXVqU09QSFFqOEIzSUViNEdTOG9yYXk5Unk2OHhNZWZKTk13YzNXSldKdWNlNXJoVUNBSDdkM2J2dE1IX19NVXpkYWVtMW54Tkp0WWhUcGQ2MmxqcWc4V0Vpb3FyMFVzUXgzS2lOZ1gtWkZWcVhHaXJJajE3UnljOFNiRzBqR1RrakViXzJEQjFxMk5TdXZjRjR2ZmdGQ09BRW5jbVR2ZXV4UQ?oc=5",
+      "published_at": "2026-12-23T11:09:31+00:00"
+    },
+    {
       "title": "Switzerland's Basel quarantines dozens after measles outbreak",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbnJSX3Z1b3hKWnhTYlNBVkpUMnJpb0w1a3YtR2xyWS0tTmlrWlp1dlBYSHpuMjVJdndLVUY4eEVXVmpZcW9GQzVkSmpyYzRoLTRfLXlsYlA0b2FzTWZ6bzV2THZpZGNnaVNOUE5jYTFsMnpTLVljek9QdlE3WkxrVHhVTEoxcktDQ25jSUNZNU1LbzhLcF94a1c5R2hyZU03WFhzeGNGRVlMVFVvWU11XzdfdzFTYWVGWTNkVDFqdEgtYjc4LThWdTdRY0w?oc=5",
       "published_at": "2026-12-23T10:37:39+00:00"
+    },
+    {
+      "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+      "published_at": "2026-12-23T09:06:00+00:00"
     },
     {
       "title": "Kenya Declares Itself Ebola-Free After 42 Days of No Infections",
@@ -2498,6 +2300,12 @@
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMjV3c2RxZVdVcmpaRFNjcHpWZXlERTdTME84V3VsNFB2Q1VTYkY2NTg5QzZCMzVfU1pmbjZGTHBid1B0dFZtLVE4d0FsbnNtZnFLelRhVC1jSldvUFVLSTBVa3BTbW1QZGtfZVBPYUhnVnU4SmNhVDF5Y043c2huRHpZbnVhVG12RHVN?oc=5",
       "published_at": "2026-12-22T22:14:39+00:00"
+    },
+    {
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NT0JGOGQwWk9vWVk4S3RWNmJnempiUFFNOXVjdkpEWTBGdU04c0l1Q1pkZHFnY2pZWmI2Wnc1TlNBR1ZsS3JXXzZJeG96bUJJV0tERXJTaE5JRlU?oc=5",
+      "published_at": "2026-12-22T21:32:03+00:00"
     },
     {
       "title": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
@@ -3790,6 +3598,12 @@
       "published_at": "2026-12-14T18:55:00+00:00"
     },
     {
+      "title": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTEZxcS0yaE4wN0FGZ3d0YWxHYnU1c2pGWjlWVzJkLWxhZWQxNlduVC1RZEJCSnZMWG42OW05b09DaXNQaU5rdXZhZTlGZDZTcWFUanE1WHM5Ymh5X2Z1aGJ4RE02OXlIc1FvM0Z2U0VheHY2dk94aklpNFpCVnFHa2FMeWZoUWhjamhyNUktUjVnLS13eHVhWFhQNE1CdTk4RFYwdHViTElSQzc4X0xCU3c3WVkwQ3prUG1MclpwUDNSdFdkRVE?oc=5",
+      "published_at": "2026-12-14T18:50:27+00:00"
+    },
+    {
       "title": "British leader says Russia was behind a cyberattack on the UK energy sector in June",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ29KTEJ0VVRGM3FySUdGTWczYzZaN1UwVjdUYUl3Z3RCNk1HLVR1ZzBkZ3JmdWlPMGhfNzJYLWJCZ3c4ZDE0R3pVZkd6SWZjTmpmZU9Xc0VfXzBTem52N0VvSWhOM1RxcWM4b2lDbDdNQ2kzbXMyMWJQNzJna0JfclRtamFfWkk4UTBvOFRRUQ?oc=5",
@@ -4718,41 +4532,107 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY2dfWm9QdFh1aU1YZHFuYzhYaS1yYmxnVWNEc1pfNGR6eDFUR2R6OHFzeUxlaVphZ2RtYm9VdVdpUldnLTFiU0Y3QWxKVHUyTXBMZ1ZhdU1EV3EzNGd1MjhJUG5sYnVSOFdpa1dzd3lHc21ONUwwZFhrNWRLLWhiWVpIN0hRVUlYZHRFMEkyVXBfMFo5?oc=5",
       "published_at": "2026-12-07T20:40:13+00:00"
-    },
-    {
-      "title": "Tesla and SpaceX call off potentially biggest merger ever after failing to agree on a price",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYTdyV29hZkd4dllIMVR5bEJ0XzNrNjFDNUVUTWJ4U21fb0txbk1DSF9qMW83ZnFKREtaZzZDd0dYSThUR1BpdWxURlRjb0huY1l2TDlia3M2ZjNJMXJxWjYzWndoMDlSLV9IaG1QVDdEOEFSaFI3OE14em9VdGd5T1dmQTByMjY5dVRmWGloUVNJLXYtb0Fn?oc=5",
-      "published_at": "2026-12-07T19:46:00+00:00"
-    },
-    {
-      "title": "Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRF9HRjIzN283ZDBySW1vQUVVcm9OUUd1SVIyaTNhTGxCR2haQnliQmhBb01OTlpKaXBfN3VTMTlqcENZTF8zS1EwQVNZLUxWYVBlaWJ3V1hBTDJ4LWprVWYxeHBXa2sxM3hQeEhQYXJNNHNUTFVQVEI0ZUNpSWF6U3g2ZWNtdDFhODQtYjAwWVhWSmFPWFVqNklwZHhyazg?oc=5",
-      "published_at": "2026-12-07T19:05:00+00:00"
-    },
-    {
-      "title": "Tesla, SpaceX end merger talks: mapping Musk's vast business empire",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMktteFJWcTgyODRtdHhyRFJaYTFSVWszUVNGNmI0U3BXN1Q0V01ZWWlFRXQ4czZPeVo5Z2EzSWNXTk5OMnplMW9idlVMaEhLdVQyRXpMYUs0ME5vNlk2eC1VYWpUalVkV0tkMEphYU1jN2tVY2lXT0dSWDdOTDhOZ2s5Rkh4cjczRzFqWGNvTUJGT0VHbjVWTEY2NjBzNUF5a2Rsck5NSGkxaVVicW83c1paQnNsMUJvc015ck4zSUdUajFBd3l1X2lB?oc=5",
-      "published_at": "2026-12-07T18:22:46+00:00"
-    },
-    {
-      "title": "Iran says four oil tankers hit mines, caught fire in Strait of Hormuz",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMTF4Wm9JVnVjMWJ4c3VBWm5UMzduMVpPMUkzRnZsVVRSbHlTTmg2S191cUJ1cXhSWnRXdGlscWxreFluMG1OSnRzWmtuaERRVUJkMzdsRGhCNm9mcjQ5dG9xX09ldGlfLWxfTjIwMlVvT1h5RHl0Zm83cXdoM1ZjTzBHdWpWRjNKbXIwRmtBcV9fMUVwYUhlLWhUdTVVSTY2ZS1DbWtmSQ?oc=5",
-      "published_at": "2026-12-07T18:09:03+00:00"
     }
   ],
   "context_checks": {
     "2bdcf5dcc773": {
       "version": 4,
       "query": "boko haram chad",
-      "at": "2026-12-27T02:52:20.719487+00:00",
+      "at": "2026-12-27T08:45:24.300945+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "13beed04ca3f": {
+      "version": 4,
+      "query": "ebola outbreak toll",
+      "at": "2026-12-27T08:45:24.300945+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "6dc509ddcacc": {
+      "version": 4,
+      "query": "brazil christmas fire",
+      "at": "2026-12-27T08:45:24.300945+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "23eb0ea13be0": {
+      "version": 4,
+      "query": "finnish russian downed",
+      "at": "2026-12-27T08:45:24.300945+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "016fb531d9b3": {
+      "version": 4,
+      "query": "south korea ai safety",
+      "at": "2026-12-27T08:45:24.300945+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "c4b0105c3039": {
+      "version": 4,
+      "query": "congo kinshasa flood",
+      "at": "2026-12-27T08:45:24.300945+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "7642a0676ea7": {
+      "version": 4,
+      "query": "iran us blockade",
+      "at": "2026-12-27T08:45:24.300945+00:00",
+      "stage": 0,
+      "matched": true,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "2f804d7cd436": {
+      "version": 4,
+      "query": "bangladesh chinese moves",
+      "at": "2026-12-27T08:45:24.300945+00:00",
       "stage": 2,
       "matched": false,
       "exhausted": false,
       "searched_days": 180
+    },
+    "d8700b4fc896": {
+      "version": 4,
+      "query": "hezbollah israeli military strike",
+      "at": "2026-12-27T08:45:24.300945+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "883458cab814": {
+      "version": 4,
+      "query": "india human space",
+      "at": "2026-12-27T08:45:24.300945+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "d77bf9c8eb3b": {
+      "version": 4,
+      "query": "serbia election votes",
+      "at": "2026-12-27T08:45:24.300945+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
     },
     "f6810d7af1a3": {
       "version": 4,
@@ -4771,15 +4651,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "13beed04ca3f": {
-      "version": 4,
-      "query": "ebola outbreak toll",
-      "at": "2026-12-27T02:52:20.719487+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
     },
     "edb9003868df": {
       "version": 4,
@@ -4834,15 +4705,6 @@
       "matched": true,
       "exhausted": false,
       "searched_days": 30
-    },
-    "6dc509ddcacc": {
-      "version": 4,
-      "query": "brazilian fire retirement",
-      "at": "2026-12-26T23:37:17.180621+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
     },
     "9b201ed1b2e1": {
       "version": 4,
@@ -5015,37 +4877,10 @@
       "exhausted": false,
       "searched_days": 180
     },
-    "23eb0ea13be0": {
-      "version": 4,
-      "query": "finnish russian downed",
-      "at": "2026-12-26T08:33:24.286922+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "016fb531d9b3": {
-      "version": 4,
-      "query": "south korea ai safety",
-      "at": "2026-12-26T08:33:24.286922+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
     "63a45e8d2156": {
       "version": 4,
       "query": "all asansol explosion",
       "at": "2026-12-26T08:33:24.286922+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "c4b0105c3039": {
-      "version": 4,
-      "query": "dr congo kinshasa",
-      "at": "2026-12-26T07:49:32.968109+00:00",
       "stage": 3,
       "matched": false,
       "exhausted": true,
@@ -5081,15 +4916,6 @@
     "e2c0c89bb863": {
       "version": 4,
       "query": "ecuador landslides triggered",
-      "at": "2026-12-26T07:49:32.968109+00:00",
-      "stage": 0,
-      "matched": true,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "7642a0676ea7": {
-      "version": 4,
-      "query": "iran us blockade",
       "at": "2026-12-26T07:49:32.968109+00:00",
       "stage": 0,
       "matched": true,
@@ -5199,15 +5025,6 @@
       "version": 4,
       "query": "peru landslide toll",
       "at": "2026-12-25T08:55:38.371985+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "2f804d7cd436": {
-      "version": 4,
-      "query": "bangladesh chinese moves",
-      "at": "2026-12-25T07:12:21.480198+00:00",
       "stage": 1,
       "matched": false,
       "exhausted": false,
@@ -9217,33 +9034,6 @@
       "matched": true,
       "exhausted": false,
       "searched_days": 30
-    },
-    "48617425c19b": {
-      "version": 4,
-      "query": "ralston toyota camry crash",
-      "at": "2026-12-05T09:07:09.866089+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "28028b47cfd8": {
-      "version": 4,
-      "query": "violent indonesia papua protest",
-      "at": "2026-12-05T09:07:09.866089+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "9ab7ac65e8c1": {
-      "version": 4,
-      "query": "indonesian papua police",
-      "at": "2026-12-05T07:17:15.020429+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
     }
   }
 }
