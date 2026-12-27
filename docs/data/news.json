@@ -1,7 +1,69 @@
 {
-  "generated_at": "2026-12-27T08:45:24.300945+00:00",
+  "generated_at": "2026-12-27T10:06:26.398556+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
+    {
+      "id": "3b966e437a27",
+      "title": "Congo’s fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response",
+      "summary": "Congo’s fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response AP News",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 68.8,
+      "published_at": "2026-12-27T06:39:59+00:00",
+      "source_count": 3,
+      "reasons": [
+        "high-impact event",
+        "record institutional or health trend",
+        "3 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN29wWm4wN3dkb0pIb3EzdzRXNHlJX2NvVEdKOTV2QkRGRFRUbTVacGlTNXVWUS05bmZZQ2MxYTU3ajhFemRQN2RvOVB5eDgwdjRoVEs3WlFJdkM4YS16dUp0dGU4X0hjbGlJSURRaXJZZk5vREYxQ0dSbzdlbXBiTVUyV1pXZ2M?oc=5",
+          "published_at": "2026-12-26T10:58:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVjRUVm82a3ZSbFotTDBFRl96REpHeER2TmNRaFBtc2I3dndjSnM1RldQYzE4QWNNSzBRcmdwemkzYjRYVUV4b2dSS0xQSnJ3RC1SMDFFLVVGaUJuTkc1UnQyeXYxY1RrUjVlNXNYZERfYTdCYUFaQ3hmNEhyeEt6dWJEeVNfMk1BRERwU3QtYzBHQTk3a1l0V0FjUGE3U0tsUy1IMWd6NVVWNFR1d0tKR0QxUFBGa3FPMF9MUmNCbmJ0ajBuZ3dFQVNadw?oc=5",
+          "published_at": "2026-12-26T09:34:06+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTF80bGljSnJMOS1WVi1vNi1aa0dWQkpsTFhCZ2FQUlZfMWJyM3BxU0pnblZldXlvbExwdTBvcWVodHdSSjJHTGRtSjNGRkdNSnBtWUNRMEJXamJsalhrUGh4SFBTQlRrcnY4UVdqMjFWY0tYaWJpVmxBT3d4S3ZwOHhGYjhkeEtzVUVYanRB0gGTAUFVX3lxTFBVdUFxVkhnVHhKcVc4cVhZRlMtaW15dlB3ejdCMVFCY0dkUUN5amM3T1dDVXpEZVpGZjZySHM4RVgya2VleTFReGZuVmhRSmFmOHNHTS1URE8xWVJiQjE4Zm5SY2RMVkp3elIyemlaSU9xMkNJUnBKa2VtSFNmT0dBanRVdENFRVRVSmdCZDVsbGZWVQ?oc=5",
+          "published_at": "2026-12-26T11:39:20+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN29wWm4wN3dkb0pIb3EzdzRXNHlJX2NvVEdKOTV2QkRGRFRUbTVacGlTNXVWUS05bmZZQ2MxYTU3ajhFemRQN2RvOVB5eDgwdjRoVEs3WlFJdkM4YS16dUp0dGU4X0hjbGlJSURRaXJZZk5vREYxQ0dSbzdlbXBiTVUyV1pXZ2M?oc=5",
+      "first_reported_at": "2026-12-27T06:39:59+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-27T10:06:26.398556+00:00",
+          "source_count": 3
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Ebola outbreak in Congo tops 13,000 confirmed cases",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONWY0YzVUWnZDUTlrM3R2QVAyZU8xaUp0c0ZqYWNkWUVhT24wSE1RQlJncHJwaEtRSEVpMUZFRmU4NXBLa1VKOVktY0dHWFNhVjZjYTZ3X3IxQnd5VWI2YTE4UkhkcjFEaHhMa0xiMDBYQ0RyTTRrbFFaRWo0bk5aOTFMTWFHbld1QUdTVWFsdFZjcURINUE?oc=5",
+            "published_at": "2026-12-11T08:00:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-11T08:00:00+00:00",
+        "search_query": "congo ebola outbreak",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
+      }
+    },
     {
       "id": "c4b0105c3039",
       "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
@@ -41,7 +103,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdC1OZUVfUks3c29DMUkyR2MzNnItazJzbHA1cVg1VUdTUXBpRU9MSWUteDRDa3dJQjdkYmJKdFVPS3lITzRVN3FDZFY4T0NzNjFHREhSRXlOWWczcE1Eb2VIS0lwVjdmSUg5ZEtDeFl4NE5JTnhyTWpYdFpYeERLSUtaTngxZVZwVUtj?oc=5",
       "first_reported_at": "2026-12-24T18:47:00+00:00",
       "update_count": 4,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-26T22:46:26.666275+00:00",
@@ -62,6 +124,10 @@
         {
           "at": "2026-12-27T08:45:24.300945+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-27T10:06:26.398556+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -69,7 +135,7 @@
         "coverage_from": null,
         "search_query": "congo kinshasa flood",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -120,6 +186,10 @@
         {
           "at": "2026-12-27T08:45:24.300945+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-27T10:06:26.398556+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -162,6 +232,10 @@
         {
           "at": "2026-12-27T08:45:24.300945+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-27T10:06:26.398556+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -169,7 +243,7 @@
         "coverage_from": null,
         "search_query": "bangladesh chinese moves",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -220,6 +294,10 @@
         {
           "at": "2026-12-27T08:45:24.300945+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-27T10:06:26.398556+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -228,136 +306,6 @@
         "search_query": "south korea ai safety",
         "search_days": 730,
         "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "13beed04ca3f",
-      "title": "Ebola death toll tops 7,000 in record outbreak, government data shows",
-      "summary": "Ebola death toll tops 7,000 in record outbreak, government data shows France 24",
-      "image": "",
-      "category": "Europe/UK",
-      "importance": "Major",
-      "background_only": false,
-      "score": 51.7,
-      "published_at": "2026-12-27T06:39:59+00:00",
-      "source_count": 5,
-      "reasons": [
-        "high-impact event",
-        "record institutional or health trend",
-        "3 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "Around Prague",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS2JialBCeWZmMjBEYWZBQ2pkWXhfR3Z1RFAxRmNmaV9oUGNKLUQySnFTdjRIeEFBLVBqY1hoMVNpbDk1aU1Ta0Q2QmtfcmdRUkZwZnlsYXhuc3JOVno5bFkwc3cwOTZ3ZHlJNS1NYkhNUWVaQVlnY0hrS281RzczSmllSlhPcUdqdjltbXk5aGNZWVlTOFdoWWRnVFRUZFYtS0p3LVBwblJ1TEk?oc=5",
-          "published_at": "2026-12-26T12:24:09+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "France 24",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNlBWRk9ZREZ2czdsdDNWNXh5VGplZFZkUW10c1JucWd0V2xGY3psOUczZlY1NkxWMng4c0NCQWxWWEdRT1Q0R2s0Rk9QRGRGOUVjbE1IWFgtTnVSX3ZnUnZ2dm5jSE03dVZVdjV2VXRwVG1scUJkN1FnOHlQMUM2T2ljZDVGZmI2QU43QzdmMFB4ampLbXdYbTdYZ2g0c2dCaElwRmJkQ2tVSzgxWi1XRVV3?oc=5",
-          "published_at": "2026-12-26T10:12:49+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN29wWm4wN3dkb0pIb3EzdzRXNHlJX2NvVEdKOTV2QkRGRFRUbTVacGlTNXVWUS05bmZZQ2MxYTU3ajhFemRQN2RvOVB5eDgwdjRoVEs3WlFJdkM4YS16dUp0dGU4X0hjbGlJSURRaXJZZk5vREYxQ0dSbzdlbXBiTVUyV1pXZ2M?oc=5",
-          "published_at": "2026-12-26T10:58:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVjRUVm82a3ZSbFotTDBFRl96REpHeER2TmNRaFBtc2I3dndjSnM1RldQYzE4QWNNSzBRcmdwemkzYjRYVUV4b2dSS0xQSnJ3RC1SMDFFLVVGaUJuTkc1UnQyeXYxY1RrUjVlNXNYZERfYTdCYUFaQ3hmNEhyeEt6dWJEeVNfMk1BRERwU3QtYzBHQTk3a1l0V0FjUGE3U0tsUy1IMWd6NVVWNFR1d0tKR0QxUFBGa3FPMF9MUmNCbmJ0ajBuZ3dFQVNadw?oc=5",
-          "published_at": "2026-12-26T09:34:06+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTF80bGljSnJMOS1WVi1vNi1aa0dWQkpsTFhCZ2FQUlZfMWJyM3BxU0pnblZldXlvbExwdTBvcWVodHdSSjJHTGRtSjNGRkdNSnBtWUNRMEJXamJsalhrUGh4SFBTQlRrcnY4UVdqMjFWY0tYaWJpVmxBT3d4S3ZwOHhGYjhkeEtzVUVYanRB0gGTAUFVX3lxTFBVdUFxVkhnVHhKcVc4cVhZRlMtaW15dlB3ejdCMVFCY0dkUUN5amM3T1dDVXpEZVpGZjZySHM4RVgya2VleTFReGZuVmhRSmFmOHNHTS1URE8xWVJiQjE4Zm5SY2RMVkp3elIyemlaSU9xMkNJUnBKa2VtSFNmT0dBanRVdENFRVRVSmdCZDVsbGZWVQ?oc=5",
-          "published_at": "2026-12-26T11:39:20+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNlBWRk9ZREZ2czdsdDNWNXh5VGplZFZkUW10c1JucWd0V2xGY3psOUczZlY1NkxWMng4c0NCQWxWWEdRT1Q0R2s0Rk9QRGRGOUVjbE1IWFgtTnVSX3ZnUnZ2dm5jSE03dVZVdjV2VXRwVG1scUJkN1FnOHlQMUM2T2ljZDVGZmI2QU43QzdmMFB4ampLbXdYbTdYZ2g0c2dCaElwRmJkQ2tVSzgxWi1XRVV3?oc=5",
-      "first_reported_at": "2026-12-26T23:23:24+00:00",
-      "update_count": 1,
-      "updated": true,
-      "coverage_history": [
-        {
-          "at": "2026-12-27T02:05:54.209947+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-12-27T02:52:20.719487+00:00",
-          "source_count": 5
-        },
-        {
-          "at": "2026-12-27T08:45:24.300945+00:00",
-          "source_count": 5
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "ebola outbreak toll",
-        "search_days": 730,
-        "searched_days": 365,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "d8700b4fc896",
-      "title": "Hezbollah's top military commander killed in Israeli air strike",
-      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a24/live/58f0f0b0-01cf-11f2-857b-116d6e26972c.jpg",
-      "category": "Middle East",
-      "importance": "Major",
-      "background_only": false,
-      "score": 50.3,
-      "published_at": "2026-12-27T06:48:17+00:00",
-      "source_count": 3,
-      "reasons": [
-        "high-impact event",
-        "3 trusted sources",
-        "rapid cross-source coverage"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
-          "published_at": "2026-12-27T06:09:21+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-27T06:48:17+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Axios",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wZXJtaDdzeE1aLXJ2TTBxOWEwbU1iV0ZnMW15NS0xdzhQOGYweXBJNHp2a3l5WkVvNXpKY3NTN1BZSlJhT1dhaGxFQzZSQk5vSC1KbTdTaVF3Z2gtZGNmTzlvenlITk13TTc5akh1bWNXdjBpMEE?oc=5",
-          "published_at": "2026-12-27T04:09:36+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "first_reported_at": "2026-12-27T06:48:17+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-27T08:45:24.300945+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "hezbollah israeli military strike",
-        "search_days": 730,
-        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -415,6 +363,10 @@
         {
           "at": "2026-12-27T08:45:24.300945+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-27T10:06:26.398556+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -422,7 +374,7 @@
         "coverage_from": null,
         "search_query": "boko haram chad",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -464,6 +416,10 @@
         {
           "at": "2026-12-27T08:45:24.300945+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-27T10:06:26.398556+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -485,6 +441,55 @@
         "search_query": "russia kyiv christmas",
         "search_days": 730,
         "searched_days": 180,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "ab0962f3dc83",
+      "title": "At least 17 dead in Ecuador after El Nino-linked floods and landslides",
+      "summary": "At least 17 dead in Ecuador after El Nino-linked floods and landslides Al Jazeera",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 47.9,
+      "published_at": "2026-12-26T03:35:37+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "reported fatalities"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY3dkMjAtdjFjZ2RDRVJkNEZFb1FXX1VHY1FURXJYNHAwSGxtV2o2TVk2clJUZDcteFBsMGp0QkFXWTBnX2x4OFZRRUx1X0h2WGJFd2liQ2ZtSUFoMXRFejVqbnlybXFIZEpBYlc2R0VkY21OWTlYT3J2WUZaaTRUVjZKWUNLLVZiUXd0U2d5Y1AtQlVXa3pteEZhR2hIYkhFVjJKRTVB0gGrAUFVX3lxTE9EUFBIMDROTjExSEFVSE5lcnFZRERyb19sSXNJZVhubDdmTGs3WHg4UlBFUXAzaHRzSGtsLW5GS1RfWXMtU3NGQ0ZIV1hsUGkydGtJWTJxVXpTb0J3b2tlUDV1LTNpZFZGYUo4VHBLM2VJSkotR1NoTFNSdElrTl9keW9oYmgtWFUtV05hbU5zVXE4WG00VXZ0cTdqdTZNVEp2bVpOUE9EVXZ3SQ?oc=5",
+          "published_at": "2026-12-26T03:35:37+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY3dkMjAtdjFjZ2RDRVJkNEZFb1FXX1VHY1FURXJYNHAwSGxtV2o2TVk2clJUZDcteFBsMGp0QkFXWTBnX2x4OFZRRUx1X0h2WGJFd2liQ2ZtSUFoMXRFejVqbnlybXFIZEpBYlc2R0VkY21OWTlYT3J2WUZaaTRUVjZKWUNLLVZiUXd0U2d5Y1AtQlVXa3pteEZhR2hIYkhFVjJKRTVB0gGrAUFVX3lxTE9EUFBIMDROTjExSEFVSE5lcnFZRERyb19sSXNJZVhubDdmTGs3WHg4UlBFUXAzaHRzSGtsLW5GS1RfWXMtU3NGQ0ZIV1hsUGkydGtJWTJxVXpTb0J3b2tlUDV1LTNpZFZGYUo4VHBLM2VJSkotR1NoTFNSdElrTl9keW9oYmgtWFUtV05hbU5zVXE4WG00VXZ0cTdqdTZNVEp2bVpOUE9EVXZ3SQ?oc=5",
+      "first_reported_at": "2026-12-26T03:35:37+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-27T10:06:26.398556+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
+            "published_at": "2026-12-21T05:20:53+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-21T05:20:53+00:00",
+        "search_query": "ecuador el dead",
+        "search_days": 730,
+        "searched_days": 30,
         "search_status": "matched"
       }
     },
@@ -541,6 +546,10 @@
         },
         {
           "at": "2026-12-27T08:45:24.300945+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-27T10:06:26.398556+00:00",
           "source_count": 2
         }
       ],
@@ -602,6 +611,10 @@
         {
           "at": "2026-12-27T08:45:24.300945+00:00",
           "source_count": 4
+        },
+        {
+          "at": "2026-12-27T10:06:26.398556+00:00",
+          "source_count": 4
         }
       ],
       "context": {
@@ -650,6 +663,10 @@
         {
           "at": "2026-12-27T08:45:24.300945+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-27T10:06:26.398556+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -657,7 +674,7 @@
         "coverage_from": null,
         "search_query": "india human space",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -696,6 +713,10 @@
         {
           "at": "2026-12-27T08:45:24.300945+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-27T10:06:26.398556+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -733,7 +754,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdEhCWmZSQ1V3UmRDMV8yRG40V2RuQXAzZThVS3Z5OTFTdjNzMEpISW40Z20yT3hqZ1M1c05OUTZNTVpkV1Ywd2d1eGo2aWlvM3lhRHotNk1SRnZvU0VlUGNjNmQwNTYzM1RPVnVaTDUtYk1NZUVISmVKSDhaMzBPYnFSSWo1UDZ1Y29wd3NUSlNQMWtMZGF2eGZIQWxqN3Awb2c5YlR3WEsxQdIBrwFBVV95cUxOSFhfOVd3aXI3WW1pSnRJdkI1WUtpNzljTFFIWlhOODByS3BXZGFJbHFHSHlpdDh6eVZlZFJsdkNuWUw2NHNOR2VRUVZwV21UQUd5ZnYybWRjWTREVUdqRkZNRk9Pc0xVLWp2dG5Tb21paUlSQUpHbTIzZ3QxaEQ5WGc5dkJlODFxaGNoem9OUzBrNzVIMzJYSmdHN0pBYlpPOXdvLWU5bkdmcnFfWlVz?oc=5",
       "first_reported_at": "2026-12-25T00:57:16+00:00",
       "update_count": 1,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-27T02:52:20.719487+00:00",
@@ -741,6 +762,10 @@
         },
         {
           "at": "2026-12-27T08:45:24.300945+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-27T10:06:26.398556+00:00",
           "source_count": 1
         }
       ],
@@ -748,77 +773,6 @@
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "brooklyn york dead",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "f6810d7af1a3",
-      "title": "At least 21 people killed in crowd crush in northern Nigeria",
-      "summary": "At least 21 people killed in crowd crush in northern Nigeria BBC",
-      "image": "",
-      "category": "World",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 45.0,
-      "published_at": "2026-12-26T21:27:11+00:00",
-      "source_count": 3,
-      "reasons": [
-        "reported fatalities",
-        "3 trusted sources",
-        "broad recent coverage"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm5ScldKSHRnRzVaLUZRV2MyQ2xXcHlMa2k5Y3p5YjE0TTg3UHVCcktzZm05SGNDX3lfVmZSYTExV2FKMkN3clJTcFBwZ0xJUTRBck40cGlqWHF6NVpQcDQ1M1RkOGRhaGlSQTNST3NxelRiSkJGX25SNXNzMjZHOW5zdVcxRGY4cUdVSUNyNG16MG5semQxVUUyMldnNzdGSl9peElVdVZ3WGZkV05iX01UbEQzd1E?oc=5",
-          "published_at": "2026-12-26T21:27:11+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaXJYUWxGeWhzRHVGNm5fVXVNVDdnZkdnR21kSmhjdmNCNFN3NHBQa09MZWVIaW56OEVCbUZlZDVkSW15SkVRQ184NVBDSjRNZWhjR185cnJnQWxBblQ5dmg5X0VwVU51MkQtVk5tek1BN3RRSGFrMVNRQWd5b3VQU05Md24yZUU1dV9BN0RObjBYd1RISGNhSg?oc=5",
-          "published_at": "2026-12-26T19:08:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpU2F1ZkJ3bmNab29Xa3Jib2h5czdKMDJtcUFtUEJVTGY5T0dEcE5PQ0VuMlhydFladEMzUU53WThFa0cxY2ZlUnl6SlVjMVprQXg4SXkxem12V2c?oc=5",
-          "published_at": "2026-12-26T20:45:16+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpU2F1ZkJ3bmNab29Xa3Jib2h5czdKMDJtcUFtUEJVTGY5T0dEcE5PQ0VuMlhydFladEMzUU53WThFa0cxY2ZlUnl6SlVjMVprQXg4SXkxem12V2c?oc=5",
-      "first_reported_at": "2026-12-26T21:27:11+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-26T22:46:26.666275+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-26T23:37:17.180621+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-27T02:05:54.209947+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-27T02:52:20.719487+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-27T08:45:24.300945+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "nigeria crowd crush",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -871,6 +825,10 @@
         {
           "at": "2026-12-27T08:45:24.300945+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-27T10:06:26.398556+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -920,6 +878,86 @@
       }
     },
     {
+      "id": "f6810d7af1a3",
+      "title": "At least 21 people killed in crowd crush in northern Nigeria",
+      "summary": "At least 21 people killed in crowd crush in northern Nigeria BBC",
+      "image": "",
+      "category": "World",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 43.0,
+      "published_at": "2026-12-27T08:36:45+00:00",
+      "source_count": 4,
+      "reasons": [
+        "reported fatalities",
+        "4 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm5ScldKSHRnRzVaLUZRV2MyQ2xXcHlMa2k5Y3p5YjE0TTg3UHVCcktzZm05SGNDX3lfVmZSYTExV2FKMkN3clJTcFBwZ0xJUTRBck40cGlqWHF6NVpQcDQ1M1RkOGRhaGlSQTNST3NxelRiSkJGX25SNXNzMjZHOW5zdVcxRGY4cUdVSUNyNG16MG5semQxVUUyMldnNzdGSl9peElVdVZ3WGZkV05iX01UbEQzd1E?oc=5",
+          "published_at": "2026-12-26T21:27:11+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaXJYUWxGeWhzRHVGNm5fVXVNVDdnZkdnR21kSmhjdmNCNFN3NHBQa09MZWVIaW56OEVCbUZlZDVkSW15SkVRQ184NVBDSjRNZWhjR185cnJnQWxBblQ5dmg5X0VwVU51MkQtVk5tek1BN3RRSGFrMVNRQWd5b3VQU05Md24yZUU1dV9BN0RObjBYd1RISGNhSg?oc=5",
+          "published_at": "2026-12-26T19:08:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpU2F1ZkJ3bmNab29Xa3Jib2h5czdKMDJtcUFtUEJVTGY5T0dEcE5PQ0VuMlhydFladEMzUU53WThFa0cxY2ZlUnl6SlVjMVprQXg4SXkxem12V2c?oc=5",
+          "published_at": "2026-12-26T20:45:16+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
+          "published_at": "2026-12-27T08:36:45+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpU2F1ZkJ3bmNab29Xa3Jib2h5czdKMDJtcUFtUEJVTGY5T0dEcE5PQ0VuMlhydFladEMzUU53WThFa0cxY2ZlUnl6SlVjMVprQXg4SXkxem12V2c?oc=5",
+      "first_reported_at": "2026-12-26T21:27:11+00:00",
+      "update_count": 1,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-12-26T22:46:26.666275+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-26T23:37:17.180621+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-27T02:05:54.209947+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-27T02:52:20.719487+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-27T08:45:24.300945+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-27T10:06:26.398556+00:00",
+          "source_count": 4
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "nigeria crowd crush",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
       "id": "3db4fae2ad58",
       "title": "Israeli fire kills at least 10 people in Gaza, and other Mideast news",
       "summary": "Israeli fire kills at least 10 people in Gaza, and other Mideast news AP News",
@@ -965,6 +1003,10 @@
         {
           "at": "2026-12-27T08:45:24.300945+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-27T10:06:26.398556+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1008,7 +1050,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHpSUGhxeXVpRWNvVzNPT0VXSl85am8tcFl6SlRwdmh1anNZU3Via2U0LTAxMFRuODM1akJGY1dKN2huQVUxV0tfcGRzMm4zRUNFUXJkNllHT0VIUVZCd3cxNjB5aDlWQVNEWXBTX0pteHFGV1pBRDUtazRkc0pUMlI5YnpnUzljMTdkQmtMUEJaTUQ2TzRBekN2UUhFRWNiZG1xMGdYMUFsNXJCNTB1T29zWEFUbnM?oc=5",
       "first_reported_at": "2026-12-26T18:00:00+00:00",
       "update_count": 3,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-26T22:46:26.666275+00:00",
@@ -1029,6 +1071,10 @@
         {
           "at": "2026-12-27T08:45:24.300945+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-27T10:06:26.398556+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1036,7 +1082,7 @@
         "coverage_from": null,
         "search_query": "brazil christmas fire",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -1093,6 +1139,10 @@
         {
           "at": "2026-12-27T08:45:24.300945+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-27T10:06:26.398556+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1102,83 +1152,6 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
-      }
-    },
-    {
-      "id": "4ee35692d74f",
-      "title": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
-      "summary": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use AP News",
-      "image": "",
-      "category": "Europe/UK",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 39.8,
-      "published_at": "2026-12-24T12:52:12+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ29KbGtWV3R3SUR2Ym9qYWNmLXU2aDZtY3RXYlJ1cHhueDFvbDR5cS1IdGRJV2xHOG5sWlRaYVRnMS1Fb1lLT0lNSzhibk5wS0l2RkNLRlBlc3dJQU94UFEtWUNUbXpsY2FxZGo2Tk5PMVdnMUIzelFjend1WnNJZFl3Q3hoWXBVTWhvMm5vNW1uWnhNN3Z0X2VjeXlJR0hlQVdQYzNnOThBT1paYWhhaUxnSVpTTHpVVlZzU09ValpUbnc?oc=5",
-          "published_at": "2026-12-24T09:00:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC Technology",
-          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-24T12:52:12+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ29KbGtWV3R3SUR2Ym9qYWNmLXU2aDZtY3RXYlJ1cHhueDFvbDR5cS1IdGRJV2xHOG5sWlRaYVRnMS1Fb1lLT0lNSzhibk5wS0l2RkNLRlBlc3dJQU94UFEtWUNUbXpsY2FxZGo2Tk5PMVdnMUIzelFjend1WnNJZFl3Q3hoWXBVTWhvMm5vNW1uWnhNN3Z0X2VjeXlJR0hlQVdQYzNnOThBT1paYWhhaUxnSVpTTHpVVlZzU09ValpUbnc?oc=5",
-      "first_reported_at": "2026-12-24T12:52:12+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-26T22:46:26.666275+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-26T23:37:17.180621+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-27T02:05:54.209947+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-27T02:52:20.719487+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-27T08:45:24.300945+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5",
-            "published_at": "2026-12-23T16:06:00+00:00"
-          },
-          {
-            "title": "SpaceX Acknowledges Slowing Starlink Over Ukraine Drone Use",
-            "source": "Bloomberg.com",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS2FyQ0k4LWk3Z2RqRmlFZDRTek50SWZHUkVBYUZROUl2Z291Tmk1bHp2R2VheV9fZGFHWUF4bWd2NE5QcUZqZEVtZkVlQTltb2p5MG5xNkxPWG5zU3VYQjZPYjhXM25MdXNjMkdGWmhnaHB3ZWc4cE02Z3U2dDZoRzJBWnFxbWNLMUFTdzdaOVUzMUJ2Z3NkeWFPT0s5eVA5ekVja1p4YzRJV2d6MlE?oc=5",
-            "published_at": "2026-12-24T00:05:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-23T16:06:00+00:00",
-        "search_query": "spacex ukraine satellite",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "matched"
       }
     },
     {
@@ -1217,6 +1190,10 @@
       "coverage_history": [
         {
           "at": "2026-12-27T08:45:24.300945+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-27T10:06:26.398556+00:00",
           "source_count": 2
         }
       ],
@@ -1293,6 +1270,10 @@
         {
           "at": "2026-12-27T08:45:24.300945+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-27T10:06:26.398556+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1326,7 +1307,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 39.1,
-      "published_at": "2026-12-27T07:31:29+00:00",
+      "published_at": "2026-12-27T09:45:14+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -1348,11 +1329,15 @@
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5",
       "first_reported_at": "2026-12-27T07:31:29+00:00",
-      "update_count": 0,
-      "updated": false,
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-27T08:45:24.300945+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-27T10:06:26.398556+00:00",
           "source_count": 2
         }
       ],
@@ -1361,7 +1346,7 @@
         "coverage_from": null,
         "search_query": "serbia election votes",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -1382,7 +1367,7 @@
       ],
       "sources": [
         {
-          "name": "BBC World",
+          "name": "BBC Technology",
           "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-25T14:01:20+00:00",
           "paywalled": false
@@ -1417,6 +1402,10 @@
         },
         {
           "at": "2026-12-27T08:45:24.300945+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-27T10:06:26.398556+00:00",
           "source_count": 2
         }
       ],
@@ -1463,7 +1452,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 38.4,
-      "published_at": "2026-12-27T04:25:47+00:00",
+      "published_at": "2026-12-27T02:31:00+00:00",
       "source_count": 1,
       "reasons": [
         "high-impact event"
@@ -1479,7 +1468,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMjUtS3hrMmkzZVNaWWRjNUFuX3YtN0U0QUxpaTZJMzJ5Mlh3VVhXRDYwZzBEekE4RnFpN1pWZGYtN1lrNW1GQk9sVmFHTWNXbWpCS3NpV1Y3bVlrWExQaHNoTkhVRzBmSmpLVzFXY2tHUkR4a0p0RzNxRUZQQ01QeWdRNGNoT0pBSnV3UEJiajB2MjhxZnhGN2xVR01lYjMx?oc=5",
       "first_reported_at": "2026-12-26T22:25:00+00:00",
       "update_count": 2,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-26T22:46:26.666275+00:00",
@@ -1499,6 +1488,10 @@
         },
         {
           "at": "2026-12-27T08:45:24.300945+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-27T10:06:26.398556+00:00",
           "source_count": 1
         }
       ],
@@ -1534,6 +1527,12 @@
   "watchlist": [],
   "context_archive": [
     {
+      "title": "Ebola outbreak in Congo tops 13,000 confirmed cases",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONWY0YzVUWnZDUTlrM3R2QVAyZU8xaUp0c0ZqYWNkWUVhT24wSE1RQlJncHJwaEtRSEVpMUZFRmU4NXBLa1VKOVktY0dHWFNhVjZjYTZ3X3IxQnd5VWI2YTE4UkhkcjFEaHhMa0xiMDBYQ0RyTTRrbFFaRWo0bk5aOTFMTWFHbld1QUdTVWFsdFZjcURINUE?oc=5",
+      "published_at": "2026-12-11T08:00:00+00:00"
+    },
+    {
       "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJvMEpja2g1SHE0WEJ4akJpSXZsWW0zY0Z6T0RJc0FfcGtXNHVfaWZ6YV9VSUVJWHJxRlF3SmY2WXRyZ2Q5WjdPTVpUQlJldmV1S0pXanVyVVV3SkVJMUQ1cjVILXRBcjJ0bjE1RnBBSW15TEdNX1B5LUVqWTBHMVlQS3g3M2VrV05oeGw5YmZNSmJJbTQ1eXFWdXFUMktXWTdSczRNWHXSAa4BQVVfeXFMT1dWem1EeU0zVDd2eUFIQk9IeVFJQmpubndmNTBmbWtQZ2xwckJpcmpaaUN0U2ZwNzYxRG1CUTFLT0lkYXAyRk02S01GbkxwbFlrU2J1LUdIZnZ1aE80MG9YMXdWbTdYT0p2S3ZSb2toOUYxd0ZRaEZvQ2hNM2JWZzRReUQyOUIyNkdDdGVXV2I1OVVvNUdIZW9LTnNhaWVmbF9ZaWkwM0QxY3NHUEVn?oc=5",
@@ -1544,6 +1543,12 @@
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtUXRfYi1BUnA3NF9CZC1wNVZSbzhVQmVoUEtVNnlCMkQyU1ZITHhqMW1Lb0JfVEZEa2dacVpYMmtvQ00tcmxYZTcwbHBHWWJEc3BmU0pWX2U?oc=5",
       "published_at": "2026-12-26T09:00:25+00:00"
+    },
+    {
+      "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
+      "published_at": "2026-12-21T05:20:53+00:00"
     },
     {
       "title": "Altria, Japan Tobacco plan joint takeover bid for UK's Imperial Brands, Nikkei Asia reports",
@@ -1586,18 +1591,6 @@
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUEJIalBXdkdSVjNiZXY5US1rUUpKSVVmdFl6RGZqTHN1QVFUZC1CV196UW5FX2dyOUJfYnBQaF9hYjhQVE9ZS1lxcjFGZGxrS3dpeWZoODRnSG9NNUxSSGxqY1hkdU9hM0pPTkVfVzJxNmxIT1BWVVJ0dFpwbHpyZFIxR2tmZ01raVJ6d1FuYTl4aHhrd2pCaVQ5SGpwUC1YQVVkakpJQnJwOUZCdDRzSWd3?oc=5",
       "published_at": "2026-12-24T12:04:56+00:00"
-    },
-    {
-      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5",
-      "published_at": "2026-12-23T16:06:00+00:00"
-    },
-    {
-      "title": "SpaceX Acknowledges Slowing Starlink Over Ukraine Drone Use",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS2FyQ0k4LWk3Z2RqRmlFZDRTek50SWZHUkVBYUZROUl2Z291Tmk1bHp2R2VheV9fZGFHWUF4bWd2NE5QcUZqZEVtZkVlQTltb2p5MG5xNkxPWG5zU3VYQjZPYjhXM25MdXNjMkdGWmhnaHB3ZWc4cE02Z3U2dDZoRzJBWnFxbWNLMUFTdzdaOVUzMUJ2Z3NkeWFPT0s5eVA5ekVja1p4YzRJV2d6MlE?oc=5",
-      "published_at": "2026-12-24T00:05:00+00:00"
     },
     {
       "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
@@ -1829,7 +1822,7 @@
     },
     {
       "title": "China warns of global economic chaos over US chip law",
-      "source": "BBC World",
+      "source": "BBC Technology",
       "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-25T14:01:20+00:00"
     },
@@ -2056,6 +2049,12 @@
       "published_at": "2026-12-24T00:30:20+00:00"
     },
     {
+      "title": "SpaceX Acknowledges Slowing Starlink Over Ukraine Drone Use",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS2FyQ0k4LWk3Z2RqRmlFZDRTek50SWZHUkVBYUZROUl2Z291Tmk1bHp2R2VheV9fZGFHWUF4bWd2NE5QcUZqZEVtZkVlQTltb2p5MG5xNkxPWG5zU3VYQjZPYjhXM25MdXNjMkdGWmhnaHB3ZWc4cE02Z3U2dDZoRzJBWnFxbWNLMUFTdzdaOVUzMUJ2Z3NkeWFPT0s5eVA5ekVja1p4YzRJV2d6MlE?oc=5",
+      "published_at": "2026-12-24T00:05:00+00:00"
+    },
+    {
       "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDF5Um1lWmFIYVlpTFVIUVNZbk4tenduX2VFWnRxa1U1RklDcnZzeXF2aXFjbklaa1hyMmVfOE9tcGwyLVJyUU9ITkduSDN2R2xhajk3MGwtM0EwVXJZTEtnT3pLRm9pMzRveVZkckx6ZzFKU0JZQXpWUmV5N3B6eDBPVFpwWUx6bGN2ZkIwMU9INWl2Y2llMEFUN2EyVmVuYWp6MllDRFdxa0ROdHdTUDdjQnfSAboBQVVfeXFMTVB4cDlTX1JFeWV2S0U1VG16VDVyTTg4d25CSkdKdnEwZzJUX2RiTllFQ3RfS3NGTTRvbzZzQVlyRGpWMVdWcnhBUWNGQ1RqMENrVl9YLTg2MzF3MXNHNk9sdDY4cmVzSjJvSzN0Z1VmT0ZleEhQOEFqa0VxQVhPZGRIZV9yRHBxTTM4d3VmbXByczNQNFVLMmF1d0RXd3E1MEFOUEVVVVBWR3V4WkJWQzlQUTR1ZU9kVkV3?oc=5",
@@ -2132,6 +2131,12 @@
       "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjBEMGNubnEtOGFiNUZxY1JZRHI3WWpNU2FuN0JGZks3cGNnekxEZXJSbVFIdW1tWGNnc29uT0xOSkwxWGxCSmhjYXJWWnFOb1UzaGVTM3ROV0k2ZmYyVWd5RmpGU3BiWEpTTjRXVngwX0JhMW5reDV2OU1TS2w4ZG9qN2dkTDZTa2pGaThqcy1QSTd2aTdzOHpIcUJzMzBEUlRSU0pyLWNfNk1qYWgwdExXOA?oc=5",
       "published_at": "2026-12-23T16:16:59+00:00"
+    },
+    {
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5",
+      "published_at": "2026-12-23T16:06:00+00:00"
     },
     {
       "title": "Kenya declared Ebola-free after 42 days with no new infections",
@@ -2600,12 +2605,6 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMVROc0JkTk9STWdXSzh2cDQtZU8yUnN5dDQ2U0N6MzN2UFdIdS1VMFNGTFhER21nYWdGNzFTOFlqSkhGYzhMZW5YcTE1YTFKT0kybjU3dmZLbXYtbTR1RnpnT25zWU8xUzRzQ3h3OU92UTI3ek11NFEzcUVNc1pMUEhoZk5hbjN2d2otakY2aExGSXVmUExFMnhUZHVsQmdGX3fSAacBQVVfeXFMTXdkTWhsTlljUkd6dFRWSGc3bHVjdGI5ZWZZTjBYbWE4WVBqYTV2U05tVTNxZnBrUDIyMEszZ2Z3d2FOaW1xLXQtaFdvZUlseHRhbDJEZkUtUnZnbW1qb1hwRE1DRlBwbGlCZUJiWnJTRUdFNVJyTUpEaDdTTzlGSng0NUo1eDJDLW1JUlZHaEE0dG05WEtCS3FTTUhyZGdOQjB5OVZzekk?oc=5",
       "published_at": "2026-12-21T05:36:20+00:00"
-    },
-    {
-      "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
-      "published_at": "2026-12-21T05:20:53+00:00"
     },
     {
       "title": "Newshour | One killed after Hezbollah mass protest in central Beirut",
@@ -4030,12 +4029,6 @@
       "published_at": "2026-12-11T11:53:50+00:00"
     },
     {
-      "title": "Ebola outbreak in Congo tops 13,000 confirmed cases",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONWY0YzVUWnZDUTlrM3R2QVAyZU8xaUp0c0ZqYWNkWUVhT24wSE1RQlJncHJwaEtRSEVpMUZFRmU4NXBLa1VKOVktY0dHWFNhVjZjYTZ3X3IxQnd5VWI2YTE4UkhkcjFEaHhMa0xiMDBYQ0RyTTRrbFFaRWo0bk5aOTFMTWFHbld1QUdTVWFsdFZjcURINUE?oc=5",
-      "published_at": "2026-12-11T08:00:00+00:00"
-    },
-    {
       "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vSEFCdjRyNGVUQ0UyQ2EtZTBPTVNvWThiYXRaYWxadVN5STAtem1pT1M5MV81VmU5SnlLMVpNUVZ6S19LcEYybVZvWElHZDkwREZrVGJmSm9Qdnc?oc=5",
@@ -4538,11 +4531,65 @@
     "2bdcf5dcc773": {
       "version": 4,
       "query": "boko haram chad",
-      "at": "2026-12-27T08:45:24.300945+00:00",
+      "at": "2026-12-27T10:06:26.398556+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "6dc509ddcacc": {
+      "version": 4,
+      "query": "brazil christmas fire",
+      "at": "2026-12-27T10:06:26.398556+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "c4b0105c3039": {
+      "version": 4,
+      "query": "congo kinshasa flood",
+      "at": "2026-12-27T10:06:26.398556+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "2f804d7cd436": {
+      "version": 4,
+      "query": "bangladesh chinese moves",
+      "at": "2026-12-27T10:06:26.398556+00:00",
       "stage": 3,
       "matched": false,
       "exhausted": false,
       "searched_days": 365
+    },
+    "883458cab814": {
+      "version": 4,
+      "query": "india human space",
+      "at": "2026-12-27T10:06:26.398556+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "d77bf9c8eb3b": {
+      "version": 4,
+      "query": "serbia election votes",
+      "at": "2026-12-27T10:06:26.398556+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "ab0962f3dc83": {
+      "version": 4,
+      "query": "ecuador el dead",
+      "at": "2026-12-27T10:06:26.398556+00:00",
+      "stage": 0,
+      "matched": true,
+      "exhausted": false,
+      "searched_days": 30
     },
     "13beed04ca3f": {
       "version": 4,
@@ -4552,15 +4599,6 @@
       "matched": false,
       "exhausted": false,
       "searched_days": 365
-    },
-    "6dc509ddcacc": {
-      "version": 4,
-      "query": "brazil christmas fire",
-      "at": "2026-12-27T08:45:24.300945+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
     },
     "23eb0ea13be0": {
       "version": 4,
@@ -4580,15 +4618,6 @@
       "exhausted": true,
       "searched_days": 730
     },
-    "c4b0105c3039": {
-      "version": 4,
-      "query": "congo kinshasa flood",
-      "at": "2026-12-27T08:45:24.300945+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
     "7642a0676ea7": {
       "version": 4,
       "query": "iran us blockade",
@@ -4598,36 +4627,9 @@
       "exhausted": false,
       "searched_days": 30
     },
-    "2f804d7cd436": {
-      "version": 4,
-      "query": "bangladesh chinese moves",
-      "at": "2026-12-27T08:45:24.300945+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
-    },
     "d8700b4fc896": {
       "version": 4,
       "query": "hezbollah israeli military strike",
-      "at": "2026-12-27T08:45:24.300945+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "883458cab814": {
-      "version": 4,
-      "query": "india human space",
-      "at": "2026-12-27T08:45:24.300945+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "d77bf9c8eb3b": {
-      "version": 4,
-      "query": "serbia election votes",
       "at": "2026-12-27T08:45:24.300945+00:00",
       "stage": 1,
       "matched": false,
@@ -9025,15 +9027,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 7300
-    },
-    "69004fe3df6b": {
-      "version": 4,
-      "query": "iran us blockade military",
-      "at": "2026-12-05T10:02:00.569193+00:00",
-      "stage": 0,
-      "matched": true,
-      "exhausted": false,
-      "searched_days": 30
     }
   }
 }
