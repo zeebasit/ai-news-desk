@@ -1,7 +1,85 @@
 {
-  "generated_at": "2026-12-28T01:40:30.187028+00:00",
+  "generated_at": "2026-12-28T06:12:07.208904+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
+    {
+      "id": "d504e729079f",
+      "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+      "summary": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions AP News",
+      "image": "",
+      "category": "Europe/UK",
+      "importance": "Major",
+      "background_only": false,
+      "score": 66.2,
+      "published_at": "2026-12-28T02:20:01+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "significant accident with human impact",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQkJibGZyX0RCeWpXVHpmM2RhRmgzdnFTM0x1YmdrZWtFWGQ0aUhrM2xNbGdTNkNqZms0TkRqd18wdlVRaldwYlpMRDVReHVxQ05rb2lXaUEtTl9QdVU2RHhSRjFoY1JjZElFRFVLb3hqdWNrMXZXdmRWSlU1ZG4xbXpWWE5XREpGb3RGT1NpY0Vlb285M3RtUEVBMWNBR3FfQTZ2cW9PbEx3VzRBWVZrYTkxdlFtWEk0?oc=5",
+          "published_at": "2026-12-28T02:20:01+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5",
+          "published_at": "2026-12-27T16:13:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5",
+      "first_reported_at": "2026-12-27T13:27:00+00:00",
+      "update_count": 3,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-12-27T20:16:39.383408+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-27T21:25:04.567078+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-28T00:06:51.836727+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-28T01:40:30.187028+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-28T06:12:07.208904+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5",
+            "published_at": "2026-12-19T08:00:00+00:00"
+          },
+          {
+            "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+            "published_at": "2026-12-23T09:06:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-19T08:00:00+00:00",
+        "search_query": "russian ukraine european crash",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "matched"
+      }
+    },
     {
       "id": "3b966e437a27",
       "title": "Congo’s fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response",
@@ -10,26 +88,19 @@
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 68.8,
+      "score": 64.8,
       "published_at": "2026-12-27T18:39:36+00:00",
-      "source_count": 3,
+      "source_count": 2,
       "reasons": [
         "high-impact event",
         "record institutional or health trend",
-        "3 trusted sources",
-        "broad recent coverage"
+        "2 trusted sources"
       ],
       "sources": [
         {
           "name": "AP News",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN29wWm4wN3dkb0pIb3EzdzRXNHlJX2NvVEdKOTV2QkRGRFRUbTVacGlTNXVWUS05bmZZQ2MxYTU3ajhFemRQN2RvOVB5eDgwdjRoVEs3WlFJdkM4YS16dUp0dGU4X0hjbGlJSURRaXJZZk5vREYxQ0dSbzdlbXBiTVUyV1pXZ2M?oc=5",
           "published_at": "2026-12-26T10:58:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVjRUVm82a3ZSbFotTDBFRl96REpHeER2TmNRaFBtc2I3dndjSnM1RldQYzE4QWNNSzBRcmdwemkzYjRYVUV4b2dSS0xQSnJ3RC1SMDFFLVVGaUJuTkc1UnQyeXYxY1RrUjVlNXNYZERfYTdCYUFaQ3hmNEhyeEt6dWJEeVNfMk1BRERwU3QtYzBHQTk3a1l0V0FjUGE3U0tsUy1IMWd6NVVWNFR1d0tKR0QxUFBGa3FPMF9MUmNCbmJ0ajBuZ3dFQVNadw?oc=5",
-          "published_at": "2026-12-26T09:34:06+00:00",
           "paywalled": false
         },
         {
@@ -45,14 +116,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-27T15:47:20.407986+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-27T16:57:53.088727+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2026-12-27T20:16:39.383408+00:00",
           "source_count": 3
         },
@@ -67,6 +130,10 @@
         {
           "at": "2026-12-28T01:40:30.187028+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-28T06:12:07.208904+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -92,142 +159,77 @@
       }
     },
     {
-      "id": "f0591ca72ef4",
-      "title": "Serbia’s student movement says its candidate Radomir Saicic won the presidential election",
-      "summary": "Serbia’s student movement says its candidate Radomir Saicic won the presidential election AP News",
-      "image": "",
-      "category": "World",
+      "id": "3e6109940767",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+      "category": "Tech",
       "importance": "Major",
       "background_only": false,
-      "score": 54.0,
-      "published_at": "2026-12-28T00:53:00+00:00",
-      "source_count": 4,
+      "score": 53.5,
+      "published_at": "2026-12-28T04:52:41+00:00",
+      "source_count": 3,
       "reasons": [
         "high-impact event",
-        "4 trusted sources",
-        "rapid cross-source coverage",
-        "2 trusted sources"
+        "3 trusted sources",
+        "rapid cross-source coverage"
       ],
       "sources": [
         {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5",
-          "published_at": "2026-12-28T00:53:00+00:00",
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+          "published_at": "2026-12-28T03:53:17+00:00",
           "paywalled": false
         },
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTGdlV1p6SEpYNzQ1ZzkyaVpNczVnNGJBamNMR2dpRHhiYTcxNnlLcDdNUFBEc1JMdThjTF9lYjVvVUZ4bXJRXzRSWUR2ZXNjbElmVjgyVFJ4N19HQVh3UFAybk92Y2RBN1hyTGJNQ3NTa1ZJS3VyZE1tZDk2NXFVRGlxUUowVE1YeEpNRjBhb0hDUno4Y3c?oc=5",
-          "published_at": "2026-12-27T20:18:44+00:00",
-          "paywalled": false
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeDA4TGhRNGtXcEhCYjhaOEFOVUtTRXBjYTBqQk9UQlZzRjBjNWhFbjlrbWlPWDZob3NQU2tfUHlOMmgyNjZWUlczU29XclFkczNzcHAzT1V2T2hQQ1ZjejI5UmJjUkhLSGZYU05vVDhDNFpncHVZS3JKOEFnbFZtT2txS2xobTJQcU96Nm1iWEh3RlNPZVZ1VVB2TFpJZ1BCREV0S0FLUnZraG5URk5vNkZValpyUQ?oc=5",
+          "published_at": "2026-12-28T04:12:00+00:00",
+          "paywalled": true
         },
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-27T21:08:48+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWHJkOVpSNHVkUnJZWmNkakxLY0dwd1ExNnA1UDcyM2pEZHdkUFg0NnVyVUNHNXJmRGpiVHpEZFNoX0FNX25rWTJHSjZvTjV0enozZlJSRkl4bkNVV0JSbG1QNHNEWWhpYnBmd3hQUjNTNm9qWEw3SjI0NTVITFlYVlNNc092YmFYb2RXaENxdGdZRTN2d0lxRUkzRDhIeWI4dnZTRlhTS3BEQnBaYlRV0gG0AUFVX3lxTE8weklTVzJ0NUVQdnZsZEZNb2NNYXhkNTZiYllCcDRMcTlGNmlCT2tkOFhVb0ZEM3k0MllELWNjSmpJa0gzSGZmOUhCMmdYS1Q5WlBENzBXV1R6RkdYd2Vlb2FWTTNHY0Z6d2toNU04NTRCREs3OHB0NU9jdGtLbnNTT2JOWElyNk0tYTVmb2dkNnExM2tlMDU2bmZmMDB6d1RpclE4ZEhfNWdacHE4NndBdS1QVw?oc=5",
-          "published_at": "2026-12-28T00:21:57+00:00",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-28T04:52:41+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5",
-      "first_reported_at": "2026-12-27T21:02:00+00:00",
-      "update_count": 2,
-      "updated": true,
+      "lead_url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "first_reported_at": "2026-12-28T04:52:41+00:00",
+      "update_count": 0,
+      "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-27T21:25:04.567078+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-28T00:06:51.836727+00:00",
+          "at": "2026-12-28T06:12:07.208904+00:00",
           "source_count": 3
-        },
-        {
-          "at": "2026-12-28T01:40:30.187028+00:00",
-          "source_count": 4
         }
       ],
       "context": {
         "earlier_reporting": [
           {
-            "title": "Serbia's Saicic wins presidential vote",
+            "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
             "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXF0V0JjYld4V012UU9WWVpILWk4NS05R0FOaWhCaFd5ZmswMGh3amFHWFp5RTBIYWNZWkhVZWtmd3dpeFhvd25qN1VsVWcxa2NBVDBhZ0JJeXFJYjJCNndibE1jVXdwNW02cTNraW4tMUY2ZnZuRTZxN0FwZkgtOENzcFMycUczekRLTjBNcDBIdWUxNDNBNUFkT0oybXlIWEptU1ppMFYzbFh2eUxCSGN5SU94ejFXVVRR?oc=5",
-            "published_at": "2026-12-26T23:07:00+00:00"
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3hIQjZrMFhHVXZRN3JveWhFR2d0OGxwa01nTzQ1UTJWcndjdVYwbW13TC1MdzA1WDZJMzdXQ3Nub1pLYURNRU9xanFXVmNtLWU3U1o0T0tBenFucFNrUHpYM0pYTXNWYWRMMFRwVnFuRTdweHdHQklYTW1lNkloWmEyZFg4QUNIaGpxR1Y2WENyWk5tbDJGc1ZoeVRETWRnRWRqT3R1VmNIM0xFSDFQWS1VZ3FIeU9J?oc=5",
+            "published_at": "2026-12-22T23:33:00+00:00"
+          },
+          {
+            "title": "Trump says he will sign bill cracking down on chip exports",
+            "source": "Axios",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE82a3NSZXZ0YTcybEw2dGhDRXdxeHJUTGJzOWlCVzk1TU12ZkVLMEdpWDFkYlpfVWxFMEJpZnhURU5QNi00bGlLaXJVNGtrN25PRVlPNXFnWDZwa2h4cTd6VE83WTFaaGJkZE5iZDBPVFM4djB2a2FxRnBn?oc=5",
+            "published_at": "2026-12-24T18:32:38+00:00"
+          },
+          {
+            "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbmZKNGFPOWNSZ19ZMEFLZHozR00xNjF6dlBCR29DZkNWN1VHZmp4NWcwQ3YyTDNsSHFPWEE0bGxudVlRVWdJMFo0Y2wzTWVGRWJSdThJNjJVbkc0cDdHSUxBR2JFRHhld3J1WlRMeDQ3VzNpT1A1OGRFVlRuYnZXU2M1X3E0TzREcG9OeWpzaTNMMVFIM3UwcFhEcmUtQTNXOEpQWkswSXBneFhm0gGyAUFVX3lxTE5vLS1mU3J4Z3dKOG9TeUN5Ul8xS0RqNE5MVjh2YkpoNW00S1ZoUXFkcEFZamJqQmNjY1czNjZMa3pUenVabk9xbzkwTFkzWVV4QWkyYUNlS1prSENMb0gxOTB0VGZaOFJ3NHRxYU15V3RuTkpvbTY0RGx6OU9YY0NaZHplUW9meVlvSzZMWGZMMF9mY01OTFNlZm13QklFenJPQVhUc0lxeUZqdkgyZVc5ZGc?oc=5",
+            "published_at": "2026-12-25T09:03:34+00:00"
           }
         ],
-        "coverage_from": "2026-12-26T23:07:00+00:00",
-        "search_query": "serbia radomir saicic election",
+        "coverage_from": "2026-12-22T23:33:00+00:00",
+        "search_query": "trump ai he",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 30,
         "search_status": "matched"
-      }
-    },
-    {
-      "id": "016fb531d9b3",
-      "title": "South Korea’s AI Safety Institute tested 42 models, none before release, parliamentary report says",
-      "summary": "South Korea’s AI Safety Institute tested 42 models, none before release, parliamentary report says CASRAI",
-      "image": "",
-      "category": "Tech",
-      "importance": "Major",
-      "background_only": false,
-      "score": 52.7,
-      "published_at": "2026-12-25T04:01:54+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event",
-        "frontier AI safety development"
-      ],
-      "sources": [
-        {
-          "name": "CASRAI",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM3RvcldwdGxJSXhjNjZMVTVuSFNJUkJFSzgwVmVFd240WXh3bFhJenFpTTVxY2Mya3pnSFFMVjk0bE9aaDdBM2pvNWVMUDVpV3BIYUU4eHRhbFo5TjV6UWtHdlRRMEpWU3I4cno3NU5Id19CTWlGcFdFckNUM2w0aVdhdFNoWUtPZjBzRQ?oc=5",
-          "published_at": "2026-12-25T04:01:54+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM3RvcldwdGxJSXhjNjZMVTVuSFNJUkJFSzgwVmVFd240WXh3bFhJenFpTTVxY2Mya3pnSFFMVjk0bE9aaDdBM2pvNWVMUDVpV3BIYUU4eHRhbFo5TjV6UWtHdlRRMEpWU3I4cno3NU5Id19CTWlGcFdFckNUM2w0aVdhdFNoWUtPZjBzRQ?oc=5",
-      "first_reported_at": "2026-12-25T04:01:54+00:00",
-      "update_count": 2,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-27T15:47:20.407986+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-27T16:57:53.088727+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-27T20:16:39.383408+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-27T21:25:04.567078+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-28T00:06:51.836727+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-28T01:40:30.187028+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "south korea ai safety",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
       }
     },
     {
@@ -250,7 +252,7 @@
         {
           "name": "AP News",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5",
-          "published_at": "2026-12-26T17:32:20+00:00",
+          "published_at": "2026-12-26T16:18:00+00:00",
           "paywalled": false
         },
         {
@@ -272,14 +274,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-27T15:47:20.407986+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-27T16:57:53.088727+00:00",
-          "source_count": 4
-        },
-        {
           "at": "2026-12-27T20:16:39.383408+00:00",
           "source_count": 4
         },
@@ -294,6 +288,10 @@
         {
           "at": "2026-12-28T01:40:30.187028+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-28T06:12:07.208904+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -306,160 +304,76 @@
       }
     },
     {
-      "id": "2bdcf5dcc773",
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+      "id": "f0591ca72ef4",
+      "title": "Serbia’s student movement says its candidate Radomir Saicic won the presidential election",
+      "summary": "Serbia’s student movement says its candidate Radomir Saicic won the presidential election AP News",
+      "image": "",
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 50.7,
-      "published_at": "2026-12-26T15:19:58+00:00",
-      "source_count": 2,
-      "reasons": [
-        "reported fatalities",
-        "mass-casualty attack",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeF9GdmtLYUpONlBfUkVMb05raUZsQjRNMmZrTWRCdVhsRHVIcHhPQWc3dFpFZmtNNWdsemlxWG5DN01lVnZYOTk5QWk2VzFyWXZGQ3d2SW9kRFo5LWx2cEt5TEh2Z1E5dnZmc251RTd6d3FRMmhCaDdZVHMzM2k2MVRlRVZoM3ZkVXdidDhnMmJQUHlvQlE?oc=5",
-          "published_at": "2026-12-26T11:44:15+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-26T15:19:58+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "first_reported_at": "2026-12-26T07:06:23+00:00",
-      "update_count": 5,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-27T15:47:20.407986+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-27T16:57:53.088727+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-27T20:16:39.383408+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-27T21:25:04.567078+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-28T00:06:51.836727+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-28T01:40:30.187028+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Boko Haram attack kills 56 Chadian soldiers, army statement says",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5",
-            "published_at": "2026-12-26T07:06:23+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-26T07:06:23+00:00",
-        "search_query": "boko haram chad",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "matched"
-      }
-    },
-    {
-      "id": "4eeb1a7d1873",
-      "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
-      "summary": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1 AP News",
-      "image": "",
-      "category": "Europe/UK",
-      "importance": "Major",
-      "background_only": false,
-      "score": 48.8,
-      "published_at": "2026-12-26T20:29:00+00:00",
-      "source_count": 2,
+      "score": 48.0,
+      "published_at": "2026-12-28T03:10:33+00:00",
+      "source_count": 3,
       "reasons": [
         "high-impact event",
-        "reported fatalities",
-        "2 trusted sources"
+        "3 trusted sources",
+        "broad recent coverage"
       ],
       "sources": [
         {
           "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
-          "published_at": "2026-12-26T20:29:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5",
+          "published_at": "2026-12-28T00:53:00+00:00",
           "paywalled": false
         },
         {
           "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
-          "published_at": "2026-12-25T23:42:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTGdlV1p6SEpYNzQ1ZzkyaVpNczVnNGJBamNMR2dpRHhiYTcxNnlLcDdNUFBEc1JMdThjTF9lYjVvVUZ4bXJRXzRSWUR2ZXNjbElmVjgyVFJ4N19HQVh3UFAybk92Y2RBN1hyTGJNQ3NTa1ZJS3VyZE1tZDk2NXFVRGlxUUowVE1YeEpNRjBhb0hDUno4Y3c?oc=5",
+          "published_at": "2026-12-27T20:18:44+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-28T03:10:33+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
-      "first_reported_at": "2026-12-26T20:29:00+00:00",
-      "update_count": 2,
+      "lead_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5",
+      "first_reported_at": "2026-12-27T21:02:00+00:00",
+      "update_count": 3,
       "updated": true,
       "coverage_history": [
         {
-          "at": "2026-12-27T15:47:20.407986+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-27T16:57:53.088727+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-27T20:16:39.383408+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-27T21:25:04.567078+00:00",
-          "source_count": 1
+          "source_count": 2
         },
         {
           "at": "2026-12-28T00:06:51.836727+00:00",
-          "source_count": 1
+          "source_count": 3
         },
         {
           "at": "2026-12-28T01:40:30.187028+00:00",
-          "source_count": 2
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-28T06:12:07.208904+00:00",
+          "source_count": 3
         }
       ],
       "context": {
         "earlier_reporting": [
           {
-            "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJvMEpja2g1SHE0WEJ4akJpSXZsWW0zY0Z6T0RJc0FfcGtXNHVfaWZ6YV9VSUVJWHJxRlF3SmY2WXRyZ2Q5WjdPTVpUQlJldmV1S0pXanVyVVV3SkVJMUQ1cjVILXRBcjJ0bjE1RnBBSW15TEdNX1B5LUVqWTBHMVlQS3g3M2VrV05oeGw5YmZNSmJJbTQ1eXFWdXFUMktXWTdSczRNWHXSAa4BQVVfeXFMT1dWem1EeU0zVDd2eUFIQk9IeVFJQmpubndmNTBmbWtQZ2xwckJpcmpaaUN0U2ZwNzYxRG1CUTFLT0lkYXAyRk02S01GbkxwbFlrU2J1LUdIZnZ1aE80MG9YMXdWbTdYT0p2S3ZSb2toOUYxd0ZRaEZvQ2hNM2JWZzRReUQyOUIyNkdDdGVXV2I1OVVvNUdIZW9LTnNhaWVmbF9ZaWkwM0QxY3NHUEVn?oc=5",
-            "published_at": "2026-12-26T03:32:50+00:00"
-          },
-          {
-            "title": "Russia strikes Kyiv as Christmas ceasefire ends",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtUXRfYi1BUnA3NF9CZC1wNVZSbzhVQmVoUEtVNnlCMkQyU1ZITHhqMW1Lb0JfVEZEa2dacVpYMmtvQ00tcmxYZTcwbHBHWWJEc3BmU0pWX2U?oc=5",
-            "published_at": "2026-12-26T09:00:25+00:00"
+            "title": "Serbia's Saicic wins presidential vote",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXF0V0JjYld4V012UU9WWVpILWk4NS05R0FOaWhCaFd5ZmswMGh3amFHWFp5RTBIYWNZWkhVZWtmd3dpeFhvd25qN1VsVWcxa2NBVDBhZ0JJeXFJYjJCNndibE1jVXdwNW02cTNraW4tMUY2ZnZuRTZxN0FwZkgtOENzcFMycUczekRLTjBNcDBIdWUxNDNBNUFkT0oybXlIWEptU1ppMFYzbFh2eUxCSGN5SU94ejFXVVRR?oc=5",
+            "published_at": "2026-12-26T23:07:00+00:00"
           }
         ],
-        "coverage_from": "2026-12-26T03:32:50+00:00",
-        "search_query": "russia kyiv christmas",
+        "coverage_from": "2026-12-26T23:07:00+00:00",
+        "search_query": "serbia radomir saicic election",
         "search_days": 730,
-        "searched_days": 730,
+        "searched_days": 365,
         "search_status": "matched"
       }
     },
@@ -492,14 +406,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-27T15:47:20.407986+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-27T16:57:53.088727+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-27T20:16:39.383408+00:00",
           "source_count": 1
         },
@@ -513,6 +419,10 @@
         },
         {
           "at": "2026-12-28T01:40:30.187028+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-28T06:12:07.208904+00:00",
           "source_count": 1
         }
       ],
@@ -529,87 +439,6 @@
         "search_query": "ecuador el dead",
         "search_days": 730,
         "searched_days": 30,
-        "search_status": "matched"
-      }
-    },
-    {
-      "id": "d504e729079f",
-      "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
-      "summary": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions AP News",
-      "image": "",
-      "category": "Europe/UK",
-      "importance": "Major",
-      "background_only": false,
-      "score": 46.7,
-      "published_at": "2026-12-27T20:03:40+00:00",
-      "source_count": 2,
-      "reasons": [
-        "significant accident with human impact",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5",
-          "published_at": "2026-12-27T16:13:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPekF1NlFTeGNuaGJnWi1wU0VoOWRMMWRUZEhQakJXVThZa2VMU1lHTEpTRFBQczczNDdxUHNYMjR5cVdIWHRTWWc3bmNRRUpjLThzbGtsWUM4TnRGZDBabVVvblhZYWloZkN5RXA1dVVIbWxTZldwZ2ZJcmdPLTBUSHotYkhEZ2JoTXhlOVpqRUtKMTTSAZgBQVVfeXFMUFlRdGFhd2xlbGgzemZVMzZqVkM3TWNGMDBvenFDd1d0Zk9XbVJpZm5nb1drbHN5ZFg2UmFVeGoxNjdfVV9nS3FqMjJ6NDVBakxEeXRUemZjX1BWQjNjWXdwUjFGUlhEbFB5Y1ZNMnc1OW1DU1BXaW02YzdkYWNTTDBWYWhfeDlZeWVJVmpxeExUTFBmVUhzZmw?oc=5",
-          "published_at": "2026-12-27T20:03:40+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5",
-      "first_reported_at": "2026-12-27T13:27:00+00:00",
-      "update_count": 2,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-27T15:47:20.407986+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-27T16:57:53.088727+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-27T20:16:39.383408+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-27T21:25:04.567078+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-28T00:06:51.836727+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-28T01:40:30.187028+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5",
-            "published_at": "2026-12-19T08:00:00+00:00"
-          },
-          {
-            "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
-            "published_at": "2026-12-23T09:06:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-19T08:00:00+00:00",
-        "search_query": "russian ukraine european crash",
-        "search_days": 730,
-        "searched_days": 730,
         "search_status": "matched"
       }
     },
@@ -648,10 +477,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-27T16:57:53.088727+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-27T20:16:39.383408+00:00",
           "source_count": 2
         },
@@ -665,6 +490,10 @@
         },
         {
           "at": "2026-12-28T01:40:30.187028+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-28T06:12:07.208904+00:00",
           "source_count": 2
         }
       ],
@@ -672,130 +501,6 @@
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "india human space",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "a19b1908f998",
-      "title": "NASA launches four astronauts on world’s first crewed lunar mission in half a century",
-      "summary": "NASA launches four astronauts on world’s first crewed lunar mission in half a century DD News",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 46.4,
-      "published_at": "2026-12-25T04:46:40+00:00",
-      "source_count": 1,
-      "reasons": [
-        "significant public impact",
-        "historic space milestone"
-      ],
-      "sources": [
-        {
-          "name": "DD News",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObjZOQzB5UldnOFhlTnEwTjZScDV4QmVCekdiN2JPcWgzWF85cGdLRTMwSHdMMGhnRU5peU92OWNTeVNCV0xwTi1OWHFrX0c0UWtVb1dORDlmVUV2eWsyV3l5TjFlVWlfbk5GTWFnU0ZJZVlZYjRDSWtMaFJYVktRVjZlSFg1RW9tMC12Vld6cktmdWU1SDRHMHl2azNROF9lRFowdWw3WWhZaFpSM2kw?oc=5",
-          "published_at": "2026-12-25T04:46:40+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObjZOQzB5UldnOFhlTnEwTjZScDV4QmVCekdiN2JPcWgzWF85cGdLRTMwSHdMMGhnRU5peU92OWNTeVNCV0xwTi1OWHFrX0c0UWtVb1dORDlmVUV2eWsyV3l5TjFlVWlfbk5GTWFnU0ZJZVlZYjRDSWtMaFJYVktRVjZlSFg1RW9tMC12Vld6cktmdWU1SDRHMHl2azNROF9lRFowdWw3WWhZaFpSM2kw?oc=5",
-      "first_reported_at": "2026-12-25T04:46:40+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-27T21:25:04.567078+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-28T00:06:51.836727+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-28T01:40:30.187028+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "nasa launches astronauts",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "23eb0ea13be0",
-      "title": "Finnish president says downed object was likely a Russian cruise missile",
-      "summary": "Finnish president says downed object was likely a Russian cruise missile AP News",
-      "image": "",
-      "category": "Europe/UK",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 44.2,
-      "published_at": "2026-12-25T21:22:51+00:00",
-      "source_count": 3,
-      "reasons": [
-        "high-impact event",
-        "3 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMnUtVWFuX0NueGllZlluVmNpZ1VoZ19uQkVYVXBSMnRYSnNRTVVEajJOU3dqV2NTVUw3SVVfUWFOQWNtbk9RVHBTTUJkSXNIMG5CR3lKNzE0THltaFpSdElyQVU2d24xUjFBYVFMaTlLckY0Zk15UWxaUTVJaG4wbzFFbFhVaWdDRG9BYzNfOWxVMFI1TmVzUVVmNA?oc=5",
-          "published_at": "2026-12-25T15:15:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRlk5M0NOcS0xRDFrM3lMclR2OTBsYnNZenNrOHF4SXJZeGFoS0xScmNUelR1U2JLdV9jcE5CYUE2bzhaWjdyV1JIVnA1V2Z2b0x4Z0JBaUFSNmVpX04yZlpET21qTHpLNDZxTVhnZlk1aEFfX0tZTUh1dFRKa3FDQXdSc0hITmZoeHQtT0VydXJkOFdFNHBYN3Rrbml4MFBuY3M0emQwTHdha2tiSmtlODVnUl8?oc=5",
-          "published_at": "2026-12-25T21:22:51+00:00",
-          "paywalled": true
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcXdfZEEtWDRUR2JNZzlZZGdsSVdhWDd6azl4X2MxWlEyTXRySUtBLVlFM0NJaEFRTUtXQnZURmdEbnUwd3p3N1ZZZ09FWU9VODVFR3hERHFiRlJWYVZIVEZfbjh4VldTemR0MjVqOUhBYmJZQjVYd0xuX3FxaVhuTTMzcjFxWUhfbnlNc1hpbURSVnNXRG52blZvbTB3dkNULUdidHNYNlpId9IBrwFBVV95cUxNc04wcERMVzRyMk5VOVNtQmZORENxdTAtSkxyem5ycnFUaTVfdEwyMU5hT0NuVG1Jbk5BTG1ZMVVsV2JDNFNDLUIwV2NSVHNucGl6ME95WmxmU1lWZkFYLW1xWmJ5TG91MlEzS1l3eWtObWFhclNsR3dIeWhwOG1NQzhxTXY3ZTUtSjByUUVsQmdQMk1scDZrUEh5X0s5NU1YMXVDWWFPWHIxXzZXUkpB?oc=5",
-          "published_at": "2026-12-25T15:17:09+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMnUtVWFuX0NueGllZlluVmNpZ1VoZ19uQkVYVXBSMnRYSnNRTVVEajJOU3dqV2NTVUw3SVVfUWFOQWNtbk9RVHBTTUJkSXNIMG5CR3lKNzE0THltaFpSdElyQVU2d24xUjFBYVFMaTlLckY0Zk15UWxaUTVJaG4wbzFFbFhVaWdDRG9BYzNfOWxVMFI1TmVzUVVmNA?oc=5",
-      "first_reported_at": "2026-12-25T21:22:51+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-27T15:47:20.407986+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-27T16:57:53.088727+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-27T20:16:39.383408+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-27T21:25:04.567078+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-28T00:06:51.836727+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-28T01:40:30.187028+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "finnish russian downed",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -829,14 +534,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-27T15:47:20.407986+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-27T16:57:53.088727+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-27T20:16:39.383408+00:00",
           "source_count": 1
         },
@@ -850,6 +547,10 @@
         },
         {
           "at": "2026-12-28T01:40:30.187028+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-28T06:12:07.208904+00:00",
           "source_count": 1
         }
       ],
@@ -867,6 +568,118 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "matched"
+      }
+    },
+    {
+      "id": "dc3469121057",
+      "title": "US Navy warship spotted off Cuba as tensions rise",
+      "summary": "US Navy warship spotted off Cuba as tensions rise Reuters",
+      "image": "",
+      "category": "World",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 41.5,
+      "published_at": "2026-12-26T06:41:29+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00N3RUYnZvMVdUb0RfTlhBVXdZbTlrTWxtZWFNTjhXZEJDU1dYUGUtMTlQMVBYbGZhTTFEZFpmSWpjM0lhVkhqYXVTYnZSSDVSUHZaN3BXMDY1czkzN3FYSG1DTWo2elU?oc=5",
+          "published_at": "2026-12-26T06:41:29+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ1hEUnQyTEQ0U3hSR3hIYWJfN0l5bUlibDBQbDNlbzQ2N040RUZENjZqZ1Jrb1gzZVFCdGxsVFgxU3BrOTVLZDNTOTBPemtKNko0YllHTzZWekRZWjdnRGZNVDBWM3lMTHFCeTE5X2RlUy1mcExscXY1SG15WnE4WG1nOWlLNzRSTEVYNWlNVDlzYWQ1MFhJWkRCVEvSAaIBQVVfeXFMUC1yQ0hGdms4R1pRZ1VUeGsxWDY3WE9jSEM2WDRtWFVzOFl2R0tIQXVkSjZzM095dDJINU42RFJHYzN3b19FMVh3MEczMjA0cW5acXU1Mlp5emxNN2FsVlhXbU9HeVRFdUhjQlFMQU8zRnVOcTAyT0VzRldvV1VIWUQ0QjdWTmdkR2RPS3VrM2xWMW51Y1A4WGJNUXB0YzFkOXVR?oc=5",
+          "published_at": "2026-12-26T05:16:52+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00N3RUYnZvMVdUb0RfTlhBVXdZbTlrTWxtZWFNTjhXZEJDU1dYUGUtMTlQMVBYbGZhTTFEZFpmSWpjM0lhVkhqYXVTYnZSSDVSUHZaN3BXMDY1czkzN3FYSG1DTWo2elU?oc=5",
+      "first_reported_at": "2026-12-26T06:41:29+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-28T06:12:07.208904+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "us navy cuba warship",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "23eb0ea13be0",
+      "title": "Finnish president says downed object was likely a Russian cruise missile",
+      "summary": "Finnish president says downed object was likely a Russian cruise missile AP News",
+      "image": "",
+      "category": "Europe/UK",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 40.2,
+      "published_at": "2026-12-25T15:17:09+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMnUtVWFuX0NueGllZlluVmNpZ1VoZ19uQkVYVXBSMnRYSnNRTVVEajJOU3dqV2NTVUw3SVVfUWFOQWNtbk9RVHBTTUJkSXNIMG5CR3lKNzE0THltaFpSdElyQVU2d24xUjFBYVFMaTlLckY0Zk15UWxaUTVJaG4wbzFFbFhVaWdDRG9BYzNfOWxVMFI1TmVzUVVmNA?oc=5",
+          "published_at": "2026-12-25T15:15:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcXdfZEEtWDRUR2JNZzlZZGdsSVdhWDd6azl4X2MxWlEyTXRySUtBLVlFM0NJaEFRTUtXQnZURmdEbnUwd3p3N1ZZZ09FWU9VODVFR3hERHFiRlJWYVZIVEZfbjh4VldTemR0MjVqOUhBYmJZQjVYd0xuX3FxaVhuTTMzcjFxWUhfbnlNc1hpbURSVnNXRG52blZvbTB3dkNULUdidHNYNlpId9IBrwFBVV95cUxNc04wcERMVzRyMk5VOVNtQmZORENxdTAtSkxyem5ycnFUaTVfdEwyMU5hT0NuVG1Jbk5BTG1ZMVVsV2JDNFNDLUIwV2NSVHNucGl6ME95WmxmU1lWZkFYLW1xWmJ5TG91MlEzS1l3eWtObWFhclNsR3dIeWhwOG1NQzhxTXY3ZTUtSjByUUVsQmdQMk1scDZrUEh5X0s5NU1YMXVDWWFPWHIxXzZXUkpB?oc=5",
+          "published_at": "2026-12-25T15:17:09+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMnUtVWFuX0NueGllZlluVmNpZ1VoZ19uQkVYVXBSMnRYSnNRTVVEajJOU3dqV2NTVUw3SVVfUWFOQWNtbk9RVHBTTUJkSXNIMG5CR3lKNzE0THltaFpSdElyQVU2d24xUjFBYVFMaTlLckY0Zk15UWxaUTVJaG4wbzFFbFhVaWdDRG9BYzNfOWxVMFI1TmVzUVVmNA?oc=5",
+      "first_reported_at": "2026-12-25T21:22:51+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-27T20:16:39.383408+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-27T21:25:04.567078+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-28T00:06:51.836727+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-28T01:40:30.187028+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-28T06:12:07.208904+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "finnish russian downed",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
       }
     },
     {
@@ -898,14 +711,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-27T15:47:20.407986+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-27T16:57:53.088727+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-27T20:16:39.383408+00:00",
           "source_count": 1
         },
@@ -919,6 +724,10 @@
         },
         {
           "at": "2026-12-28T01:40:30.187028+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-28T06:12:07.208904+00:00",
           "source_count": 1
         }
       ],
@@ -979,14 +788,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-27T15:47:20.407986+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-27T16:57:53.088727+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-27T20:16:39.383408+00:00",
           "source_count": 2
         },
@@ -1000,6 +801,10 @@
         },
         {
           "at": "2026-12-28T01:40:30.187028+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-28T06:12:07.208904+00:00",
           "source_count": 2
         }
       ],
@@ -1065,14 +870,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-27T15:47:20.407986+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-27T16:57:53.088727+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-27T20:16:39.383408+00:00",
           "source_count": 1
         },
@@ -1086,6 +883,10 @@
         },
         {
           "at": "2026-12-28T01:40:30.187028+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-28T06:12:07.208904+00:00",
           "source_count": 1
         }
       ],
@@ -1121,6 +922,18 @@
   "watchlist": [],
   "context_archive": [
     {
+      "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5",
+      "published_at": "2026-12-19T08:00:00+00:00"
+    },
+    {
+      "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+      "published_at": "2026-12-23T09:06:00+00:00"
+    },
+    {
       "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81NU1XSWNYZkJiR0lWcEVYWGR4ZzY2a2pyazZ2Rmlab0hIRE16N2pPWkFhN19jcDI0SUQxQTdYeGI2YjM1NWN6QmQwc2NJRXBjWnlHVmwySml0dkE?oc=5",
@@ -1133,46 +946,34 @@
       "published_at": "2026-12-11T08:00:00+00:00"
     },
     {
+      "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3hIQjZrMFhHVXZRN3JveWhFR2d0OGxwa01nTzQ1UTJWcndjdVYwbW13TC1MdzA1WDZJMzdXQ3Nub1pLYURNRU9xanFXVmNtLWU3U1o0T0tBenFucFNrUHpYM0pYTXNWYWRMMFRwVnFuRTdweHdHQklYTW1lNkloWmEyZFg4QUNIaGpxR1Y2WENyWk5tbDJGc1ZoeVRETWRnRWRqT3R1VmNIM0xFSDFQWS1VZ3FIeU9J?oc=5",
+      "published_at": "2026-12-22T23:33:00+00:00"
+    },
+    {
+      "title": "Trump says he will sign bill cracking down on chip exports",
+      "source": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE82a3NSZXZ0YTcybEw2dGhDRXdxeHJUTGJzOWlCVzk1TU12ZkVLMEdpWDFkYlpfVWxFMEJpZnhURU5QNi00bGlLaXJVNGtrN25PRVlPNXFnWDZwa2h4cTd6VE83WTFaaGJkZE5iZDBPVFM4djB2a2FxRnBn?oc=5",
+      "published_at": "2026-12-24T18:32:38+00:00"
+    },
+    {
+      "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbmZKNGFPOWNSZ19ZMEFLZHozR00xNjF6dlBCR29DZkNWN1VHZmp4NWcwQ3YyTDNsSHFPWEE0bGxudVlRVWdJMFo0Y2wzTWVGRWJSdThJNjJVbkc0cDdHSUxBR2JFRHhld3J1WlRMeDQ3VzNpT1A1OGRFVlRuYnZXU2M1X3E0TzREcG9OeWpzaTNMMVFIM3UwcFhEcmUtQTNXOEpQWkswSXBneFhm0gGyAUFVX3lxTE5vLS1mU3J4Z3dKOG9TeUN5Ul8xS0RqNE5MVjh2YkpoNW00S1ZoUXFkcEFZamJqQmNjY1czNjZMa3pUenVabk9xbzkwTFkzWVV4QWkyYUNlS1prSENMb0gxOTB0VGZaOFJ3NHRxYU15V3RuTkpvbTY0RGx6OU9YY0NaZHplUW9meVlvSzZMWGZMMF9mY01OTFNlZm13QklFenJPQVhUc0lxeUZqdkgyZVc5ZGc?oc=5",
+      "published_at": "2026-12-25T09:03:34+00:00"
+    },
+    {
       "title": "Serbia's Saicic wins presidential vote",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXF0V0JjYld4V012UU9WWVpILWk4NS05R0FOaWhCaFd5ZmswMGh3amFHWFp5RTBIYWNZWkhVZWtmd3dpeFhvd25qN1VsVWcxa2NBVDBhZ0JJeXFJYjJCNndibE1jVXdwNW02cTNraW4tMUY2ZnZuRTZxN0FwZkgtOENzcFMycUczekRLTjBNcDBIdWUxNDNBNUFkT0oybXlIWEptU1ppMFYzbFh2eUxCSGN5SU94ejFXVVRR?oc=5",
       "published_at": "2026-12-26T23:07:00+00:00"
     },
     {
-      "title": "Boko Haram attack kills 56 Chadian soldiers, army statement says",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5",
-      "published_at": "2026-12-26T07:06:23+00:00"
-    },
-    {
-      "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJvMEpja2g1SHE0WEJ4akJpSXZsWW0zY0Z6T0RJc0FfcGtXNHVfaWZ6YV9VSUVJWHJxRlF3SmY2WXRyZ2Q5WjdPTVpUQlJldmV1S0pXanVyVVV3SkVJMUQ1cjVILXRBcjJ0bjE1RnBBSW15TEdNX1B5LUVqWTBHMVlQS3g3M2VrV05oeGw5YmZNSmJJbTQ1eXFWdXFUMktXWTdSczRNWHXSAa4BQVVfeXFMT1dWem1EeU0zVDd2eUFIQk9IeVFJQmpubndmNTBmbWtQZ2xwckJpcmpaaUN0U2ZwNzYxRG1CUTFLT0lkYXAyRk02S01GbkxwbFlrU2J1LUdIZnZ1aE80MG9YMXdWbTdYT0p2S3ZSb2toOUYxd0ZRaEZvQ2hNM2JWZzRReUQyOUIyNkdDdGVXV2I1OVVvNUdIZW9LTnNhaWVmbF9ZaWkwM0QxY3NHUEVn?oc=5",
-      "published_at": "2026-12-26T03:32:50+00:00"
-    },
-    {
-      "title": "Russia strikes Kyiv as Christmas ceasefire ends",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtUXRfYi1BUnA3NF9CZC1wNVZSbzhVQmVoUEtVNnlCMkQyU1ZITHhqMW1Lb0JfVEZEa2dacVpYMmtvQ00tcmxYZTcwbHBHWWJEc3BmU0pWX2U?oc=5",
-      "published_at": "2026-12-26T09:00:25+00:00"
-    },
-    {
       "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
       "published_at": "2026-12-21T05:20:53+00:00"
-    },
-    {
-      "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5",
-      "published_at": "2026-12-19T08:00:00+00:00"
-    },
-    {
-      "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
-      "published_at": "2026-12-23T09:06:00+00:00"
     },
     {
       "title": "Attacks hit Gaza and Saudi Arabia, Beirut's Christmas tree is replaced, and other Mideast news",
@@ -1233,6 +1034,12 @@
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44MjVMZHYtQmh1cmNxdEF4S1Z5UFBTOXNKN0I2VkpXUWtNM3pKNUZ0TXUtcHhheGlybWZGTS1XdlF5MFU5SUI1azM3UEZKTU82dElkLWVnTXRJOUk?oc=5",
       "published_at": "2026-12-20T11:14:22+00:00"
+    },
+    {
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T04:52:41+00:00"
     },
     {
       "title": "Serbia’s student movement says its candidate Radomir Saicic won the presidential election",
@@ -1322,7 +1129,7 @@
       "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5",
-      "published_at": "2026-12-26T17:32:20+00:00"
+      "published_at": "2026-12-26T16:18:00+00:00"
     },
     {
       "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
@@ -1397,10 +1204,28 @@
       "published_at": "2026-12-26T10:15:00+00:00"
     },
     {
+      "title": "Russia strikes Kyiv as Christmas ceasefire ends",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtUXRfYi1BUnA3NF9CZC1wNVZSbzhVQmVoUEtVNnlCMkQyU1ZITHhqMW1Lb0JfVEZEa2dacVpYMmtvQ00tcmxYZTcwbHBHWWJEc3BmU0pWX2U?oc=5",
+      "published_at": "2026-12-26T09:00:25+00:00"
+    },
+    {
       "title": "At least 14 people killed in retirement home fire in southern Brazil",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
       "published_at": "2026-12-26T07:30:35+00:00"
+    },
+    {
+      "title": "Boko Haram attack kills 56 Chadian soldiers, army statement says",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5",
+      "published_at": "2026-12-26T07:06:23+00:00"
+    },
+    {
+      "title": "US Navy warship spotted off Cuba as tensions rise",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00N3RUYnZvMVdUb0RfTlhBVXdZbTlrTWxtZWFNTjhXZEJDU1dYUGUtMTlQMVBYbGZhTTFEZFpmSWpjM0lhVkhqYXVTYnZSSDVSUHZaN3BXMDY1czkzN3FYSG1DTWo2elU?oc=5",
+      "published_at": "2026-12-26T06:41:29+00:00"
     },
     {
       "title": "17 people killed in landslides and floods in Ecuador",
@@ -1413,6 +1238,12 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY3dkMjAtdjFjZ2RDRVJkNEZFb1FXX1VHY1FURXJYNHAwSGxtV2o2TVk2clJUZDcteFBsMGp0QkFXWTBnX2x4OFZRRUx1X0h2WGJFd2liQ2ZtSUFoMXRFejVqbnlybXFIZEpBYlc2R0VkY21OWTlYT3J2WUZaaTRUVjZKWUNLLVZiUXd0U2d5Y1AtQlVXa3pteEZhR2hIYkhFVjJKRTVB0gGrAUFVX3lxTE9EUFBIMDROTjExSEFVSE5lcnFZRERyb19sSXNJZVhubDdmTGs3WHg4UlBFUXAzaHRzSGtsLW5GS1RfWXMtU3NGQ0ZIV1hsUGkydGtJWTJxVXpTb0J3b2tlUDV1LTNpZFZGYUo4VHBLM2VJSkotR1NoTFNSdElrTl9keW9oYmgtWFUtV05hbU5zVXE4WG00VXZ0cTdqdTZNVEp2bVpOUE9EVXZ3SQ?oc=5",
       "published_at": "2026-12-26T03:35:37+00:00"
+    },
+    {
+      "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJvMEpja2g1SHE0WEJ4akJpSXZsWW0zY0Z6T0RJc0FfcGtXNHVfaWZ6YV9VSUVJWHJxRlF3SmY2WXRyZ2Q5WjdPTVpUQlJldmV1S0pXanVyVVV3SkVJMUQ1cjVILXRBcjJ0bjE1RnBBSW15TEdNX1B5LUVqWTBHMVlQS3g3M2VrV05oeGw5YmZNSmJJbTQ1eXFWdXFUMktXWTdSczRNWHXSAa4BQVVfeXFMT1dWem1EeU0zVDd2eUFIQk9IeVFJQmpubndmNTBmbWtQZ2xwckJpcmpaaUN0U2ZwNzYxRG1CUTFLT0lkYXAyRk02S01GbkxwbFlrU2J1LUdIZnZ1aE80MG9YMXdWbTdYT0p2S3ZSb2toOUYxd0ZRaEZvQ2hNM2JWZzRReUQyOUIyNkdDdGVXV2I1OVVvNUdIZW9LTnNhaWVmbF9ZaWkwM0QxY3NHUEVn?oc=5",
+      "published_at": "2026-12-26T03:32:50+00:00"
     },
     {
       "title": "Kyiv mayor says city hit by missiles after Christmas ceasefire",
@@ -1917,12 +1748,6 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQblFxVnBEU2Fzb0p2RkhUdGpudFpZY1lwUWxhOHVzRExXcTNaajNSN0ZKLWV0SW4tYnJJSVA3VEhPaV9QZzdQSXM4bV9sM3NvQ3RRRmw5M0ZaWTcwY2h3S1NCdzdHT0l2X2xPaGJKMHU5b1Uwa1ZQYVNOMUs0b3VjV01nSGpEUkYzNkN2SHdlRXkzSUI1X1JDR1pwaWhzZXlJSUhqSGZzNnZKV3pXckJkdU93YmtvUVgwYUE?oc=5",
       "published_at": "2026-12-22T23:46:54+00:00"
-    },
-    {
-      "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3hIQjZrMFhHVXZRN3JveWhFR2d0OGxwa01nTzQ1UTJWcndjdVYwbW13TC1MdzA1WDZJMzdXQ3Nub1pLYURNRU9xanFXVmNtLWU3U1o0T0tBenFucFNrUHpYM0pYTXNWYWRMMFRwVnFuRTdweHdHQklYTW1lNkloWmEyZFg4QUNIaGpxR1Y2WENyWk5tbDJGc1ZoeVRETWRnRWRqT3R1VmNIM0xFSDFQWS1VZ3FIeU9J?oc=5",
-      "published_at": "2026-12-22T23:33:00+00:00"
     },
     {
       "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
@@ -4095,41 +3920,44 @@
       "source": "Bloomberg Government News",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSkcwT1VkQzZseW5oeE8wM3ZPM0RZSmhzSFcybk9GNjFsMEdhVXdac1NYcFAtd0xtZEFXelNzYjMxeFpOZEwxcUpvYVZCMmpMQmFfQW9Kc3dGbzJza1pkbU5JUi1pS050N1JmVkZ5R3hQc2otZ0hSaTFITTN2ZWxnZjhUMmRidGotR21vbklGY0RzbXNkbEV5cFl1TW43NUw1a2lLcm5iOFlhdw?oc=5",
       "published_at": "2026-12-08T13:23:00+00:00"
-    },
-    {
-      "title": "Carney’s Liberals expand majority in Canadian special elections but face setback from left",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTVI0a0h0Rk5TVFdHbU4zdmlNN2hBa0M0d0JJYXFOVHJIUVlnQzkwaG9RTW92RzVXRlFoSkdXNTFFSFVGaktpNjhPWHZyWUFyRDJEN2FKYmRKZ0F4WnhiODdRYnFFMkFveHVHdTVrTFFfckhsVnllLXhHTTA3aTk0eS15Tll1b2pHV1dlM1NSRVlIMzNXbkE?oc=5",
-      "published_at": "2026-12-08T10:01:01+00:00"
-    },
-    {
-      "title": "Kenya court declares $2.5bn US health deal unconstitutional",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-08T09:21:13+00:00"
-    },
-    {
-      "title": "Wall Street extends trading hours in appeal to international investors",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/wall-street-extends-trading-hours-in-appeal-to-international-investors?traffic_source=rss",
-      "published_at": "2026-12-08T09:19:49+00:00"
-    },
-    {
-      "title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcUg2ZER0VV9kQk1PSUJ6VmFLSlNoWmhlVk5ORzFaUjBPSUQwRW9JWkowN1BEdUVhNTBFcmstU1o4RTJGUWNJS0tHQW1UcEhzSG1YcFRxSnFjSkUwb0c4SXFuYWdhemMtTm9hZ1RQYXBFZXBNZWY5Zy1ZR0tyX1F3eUpnbWg1cW9EWTVLdjBLZXl4WHlLYmwtZ1EtVXY0d0Fua3NFb1BR0gGrAUFVX3lxTE5rOVRrTnJET1Q4TGNRdDhpdmVxUl9acFhkX3MydjFiV195aHdfMWFHUVhCU2V4WU1QVUFxVG85SU1jUU1MZUstbzBHOWJvNVVEbV9WMnJWWks4SUNXbWRidnZJTkxtUUFKb3lYdFg0SzRkTENqOE1hb1kyVmoxNEFwZ3BtWTFGZm5kT0w1UVNpZ3hZa0RWZGlrNW9BbkFvMnRlU2lqa0NWdnlFZw?oc=5",
-      "published_at": "2026-12-08T08:29:05+00:00"
     }
   ],
   "context_checks": {
     "f0591ca72ef4": {
       "version": 4,
       "query": "serbia radomir saicic election",
-      "at": "2026-12-28T01:40:30.187028+00:00",
-      "stage": 2,
+      "at": "2026-12-28T06:12:07.208904+00:00",
+      "stage": 3,
       "matched": false,
       "exhausted": false,
-      "searched_days": 180
+      "searched_days": 365
+    },
+    "3db4fae2ad58": {
+      "version": 4,
+      "query": "israeli gaza mideast fire",
+      "at": "2026-12-28T06:12:07.208904+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "dc3469121057": {
+      "version": 4,
+      "query": "us navy cuba warship",
+      "at": "2026-12-28T06:12:07.208904+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "3e6109940767": {
+      "version": 4,
+      "query": "trump ai he",
+      "at": "2026-12-28T06:12:07.208904+00:00",
+      "stage": 0,
+      "matched": true,
+      "exhausted": false,
+      "searched_days": 30
     },
     "4eeb1a7d1873": {
       "version": 4,
@@ -4319,15 +4147,6 @@
       "matched": false,
       "exhausted": false,
       "searched_days": 30
-    },
-    "3db4fae2ad58": {
-      "version": 4,
-      "query": "israeli gaza mideast fire",
-      "at": "2026-12-27T02:52:20.719487+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
     },
     "edb9003868df": {
       "version": 4,
@@ -8603,24 +8422,6 @@
       "matched": true,
       "exhausted": false,
       "searched_days": 180
-    },
-    "3f6940f61649": {
-      "version": 4,
-      "query": "adrianos golemis prepares astronaut",
-      "at": "2026-12-05T18:07:05.814026+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "860c612a79ef": {
-      "version": 4,
-      "query": "samsung nears billion",
-      "at": "2026-12-05T17:12:02.090546+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
     }
   }
 }
