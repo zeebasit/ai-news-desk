@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:06:51.836727+00:00",
+  "generated_at": "2026-12-28T01:40:30.187028+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -42,7 +42,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN29wWm4wN3dkb0pIb3EzdzRXNHlJX2NvVEdKOTV2QkRGRFRUbTVacGlTNXVWUS05bmZZQ2MxYTU3ajhFemRQN2RvOVB5eDgwdjRoVEs3WlFJdkM4YS16dUp0dGU4X0hjbGlJSURRaXJZZk5vREYxQ0dSbzdlbXBiTVUyV1pXZ2M?oc=5",
       "first_reported_at": "2026-12-27T06:39:59+00:00",
       "update_count": 4,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-27T15:47:20.407986+00:00",
@@ -62,6 +62,10 @@
         },
         {
           "at": "2026-12-28T00:06:51.836727+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-28T01:40:30.187028+00:00",
           "source_count": 3
         }
       ],
@@ -84,6 +88,83 @@
         "search_query": "congo ebola outbreak",
         "search_days": 730,
         "searched_days": 30,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "f0591ca72ef4",
+      "title": "Serbia’s student movement says its candidate Radomir Saicic won the presidential election",
+      "summary": "Serbia’s student movement says its candidate Radomir Saicic won the presidential election AP News",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 54.0,
+      "published_at": "2026-12-28T00:53:00+00:00",
+      "source_count": 4,
+      "reasons": [
+        "high-impact event",
+        "4 trusted sources",
+        "rapid cross-source coverage",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5",
+          "published_at": "2026-12-28T00:53:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTGdlV1p6SEpYNzQ1ZzkyaVpNczVnNGJBamNMR2dpRHhiYTcxNnlLcDdNUFBEc1JMdThjTF9lYjVvVUZ4bXJRXzRSWUR2ZXNjbElmVjgyVFJ4N19HQVh3UFAybk92Y2RBN1hyTGJNQ3NTa1ZJS3VyZE1tZDk2NXFVRGlxUUowVE1YeEpNRjBhb0hDUno4Y3c?oc=5",
+          "published_at": "2026-12-27T20:18:44+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-27T21:08:48+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWHJkOVpSNHVkUnJZWmNkakxLY0dwd1ExNnA1UDcyM2pEZHdkUFg0NnVyVUNHNXJmRGpiVHpEZFNoX0FNX25rWTJHSjZvTjV0enozZlJSRkl4bkNVV0JSbG1QNHNEWWhpYnBmd3hQUjNTNm9qWEw3SjI0NTVITFlYVlNNc092YmFYb2RXaENxdGdZRTN2d0lxRUkzRDhIeWI4dnZTRlhTS3BEQnBaYlRV0gG0AUFVX3lxTE8weklTVzJ0NUVQdnZsZEZNb2NNYXhkNTZiYllCcDRMcTlGNmlCT2tkOFhVb0ZEM3k0MllELWNjSmpJa0gzSGZmOUhCMmdYS1Q5WlBENzBXV1R6RkdYd2Vlb2FWTTNHY0Z6d2toNU04NTRCREs3OHB0NU9jdGtLbnNTT2JOWElyNk0tYTVmb2dkNnExM2tlMDU2bmZmMDB6d1RpclE4ZEhfNWdacHE4NndBdS1QVw?oc=5",
+          "published_at": "2026-12-28T00:21:57+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5",
+      "first_reported_at": "2026-12-27T21:02:00+00:00",
+      "update_count": 2,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2026-12-27T21:25:04.567078+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-28T00:06:51.836727+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2026-12-28T01:40:30.187028+00:00",
+          "source_count": 4
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Serbia's Saicic wins presidential vote",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXF0V0JjYld4V012UU9WWVpILWk4NS05R0FOaWhCaFd5ZmswMGh3amFHWFp5RTBIYWNZWkhVZWtmd3dpeFhvd25qN1VsVWcxa2NBVDBhZ0JJeXFJYjJCNndibE1jVXdwNW02cTNraW4tMUY2ZnZuRTZxN0FwZkgtOENzcFMycUczekRLTjBNcDBIdWUxNDNBNUFkT0oybXlIWEptU1ppMFYzbFh2eUxCSGN5SU94ejFXVVRR?oc=5",
+            "published_at": "2026-12-26T23:07:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-26T23:07:00+00:00",
+        "search_query": "serbia radomir saicic election",
+        "search_days": 730,
+        "searched_days": 180,
         "search_status": "matched"
       }
     },
@@ -134,12 +215,91 @@
         {
           "at": "2026-12-28T00:06:51.836727+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-28T01:40:30.187028+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "south korea ai safety",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "9b201ed1b2e1",
+      "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
+      "summary": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed AP News",
+      "image": "",
+      "category": "Middle East",
+      "importance": "Major",
+      "background_only": false,
+      "score": 51.7,
+      "published_at": "2026-12-27T12:01:12+00:00",
+      "source_count": 3,
+      "reasons": [
+        "high-impact event",
+        "reported fatalities",
+        "3 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5",
+          "published_at": "2026-12-26T17:32:20+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-27T12:01:12+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLUJCN1o5cXdVZ3FsSFY0Tlc3TW1KeHNkbjVfV21PRmlkQ3FfNkVFa2tHcGxMQjl2STJEQTVNVG9HNXFQcW5ERGtwaU5fajRJMC04V1BUSG1pRHUtVjRjRnZTY1RWdXdYQnlYYTBER3k0QmJHTjVnMXZzYkF1YTc1WVM3U2tsZGhNZjBySDFSRFR2Q1p6SHAyUXNQbE1CWjdHUHF3eElXRWxacWJsWW5zYzh30gG3AUFVX3lxTE5aV3VzTGYtc0EtZTZYalEwc3NIT3NJQ1cwd1hOSG43SDI5UVczdmgzSjFoUzdzVS04YmJuRE5iTzlFaFRhY2Q4cmpkMUhRX3hqYWh1NERUeC11NEpnU2NhT2ROWEVDX19uQWNCRVJwTFZ1ZU0zVjhQdFFiRHVjbkV4QUJzSGw3UnpneTNLMW95dE1vSmxxcFZRUEdpeDc4UTZwUE4wU0xwZG9acGVmQUtFMjZRdkJRVQ?oc=5",
+          "published_at": "2026-12-26T18:01:13+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5",
+      "first_reported_at": "2026-12-26T17:54:47+00:00",
+      "update_count": 2,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-27T15:47:20.407986+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-27T16:57:53.088727+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-27T20:16:39.383408+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-27T21:25:04.567078+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-28T00:06:51.836727+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2026-12-28T01:40:30.187028+00:00",
+          "source_count": 3
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "debris saudi houthis",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -165,7 +325,7 @@
         {
           "name": "AP News",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeF9GdmtLYUpONlBfUkVMb05raUZsQjRNMmZrTWRCdVhsRHVIcHhPQWc3dFpFZmtNNWdsemlxWG5DN01lVnZYOTk5QWk2VzFyWXZGQ3d2SW9kRFo5LWx2cEt5TEh2Z1E5dnZmc251RTd6d3FRMmhCaDdZVHMzM2k2MVRlRVZoM3ZkVXdidDhnMmJQUHlvQlE?oc=5",
-          "published_at": "2026-12-26T12:45:00+00:00",
+          "published_at": "2026-12-26T11:44:15+00:00",
           "paywalled": false
         },
         {
@@ -199,6 +359,10 @@
         {
           "at": "2026-12-28T00:06:51.836727+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-28T01:40:30.187028+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -218,62 +382,85 @@
       }
     },
     {
-      "id": "f0591ca72ef4",
-      "title": "Serbia’s student movement says its candidate Radomir Saicic won the presidential election",
-      "summary": "Serbia’s student movement says its candidate Radomir Saicic won the presidential election AP News",
+      "id": "4eeb1a7d1873",
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+      "summary": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1 AP News",
       "image": "",
-      "category": "World",
+      "category": "Europe/UK",
       "importance": "Major",
       "background_only": false,
-      "score": 50.5,
-      "published_at": "2026-12-27T20:53:05+00:00",
-      "source_count": 3,
+      "score": 48.8,
+      "published_at": "2026-12-26T20:29:00+00:00",
+      "source_count": 2,
       "reasons": [
         "high-impact event",
-        "3 trusted sources",
-        "rapid cross-source coverage"
+        "reported fatalities",
+        "2 trusted sources"
       ],
       "sources": [
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXF0V0JjYld4V012UU9WWVpILWk4NS05R0FOaWhCaFd5ZmswMGh3amFHWFp5RTBIYWNZWkhVZWtmd3dpeFhvd25qN1VsVWcxa2NBVDBhZ0JJeXFJYjJCNndibE1jVXdwNW02cTNraW4tMUY2ZnZuRTZxN0FwZkgtOENzcFMycUczekRLTjBNcDBIdWUxNDNBNUFkT0oybXlIWEptU1ppMFYzbFh2eUxCSGN5SU94ejFXVVRR?oc=5",
-          "published_at": "2026-12-27T20:52:40+00:00",
-          "paywalled": false
-        },
-        {
           "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5",
-          "published_at": "2026-12-27T16:29:10+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
+          "published_at": "2026-12-26T20:29:00+00:00",
           "paywalled": false
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWHJkOVpSNHVkUnJZWmNkakxLY0dwd1ExNnA1UDcyM2pEZHdkUFg0NnVyVUNHNXJmRGpiVHpEZFNoX0FNX25rWTJHSjZvTjV0enozZlJSRkl4bkNVV0JSbG1QNHNEWWhpYnBmd3hQUjNTNm9qWEw3SjI0NTVITFlYVlNNc092YmFYb2RXaENxdGdZRTN2d0lxRUkzRDhIeWI4dnZTRlhTS3BEQnBaYlRV0gG0AUFVX3lxTE8weklTVzJ0NUVQdnZsZEZNb2NNYXhkNTZiYllCcDRMcTlGNmlCT2tkOFhVb0ZEM3k0MllELWNjSmpJa0gzSGZmOUhCMmdYS1Q5WlBENzBXV1R6RkdYd2Vlb2FWTTNHY0Z6d2toNU04NTRCREs3OHB0NU9jdGtLbnNTT2JOWElyNk0tYTVmb2dkNnExM2tlMDU2bmZmMDB6d1RpclE4ZEhfNWdacHE4NndBdS1QVw?oc=5",
-          "published_at": "2026-12-27T20:53:05+00:00",
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
+          "published_at": "2026-12-25T23:42:00+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5",
-      "first_reported_at": "2026-12-27T21:02:00+00:00",
-      "update_count": 1,
+      "lead_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
+      "first_reported_at": "2026-12-26T20:29:00+00:00",
+      "update_count": 2,
       "updated": true,
       "coverage_history": [
         {
-          "at": "2026-12-27T21:25:04.567078+00:00",
+          "at": "2026-12-27T15:47:20.407986+00:00",
           "source_count": 2
         },
         {
+          "at": "2026-12-27T16:57:53.088727+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-27T20:16:39.383408+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-27T21:25:04.567078+00:00",
+          "source_count": 1
+        },
+        {
           "at": "2026-12-28T00:06:51.836727+00:00",
-          "source_count": 3
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-28T01:40:30.187028+00:00",
+          "source_count": 2
         }
       ],
       "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "serbia radomir saicic election",
+        "earlier_reporting": [
+          {
+            "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJvMEpja2g1SHE0WEJ4akJpSXZsWW0zY0Z6T0RJc0FfcGtXNHVfaWZ6YV9VSUVJWHJxRlF3SmY2WXRyZ2Q5WjdPTVpUQlJldmV1S0pXanVyVVV3SkVJMUQ1cjVILXRBcjJ0bjE1RnBBSW15TEdNX1B5LUVqWTBHMVlQS3g3M2VrV05oeGw5YmZNSmJJbTQ1eXFWdXFUMktXWTdSczRNWHXSAa4BQVVfeXFMT1dWem1EeU0zVDd2eUFIQk9IeVFJQmpubndmNTBmbWtQZ2xwckJpcmpaaUN0U2ZwNzYxRG1CUTFLT0lkYXAyRk02S01GbkxwbFlrU2J1LUdIZnZ1aE80MG9YMXdWbTdYT0p2S3ZSb2toOUYxd0ZRaEZvQ2hNM2JWZzRReUQyOUIyNkdDdGVXV2I1OVVvNUdIZW9LTnNhaWVmbF9ZaWkwM0QxY3NHUEVn?oc=5",
+            "published_at": "2026-12-26T03:32:50+00:00"
+          },
+          {
+            "title": "Russia strikes Kyiv as Christmas ceasefire ends",
+            "source": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtUXRfYi1BUnA3NF9CZC1wNVZSbzhVQmVoUEtVNnlCMkQyU1ZITHhqMW1Lb0JfVEZEa2dacVpYMmtvQ00tcmxYZTcwbHBHWWJEc3BmU0pWX2U?oc=5",
+            "published_at": "2026-12-26T09:00:25+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-26T03:32:50+00:00",
+        "search_query": "russia kyiv christmas",
         "search_days": 730,
-        "searched_days": 30,
-        "search_status": "searched"
+        "searched_days": 730,
+        "search_status": "matched"
       }
     },
     {
@@ -323,6 +510,10 @@
         {
           "at": "2026-12-28T00:06:51.836727+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-28T01:40:30.187028+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -339,84 +530,6 @@
         "search_days": 730,
         "searched_days": 30,
         "search_status": "matched"
-      }
-    },
-    {
-      "id": "9b201ed1b2e1",
-      "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
-      "summary": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed AP News",
-      "image": "",
-      "category": "Middle East",
-      "importance": "Major",
-      "background_only": false,
-      "score": 47.4,
-      "published_at": "2026-12-27T23:47:56+00:00",
-      "source_count": 4,
-      "reasons": [
-        "high-impact event",
-        "reported fatalities",
-        "2 trusted sources",
-        "3 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5",
-          "published_at": "2026-12-27T23:47:56+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-27T12:01:12+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5",
-          "published_at": "2026-12-26T17:11:21+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLUJCN1o5cXdVZ3FsSFY0Tlc3TW1KeHNkbjVfV21PRmlkQ3FfNkVFa2tHcGxMQjl2STJEQTVNVG9HNXFQcW5ERGtwaU5fajRJMC04V1BUSG1pRHUtVjRjRnZTY1RWdXdYQnlYYTBER3k0QmJHTjVnMXZzYkF1YTc1WVM3U2tsZGhNZjBySDFSRFR2Q1p6SHAyUXNQbE1CWjdHUHF3eElXRWxacWJsWW5zYzh30gG3AUFVX3lxTE5aV3VzTGYtc0EtZTZYalEwc3NIT3NJQ1cwd1hOSG43SDI5UVczdmgzSjFoUzdzVS04YmJuRE5iTzlFaFRhY2Q4cmpkMUhRX3hqYWh1NERUeC11NEpnU2NhT2ROWEVDX19uQWNCRVJwTFZ1ZU0zVjhQdFFiRHVjbkV4QUJzSGw3UnpneTNLMW95dE1vSmxxcFZRUEdpeDc4UTZwUE4wU0xwZG9acGVmQUtFMjZRdkJRVQ?oc=5",
-          "published_at": "2026-12-26T18:01:13+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5",
-      "first_reported_at": "2026-12-26T17:54:47+00:00",
-      "update_count": 2,
-      "updated": true,
-      "coverage_history": [
-        {
-          "at": "2026-12-27T15:47:20.407986+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-27T16:57:53.088727+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-27T20:16:39.383408+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-27T21:25:04.567078+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-28T00:06:51.836727+00:00",
-          "source_count": 4
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "debris saudi houthis",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
       }
     },
     {
@@ -471,6 +584,10 @@
         },
         {
           "at": "2026-12-28T00:06:51.836727+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-28T01:40:30.187028+00:00",
           "source_count": 2
         }
       ],
@@ -545,6 +662,10 @@
         {
           "at": "2026-12-28T00:06:51.836727+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-28T01:40:30.187028+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -590,6 +711,10 @@
         },
         {
           "at": "2026-12-28T00:06:51.836727+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-28T01:40:30.187028+00:00",
           "source_count": 1
         }
       ],
@@ -661,6 +786,10 @@
         {
           "at": "2026-12-28T00:06:51.836727+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-28T01:40:30.187028+00:00",
+          "source_count": 3
         }
       ],
       "context": {
@@ -670,77 +799,6 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
-      }
-    },
-    {
-      "id": "4eeb1a7d1873",
-      "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
-      "summary": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1 AP News",
-      "image": "",
-      "category": "Europe/UK",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 43.8,
-      "published_at": "2026-12-26T20:29:00+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event",
-        "reported fatalities"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
-          "published_at": "2026-12-26T20:29:00+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
-      "first_reported_at": "2026-12-26T20:29:00+00:00",
-      "update_count": 1,
-      "updated": true,
-      "coverage_history": [
-        {
-          "at": "2026-12-27T15:47:20.407986+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-27T16:57:53.088727+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-27T20:16:39.383408+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-27T21:25:04.567078+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-28T00:06:51.836727+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJvMEpja2g1SHE0WEJ4akJpSXZsWW0zY0Z6T0RJc0FfcGtXNHVfaWZ6YV9VSUVJWHJxRlF3SmY2WXRyZ2Q5WjdPTVpUQlJldmV1S0pXanVyVVV3SkVJMUQ1cjVILXRBcjJ0bjE1RnBBSW15TEdNX1B5LUVqWTBHMVlQS3g3M2VrV05oeGw5YmZNSmJJbTQ1eXFWdXFUMktXWTdSczRNWHXSAa4BQVVfeXFMT1dWem1EeU0zVDd2eUFIQk9IeVFJQmpubndmNTBmbWtQZ2xwckJpcmpaaUN0U2ZwNzYxRG1CUTFLT0lkYXAyRk02S01GbkxwbFlrU2J1LUdIZnZ1aE80MG9YMXdWbTdYT0p2S3ZSb2toOUYxd0ZRaEZvQ2hNM2JWZzRReUQyOUIyNkdDdGVXV2I1OVVvNUdIZW9LTnNhaWVmbF9ZaWkwM0QxY3NHUEVn?oc=5",
-            "published_at": "2026-12-26T03:32:50+00:00"
-          },
-          {
-            "title": "Russia strikes Kyiv as Christmas ceasefire ends",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtUXRfYi1BUnA3NF9CZC1wNVZSbzhVQmVoUEtVNnlCMkQyU1ZITHhqMW1Lb0JfVEZEa2dacVpYMmtvQ00tcmxYZTcwbHBHWWJEc3BmU0pWX2U?oc=5",
-            "published_at": "2026-12-26T09:00:25+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-26T03:32:50+00:00",
-        "search_query": "russia kyiv christmas",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "matched"
       }
     },
     {
@@ -788,6 +846,10 @@
         },
         {
           "at": "2026-12-28T00:06:51.836727+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-28T01:40:30.187028+00:00",
           "source_count": 1
         }
       ],
@@ -853,6 +915,10 @@
         },
         {
           "at": "2026-12-28T00:06:51.836727+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-28T01:40:30.187028+00:00",
           "source_count": 1
         }
       ],
@@ -930,6 +996,10 @@
         },
         {
           "at": "2026-12-28T00:06:51.836727+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-28T01:40:30.187028+00:00",
           "source_count": 2
         }
       ],
@@ -1013,6 +1083,10 @@
         {
           "at": "2026-12-28T00:06:51.836727+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-28T01:40:30.187028+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1059,10 +1133,28 @@
       "published_at": "2026-12-11T08:00:00+00:00"
     },
     {
+      "title": "Serbia's Saicic wins presidential vote",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXF0V0JjYld4V012UU9WWVpILWk4NS05R0FOaWhCaFd5ZmswMGh3amFHWFp5RTBIYWNZWkhVZWtmd3dpeFhvd25qN1VsVWcxa2NBVDBhZ0JJeXFJYjJCNndibE1jVXdwNW02cTNraW4tMUY2ZnZuRTZxN0FwZkgtOENzcFMycUczekRLTjBNcDBIdWUxNDNBNUFkT0oybXlIWEptU1ppMFYzbFh2eUxCSGN5SU94ejFXVVRR?oc=5",
+      "published_at": "2026-12-26T23:07:00+00:00"
+    },
+    {
       "title": "Boko Haram attack kills 56 Chadian soldiers, army statement says",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5",
       "published_at": "2026-12-26T07:06:23+00:00"
+    },
+    {
+      "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJvMEpja2g1SHE0WEJ4akJpSXZsWW0zY0Z6T0RJc0FfcGtXNHVfaWZ6YV9VSUVJWHJxRlF3SmY2WXRyZ2Q5WjdPTVpUQlJldmV1S0pXanVyVVV3SkVJMUQ1cjVILXRBcjJ0bjE1RnBBSW15TEdNX1B5LUVqWTBHMVlQS3g3M2VrV05oeGw5YmZNSmJJbTQ1eXFWdXFUMktXWTdSczRNWHXSAa4BQVVfeXFMT1dWem1EeU0zVDd2eUFIQk9IeVFJQmpubndmNTBmbWtQZ2xwckJpcmpaaUN0U2ZwNzYxRG1CUTFLT0lkYXAyRk02S01GbkxwbFlrU2J1LUdIZnZ1aE80MG9YMXdWbTdYT0p2S3ZSb2toOUYxd0ZRaEZvQ2hNM2JWZzRReUQyOUIyNkdDdGVXV2I1OVVvNUdIZW9LTnNhaWVmbF9ZaWkwM0QxY3NHUEVn?oc=5",
+      "published_at": "2026-12-26T03:32:50+00:00"
+    },
+    {
+      "title": "Russia strikes Kyiv as Christmas ceasefire ends",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtUXRfYi1BUnA3NF9CZC1wNVZSbzhVQmVoUEtVNnlCMkQyU1ZITHhqMW1Lb0JfVEZEa2dacVpYMmtvQ00tcmxYZTcwbHBHWWJEc3BmU0pWX2U?oc=5",
+      "published_at": "2026-12-26T09:00:25+00:00"
     },
     {
       "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
@@ -1081,18 +1173,6 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
       "published_at": "2026-12-23T09:06:00+00:00"
-    },
-    {
-      "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJvMEpja2g1SHE0WEJ4akJpSXZsWW0zY0Z6T0RJc0FfcGtXNHVfaWZ6YV9VSUVJWHJxRlF3SmY2WXRyZ2Q5WjdPTVpUQlJldmV1S0pXanVyVVV3SkVJMUQ1cjVILXRBcjJ0bjE1RnBBSW15TEdNX1B5LUVqWTBHMVlQS3g3M2VrV05oeGw5YmZNSmJJbTQ1eXFWdXFUMktXWTdSczRNWHXSAa4BQVVfeXFMT1dWem1EeU0zVDd2eUFIQk9IeVFJQmpubndmNTBmbWtQZ2xwckJpcmpaaUN0U2ZwNzYxRG1CUTFLT0lkYXAyRk02S01GbkxwbFlrU2J1LUdIZnZ1aE80MG9YMXdWbTdYT0p2S3ZSb2toOUYxd0ZRaEZvQ2hNM2JWZzRReUQyOUIyNkdDdGVXV2I1OVVvNUdIZW9LTnNhaWVmbF9ZaWkwM0QxY3NHUEVn?oc=5",
-      "published_at": "2026-12-26T03:32:50+00:00"
-    },
-    {
-      "title": "Russia strikes Kyiv as Christmas ceasefire ends",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtUXRfYi1BUnA3NF9CZC1wNVZSbzhVQmVoUEtVNnlCMkQyU1ZITHhqMW1Lb0JfVEZEa2dacVpYMmtvQ00tcmxYZTcwbHBHWWJEc3BmU0pWX2U?oc=5",
-      "published_at": "2026-12-26T09:00:25+00:00"
     },
     {
       "title": "Attacks hit Gaza and Saudi Arabia, Beirut's Christmas tree is replaced, and other Mideast news",
@@ -1155,10 +1235,10 @@
       "published_at": "2026-12-20T11:14:22+00:00"
     },
     {
-      "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
+      "title": "Serbia’s student movement says its candidate Radomir Saicic won the presidential election",
       "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5",
-      "published_at": "2026-12-27T23:47:56+00:00"
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5",
+      "published_at": "2026-12-28T00:53:00+00:00"
     },
     {
       "title": "At least 18 killed in Saudi strike in Yemen, Houthi-run TV reports",
@@ -1176,12 +1256,6 @@
       "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMjUtS3hrMmkzZVNaWWRjNUFuX3YtN0U0QUxpaTZJMzJ5Mlh3VVhXRDYwZzBEekE4RnFpN1pWZGYtN1lrNW1GQk9sVmFHTWNXbWpCS3NpV1Y3bVlrWExQaHNoTkhVRzBmSmpLVzFXY2tHUkR4a0p0RzNxRUZQQ01QeWdRNGNoT0pBSnV3UEJiajB2MjhxZnhGN2xVR01lYjMx?oc=5",
-      "published_at": "2026-12-27T16:29:10+00:00"
-    },
-    {
-      "title": "Serbia’s student movement says its candidate Radomir Saicic won the presidential election",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5",
       "published_at": "2026-12-27T16:29:10+00:00"
     },
     {
@@ -1243,6 +1317,12 @@
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-26T18:27:47+00:00"
+    },
+    {
+      "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5",
+      "published_at": "2026-12-26T17:32:20+00:00"
     },
     {
       "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
@@ -4039,15 +4119,18 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcUg2ZER0VV9kQk1PSUJ6VmFLSlNoWmhlVk5ORzFaUjBPSUQwRW9JWkowN1BEdUVhNTBFcmstU1o4RTJGUWNJS0tHQW1UcEhzSG1YcFRxSnFjSkUwb0c4SXFuYWdhemMtTm9hZ1RQYXBFZXBNZWY5Zy1ZR0tyX1F3eUpnbWg1cW9EWTVLdjBLZXl4WHlLYmwtZ1EtVXY0d0Fua3NFb1BR0gGrAUFVX3lxTE5rOVRrTnJET1Q4TGNRdDhpdmVxUl9acFhkX3MydjFiV195aHdfMWFHUVhCU2V4WU1QVUFxVG85SU1jUU1MZUstbzBHOWJvNVVEbV9WMnJWWks4SUNXbWRidnZJTkxtUUFKb3lYdFg0SzRkTENqOE1hb1kyVmoxNEFwZ3BtWTFGZm5kT0w1UVNpZ3hZa0RWZGlrNW9BbkFvMnRlU2lqa0NWdnlFZw?oc=5",
       "published_at": "2026-12-08T08:29:05+00:00"
-    },
-    {
-      "title": "LG Energy Expects to Restart All Battery Plants by Wednesday",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNM1pWTVlTSFBsa1ZxRV9yc1l0ZDEtblI3djFFU3ZGOTdQb0x3MmpaMms1ZlQ2Wm1KdkY1WGpsMVZoZUFvWEFOcG5ZRmlpcTFZVDl1X3pjczJ3N1Rva3lxN2RJNmNtZ2ZJNXB1MWRkeGdmMXB1MmFMa2lTTjc3RERyeWNYVkIxQTZxWDAtYW9TUTFFNU15N0xrWnNmUVBmTHViQUZlUXdScmxKOC1oVVI3Tg?oc=5",
-      "published_at": "2026-12-08T06:28:00+00:00"
     }
   ],
   "context_checks": {
+    "f0591ca72ef4": {
+      "version": 4,
+      "query": "serbia radomir saicic election",
+      "at": "2026-12-28T01:40:30.187028+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
     "4eeb1a7d1873": {
       "version": 4,
       "query": "russia kyiv christmas",
@@ -4056,15 +4139,6 @@
       "matched": true,
       "exhausted": false,
       "searched_days": 730
-    },
-    "f0591ca72ef4": {
-      "version": 4,
-      "query": "serbia radomir saicic election",
-      "at": "2026-12-28T00:06:51.836727+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
     },
     "9b201ed1b2e1": {
       "version": 4,
