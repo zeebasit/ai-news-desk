@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T03:38:27.386811+00:00",
+  "generated_at": "2026-12-29T07:48:35.838945+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -10,7 +10,7 @@
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 64.8,
+      "score": 59.8,
       "published_at": "2026-12-27T17:22:00+00:00",
       "source_count": 2,
       "reasons": [
@@ -27,8 +27,8 @@
         },
         {
           "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVjRUVm82a3ZSbFotTDBFRl96REpHeER2TmNRaFBtc2I3dndjSnM1RldQYzE4QWNNSzBRcmdwemkzYjRYVUV4b2dSS0xQSnJ3RC1SMDFFLVVGaUJuTkc1UnQyeXYxY1RrUjVlNXNYZERfYTdCYUFaQ3hmNEhyeEt6dWJEeVNfMk1BRERwU3QtYzBHQTk3a1l0V0FjUGE3U0tsUy1IMWd6NVVWNFR1d0tKR0QxUFBGa3FPMF9MUmNCbmJ0ajBuZ3dFQVNadw?oc=5",
-          "published_at": "2026-12-26T09:34:06+00:00",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWV9MNnpJZFNhM2p1em1PYkhpYWl1ZV85b1h2Zy1pUlNveUFXd0V3WFphNkxEUkNwTndDRWFJejZ0NGJraDlOWmZjS2lmMGt1M19IZEg3N0wySjNrVWNEUkVudDVwQkJCcUpBeUxHSjZOVUpOQlNyYnhvOG9FU2daQnZXWW9ha1pIQ0RQWGdPc2FGZjJleHVQOTVkalp0MWR5VjAtXzVZUlVHb3ZnQ2V0Q1gtUF9GRUtuM1UwYQ?oc=5",
+          "published_at": "2026-12-27T08:37:15+00:00",
           "paywalled": false
         }
       ],
@@ -37,10 +37,6 @@
       "update_count": 5,
       "updated": false,
       "coverage_history": [
-        {
-          "at": "2026-12-28T16:36:15.397584+00:00",
-          "source_count": 3
-        },
         {
           "at": "2026-12-28T20:46:20.951776+00:00",
           "source_count": 2
@@ -51,6 +47,10 @@
         },
         {
           "at": "2026-12-29T03:38:27.386811+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-29T07:48:35.838945+00:00",
           "source_count": 2
         }
       ],
@@ -74,53 +74,6 @@
         "search_days": 730,
         "searched_days": 30,
         "search_status": "matched"
-      }
-    },
-    {
-      "id": "ab42d2669dbe",
-      "title": "12 killed in airstrike at Yemeni market, and other Mideast news",
-      "summary": "12 killed in airstrike at Yemeni market, and other Mideast news AP News",
-      "image": "",
-      "category": "Middle East",
-      "importance": "Major",
-      "background_only": false,
-      "score": 62.3,
-      "published_at": "2026-12-28T16:05:00+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event",
-        "reported fatalities",
-        "mass-casualty attack"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdS1YRTE2MnpacjNFN3JGelpFcGJla29MNHdQeGxiT1BRYUwzcWJHcXY0U3pMR1g1TngyaTdsN01aRDJHUmRsbUdCdjBPSTRkYVhObVhMZS1zZENwZUExQVVydGszT05JQnNOaGkxQS1xQTQ1S3UtQ0FPUnlJOWZsbllyY25HT3ZNUk1senhQSGExME12YW9rXzlaemVzR2dWSEcxUQ?oc=5",
-          "published_at": "2026-12-28T16:05:00+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdS1YRTE2MnpacjNFN3JGelpFcGJla29MNHdQeGxiT1BRYUwzcWJHcXY0U3pMR1g1TngyaTdsN01aRDJHUmRsbUdCdjBPSTRkYVhObVhMZS1zZENwZUExQVVydGszT05JQnNOaGkxQS1xQTQ1S3UtQ0FPUnlJOWZsbllyY25HT3ZNUk1senhQSGExME12YW9rXzlaemVzR2dWSEcxUQ?oc=5",
-      "first_reported_at": "2026-12-28T16:05:00+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-29T00:49:09.058054+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-29T03:38:27.386811+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "yemeni mideast market",
-        "search_days": 730,
-        "searched_days": 180,
-        "search_status": "searched"
       }
     },
     {
@@ -153,14 +106,14 @@
           "paywalled": true
         },
         {
-          "name": "Bloomberg",
+          "name": "Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdkVobl9PM3dfSTlmSkhRQklTMWw2N1FBQ0VJYUJDbWg4ZFZic3RJLWVtbHNZUWYyOHRqdnJzSzdhNWp0VDR2SEhLMFJiU1ZWSzdfNVktMnhkVlpjYUJmWDBtUUk2dUpCWHNMaUV5a2RwaGhvTUU0LUdYUlE1bUQ1eFB4b0pIOTExWTVIMEdpQ3hXUjJkMnJQNnluWjAySHNpb1NaM1Z6OHVtd0NaWHgwb3JNZTVGZw?oc=5",
           "published_at": "2026-12-28T17:32:32+00:00",
           "paywalled": true
         },
         {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXQnI4NUhYTV9uWFBoTUxMekdxN3pCdDlXTURHRVdOZTZKd1pZbFZhQ3J0STFKU2w2MEdRVmJtYjROdjVRX2FneEIxX0QyOHRueXZyemlhSE0taWc?oc=5",
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-28T20:03:17+00:00",
           "paywalled": false
         }
@@ -168,7 +121,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWZoZ1pWZThpV09ZWmxxdTB0azBGdmd6dGJmdU16QldhVG0tcVJ4YTl3NVd2WnRwM05qTFQzdFFyTy1mYzA5ZjJXMmRmNXZsaTdWc1dKLWRnOGNYZnYzSGZvYlkyWFdRbmJkcTlpZTM5R05ORVVBcTk2QmdaQWRaaTN6VXhRZXE1cmdleTZXNXNyUQ?oc=5",
       "first_reported_at": "2026-12-28T18:29:11+00:00",
       "update_count": 2,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-28T20:46:20.951776+00:00",
@@ -181,6 +134,10 @@
         {
           "at": "2026-12-29T03:38:27.386811+00:00",
           "source_count": 4
+        },
+        {
+          "at": "2026-12-29T07:48:35.838945+00:00",
+          "source_count": 4
         }
       ],
       "context": {
@@ -188,27 +145,76 @@
         "coverage_from": null,
         "search_query": "putin russian finland",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "1f2614f7771b",
+      "title": "Greece’s first astronaut prepares for historic space mission",
+      "summary": "Greece’s first astronaut prepares for historic space mission eKathimerini.com",
+      "image": "",
+      "category": "Europe/UK",
+      "importance": "Major",
+      "background_only": false,
+      "score": 48.4,
+      "published_at": "2026-12-29T07:32:21+00:00",
+      "source_count": 1,
+      "reasons": [
+        "significant public impact",
+        "historic space milestone"
+      ],
+      "sources": [
+        {
+          "name": "eKathimerini.com",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYVVGQ0tDLUR2X1VSZXB3bzFKNnFZY0g0Snlpb1dVXzZ5eXZMVmNwdER3TEpRbTdkLW80MG9GdmFKUkNNVmxSOTdSeWJFWW5keXhpa0xEMFRoc2JPTzA2Q2xodGNJZ0FncEU3MDlrcUczLW5JZzRtOUhXQlUtMlRoR2lNa05tUThwel8xd1VjVG1oQV9aWV9XR2lhREw5dXN3NzhsNTBENjc?oc=5",
+          "published_at": "2026-12-29T07:32:21+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYVVGQ0tDLUR2X1VSZXB3bzFKNnFZY0g0Snlpb1dVXzZ5eXZMVmNwdER3TEpRbTdkLW80MG9GdmFKUkNNVmxSOTdSeWJFWW5keXhpa0xEMFRoc2JPTzA2Q2xodGNJZ0FncEU3MDlrcUczLW5JZzRtOUhXQlUtMlRoR2lNa05tUThwel8xd1VjVG1oQV9aWV9XR2lhREw5dXN3NzhsNTBENjc?oc=5",
+      "first_reported_at": "2026-12-29T07:32:21+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-29T07:48:35.838945+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "greece astronaut prepares",
+        "search_days": 730,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
     {
       "id": "53fcb2fd33bf",
-      "title": "Protests against US strikes on Cuba take place in cities across the world",
-      "summary": "Protests against US strikes on Cuba take place in cities across the world BBC",
+      "title": "Protests erupt after US strikes on Cuba",
+      "summary": "Protests erupt after US strikes on Cuba Reuters",
       "image": "",
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 48.4,
-      "published_at": "2026-12-29T00:36:00+00:00",
-      "source_count": 3,
+      "score": 47.4,
+      "published_at": "2026-12-29T07:08:53+00:00",
+      "source_count": 6,
       "reasons": [
         "significant public impact",
         "3 trusted sources",
-        "rapid cross-source coverage"
+        "broad recent coverage",
+        "high-impact event"
       ],
       "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSWluR0w2N3A0NW12MGlMN1pKME5VaGJwRDEtVXB1TkRfaDMwU3hpQzB4MlUtU1BSc2pva3dnd2pYc3pESmMzeE4yUlRJMk1CSlcwdUZCLVBfX1JBYi1XX2NZT2JxQTc4djdhT2J2dlBacVRkLWs3d0lsRnJMb0hOdnZSU2JxTnpfN1ZyOG9DV2JNMGExRlpWbkR6WnQ?oc=5",
+          "published_at": "2026-12-29T00:24:00+00:00",
+          "paywalled": false
+        },
         {
           "name": "BBC",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5SZDNtUXRYYnpIMlVrYmt6SHZOV09KTGhudTA3QjZEZzJMNTVMR1hLeHo5cGZqYndiMkxqdE53STZ1c1NfaWswd0RKbHFsRXRHOFF3RXgtTWY?oc=5",
@@ -217,34 +223,166 @@
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss",
-          "published_at": "2026-12-28T21:54:37+00:00",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSlB2NTRqTzVJdmgySDE3a2lXV1V0NkZJQTdXS1ZrYU1aMi10RGpDbE90dW05WlN4cU9LTWVWbzVsSHN4N25ESjhfS2xUZVBtd3ViWGpDeV9wUEIyUkQwa2R5bmROY1hMeUFERTBZUHhna1NPazJKNnhrby1oT0xQRU9KOVBsWktYZmtqLWJMLVlGRENOSHU5d2dJaE1VUzZRTXVmMnJwdU5IWjVQblp0emVwaXNhVkXSAbwBQVVfeXFMTkFRZXU2MHZOUUlGQlllanJUNVpiRTJQU2VmZWluMXNIcS1ybXlwMXFxcXpfdUxwVUZ0Y2VRQnBUU0lQcHNnNmpYMHJvbVhZUDc4bEQ2RkIzaWU4YThoelVEZi1iOExqaHUzQUZoNmJhdFg3UmxZeTBaNUFXdjNpajl3NHVRWmVaOFdGZWlRajVWakwwelQxYzVSejdBMEtSM1U0cUdTQ0plRmtndk96UHljcHZTZHktNi0xb2c?oc=5",
+          "published_at": "2026-12-29T07:08:53+00:00",
           "paywalled": false
         },
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSWluR0w2N3A0NW12MGlMN1pKME5VaGJwRDEtVXB1TkRfaDMwU3hpQzB4MlUtU1BSc2pva3dnd2pYc3pESmMzeE4yUlRJMk1CSlcwdUZCLVBfX1JBYi1XX2NZT2JxQTc4djdhT2J2dlBacVRkLWs3d0lsRnJMb0hOdnZSU2JxTnpfN1ZyOG9DV2JNMGExRlpWbkR6WnQ?oc=5",
-          "published_at": "2026-12-29T00:24:00+00:00",
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbmQ3eWRQX0kwbGh1SWdGYjA4T3hQcTdrMkpoX2VhWVpiN1BmVmwtajRMT05mOUV2ZHdhZ0FVSnRLbDJTLW1LNXlnbkI3R3dVUU1kUjlMMGRLSWVRVXBOZl8taXlnNnRMN2YzS2tEVEtYVV9iRFczNnNFRThqSmNmNDVnSjZLeWp5STdGVGN2UHpZbmpaNW9DNWZtWWFXRVNxdzFkOUEtYmdNUENSd0VNekx3?oc=5",
+          "published_at": "2026-12-28T17:21:14+00:00",
+          "paywalled": true
+        },
+        {
+          "name": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UUXNOc1dpeGxHY3c3V3hmaTd4Y2xFNGFtZEdyblZvWmZjTUVQcmNXMDZmOHBIMWU5RlI0SzZEV1pCc1Y0WV8xQW52VGFvcEpuTThIaThOT3FJQ1hyQ3g1cmJwWnpUY0NXdjNFMVpyTWw?oc=5",
+          "published_at": "2026-12-28T07:19:13+00:00",
+          "paywalled": true
+        },
+        {
+          "name": "Axios",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsbXpkWGpjRjZ1bHNvOWVJYkZSN1VWenZWMVI5NDB5OHRwMmQtWGNrMG5XNFlQX1BiVVZ1VGxNdlA2dEliQjN5VVhyNWZMc0xBYUZ0bEdpU043djVpcEdtQTlNaFRidTdYZFREUmcwX1FCMmM?oc=5",
+          "published_at": "2026-12-28T08:45:09+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5SZDNtUXRYYnpIMlVrYmt6SHZOV09KTGhudTA3QjZEZzJMNTVMR1hLeHo5cGZqYndiMkxqdE53STZ1c1NfaWswd0RKbHFsRXRHOFF3RXgtTWY?oc=5",
+      "lead_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSWluR0w2N3A0NW12MGlMN1pKME5VaGJwRDEtVXB1TkRfaDMwU3hpQzB4MlUtU1BSc2pva3dnd2pYc3pESmMzeE4yUlRJMk1CSlcwdUZCLVBfX1JBYi1XX2NZT2JxQTc4djdhT2J2dlBacVRkLWs3d0lsRnJMb0hOdnZSU2JxTnpfN1ZyOG9DV2JNMGExRlpWbkR6WnQ?oc=5",
       "first_reported_at": "2026-12-29T00:36:00+00:00",
-      "update_count": 0,
-      "updated": false,
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-29T03:38:27.386811+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-29T07:48:35.838945+00:00",
+          "source_count": 6
         }
       ],
       "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
+        "earlier_reporting": [
+          {
+            "title": "Trump says US has launched strikes on Cuba’s drone and missile program",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
+            "published_at": "2026-12-28T07:55:00+00:00"
+          },
+          {
+            "title": "Miami's Little Havana erupts in celebration after US strikes on Cuba",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcTI4ajlNYVdCUFFENTAzWFRpRHdzbFFaSUxEZTQ2VmUtbjRqd2M3WHZDS2ZkT2hKUHp5bUpCd3VfUjhXb1NOajE4Z2lNWEU2b0tYTjVUU2x4aktFbTlSRFRsU3ltTF9IdzNBQlozY01ZZDhoSm01cTlrbC1BcGZBQ3BRcjM0LWk0MFBJdXhMc3JoREZaMS1UTW5XNnpUc0FnQ1Q1NHFPN1ZEb3ZtbEVRcWZB?oc=5",
+            "published_at": "2026-12-28T12:51:13+00:00"
+          },
+          {
+            "title": "Cuba: Frank Gardner on what comes next after US strikes Havana",
+            "source": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFByQUlxSzB4Sk80Z1VaRlJBSkYxVEREbjVLemZTdkE3bzNmRXRoeWg2aW9Ub0plOERHMnc4ZEpiVDZvcTR2MVpPYTMzNGpTSnBBcmVPTjZKN0k?oc=5",
+            "published_at": "2026-12-28T14:19:07+00:00"
+          },
+          {
+            "title": "UN chief Guterres condemns US strikes on Cuba, calls for de-escalation",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaDJ0UjRMeFFVZWRBWlBPRmF1XzNoZ3VWcEd1OF9iZExxeTlqeHB3MGwzZDNibmRBeGt3ZC1TTzNsVk9ucWVRenQwZTNXUTRUekl4VDNieGZ3d0hTZldPMmNJSS0tems2cmtuYWhKejFtWGZzdVlrV21hY1RCX1FRNzlfUEpEVUhnOW9OaFVicnBmT0RGOFF4d2NvdXhON3BEUjJWbm1kT1pHRWdfNGJSX0dFbw?oc=5",
+            "published_at": "2026-12-28T15:46:05+00:00"
+          },
+          {
+            "title": "Cuba calls for emergency meeting of UN Security Council after US strikes",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb2hrd1dRSmM3bFBpaXJYLU9QR1BjTUZtUXhVOUs4bjRhNDh5eTBPVkhocU1oTGpSTUpnZzV6X1liSVVUZ3ZhREhYMGdqZzZtYW5YbTJ1Q1N3emFJeVUxQnhEamthUkxyLVFEVHpKUFJoLU1Qd2RFYWFYVmlMZldnWWFrbEdScXplUlI3OGFLNWtVc2w1dEg4clA0Z2pYdXFQU0pHM1lrdmp5WURJRldrQW1fYk1vQ2s?oc=5",
+            "published_at": "2026-12-28T17:05:47+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-28T07:55:00+00:00",
         "search_query": "us cuba protest",
         "search_days": 730,
         "searched_days": 30,
-        "search_status": "searched"
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "c64dc8403a79",
+      "title": "Imperial Brands Finally Warms to Big Tobacco’s Takeover Bid",
+      "summary": "Imperial Brands Finally Warms to Big Tobacco’s Takeover Bid Yahoo Finance",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 47.0,
+      "published_at": "2026-12-29T06:24:58+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "major transaction"
+      ],
+      "sources": [
+        {
+          "name": "Magzter",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbHBiNzVGNmxWNmZqS2hWVTdYQXRkbmR6U2tyTVhIZlpZUWEtZjQ4dnowalJfRTQ3dXI0WmcxY0JYMmlNdGpVbzFVbzR2elZob2Z3a0I2RDc3NkNxOHV3WVpCZ3gtRzJXa1FwTzItNGp1ZDVYUmxPVUNELVRFSmF4eXlzSjhsNWdqdDRtWGFiQnNlNXFwV05aemR0LTdQR0t2RFRuSnJaYTU2TGpJeTF6QkZyNEExN0VFTERObTZhTjlpNHJXWGc?oc=5",
+          "published_at": "2026-12-29T06:24:58+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYUhwSzdGZG5CaVNHbVp5MjlFcW5XTG9FTUVRTzM4NUJCNTRpOW1oZXlIYzJwQ2ZOLWl2TUN6MVYwVVNlQUZ4ZHBna3ZkNW94OVlVbDBOY0FwTF9yNnh4OURrLUFVUkNVZ2M0Z1pFMDBVS05yX1VQZW55Wm9Id1puTlZydGs5XzN0R2pCUHBpc0tPdmR6dUM3a0l1cmx4Q1k?oc=5",
+          "published_at": "2026-12-28T17:10:33+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYUhwSzdGZG5CaVNHbVp5MjlFcW5XTG9FTUVRTzM4NUJCNTRpOW1oZXlIYzJwQ2ZOLWl2TUN6MVYwVVNlQUZ4ZHBna3ZkNW94OVlVbDBOY0FwTF9yNnh4OURrLUFVUkNVZ2M0Z1pFMDBVS05yX1VQZW55Wm9Id1puTlZydGs5XzN0R2pCUHBpc0tPdmR6dUM3a0l1cmx4Q1k?oc=5",
+      "first_reported_at": "2026-12-29T06:24:58+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-29T07:48:35.838945+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Altria, Japan Tobacco plan joint takeover bid for UK's Imperial Brands, Nikkei Asia reports",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcFNseGRmWnoyZjBIaWFnZkhUdG5BZVBXOHM5VnNRZlhRdVl5TUFjcF8tMDY5Q0JQbjhraDllR0xrbkt5LXNpVU5aSEZyTzF1VHVNUmVHMzBkZndFQjdibW9hbVBVQy1GekJPUVFDSzJwcjV4RU85ZU42dVVOYmZvUVBVOGppNWVLbkpRUzkwTnBFa1FtaVM1WExZSDBJbHhRSV9jVU5XSmp4TWM0N0ptRVUxTGhSbVpkRlo4eUFKYUltdjVNa1RWRG9Zcmc?oc=5",
+            "published_at": "2026-12-11T13:02:33+00:00"
+          },
+          {
+            "title": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQW9UM0ZBRWZaS3MyN0lHWkliVmpRRGJ6TlZlTGg3WktOd1R3bDlBM04xb1lieW1FV3I1cHJ2MTN3SXZQc3N5clJ1V2JFTXJfR2Q3aVhsMmRtQXBwanBic3BhVmZKYkNrS1I4V1JZTmpRalBYS29Ib205TUk3Yi1QMU5pUkxBMTZObkxCVmtvZ3dvNUMtRDM2eEs2M0lWSERXZVZpNzZzNHRQVUVoY2lNckhTTFVNT0hT?oc=5",
+            "published_at": "2026-12-15T21:55:02+00:00"
+          },
+          {
+            "title": "Imperial Brands rejects latest $37 billion takeover bid",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRm9LRS1oR1paam1wNDZPRTNCWVFNdjJiamZvRTFWUHg0SmZjbzR2T1hzdEgwbjNKcTNsMGhhYjFlRndGVVZveWVCWU43d2pLRjhCNXN4ZzVvbGJwY2ltS3hkTDNEZVdSaU5ZZ3Q5LS1qX3dNNGI3YWRjRko3Ql9tYkR5S1hVU2s2dDFCYy1VUmJETFl6RUlycXBQUHBrZUd4SVlyaVhoc2Y4bjBoS21TUS03dm9OZDAtSV9OV2Z4NC1uWXl6U1BCem54dw?oc=5",
+            "published_at": "2026-12-17T17:18:59+00:00"
+          },
+          {
+            "title": "Imperial Brands rejects sweetened $38 billion takeover proposal from Altria, Japan Tobacco",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREtKNVpsOEZVMjdvTUpvZDU5cEFoY3lROHVaVGhZa01WTzB1VkZrNUJvOHViNkZOYVd1eGhrbHE4Vzk5MFJPM3JSVUhnZHZhMndBZi10T1BWSk0wd0wtUGhsN3ljRTNxemN2aXBfRVlUMEJ5bTNkTXVrczVyMVdyWjVCUGJEc21KM0VWS0NlWjZLV2ZyQ1N1NlNPY0YtY1FWalhwVFZmc1ZfVG9IT3Mtc3IyVklNZnlKRmlwTHZHZVpDUQ?oc=5",
+            "published_at": "2026-12-21T16:14:18+00:00"
+          },
+          {
+            "title": "Imperial Brands board ‘minded’ to back £30bn takeover bid",
+            "source": "Financial Times",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOWlab1VGMFBPUzJNVDFoTmJ6QU1GSndDNWZROG5PSFF5bzRSV2NxeDZ5Q2lrbGlweGt5MEZ3dE9lbzdMOFVYSC1QV1pXZzNORFpjVVp2Mjc0NG05cnpORTh5RWUteUtmNDZsX2NIQ2JoSFRpamFXaVpFOHZGeU5CRGwzVEo?oc=5",
+            "published_at": "2026-12-24T07:24:20+00:00"
+          },
+          {
+            "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+            "source": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pcU5FdTNKUDVEWVJVSTlPQ3J1VmxZcllxa21kOHB2YWpRVVUxbWszcU1HNEZMdXhFTFpyR19wcUF6VDU5ZXZ0dnQya0gwaW5FTFV4Nndka1N4VWs?oc=5",
+            "published_at": "2026-12-24T15:28:06+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-11T13:02:33+00:00",
+        "search_query": "imperial brands finally takeover",
+        "search_days": 730,
+        "searched_days": null,
+        "search_status": "matched"
       }
     },
     {
@@ -256,7 +394,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 42.8,
-      "published_at": "2026-12-28T23:42:23+00:00",
+      "published_at": "2026-12-29T04:28:28+00:00",
       "source_count": 1,
       "reasons": [
         "high-impact event",
@@ -266,19 +404,15 @@
         {
           "name": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
-          "published_at": "2026-12-28T23:42:23+00:00",
+          "published_at": "2026-12-29T04:28:28+00:00",
           "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
       "first_reported_at": "2026-12-28T11:22:35+00:00",
-      "update_count": 2,
+      "update_count": 3,
       "updated": true,
       "coverage_history": [
-        {
-          "at": "2026-12-28T16:36:15.397584+00:00",
-          "source_count": 1
-        },
         {
           "at": "2026-12-28T20:46:20.951776+00:00",
           "source_count": 1
@@ -289,6 +423,10 @@
         },
         {
           "at": "2026-12-29T03:38:27.386811+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-29T07:48:35.838945+00:00",
           "source_count": 1
         }
       ],
@@ -348,6 +486,10 @@
         {
           "at": "2026-12-29T03:38:27.386811+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-29T07:48:35.838945+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -367,15 +509,15 @@
       }
     },
     {
-      "id": "3e6109940767",
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
-      "category": "Tech",
+      "id": "4eeb1a7d1873",
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+      "summary": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1 AP News",
+      "image": "",
+      "category": "Europe/UK",
       "importance": "Notable",
       "background_only": false,
-      "score": 41.2,
-      "published_at": "2026-12-28T08:29:23+00:00",
+      "score": 41.7,
+      "published_at": "2026-12-27T19:41:15+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -384,62 +526,154 @@
       "sources": [
         {
           "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
-          "published_at": "2026-12-27T21:39:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12M1RRdTZkdHJRVVhRQmZXcmktMWZmZGFMcHk3NUJyQ1lWQlZXQ253bUkxVmQxcUFZQktldlo1MGRjWmFabDgwNHpPbGJfelBMNFZqNjUzZjR0UEZJZFNTTTJ5Y2pMQm9ZVnJvTExLQ2NVaHBvVDc4?oc=5",
+          "published_at": "2026-12-27T19:41:15+00:00",
           "paywalled": false
         },
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-28T08:29:23+00:00",
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
+          "published_at": "2026-12-26T20:29:00+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "first_reported_at": "2026-12-28T04:52:41+00:00",
-      "update_count": 3,
+      "lead_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
+      "first_reported_at": "2026-12-27T19:41:15+00:00",
+      "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-28T16:36:15.397584+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-28T20:46:20.951776+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-29T00:49:09.058054+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-29T03:38:27.386811+00:00",
+          "at": "2026-12-29T07:48:35.838945+00:00",
           "source_count": 2
         }
       ],
       "context": {
         "earlier_reporting": [
           {
-            "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3hIQjZrMFhHVXZRN3JveWhFR2d0OGxwa01nTzQ1UTJWcndjdVYwbW13TC1MdzA1WDZJMzdXQ3Nub1pLYURNRU9xanFXVmNtLWU3U1o0T0tBenFucFNrUHpYM0pYTXNWYWRMMFRwVnFuRTdweHdHQklYTW1lNkloWmEyZFg4QUNIaGpxR1Y2WENyWk5tbDJGc1ZoeVRETWRnRWRqT3R1VmNIM0xFSDFQWS1VZ3FIeU9J?oc=5",
-            "published_at": "2026-12-22T23:33:00+00:00"
-          },
-          {
-            "title": "Trump says he will sign bill cracking down on chip exports",
-            "source": "Axios",
-            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE82a3NSZXZ0YTcybEw2dGhDRXdxeHJUTGJzOWlCVzk1TU12ZkVLMEdpWDFkYlpfVWxFMEJpZnhURU5QNi00bGlLaXJVNGtrN25PRVlPNXFnWDZwa2h4cTd6VE83WTFaaGJkZE5iZDBPVFM4djB2a2FxRnBn?oc=5",
-            "published_at": "2026-12-24T18:32:38+00:00"
-          },
-          {
-            "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+            "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
             "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbmZKNGFPOWNSZ19ZMEFLZHozR00xNjF6dlBCR29DZkNWN1VHZmp4NWcwQ3YyTDNsSHFPWEE0bGxudVlRVWdJMFo0Y2wzTWVGRWJSdThJNjJVbkc0cDdHSUxBR2JFRHhld3J1WlRMeDQ3VzNpT1A1OGRFVlRuYnZXU2M1X3E0TzREcG9OeWpzaTNMMVFIM3UwcFhEcmUtQTNXOEpQWkswSXBneFhm0gGyAUFVX3lxTE5vLS1mU3J4Z3dKOG9TeUN5Ul8xS0RqNE5MVjh2YkpoNW00S1ZoUXFkcEFZamJqQmNjY1czNjZMa3pUenVabk9xbzkwTFkzWVV4QWkyYUNlS1prSENMb0gxOTB0VGZaOFJ3NHRxYU15V3RuTkpvbTY0RGx6OU9YY0NaZHplUW9meVlvSzZMWGZMMF9mY01OTFNlZm13QklFenJPQVhUc0lxeUZqdkgyZVc5ZGc?oc=5",
-            "published_at": "2026-12-25T09:03:34+00:00"
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJvMEpja2g1SHE0WEJ4akJpSXZsWW0zY0Z6T0RJc0FfcGtXNHVfaWZ6YV9VSUVJWHJxRlF3SmY2WXRyZ2Q5WjdPTVpUQlJldmV1S0pXanVyVVV3SkVJMUQ1cjVILXRBcjJ0bjE1RnBBSW15TEdNX1B5LUVqWTBHMVlQS3g3M2VrV05oeGw5YmZNSmJJbTQ1eXFWdXFUMktXWTdSczRNWHXSAa4BQVVfeXFMT1dWem1EeU0zVDd2eUFIQk9IeVFJQmpubndmNTBmbWtQZ2xwckJpcmpaaUN0U2ZwNzYxRG1CUTFLT0lkYXAyRk02S01GbkxwbFlrU2J1LUdIZnZ1aE80MG9YMXdWbTdYT0p2S3ZSb2toOUYxd0ZRaEZvQ2hNM2JWZzRReUQyOUIyNkdDdGVXV2I1OVVvNUdIZW9LTnNhaWVmbF9ZaWkwM0QxY3NHUEVn?oc=5",
+            "published_at": "2026-12-26T03:32:50+00:00"
+          },
+          {
+            "title": "Russia strikes Kyiv as Christmas ceasefire ends",
+            "source": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtUXRfYi1BUnA3NF9CZC1wNVZSbzhVQmVoUEtVNnlCMkQyU1ZITHhqMW1Lb0JfVEZEa2dacVpYMmtvQ00tcmxYZTcwbHBHWWJEc3BmU0pWX2U?oc=5",
+            "published_at": "2026-12-26T09:00:25+00:00"
           }
         ],
-        "coverage_from": "2026-12-22T23:33:00+00:00",
-        "search_query": "trump ai he",
+        "coverage_from": "2026-12-26T03:32:50+00:00",
+        "search_query": "russia kyiv christmas",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "efbe4993b960",
+      "title": "Houthi-run Saba says at least 15 killed in Saudi strike on Yemen's Mocha",
+      "summary": "Houthi-run Saba says at least 15 killed in Saudi strike on Yemen's Mocha Reuters",
+      "image": "",
+      "category": "Middle East",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 41.6,
+      "published_at": "2026-12-29T02:18:37+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "mass-casualty attack"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV21raHNRM2VLTFpoX2h1MWhSc2FsdGRzc2lCMG5ra0JBM1lpMTk1Y3djNXBoVjNxeDVEVHVfeGg5bDR4elkyM29kamJMbHF5cVJIMUFOeVFYNC11aHE1S1gxcld6LXhJNjJ5cXd2UWwxY2U3ejJLb0xzNTdQelhjSlZreWpJS25WQ0M4Z1JaMjBoZXpsNUZZbURhUmdVeUd3MGV1dTd6WV9ZckpyWjZ1aThMQ1dNbGZqWWtibE9na3dXQmxheGtGcg?oc=5",
+          "published_at": "2026-12-29T02:18:37+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV21raHNRM2VLTFpoX2h1MWhSc2FsdGRzc2lCMG5ra0JBM1lpMTk1Y3djNXBoVjNxeDVEVHVfeGg5bDR4elkyM29kamJMbHF5cVJIMUFOeVFYNC11aHE1S1gxcld6LXhJNjJ5cXd2UWwxY2U3ejJLb0xzNTdQelhjSlZreWpJS25WQ0M4Z1JaMjBoZXpsNUZZbURhUmdVeUd3MGV1dTd6WV9ZckpyWjZ1aThMQ1dNbGZqWWtibE9na3dXQmxheGtGcg?oc=5",
+      "first_reported_at": "2026-12-29T02:18:37+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-29T07:48:35.838945+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXhENGNzdFZ6dDI0X0VRdk5fNTdFRS12Xzd3a3RUMmpLc2NBOThfWUpqWmVNRzBBa0g1cVBGa2JjcEdnM1BMa25HeW5IVE03UVRGRmMzN3NKZksxUW1UaFZkV2ZzUVVjTEtfZVV6QXVYZnRQcHBzNnRralIzb19zbE9TMDNTT21wY3dCVzgzN002M0E2TnRfUTRNQVBCMUN6ckh4bWxjOE9Mdk5hdG5ONVFn?oc=5",
+            "published_at": "2026-12-13T08:00:00+00:00"
+          },
+          {
+            "title": "At least 18 killed in Saudi strike in Yemen, Houthi-run TV reports",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB?oc=5",
+            "published_at": "2026-12-27T20:56:14+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-13T08:00:00+00:00",
+        "search_query": "saba saudi yemen strike",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "ca4b33e6d832",
+      "title": "UK watchdog warns consumers against sharing bank logins with AI agents",
+      "summary": "The Financial Conduct Authority also warned tech firms they could face action if AI agents provide financial services.",
+      "image": "",
+      "category": "Tech",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 41.5,
+      "published_at": "2026-12-29T03:57:13+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVUxuSlJnS1lQNkg1X2FFNUJNVUVlUi1NbktOMUZvR3U2blFrRW5BZ1JkSVhRdk01cGhDUUdMYlgtSEZqbzVybC1TZjJxZWsyQXNWbHo1cEFhd1hzQ3VRVGJIQzFpRE5RR0lCVWZtWjRhNTI3dDYwTFZPQzFDemlKaUJ5Mk1oS21NZFUtRDlFM3dlbGNzekl6eDFJc1UxcHhZdlB6RGkyY1VXdjJrbFlGQkN3Z2xkNm9NUFE?oc=5",
+          "published_at": "2026-12-29T01:37:11+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
+          "published_at": "2026-12-29T03:57:13+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
+      "first_reported_at": "2026-12-29T03:57:13+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-29T07:48:35.838945+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "AI Cyberattacks Could Freeze Bank Accounts, UK’s Burnham Warns",
+            "source": "Bloomberg.com",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbmNCVmYzUEg4cUNGU2k0XzdsQzBBSzZSNDhEUVVGMEVHQVlGMnl5cURFbFVITTdoQ1pja05Cc2sxZDdLak9UUDltZ3JCUVhHOUtGWmtreThMajViVGhJT3Zwcm1LZkFtSkptZ1UwWHR4eFFZTFJ3NnpfOXQzYzN5N2Z3OG1GUU55MFFSeDV1NTZISXZVMDg4eEtORUhtTDMzVVB4OUZIc2RBMU5mSkdvLTRB?oc=5",
+            "published_at": "2026-12-16T06:00:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-16T06:00:00+00:00",
+        "search_query": "uk ai watchdog",
         "search_days": 730,
         "searched_days": 30,
         "search_status": "matched"
@@ -473,10 +707,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-28T16:36:15.397584+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2026-12-28T20:46:20.951776+00:00",
           "source_count": 1
         },
@@ -486,6 +716,10 @@
         },
         {
           "at": "2026-12-29T03:38:27.386811+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-29T07:48:35.838945+00:00",
           "source_count": 1
         }
       ],
@@ -512,54 +746,6 @@
       }
     },
     {
-      "id": "7eff9814509b",
-      "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says",
-      "summary": "Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says AP News",
-      "image": "",
-      "category": "Middle East",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 40.8,
-      "published_at": "2026-12-28T21:59:32+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnZoTmlIUEtDMkVkT3RsZ0sxMFJ3WDloRTV6cXl1Qlh2VEp1LWtSNWk3bkxBZkJqQ2JzdUtmWDZuQUdrSzY2YU95UU5CWlF3TXR2OUJzSDh5T3VvOWNyN1hnVFZHUG1idlBsTXk5ZVpuT3l0WXAzT0xQd3g3U3g2WU9ob1pXSXhhX0Rjb3NtX2VaZ1ZoT3N1cExlNmpZN2JMNGc?oc=5",
-          "published_at": "2026-12-28T20:50:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
-          "published_at": "2026-12-28T21:59:32+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnZoTmlIUEtDMkVkT3RsZ0sxMFJ3WDloRTV6cXl1Qlh2VEp1LWtSNWk3bkxBZkJqQ2JzdUtmWDZuQUdrSzY2YU95UU5CWlF3TXR2OUJzSDh5T3VvOWNyN1hnVFZHUG1idlBsTXk5ZVpuT3l0WXAzT0xQd3g3U3g2WU9ob1pXSXhhX0Rjb3NtX2VaZ1ZoT3N1cExlNmpZN2JMNGc?oc=5",
-      "first_reported_at": "2026-12-28T21:59:32+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-29T03:38:27.386811+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "palestinian gaza health war",
-        "search_days": 730,
-        "searched_days": 180,
-        "search_status": "searched"
-      }
-    },
-    {
       "id": "324a4ebf0e25",
       "title": "Cuba strikes spur Democrats to seek limits on Trump's war powers",
       "summary": "Cuba strikes spur Democrats to seek limits on Trump's war powers Reuters",
@@ -567,9 +753,9 @@
       "category": "World",
       "importance": "Notable",
       "background_only": false,
-      "score": 40.6,
+      "score": 41.1,
       "published_at": "2026-12-29T01:41:10+00:00",
-      "source_count": 4,
+      "source_count": 2,
       "reasons": [
         "high-impact event",
         "2 trusted sources"
@@ -582,21 +768,9 @@
           "paywalled": false
         },
         {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hd01YZ3ZZY05wVnJKcVRhRy1oMUZyM3Q3Zm9PTGt6cXM1cUZ2X29BY0ZfUXhDLV9nNndaaEk0NDQ4eER6UTl0MHlmcEhYTUJMS2l6ZW1qb001Yk0?oc=5",
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-29T01:41:10+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UUXNOc1dpeGxHY3c3V3hmaTd4Y2xFNGFtZEdyblZvWmZjTUVQcmNXMDZmOHBIMWU5RlI0SzZEV1pCc1Y0WV8xQW52VGFvcEpuTThIaThOT3FJQ1hyQ3g1cmJwWnpUY0NXdjNFMVpyTWw?oc=5",
-          "published_at": "2026-12-28T07:19:13+00:00",
-          "paywalled": true
-        },
-        {
-          "name": "Axios",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsbXpkWGpjRjZ1bHNvOWVJYkZSN1VWenZWMVI5NDB5OHRwMmQtWGNrMG5XNFlQX1BiVVZ1VGxNdlA2dEliQjN5VVhyNWZMc0xBYUZ0bEdpU043djVpcEdtQTlNaFRidTdYZFREUmcwX1FCMmM?oc=5",
-          "published_at": "2026-12-28T08:36:29+00:00",
           "paywalled": false
         }
       ],
@@ -608,6 +782,10 @@
         {
           "at": "2026-12-29T03:38:27.386811+00:00",
           "source_count": 4
+        },
+        {
+          "at": "2026-12-29T07:48:35.838945+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -615,148 +793,8 @@
         "coverage_from": null,
         "search_query": "cuba democrats trump war",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
-      }
-    },
-    {
-      "id": "86bae64f5e78",
-      "title": "Cuba Cuts Diplomatic Ties With US After Airstrike on Havana Naval Yard",
-      "summary": "Cuba Cuts Diplomatic Ties With US After Airstrike on Havana Naval Yard Bloomberg",
-      "image": "",
-      "category": "World",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 40.6,
-      "published_at": "2026-12-28T17:21:14+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbmQ3eWRQX0kwbGh1SWdGYjA4T3hQcTdrMkpoX2VhWVpiN1BmVmwtajRMT05mOUV2ZHdhZ0FVSnRLbDJTLW1LNXlnbkI3R3dVUU1kUjlMMGRLSWVRVXBOZl8taXlnNnRMN2YzS2tEVEtYVV9iRFczNnNFRThqSmNmNDVnSjZLeWp5STdGVGN2UHpZbmpaNW9DNWZtWWFXRVNxdzFkOUEtYmdNUENSd0VNekx3?oc=5",
-          "published_at": "2026-12-28T17:21:14+00:00",
-          "paywalled": true
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaG9tOVpjbG4yVGRoY2hpdDhtSWxPODRlR3piUW1PT3NqQkdMSmU1Vm1USVBSemtpaHJETXhHaE5rbjVuR2ZaeDJST0wxSGJGeG1YZ192RHBidm1hZ3o0alJVUi1aNGhRN3YwZmVhOUE0RHJzNmI2ZEZfNDdKVnRQWmFMUUVuMGw1Vkx5WnlyUEFZYWYwUUltN3c1YVI5dDVqQmt6LVVVRUTSAa4BQVVfeXFMT1FJN3UtRkZIWENOUkI2RkUyMHNoQnVvRUJYalZuYUhVa1ZXZ1JWa2YybnltTm9pTWZWMGZscjJKSDN3SmhYY2hUcEE3cUowMHhONm5iTU9jZUM4bUtMQk9WSVJOem9ac3ZIcFNQbHQwM1ZTdjhhdDRDd2NGVEZRSEhEV1UteFN4U3ZPZnp2VWxyTURTdmlMSHd1cjNBQ0lxR3FobFpnekZ0T1c1bVhR?oc=5",
-          "published_at": "2026-12-28T15:27:35+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbmQ3eWRQX0kwbGh1SWdGYjA4T3hQcTdrMkpoX2VhWVpiN1BmVmwtajRMT05mOUV2ZHdhZ0FVSnRLbDJTLW1LNXlnbkI3R3dVUU1kUjlMMGRLSWVRVXBOZl8taXlnNnRMN2YzS2tEVEtYVV9iRFczNnNFRThqSmNmNDVnSjZLeWp5STdGVGN2UHpZbmpaNW9DNWZtWWFXRVNxdzFkOUEtYmdNUENSd0VNekx3?oc=5",
-      "first_reported_at": "2026-12-28T14:47:33+00:00",
-      "update_count": 3,
-      "updated": true,
-      "coverage_history": [
-        {
-          "at": "2026-12-28T16:36:15.397584+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2026-12-28T20:46:20.951776+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-29T00:49:09.058054+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2026-12-29T03:38:27.386811+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Colombia severs diplomatic ties with Cuba and Nicaragua",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM25TN2cyX1R5MUR5UERJR0VhbXB3NWlvVVpTeUlOU3ZqNGVSVEhoSjBmSXZMRFJONHJua3hNUnUzTTlRbVk3b21MYm1lckRaR0lqaEJVdHpnT3FESEhBclFNY0xKSDlWYnlUMFJGc3o2czNaNWdXaWU1UGtTRFRrZXRScHJndFZZVzNFWTFsREVMUS1MTzZQb01NSlZ2Vk1pRXNPVDQwdENZUnfSAbABQVVfeXFMTURvVE0xWU9IV3dCY0FIdWR0elRGaFEwM2JmTXNpSDhlS0kxMVBlM2JIU1ZBV1BiRmx2V2tVWkV6SjYtTUJhMkxjTThBVmZibHBvQnNEekVjOUZwVGY0VFlKNFJsdW5ZMXZyUUhxQzM2QlV4YndzdWl0R1FCck50Y2xaZmk2aGE4T1NSUXRFODRqaXVNXzV6Nm5Uekh4eFhoVDlqTEVoRVFsM3dONlp6d3Q?oc=5",
-            "published_at": "2026-12-15T08:00:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-15T08:00:00+00:00",
-        "search_query": "cuba cuts diplomatic",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "matched"
-      }
-    },
-    {
-      "id": "aaa773761bfb",
-      "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
-      "summary": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile Reuters",
-      "image": "",
-      "category": "Middle East",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 40.0,
-      "published_at": "2026-12-27T12:01:12+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5",
-          "published_at": "2026-12-26T17:11:21+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-27T12:01:12+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5",
-      "first_reported_at": "2026-12-27T12:01:12+00:00",
-      "update_count": 1,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-28T16:36:15.397584+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-28T20:46:20.951776+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-29T00:49:09.058054+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2026-12-29T03:38:27.386811+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
-            "source": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
-            "published_at": "2026-12-09T02:02:32+00:00"
-          },
-          {
-            "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXQyM2dyazNxXzJiVk9lTS1hV3MxV3lrS1RVZ0dKOWJjMW5kekJjanZoOHdCaWk3NFgwQm50SkNuNS1ZY3Z0VTUyTUNPVTZwNV9PZ3ZBTHQyV0RpTS1uQXNJR1RfcGRLaVloRDJSemNYWmhsMXRtZzE0dUZUNEhzQnhjMllyd09rSnpFMWJwYm5IM2ZrOXVLZndpZE5RZjBPNGk3NFBrWGNZYzBnVVFjSVpObnprdWJX?oc=5",
-            "published_at": "2026-12-15T20:58:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-09T02:02:32+00:00",
-        "search_query": "riyadh houthi women",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "matched"
       }
     },
     {
@@ -787,10 +825,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-28T16:36:15.397584+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-28T20:46:20.951776+00:00",
           "source_count": 1
         },
@@ -800,6 +834,10 @@
         },
         {
           "at": "2026-12-29T03:38:27.386811+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-29T07:48:35.838945+00:00",
           "source_count": 1
         }
       ],
@@ -876,6 +914,10 @@
         {
           "at": "2026-12-29T03:38:27.386811+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-29T07:48:35.838945+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -883,7 +925,7 @@
         "coverage_from": null,
         "search_query": "thailand supreme court election",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -915,10 +957,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2026-12-28T16:36:15.397584+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2026-12-28T20:46:20.951776+00:00",
           "source_count": 1
         },
@@ -928,6 +966,10 @@
         },
         {
           "at": "2026-12-29T03:38:27.386811+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-29T07:48:35.838945+00:00",
           "source_count": 1
         }
       ],
@@ -956,6 +998,72 @@
       "published_at": "2026-12-11T08:00:00+00:00"
     },
     {
+      "title": "Trump says US has launched strikes on Cuba’s drone and missile program",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
+      "published_at": "2026-12-28T07:55:00+00:00"
+    },
+    {
+      "title": "Miami's Little Havana erupts in celebration after US strikes on Cuba",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcTI4ajlNYVdCUFFENTAzWFRpRHdzbFFaSUxEZTQ2VmUtbjRqd2M3WHZDS2ZkT2hKUHp5bUpCd3VfUjhXb1NOajE4Z2lNWEU2b0tYTjVUU2x4aktFbTlSRFRsU3ltTF9IdzNBQlozY01ZZDhoSm01cTlrbC1BcGZBQ3BRcjM0LWk0MFBJdXhMc3JoREZaMS1UTW5XNnpUc0FnQ1Q1NHFPN1ZEb3ZtbEVRcWZB?oc=5",
+      "published_at": "2026-12-28T12:51:13+00:00"
+    },
+    {
+      "title": "Cuba: Frank Gardner on what comes next after US strikes Havana",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFByQUlxSzB4Sk80Z1VaRlJBSkYxVEREbjVLemZTdkE3bzNmRXRoeWg2aW9Ub0plOERHMnc4ZEpiVDZvcTR2MVpPYTMzNGpTSnBBcmVPTjZKN0k?oc=5",
+      "published_at": "2026-12-28T14:19:07+00:00"
+    },
+    {
+      "title": "UN chief Guterres condemns US strikes on Cuba, calls for de-escalation",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaDJ0UjRMeFFVZWRBWlBPRmF1XzNoZ3VWcEd1OF9iZExxeTlqeHB3MGwzZDNibmRBeGt3ZC1TTzNsVk9ucWVRenQwZTNXUTRUekl4VDNieGZ3d0hTZldPMmNJSS0tems2cmtuYWhKejFtWGZzdVlrV21hY1RCX1FRNzlfUEpEVUhnOW9OaFVicnBmT0RGOFF4d2NvdXhON3BEUjJWbm1kT1pHRWdfNGJSX0dFbw?oc=5",
+      "published_at": "2026-12-28T15:46:05+00:00"
+    },
+    {
+      "title": "Cuba calls for emergency meeting of UN Security Council after US strikes",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb2hrd1dRSmM3bFBpaXJYLU9QR1BjTUZtUXhVOUs4bjRhNDh5eTBPVkhocU1oTGpSTUpnZzV6X1liSVVUZ3ZhREhYMGdqZzZtYW5YbTJ1Q1N3emFJeVUxQnhEamthUkxyLVFEVHpKUFJoLU1Qd2RFYWFYVmlMZldnWWFrbEdScXplUlI3OGFLNWtVc2w1dEg4clA0Z2pYdXFQU0pHM1lrdmp5WURJRldrQW1fYk1vQ2s?oc=5",
+      "published_at": "2026-12-28T17:05:47+00:00"
+    },
+    {
+      "title": "Altria, Japan Tobacco plan joint takeover bid for UK's Imperial Brands, Nikkei Asia reports",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcFNseGRmWnoyZjBIaWFnZkhUdG5BZVBXOHM5VnNRZlhRdVl5TUFjcF8tMDY5Q0JQbjhraDllR0xrbkt5LXNpVU5aSEZyTzF1VHVNUmVHMzBkZndFQjdibW9hbVBVQy1GekJPUVFDSzJwcjV4RU85ZU42dVVOYmZvUVBVOGppNWVLbkpRUzkwTnBFa1FtaVM1WExZSDBJbHhRSV9jVU5XSmp4TWM0N0ptRVUxTGhSbVpkRlo4eUFKYUltdjVNa1RWRG9Zcmc?oc=5",
+      "published_at": "2026-12-11T13:02:33+00:00"
+    },
+    {
+      "title": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQW9UM0ZBRWZaS3MyN0lHWkliVmpRRGJ6TlZlTGg3WktOd1R3bDlBM04xb1lieW1FV3I1cHJ2MTN3SXZQc3N5clJ1V2JFTXJfR2Q3aVhsMmRtQXBwanBic3BhVmZKYkNrS1I4V1JZTmpRalBYS29Ib205TUk3Yi1QMU5pUkxBMTZObkxCVmtvZ3dvNUMtRDM2eEs2M0lWSERXZVZpNzZzNHRQVUVoY2lNckhTTFVNT0hT?oc=5",
+      "published_at": "2026-12-15T21:55:02+00:00"
+    },
+    {
+      "title": "Imperial Brands rejects latest $37 billion takeover bid",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRm9LRS1oR1paam1wNDZPRTNCWVFNdjJiamZvRTFWUHg0SmZjbzR2T1hzdEgwbjNKcTNsMGhhYjFlRndGVVZveWVCWU43d2pLRjhCNXN4ZzVvbGJwY2ltS3hkTDNEZVdSaU5ZZ3Q5LS1qX3dNNGI3YWRjRko3Ql9tYkR5S1hVU2s2dDFCYy1VUmJETFl6RUlycXBQUHBrZUd4SVlyaVhoc2Y4bjBoS21TUS03dm9OZDAtSV9OV2Z4NC1uWXl6U1BCem54dw?oc=5",
+      "published_at": "2026-12-17T17:18:59+00:00"
+    },
+    {
+      "title": "Imperial Brands rejects sweetened $38 billion takeover proposal from Altria, Japan Tobacco",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREtKNVpsOEZVMjdvTUpvZDU5cEFoY3lROHVaVGhZa01WTzB1VkZrNUJvOHViNkZOYVd1eGhrbHE4Vzk5MFJPM3JSVUhnZHZhMndBZi10T1BWSk0wd0wtUGhsN3ljRTNxemN2aXBfRVlUMEJ5bTNkTXVrczVyMVdyWjVCUGJEc21KM0VWS0NlWjZLV2ZyQ1N1NlNPY0YtY1FWalhwVFZmc1ZfVG9IT3Mtc3IyVklNZnlKRmlwTHZHZVpDUQ?oc=5",
+      "published_at": "2026-12-21T16:14:18+00:00"
+    },
+    {
+      "title": "Imperial Brands board ‘minded’ to back £30bn takeover bid",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOWlab1VGMFBPUzJNVDFoTmJ6QU1GSndDNWZROG5PSFF5bzRSV2NxeDZ5Q2lrbGlweGt5MEZ3dE9lbzdMOFVYSC1QV1pXZzNORFpjVVp2Mjc0NG05cnpORTh5RWUteUtmNDZsX2NIQ2JoSFRpamFXaVpFOHZGeU5CRGwzVEo?oc=5",
+      "published_at": "2026-12-24T07:24:20+00:00"
+    },
+    {
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pcU5FdTNKUDVEWVJVSTlPQ3J1VmxZcllxa21kOHB2YWpRVVUxbWszcU1HNEZMdXhFTFpyR19wcUF6VDU5ZXZ0dnQya0gwaW5FTFV4Nndka1N4VWs?oc=5",
+      "published_at": "2026-12-24T15:28:06+00:00"
+    },
+    {
       "title": "Iran says it has begun to break the US naval blockade: What are its options?",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWXdoUUdPNTE4c2FPakZwMWQ1c0lhdWthaENDMzVtUmRwdEFwVU0yd3Zfd3RBc1hwSGVNOTFpZmxIZFFnUV9jSW1ua0VEbHQyQk81RTVsSm1WeDRFVEliTFFSVThHczBiVzVsZ1Bjb2VSay1qT3c0M1FFMlZGdTZVcmZvRGExTnJsRkdxVGtQSU9vb1R2RnpLdE96d0xKNFM2ZDIyTkZla2puVm1rMGl5emdvaVpQaVXSAbwBQVVfeXFMTUFPR2F2S3N0di1reklVZ0pFOEpIcVQyMldOaE1NRG5oelRvVEpBa0lDWV9vSTRqQkRTcTZnOTJ3dElLUGlWNGVZUWRzUjVHUEc5a05zWUxEQktNWWFSVjR4RXhWQzdUZUliZEw0bDVaRWdEMG9xVUtiT2NESnpmSTNBV2taMEJLRy1INmswXy1va3lkZUgtZVpyYnlSQ29RQkhXOXF6LWZrbDVsQXNvOW50Q29URzI4SExYaGw?oc=5",
@@ -974,22 +1082,34 @@
       "published_at": "2026-12-27T00:30:00+00:00"
     },
     {
-      "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3hIQjZrMFhHVXZRN3JveWhFR2d0OGxwa01nTzQ1UTJWcndjdVYwbW13TC1MdzA1WDZJMzdXQ3Nub1pLYURNRU9xanFXVmNtLWU3U1o0T0tBenFucFNrUHpYM0pYTXNWYWRMMFRwVnFuRTdweHdHQklYTW1lNkloWmEyZFg4QUNIaGpxR1Y2WENyWk5tbDJGc1ZoeVRETWRnRWRqT3R1VmNIM0xFSDFQWS1VZ3FIeU9J?oc=5",
-      "published_at": "2026-12-22T23:33:00+00:00"
-    },
-    {
-      "title": "Trump says he will sign bill cracking down on chip exports",
-      "source": "Axios",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE82a3NSZXZ0YTcybEw2dGhDRXdxeHJUTGJzOWlCVzk1TU12ZkVLMEdpWDFkYlpfVWxFMEJpZnhURU5QNi00bGlLaXJVNGtrN25PRVlPNXFnWDZwa2h4cTd6VE83WTFaaGJkZE5iZDBPVFM4djB2a2FxRnBn?oc=5",
-      "published_at": "2026-12-24T18:32:38+00:00"
-    },
-    {
-      "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+      "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
       "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbmZKNGFPOWNSZ19ZMEFLZHozR00xNjF6dlBCR29DZkNWN1VHZmp4NWcwQ3YyTDNsSHFPWEE0bGxudVlRVWdJMFo0Y2wzTWVGRWJSdThJNjJVbkc0cDdHSUxBR2JFRHhld3J1WlRMeDQ3VzNpT1A1OGRFVlRuYnZXU2M1X3E0TzREcG9OeWpzaTNMMVFIM3UwcFhEcmUtQTNXOEpQWkswSXBneFhm0gGyAUFVX3lxTE5vLS1mU3J4Z3dKOG9TeUN5Ul8xS0RqNE5MVjh2YkpoNW00S1ZoUXFkcEFZamJqQmNjY1czNjZMa3pUenVabk9xbzkwTFkzWVV4QWkyYUNlS1prSENMb0gxOTB0VGZaOFJ3NHRxYU15V3RuTkpvbTY0RGx6OU9YY0NaZHplUW9meVlvSzZMWGZMMF9mY01OTFNlZm13QklFenJPQVhUc0lxeUZqdkgyZVc5ZGc?oc=5",
-      "published_at": "2026-12-25T09:03:34+00:00"
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJvMEpja2g1SHE0WEJ4akJpSXZsWW0zY0Z6T0RJc0FfcGtXNHVfaWZ6YV9VSUVJWHJxRlF3SmY2WXRyZ2Q5WjdPTVpUQlJldmV1S0pXanVyVVV3SkVJMUQ1cjVILXRBcjJ0bjE1RnBBSW15TEdNX1B5LUVqWTBHMVlQS3g3M2VrV05oeGw5YmZNSmJJbTQ1eXFWdXFUMktXWTdSczRNWHXSAa4BQVVfeXFMT1dWem1EeU0zVDd2eUFIQk9IeVFJQmpubndmNTBmbWtQZ2xwckJpcmpaaUN0U2ZwNzYxRG1CUTFLT0lkYXAyRk02S01GbkxwbFlrU2J1LUdIZnZ1aE80MG9YMXdWbTdYT0p2S3ZSb2toOUYxd0ZRaEZvQ2hNM2JWZzRReUQyOUIyNkdDdGVXV2I1OVVvNUdIZW9LTnNhaWVmbF9ZaWkwM0QxY3NHUEVn?oc=5",
+      "published_at": "2026-12-26T03:32:50+00:00"
+    },
+    {
+      "title": "Russia strikes Kyiv as Christmas ceasefire ends",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtUXRfYi1BUnA3NF9CZC1wNVZSbzhVQmVoUEtVNnlCMkQyU1ZITHhqMW1Lb0JfVEZEa2dacVpYMmtvQ00tcmxYZTcwbHBHWWJEc3BmU0pWX2U?oc=5",
+      "published_at": "2026-12-26T09:00:25+00:00"
+    },
+    {
+      "title": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXhENGNzdFZ6dDI0X0VRdk5fNTdFRS12Xzd3a3RUMmpLc2NBOThfWUpqWmVNRzBBa0g1cVBGa2JjcEdnM1BMa25HeW5IVE03UVRGRmMzN3NKZksxUW1UaFZkV2ZzUVVjTEtfZVV6QXVYZnRQcHBzNnRralIzb19zbE9TMDNTT21wY3dCVzgzN002M0E2TnRfUTRNQVBCMUN6ckh4bWxjOE9Mdk5hdG5ONVFn?oc=5",
+      "published_at": "2026-12-13T08:00:00+00:00"
+    },
+    {
+      "title": "At least 18 killed in Saudi strike in Yemen, Houthi-run TV reports",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB?oc=5",
+      "published_at": "2026-12-27T20:56:14+00:00"
+    },
+    {
+      "title": "AI Cyberattacks Could Freeze Bank Accounts, UK’s Burnham Warns",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbmNCVmYzUEg4cUNGU2k0XzdsQzBBSzZSNDhEUVVGMEVHQVlGMnl5cURFbFVITTdoQ1pja05Cc2sxZDdLak9UUDltZ3JCUVhHOUtGWmtreThMajViVGhJT3Zwcm1LZkFtSkptZ1UwWHR4eFFZTFJ3NnpfOXQzYzN5N2Z3OG1GUU55MFFSeDV1NTZISXZVMDg4eEtORUhtTDMzVVB4OUZIc2RBMU5mSkdvLTRB?oc=5",
+      "published_at": "2026-12-16T06:00:00+00:00"
     },
     {
       "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
@@ -1002,24 +1122,6 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
       "published_at": "2026-12-23T09:06:00+00:00"
-    },
-    {
-      "title": "Colombia severs diplomatic ties with Cuba and Nicaragua",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM25TN2cyX1R5MUR5UERJR0VhbXB3NWlvVVpTeUlOU3ZqNGVSVEhoSjBmSXZMRFJONHJua3hNUnUzTTlRbVk3b21MYm1lckRaR0lqaEJVdHpnT3FESEhBclFNY0xKSDlWYnlUMFJGc3o2czNaNWdXaWU1UGtTRFRrZXRScHJndFZZVzNFWTFsREVMUS1MTzZQb01NSlZ2Vk1pRXNPVDQwdENZUnfSAbABQVVfeXFMTURvVE0xWU9IV3dCY0FIdWR0elRGaFEwM2JmTXNpSDhlS0kxMVBlM2JIU1ZBV1BiRmx2V2tVWkV6SjYtTUJhMkxjTThBVmZibHBvQnNEekVjOUZwVGY0VFlKNFJsdW5ZMXZyUUhxQzM2QlV4YndzdWl0R1FCck50Y2xaZmk2aGE4T1NSUXRFODRqaXVNXzV6Nm5Uekh4eFhoVDlqTEVoRVFsM3dONlp6d3Q?oc=5",
-      "published_at": "2026-12-15T08:00:00+00:00"
-    },
-    {
-      "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
-      "published_at": "2026-12-09T02:02:32+00:00"
-    },
-    {
-      "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXQyM2dyazNxXzJiVk9lTS1hV3MxV3lrS1RVZ0dKOWJjMW5kekJjanZoOHdCaWk3NFgwQm50SkNuNS1ZY3Z0VTUyTUNPVTZwNV9PZ3ZBTHQyV0RpTS1uQXNJR1RfcGRLaVloRDJSemNYWmhsMXRtZzE0dUZUNEhzQnhjMllyd09rSnpFMWJwYm5IM2ZrOXVLZndpZE5RZjBPNGk3NFBrWGNZYzBnVVFjSVpObnprdWJX?oc=5",
-      "published_at": "2026-12-15T20:58:00+00:00"
     },
     {
       "title": "Unseated Israeli PM Netanyahu calls for protests against Eisenkot",
@@ -1040,16 +1142,34 @@
       "published_at": "2026-12-20T11:14:22+00:00"
     },
     {
+      "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
+      "published_at": "2026-12-29T04:28:28+00:00"
+    },
+    {
+      "title": "UK watchdog warns consumers against sharing bank logins with AI agents",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
+      "published_at": "2026-12-29T03:57:13+00:00"
+    },
+    {
+      "title": "Houthi-run Saba says at least 15 killed in Saudi strike on Yemen's Mocha",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV21raHNRM2VLTFpoX2h1MWhSc2FsdGRzc2lCMG5ra0JBM1lpMTk1Y3djNXBoVjNxeDVEVHVfeGg5bDR4elkyM29kamJMbHF5cVJIMUFOeVFYNC11aHE1S1gxcld6LXhJNjJ5cXd2UWwxY2U3ejJLb0xzNTdQelhjSlZreWpJS25WQ0M4Z1JaMjBoZXpsNUZZbURhUmdVeUd3MGV1dTd6WV9ZckpyWjZ1aThMQ1dNbGZqWWtibE9na3dXQmxheGtGcg?oc=5",
+      "published_at": "2026-12-29T02:18:37+00:00"
+    },
+    {
+      "title": "Protests erupt after US strikes on Cuba",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSWluR0w2N3A0NW12MGlMN1pKME5VaGJwRDEtVXB1TkRfaDMwU3hpQzB4MlUtU1BSc2pva3dnd2pYc3pESmMzeE4yUlRJMk1CSlcwdUZCLVBfX1JBYi1XX2NZT2JxQTc4djdhT2J2dlBacVRkLWs3d0lsRnJMb0hOdnZSU2JxTnpfN1ZyOG9DV2JNMGExRlpWbkR6WnQ?oc=5",
+      "published_at": "2026-12-29T00:24:00+00:00"
+    },
+    {
       "title": "Putin admits Russian missile crossed into Finland last week in an ‘unintentional’ incident",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWZoZ1pWZThpV09ZWmxxdTB0azBGdmd6dGJmdU16QldhVG0tcVJ4YTl3NVd2WnRwM05qTFQzdFFyTy1mYzA5ZjJXMmRmNXZsaTdWc1dKLWRnOGNYZnYzSGZvYlkyWFdRbmJkcTlpZTM5R05ORVVBcTk2QmdaQWRaaTN6VXhRZXE1cmdleTZXNXNyUQ?oc=5",
       "published_at": "2026-12-29T00:07:00+00:00"
-    },
-    {
-      "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
-      "published_at": "2026-12-28T23:42:23+00:00"
     },
     {
       "title": "Cuba strikes spur Democrats to seek limits on Trump's war powers",
@@ -1094,12 +1214,6 @@
       "published_at": "2026-12-28T08:29:23+00:00"
     },
     {
-      "title": "Trump says US has launched strikes on Cuba’s drone and missile program",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
-      "published_at": "2026-12-28T07:55:00+00:00"
-    },
-    {
       "title": "Swisscom CEO says cyberattacks have surged since late September",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOXVrcHpERmF5TFZYZXF4MzdTNWdfTVZpaVFaQXNZb21qNUxXRExWVGVySTBPOXJPX1cyT2FhVHRseG42a2dRM0gxZzFWZkN6dXhsOXpMSExDNmI4TUFKNmRPVDNuNkZnSFM3MkNqcmFrRmRNLW9TYWVJalJzRm8zVy00Y3ZGM1hNdHkyeGFaX1ZRSVJfdXFWajZNOVpjM09FemxiS0VDaloxTUQxV1J6UkJPUG1oYU0?oc=5",
@@ -1122,12 +1236,6 @@
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONkJ6Vjdpd04ycVdhMWRRcnJOM0Z3WjN4aWRSdWw1U1pIVGxWVXpCTnJseERUQ2lOdFV4YXlfMWE3QkJSMkJURXVOak5VcUtsZ3QtbDEyZTdMNGdOcmI4UU9kSFZlRWM1MndoV2g2SnQ2VUlmS2pkejRpMGl4MTZZOHQ2emg0VWtFY0d5SnBCTWo3Wng1QVhES1ZtMTVFZnlCeGp2YnZUTUNJcDgtUENVcFNVYkJPclBBU2xQeGhzRHl2dER2dkxOYUxPVUhzSVdHX3pjcmV1RW1nZw?oc=5",
       "published_at": "2026-12-28T06:00:00+00:00"
-    },
-    {
-      "title": "At least 18 killed in Saudi strike in Yemen, Houthi-run TV reports",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB?oc=5",
-      "published_at": "2026-12-27T20:56:14+00:00"
     },
     {
       "title": "Serbia's Saicic set to win presidential vote-pollster",
@@ -1322,12 +1430,6 @@
       "published_at": "2026-12-26T10:15:00+00:00"
     },
     {
-      "title": "Russia strikes Kyiv as Christmas ceasefire ends",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtUXRfYi1BUnA3NF9CZC1wNVZSbzhVQmVoUEtVNnlCMkQyU1ZITHhqMW1Lb0JfVEZEa2dacVpYMmtvQ00tcmxYZTcwbHBHWWJEc3BmU0pWX2U?oc=5",
-      "published_at": "2026-12-26T09:00:25+00:00"
-    },
-    {
       "title": "At least 14 people killed in retirement home fire in southern Brazil",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
@@ -1356,12 +1458,6 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY3dkMjAtdjFjZ2RDRVJkNEZFb1FXX1VHY1FURXJYNHAwSGxtV2o2TVk2clJUZDcteFBsMGp0QkFXWTBnX2x4OFZRRUx1X0h2WGJFd2liQ2ZtSUFoMXRFejVqbnlybXFIZEpBYlc2R0VkY21OWTlYT3J2WUZaaTRUVjZKWUNLLVZiUXd0U2d5Y1AtQlVXa3pteEZhR2hIYkhFVjJKRTVB0gGrAUFVX3lxTE9EUFBIMDROTjExSEFVSE5lcnFZRERyb19sSXNJZVhubDdmTGs3WHg4UlBFUXAzaHRzSGtsLW5GS1RfWXMtU3NGQ0ZIV1hsUGkydGtJWTJxVXpTb0J3b2tlUDV1LTNpZFZGYUo4VHBLM2VJSkotR1NoTFNSdElrTl9keW9oYmgtWFUtV05hbU5zVXE4WG00VXZ0cTdqdTZNVEp2bVpOUE9EVXZ3SQ?oc=5",
       "published_at": "2026-12-26T03:35:37+00:00"
-    },
-    {
-      "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJvMEpja2g1SHE0WEJ4akJpSXZsWW0zY0Z6T0RJc0FfcGtXNHVfaWZ6YV9VSUVJWHJxRlF3SmY2WXRyZ2Q5WjdPTVpUQlJldmV1S0pXanVyVVV3SkVJMUQ1cjVILXRBcjJ0bjE1RnBBSW15TEdNX1B5LUVqWTBHMVlQS3g3M2VrV05oeGw5YmZNSmJJbTQ1eXFWdXFUMktXWTdSczRNWHXSAa4BQVVfeXFMT1dWem1EeU0zVDd2eUFIQk9IeVFJQmpubndmNTBmbWtQZ2xwckJpcmpaaUN0U2ZwNzYxRG1CUTFLT0lkYXAyRk02S01GbkxwbFlrU2J1LUdIZnZ1aE80MG9YMXdWbTdYT0p2S3ZSb2toOUYxd0ZRaEZvQ2hNM2JWZzRReUQyOUIyNkdDdGVXV2I1OVVvNUdIZW9LTnNhaWVmbF9ZaWkwM0QxY3NHUEVn?oc=5",
-      "published_at": "2026-12-26T03:32:50+00:00"
     },
     {
       "title": "A crush at a Christmas charity event in southern Nigeria leaves at least 19 dead",
@@ -1404,6 +1500,12 @@
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
       "published_at": "2026-12-25T12:38:55+00:00"
+    },
+    {
+      "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbmZKNGFPOWNSZ19ZMEFLZHozR00xNjF6dlBCR29DZkNWN1VHZmp4NWcwQ3YyTDNsSHFPWEE0bGxudVlRVWdJMFo0Y2wzTWVGRWJSdThJNjJVbkc0cDdHSUxBR2JFRHhld3J1WlRMeDQ3VzNpT1A1OGRFVlRuYnZXU2M1X3E0TzREcG9OeWpzaTNMMVFIM3UwcFhEcmUtQTNXOEpQWkswSXBneFhm0gGyAUFVX3lxTE5vLS1mU3J4Z3dKOG9TeUN5Ul8xS0RqNE5MVjh2YkpoNW00S1ZoUXFkcEFZamJqQmNjY1czNjZMa3pUenVabk9xbzkwTFkzWVV4QWkyYUNlS1prSENMb0gxOTB0VGZaOFJ3NHRxYU15V3RuTkpvbTY0RGx6OU9YY0NaZHplUW9meVlvSzZMWGZMMF9mY01OTFNlZm13QklFenJPQVhUc0lxeUZqdkgyZVc5ZGc?oc=5",
+      "published_at": "2026-12-25T09:03:34+00:00"
     },
     {
       "title": "Why is Sheikh Hasina's planned return to Bangladesh contentious?",
@@ -1478,6 +1580,12 @@
       "published_at": "2026-12-24T18:51:14+00:00"
     },
     {
+      "title": "Trump says he will sign bill cracking down on chip exports",
+      "source": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE82a3NSZXZ0YTcybEw2dGhDRXdxeHJUTGJzOWlCVzk1TU12ZkVLMEdpWDFkYlpfVWxFMEJpZnhURU5QNi00bGlLaXJVNGtrN25PRVlPNXFnWDZwa2h4cTd6VE83WTFaaGJkZE5iZDBPVFM4djB2a2FxRnBn?oc=5",
+      "published_at": "2026-12-24T18:32:38+00:00"
+    },
+    {
       "title": "Judge throws out lawsuit challenging Donald Trump’s planned presidential library tower in Miami",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdGE0azJHVWZEeXZJTUtxa1pMbkdiZDFvSloyVVItcVVabktORDlHQzVDRjZPaWM0M0JDNVRiYTRmLXdEQmN4MVcwbXYwRjFzRjhDM18zX1AxRGI2ZzhOZ3NhY3Q3WjFvenlzMk1BVUVJdW81VzNELWNhaTJmX0NiQzZNM3c5VzdWSnJ2WVhNcUk?oc=5",
@@ -1500,12 +1608,6 @@
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV001eHRSQkxHeVVfMWZpTXRVZGdybnRWS01MeXdSYzJhWTdrLW9qOFZ5YjVURUFsVU9jYzkxR0NETUxndTFONjdzRGJmTFdQQjEtNXEyelNrMU5kbDFEQ3dERWFzMndNQldJYnQ3OXpUMDFXMW9OSFFQS19pRkFFazZqSFBWV3RENnlxeWRXZGQ2UQ?oc=5",
       "published_at": "2026-12-24T15:31:00+00:00"
-    },
-    {
-      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pcU5FdTNKUDVEWVJVSTlPQ3J1VmxZcllxa21kOHB2YWpRVVUxbWszcU1HNEZMdXhFTFpyR19wcUF6VDU5ZXZ0dnQya0gwaW5FTFV4Nndka1N4VWs?oc=5",
-      "published_at": "2026-12-24T15:28:06+00:00"
     },
     {
       "title": "Workers rebuild large Christmas tree in Beirut torched during protests by Hezbollah supporters",
@@ -1608,12 +1710,6 @@
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
       "published_at": "2026-12-24T07:41:07+00:00"
-    },
-    {
-      "title": "Imperial Brands board ‘minded’ to back £30bn takeover bid",
-      "source": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOWlab1VGMFBPUzJNVDFoTmJ6QU1GSndDNWZROG5PSFF5bzRSV2NxeDZ5Q2lrbGlweGt5MEZ3dE9lbzdMOFVYSC1QV1pXZzNORFpjVVp2Mjc0NG05cnpORTh5RWUteUtmNDZsX2NIQ2JoSFRpamFXaVpFOHZGeU5CRGwzVEo?oc=5",
-      "published_at": "2026-12-24T07:24:20+00:00"
     },
     {
       "title": "Malaysia king orders ministers who resigned to stay on amid political row",
@@ -1892,6 +1988,12 @@
       "published_at": "2026-12-22T23:46:54+00:00"
     },
     {
+      "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3hIQjZrMFhHVXZRN3JveWhFR2d0OGxwa01nTzQ1UTJWcndjdVYwbW13TC1MdzA1WDZJMzdXQ3Nub1pLYURNRU9xanFXVmNtLWU3U1o0T0tBenFucFNrUHpYM0pYTXNWYWRMMFRwVnFuRTdweHdHQklYTW1lNkloWmEyZFg4QUNIaGpxR1Y2WENyWk5tbDJGc1ZoeVRETWRnRWRqT3R1VmNIM0xFSDFQWS1VZ3FIeU9J?oc=5",
+      "published_at": "2026-12-22T23:33:00+00:00"
+    },
+    {
       "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
@@ -2124,12 +2226,6 @@
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdFBGUVNvU1pDY3pKeU1jcDhzVWtkT25mSXhpM1FCeTRVNVI0QkdXRGlEdFRTTTBEYVRwQWluQU4tNlRBUS1Id2tKT0pybEhxLU00VHgzcVF4MFBDcklCUVBIcDk1emdKam1aWHlsYjMyaWo2VDJGV3lvWkFyREw2UVdaY0FaS21PdWlpbHpzMmJVUFlCdFhWd2NLV2hKczRq?oc=5",
       "published_at": "2026-12-21T16:45:00+00:00"
-    },
-    {
-      "title": "Imperial Brands rejects sweetened $38 billion takeover proposal from Altria, Japan Tobacco",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREtKNVpsOEZVMjdvTUpvZDU5cEFoY3lROHVaVGhZa01WTzB1VkZrNUJvOHViNkZOYVd1eGhrbHE4Vzk5MFJPM3JSVUhnZHZhMndBZi10T1BWSk0wd0wtUGhsN3ljRTNxemN2aXBfRVlUMEJ5bTNkTXVrczVyMVdyWjVCUGJEc21KM0VWS0NlWjZLV2ZyQ1N1NlNPY0YtY1FWalhwVFZmc1ZfVG9IT3Mtc3IyVklNZnlKRmlwTHZHZVpDUQ?oc=5",
-      "published_at": "2026-12-21T16:14:18+00:00"
     },
     {
       "title": "European investigators visit Serbia after explosives factory blasts kill 16 people",
@@ -2660,12 +2756,6 @@
       "published_at": "2026-12-17T17:46:04+00:00"
     },
     {
-      "title": "Imperial Brands rejects latest $37 billion takeover bid",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRm9LRS1oR1paam1wNDZPRTNCWVFNdjJiamZvRTFWUHg0SmZjbzR2T1hzdEgwbjNKcTNsMGhhYjFlRndGVVZveWVCWU43d2pLRjhCNXN4ZzVvbGJwY2ltS3hkTDNEZVdSaU5ZZ3Q5LS1qX3dNNGI3YWRjRko3Ql9tYkR5S1hVU2s2dDFCYy1VUmJETFl6RUlycXBQUHBrZUd4SVlyaVhoc2Y4bjBoS21TUS03dm9OZDAtSV9OV2Z4NC1uWXl6U1BCem54dw?oc=5",
-      "published_at": "2026-12-17T17:18:59+00:00"
-    },
-    {
       "title": "Heavy rains trigger landslide in Peru's Andes, killing at least 13",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObVFZRVNWYzVhVkpxVWhvMWhvY2h5VGliNE1mbzh0Y0JyLWktSzI3V00xc3BtbXBNLXVjd0t0R280STc1QVhucVVHRW1BYXpFR1lXMkNkQW1jZkg0QUpJc25XVHh6NXVHXy1peV8yU2JvdThYZlN4SlFEb3JsN2Yzc2laN1l5ZUdBRkszeElmcFAtY3NHaTBHZkk0NVJtZ3JRMGdWMVpSTlI2Ukl3QVRkUWdCVTNVQmJGUkZDSkxEWGpOdw?oc=5",
@@ -2984,12 +3074,6 @@
       "published_at": "2026-12-16T06:55:11+00:00"
     },
     {
-      "title": "AI Cyberattacks Could Freeze Bank Accounts, UK’s Burnham Warns",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbmNCVmYzUEg4cUNGU2k0XzdsQzBBSzZSNDhEUVVGMEVHQVlGMnl5cURFbFVITTdoQ1pja05Cc2sxZDdLak9UUDltZ3JCUVhHOUtGWmtreThMajViVGhJT3Zwcm1LZkFtSkptZ1UwWHR4eFFZTFJ3NnpfOXQzYzN5N2Z3OG1GUU55MFFSeDV1NTZISXZVMDg4eEtORUhtTDMzVVB4OUZIc2RBMU5mSkdvLTRB?oc=5",
-      "published_at": "2026-12-16T06:00:00+00:00"
-    },
-    {
       "title": "How will judges reach a decision in Philippine VP Duterte's impeachment trial?",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZFdMU2RGTmdOb0U0VE5teEJ6bFhOQ1VOY0ZES2R5bFlFcXZnS0ZUblhUd1MtNzdiOVloMHpUd2VJOWVTNXZnOXJQbDhYZGlWV21yYWc2WXF0aUdEX1phTzdhc2c0ZXl5UkVNZ1VDSGk5cWN4OTVXX3BTT0c1alAwMFlOQ0VaU0xpSnltbE04UmNFXzRhZVlnMHhBbDdNMlRDQjJ3bGlTM0JUN3BTaVVpYTFTOTE1X3FfMmt0U1VnT3dXeUI0?oc=5",
@@ -3044,16 +3128,16 @@
       "published_at": "2026-12-15T22:00:42+00:00"
     },
     {
-      "title": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQW9UM0ZBRWZaS3MyN0lHWkliVmpRRGJ6TlZlTGg3WktOd1R3bDlBM04xb1lieW1FV3I1cHJ2MTN3SXZQc3N5clJ1V2JFTXJfR2Q3aVhsMmRtQXBwanBic3BhVmZKYkNrS1I4V1JZTmpRalBYS29Ib205TUk3Yi1QMU5pUkxBMTZObkxCVmtvZ3dvNUMtRDM2eEs2M0lWSERXZVZpNzZzNHRQVUVoY2lNckhTTFVNT0hT?oc=5",
-      "published_at": "2026-12-15T21:55:02+00:00"
-    },
-    {
       "title": "Russia and Ukraine begin largest prisoner exchange of the war",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-15T21:32:38+00:00"
+    },
+    {
+      "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXQyM2dyazNxXzJiVk9lTS1hV3MxV3lrS1RVZ0dKOWJjMW5kekJjanZoOHdCaWk3NFgwQm50SkNuNS1ZY3Z0VTUyTUNPVTZwNV9PZ3ZBTHQyV0RpTS1uQXNJR1RfcGRLaVloRDJSemNYWmhsMXRtZzE0dUZUNEhzQnhjMllyd09rSnpFMWJwYm5IM2ZrOXVLZndpZE5RZjBPNGk3NFBrWGNZYzBnVVFjSVpObnprdWJX?oc=5",
+      "published_at": "2026-12-15T20:58:00+00:00"
     },
     {
       "title": "Watch Trump, Xi to Discuss AI Safety",
@@ -3138,6 +3222,12 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGdvOXJsQ3pnd0g2UzFLRVhmMERkdVNQMUFUTE9Ed1JLc2dSQ0NHc1poWWNLN2FNMmtuZmh4dkV4SGgyMlo5MU9GWkU1RGxjWUd2MUJNWWh5Q2pXVVlpVFJ2T3poMVBQZ2FscXYya09tMk1iSGpBODF2clZZY1VvR2hSa3ZaUHRINU9wT2VhekJwVVE1aDBRWjZ6emVWcTlhQk1Nd2pVcU4wX3M?oc=5",
       "published_at": "2026-12-15T08:25:10+00:00"
+    },
+    {
+      "title": "Colombia severs diplomatic ties with Cuba and Nicaragua",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM25TN2cyX1R5MUR5UERJR0VhbXB3NWlvVVpTeUlOU3ZqNGVSVEhoSjBmSXZMRFJONHJua3hNUnUzTTlRbVk3b21MYm1lckRaR0lqaEJVdHpnT3FESEhBclFNY0xKSDlWYnlUMFJGc3o2czNaNWdXaWU1UGtTRFRrZXRScHJndFZZVzNFWTFsREVMUS1MTzZQb01NSlZ2Vk1pRXNPVDQwdENZUnfSAbABQVVfeXFMTURvVE0xWU9IV3dCY0FIdWR0elRGaFEwM2JmTXNpSDhlS0kxMVBlM2JIU1ZBV1BiRmx2V2tVWkV6SjYtTUJhMkxjTThBVmZibHBvQnNEekVjOUZwVGY0VFlKNFJsdW5ZMXZyUUhxQzM2QlV4YndzdWl0R1FCck50Y2xaZmk2aGE4T1NSUXRFODRqaXVNXzV6Nm5Uekh4eFhoVDlqTEVoRVFsM3dONlp6d3Q?oc=5",
+      "published_at": "2026-12-15T08:00:00+00:00"
     },
     {
       "title": "US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner",
@@ -3656,12 +3746,6 @@
       "published_at": "2026-12-11T16:46:50+00:00"
     },
     {
-      "title": "Altria, Japan Tobacco plan joint takeover bid for UK's Imperial Brands, Nikkei Asia reports",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcFNseGRmWnoyZjBIaWFnZkhUdG5BZVBXOHM5VnNRZlhRdVl5TUFjcF8tMDY5Q0JQbjhraDllR0xrbkt5LXNpVU5aSEZyTzF1VHVNUmVHMzBkZndFQjdibW9hbVBVQy1GekJPUVFDSzJwcjV4RU85ZU42dVVOYmZvUVBVOGppNWVLbkpRUzkwTnBFa1FtaVM1WExZSDBJbHhRSV9jVU5XSmp4TWM0N0ptRVUxTGhSbVpkRlo4eUFKYUltdjVNa1RWRG9Zcmc?oc=5",
-      "published_at": "2026-12-11T13:02:33+00:00"
-    },
-    {
       "title": "Cyber attack at Hargreaves Lansdown prompts rivals to check their security",
       "source": "Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa0tRZGpTeXhkb3ZuOVN2Tktrc1FaclBVdWNHSGtmb2VIR0ZSZlZpcW1CNWhQdDVxQk5HX0tvZy02c2VTYWRidjJmMU5VMGtMcS1kZE1VcWU3RWNoN3ZjR09NWUJpTlNQeERiUkx1eGpXQnhHc0xYazBEMk1oVlZ3VWF6WTY?oc=5",
@@ -3900,51 +3984,72 @@
       "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeEU0S1hxUHBmX0tMSlJPeEVReUdhaXVGVF9RV0k5WDlUQVk1Wmh1WW5Nb0EzOGN0SWFZRk8xVzkwV2x6UjVoaWZtdENsX1JyVlliMzVjTVZFVFRXS1NVbjRsZmJGZ3ptVnFiTWoxb3dFbm9UeldYcWwwR1BpSXB0TEkxTE8tcWxEVGlNR0JLRUs2c2dTenBfX2ZrVjMzY2VWcnRqcS1peXBLQmlYLXNJZDNVVkI3dw?oc=5",
       "published_at": "2026-12-09T10:13:11+00:00"
-    },
-    {
-      "title": "North Korea fires multiple ballistic missiles towards sea, South Korea says",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTk5HNC1yMGlxRXVhS3FnYS13N0RRQTdid1VLZUozNmxzanl1WmRVNjVzRU5iNE5aV2FrXzBmUmI0TVdjdDhFZVNLNWVOTkFRTmZhbU45RzdqTWhuczI0azNXR2laNG02bjh6Q29MZG5xTDlwcTVDYjh0SjdITldZMEt0R2t2d0l2UWZ6QTE2aUhUQWcyZDdOcU9ZeU9qWHk3ZUx0X29VWEJCNFNIWHlEa25kUVVnSExHWFZoSW1qck1GZ2h3ek1ZTkJNelI?oc=5",
-      "published_at": "2026-12-09T09:47:41+00:00"
-    },
-    {
-      "title": "What is neuralese, the AI ‘language’ Microsoft is warning about?",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSG5EZms1S0NZOGxOQlFNdkpVV2o1bUtVTUd2dHlsM3ZDMng3TTBJSDNFVExNeG1qdEhKMVYxV0x0MWhCYmlvb21kWDdhaDh4eVpjS2ZObkFoUFkyelgzZF9yLUdNdXRSa1RBVzBDbjljN0c3VF93NjBfUTJpUzRtZW96OGlXWDJ4MnVGNU9ZeHJiSnpNTUVKRW1lbGR6ZVNOZWFz0gGoAUFVX3lxTE4tMzI1R0w4Z0hVdW5yblM0b0VaMm5NQlUwM0k1SG9rRjRiYnIzRDJ1Q0l1a240VzAzaWhwc0tTQzdNZzJCNU16QllnSXBVX3lWM0RTZ20zQm4zNWl3aEQ0VlBnYlhXRlBUMTg2MU1WRjBFSHQ2X0FZbTZvOGtrNnc0LW1GbEtESlYxWGFMb2xRbHhtMjNDbzA3N0pPdkZTWHNCZDlyZ3ZvVg?oc=5",
-      "published_at": "2026-12-09T09:41:23+00:00"
-    },
-    {
-      "title": "Melrose in talks over £8.8bn private equity takeover",
-      "source": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS09va3cycGsxcnItUEJ5OGx1R1V6NXlyS25wZTBnZDlmcU9JZ3UtSF9vRldTNlJCRk5zZ3YwejQyTkRJM3pjaXdjeVZJVFdHZ1A0Slpscm4yY0gwLU9GRWtxQ1pTeERrdkR2ODBJeE9yeG80NDNuY3RMOElvWEE5OWYxbEw?oc=5",
-      "published_at": "2026-12-09T09:24:52+00:00"
-    },
-    {
-      "title": "EXCLUSIVE: Inside the hunger zone in South Sudan as famine looms",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTGp3N012UWFNaUJLbGgzaEpHeWV1MUM0Uk9DbUdSN1hNQWhFdHRsaExmQkpCZjUzLTdhQ3NtQi1aNUxtRUFYVUloUW5ndjNSY25QdmU0R2h1YkV5OXJ1QS1yQUR5TGhEdldtODNfamZ5RnFqMHFzaEtYWFpuUFQyWDRWZ2Q2ZHVjbEFEZVRPRTJFRC1QNDRR?oc=5",
-      "published_at": "2026-12-09T08:00:00+00:00"
-    },
-    {
-      "title": "Samsung to buy Modexus in record $14.5 billion deal, its latest bet on data centre cooling",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMW9GTThRcjN1WUxKd0hqbk1Bb0c4TUR4Z1dpWUJ3aGZXNm5lYzk5V3RpdGpRYjZMbXJsUWdQR2NndS1TbWdBYUo1Zi10Y3haUEExM3FYb3RzSzJ2UEVMemNhc3ZoVlo0LTRKNEozdXNVMmQ3akRkb09CMFdyNmFuUU1sWnZReVZ3RFJ4Wm91UUdoV2NCOFgtNFhLSnBPZm1pOTJLazJ1ZlNMVGlmSEE?oc=5",
-      "published_at": "2026-12-09T07:38:47+00:00"
-    },
-    {
-      "title": "House GOP Offers Stopgap to Avert Shutdown, Omits Iran War Limit",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOWdWNDBEY1p0NW03U0wyX1FLUXozTkdDMzhnN3JMSmNKbjcwSnhZUWJzeVV6YWJtUFBJa2U1Y2hIXzBXM3NNdEE2T245cjVxYVdUWUJuS0wwUEFSZlktdEtkdDVvLVBoR2xrclkycDk0LUJBR254S1BiNHkwd21PN0JRYlFHd1ZMOVcySGpzcnI3T0JUa3pEZW1HZkNMSE1fRGRUM2ZaQ0dDSDUtZV9JZ3pQU0M?oc=5",
-      "published_at": "2026-12-09T04:06:00+00:00"
-    },
-    {
-      "title": "AI is ‘slipping beyond our control’, top Microsoft executive warns",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFp5YmJ0M0xtUUtRT3B5WFRPY1dmYlRwRzgtWktwcTc3YWVNQWFsLWVubFQ2bTFxNG9PeTdqX25nUFg1T2lzb1hJa0NYakRxWGItZWJka1FfRW83TXl2VDVoNVVEaUtUTHdrMUFNcmdVQnM5cS1yR0h4dV9NeWd4S2NCM1lJeHBHRGhxN2xiYno1QWJJZW0yenRHSWdHOHlkX1ZIck16Q2FjbU3SAbABQVVfeXFMT05aQWFySkw1UEJIZVprLWJOUnd2ckltVjNmcS0wOWZTVFprU09PRHZnaUFmMTdTXzMxdXhJZWRlcHBMNlJlSFI0UWJQaWl5LUx5WmZHalFjQ1ZYWEcwZ2JyTVNGcGhhQThJM2M1SVRQdkJVSmhMM3U4U2dxMXpURnZoVEV3ZGhZZnFBazZneV9Mc1VfbTdEcUxxOXBnV1U4VG5DRDFlSEp1MFhYLW1QcUY?oc=5",
-      "published_at": "2026-12-09T03:05:14+00:00"
     }
   ],
   "context_checks": {
+    "00a4f456bc58": {
+      "version": 4,
+      "query": "putin russian finland",
+      "at": "2026-12-29T07:48:35.838945+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "2ad63eafea08": {
+      "version": 4,
+      "query": "thailand supreme court election",
+      "at": "2026-12-29T07:48:35.838945+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "324a4ebf0e25": {
+      "version": 4,
+      "query": "cuba democrats trump war",
+      "at": "2026-12-29T07:48:35.838945+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "4eeb1a7d1873": {
+      "version": 4,
+      "query": "russia kyiv christmas",
+      "at": "2026-12-29T07:48:35.838945+00:00",
+      "stage": 3,
+      "matched": true,
+      "exhausted": false,
+      "searched_days": 730
+    },
+    "1f2614f7771b": {
+      "version": 4,
+      "query": "greece astronaut prepares",
+      "at": "2026-12-29T07:48:35.838945+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "efbe4993b960": {
+      "version": 4,
+      "query": "saba saudi yemen strike",
+      "at": "2026-12-29T07:48:35.838945+00:00",
+      "stage": 0,
+      "matched": true,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "ca4b33e6d832": {
+      "version": 4,
+      "query": "uk ai watchdog",
+      "at": "2026-12-29T07:48:35.838945+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
     "3840c0dd8d38": {
       "version": 4,
       "query": "swisscom ceo september",
@@ -3953,24 +4058,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "00a4f456bc58": {
-      "version": 4,
-      "query": "putin russian finland",
-      "at": "2026-12-29T03:38:27.386811+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 365
-    },
-    "2ad63eafea08": {
-      "version": 4,
-      "query": "thailand supreme court election",
-      "at": "2026-12-29T03:38:27.386811+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 365
     },
     "ab42d2669dbe": {
       "version": 4,
@@ -4011,15 +4098,6 @@
     "53fcb2fd33bf": {
       "version": 4,
       "query": "us cuba protest",
-      "at": "2026-12-29T03:38:27.386811+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "324a4ebf0e25": {
-      "version": 4,
-      "query": "cuba democrats trump war",
       "at": "2026-12-29T03:38:27.386811+00:00",
       "stage": 1,
       "matched": false,
@@ -4187,15 +4265,6 @@
       "matched": true,
       "exhausted": false,
       "searched_days": 30
-    },
-    "4eeb1a7d1873": {
-      "version": 4,
-      "query": "russia kyiv christmas",
-      "at": "2026-12-28T00:06:51.836727+00:00",
-      "stage": 3,
-      "matched": true,
-      "exhausted": false,
-      "searched_days": 730
     },
     "9b201ed1b2e1": {
       "version": 4,
@@ -8417,33 +8486,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 876
-    },
-    "4bc1b260dd05": {
-      "version": 4,
-      "query": "israeli hamas gaza strike military",
-      "at": "2026-12-06T16:17:07.683529+00:00",
-      "stage": 0,
-      "matched": true,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "b3fbd3c49432": {
-      "version": 4,
-      "query": "firing army maj",
-      "at": "2026-12-06T14:27:46.417927+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "e3ab1e4baa9b": {
-      "version": 4,
-      "query": "senator chuck schumer election",
-      "at": "2026-12-06T14:27:46.417927+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
     }
   }
 }
