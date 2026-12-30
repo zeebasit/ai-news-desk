@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T08:37:24.108053+00:00",
+  "generated_at": "2026-12-30T09:56:00.389529+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -11,13 +11,12 @@
       "importance": "Major",
       "background_only": false,
       "score": 59.0,
-      "published_at": "2026-12-30T02:30:36+00:00",
-      "source_count": 3,
+      "published_at": "2026-12-29T15:25:57+00:00",
+      "source_count": 1,
       "reasons": [
         "high-impact event",
         "reported fatalities",
-        "mass-casualty attack",
-        "2 trusted sources"
+        "mass-casualty attack"
       ],
       "sources": [
         {
@@ -25,24 +24,12 @@
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONXl1VTBibmVWSkZleDdkYXdoTk9VcGRIb21KazlZWnpQYkF6eWJrMTVuM08yd3ItdHJxYk5uRHd6a2RSVUZ2S2JvYW9JUGswRy1FZVdGZFkzNEVvZlFWMGdqNW5ueVY2R0VJWlktVGk0TlBCTXdzVktqMXNkNi1ZN2lyZXBxa3ZqRVplZnZkWHQ5dEtIMGlnakk3dnZOTm5X?oc=5",
           "published_at": "2026-12-29T15:25:57+00:00",
           "paywalled": false
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVUdSSkk2elVkYTRmY29uYjdSQ3ZON0FWdWJ0RFhWRmNpZ0RhODRyVmpla1U0TWNNLWt0R1FpNVBEdml5aWwwcmczTzVySm9oT0V4bXNOQi1qOFR2bXJrR21udnBEY3hMNTJ2YlpIbGY4SGV4LWNwcUZOUmkwVTNiUXVxME5JbTRydjhQQ1prWDNaRmNhNFc3RHMybUlwaVV3Skk5dngwM1RCcHIzZU40dnUzSVhQUlhyNkZ0bWw5N2Y5UQ?oc=5",
-          "published_at": "2026-12-29T23:40:15+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
-          "published_at": "2026-12-30T02:30:36+00:00",
-          "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONXl1VTBibmVWSkZleDdkYXdoTk9VcGRIb21KazlZWnpQYkF6eWJrMTVuM08yd3ItdHJxYk5uRHd6a2RSVUZ2S2JvYW9JUGswRy1FZVdGZFkzNEVvZlFWMGdqNW5ueVY2R0VJWlktVGk0TlBCTXdzVktqMXNkNi1ZN2lyZXBxa3ZqRVplZnZkWHQ5dEtIMGlnakk3dnZOTm5X?oc=5",
       "first_reported_at": "2026-12-29T15:25:57+00:00",
       "update_count": 1,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-29T22:13:04.283074+00:00",
@@ -59,6 +46,10 @@
         {
           "at": "2026-12-30T08:37:24.108053+00:00",
           "source_count": 3
+        },
+        {
+          "at": "2026-12-30T09:56:00.389529+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -108,6 +99,10 @@
         {
           "at": "2026-12-30T08:37:24.108053+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-30T09:56:00.389529+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -115,7 +110,7 @@
         "coverage_from": null,
         "search_query": "nigeria crash truck",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -161,6 +156,10 @@
         },
         {
           "at": "2026-12-30T08:37:24.108053+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-30T09:56:00.389529+00:00",
           "source_count": 1
         }
       ],
@@ -222,12 +221,58 @@
         {
           "at": "2026-12-30T08:37:24.108053+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-30T09:56:00.389529+00:00",
+          "source_count": 2
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "greece astronaut prepares",
+        "search_days": 730,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "a19b1908f998",
+      "title": "NASA launches four astronauts on world’s first crewed lunar mission in half a century",
+      "summary": "NASA launches four astronauts on world’s first crewed lunar mission in half a century DD News",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 46.4,
+      "published_at": "2026-12-30T08:16:49+00:00",
+      "source_count": 1,
+      "reasons": [
+        "significant public impact",
+        "historic space milestone"
+      ],
+      "sources": [
+        {
+          "name": "DD News",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObjZOQzB5UldnOFhlTnEwTjZScDV4QmVCekdiN2JPcWgzWF85cGdLRTMwSHdMMGhnRU5peU92OWNTeVNCV0xwTi1OWHFrX0c0UWtVb1dORDlmVUV2eWsyV3l5TjFlVWlfbk5GTWFnU0ZJZVlZYjRDSWtMaFJYVktRVjZlSFg1RW9tMC12Vld6cktmdWU1SDRHMHl2azNROF9lRFowdWw3WWhZaFpSM2kw?oc=5",
+          "published_at": "2026-12-30T08:16:49+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObjZOQzB5UldnOFhlTnEwTjZScDV4QmVCekdiN2JPcWgzWF85cGdLRTMwSHdMMGhnRU5peU92OWNTeVNCV0xwTi1OWHFrX0c0UWtVb1dORDlmVUV2eWsyV3l5TjFlVWlfbk5GTWFnU0ZJZVlZYjRDSWtMaFJYVktRVjZlSFg1RW9tMC12Vld6cktmdWU1SDRHMHl2azNROF9lRFowdWw3WWhZaFpSM2kw?oc=5",
+      "first_reported_at": "2026-12-30T08:16:49+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-30T09:56:00.389529+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "nasa launches astronauts",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -281,6 +326,10 @@
         },
         {
           "at": "2026-12-30T08:37:24.108053+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-30T09:56:00.389529+00:00",
           "source_count": 2
         }
       ],
@@ -336,6 +385,10 @@
         {
           "at": "2026-12-30T08:37:24.108053+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-30T09:56:00.389529+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -361,6 +414,128 @@
       }
     },
     {
+      "id": "2ca51a84bc26",
+      "title": "Turkiye says Russian-made S-400 missile systems have left the country",
+      "summary": "Ankara is transferring ownership of Russian S-400 defence systems as it plans to buy F-35 fighter jets from the US.",
+      "image": "",
+      "category": "Europe/UK",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 41.0,
+      "published_at": "2026-12-30T08:35:43+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM1VoRVRwMmNGX0U4ZVhSTy1YelUzcUN0ajN6WndZemNvWEdLQzdlU1g5anlMOEVmSjItRDRlTDVXTzZ0dHhnR1A0OFAxWDRjaVJqRGdmelQwWnI0RFJ3eUFNR0RFdm8zQWt5VzlOQm1fX3hTSVBIeU4zbGYxb3cyMzE3Qm5XNVFkWjRySFJoTU1iLTR3MmwtS1JDUHUzQWNVRk9RT2lLVUw3Yy16NV9kcmhYbENKZ1lD?oc=5",
+          "published_at": "2026-12-30T08:35:43+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss",
+          "published_at": "2026-12-30T08:06:36+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss",
+      "first_reported_at": "2026-12-30T08:35:43+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-30T09:56:00.389529+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Turkiye begins transfer of Russian S-400 missile systems",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUDE3dzFfTHJYeGlOUC1jSnM0b3BRY09nVnVtTl9mWkhkLUNWaFc2cl81LVBZdEt1OVpTUnJmRGx3V1gtUXQyWm9LaTZSa053bFRpV3R3R2lFMmQ4OUNabDhKbGdsc0Nrd19zOGtMaTBJRnJGaVV3TnRNWk1tNE1DVHcwTTF6QTBheUtQRzhQei1RWGlhTlg1by1yYkpOTGPSAaQBQVVfeXFMTTRxb0JJa1BFT3BPMkQtS3h3Wk9vNThaLWRxUnVaeW5tNzl0bWFqUXhmVkZubWVhMDNQbW1tYjZwRFgzY1RRcldBeVFBT3g4b2dvZW9Jc0NDeUZnRGNUNEtrTlA2T2xZNmlOY09PRVRKMTNoWkcwYWI3Q3BuYm5KME1ER3l1WHZVOHp0S1dEeGdvLXlNVEZaaVNDRkdoV0RsLXNUWjU?oc=5",
+            "published_at": "2026-12-24T17:51:03+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-24T17:51:03+00:00",
+        "search_query": "turkiye russian made",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "5944c4236957",
+      "title": "Russian attacks on Ukraine kill at least one, trap miners underground",
+      "summary": "Russian attacks cause power cuts in Kyiv, nine other regions, hours before a New Year ceasefire is set to take effect.",
+      "image": "",
+      "category": "Europe/UK",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 40.7,
+      "published_at": "2026-12-30T09:22:36+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczFNUTVINC01S2hhb0xOQ0pCNmJtRV95RFkwWFBMZklnaW4wLVFrY1lrc0s3dEVUVGQtX0VxOTdfWmVhUmZWeTlUcXpTS0ZMbzBoQWQxbWxZSHhXMGZad3dVbmRFQjdJY0JkT0NMWnVVTDhzeUtQemJuVUpaUVNvNlFOS09HNE5VT0FKVktrcWh5N0VXOWY3cVdB?oc=5",
+          "published_at": "2026-12-30T09:22:36+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+          "published_at": "2026-12-30T09:10:03+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+      "first_reported_at": "2026-12-30T09:22:36+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-30T09:56:00.389529+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5",
+            "published_at": "2026-12-19T08:00:00+00:00"
+          },
+          {
+            "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+            "published_at": "2026-12-23T09:06:00+00:00"
+          },
+          {
+            "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5",
+            "published_at": "2026-12-27T16:13:00+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-19T08:00:00+00:00",
+        "search_query": "russian ukraine attacks",
+        "search_days": 730,
+        "searched_days": null,
+        "search_status": "matched"
+      }
+    },
+    {
       "id": "a807d6f4251b",
       "title": "South Korea blocks Naver's $11 billion takeover of crypto exchange operator",
       "summary": "South Korea blocks Naver's $11 billion takeover of crypto exchange operator Reuters",
@@ -369,7 +544,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 40.2,
-      "published_at": "2026-12-30T07:21:00+00:00",
+      "published_at": "2026-12-30T07:24:00+00:00",
       "source_count": 2,
       "reasons": [
         "major transaction",
@@ -386,7 +561,7 @@
           "name": "Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbXQ5LWczVnpDQzMxMVFySXV6WUV1ZkRqeGo3cUtBRF9SN1kwWElqem5zb1pVMkV6X3hlOFRLTGNPRm5OaGJpby1zMUJsSTlFNDJTOVNoYk1fWVFTdnpicERPMlVKZU5yVUEzOVJYUzBobDd0b0lCakNNWW81bkxzYzZnbkh5S2FnaEV0R0YwbnZxcl9ZY3k2dU5VNUNIdmM1eFZvYS0zLVhTSHlQblE?oc=5",
           "published_at": "2026-12-30T04:28:00+00:00",
-          "paywalled": true
+          "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNVV0Y3EzWGhkMVZIRGxIVnNVTU5OU1BDTFFvUy1WRlZXTzB4MVYzUHgxWEhLMXI2ZGtIWkpSb1NQb3k1RllKTVotNGI1UmVfbGRWRGtIT3JzSm54MnhON2tkLUNpV1VLVkNhazhaYmctRHI4ay1xTEQteVJtYXFjRzFXWjR2dV9jM3lFMEplNGRPbTcybVpOZ1RCZV9UWHptWDBrT3FCTGdfUkJaS2VVRFZwV01yTnkzb2N4UGNZTko?oc=5",
@@ -397,6 +572,10 @@
         {
           "at": "2026-12-30T08:37:24.108053+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-30T09:56:00.389529+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -404,7 +583,7 @@
         "coverage_from": null,
         "search_query": "south korea naver takeover",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -445,6 +624,10 @@
         {
           "at": "2026-12-30T08:37:24.108053+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-30T09:56:00.389529+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -452,7 +635,7 @@
         "coverage_from": null,
         "search_query": "judge trump paid",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -486,6 +669,10 @@
         {
           "at": "2026-12-30T08:37:24.108053+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-30T09:56:00.389529+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -493,7 +680,7 @@
         "coverage_from": null,
         "search_query": "frontier airlines york",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -538,6 +725,10 @@
         },
         {
           "at": "2026-12-30T08:37:24.108053+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-30T09:56:00.389529+00:00",
           "source_count": 1
         }
       ],
@@ -595,6 +786,10 @@
         {
           "at": "2026-12-30T08:37:24.108053+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-30T09:56:00.389529+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -644,6 +839,10 @@
         {
           "at": "2026-12-30T08:37:24.108053+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-30T09:56:00.389529+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -675,6 +874,42 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSkdBOTA4UldqeUxpQUJYWDNpeFFld1pySlFIeTVTcUVhdF9HZWpVc0UwNTFxcThGZFFfc3hoMHp1YkFjeV9nODhTY3NRLV8tN3BTQUJpZE9NSkJwS0RPWjVYaGFOeXhQbkJ1UDNmcEZnR0Z5VDdDanVMdEdzTkpVSXlGNl91Rm9aVmFKTFp4MThRc2NmS3ZVdlk1ejZqd9IBowFBVV95cUxOVHBoOWdLNU11ODlQNW1Oc3lfZjFKOEd0c2dfQnBBdlVpbTY2aUFUai15Y0NEUkE4S3RBQ1U5Y3FrTXdpUC1KSW84VXpRLUtiUnBwbHBCTVM3V2hpanNUcVdjYllqUkkyblIzZ1NOUjRFd0tzYThpdGZpU0xVbEFJS2xfc0U1XzB4cU5Kc2Z4cDBhSV82dTlJVnVXTmpudmEzSlFN?oc=5",
       "published_at": "2026-12-25T18:24:49+00:00"
+    },
+    {
+      "title": "Turkiye begins transfer of Russian S-400 missile systems",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUDE3dzFfTHJYeGlOUC1jSnM0b3BRY09nVnVtTl9mWkhkLUNWaFc2cl81LVBZdEt1OVpTUnJmRGx3V1gtUXQyWm9LaTZSa053bFRpV3R3R2lFMmQ4OUNabDhKbGdsc0Nrd19zOGtMaTBJRnJGaVV3TnRNWk1tNE1DVHcwTTF6QTBheUtQRzhQei1RWGlhTlg1by1yYkpOTGPSAaQBQVVfeXFMTTRxb0JJa1BFT3BPMkQtS3h3Wk9vNThaLWRxUnVaeW5tNzl0bWFqUXhmVkZubWVhMDNQbW1tYjZwRFgzY1RRcldBeVFBT3g4b2dvZW9Jc0NDeUZnRGNUNEtrTlA2T2xZNmlOY09PRVRKMTNoWkcwYWI3Q3BuYm5KME1ER3l1WHZVOHp0S1dEeGdvLXlNVEZaaVNDRkdoV0RsLXNUWjU?oc=5",
+      "published_at": "2026-12-24T17:51:03+00:00"
+    },
+    {
+      "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5",
+      "published_at": "2026-12-19T08:00:00+00:00"
+    },
+    {
+      "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+      "published_at": "2026-12-23T09:06:00+00:00"
+    },
+    {
+      "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5",
+      "published_at": "2026-12-27T16:13:00+00:00"
+    },
+    {
+      "title": "Russian attacks on Ukraine kill at least one, trap miners underground",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+      "published_at": "2026-12-30T09:10:03+00:00"
+    },
+    {
+      "title": "Turkiye says Russian-made S-400 missile systems have left the country",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss",
+      "published_at": "2026-12-30T08:06:36+00:00"
     },
     {
       "title": "South Korea blocks Naver's $11 billion takeover of crypto exchange operator",
@@ -927,12 +1162,6 @@
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5",
       "published_at": "2026-12-27T16:29:10+00:00"
-    },
-    {
-      "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5",
-      "published_at": "2026-12-27T16:13:00+00:00"
     },
     {
       "title": "Brazil retirement home fire kills at least 14 on Christmas Day",
@@ -1637,12 +1866,6 @@
       "published_at": "2026-12-23T10:37:39+00:00"
     },
     {
-      "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
-      "published_at": "2026-12-23T09:06:00+00:00"
-    },
-    {
       "title": "Kenya Declares Itself Ebola-Free After 42 Days of No Infections",
       "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPajBBbm1OYlA2LVlKYU1tNy12Y2VCQXFrOXF3WDNZdjQ5a01tTFR0SHNIM001VG5OMUQtYnZvRkVtMXVma043a2dyWUJUTTJPcFZRd2ZtTzkwcjNmVU5ZUV9UbnViNk1hOTRlT2swRVFRZDVZS2JpaVNhMzV3WG1wSHhubV9rbVkxRTdKX0ZzSDc2bEIxZThfOC1LeWtleGVRU0RDZEpUUE5nT0szVEw3d0Rldjk?oc=5",
@@ -2229,12 +2452,6 @@
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss",
       "published_at": "2026-12-19T10:17:20+00:00"
-    },
-    {
-      "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5",
-      "published_at": "2026-12-19T08:00:00+00:00"
     },
     {
       "title": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
@@ -3639,27 +3856,63 @@
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZV9ZVGs5dEwzWVJ4REJNQ25BUW1hTkpEaUJheG9vbWNxTHFTQzRPUUs2cXFrVTAyRGFYVHc5bDRqTnJicHlrWkE4eEZRN1g2S09tWXRRUmpJb0FCWF90aWdBcC1OSi1IZlFhdERBOGtveE83bWZZWHlCMkNlc3BpS2tTbVBRRDBWZGtiTXlwZmNSV1BHUWlNZVJ4R2pRM0pFcXFxX1RySWdBUjA?oc=5",
       "published_at": "2026-12-10T15:30:00+00:00"
-    },
-    {
-      "title": "Trump says he is looking at Epstein files enforcement bill",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUnZDY1JxWEdjVzdGWV9KMzNnUzBtT1Y1UlpLNzhIMENtV2RudGhwSjFjU2NIZVlFdEx0bENMTmx2Q3piczZmS2NSZ3pYUDZ5dV9pUFdfYmdyak44TDJfT0FRa0Nnc3VqcFhycXYwbm5pTy03WVgwZ08tNVJZU0VKRDFMV3VCMmZCTFBFMFZNcVVQS1NIUW1jTWc0ZGxqS1o0TVE?oc=5",
-      "published_at": "2026-12-10T15:01:05+00:00"
-    },
-    {
-      "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41WXVEcGlHb1FWbTY2YjdqRWFDOHBNdnlneVY0RTdJeHFUUlhnSkx0UUhRaUlSNkV0cThqNHEyVXM4SUFhUi1tSjcxbUtfclVfNGI3N1F3OHd4S28?oc=5",
-      "published_at": "2026-12-10T13:26:22+00:00"
-    },
-    {
-      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
-      "source": "BBC Technology",
-      "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-10T11:25:53+00:00"
     }
   ],
   "context_checks": {
+    "d0b75907a6dc": {
+      "version": 4,
+      "query": "nigeria crash truck",
+      "at": "2026-12-30T09:56:00.389529+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "a807d6f4251b": {
+      "version": 4,
+      "query": "south korea naver takeover",
+      "at": "2026-12-30T09:56:00.389529+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "73bb43c13822": {
+      "version": 4,
+      "query": "judge trump paid",
+      "at": "2026-12-30T09:56:00.389529+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "db84a29466c6": {
+      "version": 4,
+      "query": "frontier airlines york",
+      "at": "2026-12-30T09:56:00.389529+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "a19b1908f998": {
+      "version": 4,
+      "query": "nasa launches astronauts",
+      "at": "2026-12-30T09:56:00.389529+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "2ca51a84bc26": {
+      "version": 4,
+      "query": "turkiye russian made",
+      "at": "2026-12-30T09:56:00.389529+00:00",
+      "stage": 0,
+      "matched": true,
+      "exhausted": false,
+      "searched_days": 30
+    },
     "8ec0480fb530": {
       "version": 4,
       "query": "musk altman zuckerberg",
@@ -3686,42 +3939,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "d0b75907a6dc": {
-      "version": 4,
-      "query": "nigeria crash truck",
-      "at": "2026-12-30T08:37:24.108053+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "a807d6f4251b": {
-      "version": 4,
-      "query": "south korea naver takeover",
-      "at": "2026-12-30T08:37:24.108053+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "73bb43c13822": {
-      "version": 4,
-      "query": "judge trump paid",
-      "at": "2026-12-30T08:37:24.108053+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "db84a29466c6": {
-      "version": 4,
-      "query": "frontier airlines york",
-      "at": "2026-12-30T08:37:24.108053+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
     },
     "925b6e571eaa": {
       "version": 4,
@@ -4221,15 +4438,6 @@
     "db1c7bcaa121": {
       "version": 4,
       "query": "brooklyn york dead",
-      "at": "2026-12-27T02:52:20.719487+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "a19b1908f998": {
-      "version": 4,
-      "query": "nasa launches astronauts",
       "at": "2026-12-27T02:52:20.719487+00:00",
       "stage": 3,
       "matched": false,
@@ -8150,15 +8358,6 @@
       "matched": true,
       "exhausted": false,
       "searched_days": 30
-    },
-    "b611746ad2de": {
-      "version": 4,
-      "query": "russia explosion main",
-      "at": "2026-12-07T07:52:19.121067+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
     }
   }
 }
