@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T01:34:25.723799+00:00",
+  "generated_at": "2026-12-30T02:43:01.764393+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -46,6 +46,10 @@
         {
           "at": "2026-12-30T01:34:25.723799+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-30T02:43:01.764393+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -59,6 +63,68 @@
         ],
         "coverage_from": "2026-12-29T01:41:10+00:00",
         "search_query": "house dems trump war strike",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "matched"
+      }
+    },
+    {
+      "id": "b1ac6b8daf9f",
+      "title": "14 dead, over 1,700 injured in blast at Serbian explosives factory - ABC News",
+      "summary": "14 dead, over 1,700 injured in blast at Serbian explosives factory ABC News - Breaking News, Latest News and Videos",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 54.1,
+      "published_at": "2026-12-29T01:53:45+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "large human impact",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOVJNUXNwWXk0UlZQTUdmb0lDNVdha2gyU2dFeXpjNWxNb29RU3RaVEwydmdhb1FfbTdRaUgybmx1Y2VwM0dEdUVpanhIdE1GaHFkaWhqdDhhaG8tZkRSdW1BZHZtYkZKcTVkaUVwOHY1Sm51SVRzeFN5RmlvMVp0UWtncEM4Yjc4WDNPMUdndDUwRkxrYVFEbUtvMVVkbkJTQWw5UDFZSjVYdkZx0gGyAUFVX3lxTE4zUGRlMFJDZzVSU0k4TUdLbjEtSnNjdllMaFpQWXVNTzd0WU5vb1Q5OWN0YUxKam04TDh1Z0N3V3Z4bG9WSjV3dkhBdk9Qek9zU0Voc0J6X3pUYUtoRHRyR1RLOUpHZ2FnMnlEb21LM19LYmxMWUdQbHMxZ1lCUDA1MG54Ump2RU80TkNoME42VXNKbFIwWThxVllObkJUOGdfN2xuOHd2WkNEUzBTYXVPanc?oc=5",
+          "published_at": "2026-12-29T01:53:45+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOVJNUXNwWXk0UlZQTUdmb0lDNVdha2gyU2dFeXpjNWxNb29RU3RaVEwydmdhb1FfbTdRaUgybmx1Y2VwM0dEdUVpanhIdE1GaHFkaWhqdDhhaG8tZkRSdW1BZHZtYkZKcTVkaUVwOHY1Sm51SVRzeFN5RmlvMVp0UWtncEM4Yjc4WDNPMUdndDUwRkxrYVFEbUtvMVVkbkJTQWw5UDFZSjVYdkZx0gGyAUFVX3lxTE4zUGRlMFJDZzVSU0k4TUdLbjEtSnNjdllMaFpQWXVNTzd0WU5vb1Q5OWN0YUxKam04TDh1Z0N3V3Z4bG9WSjV3dkhBdk9Qek9zU0Voc0J6X3pUYUtoRHRyR1RLOUpHZ2FnMnlEb21LM19LYmxMWUdQbHMxZ1lCUDA1MG54Ump2RU80TkNoME42VXNKbFIwWThxVllObkJUOGdfN2xuOHd2WkNEUzBTYXVPanc?oc=5",
+      "first_reported_at": "2026-12-29T01:53:45+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-30T02:43:01.764393+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [
+          {
+            "title": "Several dead, hundreds injured, in Serbian explosives factory blast",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
+            "published_at": "2026-12-12T06:51:55+00:00"
+          },
+          {
+            "title": "Eleven dead and over 1,700 injured in Serbian arms factory explosions",
+            "source": "Financial Times",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV2ZkUU0xWlVENFdQaFMtRFNEQUl0WC1vSHVKS3JYT3lXbEhVX3RPWlNRWmlRTC1LTjU4RkFMUy1acUhqTnhwa3lEZVRRYmotaEo3eHl4MUgwUXhTVHd1VDNvMmxRbk5Eb1JrWlNYblBzeDJiRUN0eHA2UWdTZGtvM0ZEUWw?oc=5",
+            "published_at": "2026-12-12T10:10:20+00:00"
+          },
+          {
+            "title": "Eleven dead, nearly 1,800 injured, in Serbian explosives factory blast",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTC1UcDU0Y2hnRXdxRzdFdGtkbEg1SmQyTURyT1hvN2w3bzRxSmVtbUpQeXc1WXNPRHlEbEhwMXBtNnp4NmRBVEFybHlIbmd6TkNtd1VMVXgzTjVuN3lDZGhRcWtWdV9QMjUtYmwtRktWMklJSXJ3Tk1CcVRfNmhuTEhQNlB0am95RGRWZnZKVFpPdWZjSUhscThSREN1S0xRdFhnak9FdGNqb0dUM3JGZXNPUdIBuAFBVV95cUxNczZnVUdoRXJmV0QxMDRNaWtTX0lCYmV4NldJdEh3b0xIcUk1dHhHT2t6aUdSRXVqSHBUSWZqUlNpY3VHb1BYYVU5bzFpZkpQWGI0aDljWkxyUl9UQnI0MUpGWHdXcjZPclY4cGRRalFMYk15TFRpQ29mcnVTQzFvQ1FWU19LZkNEUzNhUWhxbHNuMWVEbHIxcXhCY0xUUmZ3WHhjbllfYUsyLVhTMXNJUjZ5YTh3elo5?oc=5",
+            "published_at": "2026-12-12T18:45:09+00:00"
+          }
+        ],
+        "coverage_from": "2026-12-12T06:51:55+00:00",
+        "search_query": "serbian explosion dead",
         "search_days": 730,
         "searched_days": 30,
         "search_status": "matched"
@@ -106,6 +172,10 @@
         },
         {
           "at": "2026-12-30T01:34:25.723799+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-30T02:43:01.764393+00:00",
           "source_count": 1
         }
       ],
@@ -167,6 +237,10 @@
         {
           "at": "2026-12-30T01:34:25.723799+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-30T02:43:01.764393+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -221,6 +295,10 @@
         {
           "at": "2026-12-30T01:34:25.723799+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-30T02:43:01.764393+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -233,9 +311,51 @@
       }
     },
     {
+      "id": "c96d798395c8",
+      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
+      "category": "World",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 44.6,
+      "published_at": "2026-12-30T02:28:36+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "reported fatalities"
+      ],
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-30T02:28:36+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "first_reported_at": "2026-12-30T02:28:36+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2026-12-30T02:43:01.764393+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "us west coast",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
+      }
+    },
+    {
       "id": "8ec0480fb530",
       "title": "Musk, Altman, Zuckerberg, Amodei to Testify at House AI Hearing",
-      "summary": "Musk, Altman, Zuckerberg, Amodei to Testify at House AI Hearing Bloomberg",
+      "summary": "Musk, Altman, Zuckerberg, Amodei to Testify at House AI Hearing Bloomberg.com",
       "image": "",
       "category": "Tech",
       "importance": "Notable",
@@ -249,7 +369,7 @@
       ],
       "sources": [
         {
-          "name": "Bloomberg",
+          "name": "Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN01NTVlFQWp2WGdYV1MtZ0FFWGRMV2lRVTMxTjB5b1ctS0hjaFlLbnFoLVFsbVpxdjRDaWZDX3FMS0pUUTJRUGdMdDU2ZERocmY0NUVzVG10cXkxSzl6X3hVbzVHUDM3d0ZnRWQxaDhGN1h5V2hpc25HdzdxZ1pWZ09VM0k1TWtTeTJnWHFXRXZfWk5nOG56VGIzeTBoYVNvcHRwUm1ZbDFsX3VU?oc=5",
           "published_at": "2026-12-29T21:18:52+00:00",
           "paywalled": true
@@ -264,7 +384,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN01NTVlFQWp2WGdYV1MtZ0FFWGRMV2lRVTMxTjB5b1ctS0hjaFlLbnFoLVFsbVpxdjRDaWZDX3FMS0pUUTJRUGdMdDU2ZERocmY0NUVzVG10cXkxSzl6X3hVbzVHUDM3d0ZnRWQxaDhGN1h5V2hpc25HdzdxZ1pWZ09VM0k1TWtTeTJnWHFXRXZfWk5nOG56VGIzeTBoYVNvcHRwUm1ZbDFsX3VU?oc=5",
       "first_reported_at": "2026-12-29T16:59:20+00:00",
       "update_count": 1,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-29T22:13:04.283074+00:00",
@@ -273,6 +393,10 @@
         {
           "at": "2026-12-30T01:34:25.723799+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-30T02:43:01.764393+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -280,7 +404,7 @@
         "coverage_from": null,
         "search_query": "musk altman zuckerberg",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -326,6 +450,10 @@
         },
         {
           "at": "2026-12-30T01:34:25.723799+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2026-12-30T02:43:01.764393+00:00",
           "source_count": 1
         }
       ],
@@ -393,6 +521,10 @@
         {
           "at": "2026-12-30T01:34:25.723799+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-30T02:43:01.764393+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -413,7 +545,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 41.4,
-      "published_at": "2026-12-29T22:53:09+00:00",
+      "published_at": "2026-12-30T01:32:00+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -427,19 +559,23 @@
           "paywalled": false
         },
         {
-          "name": "Bloomberg",
+          "name": "Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5",
-          "published_at": "2026-12-29T22:53:09+00:00",
+          "published_at": "2026-12-30T01:32:00+00:00",
           "paywalled": true
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
       "first_reported_at": "2026-12-29T22:53:09+00:00",
-      "update_count": 0,
-      "updated": false,
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2026-12-30T01:34:25.723799+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-30T02:43:01.764393+00:00",
           "source_count": 2
         }
       ],
@@ -456,72 +592,6 @@
         "search_query": "google gemini ai breach",
         "search_days": 730,
         "searched_days": 30,
-        "search_status": "matched"
-      }
-    },
-    {
-      "id": "d504e729079f",
-      "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
-      "summary": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions AP News",
-      "image": "",
-      "category": "Europe/UK",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 41.2,
-      "published_at": "2026-12-27T16:13:00+00:00",
-      "source_count": 1,
-      "reasons": [
-        "significant accident with human impact"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5",
-          "published_at": "2026-12-27T16:13:00+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5",
-      "first_reported_at": "2026-12-27T13:27:00+00:00",
-      "update_count": 4,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-29T16:04:49.950594+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-29T20:26:20.161818+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-29T22:13:04.283074+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-30T01:34:25.723799+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5",
-            "published_at": "2026-12-19T08:00:00+00:00"
-          },
-          {
-            "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
-            "published_at": "2026-12-23T09:06:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-19T08:00:00+00:00",
-        "search_query": "russian ukraine european crash",
-        "search_days": 730,
-        "searched_days": 730,
         "search_status": "matched"
       }
     },
@@ -557,7 +627,7 @@
       "lead_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWZoZ1pWZThpV09ZWmxxdTB0azBGdmd6dGJmdU16QldhVG0tcVJ4YTl3NVd2WnRwM05qTFQzdFFyTy1mYzA5ZjJXMmRmNXZsaTdWc1dKLWRnOGNYZnYzSGZvYlkyWFdRbmJkcTlpZTM5R05ORVVBcTk2QmdaQWRaaTN6VXhRZXE1cmdleTZXNXNyUQ?oc=5",
       "first_reported_at": "2026-12-28T18:29:11+00:00",
       "update_count": 5,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2026-12-29T16:04:49.950594+00:00",
@@ -574,6 +644,10 @@
         {
           "at": "2026-12-30T01:34:25.723799+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2026-12-30T02:43:01.764393+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -583,78 +657,6 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
-      }
-    },
-    {
-      "id": "4ae03bde851c",
-      "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-      "summary": "Israeli protest against new government turns violent as Eisenkot warns against incitement AP News",
-      "image": "",
-      "category": "Middle East",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 38.4,
-      "published_at": "2026-12-27T02:31:00+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMjUtS3hrMmkzZVNaWWRjNUFuX3YtN0U0QUxpaTZJMzJ5Mlh3VVhXRDYwZzBEekE4RnFpN1pWZGYtN1lrNW1GQk9sVmFHTWNXbWpCS3NpV1Y3bVlrWExQaHNoTkhVRzBmSmpLVzFXY2tHUkR4a0p0RzNxRUZQQ01QeWdRNGNoT0pBSnV3UEJiajB2MjhxZnhGN2xVR01lYjMx?oc=5",
-          "published_at": "2026-12-27T02:31:00+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMjUtS3hrMmkzZVNaWWRjNUFuX3YtN0U0QUxpaTZJMzJ5Mlh3VVhXRDYwZzBEekE4RnFpN1pWZGYtN1lrNW1GQk9sVmFHTWNXbWpCS3NpV1Y3bVlrWExQaHNoTkhVRzBmSmpLVzFXY2tHUkR4a0p0RzNxRUZQQ01QeWdRNGNoT0pBSnV3UEJiajB2MjhxZnhGN2xVR01lYjMx?oc=5",
-      "first_reported_at": "2026-12-26T22:25:00+00:00",
-      "update_count": 3,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2026-12-29T16:04:49.950594+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-29T20:26:20.161818+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-29T22:13:04.283074+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2026-12-30T01:34:25.723799+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Unseated Israeli PM Netanyahu calls for protests against Eisenkot",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNHVKbzNXV1VhNDM1NE1ESHVkajdjeDRnc2J0M2ZHZFZfUDNKOXFfTnV0TGx0ek1vZTkzZlBFd0V4R1pLcFl2MFpJYk5VTGdYaFNubE1uQ0ladXRNT2FCRGtfZUxYWDNvY2hmcjlHa0htYkstNy1NYTRkVzM2ZG4xVnZydDUxckVuc3BtaTdyM3AyQ1ltVzRVZjNNWWJySkY2VFZta2ZaeVHSAa4BQVVfeXFMT0dEWmJEeS1IaTdOXzFlZmJsaDhrU05yU0czYTIwUFl4MWVqQkdXNV9mTGtDMW5TQ2JYYm9ySnJwTU14Y1BtSEM3Y2hOYUNQMFZXd2JPQUlZdTNaQnFfVTlFazNmX04tX29yT19xTktpY21sVkx6S2VIcVpka3J5QTlRX0lZa3NuU2pMQTlkN2ZuRUVjTUJnbHlQemN5RkZxbmNDMElyVmVZMS01UWFn?oc=5",
-            "published_at": "2026-12-11T08:00:00+00:00"
-          },
-          {
-            "title": "Israeli PM Eisenkot vows crackdown as 'racist' anti-government protests turn violent",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMGJnVjY2LTlIX1pURmw4amhkNWh3cjRXVjEzNVNoSWUwdkNRWnltR1N6SzdUYUJ1SDhtTVVBb2h6MjEtbV9QaWlpT2FyZEl3d1FzWkVUckl4LV8zTDh1Vkx5QmVVZDVmdGJsbExJUDdKZjRsT2VySTZZdXpIVFhINVhlYnJkb2Y2RkJrTXJmMmtPMHlETVZRcmhfSUF1OThlVnpVNVgtXzhjajhGTG5qQkxZX3lYZGNEZExrNDNEdnpjYkxnVnZSSmxwTnZlZw?oc=5",
-            "published_at": "2026-12-16T08:00:00+00:00"
-          },
-          {
-            "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44MjVMZHYtQmh1cmNxdEF4S1Z5UFBTOXNKN0I2VkpXUWtNM3pKNUZ0TXUtcHhheGlybWZGTS1XdlF5MFU5SUI1azM3UEZKTU82dElkLWVnTXRJOUk?oc=5",
-            "published_at": "2026-12-20T11:14:22+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-11T08:00:00+00:00",
-        "search_query": "israeli eisenkot protest",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "matched"
       }
     },
     {
@@ -695,6 +697,10 @@
         {
           "at": "2026-12-30T01:34:25.723799+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-30T02:43:01.764393+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -702,7 +708,7 @@
         "coverage_from": null,
         "search_query": "personal wyoming data",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -742,6 +748,10 @@
       "coverage_history": [
         {
           "at": "2026-12-30T01:34:25.723799+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2026-12-30T02:43:01.764393+00:00",
           "source_count": 2
         }
       ],
@@ -784,6 +794,10 @@
         {
           "at": "2026-12-30T01:34:25.723799+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2026-12-30T02:43:01.764393+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -805,6 +819,24 @@
       "published_at": "2026-12-29T01:41:10+00:00"
     },
     {
+      "title": "Several dead, hundreds injured, in Serbian explosives factory blast",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
+      "published_at": "2026-12-12T06:51:55+00:00"
+    },
+    {
+      "title": "Eleven dead and over 1,700 injured in Serbian arms factory explosions",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV2ZkUU0xWlVENFdQaFMtRFNEQUl0WC1vSHVKS3JYT3lXbEhVX3RPWlNRWmlRTC1LTjU4RkFMUy1acUhqTnhwa3lEZVRRYmotaEo3eHl4MUgwUXhTVHd1VDNvMmxRbk5Eb1JrWlNYblBzeDJiRUN0eHA2UWdTZGtvM0ZEUWw?oc=5",
+      "published_at": "2026-12-12T10:10:20+00:00"
+    },
+    {
+      "title": "Eleven dead, nearly 1,800 injured, in Serbian explosives factory blast",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTC1UcDU0Y2hnRXdxRzdFdGtkbEg1SmQyTURyT1hvN2w3bzRxSmVtbUpQeXc1WXNPRHlEbEhwMXBtNnp4NmRBVEFybHlIbmd6TkNtd1VMVXgzTjVuN3lDZGhRcWtWdV9QMjUtYmwtRktWMklJSXJ3Tk1CcVRfNmhuTEhQNlB0am95RGRWZnZKVFpPdWZjSUhscThSREN1S0xRdFhnak9FdGNqb0dUM3JGZXNPUdIBuAFBVV95cUxNczZnVUdoRXJmV0QxMDRNaWtTX0lCYmV4NldJdEh3b0xIcUk1dHhHT2t6aUdSRXVqSHBUSWZqUlNpY3VHb1BYYVU5bzFpZkpQWGI0aDljWkxyUl9UQnI0MUpGWHdXcjZPclY4cGRRalFMYk15TFRpQ29mcnVTQzFvQ1FWU19LZkNEUzNhUWhxbHNuMWVEbHIxcXhCY0xUUmZ3WHhjbllfYUsyLVhTMXNJUjZ5YTh3elo5?oc=5",
+      "published_at": "2026-12-12T18:45:09+00:00"
+    },
+    {
       "title": "Iran says it has begun to break the US naval blockade: What are its options?",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWXdoUUdPNTE4c2FPakZwMWQ1c0lhdWthaENDMzVtUmRwdEFwVU0yd3Zfd3RBc1hwSGVNOTFpZmxIZFFnUV9jSW1ua0VEbHQyQk81RTVsSm1WeDRFVEliTFFSVThHczBiVzVsZ1Bjb2VSay1qT3c0M1FFMlZGdTZVcmZvRGExTnJsRkdxVGtQSU9vb1R2RnpLdE96d0xKNFM2ZDIyTkZla2puVm1rMGl5emdvaVpQaVXSAbwBQVVfeXFMTUFPR2F2S3N0di1reklVZ0pFOEpIcVQyMldOaE1NRG5oelRvVEpBa0lDWV9vSTRqQkRTcTZnOTJ3dElLUGlWNGVZUWRzUjVHUEc5a05zWUxEQktNWWFSVjR4RXhWQzdUZUliZEw0bDVaRWdEMG9xVUtiT2NESnpmSTNBV2taMEJLRy1INmswXy1va3lkZUgtZVpyYnlSQ29RQkhXOXF6LWZrbDVsQXNvOW50Q29URzI4SExYaGw?oc=5",
@@ -823,34 +855,10 @@
       "published_at": "2026-12-29T00:00:00+00:00"
     },
     {
-      "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5",
-      "published_at": "2026-12-19T08:00:00+00:00"
-    },
-    {
-      "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
-      "published_at": "2026-12-23T09:06:00+00:00"
-    },
-    {
-      "title": "Unseated Israeli PM Netanyahu calls for protests against Eisenkot",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNHVKbzNXV1VhNDM1NE1ESHVkajdjeDRnc2J0M2ZHZFZfUDNKOXFfTnV0TGx0ek1vZTkzZlBFd0V4R1pLcFl2MFpJYk5VTGdYaFNubE1uQ0ladXRNT2FCRGtfZUxYWDNvY2hmcjlHa0htYkstNy1NYTRkVzM2ZG4xVnZydDUxckVuc3BtaTdyM3AyQ1ltVzRVZjNNWWJySkY2VFZta2ZaeVHSAa4BQVVfeXFMT0dEWmJEeS1IaTdOXzFlZmJsaDhrU05yU0czYTIwUFl4MWVqQkdXNV9mTGtDMW5TQ2JYYm9ySnJwTU14Y1BtSEM3Y2hOYUNQMFZXd2JPQUlZdTNaQnFfVTlFazNmX04tX29yT19xTktpY21sVkx6S2VIcVpka3J5QTlRX0lZa3NuU2pMQTlkN2ZuRUVjTUJnbHlQemN5RkZxbmNDMElyVmVZMS01UWFn?oc=5",
-      "published_at": "2026-12-11T08:00:00+00:00"
-    },
-    {
-      "title": "Israeli PM Eisenkot vows crackdown as 'racist' anti-government protests turn violent",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMGJnVjY2LTlIX1pURmw4amhkNWh3cjRXVjEzNVNoSWUwdkNRWnltR1N6SzdUYUJ1SDhtTVVBb2h6MjEtbV9QaWlpT2FyZEl3d1FzWkVUckl4LV8zTDh1Vkx5QmVVZDVmdGJsbExJUDdKZjRsT2VySTZZdXpIVFhINVhlYnJkb2Y2RkJrTXJmMmtPMHlETVZRcmhfSUF1OThlVnpVNVgtXzhjajhGTG5qQkxZX3lYZGNEZExrNDNEdnpjYkxnVnZSSmxwTnZlZw?oc=5",
-      "published_at": "2026-12-16T08:00:00+00:00"
-    },
-    {
-      "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44MjVMZHYtQmh1cmNxdEF4S1Z5UFBTOXNKN0I2VkpXUWtNM3pKNUZ0TXUtcHhheGlybWZGTS1XdlF5MFU5SUI1azM3UEZKTU82dElkLWVnTXRJOUk?oc=5",
-      "published_at": "2026-12-20T11:14:22+00:00"
+      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T02:28:36+00:00"
     },
     {
       "title": "Google says hacker stole code of two Gemini AI models in data breach",
@@ -860,7 +868,7 @@
     },
     {
       "title": "Musk, Altman, Zuckerberg, Amodei to Testify at House AI Hearing",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN01NTVlFQWp2WGdYV1MtZ0FFWGRMV2lRVTMxTjB5b1ctS0hjaFlLbnFoLVFsbVpxdjRDaWZDX3FMS0pUUTJRUGdMdDU2ZERocmY0NUVzVG10cXkxSzl6X3hVbzVHUDM3d0ZnRWQxaDhGN1h5V2hpc25HdzdxZ1pWZ09VM0k1TWtTeTJnWHFXRXZfWk5nOG56VGIzeTBoYVNvcHRwUm1ZbDFsX3VU?oc=5",
       "published_at": "2026-12-29T21:18:52+00:00"
     },
@@ -1777,6 +1785,12 @@
       "published_at": "2026-12-23T10:37:39+00:00"
     },
     {
+      "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+      "published_at": "2026-12-23T09:06:00+00:00"
+    },
+    {
       "title": "Kenya Declares Itself Ebola-Free After 42 Days of No Infections",
       "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPajBBbm1OYlA2LVlKYU1tNy12Y2VCQXFrOXF3WDNZdjQ5a01tTFR0SHNIM001VG5OMUQtYnZvRkVtMXVma043a2dyWUJUTTJPcFZRd2ZtTzkwcjNmVU5ZUV9UbnViNk1hOTRlT2swRVFRZDVZS2JpaVNhMzV3WG1wSHhubV9rbVkxRTdKX0ZzSDc2bEIxZThfOC1LeWtleGVRU0RDZEpUUE5nT0szVEw3d0Rldjk?oc=5",
@@ -2239,6 +2253,12 @@
       "published_at": "2026-12-20T11:39:44+00:00"
     },
     {
+      "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44MjVMZHYtQmh1cmNxdEF4S1Z5UFBTOXNKN0I2VkpXUWtNM3pKNUZ0TXUtcHhheGlybWZGTS1XdlF5MFU5SUI1azM3UEZKTU82dElkLWVnTXRJOUk?oc=5",
+      "published_at": "2026-12-20T11:14:22+00:00"
+    },
+    {
       "title": "Dozens injured in Israel as anti-government protests turn violent",
       "source": "Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNC1Ibl9oZFNXcF8ydmt1N0V0WGwxUmRKdFdtaTZkSldFSEpva21VRGpNd0poWjd4SjRmdVQ4SlF2ME43bGtuRmNSeF9zNm1CUUxvS3FLeUlkYktEQzFrWlVrUUVXcFNrenBHck9ZcTEzQ1Y5UU5WTXFyUFpzM3pTYVBEZkI?oc=5",
@@ -2357,6 +2377,12 @@
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss",
       "published_at": "2026-12-19T10:17:20+00:00"
+    },
+    {
+      "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5",
+      "published_at": "2026-12-19T08:00:00+00:00"
     },
     {
       "title": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
@@ -2929,6 +2955,12 @@
       "published_at": "2026-12-16T09:36:56+00:00"
     },
     {
+      "title": "Israeli PM Eisenkot vows crackdown as 'racist' anti-government protests turn violent",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMGJnVjY2LTlIX1pURmw4amhkNWh3cjRXVjEzNVNoSWUwdkNRWnltR1N6SzdUYUJ1SDhtTVVBb2h6MjEtbV9QaWlpT2FyZEl3d1FzWkVUckl4LV8zTDh1Vkx5QmVVZDVmdGJsbExJUDdKZjRsT2VySTZZdXpIVFhINVhlYnJkb2Y2RkJrTXJmMmtPMHlETVZRcmhfSUF1OThlVnpVNVgtXzhjajhGTG5qQkxZX3lYZGNEZExrNDNEdnpjYkxnVnZSSmxwTnZlZw?oc=5",
+      "published_at": "2026-12-16T08:00:00+00:00"
+    },
+    {
       "title": "Saudi Arabia intercepts cruise missile launched by Yemen's Houthis towards Riyadh",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWkhXWXBRdUNNSHVreDV2UjBUaWxpRk9sOHRRRkNHY0FDM1hpcG43VTl3SmV1VFUtaFFBbzlKWDludDhmNldyN1dSMTQ1N0RtWU1XM1ZZa2VZbG5YR2s2ZE9LRWxpYWlOVWNEdVhJZ3hrb2xtaGV0VVl6MlU0QnBLakVqcnUtQXExWndWaUxVQTd1cWQyMm1LVXB3UDRoRGdmeGRPVkZrRW1WQUNVRE4tVzJTSjR2alptZ2Viclk3bUdadnZOS3k5M2JTc2RYVjg?oc=5",
@@ -3463,12 +3495,6 @@
       "published_at": "2026-12-12T18:59:00+00:00"
     },
     {
-      "title": "Eleven dead, nearly 1,800 injured, in Serbian explosives factory blast",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTC1UcDU0Y2hnRXdxRzdFdGtkbEg1SmQyTURyT1hvN2w3bzRxSmVtbUpQeXc1WXNPRHlEbEhwMXBtNnp4NmRBVEFybHlIbmd6TkNtd1VMVXgzTjVuN3lDZGhRcWtWdV9QMjUtYmwtRktWMklJSXJ3Tk1CcVRfNmhuTEhQNlB0am95RGRWZnZKVFpPdWZjSUhscThSREN1S0xRdFhnak9FdGNqb0dUM3JGZXNPUdIBuAFBVV95cUxNczZnVUdoRXJmV0QxMDRNaWtTX0lCYmV4NldJdEh3b0xIcUk1dHhHT2t6aUdSRXVqSHBUSWZqUlNpY3VHb1BYYVU5bzFpZkpQWGI0aDljWkxyUl9UQnI0MUpGWHdXcjZPclY4cGRRalFMYk15TFRpQ29mcnVTQzFvQ1FWU19LZkNEUzNhUWhxbHNuMWVEbHIxcXhCY0xUUmZ3WHhjbllfYUsyLVhTMXNJUjZ5YTh3elo5?oc=5",
-      "published_at": "2026-12-12T18:45:09+00:00"
-    },
-    {
       "title": "Belgium in crisis as government collapses amid months-long budget spat",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOU0zTVBhRFMyajNFSl9SbDRSNjNWMjlaR0JVVF9ES3F2b0h5b2ozbk9RaWFqbFU4eG9XU1lfRzVMeHFhUzFxWEdSSVpKRm1xR0sweVpyVy1odlpqbjVJcUdlWXZKNk9admpzcUdhSXNrbmZ2YUZ6dHhJeFliVkY1eFduek1Lby0zbmstT0xwSlRnUlhKNjFyVUVvaDkxRVZGdmQ2eQ?oc=5",
@@ -3511,12 +3537,6 @@
       "published_at": "2026-12-12T10:16:08+00:00"
     },
     {
-      "title": "Eleven dead and over 1,700 injured in Serbian arms factory explosions",
-      "source": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV2ZkUU0xWlVENFdQaFMtRFNEQUl0WC1vSHVKS3JYT3lXbEhVX3RPWlNRWmlRTC1LTjU4RkFMUy1acUhqTnhwa3lEZVRRYmotaEo3eHl4MUgwUXhTVHd1VDNvMmxRbk5Eb1JrWlNYblBzeDJiRUN0eHA2UWdTZGtvM0ZEUWw?oc=5",
-      "published_at": "2026-12-12T10:10:20+00:00"
-    },
-    {
       "title": "Large blasts in explosives factory near Belgrade",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUklrb19XazJfQW9jWXN3QXM2S2E1UHVxczA3RTN1dlVGYThRQVB2MkpyU2ExR3BMTVhXVng3RjFoWGdkZks1WmNzV0NiZzNrZ19Cb0dlZ2pYRGlDclA3MFZYT0ZuRXVPRVV2QmhhendiRFByU2NHQm5LWVhrRzNqSTlzdkZsYWJrNFVkQXZVN1lVcnYxenJNY1l4WVZBN3hGUHfSAacBQVVfeXFMTWloTVl3blZzd2JXazg2b3QwWC0ycUk0YnpodFpDdENTOWpSZVFVMWt3VF90eVllQU12eWNEMERlc2ZzMmVtVVkxNmQ5Z0NMVWhNRUdrRWxUOFZZeHFMN3YwTldtV2VDSXp6RzZkQUlpLWVVa0JFendMclZ5UWVjeXhxc09zNlAyWWQ1QjZLZmRHV1RLdUM3ZXVtYUJyVWpta1doVk9KaUE?oc=5",
@@ -3533,12 +3553,6 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSG9wUTBhT2IyZTlJNll1cVUzcWl6Tk0teE1ibHBCSVFIenp5WEx2cFZULThyYWs1UTQ3aFpLWlozeDFKSmp0OWZyX0tHUjBuNncyNXNGc2NBQm1TS1VCa0xWMUdFdnFURHFCQjBCcThuOUQwTi0wdTJ5TjhwM3l5RnQwUDY1S08wS2dvNnFhX0ZvV2tYMW5JbkZWWVBGU2N2c2pfVjJVSkRmTVFIdi1wbV9n0gG3AUFVX3lxTE9HVFl6OHZVbzdXUnVJZVl1TWJveWNxZXFPLW9DVkpuNklQelNmSXhsNENtLU1KVWx4ek9jU09pNGZNT013Tmd6d1FsSGcybW9YY3dyMDhMNlNRT3VmdkxRRC1WUlB0ei13NlFqTk9mbjFXRXRtVDhMNGpTRkR0YllJLXg2ek1fM2NTMWlPdllHbmhuMU9FUUlIYjhvdVpZTVc4Qk9xZGl2ODBod2JjNnN4cjROaF9IWQ?oc=5",
       "published_at": "2026-12-12T08:00:00+00:00"
-    },
-    {
-      "title": "Several dead, hundreds injured, in Serbian explosives factory blast",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
-      "published_at": "2026-12-12T06:51:55+00:00"
     },
     {
       "title": "Anthropic’s first major investor says AI labs are ‘walking off the cliff’",
@@ -3641,6 +3655,12 @@
       "source": "Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa0tRZGpTeXhkb3ZuOVN2Tktrc1FaclBVdWNHSGtmb2VIR0ZSZlZpcW1CNWhQdDVxQk5HX0tvZy02c2VTYWRidjJmMU5VMGtMcS1kZE1VcWU3RWNoN3ZjR09NWUJpTlNQeERiUkx1eGpXQnhHc0xYazBEMk1oVlZ3VWF6WTY?oc=5",
       "published_at": "2026-12-11T11:53:50+00:00"
+    },
+    {
+      "title": "Unseated Israeli PM Netanyahu calls for protests against Eisenkot",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNHVKbzNXV1VhNDM1NE1ESHVkajdjeDRnc2J0M2ZHZFZfUDNKOXFfTnV0TGx0ek1vZTkzZlBFd0V4R1pLcFl2MFpJYk5VTGdYaFNubE1uQ0ladXRNT2FCRGtfZUxYWDNvY2hmcjlHa0htYkstNy1NYTRkVzM2ZG4xVnZydDUxckVuc3BtaTdyM3AyQ1ltVzRVZjNNWWJySkY2VFZta2ZaeVHSAa4BQVVfeXFMT0dEWmJEeS1IaTdOXzFlZmJsaDhrU05yU0czYTIwUFl4MWVqQkdXNV9mTGtDMW5TQ2JYYm9ySnJwTU14Y1BtSEM3Y2hOYUNQMFZXd2JPQUlZdTNaQnFfVTlFazNmX04tX29yT19xTktpY21sVkx6S2VIcVpka3J5QTlRX0lZa3NuU2pMQTlkN2ZuRUVjTUJnbHlQemN5RkZxbmNDMElyVmVZMS01UWFn?oc=5",
+      "published_at": "2026-12-11T08:00:00+00:00"
     },
     {
       "title": "Ebola outbreak in Congo tops 13,000 confirmed cases",
@@ -3791,32 +3811,35 @@
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5",
       "published_at": "2026-12-10T08:00:00+00:00"
-    },
-    {
-      "title": "8.7 million in South Sudan face hunger as famine risk rises in five counties",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMnpWUWltUHljYjVpelVqYU0xYTNxamtqOVFnczZ3RDBFVTFhZmQ3ZTZFSGdoTFJrb2lLdnI2VGRSR2tiSU40cXZmTGRJVk9JMlF0bGR1ZUJ0ZGRwNWd0RGNidnMtMWpDQS1lWmhBRHBMZkphdjRkU0pjUEdlYVZLSTdaUnd5eWtsOWU3dUQ3aHNKM1Z1SzEwLS1ZT1JlOVlqTWxWS1JkMU1TNGM?oc=5",
-      "published_at": "2026-12-10T08:00:00+00:00"
     }
   ],
   "context_checks": {
     "925b6e571eaa": {
       "version": 4,
       "query": "personal wyoming data",
-      "at": "2026-12-30T01:34:25.723799+00:00",
+      "at": "2026-12-30T02:43:01.764393+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "8ec0480fb530": {
+      "version": 4,
+      "query": "musk altman zuckerberg",
+      "at": "2026-12-30T02:43:01.764393+00:00",
       "stage": 3,
       "matched": false,
       "exhausted": false,
       "searched_days": 365
     },
-    "8ec0480fb530": {
+    "c96d798395c8": {
       "version": 4,
-      "query": "musk altman zuckerberg",
-      "at": "2026-12-30T01:34:25.723799+00:00",
-      "stage": 2,
+      "query": "us west coast",
+      "at": "2026-12-30T02:43:01.764393+00:00",
+      "stage": 1,
       "matched": false,
       "exhausted": false,
-      "searched_days": 180
+      "searched_days": 30
     },
     "d504e729079f": {
       "version": 4,
@@ -8290,15 +8313,6 @@
       "matched": true,
       "exhausted": false,
       "searched_days": 365
-    },
-    "9cde1108fda2": {
-      "version": 4,
-      "query": "thousands mexico flood protest",
-      "at": "2026-12-07T00:42:12.888338+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
     }
   }
 }
