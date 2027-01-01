@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T16:03:15.451187+00:00",
+  "generated_at": "2027-01-01T21:47:48.151135+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -29,7 +29,7 @@
       "lead_url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
       "first_reported_at": "2027-01-01T12:16:53+00:00",
       "update_count": 1,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2027-01-01T15:26:15.740684+00:00",
@@ -37,6 +37,10 @@
         },
         {
           "at": "2027-01-01T16:03:15.451187+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2027-01-01T21:47:48.151135+00:00",
           "source_count": 1
         }
       ],
@@ -45,67 +49,7 @@
         "coverage_from": null,
         "search_query": "flood emotions",
         "search_days": 876,
-        "searched_days": 438,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "2c8d7ee9119f",
-      "title": "Flash floods hit Indonesia’s Sulawesi island, leaving at least 4 people dead and 13 missing",
-      "summary": "Flash floods hit Indonesia’s Sulawesi island, leaving at least 4 people dead and 13 missing AP News",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 64.0,
-      "published_at": "2027-01-01T11:50:58+00:00",
-      "source_count": 3,
-      "reasons": [
-        "high-impact event",
-        "reported fatalities",
-        "3 trusted sources",
-        "rapid cross-source coverage"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb2M2Njc3NHJpMXcxLWJDMkQ4a3JrR3BSeERhYjNmbHI1TVgtRDNoMl9tYUxQWUZZQXJWSVNvVUE0NFZfTmdPdGFuQnhKTHJRTlVGcTVQTHlMUGxEY3BPYlpaQ2ZvakJ0ekxUT1JWcDBVdlpMZUJMWEotc0swUlJHZzUwX01IcnFVZ3ZCQXMwNnVLZ1g3a3NhLWRJamNRYjJiR3RRLVRWN1lkSkdRVkJtZVBPd3RFdnllWEpJeWRBSnY?oc=5",
-          "published_at": "2027-01-01T10:27:14+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOakNVYVV5cW42YmFpWGZ6UGl4WEpzQ2dUODVZT0FHbjV1eWNKWXUzaDlyQjhTMEpGUC1kam1DWlNuQko2d2g5VmFLNGNqenY3RXNiS0xmZGpRQjZWV0g4SVBnLTJPTVFiTWZaZXk5X3BHOWxTTWxQVW5id3lCYVc5Z2l0WnpPRThPVnI1MEtYMzh2UXU5ZEtiNWs4S082TDd4ZVhXRExpYlFNcUlHYWtDSUw3OA?oc=5",
-          "published_at": "2027-01-01T08:55:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
-          "published_at": "2027-01-01T11:50:58+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOakNVYVV5cW42YmFpWGZ6UGl4WEpzQ2dUODVZT0FHbjV1eWNKWXUzaDlyQjhTMEpGUC1kam1DWlNuQko2d2g5VmFLNGNqenY3RXNiS0xmZGpRQjZWV0g4SVBnLTJPTVFiTWZaZXk5X3BHOWxTTWxQVW5id3lCYVc5Z2l0WnpPRThPVnI1MEtYMzh2UXU5ZEtiNWs4S082TDd4ZVhXRExpYlFNcUlHYWtDSUw3OA?oc=5",
-      "first_reported_at": "2027-01-01T11:50:58+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2027-01-01T15:26:15.740684+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2027-01-01T16:03:15.451187+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "flash indonesia sulawesi",
-        "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 876,
         "search_status": "searched"
       }
     },
@@ -145,19 +89,15 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2027-01-01T06:43:54.724723+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2027-01-01T07:35:35.696305+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2027-01-01T15:26:15.740684+00:00",
           "source_count": 2
         },
         {
           "at": "2027-01-01T16:03:15.451187+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2027-01-01T21:47:48.151135+00:00",
           "source_count": 2
         }
       ],
@@ -199,19 +139,15 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2027-01-01T06:43:54.724723+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2027-01-01T07:35:35.696305+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2027-01-01T15:26:15.740684+00:00",
           "source_count": 1
         },
         {
           "at": "2027-01-01T16:03:15.451187+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2027-01-01T21:47:48.151135+00:00",
           "source_count": 1
         }
       ],
@@ -259,6 +195,10 @@
         {
           "at": "2027-01-01T16:03:15.451187+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2027-01-01T21:47:48.151135+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -266,7 +206,7 @@
         "coverage_from": null,
         "search_query": "greek astronaut travel",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -279,7 +219,7 @@
       "importance": "Major",
       "background_only": false,
       "score": 54.1,
-      "published_at": "2026-12-31T04:38:24+00:00",
+      "published_at": "2026-12-31T18:38:31+00:00",
       "source_count": 1,
       "reasons": [
         "reported fatalities",
@@ -290,29 +230,25 @@
         {
           "name": "ABC News - Breaking News, Latest News and Videos",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOVJNUXNwWXk0UlZQTUdmb0lDNVdha2gyU2dFeXpjNWxNb29RU3RaVEwydmdhb1FfbTdRaUgybmx1Y2VwM0dEdUVpanhIdE1GaHFkaWhqdDhhaG8tZkRSdW1BZHZtYkZKcTVkaUVwOHY1Sm51SVRzeFN5RmlvMVp0UWtncEM4Yjc4WDNPMUdndDUwRkxrYVFEbUtvMVVkbkJTQWw5UDFZSjVYdkZx0gGyAUFVX3lxTE4zUGRlMFJDZzVSU0k4TUdLbjEtSnNjdllMaFpQWXVNTzd0WU5vb1Q5OWN0YUxKam04TDh1Z0N3V3Z4bG9WSjV3dkhBdk9Qek9zU0Voc0J6X3pUYUtoRHRyR1RLOUpHZ2FnMnlEb21LM19LYmxMWUdQbHMxZ1lCUDA1MG54Ump2RU80TkNoME42VXNKbFIwWThxVllObkJUOGdfN2xuOHd2WkNEUzBTYXVPanc?oc=5",
-          "published_at": "2026-12-31T04:38:24+00:00",
+          "published_at": "2026-12-31T18:38:31+00:00",
           "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOVJNUXNwWXk0UlZQTUdmb0lDNVdha2gyU2dFeXpjNWxNb29RU3RaVEwydmdhb1FfbTdRaUgybmx1Y2VwM0dEdUVpanhIdE1GaHFkaWhqdDhhaG8tZkRSdW1BZHZtYkZKcTVkaUVwOHY1Sm51SVRzeFN5RmlvMVp0UWtncEM4Yjc4WDNPMUdndDUwRkxrYVFEbUtvMVVkbkJTQWw5UDFZSjVYdkZx0gGyAUFVX3lxTE4zUGRlMFJDZzVSU0k4TUdLbjEtSnNjdllMaFpQWXVNTzd0WU5vb1Q5OWN0YUxKam04TDh1Z0N3V3Z4bG9WSjV3dkhBdk9Qek9zU0Voc0J6X3pUYUtoRHRyR1RLOUpHZ2FnMnlEb21LM19LYmxMWUdQbHMxZ1lCUDA1MG54Ump2RU80TkNoME42VXNKbFIwWThxVllObkJUOGdfN2xuOHd2WkNEUzBTYXVPanc?oc=5",
       "first_reported_at": "2026-12-31T04:38:24+00:00",
-      "update_count": 0,
-      "updated": false,
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
-        {
-          "at": "2027-01-01T06:43:54.724723+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2027-01-01T07:35:35.696305+00:00",
-          "source_count": 1
-        },
         {
           "at": "2027-01-01T15:26:15.740684+00:00",
           "source_count": 1
         },
         {
           "at": "2027-01-01T16:03:15.451187+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2027-01-01T21:47:48.151135+00:00",
           "source_count": 1
         }
       ],
@@ -353,7 +289,7 @@
       "importance": "Major",
       "background_only": false,
       "score": 54.0,
-      "published_at": "2026-12-31T10:45:49+00:00",
+      "published_at": "2026-12-31T09:45:47+00:00",
       "source_count": 1,
       "reasons": [
         "high-impact event",
@@ -363,7 +299,7 @@
         {
           "name": "www.labourhome.co.uk",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVHhrbm9UbUlWTXZuOFZjVjFiX0E1ekZyeEMwcWxEeUFCeS1Td0s4b0d2WDVKRTVqSGx4dlIxdmdDZ1p1TnZQZjRaTXF5OWhhU0k3aDRvRGZZSDFXcW5rbnc1c3preUdxUXhuVV9kSXpIZmQyNTM5R3dicGNMRXIyOTlLRElNeTVRN2c1ZjI5RlU1eHg0d2NOOUFuU3hJRlVKQW0waEp0ajVtZTg?oc=5",
-          "published_at": "2026-12-31T10:45:49+00:00",
+          "published_at": "2026-12-31T09:45:47+00:00",
           "paywalled": false
         }
       ],
@@ -373,19 +309,15 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2027-01-01T06:43:54.724723+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2027-01-01T07:35:35.696305+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2027-01-01T15:26:15.740684+00:00",
           "source_count": 1
         },
         {
           "at": "2027-01-01T16:03:15.451187+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2027-01-01T21:47:48.151135+00:00",
           "source_count": 1
         }
       ],
@@ -399,115 +331,59 @@
       }
     },
     {
-      "id": "432408d102e0",
-      "title": "Virginia Is Fifth State to Declare Emergency After Cyberattacks",
-      "summary": "Virginia Is Fifth State to Declare Emergency After Cyberattacks Bloomberg.com",
+      "id": "2c8d7ee9119f",
+      "title": "Flash floods hit Indonesia’s Sulawesi island, leaving at least 4 people dead and 13 missing",
+      "summary": "Flash floods hit Indonesia’s Sulawesi island, leaving at least 4 people dead and 13 missing AP News",
       "image": "",
-      "category": "Tech",
+      "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 51.8,
-      "published_at": "2027-01-01T13:51:56+00:00",
-      "source_count": 3,
+      "score": 52.0,
+      "published_at": "2027-01-01T10:27:14+00:00",
+      "source_count": 2,
       "reasons": [
         "high-impact event",
-        "large scale",
+        "reported fatalities",
         "2 trusted sources"
       ],
       "sources": [
         {
-          "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRUpPeXRfUE9oRm53emVuUmlMblFuTFp3OFZCbGNndjNxLTEwbkNBSGZaSklSa0JRODlKVm15cGxqcUNjQnd3NHNHQWczLVhXeXNjMktsY0liSmhMa0ItREtQTnR0d3lvdkFCNlVzUXRhT1BXc0VaczZrM05TQXBHQkpmUkpDeVlzSU1FY1dIbkFsZmlFdnZyWDYwQTZDaW5oUk5JMU5qa004b2JBUFpVeWpmTmk?oc=5",
-          "published_at": "2026-12-31T21:43:25+00:00",
-          "paywalled": true
-        },
-        {
-          "name": "Axios",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPckMwdlc1U2lSYm9tdi0ybmRjX3lPUW5OMWt5bVNMbndqaVMwdnJwZFpVU3lpc0liZnFDMWlQb1N3T01BUjhxQ0E3bXgtdGNGeFh5SlhmdnZKclZlUVlOeS1vSndrbk9oVjNvRXVuLUVTMElWVTV0MURpS3BBMk9MYg?oc=5",
-          "published_at": "2027-01-01T12:10:10+00:00",
-          "paywalled": false
-        },
-        {
           "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVVlEc1ZZTjBnZndfdF9mWFhUdnB6YV94cTJBQ3VLN1lLTlB4VXd6TzFVSERaVTMzRFdYZlNBQ2JzRGx5QWNobWIyLUR0UHU4TUNNZXpYTXNhd1VoQzRrR1FxWmZ4Z1FmelBLMDZKODc2VWF0N0ZQbU5DQnlTQU12TVRGbWJkUzJQcVRCc1czNUo2NFplVE90UzJ3X0otOWRNdGFfcFFpRURNa0VJMFBmTFlPbHJBSjhxWVJ0b3NSeU5TaWF5d0szTg?oc=5",
-          "published_at": "2026-12-31T20:09:12+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb2M2Njc3NHJpMXcxLWJDMkQ4a3JrR3BSeERhYjNmbHI1TVgtRDNoMl9tYUxQWUZZQXJWSVNvVUE0NFZfTmdPdGFuQnhKTHJRTlVGcTVQTHlMUGxEY3BPYlpaQ2ZvakJ0ekxUT1JWcDBVdlpMZUJMWEotc0swUlJHZzUwX01IcnFVZ3ZCQXMwNnVLZ1g3a3NhLWRJamNRYjJiR3RRLVRWN1lkSkdRVkJtZVBPd3RFdnllWEpJeWRBSnY?oc=5",
+          "published_at": "2027-01-01T10:27:14+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOakNVYVV5cW42YmFpWGZ6UGl4WEpzQ2dUODVZT0FHbjV1eWNKWXUzaDlyQjhTMEpGUC1kam1DWlNuQko2d2g5VmFLNGNqenY3RXNiS0xmZGpRQjZWV0g4SVBnLTJPTVFiTWZaZXk5X3BHOWxTTWxQVW5id3lCYVc5Z2l0WnpPRThPVnI1MEtYMzh2UXU5ZEtiNWs4S082TDd4ZVhXRExpYlFNcUlHYWtDSUw3OA?oc=5",
+          "published_at": "2027-01-01T08:55:00+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRUpPeXRfUE9oRm53emVuUmlMblFuTFp3OFZCbGNndjNxLTEwbkNBSGZaSklSa0JRODlKVm15cGxqcUNjQnd3NHNHQWczLVhXeXNjMktsY0liSmhMa0ItREtQTnR0d3lvdkFCNlVzUXRhT1BXc0VaczZrM05TQXBHQkpmUkpDeVlzSU1FY1dIbkFsZmlFdnZyWDYwQTZDaW5oUk5JMU5qa004b2JBUFpVeWpmTmk?oc=5",
-      "first_reported_at": "2026-12-31T21:49:00+00:00",
-      "update_count": 2,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2027-01-01T06:43:54.724723+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2027-01-01T07:35:35.696305+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2027-01-01T15:26:15.740684+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2027-01-01T16:03:15.451187+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "virginia fifth state",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "3453be2cbb0a",
-      "title": "Mourners mark anniversary of Swiss nightclub fire that killed 41",
-      "summary": "Mourners mark anniversary of Swiss nightclub fire that killed 41 NBC News",
-      "image": "",
-      "category": "Europe/UK",
-      "importance": "Major",
-      "background_only": false,
-      "score": 51.6,
-      "published_at": "2027-01-01T10:56:53+00:00",
-      "source_count": 1,
-      "reasons": [
-        "reported fatalities",
-        "significant accident with human impact"
-      ],
-      "sources": [
-        {
-          "name": "NBC News",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRU42cUl1YUtnTEstMmMyRUFVNE0waklYeVhJVnE3dzZWYmowcnl0LV8weEtucndRZzRFNUJpZzFEZS0taXFWSzRycGM3akJvTUFOcXVKckVyNFZIa3pVMFI0RUtoNTBDY3JiX0k1Z1lmQkdEblMxTndqUXkxUVJLUTJIbXRPcXdLVlBmdDVaOVo2M2JyNllkQldaNEdkM0VONl9vQUxBOA?oc=5",
-          "published_at": "2027-01-01T10:56:53+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRU42cUl1YUtnTEstMmMyRUFVNE0waklYeVhJVnE3dzZWYmowcnl0LV8weEtucndRZzRFNUJpZzFEZS0taXFWSzRycGM3akJvTUFOcXVKckVyNFZIa3pVMFI0RUtoNTBDY3JiX0k1Z1lmQkdEblMxTndqUXkxUVJLUTJIbXRPcXdLVlBmdDVaOVo2M2JyNllkQldaNEdkM0VONl9vQUxBOA?oc=5",
-      "first_reported_at": "2027-01-01T10:56:53+00:00",
+      "lead_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOakNVYVV5cW42YmFpWGZ6UGl4WEpzQ2dUODVZT0FHbjV1eWNKWXUzaDlyQjhTMEpGUC1kam1DWlNuQko2d2g5VmFLNGNqenY3RXNiS0xmZGpRQjZWV0g4SVBnLTJPTVFiTWZaZXk5X3BHOWxTTWxQVW5id3lCYVc5Z2l0WnpPRThPVnI1MEtYMzh2UXU5ZEtiNWs4S082TDd4ZVhXRExpYlFNcUlHYWtDSUw3OA?oc=5",
+      "first_reported_at": "2027-01-01T11:50:58+00:00",
       "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
           "at": "2027-01-01T15:26:15.740684+00:00",
-          "source_count": 1
+          "source_count": 3
         },
         {
           "at": "2027-01-01T16:03:15.451187+00:00",
-          "source_count": 1
+          "source_count": 3
+        },
+        {
+          "at": "2027-01-01T21:47:48.151135+00:00",
+          "source_count": 2
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "mourners swiss fire",
+        "search_query": "flash indonesia sulawesi",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -553,19 +429,15 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2027-01-01T06:43:54.724723+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2027-01-01T07:35:35.696305+00:00",
-          "source_count": 3
-        },
-        {
           "at": "2027-01-01T15:26:15.740684+00:00",
           "source_count": 3
         },
         {
           "at": "2027-01-01T16:03:15.451187+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2027-01-01T21:47:48.151135+00:00",
           "source_count": 3
         }
       ],
@@ -632,19 +504,15 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2027-01-01T06:43:54.724723+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2027-01-01T07:35:35.696305+00:00",
-          "source_count": 4
-        },
-        {
           "at": "2027-01-01T15:26:15.740684+00:00",
           "source_count": 4
         },
         {
           "at": "2027-01-01T16:03:15.451187+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2027-01-01T21:47:48.151135+00:00",
           "source_count": 4
         }
       ],
@@ -653,62 +521,91 @@
         "coverage_from": null,
         "search_query": "pakistan set join astronaut",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
     {
-      "id": "d839a05bfa09",
-      "title": "Goldman Sachs Stock Plunged About 62% in 2 Months. Warren Buffett's $5 Billion Deal Kept Paying Berkshire $500 Million a Year",
-      "summary": "Goldman Sachs Stock Plunged About 62% in 2 Months. Warren Buffett's $5 Billion Deal Kept Paying Berkshire $500 Million a Year 24/7 Wall St.",
+      "id": "f1ea96e75ae2",
+      "title": "8 dead after apartment building explodes, collapses in Germany; resident under investigation",
+      "summary": "8 dead after apartment building explodes, collapses in Germany; resident under investigation Cleveland.com",
       "image": "",
-      "category": "World",
+      "category": "Europe/UK",
       "importance": "Major",
       "background_only": false,
-      "score": 47.2,
-      "published_at": "2027-01-01T00:37:00+00:00",
+      "score": 47.3,
+      "published_at": "2026-12-30T15:00:00+00:00",
       "source_count": 1,
       "reasons": [
-        "high-impact event",
-        "large company market move",
-        "large transaction"
+        "reported fatalities",
+        "significant accident with human impact"
       ],
       "sources": [
         {
-          "name": "24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQN1Q2cmk1aURlU0RlYlNyNzJ5dFhQR2tCTWZzNmRqaXVhbUM4b3FHR283ODNUTElWeE11WTEwbC1vWkdZWkE3ZEhrbkZpdVdzZW94VFRwTGRMR2V6WkFMTWk2NHJraUFtNi1PSW5XZUlrQmVHQmh6S3k3MzdqU3lMVFM1Y21fWkFVU2xDY1BqQzFKZVVCWVFTMWxITENrd1lWMFA4X1pqbXhTVTRhdlZ4U0RZdXVxTncxckFleUptc3Nqa0xCcjdndVRzWlZfS2I1ZFhUYnhFak9NX0lJTTVncVVoLS04ZExIYmJzT0E1bGN1Tl9IUkFB?oc=5",
-          "published_at": "2027-01-01T00:37:00+00:00",
+          "name": "Cleveland.com",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQnZTVkFmcVRKQ2xHMmtTVHNfT2tjMTdGd0NldEpiM1lLeVF5TmVHRGdJdjlLek9HWGc4UUtMVE9uN1BySEFtTFphb3Fmdy1xcm1UbzRsOGVDalhqS2p5c0VzY0NJLWVqRkc0MTJnZENYX0xkWkNOSk04ZHVLUElsdzV6RHF3Z2JlM3YwQkxHUGEzWGFyTzdOSkdkQVo0WTBMc1lQOVdMaU84TUt0V1hfYXp3dUk2QjFnclhPRXlYWVVNdllEaVpPd0VqdGxkbkXSAeMBQVVfeXFMUDFRQmJUQjNBMDFXd2hSd29ja0czeDYxeGMyZzlxZjFIU010MFRGajE1YlhyOXdqVEQzZzdUejRUelZIZGxNYmlUZ2k3R1JBb1N6OFJ4VjhlT1VFcHFySDZsWktmSmR0RTJJelJhWkw0RWt2ZnJMdXMxTS15YXp0RHZkNUI3Y1BvMlNQcWlERnljbEZOcFJCZy02cXdSSjFaZlNxck0zWWJ5ZWxFVGFMN1p4SUZJSDBZdEdQdC15YnpTQTNaTnV2WEV1cmJEc0RfVmxFSC0tM1c1MlRnbTBkQmdRTDQ?oc=5",
+          "published_at": "2026-12-30T15:00:00+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQN1Q2cmk1aURlU0RlYlNyNzJ5dFhQR2tCTWZzNmRqaXVhbUM4b3FHR283ODNUTElWeE11WTEwbC1vWkdZWkE3ZEhrbkZpdVdzZW94VFRwTGRMR2V6WkFMTWk2NHJraUFtNi1PSW5XZUlrQmVHQmh6S3k3MzdqU3lMVFM1Y21fWkFVU2xDY1BqQzFKZVVCWVFTMWxITENrd1lWMFA4X1pqbXhTVTRhdlZ4U0RZdXVxTncxckFleUptc3Nqa0xCcjdndVRzWlZfS2I1ZFhUYnhFak9NX0lJTTVncVVoLS04ZExIYmJzT0E1bGN1Tl9IUkFB?oc=5",
-      "first_reported_at": "2027-01-01T00:37:00+00:00",
-      "update_count": 1,
+      "lead_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQnZTVkFmcVRKQ2xHMmtTVHNfT2tjMTdGd0NldEpiM1lLeVF5TmVHRGdJdjlLek9HWGc4UUtMVE9uN1BySEFtTFphb3Fmdy1xcm1UbzRsOGVDalhqS2p5c0VzY0NJLWVqRkc0MTJnZENYX0xkWkNOSk04ZHVLUElsdzV6RHF3Z2JlM3YwQkxHUGEzWGFyTzdOSkdkQVo0WTBMc1lQOVdMaU84TUt0V1hfYXp3dUk2QjFnclhPRXlYWVVNdllEaVpPd0VqdGxkbkXSAeMBQVVfeXFMUDFRQmJUQjNBMDFXd2hSd29ja0czeDYxeGMyZzlxZjFIU010MFRGajE1YlhyOXdqVEQzZzdUejRUelZIZGxNYmlUZ2k3R1JBb1N6OFJ4VjhlT1VFcHFySDZsWktmSmR0RTJJelJhWkw0RWt2ZnJMdXMxTS15YXp0RHZkNUI3Y1BvMlNQcWlERnljbEZOcFJCZy02cXdSSjFaZlNxck0zWWJ5ZWxFVGFMN1p4SUZJSDBZdEdQdC15YnpTQTNaTnV2WEV1cmJEc0RfVmxFSC0tM1c1MlRnbTBkQmdRTDQ?oc=5",
+      "first_reported_at": "2026-12-30T15:00:00+00:00",
+      "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2027-01-01T06:43:54.724723+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2027-01-01T07:35:35.696305+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2027-01-01T15:26:15.740684+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2027-01-01T16:03:15.451187+00:00",
+          "at": "2027-01-01T21:47:48.151135+00:00",
           "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "goldman sachs stock",
+        "search_query": "germany investigation dead",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "0fb479dfb66e",
+      "title": "Evidence indicates parts of jet broke off before Palm Beach county crash that killed 9, investigators say",
+      "summary": "Evidence indicates parts of jet broke off before Palm Beach county crash that killed 9, investigators say WINK News",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 47.0,
+      "published_at": "2026-12-30T08:00:00+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "WINK News",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNRFZtb1B4N3dvWUdlWndSYW9Zc2hZcllIeHdjQnZ4by1peWxxajEzYVJrenpYeDB0Mjl5TV8xWUlkMkg1cVhxb2l0RHVMdTlxZG9Ha203QllaU1RLSktfYWdpUGl6a3hLNlN5Wnh0TDJsWG9oQ1JJcHN4QzJIMmk5dU5nazVsTy13X1Z0VjNWMUVYdm1XMDVHS3h4SGRSVlZIZ29ldWlvMXA4NVNYZGJkOWdZczBkRVFseXFDTmhNWVRWeGFxMmdZZDZZVzdyVlRzQzRBV1VzSUpaYXB6cHVJOENUTFBsZ3FtdlJqdlVZTldOVkl6c2drN3BmOG9KSW04bUE?oc=5",
+          "published_at": "2026-12-30T08:00:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNRFZtb1B4N3dvWUdlWndSYW9Zc2hZcllIeHdjQnZ4by1peWxxajEzYVJrenpYeDB0Mjl5TV8xWUlkMkg1cVhxb2l0RHVMdTlxZG9Ha203QllaU1RLSktfYWdpUGl6a3hLNlN5Wnh0TDJsWG9oQ1JJcHN4QzJIMmk5dU5nazVsTy13X1Z0VjNWMUVYdm1XMDVHS3h4SGRSVlZIZ29ldWlvMXA4NVNYZGJkOWdZczBkRVFseXFDTmhNWVRWeGFxMmdZZDZZVzdyVlRzQzRBV1VzSUpaYXB6cHVJOENUTFBsZ3FtdlJqdlVZTldOVkl6c2drN3BmOG9KSW04bUE?oc=5",
+      "first_reported_at": "2026-12-30T08:00:00+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2027-01-01T21:47:48.151135+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "evidence palm beach crash",
+        "search_days": 730,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -738,22 +635,18 @@
       "lead_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZlI4QjItaXNIZG03ZWdxWUY1eWZlZTNJWFlpOGxVU2RhLUM2MXJBNWR2M3M5c21jRUtXOWNqaHhEYjlKcXJKMGtEakhteFBfZDRIOGxRWTBmRVUydjY3NzB5VnFxcE1KV0MxTmctS1YtU1JCWi1oUy1fUHR6RE85SHl0TzVDUmZNYUY4TFJVakd4WGNGRkRHRzhlNzJsZw?oc=5",
       "first_reported_at": "2026-12-30T18:46:00+00:00",
       "update_count": 2,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
-        {
-          "at": "2027-01-01T06:43:54.724723+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2027-01-01T07:35:35.696305+00:00",
-          "source_count": 1
-        },
         {
           "at": "2027-01-01T15:26:15.740684+00:00",
           "source_count": 1
         },
         {
           "at": "2027-01-01T16:03:15.451187+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2027-01-01T21:47:48.151135+00:00",
           "source_count": 1
         }
       ],
@@ -795,19 +688,15 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2027-01-01T06:43:54.724723+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2027-01-01T07:35:35.696305+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2027-01-01T15:26:15.740684+00:00",
           "source_count": 1
         },
         {
           "at": "2027-01-01T16:03:15.451187+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2027-01-01T21:47:48.151135+00:00",
           "source_count": 1
         }
       ],
@@ -828,6 +717,106 @@
       }
     },
     {
+      "id": "432408d102e0",
+      "title": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
+      "summary": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks Reuters",
+      "image": "",
+      "category": "Tech",
+      "importance": "Major",
+      "background_only": false,
+      "score": 46.4,
+      "published_at": "2027-01-01T17:43:00+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "large scale"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVVlEc1ZZTjBnZndfdF9mWFhUdnB6YV94cTJBQ3VLN1lLTlB4VXd6TzFVSERaVTMzRFdYZlNBQ2JzRGx5QWNobWIyLUR0UHU4TUNNZXpYTXNhd1VoQzRrR1FxWmZ4Z1FmelBLMDZKODc2VWF0N0ZQbU5DQnlTQU12TVRGbWJkUzJQcVRCc1czNUo2NFplVE90UzJ3X0otOWRNdGFfcFFpRURNa0VJMFBmTFlPbHJBSjhxWVJ0b3NSeU5TaWF5d0szTg?oc=5",
+          "published_at": "2026-12-31T20:09:12+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVVlEc1ZZTjBnZndfdF9mWFhUdnB6YV94cTJBQ3VLN1lLTlB4VXd6TzFVSERaVTMzRFdYZlNBQ2JzRGx5QWNobWIyLUR0UHU4TUNNZXpYTXNhd1VoQzRrR1FxWmZ4Z1FmelBLMDZKODc2VWF0N0ZQbU5DQnlTQU12TVRGbWJkUzJQcVRCc1czNUo2NFplVE90UzJ3X0otOWRNdGFfcFFpRURNa0VJMFBmTFlPbHJBSjhxWVJ0b3NSeU5TaWF5d0szTg?oc=5",
+      "first_reported_at": "2026-12-31T21:49:00+00:00",
+      "update_count": 3,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2027-01-01T15:26:15.740684+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2027-01-01T16:03:15.451187+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2027-01-01T21:47:48.151135+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "virginia governor declares",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "432408d102e0",
+      "title": "Virginia is the 5th state this month to declare a cyber emergency",
+      "summary": "Virginia is the 5th state this month to declare a cyber emergency Axios",
+      "image": "",
+      "category": "Tech",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 44.0,
+      "published_at": "2027-01-01T18:09:28+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "large scale"
+      ],
+      "sources": [
+        {
+          "name": "Axios",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPckMwdlc1U2lSYm9tdi0ybmRjX3lPUW5OMWt5bVNMbndqaVMwdnJwZFpVU3lpc0liZnFDMWlQb1N3T01BUjhxQ0E3bXgtdGNGeFh5SlhmdnZKclZlUVlOeS1vSndrbk9oVjNvRXVuLUVTMElWVTV0MURpS3BBMk9MYg?oc=5",
+          "published_at": "2026-12-31T20:43:27+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPckMwdlc1U2lSYm9tdi0ybmRjX3lPUW5OMWt5bVNMbndqaVMwdnJwZFpVU3lpc0liZnFDMWlQb1N3T01BUjhxQ0E3bXgtdGNGeFh5SlhmdnZKclZlUVlOeS1vSndrbk9oVjNvRXVuLUVTMElWVTV0MURpS3BBMk9MYg?oc=5",
+      "first_reported_at": "2026-12-31T21:49:00+00:00",
+      "update_count": 3,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2027-01-01T15:26:15.740684+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2027-01-01T16:03:15.451187+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2027-01-01T21:47:48.151135+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "virginia th state",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
+      }
+    },
+    {
       "id": "3f808386ecf9",
       "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
       "summary": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours Reuters",
@@ -836,7 +825,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 42.5,
-      "published_at": "2027-01-01T12:31:34+00:00",
+      "published_at": "2027-01-01T19:32:54+00:00",
       "source_count": 1,
       "reasons": [
         "frontier AI safety development"
@@ -851,8 +840,8 @@
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTU5UOW9acFZRLXJWbGl4NGtGWU1haThZUWsyZUJvTnZiUmZQcXA3cjZqcFhycjVqWFpVaE1RbzdLMkpVbXQ3bEt5WXZ6M1dTaXVLS0tXM3MxY3U1Qi01NlkyMzNjTzVHcEk1bEk5YmNsX3F0d0VxUG90ZGRyeEFwTG9ESkxMQkp6N0JsLUZVN0h2aFZsTldfS05hME1icVMyQloxcDJsWVktT3l0RkdLaGFEbGJKZWtyUlhtTkdEZ29mMW40?oc=5",
       "first_reported_at": "2027-01-01T12:31:34+00:00",
-      "update_count": 0,
-      "updated": false,
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2027-01-01T15:26:15.740684+00:00",
@@ -860,6 +849,10 @@
         },
         {
           "at": "2027-01-01T16:03:15.451187+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2027-01-01T21:47:48.151135+00:00",
           "source_count": 1
         }
       ],
@@ -868,20 +861,20 @@
         "coverage_from": null,
         "search_query": "york ai safety",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
     {
-      "id": "18a1f8fc93a0",
-      "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
-      "summary": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations AP News",
+      "id": "431e1eb45517",
+      "title": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners",
+      "summary": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners AP News",
       "image": "",
       "category": "Europe/UK",
       "importance": "Notable",
       "background_only": false,
-      "score": 41.6,
-      "published_at": "2027-01-01T14:22:43+00:00",
+      "score": 41.3,
+      "published_at": "2027-01-01T07:13:00+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -890,133 +883,65 @@
       "sources": [
         {
           "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEc1TXZoSDM2OG5rY19icDBsQXhTdVJBVVpTa2ROTnp2NTl6d1JySDQtMjFuckxPdzVPMUtuUkRaNFQ0NlY0aWpNNTh4WmVYY3dKUXdOMURjenZZbWE2ZU5ERUNaQ0RGOUhnTFdmTGNyNTNvRzJrY2pnRGRmNVdDTFBvanBteXdhNVk3UG5lblQwTTcybXhQWkt0b3pnRTF6N25lQQ?oc=5",
-          "published_at": "2027-01-01T11:21:48+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
+          "published_at": "2027-01-01T07:13:00+00:00",
           "paywalled": false
         },
         {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BeU5LZU1lRk5MdHQyaHZnZ3RFamRwQzNWTTNYQmpHTlVjdVRZM0stWk5vcGNmWmNGUDZ5S3VONXlWUWZkTkpVQ0RZckk3NEpGZ0VLTTctTy1pR1k?oc=5",
-          "published_at": "2027-01-01T14:22:43+00:00",
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-31T20:15:31+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEc1TXZoSDM2OG5rY19icDBsQXhTdVJBVVpTa2ROTnp2NTl6d1JySDQtMjFuckxPdzVPMUtuUkRaNFQ0NlY0aWpNNTh4WmVYY3dKUXdOMURjenZZbWE2ZU5ERUNaQ0RGOUhnTFdmTGNyNTNvRzJrY2pnRGRmNVdDTFBvanBteXdhNVk3UG5lblQwTTcybXhQWkt0b3pnRTF6N25lQQ?oc=5",
-      "first_reported_at": "2027-01-01T14:22:43+00:00",
+      "lead_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
+      "first_reported_at": "2027-01-01T07:13:00+00:00",
       "update_count": 0,
       "updated": false,
       "coverage_history": [
         {
-          "at": "2027-01-01T15:26:15.740684+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2027-01-01T16:03:15.451187+00:00",
+          "at": "2027-01-01T21:47:48.151135+00:00",
           "source_count": 2
         }
       ],
       "context": {
         "earlier_reporting": [
           {
-            "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+            "title": "Russia and Ukraine will swap more POWs as Kyiv warns of a major missile strike before ceasefire",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1FDRmQ1X3ljeS1GOE5faTVfNHNyTmpMSkRreHB0Z1pUcURGSnBEdjdpaE9QT3BxeHJJWUJpZHVWd2JQUl9IRDRkTmJlV25RT1R0OERzN1FRaWNQS3g2aWlOZ0tRUC1xamt5R01uc3ZVOFRaSmNyd2h2RjZYd1hJVVFmNDdhdUNnSDFMRTFNSW1IWXprZnN3cw?oc=5",
+            "published_at": "2026-12-29T15:53:00+00:00"
+          },
+          {
+            "title": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E?oc=5",
+            "published_at": "2026-12-30T18:54:00+00:00"
+          },
+          {
+            "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
             "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5",
-            "published_at": "2026-12-19T08:00:00+00:00"
-          },
-          {
-            "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
-            "published_at": "2026-12-23T09:06:00+00:00"
-          },
-          {
-            "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-            "source": "BBC World",
-            "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-            "published_at": "2026-12-23T18:43:15+00:00"
-          },
-          {
-            "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDF5Um1lWmFIYVlpTFVIUVNZbk4tenduX2VFWnRxa1U1RklDcnZzeXF2aXFjbklaa1hyMmVfOE9tcGwyLVJyUU9ITkduSDN2R2xhajk3MGwtM0EwVXJZTEtnT3pLRm9pMzRveVZkckx6ZzFKU0JZQXpWUmV5N3B6eDBPVFpwWUx6bGN2ZkIwMU9INWl2Y2llMEFUN2EyVmVuYWp6MllDRFdxa0ROdHdTUDdjQnfSAboBQVVfeXFMTVB4cDlTX1JFeWV2S0U1VG16VDVyTTg4d25CSkdKdnEwZzJUX2RiTllFQ3RfS3NGTTRvbzZzQVlyRGpWMVdWcnhBUWNGQ1RqMENrVl9YLTg2MzF3MXNHNk9sdDY4cmVzSjJvSzN0Z1VmT0ZleEhQOEFqa0VxQVhPZGRIZV9yRHBxTTM4d3VmbXByczNQNFVLMmF1d0RXd3E1MEFOUEVVVVBWR3V4WkJWQzlQUTR1ZU9kVkV3?oc=5",
-            "published_at": "2026-12-23T22:38:37+00:00"
-          },
-          {
-            "title": "Russian attacks on Ukraine kill at least one, trap miners underground",
-            "source": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
-            "published_at": "2026-12-30T09:10:03+00:00"
+            "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
+            "published_at": "2026-12-31T16:05:31+00:00"
           }
         ],
-        "coverage_from": "2026-12-19T08:00:00+00:00",
-        "search_query": "ukraine russian ceasefire",
+        "coverage_from": "2026-12-29T15:53:00+00:00",
+        "search_query": "russia ukraine ceasefire",
         "search_days": 730,
         "searched_days": null,
         "search_status": "matched"
       }
     },
     {
-      "id": "269294d2aae7",
-      "title": "AI giants must rapidly report safety breaches under US states’ new laws",
-      "summary": "AI giants must rapidly report safety breaches under US states’ new laws Financial Times",
+      "id": "e3af2e920afd",
+      "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+      "summary": "Trump to hit Canadian cars with 35% tariff in escalation of trade war Financial Times",
       "image": "",
-      "category": "Tech",
+      "category": "US/Canada",
       "importance": "Notable",
       "background_only": false,
-      "score": 40.9,
-      "published_at": "2027-01-01T11:17:08+00:00",
-      "source_count": 1,
-      "reasons": [
-        "frontier AI safety development"
-      ],
-      "sources": [
-        {
-          "name": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSUN1X1hrTi00aTZTUnh3ZEkzUTR1SmpybUV1bk9keHpfWGRXbkM4cEN6Y2R1cUE5MlFicnRxMFlqZng4TXZtUlcxd2JwSlBIQkxSbUJSR2Q2cnBRbXVaS3JKeGZrV2hTdFJaZjFrWWgzSWpCNVYzaHlxaE5wM1d2OWwySmo?oc=5",
-          "published_at": "2027-01-01T11:17:08+00:00",
-          "paywalled": true
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSUN1X1hrTi00aTZTUnh3ZEkzUTR1SmpybUV1bk9keHpfWGRXbkM4cEN6Y2R1cUE5MlFicnRxMFlqZng4TXZtUlcxd2JwSlBIQkxSbUJSR2Q2cnBRbXVaS3JKeGZrV2hTdFJaZjFrWWgzSWpCNVYzaHlxaE5wM1d2OWwySmo?oc=5",
-      "first_reported_at": "2027-01-01T11:17:08+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2027-01-01T15:26:15.740684+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2027-01-01T16:03:15.451187+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Four US states sue American, Chinese AI giants, demand independent safety oversight",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZnZHJZUnFxT1hHbVRoQ3NDQTEwUlRpakhackRZM3lOcXdCYkZrOXJHMEduX1JLM2Q1dlJkLUJfcC12cjFDNUZqRFFfVXFUWlJoM1FIcmxudXBQeXlhWENHb2NJRHFVZWhWRlVDdHYyRnZab0drMTJKRTBrXzRITzl3UGphRmU3ZnZjY19Hb1FZNGZfTmxVVGIzYnctaWgwQXZ1azY3ZnBGcXltTFpGajdvWWlLQll0ZHBfclFSWnd6dw?oc=5",
-            "published_at": "2026-12-17T08:00:00+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-17T08:00:00+00:00",
-        "search_query": "ai us safety",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "matched"
-      }
-    },
-    {
-      "id": "5abd45aa0f0f",
-      "title": "Pope warns against 'worship of power' in New Year homily",
-      "summary": "Pope warns against 'worship of power' in New Year homily Reuters",
-      "image": "",
-      "category": "World",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 38.9,
-      "published_at": "2027-01-01T15:21:27+00:00",
+      "score": 39.7,
+      "published_at": "2027-01-01T02:36:00+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -1024,51 +949,47 @@
       ],
       "sources": [
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORkRSWE12NnZJQVpiWkFtcXdaU1UzZ0pzeXY2M1ZTZFk5UGhackVIREYxWk9Gejl2MXJhSS11YWpRajJKTFp3VHBsTkd0eVlEbW56TGVxSVdYVHBXZlEzamgyWFRobHZvaG55VmZTX1g5SkxFVHNtMUdsMFJ6UkVhWUFGd0phMlc5M2NBWkhZRGRzM0Z2?oc=5",
-          "published_at": "2027-01-01T15:21:27+00:00",
-          "paywalled": false
+          "name": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcHF6Z1F3Q2ZhUk1NMHZHa2NPLWZ6RjRSSVdEd3FESmFHZlZOQlg0bTBiTThiYkZ0NTNhOXBROTM4V3ZKc3JhUDFIcnJMVGlZa3p0U0VudjBjWWhUdkxvWXVLLUtXQndRSDlnWjNXWDUyQk9IY0NmaFZmV2dJWGdoOVNPZnJaV2dsRlYwNTB4clc1cGtKbUwwY2dzTnZwcmo3M3FFTVR3?oc=5",
+          "published_at": "2027-01-01T02:36:00+00:00",
+          "paywalled": true
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/pope-leo-warns-against-worship-of-power-in-new-year-address?traffic_source=rss",
-          "published_at": "2027-01-01T13:25:57+00:00",
-          "paywalled": false
+          "name": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa1hBTFhDNlRpN0NlTHNqVmpodTc2aFBWTUE5elMwM0xQUm9mcFZDcnJHRElpSkxRVGd2VXI1WmZQZnJaQUR3aExSMjRzZVIyMnhLdW5HQmczNlRMdExiaFcybzdXT0JPN0FsRncta2F5blItVTZyUVV4b21oaXNPN0tUZko?oc=5",
+          "published_at": "2026-12-31T18:05:18+00:00",
+          "paywalled": true
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORkRSWE12NnZJQVpiWkFtcXdaU1UzZ0pzeXY2M1ZTZFk5UGhackVIREYxWk9Gejl2MXJhSS11YWpRajJKTFp3VHBsTkd0eVlEbW56TGVxSVdYVHBXZlEzamgyWFRobHZvaG55VmZTX1g5SkxFVHNtMUdsMFJ6UkVhWUFGd0phMlc5M2NBWkhZRGRzM0Z2?oc=5",
-      "first_reported_at": "2027-01-01T13:25:57+00:00",
-      "update_count": 1,
-      "updated": true,
+      "lead_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa1hBTFhDNlRpN0NlTHNqVmpodTc2aFBWTUE5elMwM0xQUm9mcFZDcnJHRElpSkxRVGd2VXI1WmZQZnJaQUR3aExSMjRzZVIyMnhLdW5HQmczNlRMdExiaFcybzdXT0JPN0FsRncta2F5blItVTZyUVV4b21oaXNPN0tUZko?oc=5",
+      "first_reported_at": "2027-01-01T02:36:00+00:00",
+      "update_count": 0,
+      "updated": false,
       "coverage_history": [
         {
-          "at": "2027-01-01T15:26:15.740684+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2027-01-01T16:03:15.451187+00:00",
+          "at": "2027-01-01T21:47:48.151135+00:00",
           "source_count": 2
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "pope warns against",
+        "search_query": "trump canadian war",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 30,
         "search_status": "searched"
       }
     },
     {
       "id": "024bf323eeaa",
-      "title": "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say",
+      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
       "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
       "category": "Middle East",
       "importance": "Notable",
       "background_only": false,
-      "score": 38.4,
-      "published_at": "2027-01-01T15:39:51+00:00",
+      "score": 38.5,
+      "published_at": "2027-01-01T20:09:27+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -1078,19 +999,19 @@
         {
           "name": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUg5LWRvZk1tajhWN3FOblNoTExhVkRkUmwzZE5BeWtoajRMSExUTmlFd01uSy1ZX3hHQl9pQXZBQTdVbnlzaWVWRjBjMEQtbnhMMzFTR1JpbmlEOTRNR2tvUjhPR1F6b1lSemhTU2Z6cG5DcTgxZ0pJaUVHTFh6UTBMWW5Ib2tKTXZoaGdqRVNPbXJmU2tzNF9sTUk4a0dqcUhsNkxEcm9wMDBUTWJJV0xrQmdDcUdK?oc=5",
-          "published_at": "2027-01-01T13:38:18+00:00",
+          "published_at": "2027-01-01T18:20:27+00:00",
           "paywalled": false
         },
         {
           "name": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2027-01-01T15:39:51+00:00",
+          "published_at": "2027-01-01T20:09:27+00:00",
           "paywalled": false
         }
       ],
       "lead_url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
       "first_reported_at": "2027-01-01T13:38:18+00:00",
-      "update_count": 1,
+      "update_count": 2,
       "updated": true,
       "coverage_history": [
         {
@@ -1099,6 +1020,10 @@
         },
         {
           "at": "2027-01-01T16:03:15.451187+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2027-01-01T21:47:48.151135+00:00",
           "source_count": 2
         }
       ],
@@ -1165,19 +1090,15 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2027-01-01T06:43:54.724723+00:00",
-          "source_count": 2
-        },
-        {
-          "at": "2027-01-01T07:35:35.696305+00:00",
-          "source_count": 2
-        },
-        {
           "at": "2027-01-01T15:26:15.740684+00:00",
           "source_count": 2
         },
         {
           "at": "2027-01-01T16:03:15.451187+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2027-01-01T21:47:48.151135+00:00",
           "source_count": 2
         }
       ],
@@ -1186,7 +1107,7 @@
         "coverage_from": null,
         "search_query": "markets treasury slide",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     }
@@ -1224,40 +1145,22 @@
       "published_at": "2026-05-19T07:00:00+00:00"
     },
     {
-      "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+      "title": "Russia and Ukraine will swap more POWs as Kyiv warns of a major missile strike before ceasefire",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1FDRmQ1X3ljeS1GOE5faTVfNHNyTmpMSkRreHB0Z1pUcURGSnBEdjdpaE9QT3BxeHJJWUJpZHVWd2JQUl9IRDRkTmJlV25RT1R0OERzN1FRaWNQS3g2aWlOZ0tRUC1xamt5R01uc3ZVOFRaSmNyd2h2RjZYd1hJVVFmNDdhdUNnSDFMRTFNSW1IWXprZnN3cw?oc=5",
+      "published_at": "2026-12-29T15:53:00+00:00"
+    },
+    {
+      "title": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E?oc=5",
+      "published_at": "2026-12-30T18:54:00+00:00"
+    },
+    {
+      "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
       "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5",
-      "published_at": "2026-12-19T08:00:00+00:00"
-    },
-    {
-      "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
-      "published_at": "2026-12-23T09:06:00+00:00"
-    },
-    {
-      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T18:43:15+00:00"
-    },
-    {
-      "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDF5Um1lWmFIYVlpTFVIUVNZbk4tenduX2VFWnRxa1U1RklDcnZzeXF2aXFjbklaa1hyMmVfOE9tcGwyLVJyUU9ITkduSDN2R2xhajk3MGwtM0EwVXJZTEtnT3pLRm9pMzRveVZkckx6ZzFKU0JZQXpWUmV5N3B6eDBPVFpwWUx6bGN2ZkIwMU9INWl2Y2llMEFUN2EyVmVuYWp6MllDRFdxa0ROdHdTUDdjQnfSAboBQVVfeXFMTVB4cDlTX1JFeWV2S0U1VG16VDVyTTg4d25CSkdKdnEwZzJUX2RiTllFQ3RfS3NGTTRvbzZzQVlyRGpWMVdWcnhBUWNGQ1RqMENrVl9YLTg2MzF3MXNHNk9sdDY4cmVzSjJvSzN0Z1VmT0ZleEhQOEFqa0VxQVhPZGRIZV9yRHBxTTM4d3VmbXByczNQNFVLMmF1d0RXd3E1MEFOUEVVVVBWR3V4WkJWQzlQUTR1ZU9kVkV3?oc=5",
-      "published_at": "2026-12-23T22:38:37+00:00"
-    },
-    {
-      "title": "Russian attacks on Ukraine kill at least one, trap miners underground",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
-      "published_at": "2026-12-30T09:10:03+00:00"
-    },
-    {
-      "title": "Four US states sue American, Chinese AI giants, demand independent safety oversight",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZnZHJZUnFxT1hHbVRoQ3NDQTEwUlRpakhackRZM3lOcXdCYkZrOXJHMEduX1JLM2Q1dlJkLUJfcC12cjFDNUZqRFFfVXFUWlJoM1FIcmxudXBQeXlhWENHb2NJRHFVZWhWRlVDdHYyRnZab0drMTJKRTBrXzRITzl3UGphRmU3ZnZjY19Hb1FZNGZfTmxVVGIzYnctaWgwQXZ1azY3ZnBGcXltTFpGajdvWWlLQll0ZHBfclFSWnd6dw?oc=5",
-      "published_at": "2026-12-17T08:00:00+00:00"
+      "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
+      "published_at": "2026-12-31T16:05:31+00:00"
     },
     {
       "title": "Israeli strikes on Gaza kill 11 people, including mother and daughter",
@@ -1278,10 +1181,10 @@
       "published_at": "2026-12-27T04:27:56+00:00"
     },
     {
-      "title": "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say",
+      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T15:39:51+00:00"
+      "published_at": "2027-01-01T20:09:27+00:00"
     },
     {
       "title": "Pope warns against 'worship of power' in New Year homily",
@@ -1332,6 +1235,12 @@
       "published_at": "2027-01-01T08:55:00+00:00"
     },
     {
+      "title": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
+      "published_at": "2027-01-01T07:13:00+00:00"
+    },
+    {
       "title": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd3htcVFMQ2o4R2lDRlFhUHVjOExYd1Uzell0VEpXTFpvZV9zWTRXVTVzVDA0NXFxR2E1dVpDemFhQWNyZE5XRHdGZ2QxdjF3SFhta0NwUTg2TzZDY1kzQlFWZlN6QVF6cTVPQVc5eDdla2E0bU1SMUladXVTSVBfclM1Z3ZwOG9LYU1WTUY4UHIyM0lHLUZLSUctOVB6UFZiTzI2U1JWeGhyTzRxZ2dzOHRhSdIBuAFBVV95cUxPVWJjZXhBTF9ORXhMQlVJVHk3aHhfVGN0WE13T1ZQWVd0RE5hMDlmM2ljU20zd1Z5VlZqTmg0S1h0T3VwY0ZDYjRGZXBGT1BvLWpwT3NXNVdrblZJOF9zcEVkaWp3S24yY0JJUVZEQ1llQWdLeTFlUUtSdHZ5ZUtkT3VLWDNGSGFMOTgzS1pleWVYMi1GU0E5bTRFTG1xWDViR2h0RC1QeFlzTlczeVlRTlA3dzdUOXBh?oc=5",
@@ -1359,7 +1268,7 @@
       "title": "Virginia is the 5th state this month to declare a cyber emergency",
       "source": "Axios",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPckMwdlc1U2lSYm9tdi0ybmRjX3lPUW5OMWt5bVNMbndqaVMwdnJwZFpVU3lpc0liZnFDMWlQb1N3T01BUjhxQ0E3bXgtdGNGeFh5SlhmdnZKclZlUVlOeS1vSndrbk9oVjNvRXVuLUVTMElWVTV0MURpS3BBMk9MYg?oc=5",
-      "published_at": "2026-12-31T20:42:06+00:00"
+      "published_at": "2026-12-31T20:43:27+00:00"
     },
     {
       "title": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
@@ -1368,22 +1277,16 @@
       "published_at": "2026-12-31T20:09:12+00:00"
     },
     {
+      "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa1hBTFhDNlRpN0NlTHNqVmpodTc2aFBWTUE5elMwM0xQUm9mcFZDcnJHRElpSkxRVGd2VXI1WmZQZnJaQUR3aExSMjRzZVIyMnhLdW5HQmczNlRMdExiaFcybzdXT0JPN0FsRncta2F5blItVTZyUVV4b21oaXNPN0tUZko?oc=5",
+      "published_at": "2026-12-31T18:05:18+00:00"
+    },
+    {
       "title": "Trump hits copper with a 15% tariff, potentially adding to inflationary pressure in housing and tech",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc3VMS1RpaVBfQ1NWYmJKSmRTZHRlOXhQVVhKQzdHNzRwQURqb0hEazZleldxWmJTTjBQMTBJVUNDQTBoc2NPNUtWUjZwb3JPSklHRUxFdWs0WWktSk12UFlPeFlKYWZKWk5CME1NZUpPSDZUc2RlTmN4ZTZaTlJ4VXZaanFPQzA?oc=5",
       "published_at": "2026-12-31T17:51:00+00:00"
-    },
-    {
-      "title": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
-      "published_at": "2026-12-31T17:40:00+00:00"
-    },
-    {
-      "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
-      "published_at": "2026-12-31T16:05:31+00:00"
     },
     {
       "title": "At least 65 dead in avalanche in Indian Kashmir amid worst snowfall in decades",
@@ -1434,12 +1337,6 @@
       "published_at": "2026-12-30T18:55:55+00:00"
     },
     {
-      "title": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E?oc=5",
-      "published_at": "2026-12-30T18:54:00+00:00"
-    },
-    {
       "title": "Cholera outbreak kills 9, infects over 700 in northern Mozambique",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZlI4QjItaXNIZG03ZWdxWUY1eWZlZTNJWFlpOGxVU2RhLUM2MXJBNWR2M3M5c21jRUtXOWNqaHhEYjlKcXJKMGtEakhteFBfZDRIOGxRWTBmRVUydjY3NzB5VnFxcE1KV0MxTmctS1YtU1JCWi1oUy1fUHR6RE85SHl0TzVDUmZNYUY4TFJVakd4WGNGRkRHRzhlNzJsZw?oc=5",
@@ -1474,6 +1371,12 @@
       "source": "Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOM3J4SENScjhEeDM2SmV2X2hMWjQ4Qk95Nkc4Q01sdndvNHhFY1EzSVBHd1BCc1NBNEU4OGZQZ1RoWFpvQ0NSWVc1NXVzME1qRHVMSHJMcEM3ZnJmaGtNMHpuekNwSHg4aEFNVlRRTjhrZkdZOFhVZ2lZVDJaXzViYjlRXzA?oc=5",
       "published_at": "2026-12-30T12:36:22+00:00"
+    },
+    {
+      "title": "Russian attacks on Ukraine kill at least one, trap miners underground",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+      "published_at": "2026-12-30T09:10:03+00:00"
     },
     {
       "title": "Turkiye says Russian-made S-400 missile systems have left the country",
@@ -1540,12 +1443,6 @@
       "source": "Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa21lc3NqQ1VmWjdqUThSbnp1eXZXM3Y2ajJpTklvbnZYY0NaTXVpMkF0VUpaeGNaRzJHSE85WDZRWlo5Qmt3UnFxSDVEQ1ZLVTBCQlJRaDRqNmRNVHp4Z2RCWEJWcTc5RzRlME5iWGJaQ1R0eGRldXByNE5zamZGNGhzMWc?oc=5",
       "published_at": "2026-12-29T18:15:47+00:00"
-    },
-    {
-      "title": "Russia and Ukraine will swap more POWs as Kyiv warns of a major missile strike before ceasefire",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1FDRmQ1X3ljeS1GOE5faTVfNHNyTmpMSkRreHB0Z1pUcURGSnBEdjdpaE9QT3BxeHJJWUJpZHVWd2JQUl9IRDRkTmJlV25RT1R0OERzN1FRaWNQS3g2aWlOZ0tRUC1xamt5R01uc3ZVOFRaSmNyd2h2RjZYd1hJVVFmNDdhdUNnSDFMRTFNSW1IWXprZnN3cw?oc=5",
-      "published_at": "2026-12-29T15:53:00+00:00"
     },
     {
       "title": "House Dems plan to curb Trump’s war powers; Polymarket bets on Cuba attack; Saudi strike kills 28 in Yemen",
@@ -2322,6 +2219,12 @@
       "published_at": "2026-12-24T00:05:00+00:00"
     },
     {
+      "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDF5Um1lWmFIYVlpTFVIUVNZbk4tenduX2VFWnRxa1U1RklDcnZzeXF2aXFjbklaa1hyMmVfOE9tcGwyLVJyUU9ITkduSDN2R2xhajk3MGwtM0EwVXJZTEtnT3pLRm9pMzRveVZkckx6ZzFKU0JZQXpWUmV5N3B6eDBPVFpwWUx6bGN2ZkIwMU9INWl2Y2llMEFUN2EyVmVuYWp6MllDRFdxa0ROdHdTUDdjQnfSAboBQVVfeXFMTVB4cDlTX1JFeWV2S0U1VG16VDVyTTg4d25CSkdKdnEwZzJUX2RiTllFQ3RfS3NGTTRvbzZzQVlyRGpWMVdWcnhBUWNGQ1RqMENrVl9YLTg2MzF3MXNHNk9sdDY4cmVzSjJvSzN0Z1VmT0ZleEhQOEFqa0VxQVhPZGRIZV9yRHBxTTM4d3VmbXByczNQNFVLMmF1d0RXd3E1MEFOUEVVVVBWR3V4WkJWQzlQUTR1ZU9kVkV3?oc=5",
+      "published_at": "2026-12-23T22:38:37+00:00"
+    },
+    {
       "title": "Warnings of cyber disruptions spur demand for cash at Canadian ATMs",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOT3hvZ2xNeG5CRlloUzcyY1k4WC1RVV93NHdHYVUtMENTYkFwLTQwYU1mbkJCZDh0bVJuTVFZVzBIZkhWdndlczYtdWNGWDRLQjB5MG5RUlVOR0JZV1FOZHdUM3dOLWJuZEFGMU1ubk94czF3QnluenVrWGx6TUZOam1kTlFtNm9jdFVUNjBVRy1KVnRpRTBuZ1JocDEyVFZRaUhPUW1xUDVIMlhpX05EemFzSDI1cXNtSjgtaXlKS2RVVzFGdmRaak0yWHY?oc=5",
@@ -2356,6 +2259,12 @@
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeVBqb3ZnMm5LRGFENzh5cXU1dDBxN2hWblVTNS1RM1Rwcm9CWXc3SktMV0Iydk9nNkRFemFkRHRRNjF6a09WSmJNMEpaUk5CbnY5SWU4eElQVnZIZEcwaTBWendIY19Mbnp1d2UyTlpTRlRQeUJLNnQ2cVpMdlNXQUM2a0loMEJVejJEbnpDRnRXdzlqRjFvbnJwS0h2YjlQdmd0RnpScDQtQW9FaHhXTC1odXVSdm8?oc=5",
       "published_at": "2026-12-23T19:23:00+00:00"
+    },
+    {
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T18:43:15+00:00"
     },
     {
       "title": "Death toll from landslide in southern Peru climbs to 54",
@@ -2470,6 +2379,12 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbnJSX3Z1b3hKWnhTYlNBVkpUMnJpb0w1a3YtR2xyWS0tTmlrWlp1dlBYSHpuMjVJdndLVUY4eEVXVmpZcW9GQzVkSmpyYzRoLTRfLXlsYlA0b2FzTWZ6bzV2THZpZGNnaVNOUE5jYTFsMnpTLVljek9QdlE3WkxrVHhVTEoxcktDQ25jSUNZNU1LbzhLcF94a1c5R2hyZU03WFhzeGNGRVlMVFVvWU11XzdfdzFTYWVGWTNkVDFqdEgtYjc4LThWdTdRY0w?oc=5",
       "published_at": "2026-12-23T10:37:39+00:00"
+    },
+    {
+      "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+      "published_at": "2026-12-23T09:06:00+00:00"
     },
     {
       "title": "Kenya Declares Itself Ebola-Free After 42 Days of No Infections",
@@ -3060,6 +2975,12 @@
       "published_at": "2026-12-19T10:17:20+00:00"
     },
     {
+      "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5",
+      "published_at": "2026-12-19T08:00:00+00:00"
+    },
+    {
       "title": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNV9lX3NQZFhmcF9RY1Exa1JTNGNManZvZ1FzTG9QYllNb09LZmFONDNTSnJNcEVTZ0pWY29sekFObF9oUHZtaU5FVTJmZkVKRXVFMlFsUFdIdXFmYVhCQnRCajM4eEkwS2pXNVRxMmF0cUJCb2doblNiQ01oUHJYLU1EbUpoQkU2ZXh1ZEZVN2ZkVVd0ZktPT1llX2xINXM3bm9WSENkalJzdw?oc=5",
@@ -3412,6 +3333,12 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWjByVW1vNjFzR09NZWZsRnNOemVVazV2TGlFRWN1SDE5YTFGQzFMLVdMZHU2cHV1QTZDdDF1NlNCOHgtbkE3VjhlcTFCWHd0MjZZM3lrd21CVTZsWHNia2RLWGhvdzcxTmYtWURmTkRiMlMzbHNpalFva1BjYnY4ckIwbkFaM0UzSVFxaHNSVjhSZzZjVGh4YTh3T1BDZEY4MVFFajhfR2k5d3JvR2xOQw?oc=5",
       "published_at": "2026-12-17T09:03:54+00:00"
+    },
+    {
+      "title": "Four US states sue American, Chinese AI giants, demand independent safety oversight",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZnZHJZUnFxT1hHbVRoQ3NDQTEwUlRpakhackRZM3lOcXdCYkZrOXJHMEduX1JLM2Q1dlJkLUJfcC12cjFDNUZqRFFfVXFUWlJoM1FIcmxudXBQeXlhWENHb2NJRHFVZWhWRlVDdHYyRnZab0drMTJKRTBrXzRITzl3UGphRmU3ZnZjY19Hb1FZNGZfTmxVVGIzYnctaWgwQXZ1azY3ZnBGcXltTFpGajdvWWlLQll0ZHBfclFSWnd6dw?oc=5",
+      "published_at": "2026-12-17T08:00:00+00:00"
     },
     {
       "title": "Death toll rises to 33 in India coal mine explosion",
@@ -4186,63 +4113,102 @@
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-12T17:59:21+00:00"
-    },
-    {
-      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-12T12:44:39+00:00"
     }
   ],
   "context_checks": {
     "432408d102e0": {
       "version": 4,
-      "query": "virginia fifth state",
-      "at": "2027-01-01T16:03:15.451187+00:00",
+      "query": "virginia th state",
+      "at": "2027-01-01T21:47:48.151135+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "bb053fa1c20b": {
+      "version": 4,
+      "query": "flood emotions",
+      "at": "2027-01-01T21:47:48.151135+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 876
+    },
+    "2c8d7ee9119f": {
+      "version": 4,
+      "query": "flash indonesia sulawesi",
+      "at": "2027-01-01T21:47:48.151135+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "c37b3819d8b6": {
+      "version": 4,
+      "query": "greek astronaut travel",
+      "at": "2027-01-01T21:47:48.151135+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "3f808386ecf9": {
+      "version": 4,
+      "query": "york ai safety",
+      "at": "2027-01-01T21:47:48.151135+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "e096bab8fbf7": {
+      "version": 4,
+      "query": "pakistan set join astronaut",
+      "at": "2027-01-01T21:47:48.151135+00:00",
       "stage": 3,
       "matched": false,
       "exhausted": true,
       "searched_days": 730
     },
-    "bb053fa1c20b": {
+    "7b4757bbfce9": {
       "version": 4,
-      "query": "flood emotions",
-      "at": "2027-01-01T16:03:15.451187+00:00",
-      "stage": 2,
+      "query": "markets treasury slide",
+      "at": "2027-01-01T21:47:48.151135+00:00",
+      "stage": 3,
       "matched": false,
-      "exhausted": false,
-      "searched_days": 438
+      "exhausted": true,
+      "searched_days": 730
     },
-    "2c8d7ee9119f": {
+    "f1ea96e75ae2": {
       "version": 4,
-      "query": "flash indonesia sulawesi",
-      "at": "2027-01-01T16:03:15.451187+00:00",
+      "query": "germany investigation dead",
+      "at": "2027-01-01T21:47:48.151135+00:00",
       "stage": 2,
       "matched": false,
-      "exhausted": false,
-      "searched_days": 180
+      "exhausted": true,
+      "searched_days": 730
     },
-    "c37b3819d8b6": {
+    "0fb479dfb66e": {
       "version": 4,
-      "query": "greek astronaut travel",
-      "at": "2027-01-01T16:03:15.451187+00:00",
-      "stage": 2,
+      "query": "evidence palm beach crash",
+      "at": "2027-01-01T21:47:48.151135+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "e3af2e920afd": {
+      "version": 4,
+      "query": "trump canadian war",
+      "at": "2027-01-01T21:47:48.151135+00:00",
+      "stage": 1,
       "matched": false,
       "exhausted": false,
-      "searched_days": 180
+      "searched_days": 30
     },
     "3453be2cbb0a": {
       "version": 4,
       "query": "mourners swiss fire",
-      "at": "2027-01-01T16:03:15.451187+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
-    },
-    "3f808386ecf9": {
-      "version": 4,
-      "query": "york ai safety",
       "at": "2027-01-01T16:03:15.451187+00:00",
       "stage": 2,
       "matched": false,
@@ -4257,24 +4223,6 @@
       "matched": false,
       "exhausted": false,
       "searched_days": 180
-    },
-    "e096bab8fbf7": {
-      "version": 4,
-      "query": "pakistan set join astronaut",
-      "at": "2027-01-01T16:03:15.451187+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 365
-    },
-    "7b4757bbfce9": {
-      "version": 4,
-      "query": "markets treasury slide",
-      "at": "2027-01-01T16:03:15.451187+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 365
     },
     "d839a05bfa09": {
       "version": 4,
@@ -4509,15 +4457,6 @@
       "matched": false,
       "exhausted": false,
       "searched_days": 180
-    },
-    "f1ea96e75ae2": {
-      "version": 4,
-      "query": "germany investigation dead",
-      "at": "2026-12-31T03:02:35.488390+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 365
     },
     "49f1a0b0d447": {
       "version": 4,
@@ -4761,15 +4700,6 @@
       "matched": false,
       "exhausted": false,
       "searched_days": 30
-    },
-    "0fb479dfb66e": {
-      "version": 4,
-      "query": "evidence palm beach crash",
-      "at": "2026-12-29T16:04:49.950594+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
     },
     "ca4b33e6d832": {
       "version": 4,
@@ -8680,15 +8610,6 @@
     "cfc6374b3e96": {
       "version": 4,
       "query": "south korean lg cyberattack",
-      "at": "2026-12-08T21:47:25.328506+00:00",
-      "stage": 0,
-      "matched": true,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "e6de1eb01f6f": {
-      "version": 4,
-      "query": "us iranian mideast military blockade",
       "at": "2026-12-08T21:47:25.328506+00:00",
       "stage": 0,
       "matched": true,
