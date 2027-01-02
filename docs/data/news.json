@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T02:20:02.212273+00:00",
+  "generated_at": "2027-01-02T02:54:51.041931+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -50,6 +50,10 @@
         {
           "at": "2027-01-02T02:20:02.212273+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2027-01-02T02:54:51.041931+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -99,6 +103,10 @@
         {
           "at": "2027-01-02T02:20:02.212273+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2027-01-02T02:54:51.041931+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -141,6 +149,10 @@
       "coverage_history": [
         {
           "at": "2027-01-02T02:20:02.212273+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2027-01-02T02:54:51.041931+00:00",
           "source_count": 1
         }
       ],
@@ -203,6 +215,10 @@
         {
           "at": "2027-01-02T02:20:02.212273+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2027-01-02T02:54:51.041931+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -245,6 +261,10 @@
         {
           "at": "2027-01-02T02:20:02.212273+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2027-01-02T02:54:51.041931+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -258,15 +278,15 @@
     },
     {
       "id": "045c09ca1f0a",
-      "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
-      "summary": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
+      "title": "The US and Israel launch new joint strikes on Iran, Tehran fires missiles, and other Mideast news",
+      "summary": "The US and Israel launch new joint strikes on Iran, Tehran fires missiles, and other Mideast news AP News",
       "image": "",
       "category": "Middle East",
       "importance": "Major",
       "background_only": false,
-      "score": 54.4,
-      "published_at": "2027-01-02T01:49:32+00:00",
-      "source_count": 4,
+      "score": 54.8,
+      "published_at": "2027-01-02T02:19:24+00:00",
+      "source_count": 3,
       "reasons": [
         "high-impact event",
         "3 trusted sources",
@@ -275,44 +295,42 @@
       ],
       "sources": [
         {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUUJDcWU3WC0xVjUySVdLUlZ6MUlGbFdCdXEtMGtJNGs2RGpWU00xdmM5Y0NSSnMyUm00TzNBOWlkWVNiWm02YlYzekxOUjhxVXFvUnFCOEJEVkdVXzZnNW9HQS14TVNFWW5QOXFmbnJzZ3N3aXRhd0ktMDVhc1VxZmdrcEI0NU9IelFkMnMtMFA?oc=5",
+          "published_at": "2027-01-01T23:56:00+00:00",
+          "paywalled": false
+        },
+        {
           "name": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUZ1d09FUDZCTFVfNzUyaTFoTkZNeWVoQ0Rhd1pjVE1Gc2dLbXBlOWlmb0VwcU9ic254TXkzaWpvTUJHYURNYzF5ZUtSbUlzVnZ0Y0N2bk1kRG5oajJtMlNnUk1xSnFYLTdhc0Y2RVdKMnlVcEhzdXVLdC1yS21DLWRQWEpISkdEZkNrU2w5cGs0eEt3Ym85TTRGa0k3djNVeHlmcnpiUy1rbS1HSXc?oc=5",
           "published_at": "2027-01-01T22:48:41+00:00",
           "paywalled": false
         },
         {
-          "name": "Axios",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6SnR1TmdTejVnbFhselpxeGVaa1FlTC1EWUNoa3drd1Bac2hNcm5kdjJHVDJncGVKMTdiNndlWktteTM0TG0wOHdpbHdZQTA2N2Q0bl9XWlRUNkNnWkFZSFlQamNIMFNOSkhtbm1B?oc=5",
-          "published_at": "2027-01-02T01:49:32+00:00",
-          "paywalled": false
-        },
-        {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
-          "published_at": "2027-01-02T01:29:08+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc1JvUUp3bTFBdDFUY252N3Q1Rl9lMEs2TzlhY2IzbkpjNFZFNVJldklnQXhrYmdlN1FuRWRmd1FvMHdzcDN5ZUF3Wm53R0s3RXF2WmlwYWZfM0kyNzNWdXpJeHY2cW1yZnRlOG13MmtlOHdibjhEbXA2cWlnQWVENWNiOS1lS25HRUNMZV80aw?oc=5",
-          "published_at": "2027-01-02T01:33:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUdwaFlyZ181TnNmRUtIekVha0RzaTRtd19yVTNnaGFQRUlQZl9pTWYtUWRENERPNDY0WFAtNU01ZkhXSzRXWFMyU3VpV2dBbTlNV0QwWHVWX3lwYjlRMU00QkRxYUxReDJNWDRjWTIxVU5zanRNeGt5aktOaTltM0twbWZmbFoxYVFPRGk0N1dOdjMyc2wxdlRhbW8wOHJj0gGmAUFVX3lxTFBaaHZhYy1McGNBcW4zcmFtMHBJei1IaFI2UUZSOFhnZjZGbFRDb0owbEdyVzNxZUxpUjRGQTdpSmEweE1aUnBMTnVYc2pjMmYtWFplNUlGN0ZDX1NkQWdMdTYyOFlZMHhHbE92VkdrblV6dkxvRGdMVnBpaUEwVWZHMzd3QlJaTEZlLVRsYzNwaTNfUGhoRjFWSGRMZFRfS0lteTZfY3c?oc=5",
+          "published_at": "2027-01-02T02:19:24+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+      "lead_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUUJDcWU3WC0xVjUySVdLUlZ6MUlGbFdCdXEtMGtJNGs2RGpWU00xdmM5Y0NSSnMyUm00TzNBOWlkWVNiWm02YlYzekxOUjhxVXFvUnFCOEJEVkdVXzZnNW9HQS14TVNFWW5QOXFmbnJzZ3N3aXRhd0ktMDVhc1VxZmdrcEI0NU9IelFkMnMtMFA?oc=5",
       "first_reported_at": "2027-01-02T01:49:32+00:00",
-      "update_count": 0,
-      "updated": false,
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2027-01-02T02:20:02.212273+00:00",
           "source_count": 4
+        },
+        {
+          "at": "2027-01-02T02:54:51.041931+00:00",
+          "source_count": 3
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "iran israel fire",
+        "search_query": "us israel iran fire",
         "search_days": 730,
         "searched_days": 30,
         "search_status": "searched"
@@ -349,6 +367,10 @@
       "coverage_history": [
         {
           "at": "2027-01-02T02:20:02.212273+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2027-01-02T02:54:51.041931+00:00",
           "source_count": 1
         }
       ],
@@ -411,6 +433,10 @@
         {
           "at": "2027-01-02T02:20:02.212273+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2027-01-02T02:54:51.041931+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -431,7 +457,7 @@
       "importance": "Major",
       "background_only": false,
       "score": 53.8,
-      "published_at": "2027-01-02T01:35:00+00:00",
+      "published_at": "2027-01-02T02:27:00+00:00",
       "source_count": 3,
       "reasons": [
         "high-impact event",
@@ -442,7 +468,7 @@
         {
           "name": "AP News",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS0VzMExIZy1xSVh5Y0t5UWJaaVFFSTY4M2VYempBMUZCZFpoSXN3Qk5HbERhRWdZWHJYeEMwS19mNGlXZmJUSHptZHlZMFpGa3IyNU1DV3ptQm9nam5naVczUlFGSmNKUmhQMkE1TTQzdlQ0RFBmNEhNY3pMcWNHYnBLbTV6QkVCNTlYQ3dvNG9fNXZkbHJZ?oc=5",
-          "published_at": "2027-01-02T01:35:00+00:00",
+          "published_at": "2027-01-02T02:27:00+00:00",
           "paywalled": false
         },
         {
@@ -460,11 +486,15 @@
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVzBpNlVldndpQU0wUC00WFNjbERZOWh4VjNJbjlkcVZJblJWYmFtQks4aTc0U1Z3SUo5ekU4VVYtVmkxU3c2NEFWWGgzWjdaQXBoc3UyU2JYYU9SMEllNk4tUXQ3UkpYREVROTRNLXBVaFYtQ1Y0MWpQLTY2ajFHcWhSTkVUeGtBZVk2bW9FQXBwM1Bod0thQ0htMGFtbmVuM3RzX2hnaWRNVmhXZnNvRzVpVQ?oc=5",
       "first_reported_at": "2027-01-02T01:35:00+00:00",
-      "update_count": 0,
-      "updated": false,
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2027-01-02T02:20:02.212273+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2027-01-02T02:54:51.041931+00:00",
           "source_count": 3
         }
       ],
@@ -473,7 +503,7 @@
         "coverage_from": null,
         "search_query": "winter california flood",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -526,6 +556,10 @@
         {
           "at": "2027-01-02T02:20:02.212273+00:00",
           "source_count": 4
+        },
+        {
+          "at": "2027-01-02T02:54:51.041931+00:00",
+          "source_count": 4
         }
       ],
       "context": {
@@ -533,7 +567,7 @@
         "coverage_from": null,
         "search_query": "pakistan set join astronaut",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -567,6 +601,10 @@
       "coverage_history": [
         {
           "at": "2027-01-02T02:20:02.212273+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2027-01-02T02:54:51.041931+00:00",
           "source_count": 1
         }
       ],
@@ -610,6 +648,10 @@
         {
           "at": "2027-01-02T02:20:02.212273+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2027-01-02T02:54:51.041931+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -652,6 +694,10 @@
         {
           "at": "2027-01-02T02:20:02.212273+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2027-01-02T02:54:51.041931+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -693,6 +739,10 @@
       "coverage_history": [
         {
           "at": "2027-01-02T02:20:02.212273+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2027-01-02T02:54:51.041931+00:00",
           "source_count": 1
         }
       ],
@@ -743,12 +793,58 @@
         {
           "at": "2027-01-02T02:20:02.212273+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2027-01-02T02:54:51.041931+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "virginia governor declares",
+        "search_days": 730,
+        "searched_days": 365,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "432408d102e0",
+      "title": "Virginia is the 5th state this month to declare a cyber emergency",
+      "summary": "Virginia is the 5th state this month to declare a cyber emergency Axios",
+      "image": "",
+      "category": "Tech",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 44.0,
+      "published_at": "2027-01-01T18:09:28+00:00",
+      "source_count": 1,
+      "reasons": [
+        "high-impact event",
+        "large scale"
+      ],
+      "sources": [
+        {
+          "name": "Axios",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPckMwdlc1U2lSYm9tdi0ybmRjX3lPUW5OMWt5bVNMbndqaVMwdnJwZFpVU3lpc0liZnFDMWlQb1N3T01BUjhxQ0E3bXgtdGNGeFh5SlhmdnZKclZlUVlOeS1vSndrbk9oVjNvRXVuLUVTMElWVTV0MURpS3BBMk9MYg?oc=5",
+          "published_at": "2026-12-31T20:43:27+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPckMwdlc1U2lSYm9tdi0ybmRjX3lPUW5OMWt5bVNMbndqaVMwdnJwZFpVU3lpc0liZnFDMWlQb1N3T01BUjhxQ0E3bXgtdGNGeFh5SlhmdnZKclZlUVlOeS1vSndrbk9oVjNvRXVuLUVTMElWVTV0MURpS3BBMk9MYg?oc=5",
+      "first_reported_at": "2027-01-01T18:09:28+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2027-01-02T02:54:51.041931+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "virginia th state",
         "search_days": 730,
         "searched_days": 180,
         "search_status": "searched"
@@ -763,7 +859,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 43.8,
-      "published_at": "2027-01-02T02:06:25+00:00",
+      "published_at": "2027-01-02T02:17:41+00:00",
       "source_count": 2,
       "reasons": [
         "large scale",
@@ -780,17 +876,21 @@
         {
           "name": "Al Jazeera",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTHNIa2I2N2ZDMk02WTJnVEt3YkM5Zk9UbW9vYlNZM0lmQ3Q1d2FMSklUNDVjcHV4VVM0QldDQWdCXzNMc1dvZzJTOVBPX19MazctSXRDUmFsbUhiWll4a2sxQlBzTFlhbFpxSUdMaFl3YTNUNzNCVFNuUTlDOTRzXzdiNEJWa1ZFOXVQT2RTZW0tU25mUlJ5Y2FkZi1MOEdXbzFqNGFFdlluU2sx0gGyAUFVX3lxTE1qSkE0VmNPUnB1aDVmUFg0ZWNYV2pNTEVacmMxVEpDZG5pY284RlVfWm81Wm5jQmxYWllPZS1za3FpcjEzbWd2Y2trcDAtTl9remh2SzZCTzUwQ1V1OVFucDVUeXlid3JFdU1HMVVEUkx1S2ViTEJidVoySTNYT3R4QkpDTXFTOGdTcXZ0WHJqOGVYeTdUVWRldTNtQ050eld6S25wbGtjbHNaaU96VWRTVHc?oc=5",
-          "published_at": "2027-01-02T02:06:25+00:00",
+          "published_at": "2027-01-02T02:17:41+00:00",
           "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTjBxLWpZQlNiU0tSRHJFWDZuNnMyamdaWDBVWDNIejBtVERWMHNqNGZhakMyZDFpX092UG1na3hjVnpyS3BtMlhzMDBicEdZOEUwdU5JXzdueDItdFhjc0hPWEFaTVVRdC1KZk9zendYaVdsQmV1RTVjQ0FrcThLaE9sYnAwb202Y3Q0aHZMZ0Q3b052UEV0dy1fMWpaSE83d2x0cGFrSkJIVWRnZ1UzbURLWDZXSG1CUFY5bDFKYXc?oc=5",
       "first_reported_at": "2027-01-02T02:06:25+00:00",
-      "update_count": 0,
-      "updated": false,
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2027-01-02T02:20:02.212273+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2027-01-02T02:54:51.041931+00:00",
           "source_count": 2
         }
       ],
@@ -799,7 +899,7 @@
         "coverage_from": null,
         "search_query": "storm eric france",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -832,6 +932,10 @@
       "coverage_history": [
         {
           "at": "2027-01-02T02:20:02.212273+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2027-01-02T02:54:51.041931+00:00",
           "source_count": 1
         }
       ],
@@ -880,6 +984,10 @@
       "coverage_history": [
         {
           "at": "2027-01-02T02:20:02.212273+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2027-01-02T02:54:51.041931+00:00",
           "source_count": 2
         }
       ],
@@ -948,6 +1056,10 @@
         {
           "at": "2027-01-02T02:20:02.212273+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2027-01-02T02:54:51.041931+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -985,54 +1097,6 @@
       }
     },
     {
-      "id": "786527f064bd",
-      "title": "Rose Bowl is postponed until Saturday due to major rainstorm in Southern California",
-      "summary": "Rose Bowl is postponed until Saturday due to major rainstorm in Southern California AP News",
-      "image": "",
-      "category": "US/Canada",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 40.5,
-      "published_at": "2027-01-02T01:24:00+00:00",
-      "source_count": 2,
-      "reasons": [
-        "high-impact event",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV29xUHFTSFI4ZTQ5UjZQeXl0V3cweXZ3aDY0NDdMTzhXOG84YUlGWlUzUFBiTmJzNm01bWozMExfUmtvbVg4VjZHQzM5VEo5M3BPUlMwMWp2YmpEVl9nUVhLX3lBbFozZ21QX1o5RGhCMUZxXzBZMmJIYUNmOVRid1hpQ2FtUQ?oc=5",
-          "published_at": "2027-01-02T01:24:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMFgySm9XSlRwVnNHVDB2UFpETGlrcUpJVHBlR0dSdUFzc0tNZ3JPRlJ4T1pCSWxPS2F0NWJkNW84RHhZZnlYSmZha2JBc0pkcVB1MXRKdjYxeVV0VkhDMldRTVBBMVNPNWF0akVxelc1S2JqRUpyUEkxcjJBUkxtR24tMWdOOVQzUkhtV1NIb1ZRQ2Q5MkZqTFowYmcxZjgzNjBLLTNRRHJRZ1JhRFp6Sw?oc=5",
-          "published_at": "2027-01-01T20:14:58+00:00",
-          "paywalled": true
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV29xUHFTSFI4ZTQ5UjZQeXl0V3cweXZ3aDY0NDdMTzhXOG84YUlGWlUzUFBiTmJzNm01bWozMExfUmtvbVg4VjZHQzM5VEo5M3BPUlMwMWp2YmpEVl9nUVhLX3lBbFozZ21QX1o5RGhCMUZxXzBZMmJIYUNmOVRid1hpQ2FtUQ?oc=5",
-      "first_reported_at": "2027-01-02T01:24:00+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2027-01-02T02:20:02.212273+00:00",
-          "source_count": 2
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "rose bowl saturday",
-        "search_days": 730,
-        "searched_days": 30,
-        "search_status": "searched"
-      }
-    },
-    {
       "id": "cc1c28a2c150",
       "title": "French police investigate new year explosion that injured dozens",
       "summary": "French police are examining the wreckage after a New Year’s Eve explosion in northern France left 36 people injured",
@@ -1066,6 +1130,10 @@
         {
           "at": "2027-01-02T02:20:02.212273+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2027-01-02T02:54:51.041931+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -1073,7 +1141,7 @@
         "coverage_from": null,
         "search_query": "french explosion police",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -1126,6 +1194,10 @@
         {
           "at": "2027-01-02T02:20:02.212273+00:00",
           "source_count": 4
+        },
+        {
+          "at": "2027-01-02T02:54:51.041931+00:00",
+          "source_count": 4
         }
       ],
       "context": {
@@ -1133,7 +1205,7 @@
         "coverage_from": null,
         "search_query": "trump canadian war",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     },
@@ -1174,6 +1246,10 @@
         {
           "at": "2027-01-02T02:20:02.212273+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2027-01-02T02:54:51.041931+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1188,7 +1264,7 @@
         "coverage_from": "2026-12-27T04:27:56+00:00",
         "search_query": "israeli palestinians gaza",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "matched"
       }
     },
@@ -1229,6 +1305,10 @@
         {
           "at": "2027-01-02T02:20:02.212273+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2027-01-02T02:54:51.041931+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1236,7 +1316,7 @@
         "coverage_from": null,
         "search_query": "markets treasury slide",
         "search_days": 730,
-        "searched_days": 30,
+        "searched_days": 180,
         "search_status": "searched"
       }
     }
@@ -1344,6 +1424,12 @@
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV29xUHFTSFI4ZTQ5UjZQeXl0V3cweXZ3aDY0NDdMTzhXOG84YUlGWlUzUFBiTmJzNm01bWozMExfUmtvbVg4VjZHQzM5VEo5M3BPUlMwMWp2YmpEVl9nUVhLX3lBbFozZ21QX1o5RGhCMUZxXzBZMmJIYUNmOVRid1hpQ2FtUQ?oc=5",
       "published_at": "2027-01-02T01:24:00+00:00"
+    },
+    {
+      "title": "The US and Israel launch new joint strikes on Iran, Tehran fires missiles, and other Mideast news",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUUJDcWU3WC0xVjUySVdLUlZ6MUlGbFdCdXEtMGtJNGs2RGpWU00xdmM5Y0NSSnMyUm00TzNBOWlkWVNiWm02YlYzekxOUjhxVXFvUnFCOEJEVkdVXzZnNW9HQS14TVNFWW5QOXFmbnJzZ3N3aXRhd0ktMDVhc1VxZmdrcEI0NU9IelFkMnMtMFA?oc=5",
+      "published_at": "2027-01-01T23:56:00+00:00"
     },
     {
       "title": "Trump says US struck Iran in missile, aerial and drone attack",
@@ -4236,15 +4322,99 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZHZRajF3eml6QUxuZ2szcXRYUGFud0lLcVRyXzdUZXZ3NVVqOWFaelhRRkVVV29qTXJ2b1ZPd2tESDdCZXlnTWlwUEZlRUdtVy1OWHRQRXF0V2NsWFZCS3I4MFIxV1YyVDFPYjR1QmJxWVdGUzA4QlFwMXFqdzNrZS10Q1V1UHBGeW03NGZxYjM0YUV6S3hEQ3BtY0gtMk1uTG83SkNveWdHTTlYUkkzWDljb0M?oc=5",
       "published_at": "2026-12-13T08:00:00+00:00"
-    },
-    {
-      "title": "Israel’s Eisenkot Plans to Visit Trump in Florida This Month",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZmh4OW9JYUd4cUtnTUxXNVNuUTRBVmNnXzBwLWJLNzVLdW5yZ3NwTmtDekJoZVRGMmd5bkdPbnh5NW5PMkc5a0psUl9PcDV5WFVBNlRtcDJEUzRsRHVhbUpLTW42dlhyNjZPcUEzYXJCZk1mZVJKUF8xY0p1ZlEyQkVwekVaaGVESHZtRmJ0Z3YzNFJ5aDdpdXhKVWxOODktTGlJSHRTeURKc3JWckVfdktfNA?oc=5",
-      "published_at": "2026-12-13T08:00:00+00:00"
     }
   ],
   "context_checks": {
+    "0f97fe25010c": {
+      "version": 4,
+      "query": "virginia governor declares",
+      "at": "2027-01-02T02:54:51.041931+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 365
+    },
+    "646ab8e427b6": {
+      "version": 4,
+      "query": "pakistan set join astronaut",
+      "at": "2027-01-02T02:54:51.041931+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "045c09ca1f0a": {
+      "version": 4,
+      "query": "us israel iran fire",
+      "at": "2027-01-02T02:54:51.041931+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "433d83f2f13e": {
+      "version": 4,
+      "query": "winter california flood",
+      "at": "2027-01-02T02:54:51.041931+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "80add04ebc1f": {
+      "version": 4,
+      "query": "storm eric france",
+      "at": "2027-01-02T02:54:51.041931+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "a71e782ac3b5": {
+      "version": 4,
+      "query": "markets treasury slide",
+      "at": "2027-01-02T02:54:51.041931+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "41b2f1c1e5f0": {
+      "version": 4,
+      "query": "israeli palestinians gaza",
+      "at": "2027-01-02T02:54:51.041931+00:00",
+      "stage": 1,
+      "matched": true,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "cc1c28a2c150": {
+      "version": 4,
+      "query": "french explosion police",
+      "at": "2027-01-02T02:54:51.041931+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "432408d102e0": {
+      "version": 4,
+      "query": "virginia th state",
+      "at": "2027-01-02T02:54:51.041931+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
+    "e3af2e920afd": {
+      "version": 4,
+      "query": "trump canadian war",
+      "at": "2027-01-02T02:54:51.041931+00:00",
+      "stage": 2,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 180
+    },
     "2c8d7ee9119f": {
       "version": 4,
       "query": "flash indonesia sulawesi",
@@ -4281,91 +4451,10 @@
       "exhausted": false,
       "searched_days": 365
     },
-    "0f97fe25010c": {
-      "version": 4,
-      "query": "virginia governor declares",
-      "at": "2027-01-02T02:20:02.212273+00:00",
-      "stage": 2,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 180
-    },
-    "646ab8e427b6": {
-      "version": 4,
-      "query": "pakistan set join astronaut",
-      "at": "2027-01-02T02:20:02.212273+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "045c09ca1f0a": {
-      "version": 4,
-      "query": "iran israel fire",
-      "at": "2027-01-02T02:20:02.212273+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "433d83f2f13e": {
-      "version": 4,
-      "query": "winter california flood",
-      "at": "2027-01-02T02:20:02.212273+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "80add04ebc1f": {
-      "version": 4,
-      "query": "storm eric france",
-      "at": "2027-01-02T02:20:02.212273+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
     "786527f064bd": {
       "version": 4,
       "query": "rose bowl saturday",
       "at": "2027-01-02T02:20:02.212273+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "a71e782ac3b5": {
-      "version": 4,
-      "query": "markets treasury slide",
-      "at": "2027-01-02T02:20:02.212273+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "41b2f1c1e5f0": {
-      "version": 4,
-      "query": "israeli palestinians gaza",
-      "at": "2027-01-02T02:20:02.212273+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "cc1c28a2c150": {
-      "version": 4,
-      "query": "french explosion police",
-      "at": "2027-01-01T22:13:02.684680+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "432408d102e0": {
-      "version": 4,
-      "query": "virginia th state",
-      "at": "2027-01-01T21:47:48.151135+00:00",
       "stage": 1,
       "matched": false,
       "exhausted": false,
@@ -4415,15 +4504,6 @@
       "matched": false,
       "exhausted": true,
       "searched_days": 730
-    },
-    "e3af2e920afd": {
-      "version": 4,
-      "query": "trump canadian war",
-      "at": "2027-01-01T21:47:48.151135+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
     },
     "3453be2cbb0a": {
       "version": 4,
