@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T02:54:51.041931+00:00",
+  "generated_at": "2027-01-02T09:26:32.224485+00:00",
   "model_mode": "sentence-transformers",
   "stories": [
     {
@@ -32,14 +32,6 @@
       "updated": false,
       "coverage_history": [
         {
-          "at": "2027-01-01T15:26:15.740684+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2027-01-01T16:03:15.451187+00:00",
-          "source_count": 1
-        },
-        {
           "at": "2027-01-01T21:47:48.151135+00:00",
           "source_count": 1
         },
@@ -53,6 +45,10 @@
         },
         {
           "at": "2027-01-02T02:54:51.041931+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2027-01-02T09:26:32.224485+00:00",
           "source_count": 1
         }
       ],
@@ -107,6 +103,10 @@
         {
           "at": "2027-01-02T02:54:51.041931+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2027-01-02T09:26:32.224485+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -116,72 +116,6 @@
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
-      }
-    },
-    {
-      "id": "9f852d89cd56",
-      "title": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa",
-      "summary": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa Reuters",
-      "image": "",
-      "category": "Middle East",
-      "importance": "Major",
-      "background_only": false,
-      "score": 60.8,
-      "published_at": "2027-01-01T22:56:14+00:00",
-      "source_count": 1,
-      "reasons": [
-        "high-impact event",
-        "reported fatalities",
-        "mass-casualty attack"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZEdoN1o0VzVhVWRNbXg3eHhBQzExbGtqcGZ6bFBCZkRDWmZUNGM2YW9DamdIc0FsMDQ2b0NSUXFtVW0zbmVmZ2tESEE4UjYtVW03YjlrUVp6RFF2QXo3ejhtUy1PVWlhVlZCWVlwVk05THlXS1ViSjlIUm9PQkNTLWFYSXdVRjRyUUkwMVZEMDVHYndsMWFtbHlDUzNEajk4WmZnWU5tNDc1RU1jLU4tdzhnT1J4Qnp6NlVUc19IV0pXTm9YSmww?oc=5",
-          "published_at": "2027-01-01T22:56:14+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZEdoN1o0VzVhVWRNbXg3eHhBQzExbGtqcGZ6bFBCZkRDWmZUNGM2YW9DamdIc0FsMDQ2b0NSUXFtVW0zbmVmZ2tESEE4UjYtVW03YjlrUVp6RFF2QXo3ejhtUy1PVWlhVlZCWVlwVk05THlXS1ViSjlIUm9PQkNTLWFYSXdVRjRyUUkwMVZEMDVHYndsMWFtbHlDUzNEajk4WmZnWU5tNDc1RU1jLU4tdzhnT1J4Qnp6NlVUc19IV0pXTm9YSmww?oc=5",
-      "first_reported_at": "2027-01-01T22:56:14+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2027-01-02T02:20:02.212273+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2027-01-02T02:54:51.041931+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [
-          {
-            "title": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXhENGNzdFZ6dDI0X0VRdk5fNTdFRS12Xzd3a3RUMmpLc2NBOThfWUpqWmVNRzBBa0g1cVBGa2JjcEdnM1BMa25HeW5IVE03UVRGRmMzN3NKZksxUW1UaFZkV2ZzUVVjTEtfZVV6QXVYZnRQcHBzNnRralIzb19zbE9TMDNTT21wY3dCVzgzN002M0E2TnRfUTRNQVBCMUN6ckh4bWxjOE9Mdk5hdG5ONVFn?oc=5",
-            "published_at": "2026-12-13T08:00:00+00:00"
-          },
-          {
-            "title": "At least 18 killed in Saudi strike in Yemen, Houthi-run TV reports",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB?oc=5",
-            "published_at": "2026-12-27T20:56:14+00:00"
-          },
-          {
-            "title": "Houthi-run Saba says at least 15 killed in Saudi strike on Yemen's Mocha",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV21raHNRM2VLTFpoX2h1MWhSc2FsdGRzc2lCMG5ra0JBM1lpMTk1Y3djNXBoVjNxeDVEVHVfeGg5bDR4elkyM29kamJMbHF5cVJIMUFOeVFYNC11aHE1S1gxcld6LXhJNjJ5cXd2UWwxY2U3ejJLb0xzNTdQelhjSlZreWpJS25WQ0M4Z1JaMjBoZXpsNUZZbURhUmdVeUd3MGV1dTd6WV9ZckpyWjZ1aThMQ1dNbGZqWWtibE9na3dXQmxheGtGcg?oc=5",
-            "published_at": "2026-12-29T02:18:37+00:00"
-          }
-        ],
-        "coverage_from": "2026-12-13T08:00:00+00:00",
-        "search_query": "yemen al masirah",
-        "search_days": 730,
-        "searched_days": null,
-        "search_status": "matched"
       }
     },
     {
@@ -218,6 +152,10 @@
         },
         {
           "at": "2027-01-02T02:54:51.041931+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2027-01-02T09:26:32.224485+00:00",
           "source_count": 1
         }
       ],
@@ -265,6 +203,10 @@
         {
           "at": "2027-01-02T02:54:51.041931+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2027-01-02T09:26:32.224485+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -273,66 +215,6 @@
         "search_query": "greek astronaut travel",
         "search_days": 730,
         "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "045c09ca1f0a",
-      "title": "The US and Israel launch new joint strikes on Iran, Tehran fires missiles, and other Mideast news",
-      "summary": "The US and Israel launch new joint strikes on Iran, Tehran fires missiles, and other Mideast news AP News",
-      "image": "",
-      "category": "Middle East",
-      "importance": "Major",
-      "background_only": false,
-      "score": 54.8,
-      "published_at": "2027-01-02T02:19:24+00:00",
-      "source_count": 3,
-      "reasons": [
-        "high-impact event",
-        "3 trusted sources",
-        "rapid cross-source coverage",
-        "large scale"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUUJDcWU3WC0xVjUySVdLUlZ6MUlGbFdCdXEtMGtJNGs2RGpWU00xdmM5Y0NSSnMyUm00TzNBOWlkWVNiWm02YlYzekxOUjhxVXFvUnFCOEJEVkdVXzZnNW9HQS14TVNFWW5QOXFmbnJzZ3N3aXRhd0ktMDVhc1VxZmdrcEI0NU9IelFkMnMtMFA?oc=5",
-          "published_at": "2027-01-01T23:56:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUZ1d09FUDZCTFVfNzUyaTFoTkZNeWVoQ0Rhd1pjVE1Gc2dLbXBlOWlmb0VwcU9ic254TXkzaWpvTUJHYURNYzF5ZUtSbUlzVnZ0Y0N2bk1kRG5oajJtMlNnUk1xSnFYLTdhc0Y2RVdKMnlVcEhzdXVLdC1yS21DLWRQWEpISkdEZkNrU2w5cGs0eEt3Ym85TTRGa0k3djNVeHlmcnpiUy1rbS1HSXc?oc=5",
-          "published_at": "2027-01-01T22:48:41+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUdwaFlyZ181TnNmRUtIekVha0RzaTRtd19yVTNnaGFQRUlQZl9pTWYtUWRENERPNDY0WFAtNU01ZkhXSzRXWFMyU3VpV2dBbTlNV0QwWHVWX3lwYjlRMU00QkRxYUxReDJNWDRjWTIxVU5zanRNeGt5aktOaTltM0twbWZmbFoxYVFPRGk0N1dOdjMyc2wxdlRhbW8wOHJj0gGmAUFVX3lxTFBaaHZhYy1McGNBcW4zcmFtMHBJei1IaFI2UUZSOFhnZjZGbFRDb0owbEdyVzNxZUxpUjRGQTdpSmEweE1aUnBMTnVYc2pjMmYtWFplNUlGN0ZDX1NkQWdMdTYyOFlZMHhHbE92VkdrblV6dkxvRGdMVnBpaUEwVWZHMzd3QlJaTEZlLVRsYzNwaTNfUGhoRjFWSGRMZFRfS0lteTZfY3c?oc=5",
-          "published_at": "2027-01-02T02:19:24+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUUJDcWU3WC0xVjUySVdLUlZ6MUlGbFdCdXEtMGtJNGs2RGpWU00xdmM5Y0NSSnMyUm00TzNBOWlkWVNiWm02YlYzekxOUjhxVXFvUnFCOEJEVkdVXzZnNW9HQS14TVNFWW5QOXFmbnJzZ3N3aXRhd0ktMDVhc1VxZmdrcEI0NU9IelFkMnMtMFA?oc=5",
-      "first_reported_at": "2027-01-02T01:49:32+00:00",
-      "update_count": 1,
-      "updated": true,
-      "coverage_history": [
-        {
-          "at": "2027-01-02T02:20:02.212273+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2027-01-02T02:54:51.041931+00:00",
-          "source_count": 3
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "us israel iran fire",
-        "search_days": 730,
-        "searched_days": 30,
         "search_status": "searched"
       }
     },
@@ -371,6 +253,10 @@
         },
         {
           "at": "2027-01-02T02:54:51.041931+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2027-01-02T09:26:32.224485+00:00",
           "source_count": 1
         }
       ],
@@ -437,6 +323,10 @@
         {
           "at": "2027-01-02T02:54:51.041931+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2027-01-02T09:26:32.224485+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -449,98 +339,83 @@
       }
     },
     {
-      "id": "433d83f2f13e",
-      "title": "Winter storm batters California, spawns tornadoes, cuts power as flooding threatens",
-      "summary": "Winter storm batters California, spawns tornadoes, cuts power as flooding threatens Reuters",
+      "id": "f2dcaa580956",
+      "title": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
+      "summary": "The US used its largest non-nuclear bomb against an Iranian island in the Strait of Hormuz.",
       "image": "",
-      "category": "US/Canada",
+      "category": "Middle East",
       "importance": "Major",
       "background_only": false,
-      "score": 53.8,
-      "published_at": "2027-01-02T02:27:00+00:00",
+      "score": 49.2,
+      "published_at": "2027-01-02T08:48:47+00:00",
       "source_count": 3,
       "reasons": [
         "high-impact event",
         "3 trusted sources",
-        "rapid cross-source coverage"
+        "broad recent coverage"
       ],
       "sources": [
         {
           "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS0VzMExIZy1xSVh5Y0t5UWJaaVFFSTY4M2VYempBMUZCZFpoSXN3Qk5HbERhRWdZWHJYeEMwS19mNGlXZmJUSHptZHlZMFpGa3IyNU1DV3ptQm9nam5naVczUlFGSmNKUmhQMkE1TTQzdlQ0RFBmNEhNY3pMcWNHYnBLbTV6QkVCNTlYQ3dvNG9fNXZkbHJZ?oc=5",
-          "published_at": "2027-01-02T02:27:00+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVzBpNlVldndpQU0wUC00WFNjbERZOWh4VjNJbjlkcVZJblJWYmFtQks4aTc0U1Z3SUo5ekU4VVYtVmkxU3c2NEFWWGgzWjdaQXBoc3UyU2JYYU9SMEllNk4tUXQ3UkpYREVROTRNLXBVaFYtQ1Y0MWpQLTY2ajFHcWhSTkVUeGtBZVk2bW9FQXBwM1Bod0thQ0htMGFtbmVuM3RzX2hnaWRNVmhXZnNvRzVpVQ?oc=5",
-          "published_at": "2027-01-01T21:07:08+00:00",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPck5CRW9VaWFlZTJuUmRQSDMydFJ2MHc2X080LU9TTnNheHhkeXZXVklGTUNvWHNNdzRhb2R4LVN6emJRNUZBTEZReGlsWmJXeVpCWHk5ZXZ3UWJOQXRON3VoclVPX3lGU0loQUlRU2pNTmZRQVM3WDg4aUdvX3U3bTNQUmxwTmxJMlIyOFVhZjBsRW43NzRkMEZB?oc=5",
+          "published_at": "2027-01-02T04:29:00+00:00",
           "paywalled": false
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
-          "published_at": "2027-01-02T01:07:09+00:00",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
+          "published_at": "2027-01-02T08:48:47+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Axios",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03Rkh5OGptRVgtRXA4TUZQb1czbzItbTFvSzJwTUZ5VkVOXzFfV3I3Z0p6cE1uaU40YmFVdTFvVnVlbHFCeF9OR1VMczg5b3h5UkJOTDJBUWZYY2MtMm40eWRpQnBsVUdVU1E?oc=5",
+          "published_at": "2027-01-02T01:38:27+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVzBpNlVldndpQU0wUC00WFNjbERZOWh4VjNJbjlkcVZJblJWYmFtQks4aTc0U1Z3SUo5ekU4VVYtVmkxU3c2NEFWWGgzWjdaQXBoc3UyU2JYYU9SMEllNk4tUXQ3UkpYREVROTRNLXBVaFYtQ1Y0MWpQLTY2ajFHcWhSTkVUeGtBZVk2bW9FQXBwM1Bod0thQ0htMGFtbmVuM3RzX2hnaWRNVmhXZnNvRzVpVQ?oc=5",
-      "first_reported_at": "2027-01-02T01:35:00+00:00",
-      "update_count": 1,
-      "updated": true,
+      "lead_url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
+      "first_reported_at": "2027-01-02T08:48:47+00:00",
+      "update_count": 0,
+      "updated": false,
       "coverage_history": [
         {
-          "at": "2027-01-02T02:20:02.212273+00:00",
-          "source_count": 3
-        },
-        {
-          "at": "2027-01-02T02:54:51.041931+00:00",
+          "at": "2027-01-02T09:26:32.224485+00:00",
           "source_count": 3
         }
       ],
       "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "winter california flood",
+        "earlier_reporting": [
+          {
+            "title": "What to know about the \"Mother of All Bombs\" the U.S. dropped on Iran",
+            "source": "Axios",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52b3hxNmZpWnVMRTZpb0RxN2FIZVZsbEg5QkdRN09aeXl3LXEzR1A4WGZWaW5INDhjNzk3U3hRTHJJaGExTXJGMHZWLVZkcm9OVXF6UVEzQThycVdFRl9rV2JELXZSN3l4?oc=5",
+            "published_at": "2027-01-02T02:48:45+00:00"
+          }
+        ],
+        "coverage_from": "2027-01-02T02:48:45+00:00",
+        "search_query": "us mother all",
         "search_days": 730,
-        "searched_days": 180,
-        "search_status": "searched"
+        "searched_days": 30,
+        "search_status": "matched"
       }
     },
     {
       "id": "646ab8e427b6",
-      "title": "Pakistan’s First Astronaut Set to Join Chinese Mission to Tiangong Space Station",
-      "summary": "Pakistan’s First Astronaut Set to Join Chinese Mission to Tiangong Space Station thekabultribune.com",
+      "title": "Pakistan's first astronaut on his space memories and missions to come",
+      "summary": "Pakistan's first astronaut on his space memories and missions to come CGTN",
       "image": "",
       "category": "World",
       "importance": "Major",
       "background_only": false,
-      "score": 48.5,
+      "score": 47.4,
       "published_at": "2026-12-31T14:39:06+00:00",
-      "source_count": 4,
+      "source_count": 1,
       "reasons": [
         "significant public impact",
         "historic space milestone"
       ],
       "sources": [
-        {
-          "name": "thekabultribune.com",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkdEZnSTlMWVhVaURHWk5xNHY1LUZBbU9HVkhZWXduMHFMTjd4SHl3Z3JTZm9rVE1YTHVxXzlmZllRb0tBbk1UNTJWSTJjZ2M?oc=5",
-          "published_at": "2026-12-31T11:33:28+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Starlust.org",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeFJCRFVJRFY0V19CNUZfZk8xcEtLVGdQa2p4eThYc3E4M1RCZS0yRk1YQkw2TDVxZWNuNzdOcS1KV2x0MEZoZ1pkNENEZlp2c0tKbGlUQlowSVBoQW9zbnVObW11aFVwR1pyUERFdkxrbUUycGJGS0ExenFrWnY3WXdOdVdhY29FTEhsQS1ZMVAwNWUzeXdBRVpMMmRWUkE1VmdaN1l5NzBHanFQMWFKZjFiZnJfYmM?oc=5",
-          "published_at": "2026-12-31T09:51:52+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "巴士的報",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeHFjckFwQ0QzRURUMEJESGlpZF9jcjlROE15TXhHYWtkVTNBaWxaS1I0T002YmdtMkQwaTFJS1VIbjhuMncwYTJGY3l1WGZaNkZBbllENFpjbE1TOTZuaEVMaWtiWVhEOFRSYWF6NGtBSVdOcEI2THJGd3hlV3ZPa1JsODY2X0lKcXIxc1FUYnR4eWhpSk5lb2ljci1aNDFNYnNqNkt4ZlpiOXZVQzdaUW1LSEF3a3ZPb1l2VkZvb3lTcW1PWEhzQWNiNmwteVdPZjU3bUlDR24wVy1rYi0xWmZXYUhFYjh6Q0ZNZg?oc=5",
-          "published_at": "2026-12-31T09:24:00+00:00",
-          "paywalled": false
-        },
         {
           "name": "CGTN",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQkFhNXJKYmhsYmgycnl2NkNlUVo1TmdNRkp3VW94dzlTVUF0LWpvWHdRM1Y4ZXVXVnE0UEFkbnYyanF5S2E3dmZjQmszLVlyOU4yM2VTeTNhbkFFRWYzYmNaanRQdXBDbndwTkFNSU9LRDFVNVJUeGFsOUUtcGRNMEtCa3ppbW1rSkRnZzFqcUxqTUpjZkFlOWRjeWpYR0VwYTlPOW1rbUYweWo1NDNIV2lsbjFnX3JialFpRkw0TEJOREc1?oc=5",
@@ -548,10 +423,10 @@
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkdEZnSTlMWVhVaURHWk5xNHY1LUZBbU9HVkhZWXduMHFMTjd4SHl3Z3JTZm9rVE1YTHVxXzlmZllRb0tBbk1UNTJWSTJjZ2M?oc=5",
+      "lead_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQkFhNXJKYmhsYmgycnl2NkNlUVo1TmdNRkp3VW94dzlTVUF0LWpvWHdRM1Y4ZXVXVnE0UEFkbnYyanF5S2E3dmZjQmszLVlyOU4yM2VTeTNhbkFFRWYzYmNaanRQdXBDbndwTkFNSU9LRDFVNVJUeGFsOUUtcGRNMEtCa3ppbW1rSkRnZzFqcUxqTUpjZkFlOWRjeWpYR0VwYTlPOW1rbUYweWo1NDNIV2lsbjFnX3JialFpRkw0TEJOREc1?oc=5",
       "first_reported_at": "2026-12-31T14:39:06+00:00",
-      "update_count": 0,
-      "updated": false,
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2027-01-02T02:20:02.212273+00:00",
@@ -560,14 +435,60 @@
         {
           "at": "2027-01-02T02:54:51.041931+00:00",
           "source_count": 4
+        },
+        {
+          "at": "2027-01-02T09:26:32.224485+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "pakistan set join astronaut",
+        "search_query": "pakistan astronaut space",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "f1ea96e75ae2",
+      "title": "8 dead after apartment building explodes, collapses in Germany; resident under investigation",
+      "summary": "8 dead after apartment building explodes, collapses in Germany; resident under investigation Cleveland.com",
+      "image": "",
+      "category": "Europe/UK",
+      "importance": "Major",
+      "background_only": false,
+      "score": 47.3,
+      "published_at": "2026-12-30T15:00:00+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "significant accident with human impact"
+      ],
+      "sources": [
+        {
+          "name": "Cleveland.com",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQnZTVkFmcVRKQ2xHMmtTVHNfT2tjMTdGd0NldEpiM1lLeVF5TmVHRGdJdjlLek9HWGc4UUtMVE9uN1BySEFtTFphb3Fmdy1xcm1UbzRsOGVDalhqS2p5c0VzY0NJLWVqRkc0MTJnZENYX0xkWkNOSk04ZHVLUElsdzV6RHF3Z2JlM3YwQkxHUGEzWGFyTzdOSkdkQVo0WTBMc1lQOVdMaU84TUt0V1hfYXp3dUk2QjFnclhPRXlYWVVNdllEaVpPd0VqdGxkbkXSAeMBQVVfeXFMUDFRQmJUQjNBMDFXd2hSd29ja0czeDYxeGMyZzlxZjFIU010MFRGajE1YlhyOXdqVEQzZzdUejRUelZIZGxNYmlUZ2k3R1JBb1N6OFJ4VjhlT1VFcHFySDZsWktmSmR0RTJJelJhWkw0RWt2ZnJMdXMxTS15YXp0RHZkNUI3Y1BvMlNQcWlERnljbEZOcFJCZy02cXdSSjFaZlNxck0zWWJ5ZWxFVGFMN1p4SUZJSDBZdEdQdC15YnpTQTNaTnV2WEV1cmJEc0RfVmxFSC0tM1c1MlRnbTBkQmdRTDQ?oc=5",
+          "published_at": "2026-12-30T15:00:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQnZTVkFmcVRKQ2xHMmtTVHNfT2tjMTdGd0NldEpiM1lLeVF5TmVHRGdJdjlLek9HWGc4UUtMVE9uN1BySEFtTFphb3Fmdy1xcm1UbzRsOGVDalhqS2p5c0VzY0NJLWVqRkc0MTJnZENYX0xkWkNOSk04ZHVLUElsdzV6RHF3Z2JlM3YwQkxHUGEzWGFyTzdOSkdkQVo0WTBMc1lQOVdMaU84TUt0V1hfYXp3dUk2QjFnclhPRXlYWVVNdllEaVpPd0VqdGxkbkXSAeMBQVVfeXFMUDFRQmJUQjNBMDFXd2hSd29ja0czeDYxeGMyZzlxZjFIU010MFRGajE1YlhyOXdqVEQzZzdUejRUelZIZGxNYmlUZ2k3R1JBb1N6OFJ4VjhlT1VFcHFySDZsWktmSmR0RTJJelJhWkw0RWt2ZnJMdXMxTS15YXp0RHZkNUI3Y1BvMlNQcWlERnljbEZOcFJCZy02cXdSSjFaZlNxck0zWWJ5ZWxFVGFMN1p4SUZJSDBZdEdQdC15YnpTQTNaTnV2WEV1cmJEc0RfVmxFSC0tM1c1MlRnbTBkQmdRTDQ?oc=5",
+      "first_reported_at": "2026-12-30T15:00:00+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2027-01-02T09:26:32.224485+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "germany investigation dead",
+        "search_days": 730,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
@@ -606,58 +527,16 @@
         {
           "at": "2027-01-02T02:54:51.041931+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2027-01-02T09:26:32.224485+00:00",
+          "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
         "search_query": "flash indonesia sulawesi",
-        "search_days": 730,
-        "searched_days": 730,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "0fb479dfb66e",
-      "title": "Evidence indicates parts of jet broke off before Palm Beach county crash that killed 9, investigators say",
-      "summary": "Evidence indicates parts of jet broke off before Palm Beach county crash that killed 9, investigators say WINK News",
-      "image": "",
-      "category": "World",
-      "importance": "Major",
-      "background_only": false,
-      "score": 47.0,
-      "published_at": "2026-12-30T08:00:00+00:00",
-      "source_count": 1,
-      "reasons": [
-        "reported fatalities",
-        "significant accident with human impact"
-      ],
-      "sources": [
-        {
-          "name": "WINK News",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNRFZtb1B4N3dvWUdlWndSYW9Zc2hZcllIeHdjQnZ4by1peWxxajEzYVJrenpYeDB0Mjl5TV8xWUlkMkg1cVhxb2l0RHVMdTlxZG9Ha203QllaU1RLSktfYWdpUGl6a3hLNlN5Wnh0TDJsWG9oQ1JJcHN4QzJIMmk5dU5nazVsTy13X1Z0VjNWMUVYdm1XMDVHS3h4SGRSVlZIZ29ldWlvMXA4NVNYZGJkOWdZczBkRVFseXFDTmhNWVRWeGFxMmdZZDZZVzdyVlRzQzRBV1VzSUpaYXB6cHVJOENUTFBsZ3FtdlJqdlVZTldOVkl6c2drN3BmOG9KSW04bUE?oc=5",
-          "published_at": "2026-12-30T08:00:00+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNRFZtb1B4N3dvWUdlWndSYW9Zc2hZcllIeHdjQnZ4by1peWxxajEzYVJrenpYeDB0Mjl5TV8xWUlkMkg1cVhxb2l0RHVMdTlxZG9Ha203QllaU1RLSktfYWdpUGl6a3hLNlN5Wnh0TDJsWG9oQ1JJcHN4QzJIMmk5dU5nazVsTy13X1Z0VjNWMUVYdm1XMDVHS3h4SGRSVlZIZ29ldWlvMXA4NVNYZGJkOWdZczBkRVFseXFDTmhNWVRWeGFxMmdZZDZZVzdyVlRzQzRBV1VzSUpaYXB6cHVJOENUTFBsZ3FtdlJqdlVZTldOVkl6c2drN3BmOG9KSW04bUE?oc=5",
-      "first_reported_at": "2026-12-30T08:00:00+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2027-01-02T02:20:02.212273+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2027-01-02T02:54:51.041931+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "evidence palm beach crash",
         "search_days": 730,
         "searched_days": 730,
         "search_status": "searched"
@@ -698,6 +577,10 @@
         {
           "at": "2027-01-02T02:54:51.041931+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2027-01-02T09:26:32.224485+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -706,6 +589,62 @@
         "search_query": "cholera mozambique outbreak",
         "search_days": 730,
         "searched_days": 730,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "646ab8e427b6",
+      "title": "Pakistan’s First Astronaut Set to Join Chinese Mission to Tiangong Space Station",
+      "summary": "Pakistan’s First Astronaut Set to Join Chinese Mission to Tiangong Space Station thekabultribune.com",
+      "image": "",
+      "category": "World",
+      "importance": "Major",
+      "background_only": false,
+      "score": 46.7,
+      "published_at": "2027-01-02T04:57:42+00:00",
+      "source_count": 2,
+      "reasons": [
+        "significant public impact",
+        "historic space milestone"
+      ],
+      "sources": [
+        {
+          "name": "Howl.link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBhbl9uM2VCVEJ6LUV6R1ctOGpQdU00WkI5Zm1YcHBwemtYSFNhb2RPOVhJdTM5NFBJdkFV?oc=5",
+          "published_at": "2027-01-02T04:57:42+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "thekabultribune.com",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkdEZnSTlMWVhVaURHWk5xNHY1LUZBbU9HVkhZWXduMHFMTjd4SHl3Z3JTZm9rVE1YTHVxXzlmZllRb0tBbk1UNTJWSTJjZ2M?oc=5",
+          "published_at": "2026-12-31T11:33:28+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkdEZnSTlMWVhVaURHWk5xNHY1LUZBbU9HVkhZWXduMHFMTjd4SHl3Z3JTZm9rVE1YTHVxXzlmZllRb0tBbk1UNTJWSTJjZ2M?oc=5",
+      "first_reported_at": "2026-12-31T14:39:06+00:00",
+      "update_count": 1,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2027-01-02T02:20:02.212273+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2027-01-02T02:54:51.041931+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2027-01-02T09:26:32.224485+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "pakistan set join astronaut",
+        "search_days": 730,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -743,6 +682,10 @@
         },
         {
           "at": "2027-01-02T02:54:51.041931+00:00",
+          "source_count": 1
+        },
+        {
+          "at": "2027-01-02T09:26:32.224485+00:00",
           "source_count": 1
         }
       ],
@@ -797,6 +740,10 @@
         {
           "at": "2027-01-02T02:54:51.041931+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2027-01-02T09:26:32.224485+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -804,49 +751,57 @@
         "coverage_from": null,
         "search_query": "virginia governor declares",
         "search_days": 730,
-        "searched_days": 365,
+        "searched_days": 730,
         "search_status": "searched"
       }
     },
     {
-      "id": "432408d102e0",
-      "title": "Virginia is the 5th state this month to declare a cyber emergency",
-      "summary": "Virginia is the 5th state this month to declare a cyber emergency Axios",
+      "id": "646ab8e427b6",
+      "title": "Pakistan's first astronaut aboard Chinese space station urges young people to study science, learn Chinese",
+      "summary": "Pakistan's first astronaut aboard Chinese space station urges young people to study science, learn Chinese 巴士的報",
       "image": "",
-      "category": "Tech",
-      "importance": "Notable",
+      "category": "World",
+      "importance": "Major",
       "background_only": false,
-      "score": 44.0,
-      "published_at": "2027-01-01T18:09:28+00:00",
+      "score": 46.0,
+      "published_at": "2026-12-31T09:24:00+00:00",
       "source_count": 1,
       "reasons": [
-        "high-impact event",
-        "large scale"
+        "significant public impact",
+        "historic space milestone"
       ],
       "sources": [
         {
-          "name": "Axios",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPckMwdlc1U2lSYm9tdi0ybmRjX3lPUW5OMWt5bVNMbndqaVMwdnJwZFpVU3lpc0liZnFDMWlQb1N3T01BUjhxQ0E3bXgtdGNGeFh5SlhmdnZKclZlUVlOeS1vSndrbk9oVjNvRXVuLUVTMElWVTV0MURpS3BBMk9MYg?oc=5",
-          "published_at": "2026-12-31T20:43:27+00:00",
+          "name": "巴士的報",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeHFjckFwQ0QzRURUMEJESGlpZF9jcjlROE15TXhHYWtkVTNBaWxaS1I0T002YmdtMkQwaTFJS1VIbjhuMncwYTJGY3l1WGZaNkZBbllENFpjbE1TOTZuaEVMaWtiWVhEOFRSYWF6NGtBSVdOcEI2THJGd3hlV3ZPa1JsODY2X0lKcXIxc1FUYnR4eWhpSk5lb2ljci1aNDFNYnNqNkt4ZlpiOXZVQzdaUW1LSEF3a3ZPb1l2VkZvb3lTcW1PWEhzQWNiNmwteVdPZjU3bUlDR24wVy1rYi0xWmZXYUhFYjh6Q0ZNZg?oc=5",
+          "published_at": "2026-12-31T09:24:00+00:00",
           "paywalled": false
         }
       ],
-      "lead_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPckMwdlc1U2lSYm9tdi0ybmRjX3lPUW5OMWt5bVNMbndqaVMwdnJwZFpVU3lpc0liZnFDMWlQb1N3T01BUjhxQ0E3bXgtdGNGeFh5SlhmdnZKclZlUVlOeS1vSndrbk9oVjNvRXVuLUVTMElWVTV0MURpS3BBMk9MYg?oc=5",
-      "first_reported_at": "2027-01-01T18:09:28+00:00",
-      "update_count": 0,
-      "updated": false,
+      "lead_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeHFjckFwQ0QzRURUMEJESGlpZF9jcjlROE15TXhHYWtkVTNBaWxaS1I0T002YmdtMkQwaTFJS1VIbjhuMncwYTJGY3l1WGZaNkZBbllENFpjbE1TOTZuaEVMaWtiWVhEOFRSYWF6NGtBSVdOcEI2THJGd3hlV3ZPa1JsODY2X0lKcXIxc1FUYnR4eWhpSk5lb2ljci1aNDFNYnNqNkt4ZlpiOXZVQzdaUW1LSEF3a3ZPb1l2VkZvb3lTcW1PWEhzQWNiNmwteVdPZjU3bUlDR24wVy1rYi0xWmZXYUhFYjh6Q0ZNZg?oc=5",
+      "first_reported_at": "2026-12-31T14:39:06+00:00",
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
+          "at": "2027-01-02T02:20:02.212273+00:00",
+          "source_count": 4
+        },
+        {
           "at": "2027-01-02T02:54:51.041931+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2027-01-02T09:26:32.224485+00:00",
           "source_count": 1
         }
       ],
       "context": {
         "earlier_reporting": [],
         "coverage_from": null,
-        "search_query": "virginia th state",
+        "search_query": "pakistan chinese astronaut",
         "search_days": 730,
-        "searched_days": 180,
+        "searched_days": 365,
         "search_status": "searched"
       }
     },
@@ -859,7 +814,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 43.8,
-      "published_at": "2027-01-02T02:17:41+00:00",
+      "published_at": "2027-01-02T02:19:22+00:00",
       "source_count": 2,
       "reasons": [
         "large scale",
@@ -876,14 +831,14 @@
         {
           "name": "Al Jazeera",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTHNIa2I2N2ZDMk02WTJnVEt3YkM5Zk9UbW9vYlNZM0lmQ3Q1d2FMSklUNDVjcHV4VVM0QldDQWdCXzNMc1dvZzJTOVBPX19MazctSXRDUmFsbUhiWll4a2sxQlBzTFlhbFpxSUdMaFl3YTNUNzNCVFNuUTlDOTRzXzdiNEJWa1ZFOXVQT2RTZW0tU25mUlJ5Y2FkZi1MOEdXbzFqNGFFdlluU2sx0gGyAUFVX3lxTE1qSkE0VmNPUnB1aDVmUFg0ZWNYV2pNTEVacmMxVEpDZG5pY284RlVfWm81Wm5jQmxYWllPZS1za3FpcjEzbWd2Y2trcDAtTl9remh2SzZCTzUwQ1V1OVFucDVUeXlid3JFdU1HMVVEUkx1S2ViTEJidVoySTNYT3R4QkpDTXFTOGdTcXZ0WHJqOGVYeTdUVWRldTNtQ050eld6S25wbGtjbHNaaU96VWRTVHc?oc=5",
-          "published_at": "2027-01-02T02:17:41+00:00",
+          "published_at": "2027-01-02T02:19:22+00:00",
           "paywalled": false
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTjBxLWpZQlNiU0tSRHJFWDZuNnMyamdaWDBVWDNIejBtVERWMHNqNGZhakMyZDFpX092UG1na3hjVnpyS3BtMlhzMDBicEdZOEUwdU5JXzdueDItdFhjc0hPWEFaTVVRdC1KZk9zendYaVdsQmV1RTVjQ0FrcThLaE9sYnAwb202Y3Q0aHZMZ0Q3b052UEV0dy1fMWpaSE83d2x0cGFrSkJIVWRnZ1UzbURLWDZXSG1CUFY5bDFKYXc?oc=5",
       "first_reported_at": "2027-01-02T02:06:25+00:00",
       "update_count": 1,
-      "updated": true,
+      "updated": false,
       "coverage_history": [
         {
           "at": "2027-01-02T02:20:02.212273+00:00",
@@ -891,6 +846,10 @@
         },
         {
           "at": "2027-01-02T02:54:51.041931+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2027-01-02T09:26:32.224485+00:00",
           "source_count": 2
         }
       ],
@@ -937,6 +896,10 @@
         {
           "at": "2027-01-02T02:54:51.041931+00:00",
           "source_count": 1
+        },
+        {
+          "at": "2027-01-02T09:26:32.224485+00:00",
+          "source_count": 1
         }
       ],
       "context": {
@@ -949,6 +912,208 @@
       }
     },
     {
+      "id": "045c09ca1f0a",
+      "title": "US, Israel launch fresh strikes on Iran, Axios reporter says",
+      "summary": "US, Israel launch fresh strikes on Iran, Axios reporter says Reuters",
+      "image": "",
+      "category": "Middle East",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 42.1,
+      "published_at": "2027-01-02T09:00:14+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUZ1d09FUDZCTFVfNzUyaTFoTkZNeWVoQ0Rhd1pjVE1Gc2dLbXBlOWlmb0VwcU9ic254TXkzaWpvTUJHYURNYzF5ZUtSbUlzVnZ0Y0N2bk1kRG5oajJtMlNnUk1xSnFYLTdhc0Y2RVdKMnlVcEhzdXVLdC1yS21DLWRQWEpISkdEZkNrU2w5cGs0eEt3Ym85TTRGa0k3djNVeHlmcnpiUy1rbS1HSXc?oc=5",
+          "published_at": "2027-01-01T22:48:41+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Axios",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6SnR1TmdTejVnbFhselpxeGVaa1FlTC1EWUNoa3drd1Bac2hNcm5kdjJHVDJncGVKMTdiNndlWktteTM0TG0wOHdpbHdZQTA2N2Q0bl9XWlRUNkNnWkFZSFlQamNIMFNOSkhtbm1B?oc=5",
+          "published_at": "2027-01-02T06:22:24+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUZ1d09FUDZCTFVfNzUyaTFoTkZNeWVoQ0Rhd1pjVE1Gc2dLbXBlOWlmb0VwcU9ic254TXkzaWpvTUJHYURNYzF5ZUtSbUlzVnZ0Y0N2bk1kRG5oajJtMlNnUk1xSnFYLTdhc0Y2RVdKMnlVcEhzdXVLdC1yS21DLWRQWEpISkdEZkNrU2w5cGs0eEt3Ym85TTRGa0k3djNVeHlmcnpiUy1rbS1HSXc?oc=5",
+      "first_reported_at": "2027-01-02T01:49:32+00:00",
+      "update_count": 2,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2027-01-02T02:20:02.212273+00:00",
+          "source_count": 4
+        },
+        {
+          "at": "2027-01-02T02:54:51.041931+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2027-01-02T09:26:32.224485+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "us israel iran",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "96d267e46be9",
+      "title": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces",
+      "summary": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces Reuters",
+      "image": "",
+      "category": "Middle East",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 41.7,
+      "published_at": "2027-01-02T05:14:49+00:00",
+      "source_count": 1,
+      "reasons": [
+        "reported fatalities",
+        "mass-casualty attack"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdmE3anJIeE44UDdrUklfcDZfM2dtczhSeE1abVc5SVpxMklNazl4aElnV2Z0ZXcwZ0JGYktLSDJXVEpWV1RBZlEtMGN1TGZBVkt6WFBOb1JrdUpnNEE3TEU3Y1NNQWVTSXJUV2otWFFCeFZRelkyWHdjeXY1aXJleFdQTzNsNC1sVkk1NzA1UHFsT0l5bTloU2NvOWw3akpHSzB1aDZBNEl3MzVCZXh6NHJZdkZtdVpLVTVwMmRrR0ZTcG1Z?oc=5",
+          "published_at": "2027-01-02T05:14:49+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdmE3anJIeE44UDdrUklfcDZfM2dtczhSeE1abVc5SVpxMklNazl4aElnV2Z0ZXcwZ0JGYktLSDJXVEpWV1RBZlEtMGN1TGZBVkt6WFBOb1JrdUpnNEE3TEU3Y1NNQWVTSXJUV2otWFFCeFZRelkyWHdjeXY1aXJleFdQTzNsNC1sVkk1NzA1UHFsT0l5bTloU2NvOWw3akpHSzB1aDZBNEl3MzVCZXh6NHJZdkZtdVpLVTVwMmRrR0ZTcG1Z?oc=5",
+      "first_reported_at": "2027-01-02T05:14:49+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2027-01-02T09:26:32.224485+00:00",
+          "source_count": 1
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "iraq popular mobilisation",
+        "search_days": 730,
+        "searched_days": 30,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "433d83f2f13e",
+      "title": "Winter storm batters California, spawns tornadoes, cuts power as flooding threatens",
+      "summary": "Winter storm batters California, spawns tornadoes, cuts power as flooding threatens Reuters",
+      "image": "",
+      "category": "US/Canada",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 41.5,
+      "published_at": "2027-01-02T03:56:59+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVzBpNlVldndpQU0wUC00WFNjbERZOWh4VjNJbjlkcVZJblJWYmFtQks4aTc0U1Z3SUo5ekU4VVYtVmkxU3c2NEFWWGgzWjdaQXBoc3UyU2JYYU9SMEllNk4tUXQ3UkpYREVROTRNLXBVaFYtQ1Y0MWpQLTY2ajFHcWhSTkVUeGtBZVk2bW9FQXBwM1Bod0thQ0htMGFtbmVuM3RzX2hnaWRNVmhXZnNvRzVpVQ?oc=5",
+          "published_at": "2027-01-02T03:56:59+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS0VzMExIZy1xSVh5Y0t5UWJaaVFFSTY4M2VYempBMUZCZFpoSXN3Qk5HbERhRWdZWHJYeEMwS19mNGlXZmJUSHptZHlZMFpGa3IyNU1DV3ptQm9nam5naVczUlFGSmNKUmhQMkE1TTQzdlQ0RFBmNEhNY3pMcWNHYnBLbTV6QkVCNTlYQ3dvNG9fNXZkbHJZ?oc=5",
+          "published_at": "2027-01-02T02:27:00+00:00",
+          "paywalled": false
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVzBpNlVldndpQU0wUC00WFNjbERZOWh4VjNJbjlkcVZJblJWYmFtQks4aTc0U1Z3SUo5ekU4VVYtVmkxU3c2NEFWWGgzWjdaQXBoc3UyU2JYYU9SMEllNk4tUXQ3UkpYREVROTRNLXBVaFYtQ1Y0MWpQLTY2ajFHcWhSTkVUeGtBZVk2bW9FQXBwM1Bod0thQ0htMGFtbmVuM3RzX2hnaWRNVmhXZnNvRzVpVQ?oc=5",
+      "first_reported_at": "2027-01-02T01:35:00+00:00",
+      "update_count": 2,
+      "updated": true,
+      "coverage_history": [
+        {
+          "at": "2027-01-02T02:20:02.212273+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2027-01-02T02:54:51.041931+00:00",
+          "source_count": 3
+        },
+        {
+          "at": "2027-01-02T09:26:32.224485+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "winter california flood",
+        "search_days": 730,
+        "searched_days": 180,
+        "search_status": "searched"
+      }
+    },
+    {
+      "id": "786527f064bd",
+      "title": "Rose Bowl is postponed until Saturday due to major rainstorm in Southern California",
+      "summary": "Rose Bowl is postponed until Saturday due to major rainstorm in Southern California AP News",
+      "image": "",
+      "category": "US/Canada",
+      "importance": "Notable",
+      "background_only": false,
+      "score": 41.3,
+      "published_at": "2027-01-02T06:46:00+00:00",
+      "source_count": 2,
+      "reasons": [
+        "high-impact event",
+        "2 trusted sources"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV29xUHFTSFI4ZTQ5UjZQeXl0V3cweXZ3aDY0NDdMTzhXOG84YUlGWlUzUFBiTmJzNm01bWozMExfUmtvbVg4VjZHQzM5VEo5M3BPUlMwMWp2YmpEVl9nUVhLX3lBbFozZ21QX1o5RGhCMUZxXzBZMmJIYUNmOVRid1hpQ2FtUQ?oc=5",
+          "published_at": "2027-01-02T01:24:00+00:00",
+          "paywalled": false
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMFgySm9XSlRwVnNHVDB2UFpETGlrcUpJVHBlR0dSdUFzc0tNZ3JPRlJ4T1pCSWxPS2F0NWJkNW84RHhZZnlYSmZha2JBc0pkcVB1MXRKdjYxeVV0VkhDMldRTVBBMVNPNWF0akVxelc1S2JqRUpyUEkxcjJBUkxtR24tMWdOOVQzUkhtV1NIb1ZRQ2Q5MkZqTFowYmcxZjgzNjBLLTNRRHJRZ1JhRFp6Sw?oc=5",
+          "published_at": "2027-01-02T02:08:00+00:00",
+          "paywalled": true
+        }
+      ],
+      "lead_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV29xUHFTSFI4ZTQ5UjZQeXl0V3cweXZ3aDY0NDdMTzhXOG84YUlGWlUzUFBiTmJzNm01bWozMExfUmtvbVg4VjZHQzM5VEo5M3BPUlMwMWp2YmpEVl9nUVhLX3lBbFozZ21QX1o5RGhCMUZxXzBZMmJIYUNmOVRid1hpQ2FtUQ?oc=5",
+      "first_reported_at": "2027-01-02T06:46:00+00:00",
+      "update_count": 0,
+      "updated": false,
+      "coverage_history": [
+        {
+          "at": "2027-01-02T09:26:32.224485+00:00",
+          "source_count": 2
+        }
+      ],
+      "context": {
+        "earlier_reporting": [],
+        "coverage_from": null,
+        "search_query": "rose bowl saturday",
+        "search_days": 730,
+        "searched_days": 180,
+        "search_status": "searched"
+      }
+    },
+    {
       "id": "431e1eb45517",
       "title": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners",
       "summary": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners AP News",
@@ -957,7 +1122,7 @@
       "importance": "Notable",
       "background_only": false,
       "score": 41.3,
-      "published_at": "2027-01-01T07:13:00+00:00",
+      "published_at": "2026-12-31T20:15:31+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -967,7 +1132,7 @@
         {
           "name": "AP News",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
-          "published_at": "2027-01-01T07:13:00+00:00",
+          "published_at": "2026-12-31T08:25:39+00:00",
           "paywalled": false
         },
         {
@@ -989,6 +1154,10 @@
         {
           "at": "2027-01-02T02:54:51.041931+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2027-01-02T09:26:32.224485+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1004,18 +1173,12 @@
             "source": "AP News",
             "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E?oc=5",
             "published_at": "2026-12-30T18:54:00+00:00"
-          },
-          {
-            "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
-            "source": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
-            "published_at": "2026-12-31T16:05:31+00:00"
           }
         ],
         "coverage_from": "2026-12-29T15:53:00+00:00",
         "search_query": "russia ukraine ceasefire",
         "search_days": 730,
-        "searched_days": null,
+        "searched_days": 30,
         "search_status": "matched"
       }
     },
@@ -1027,8 +1190,8 @@
       "category": "Middle East",
       "importance": "Notable",
       "background_only": false,
-      "score": 40.5,
-      "published_at": "2027-01-02T02:03:00+00:00",
+      "score": 40.4,
+      "published_at": "2027-01-02T05:19:00+00:00",
       "source_count": 2,
       "reasons": [
         "high-impact event",
@@ -1042,16 +1205,16 @@
           "paywalled": false
         },
         {
-          "name": "Bloomberg.com",
+          "name": "Bloomberg",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa3dSM3ZjQnZ1TV9pZFZtNW9sV3pBYzFIZ1BjUkJubWxGWnpiVy05N1NMSEFwWnZzbUhnVFB4YWVtUFloSGpvTEF5OFZUUlI2Q0lfZ0RrZ2EtWmU4d2FGeU8wMkZ4a0dpSTZrZEM3Z3FSMnRub3NlX01Rbkk4VHRvVk9yRHRiVzBHX2tmbndEbGJvUTNqTnVsQW0wdGFoQ0Z3UEE?oc=5",
-          "published_at": "2027-01-02T02:03:00+00:00",
+          "published_at": "2027-01-02T05:19:00+00:00",
           "paywalled": true
         }
       ],
       "lead_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5",
       "first_reported_at": "2027-01-02T02:03:00+00:00",
-      "update_count": 0,
-      "updated": false,
+      "update_count": 1,
+      "updated": true,
       "coverage_history": [
         {
           "at": "2027-01-02T02:20:02.212273+00:00",
@@ -1059,6 +1222,10 @@
         },
         {
           "at": "2027-01-02T02:54:51.041931+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2027-01-02T09:26:32.224485+00:00",
           "source_count": 2
         }
       ],
@@ -1097,119 +1264,6 @@
       }
     },
     {
-      "id": "cc1c28a2c150",
-      "title": "French police investigate new year explosion that injured dozens",
-      "summary": "French police are examining the wreckage after a New Year’s Eve explosion in northern France left 36 people injured",
-      "image": "",
-      "category": "Europe/UK",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 40.2,
-      "published_at": "2027-01-01T21:27:54+00:00",
-      "source_count": 1,
-      "reasons": [
-        "significant accident with human impact"
-      ],
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
-          "published_at": "2027-01-01T21:27:54+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
-      "first_reported_at": "2027-01-01T21:27:54+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2027-01-01T22:13:02.684680+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2027-01-02T02:20:02.212273+00:00",
-          "source_count": 1
-        },
-        {
-          "at": "2027-01-02T02:54:51.041931+00:00",
-          "source_count": 1
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "french explosion police",
-        "search_days": 730,
-        "searched_days": 180,
-        "search_status": "searched"
-      }
-    },
-    {
-      "id": "e3af2e920afd",
-      "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
-      "summary": "Trump to hit Canadian cars with 35% tariff in escalation of trade war Financial Times",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
-      "category": "US/Canada",
-      "importance": "Notable",
-      "background_only": false,
-      "score": 39.7,
-      "published_at": "2027-01-01T04:10:27+00:00",
-      "source_count": 4,
-      "reasons": [
-        "high-impact event",
-        "2 trusted sources"
-      ],
-      "sources": [
-        {
-          "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcHF6Z1F3Q2ZhUk1NMHZHa2NPLWZ6RjRSSVdEd3FESmFHZlZOQlg0bTBiTThiYkZ0NTNhOXBROTM4V3ZKc3JhUDFIcnJMVGlZa3p0U0VudjBjWWhUdkxvWXVLLUtXQndRSDlnWjNXWDUyQk9IY0NmaFZmV2dJWGdoOVNPZnJaV2dsRlYwNTB4clc1cGtKbUwwY2dzTnZwcmo3M3FFTVR3?oc=5",
-          "published_at": "2027-01-01T02:36:00+00:00",
-          "paywalled": true
-        },
-        {
-          "name": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa1hBTFhDNlRpN0NlTHNqVmpodTc2aFBWTUE5elMwM0xQUm9mcFZDcnJHRElpSkxRVGd2VXI1WmZQZnJaQUR3aExSMjRzZVIyMnhLdW5HQmczNlRMdExiaFcybzdXT0JPN0FsRncta2F5blItVTZyUVV4b21oaXNPN0tUZko?oc=5",
-          "published_at": "2026-12-31T18:05:18+00:00",
-          "paywalled": true
-        },
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2027-01-01T04:10:27+00:00",
-          "paywalled": false
-        },
-        {
-          "name": "Axios",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0Ynk0WUV3MHRNZ3BBYVhhcV84Q05pdkJRMHNKb3NlSHU3R29aZVFVeEVFcF9ScVl4VTBWV0tnZFM1T0h0NElxSkl1NWs0SFh0LU9jYUE1QlZWZ0w3Z1dqSTRjcmZmUWRB?oc=5",
-          "published_at": "2026-12-31T23:23:16+00:00",
-          "paywalled": false
-        }
-      ],
-      "lead_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa1hBTFhDNlRpN0NlTHNqVmpodTc2aFBWTUE5elMwM0xQUm9mcFZDcnJHRElpSkxRVGd2VXI1WmZQZnJaQUR3aExSMjRzZVIyMnhLdW5HQmczNlRMdExiaFcybzdXT0JPN0FsRncta2F5blItVTZyUVV4b21oaXNPN0tUZko?oc=5",
-      "first_reported_at": "2027-01-01T04:10:27+00:00",
-      "update_count": 0,
-      "updated": false,
-      "coverage_history": [
-        {
-          "at": "2027-01-02T02:20:02.212273+00:00",
-          "source_count": 4
-        },
-        {
-          "at": "2027-01-02T02:54:51.041931+00:00",
-          "source_count": 4
-        }
-      ],
-      "context": {
-        "earlier_reporting": [],
-        "coverage_from": null,
-        "search_query": "trump canadian war",
-        "search_days": 730,
-        "searched_days": 180,
-        "search_status": "searched"
-      }
-    },
-    {
       "id": "41b2f1c1e5f0",
       "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
       "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
@@ -1228,7 +1282,7 @@
         {
           "name": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUg5LWRvZk1tajhWN3FOblNoTExhVkRkUmwzZE5BeWtoajRMSExUTmlFd01uSy1ZX3hHQl9pQXZBQTdVbnlzaWVWRjBjMEQtbnhMMzFTR1JpbmlEOTRNR2tvUjhPR1F6b1lSemhTU2Z6cG5DcTgxZ0pJaUVHTFh6UTBMWW5Ib2tKTXZoaGdqRVNPbXJmU2tzNF9sTUk4a0dqcUhsNkxEcm9wMDBUTWJJV0xrQmdDcUdK?oc=5",
-          "published_at": "2027-01-01T18:20:27+00:00",
+          "published_at": "2027-01-01T07:50:00+00:00",
           "paywalled": false
         },
         {
@@ -1249,6 +1303,10 @@
         },
         {
           "at": "2027-01-02T02:54:51.041931+00:00",
+          "source_count": 2
+        },
+        {
+          "at": "2027-01-02T09:26:32.224485+00:00",
           "source_count": 2
         }
       ],
@@ -1309,6 +1367,10 @@
         {
           "at": "2027-01-02T02:54:51.041931+00:00",
           "source_count": 2
+        },
+        {
+          "at": "2027-01-02T09:26:32.224485+00:00",
+          "source_count": 2
         }
       ],
       "context": {
@@ -1323,24 +1385,6 @@
   ],
   "watchlist": [],
   "context_archive": [
-    {
-      "title": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXhENGNzdFZ6dDI0X0VRdk5fNTdFRS12Xzd3a3RUMmpLc2NBOThfWUpqWmVNRzBBa0g1cVBGa2JjcEdnM1BMa25HeW5IVE03UVRGRmMzN3NKZksxUW1UaFZkV2ZzUVVjTEtfZVV6QXVYZnRQcHBzNnRralIzb19zbE9TMDNTT21wY3dCVzgzN002M0E2TnRfUTRNQVBCMUN6ckh4bWxjOE9Mdk5hdG5ONVFn?oc=5",
-      "published_at": "2026-12-13T08:00:00+00:00"
-    },
-    {
-      "title": "At least 18 killed in Saudi strike in Yemen, Houthi-run TV reports",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB?oc=5",
-      "published_at": "2026-12-27T20:56:14+00:00"
-    },
-    {
-      "title": "Houthi-run Saba says at least 15 killed in Saudi strike on Yemen's Mocha",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV21raHNRM2VLTFpoX2h1MWhSc2FsdGRzc2lCMG5ra0JBM1lpMTk1Y3djNXBoVjNxeDVEVHVfeGg5bDR4elkyM29kamJMbHF5cVJIMUFOeVFYNC11aHE1S1gxcld6LXhJNjJ5cXd2UWwxY2U3ejJLb0xzNTdQelhjSlZreWpJS25WQ0M4Z1JaMjBoZXpsNUZZbURhUmdVeUd3MGV1dTd6WV9ZckpyWjZ1aThMQ1dNbGZqWWtibE9na3dXQmxheGtGcg?oc=5",
-      "published_at": "2026-12-29T02:18:37+00:00"
-    },
     {
       "title": "Several dead, hundreds injured, in Serbian explosives factory blast",
       "source": "Al Jazeera",
@@ -1360,6 +1404,12 @@
       "published_at": "2026-12-12T18:45:09+00:00"
     },
     {
+      "title": "What to know about the \"Mother of All Bombs\" the U.S. dropped on Iran",
+      "source": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52b3hxNmZpWnVMRTZpb0RxN2FIZVZsbEg5QkdRN09aeXl3LXEzR1A4WGZWaW5INDhjNzk3U3hRTHJJaGExTXJGMHZWLVZkcm9OVXF6UVEzQThycVdFRl9rV2JELXZSN3l4?oc=5",
+      "published_at": "2027-01-02T02:48:45+00:00"
+    },
+    {
       "title": "Rescuers search for 3 missing after German building collapse possibly caused by gas explosion",
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbEFCN29CeHl1SV9mS1Nhc2kyamNqeDFrdk1xZFRNY2d1RjFpRmtFaGd1bU5nT040T0Utbjl4RWhxczQ4S1JRYS1sUzcyMWdMMUtmdElsOEM2OTdScG9IY3I0X0VjMnlSZUN3bHhfYmtoUlNGRV9LWWFGSGdnNkdWWkJidGVEV284ai1ETTZWUjgzY0laTGk3Y0F4NG9pMVNnVDFtRUpTMjV4RjA?oc=5",
@@ -1376,12 +1426,6 @@
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E?oc=5",
       "published_at": "2026-12-30T18:54:00+00:00"
-    },
-    {
-      "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
-      "published_at": "2026-12-31T16:05:31+00:00"
     },
     {
       "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
@@ -1414,6 +1458,24 @@
       "published_at": "2026-12-27T04:27:56+00:00"
     },
     {
+      "title": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
+      "published_at": "2027-01-02T08:48:47+00:00"
+    },
+    {
+      "title": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdmE3anJIeE44UDdrUklfcDZfM2dtczhSeE1abVc5SVpxMklNazl4aElnV2Z0ZXcwZ0JGYktLSDJXVEpWV1RBZlEtMGN1TGZBVkt6WFBOb1JrdUpnNEE3TEU3Y1NNQWVTSXJUV2otWFFCeFZRelkyWHdjeXY1aXJleFdQTzNsNC1sVkk1NzA1UHFsT0l5bTloU2NvOWw3akpHSzB1aDZBNEl3MzVCZXh6NHJZdkZtdVpLVTVwMmRrR0ZTcG1Z?oc=5",
+      "published_at": "2027-01-02T05:14:49+00:00"
+    },
+    {
+      "title": "Winter storm batters California, spawns tornadoes, cuts power as flooding threatens",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVzBpNlVldndpQU0wUC00WFNjbERZOWh4VjNJbjlkcVZJblJWYmFtQks4aTc0U1Z3SUo5ekU4VVYtVmkxU3c2NEFWWGgzWjdaQXBoc3UyU2JYYU9SMEllNk4tUXQ3UkpYREVROTRNLXBVaFYtQ1Y0MWpQLTY2ajFHcWhSTkVUeGtBZVk2bW9FQXBwM1Bod0thQ0htMGFtbmVuM3RzX2hnaWRNVmhXZnNvRzVpVQ?oc=5",
+      "published_at": "2027-01-02T03:56:59+00:00"
+    },
+    {
       "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
@@ -1444,6 +1506,12 @@
       "published_at": "2027-01-01T22:56:14+00:00"
     },
     {
+      "title": "US, Israel launch fresh strikes on Iran, Axios reporter says",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUZ1d09FUDZCTFVfNzUyaTFoTkZNeWVoQ0Rhd1pjVE1Gc2dLbXBlOWlmb0VwcU9ic254TXkzaWpvTUJHYURNYzF5ZUtSbUlzVnZ0Y0N2bk1kRG5oajJtMlNnUk1xSnFYLTdhc0Y2RVdKMnlVcEhzdXVLdC1yS21DLWRQWEpISkdEZkNrU2w5cGs0eEt3Ym85TTRGa0k3djNVeHlmcnpiUy1rbS1HSXc?oc=5",
+      "published_at": "2027-01-01T22:48:41+00:00"
+    },
+    {
       "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
@@ -1454,12 +1522,6 @@
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
       "published_at": "2027-01-01T21:27:54+00:00"
-    },
-    {
-      "title": "Winter storm batters California, spawns tornadoes, cuts power as flooding threatens",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVzBpNlVldndpQU0wUC00WFNjbERZOWh4VjNJbjlkcVZJblJWYmFtQks4aTc0U1Z3SUo5ekU4VVYtVmkxU3c2NEFWWGgzWjdaQXBoc3UyU2JYYU9SMEllNk4tUXQ3UkpYREVROTRNLXBVaFYtQ1Y0MWpQLTY2ajFHcWhSTkVUeGtBZVk2bW9FQXBwM1Bod0thQ0htMGFtbmVuM3RzX2hnaWRNVmhXZnNvRzVpVQ?oc=5",
-      "published_at": "2027-01-01T21:07:08+00:00"
     },
     {
       "title": "Storm Eric cuts power to hundreds of thousands in France, disrupts transport",
@@ -1516,12 +1578,6 @@
       "published_at": "2027-01-01T08:55:00+00:00"
     },
     {
-      "title": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
-      "published_at": "2027-01-01T07:13:00+00:00"
-    },
-    {
       "title": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd3htcVFMQ2o4R2lDRlFhUHVjOExYd1Uzell0VEpXTFpvZV9zWTRXVTVzVDA0NXFxR2E1dVpDemFhQWNyZE5XRHdGZ2QxdjF3SFhta0NwUTg2TzZDY1kzQlFWZlN6QVF6cTVPQVc5eDdla2E0bU1SMUladXVTSVBfclM1Z3ZwOG9LYU1WTUY4UHIyM0lHLUZLSUctOVB6UFZiTzI2U1JWeGhyTzRxZ2dzOHRhSdIBuAFBVV95cUxPVWJjZXhBTF9ORXhMQlVJVHk3aHhfVGN0WE13T1ZQWVd0RE5hMDlmM2ljU20zd1Z5VlZqTmg0S1h0T3VwY0ZDYjRGZXBGT1BvLWpwT3NXNVdrblZJOF9zcEVkaWp3S24yY0JJUVZEQ1llQWdLeTFlUUtSdHZ5ZUtkT3VLWDNGSGFMOTgzS1pleWVYMi1GU0E5bTRFTG1xWDViR2h0RC1QeFlzTlczeVlRTlA3dzdUOXBh?oc=5",
@@ -1576,6 +1632,12 @@
       "published_at": "2026-12-31T17:51:00+00:00"
     },
     {
+      "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
+      "published_at": "2026-12-31T16:05:31+00:00"
+    },
+    {
       "title": "At least 65 dead in avalanche in Indian Kashmir amid worst snowfall in decades",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZDAwc21qMlRfUEQxZ0ttb1Robjd3cDVENlZBZmYxbnVlS2pIZk5qODRfbGhGSU5nbWp3cXU3TkNoWENHMFMzY2xHMTZ2bG1pbDBNeWQ0c29iRUVkUHNEem1tREM3cmk1bHhScHNVTnoxdC1fRWtMM0RxNzd2cDN2UEszZUNXSnpiN251WkFUbzdRb2lJd1VVcW5Fa1k4NU5hcXN4ODVMZVYxWWNuY05OYmRFYUZET05xT04yay1YTQ?oc=5",
@@ -1592,6 +1654,12 @@
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTU5mM1VWT3FaVW1vTWh3UGxNQloySGFCc2RKNS1LNUxYdjU4V2NLNnp2aklnaWRNNXMzUzlFMGQ3VVl1eUlrM0x2TS1tT2RrWTBsdDQ2UTJYWTF2R0F2YW9rQjQwekpHMWFWX2pENDIyeGZjdnJVLWhTblJGeU00LTdMeWZzd0xiOEs2Mk5lR0xlWHlGZmprUG1YemRvMkpYaFRBeENnWU1DeHFBbXNrWW5BbFY3Sjlv0gG-AUFVX3lxTE50UHdyaUUwaUtlS3NEa05LMWlqNGl2YlRlZk9Hb0JiZGhidkhjRnBiVkNLNnREd0tpVkJ4NUVBWWl4Z3ZkbEtpNGRuTHc0RkVhbDBlMHlVSjE1OWdhS3BaV0ZmVS12VlV5empoRzU0RHpkazJ1MjkwcW9mRUFCOENHbFN6ZEZCODYzSXI1YmY5TWNCMFdOdWFUYmhjYnBmZnJ6SnJxSkNFLTlRcjZVeWpScGFYS1A0blUta05TQkE?oc=5",
       "published_at": "2026-12-31T08:26:35+00:00"
+    },
+    {
+      "title": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
+      "published_at": "2026-12-31T08:25:39+00:00"
     },
     {
       "title": "California hit with record breaking storm, impacting millions",
@@ -1774,6 +1842,12 @@
       "published_at": "2026-12-29T03:57:13+00:00"
     },
     {
+      "title": "Houthi-run Saba says at least 15 killed in Saudi strike on Yemen's Mocha",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV21raHNRM2VLTFpoX2h1MWhSc2FsdGRzc2lCMG5ra0JBM1lpMTk1Y3djNXBoVjNxeDVEVHVfeGg5bDR4elkyM29kamJMbHF5cVJIMUFOeVFYNC11aHE1S1gxcld6LXhJNjJ5cXd2UWwxY2U3ejJLb0xzNTdQelhjSlZreWpJS25WQ0M4Z1JaMjBoZXpsNUZZbURhUmdVeUd3MGV1dTd6WV9ZckpyWjZ1aThMQ1dNbGZqWWtibE9na3dXQmxheGtGcg?oc=5",
+      "published_at": "2026-12-29T02:18:37+00:00"
+    },
+    {
       "title": "Democrats push war powers measure after Trump's strikes on Cuba",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
@@ -1916,6 +1990,12 @@
       "source": "AP News",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONkJ6Vjdpd04ycVdhMWRRcnJOM0Z3WjN4aWRSdWw1U1pIVGxWVXpCTnJseERUQ2lOdFV4YXlfMWE3QkJSMkJURXVOak5VcUtsZ3QtbDEyZTdMNGdOcmI4UU9kSFZlRWM1MndoV2g2SnQ2VUlmS2pkejRpMGl4MTZZOHQ2emg0VWtFY0d5SnBCTWo3Wng1QVhES1ZtMTVFZnlCeGp2YnZUTUNJcDgtUENVcFNVYkJPclBBU2xQeGhzRHl2dER2dkxOYUxPVUhzSVdHX3pjcmV1RW1nZw?oc=5",
       "published_at": "2026-12-28T06:00:00+00:00"
+    },
+    {
+      "title": "At least 18 killed in Saudi strike in Yemen, Houthi-run TV reports",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB?oc=5",
+      "published_at": "2026-12-27T20:56:14+00:00"
     },
     {
       "title": "Serbia's Saicic set to win presidential vote-pollster",
@@ -4304,49 +4384,94 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX1dkY1Zra0c1WU9IZnRWbDhTMEs5SzhwT3Y2SGZYdEZrQWRaNkhRQ09ycVJ0OGx3aFdXZUp5YmlkWWhLaXF3Vkduam1MdDg1cEN6c0J0ZGRDVzRTSS14c2xpbmJHcll6UFhqOHNuWU01VzFSb2VDRVZmcmEweEs0cHhPbEt3U1BoRmhjSGkyVUZZbkY3a2NYaDM3eVJKZGR5eF84dVZUeXNNMUE0aTIzelctOA?oc=5",
       "published_at": "2026-12-13T09:00:00+00:00"
-    },
-    {
-      "title": "Trump will host new Israeli PM Eisenkot for talks in Florida, officials say",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR01xaUJkai1Vc3Z6dF9tMy1yZG5BUEhrRkZLUjdWbnZ4ZG55d25taE5lN1hBcWZzbFpJUW9VQzZVTmVQRmUzNmFxZXBZY2J4VFVGUF85dTlFczBLVVloRTNlY29PLU9wbnVwZW5iMVJIcjJNaDByX1NLM0VHdV9VWktUMGVLMVdOTEtrOEVsQjdzcmlxUjVxcHRjb2tZdw?oc=5",
-      "published_at": "2026-12-13T08:00:00+00:00"
-    },
-    {
-      "title": "Trump to meet Israel's Eisenkot at Mar-a-Lago as he weighs Iran strikes",
-      "source": "Axios",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lSjQtZ21OQnNyNEsyS3ZDaFVRbW9tVnRzUzF0UndYWjlRY3FGUWhXTEFuMjM5LUNZWFM0NVVhUGI4OEZfbE9UQkVDaW9za0pMdHlBbGZ0WlFvWUlEOWVmTjlZRWRZZ3hqZnFtdV9rZGZ4ZDdveVdzUFdR?oc=5",
-      "published_at": "2026-12-13T08:00:00+00:00"
-    },
-    {
-      "title": "Israel's Eisenkot expected to meet Trump in Florida this month, officials say",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZHZRajF3eml6QUxuZ2szcXRYUGFud0lLcVRyXzdUZXZ3NVVqOWFaelhRRkVVV29qTXJ2b1ZPd2tESDdCZXlnTWlwUEZlRUdtVy1OWHRQRXF0V2NsWFZCS3I4MFIxV1YyVDFPYjR1QmJxWVdGUzA4QlFwMXFqdzNrZS10Q1V1UHBGeW03NGZxYjM0YUV6S3hEQ3BtY0gtMk1uTG83SkNveWdHTTlYUkkzWDljb0M?oc=5",
-      "published_at": "2026-12-13T08:00:00+00:00"
     }
   ],
   "context_checks": {
     "0f97fe25010c": {
       "version": 4,
       "query": "virginia governor declares",
-      "at": "2027-01-02T02:54:51.041931+00:00",
+      "at": "2027-01-02T09:26:32.224485+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "646ab8e427b6": {
+      "version": 4,
+      "query": "pakistan set join astronaut",
+      "at": "2027-01-02T09:26:32.224485+00:00",
       "stage": 3,
       "matched": false,
       "exhausted": false,
       "searched_days": 365
     },
-    "646ab8e427b6": {
+    "045c09ca1f0a": {
       "version": 4,
-      "query": "pakistan set join astronaut",
-      "at": "2027-01-02T02:54:51.041931+00:00",
+      "query": "us israel iran",
+      "at": "2027-01-02T09:26:32.224485+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "786527f064bd": {
+      "version": 4,
+      "query": "rose bowl saturday",
+      "at": "2027-01-02T09:26:32.224485+00:00",
       "stage": 2,
       "matched": false,
       "exhausted": false,
       "searched_days": 180
     },
-    "045c09ca1f0a": {
+    "0dc223a9f87f": {
       "version": 4,
-      "query": "us israel iran fire",
-      "at": "2027-01-02T02:54:51.041931+00:00",
+      "query": "alex sobel ai safety",
+      "at": "2027-01-02T09:26:32.224485+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "ba3f74049646": {
+      "version": 4,
+      "query": "bus turkey crash",
+      "at": "2027-01-02T09:26:32.224485+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "c58ce8c5ecbb": {
+      "version": 4,
+      "query": "ai safety",
+      "at": "2027-01-02T09:26:32.224485+00:00",
+      "stage": 3,
+      "matched": false,
+      "exhausted": true,
+      "searched_days": 730
+    },
+    "96d267e46be9": {
+      "version": 4,
+      "query": "iraq popular mobilisation",
+      "at": "2027-01-02T09:26:32.224485+00:00",
+      "stage": 1,
+      "matched": false,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "f2dcaa580956": {
+      "version": 4,
+      "query": "us mother all",
+      "at": "2027-01-02T09:26:32.224485+00:00",
+      "stage": 0,
+      "matched": true,
+      "exhausted": false,
+      "searched_days": 30
+    },
+    "431e1eb45517": {
+      "version": 4,
+      "query": "russia ukraine ceasefire",
+      "at": "2027-01-02T09:26:32.224485+00:00",
       "stage": 1,
       "matched": false,
       "exhausted": false,
@@ -4450,15 +4575,6 @@
       "matched": true,
       "exhausted": false,
       "searched_days": 365
-    },
-    "786527f064bd": {
-      "version": 4,
-      "query": "rose bowl saturday",
-      "at": "2027-01-02T02:20:02.212273+00:00",
-      "stage": 1,
-      "matched": false,
-      "exhausted": false,
-      "searched_days": 30
     },
     "bb053fa1c20b": {
       "version": 4,
@@ -4586,15 +4702,6 @@
       "exhausted": false,
       "searched_days": 30
     },
-    "0dc223a9f87f": {
-      "version": 4,
-      "query": "alex sobel ai safety",
-      "at": "2027-01-01T07:35:35.696305+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
     "a3d0f1471c11": {
       "version": 4,
       "query": "trump hits copper",
@@ -4612,24 +4719,6 @@
       "matched": false,
       "exhausted": false,
       "searched_days": 180
-    },
-    "ba3f74049646": {
-      "version": 4,
-      "query": "bus turkey crash",
-      "at": "2027-01-01T06:43:54.724723+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "c58ce8c5ecbb": {
-      "version": 4,
-      "query": "ai safety",
-      "at": "2027-01-01T06:43:54.724723+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
     },
     "ef70d5fb730c": {
       "version": 4,
@@ -8797,33 +8886,6 @@
       "matched": true,
       "exhausted": false,
       "searched_days": 180
-    },
-    "dadfac332f5f": {
-      "version": 4,
-      "query": "alpha jalloh west crash",
-      "at": "2026-12-09T02:02:16.786910+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
-    },
-    "00ebb0b42538": {
-      "version": 4,
-      "query": "tesla spacex merger",
-      "at": "2026-12-09T02:02:16.786910+00:00",
-      "stage": 0,
-      "matched": true,
-      "exhausted": false,
-      "searched_days": 30
-    },
-    "9c6a54356376": {
-      "version": 4,
-      "query": "dirks defence german",
-      "at": "2026-12-09T01:07:19.972955+00:00",
-      "stage": 3,
-      "matched": false,
-      "exhausted": true,
-      "searched_days": 730
     }
   }
 }
